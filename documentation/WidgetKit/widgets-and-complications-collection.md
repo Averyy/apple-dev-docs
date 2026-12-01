@@ -60,11 +60,9 @@ Use WidgetKit to create widgets and watch complications that elevate a small amo
   An adaptive background view that provides a standard appearance based on the the widget’s environment.
 - [struct WidgetLocation](./widgetlocation.md)
   Values that indicate different widget locations.
-- [func widgetAccentable(Bool) -> some View
-](../SwiftUI/view/widgetaccentable%28_%29.md)
+- [func widgetAccentable(Bool) -> some View\n](../SwiftUI/view/widgetaccentable%28_%29.md)
   Adds the view and all of its subviews to the accented group.
-- [func widgetAccentedRenderingMode(WidgetAccentedRenderingMode?) -> some View
-](../SwiftUI/image/widgetaccentedrenderingmode%28_%29.md)
+- [func widgetAccentedRenderingMode(WidgetAccentedRenderingMode?) -> some View\n](../SwiftUI/image/widgetaccentedrenderingmode%28_%29.md)
   Specifies the how to render an `Image` when using the `WidgetKit/WidgetRenderingMode/accented` mode.
 - [var widgetRenderingMode: WidgetRenderingMode](../SwiftUI/environmentvalues/widgetrenderingmode.md)
   The widget’s rendering mode, based on where the system is displaying it.
@@ -115,13 +113,11 @@ Use WidgetKit to create widgets and watch complications that elevate a small amo
 ### visionOS widgets
 - [Updating your widgets for visionOS](./updating-your-widgets-for-visionos.md)
   Choose widget styles specific to visionOS, support recessed and elevated appearances, and add proximity awareness to your widget.
-- [func widgetTexture(WidgetTexture) -> some WidgetConfiguration
-](../SwiftUI/widgetconfiguration/widgettexture%28_%29.md)
+- [func widgetTexture(WidgetTexture) -> some WidgetConfiguration\n](../SwiftUI/widgetconfiguration/widgettexture%28_%29.md)
   Specifies the widget texture for this widget.
 - [struct WidgetTexture](./widgettexture.md)
   Values that define the texture of the widget’s coating layer.
-- [func supportedMountingStyles([WidgetMountingStyle]) -> some WidgetConfiguration
-](../SwiftUI/widgetconfiguration/supportedmountingstyles%28_%29.md)
+- [func supportedMountingStyles([WidgetMountingStyle]) -> some WidgetConfiguration\n](../SwiftUI/widgetconfiguration/supportedmountingstyles%28_%29.md)
   Specifies the mounting style for this widget.
 - [struct WidgetMountingStyle](./widgetmountingstyle.md)
   Values that define the widget’s supported mounting style.
@@ -136,18 +132,15 @@ Use WidgetKit to create widgets and watch complications that elevate a small amo
   The style for an accessory widget group view.
 - [Migrating ClockKit complications to WidgetKit](./converting-a-clockkit-app.md)
   Leverage WidgetKit’s API to create watchOS complications using SwiftUI.
-- [func widgetCurvesContent(Bool) -> some View
-](../SwiftUI/view/widgetcurvescontent%28_%29.md)
+- [func widgetCurvesContent(Bool) -> some View\n](../SwiftUI/view/widgetcurvescontent%28_%29.md)
   Displays the widget’s content along a curve if the context allows it.
 - [func widgetLabel(_:)](../SwiftUI/view/widgetlabel%28_%29.md)
   Returns a localized text label that displays additional content outside the accessory family widget’s main SwiftUI view.
-- [func widgetLabel<Label>(label: () -> Label) -> some View
-](../SwiftUI/view/widgetlabel%28label%29.md)
+- [func widgetLabel<Label>(label: () -> Label) -> some View\n](../SwiftUI/view/widgetlabel%28label%29.md)
   Creates a label for displaying additional content outside an accessory family widget’s main SwiftUI view.
 - [var showsWidgetLabel: Bool](../SwiftUI/environmentvalues/showswidgetlabel.md)
   A Boolean value that indicates whether an accessory family widget can display an accessory label.
-- [func accessoryWidgetGroupStyle(AccessoryWidgetGroupStyle) -> some View
-](../SwiftUI/view/accessorywidgetgroupstyle%28_%29.md)
+- [func accessoryWidgetGroupStyle(AccessoryWidgetGroupStyle) -> some View\n](../SwiftUI/view/accessorywidgetgroupstyle%28_%29.md)
   The view modifier that can be applied to `AccessoryWidgetGroup` to specify the shape the three content views will be masked with. The value of `style` is set to `.automatic`, which is `.circular` by default.
 ### Smart Stacks
 - [Increasing the visibility of widgets in Smart Stacks](./widget-suggestions-in-smart-stacks.md)

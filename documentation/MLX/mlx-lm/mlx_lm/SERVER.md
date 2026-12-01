@@ -183,5 +183,5 @@ list contains the following fields:
 
 ### Experimental Server
 
-`mlx_lm.server_v2` is an experimental OpenAI-compatible server. See
-[SERVER_V2.md](https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/SERVER_V2.md).
+`mlx_lm.server_v2` is an experimental OpenAI- and Anthropic-compatible server.
+See [SERVER_V2.md](https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/SERVER_V2.md).

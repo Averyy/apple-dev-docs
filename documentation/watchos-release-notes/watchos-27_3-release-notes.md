@@ -1,4 +1,4 @@
-# watchOS 27.3 Beta 2 Release Notes
+# watchOS 27.3 Beta 3 Release Notes
 
 **Framework**: watchOS Release Notes  
 **Role**: Article
@@ -7,7 +7,7 @@ Update your apps to use new features, and test your apps against API changes.
 
 ## Overview
 
-The watchOS 27.3 SDK provides support to develop watchOS apps for Apple Watch devices running watchOS 27.3 beta 2. The SDK comes bundled with Xcode 27.3. For information on the compatibility requirements for Xcode 27.3, see [Xcode 27.3 Release Notes](../Xcode-Release-Notes/xcode-27_3-release-notes.md).
+The watchOS 27.3 SDK provides support to develop watchOS apps for Apple Watch devices running watchOS 27.3 beta 3. The SDK comes bundled with Xcode 27.3. For information on the compatibility requirements for Xcode 27.3, see [Xcode 27.3 Release Notes](../Xcode-Release-Notes/xcode-27_3-release-notes.md).
 
 ### StoreKit Testing in Xcode
 

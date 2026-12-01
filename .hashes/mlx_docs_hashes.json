@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-11-27T08:07:30.281757",
+    "last_updated": "2026-12-01T08:07:23.550635",
     "total_files": 869,
     "source": "scrape_mlx_docs.py",
     "sources": {
@@ -828,12 +828,12 @@
     "apple-fm-sdk:https://apple.github.io/python-apple-fm-sdk/index.html": "3e0adb2af39534ef52ef1293a4447861f95f5cecca132d4615e86c93581e764d",
     "apple-fm-sdk:https://apple.github.io/python-apple-fm-sdk/streaming.html": "deda20210baa78586b885b8e209cf2d6a0ee6203c226cc07dc2c15043d1c2ff8",
     "apple-fm-sdk:https://apple.github.io/python-apple-fm-sdk/tools.html": "f93e2c092d8faee233bf92fe3cd5b6d13c275f515ff9002af6f34f1c43894574",
-    "github:ml-explore/mlx-lm:mlx_lm/SERVER.md": "99cf71c96ed50083ee22549a6941c4409a45fe19cb9ec8db473df827c37057cd",
+    "github:ml-explore/mlx-lm:mlx_lm/SERVER.md": "e83776fcc04e2e759a171d2b346305b1c9ec91f8f7200f71cae5bd5ee7d098fd",
     "github:ml-explore/mlx-lm:mlx_lm/MANAGE.md": "2ef1f27f020ca0d7beedb83c175545d02bf2c8c85c0fee577fa588a9f208cb50",
     "github:ml-explore/mlx-lm:mlx_lm/LEARNED_QUANTS.md": "afcf011dc7eaa338160969e039bc5426305af34ff8a489cb029cb4b269847fee",
     "github:ml-explore/mlx-lm:mlx_lm/BENCHMARKS.md": "924047e9fa7e680490ceff2792c03390e7a13576a73280ef81cefa1380447218",
     "github:ml-explore/mlx-swift-lm:Libraries/MLXHuggingFace/Documentation.docc/Documentation.md": "94167a46a23d74441c1251cf71706b8b586e2e5cd306ef7295d352faf6d3700e",
-    "github:ml-explore/mlx-swift-lm:Libraries/MLXRerankers/Documentation.docc/Documentation.md": "f34cbb83a9f1f2c54b75fde4ea68122d01185663194994170bee2fd6aaed93be",
+    "github:ml-explore/mlx-swift-lm:Libraries/MLXRerankers/Documentation.docc/Documentation.md": "45bbe5d006bba22cb4dec003838c853e8b73eb7ae32a58f03e1a2784396c71da",
     "github:apple/game-porting-toolkit:docs/metal-shader-converter/README.md": "44bd88fb4b4c82ff65b78e2701f14e3803029d477a44e45482ee3aec08591940",
     "github:apple/game-porting-toolkit:docs/metal-shader-converter/binding-model.md": "a7d395492c1e6cb438412ade2e98644473809988dd83297ce6c82e009b3a7710",
     "github:apple/game-porting-toolkit:docs/metal-shader-converter/compiling-shaders.md": "ef9601317f3c1cf229ff0e52140f5ae076185c89129add241a1c3259761e2ea6",

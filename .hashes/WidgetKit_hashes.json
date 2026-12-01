@@ -2,7 +2,7 @@
   "hashes": {
     "https://developer.apple.com/documentation/WidgetKit": {
       "file_path": "documentation/WidgetKit/WidgetKit.md",
-      "hash": "d9cced824a59ac805329008448d8eb0040577a88d7a0a27ad55d19c55580fc64"
+      "hash": "3c2cf8680f6f952da34a34e62bad207a99ccdf57f1bb80332e1d8c542e081b73"
     },
     "https://developer.apple.com/documentation/widgetkit/accessing-location-information-in-widgets": {
       "file_path": "documentation/WidgetKit/accessing-location-information-in-widgets.md",
@@ -10,7 +10,7 @@
     },
     "https://developer.apple.com/documentation/widgetkit/accessorywidgetbackground": {
       "file_path": "documentation/WidgetKit/accessorywidgetbackground.md",
-      "hash": "b8a4359efe4030bd973294487314e6fbb1939e9c2d67d4f55fc6a4f56db003e8"
+      "hash": "44b90a819f3d52375be31e87a0540f64214c86bbbb4a06f1020ae9b4305f9bfd"
     },
     "https://developer.apple.com/documentation/widgetkit/accessorywidgetbackground/init()": {
       "file_path": "documentation/WidgetKit/accessorywidgetbackground/init().md",
@@ -18,7 +18,7 @@
     },
     "https://developer.apple.com/documentation/widgetkit/accessorywidgetgroup": {
       "file_path": "documentation/WidgetKit/accessorywidgetgroup.md",
-      "hash": "0b0faf0d128d589d67c6aa89537530466ee90d51ac4974dda844fe6b85eea5fe"
+      "hash": "88175662911173f95d6750bd2a84743debecb4950d18720463da726a95531b15"
     },
     "https://developer.apple.com/documentation/widgetkit/accessorywidgetgroup/init(_:content:)-3ij0e": {
       "file_path": "documentation/WidgetKit/accessorywidgetgroup/init(_,content)-3ij0e.md",
@@ -62,7 +62,7 @@
     },
     "https://developer.apple.com/documentation/widgetkit/accessorywidgetgroupstyle": {
       "file_path": "documentation/WidgetKit/accessorywidgetgroupstyle.md",
-      "hash": "16b357ea73cbb77da53a0c326195118b9852d20510d8f4eb7c7c19b27d5b437e"
+      "hash": "4a23f155108db4fa48079b6474cc0a9254b499617930e22d5a393f6497018d9a"
     },
     "https://developer.apple.com/documentation/widgetkit/accessorywidgetgroupstyle/automatic": {
       "file_path": "documentation/WidgetKit/accessorywidgetgroupstyle/automatic.md",
@@ -86,7 +86,7 @@
     },
     "https://developer.apple.com/documentation/widgetkit/activityfamily": {
       "file_path": "documentation/WidgetKit/activityfamily.md",
-      "hash": "0ec879da80c1af6a0964c3a46c2c5db0d97b903aca8d3600ddbdb1c342158a91"
+      "hash": "0693a062a77cec77ff6deaded603a5136940c1a59f840fd0557182facd9e16f4"
     },
     "https://developer.apple.com/documentation/widgetkit/activityfamily/medium": {
       "file_path": "documentation/WidgetKit/activityfamily/medium.md",
@@ -146,23 +146,23 @@
     },
     "https://developer.apple.com/documentation/widgetkit/adding-interactivity-to-widgets-and-live-activities": {
       "file_path": "documentation/WidgetKit/adding-interactivity-to-widgets-and-live-activities.md",
-      "hash": "8d9a42592116b5e9b9425f8b309f152f46b063507d65a43687575fda7ad3463e"
+      "hash": "c59a86a66878c7089a721cf3a567c388493dce441d95de3e1f263649832d0411"
     },
     "https://developer.apple.com/documentation/widgetkit/adding-refinements-and-configuration-to-controls": {
       "file_path": "documentation/WidgetKit/adding-refinements-and-configuration-to-controls.md",
-      "hash": "7f72eae49529d0862cf1ee5aadbb501206bb484998b1b694ba9fbbcbd47e18a4"
+      "hash": "6d9ac0167a17a7f7d02dc1c18bba75134882efda00b0eb1b3c6ce49d3470a1b1"
     },
     "https://developer.apple.com/documentation/widgetkit/adding-standby-and-carplay-support-to-your-widget": {
       "file_path": "documentation/WidgetKit/adding-standby-and-carplay-support-to-your-widget.md",
-      "hash": "a497a56dc03b8d1d5285392c25fe7dcf6a79b9d3f241f1da40f348ed42450e7f"
+      "hash": "8cab74ad6c746e242c64764a9c5d792124a489c53247880a4a4a5e69b0175776"
     },
     "https://developer.apple.com/documentation/widgetkit/animating-data-updates-in-widgets-and-live-activities": {
       "file_path": "documentation/WidgetKit/animating-data-updates-in-widgets-and-live-activities.md",
-      "hash": "ed5d12c0c6601311cd977c6209aaaa31306611c228bf4167ae78b2342b70af11"
+      "hash": "1c8d97d3f4dc097a45bf4369a6bbee266c92f37fdcdcd9c7ea92dfa82ef5d35c"
     },
     "https://developer.apple.com/documentation/widgetkit/appintentconfiguration": {
       "file_path": "documentation/WidgetKit/appintentconfiguration.md",
-      "hash": "902351e7c3dd16b7ca18f1de1e118a8cf7a12c46043b899fb5773bbef5dff1fa"
+      "hash": "123e50404a8701b341d559e381012df63043477a7c42f6b56ea8ad295e0df8c6"
     },
     "https://developer.apple.com/documentation/widgetkit/appintentconfiguration/init(kind:intent:provider:content:)": {
       "file_path": "documentation/WidgetKit/appintentconfiguration/init(kind,intent,provider,content).md",
@@ -314,7 +314,7 @@
     },
     "https://developer.apple.com/documentation/widgetkit/controlpushhandler": {
       "file_path": "documentation/WidgetKit/controlpushhandler.md",
-      "hash": "a2af88ec9ee706597847c50d6d2da8533b0db7253c64e5a4c736d7445e0649d3"
+      "hash": "5e334e0723c20f1d95e965c51387d720bf38fdf3edd8a5472e0e2127bf0f95ee"
     },
     "https://developer.apple.com/documentation/widgetkit/controlpushhandler/init()": {
       "file_path": "documentation/WidgetKit/controlpushhandler/init().md",
@@ -414,15 +414,15 @@
     },
     "https://developer.apple.com/documentation/widgetkit/converting-a-clockkit-app": {
       "file_path": "documentation/WidgetKit/converting-a-clockkit-app.md",
-      "hash": "1db8c0a91f171fc5b310aa1d6e944790cdcb2f2717b0f338e59b88e1b6aa2d47"
+      "hash": "154a247116b94e5a5920ac5a99167757547115d7593bc1510ae15180046cc06e"
     },
     "https://developer.apple.com/documentation/widgetkit/creating-a-widget-extension": {
       "file_path": "documentation/WidgetKit/creating-a-widget-extension.md",
-      "hash": "b3982224b4190833bfd588648ef56ea00fa6fdecfc8940040f3aec9dec30407c"
+      "hash": "67e0321ddc689b2577b0c5169be30681962b215d199ac06ae7cfe8509d4321aa"
     },
     "https://developer.apple.com/documentation/widgetkit/creating-accessory-widgets-and-watch-complications": {
       "file_path": "documentation/WidgetKit/creating-accessory-widgets-and-watch-complications.md",
-      "hash": "7b2455a00e199da2fed34f40ba98761cb99af2f77df87a5ac29d9820cbc7c161"
+      "hash": "e8eb269514d0f316eb1190c89c7cafb4dc610586f967205a52a1524b2e84888e"
     },
     "https://developer.apple.com/documentation/widgetkit/creating-controls-to-perform-actions-across-the-system": {
       "file_path": "documentation/WidgetKit/creating-controls-to-perform-actions-across-the-system.md",
@@ -430,7 +430,7 @@
     },
     "https://developer.apple.com/documentation/widgetkit/creating-views-for-widgets-live-activities-and-watch-complications": {
       "file_path": "documentation/WidgetKit/creating-views-for-widgets-live-activities-and-watch-complications.md",
-      "hash": "10200bf470cde43cc830861c434790e7485f56e3961733b3f031252abd97630d"
+      "hash": "4692a32f066ba4d2c3f629fcdf3558b0337a92bed67b2c0ff467353ece72df6c"
     },
     "https://developer.apple.com/documentation/widgetkit/debugging-widgets": {
       "file_path": "documentation/WidgetKit/debugging-widgets.md",
@@ -446,7 +446,7 @@
     },
     "https://developer.apple.com/documentation/widgetkit/displaying-the-right-widget-background": {
       "file_path": "documentation/WidgetKit/displaying-the-right-widget-background.md",
-      "hash": "638f4c8349449803864919b3f76ac28aaf907859d5d0c4d212f55d8620426b0d"
+      "hash": "895caa40ee61657396ad5d250aa973cae82d5a66ca9aeb75f3838563536316a8"
     },
     "https://developer.apple.com/documentation/widgetkit/dynamicisland": {
       "file_path": "documentation/WidgetKit/dynamicisland.md",
@@ -470,11 +470,11 @@
     },
     "https://developer.apple.com/documentation/widgetkit/dynamicislandexpandedcontent": {
       "file_path": "documentation/WidgetKit/dynamicislandexpandedcontent.md",
-      "hash": "480de1cca83f9e3454218e9b133231d49dfa1f984389e3a8ad9792fd3931819f"
+      "hash": "830b6cf711f84078f0ba4423b5a10a68422bdf69fadd987715e0d282ed8ff7e6"
     },
     "https://developer.apple.com/documentation/widgetkit/dynamicislandexpandedcontentbuilder": {
       "file_path": "documentation/WidgetKit/dynamicislandexpandedcontentbuilder.md",
-      "hash": "a337b0008e5e2f2691d4b0d123eba302bf4e0982c973b67d09f7f0a5aaa5a875"
+      "hash": "c136c5d1ad66d9f08966e12c58c5f401b439a296656920eff8f2813a9b47ea4b"
     },
     "https://developer.apple.com/documentation/widgetkit/dynamicislandexpandedcontentbuilder/buildpartialblock(accumulated:next:)-39sr0": {
       "file_path": "documentation/WidgetKit/dynamicislandexpandedcontentbuilder/buildpartialblock(accumulated,next)-39sr0.md",
@@ -494,7 +494,7 @@
     },
     "https://developer.apple.com/documentation/widgetkit/dynamicislandexpandedregion": {
       "file_path": "documentation/WidgetKit/dynamicislandexpandedregion.md",
-      "hash": "3b797d80bfed3636a995f7b5af426ad26c63ca4017a9484e3b8205fe5fcead22"
+      "hash": "c25cf150ce52a22fd09219144d2c00239d129a776eea9af246f409395f0607eb"
     },
     "https://developer.apple.com/documentation/widgetkit/dynamicislandexpandedregion/contentmargins(_:_:)": {
       "file_path": "documentation/WidgetKit/dynamicislandexpandedregion/contentmargins(_,_).md",
@@ -502,11 +502,11 @@
     },
     "https://developer.apple.com/documentation/widgetkit/dynamicislandexpandedregion/init(_:priority:content:)": {
       "file_path": "documentation/WidgetKit/dynamicislandexpandedregion/init(_,priority,content).md",
-      "hash": "4578538b8b225062e28ca2e0b7ec003edeefdf82fea716cfb6ffff62d5a1f6f8"
+      "hash": "6b5d2d5dff1c5e04193cf9968e046a194e4011aa33440483862882505842227e"
     },
     "https://developer.apple.com/documentation/widgetkit/dynamicislandexpandedregionposition": {
       "file_path": "documentation/WidgetKit/dynamicislandexpandedregionposition.md",
-      "hash": "701dd348150b86b023eadc6020c5c7f558eb83864a5be312a58905a9a30e0a07"
+      "hash": "21674ac914e5389eb838687329f2177854b7a9b38d1369ce8d92a65abe56302e"
     },
     "https://developer.apple.com/documentation/widgetkit/dynamicislandexpandedregionposition/bottom": {
       "file_path": "documentation/WidgetKit/dynamicislandexpandedregionposition/bottom.md",
@@ -526,7 +526,7 @@
     },
     "https://developer.apple.com/documentation/widgetkit/dynamicislandexpandedregionverticalplacement": {
       "file_path": "documentation/WidgetKit/dynamicislandexpandedregionverticalplacement.md",
-      "hash": "fa0825d4b179f5d1da4f1827395c7a5a544e845100dc6029fd66985c362617c2"
+      "hash": "62e60ba210f945f48543ed688705547dfd81fe52b54bedf1c19a0a5ff59dbb3e"
     },
     "https://developer.apple.com/documentation/widgetkit/dynamicislandexpandedregionverticalplacement/belowiftoowide": {
       "file_path": "documentation/WidgetKit/dynamicislandexpandedregionverticalplacement/belowiftoowide.md",
@@ -562,7 +562,7 @@
     },
     "https://developer.apple.com/documentation/widgetkit/intentconfiguration": {
       "file_path": "documentation/WidgetKit/intentconfiguration.md",
-      "hash": "21df4a7edaf9891be3d0aca647ac7f41ea097f757be3928499cc06b2f6429b0f"
+      "hash": "9e190e0f17135cfc753609899a1d72ab4b27cdcf2d076c8c0e2fe0f4161acc7f"
     },
     "https://developer.apple.com/documentation/widgetkit/intentconfiguration/init(kind:intent:provider:content:)": {
       "file_path": "documentation/WidgetKit/intentconfiguration/init(kind,intent,provider,content).md",
@@ -638,7 +638,7 @@
     },
     "https://developer.apple.com/documentation/widgetkit/levelofdetail": {
       "file_path": "documentation/WidgetKit/levelofdetail.md",
-      "hash": "d78c3b988397bd51da3d5e25e127986758627be7b3f491382d8d9f3364c10e1d"
+      "hash": "01857a1262b6d860d6f71dcc03e281988817de2bd1dcac662ca35ae9fdc5acfd"
     },
     "https://developer.apple.com/documentation/widgetkit/levelofdetail/default": {
       "file_path": "documentation/WidgetKit/levelofdetail/default.md",
@@ -650,7 +650,7 @@
     },
     "https://developer.apple.com/documentation/widgetkit/linking-to-specific-app-scenes-from-your-widget-or-live-activity": {
       "file_path": "documentation/WidgetKit/linking-to-specific-app-scenes-from-your-widget-or-live-activity.md",
-      "hash": "c655bb0c216340ba9c28e9b55a52644ff0960eeb3f71ac2fc7756c647f3839e3"
+      "hash": "3a9b1c8b04eae7e38f48c7093341e7c5a0f83a27ddca10d9ae00d78c078512c2"
     },
     "https://developer.apple.com/documentation/widgetkit/liveactivities-collection": {
       "file_path": "documentation/WidgetKit/liveactivities-collection.md",
@@ -658,11 +658,11 @@
     },
     "https://developer.apple.com/documentation/widgetkit/making-a-configurable-widget": {
       "file_path": "documentation/WidgetKit/making-a-configurable-widget.md",
-      "hash": "a5a1b128ebba6263a7e01ed4be8296b66061b3c0ed0ee3e78e62af27af302296"
+      "hash": "c9c3ed575660b9e3adc733637ca3d313f276d40c7fdd3aa914bf2362ea59fb90"
     },
     "https://developer.apple.com/documentation/widgetkit/making-network-requests-in-a-widget-extension": {
       "file_path": "documentation/WidgetKit/making-network-requests-in-a-widget-extension.md",
-      "hash": "5d8c66849c2bd1330876c1b1a30b433ddc4c32b8fcfc9dff6f5ebbe1ad8cf2e0"
+      "hash": "642795409bb9000fde8e59e71c5c7ec51ad7f7c59225679a46a06b0961c48edb"
     },
     "https://developer.apple.com/documentation/widgetkit/migrating-from-sirikit-intents-to-app-intents": {
       "file_path": "documentation/WidgetKit/migrating-from-sirikit-intents-to-app-intents.md",
@@ -670,15 +670,15 @@
     },
     "https://developer.apple.com/documentation/widgetkit/nsuseractivitytypeliveactivity": {
       "file_path": "documentation/WidgetKit/nsuseractivitytypeliveactivity.md",
-      "hash": "7f8ea680201f97a063480ec80477cf602876dd877f0c76b4774314093d3349f0"
+      "hash": "a0eef07208278cc0b4ecce389f65315d3ff3f3bb606ae3e146acfcebdc91352b"
     },
     "https://developer.apple.com/documentation/widgetkit/optimizing-your-widget-for-accented-rendering-mode-and-liquid-glass": {
       "file_path": "documentation/WidgetKit/optimizing-your-widget-for-accented-rendering-mode-and-liquid-glass.md",
-      "hash": "44edf2ed2c55e796f80c4761545b0bf3512c01a1c0919463768643b5d81cdbab"
+      "hash": "b18f2f281d0f12e514e7e1d97582f4f49bf251042ca6bdf5ff0d24e7820d4f24"
     },
     "https://developer.apple.com/documentation/widgetkit/preparing-widgets-for-additional-contexts-and-appearances": {
       "file_path": "documentation/WidgetKit/preparing-widgets-for-additional-contexts-and-appearances.md",
-      "hash": "900a06e191b64da1d8b430e6d1b3dc481d8122f1050a47b0fc2028fb29d34ab2"
+      "hash": "ebedaac722ee52b36e92f99b9943ac230624380721733a2a3773e6f91841162f"
     },
     "https://developer.apple.com/documentation/widgetkit/preview(_:as:using:widget:contentstates:)": {
       "file_path": "documentation/WidgetKit/preview(_,as,using,widget,contentstates).md",
@@ -834,7 +834,7 @@
     },
     "https://developer.apple.com/documentation/widgetkit/staticconfiguration": {
       "file_path": "documentation/WidgetKit/staticconfiguration.md",
-      "hash": "7fa882ca95d27356326172357a379079135940dde97145e509014863e73804b2"
+      "hash": "6bbdad40dbf2652d4a62d2aad35e9144362fd3b2af2f0caca2551f6040e5adcf"
     },
     "https://developer.apple.com/documentation/widgetkit/staticconfiguration/init(kind:provider:content:)": {
       "file_path": "documentation/WidgetKit/staticconfiguration/init(kind,provider,content).md",
@@ -858,7 +858,7 @@
     },
     "https://developer.apple.com/documentation/widgetkit/supporting-additional-widget-sizes": {
       "file_path": "documentation/WidgetKit/supporting-additional-widget-sizes.md",
-      "hash": "3cc364d914e2dea20efcac1e1230058270075a478431baece2d3dfab9c15727b"
+      "hash": "6b831ac2abeeee676ee01f05662bdafc07c131d186506afe114a3c61ce5a5073"
     },
     "https://developer.apple.com/documentation/widgetkit/swiftui-views": {
       "file_path": "documentation/WidgetKit/swiftui-views.md",
@@ -998,11 +998,11 @@
     },
     "https://developer.apple.com/documentation/widgetkit/updating-widgets-with-widgetkit-push-notifications": {
       "file_path": "documentation/WidgetKit/updating-widgets-with-widgetkit-push-notifications.md",
-      "hash": "22436fe224574abfd8d1a7114d0e1a204561f17da000900741b25f1085b5179d"
+      "hash": "1b8038255841bc2f2737ccab47650977e2dd8284227bc560fc6fb64b8f998b25"
     },
     "https://developer.apple.com/documentation/widgetkit/updating-your-widgets-for-visionos": {
       "file_path": "documentation/WidgetKit/updating-your-widgets-for-visionos.md",
-      "hash": "e5649f7edf57202967613eda84ab8a71ceeba25726d67825ca0ff6b70768f557"
+      "hash": "b92cbce6c45bc88b629a652dc3cccbe6752b9d069204152ee55ae8f414a59a69"
     },
     "https://developer.apple.com/documentation/widgetkit/wgwidgetuserinfokeyactivityid": {
       "file_path": "documentation/WidgetKit/wgwidgetuserinfokeyactivityid.md",
@@ -1018,11 +1018,11 @@
     },
     "https://developer.apple.com/documentation/widgetkit/widget-suggestions-in-smart-stacks": {
       "file_path": "documentation/WidgetKit/widget-suggestions-in-smart-stacks.md",
-      "hash": "75bedaeefa523da2319127f33f93c94d117b8cc951eccb96020c8f54bc577f48"
+      "hash": "8ce6117845031511e3f239aa1b9b57f603fdb77dc220af9dbd5383b524d9cb76"
     },
     "https://developer.apple.com/documentation/widgetkit/widgetaccentedrenderingmode": {
       "file_path": "documentation/WidgetKit/widgetaccentedrenderingmode.md",
-      "hash": "bb4b00bd1e5bfda423c911f33d648bea6116f108a95b9827f0b712f167b4a259"
+      "hash": "d6b0174ea961e8a3ecda71ad7aa510aa758183514c8204d0161180c0d82f39cb"
     },
     "https://developer.apple.com/documentation/widgetkit/widgetaccentedrenderingmode/accented": {
       "file_path": "documentation/WidgetKit/widgetaccentedrenderingmode/accented.md",
@@ -1042,7 +1042,7 @@
     },
     "https://developer.apple.com/documentation/widgetkit/widgetcenter": {
       "file_path": "documentation/WidgetKit/widgetcenter.md",
-      "hash": "9d62d98f0da95842d1336a5ab370de64edffd8ddf22bb4e7d4de69866e10cb13"
+      "hash": "f9654eacdd0cbc560e9178c3c2dd4482cd394869de63ba7b5a03116115d1941e"
     },
     "https://developer.apple.com/documentation/widgetkit/widgetcenter/currentconfigurations()": {
       "file_path": "documentation/WidgetKit/widgetcenter/currentconfigurations().md",
@@ -1094,7 +1094,7 @@
     },
     "https://developer.apple.com/documentation/widgetkit/widgetfamily": {
       "file_path": "documentation/WidgetKit/widgetfamily.md",
-      "hash": "40867f55a05298aead3c706f772497a5f0cd40e8d5670c8a7af00b887f1188e0"
+      "hash": "25b967e903006f119e6962a836bcbd90e98f5f8d1273013b4f618eaecec1195c"
     },
     "https://developer.apple.com/documentation/widgetkit/widgetfamily/accessorycircular": {
       "file_path": "documentation/WidgetKit/widgetfamily/accessorycircular.md",
@@ -1162,7 +1162,7 @@
     },
     "https://developer.apple.com/documentation/widgetkit/widgetlocation": {
       "file_path": "documentation/WidgetKit/widgetlocation.md",
-      "hash": "abb0777751d78910c72999919de54df14719cca5b131892f1ab0be3574d4258e"
+      "hash": "248c1cb12dc61840c4dccbf8fdb8db5f4625ddabeb83bc385633ba4ed1617a13"
     },
     "https://developer.apple.com/documentation/widgetkit/widgetlocation/carplay": {
       "file_path": "documentation/WidgetKit/widgetlocation/carplay.md",
@@ -1194,7 +1194,7 @@
     },
     "https://developer.apple.com/documentation/widgetkit/widgetmountingstyle": {
       "file_path": "documentation/WidgetKit/widgetmountingstyle.md",
-      "hash": "9fd0d030351d45b05880b43de79d728cb06e4c6fd9cc8cbfecd175076b401aee"
+      "hash": "0dfe9b4bdc96e8af2fa137508f37b498351a51b5dfc7af9945ae4245d8212779"
     },
     "https://developer.apple.com/documentation/widgetkit/widgetmountingstyle/elevated": {
       "file_path": "documentation/WidgetKit/widgetmountingstyle/elevated.md",
@@ -1206,7 +1206,7 @@
     },
     "https://developer.apple.com/documentation/widgetkit/widgetpreviewcontext": {
       "file_path": "documentation/WidgetKit/widgetpreviewcontext.md",
-      "hash": "7e3751d528ca3e9f303b9c47566b0cb387de67eab08e16e1219d4d2e0baa3a60"
+      "hash": "fe5cf1eaa13e1917ec81b523676e86537f23f5362b16d4ba5cef88aadca6fcb7"
     },
     "https://developer.apple.com/documentation/widgetkit/widgetpreviewcontext/init(family:)": {
       "file_path": "documentation/WidgetKit/widgetpreviewcontext/init(family).md",
@@ -1214,7 +1214,7 @@
     },
     "https://developer.apple.com/documentation/widgetkit/widgetpushhandler": {
       "file_path": "documentation/WidgetKit/widgetpushhandler.md",
-      "hash": "8031d3612965dfc0eb1457a555b72f4514cebb06ba9e6d25bc7f72052e684b7b"
+      "hash": "092e2b00c07fd817783f6e201ef6b7e9c653e0cb6fe35566197106b93bc5bf6a"
     },
     "https://developer.apple.com/documentation/widgetkit/widgetpushhandler/init()": {
       "file_path": "documentation/WidgetKit/widgetpushhandler/init().md",
@@ -1286,11 +1286,11 @@
     },
     "https://developer.apple.com/documentation/widgetkit/widgetrenderingmode": {
       "file_path": "documentation/WidgetKit/widgetrenderingmode.md",
-      "hash": "fde857350e2892dfbb6d3e8345c2f8604e2eae829b63d7f5fc8a67a95bf5739c"
+      "hash": "480db9c4ddc92b2b1aef964d8040824a11e010f2bbd3bc70e210eeff84f666df"
     },
     "https://developer.apple.com/documentation/widgetkit/widgetrenderingmode/accented": {
       "file_path": "documentation/WidgetKit/widgetrenderingmode/accented.md",
-      "hash": "fe955d7c988b16524d0e0125089c255de8d3f3bc02386568bc9cc8b117284de0"
+      "hash": "764ee590b0966a8d3a0b7fcbd631e72c5c415dd6e5e90610c673092661f3436b"
     },
     "https://developer.apple.com/documentation/widgetkit/widgetrenderingmode/fullcolor": {
       "file_path": "documentation/WidgetKit/widgetrenderingmode/fullcolor.md",
@@ -1302,11 +1302,11 @@
     },
     "https://developer.apple.com/documentation/widgetkit/widgets-and-complications-collection": {
       "file_path": "documentation/WidgetKit/widgets-and-complications-collection.md",
-      "hash": "0157ad8e14e49b41cdb794a6a47ffb36127cee6c481de8047700adf2c76ef50c"
+      "hash": "99e7b062b38ad1de468addf053c888f96767a6e49207055fbbb15177819121bd"
     },
     "https://developer.apple.com/documentation/widgetkit/widgettexture": {
       "file_path": "documentation/WidgetKit/widgettexture.md",
-      "hash": "c78870944b56413c0b9ea2ccc9471cddf6feff7c46f1c9e95e3765e870850c8e"
+      "hash": "1a05c7e6595e3219703e21cc4c41aad9c2dca5fdd9683c34b3ea78c55acbc52e"
     },
     "https://developer.apple.com/documentation/widgetkit/widgettexture/glass": {
       "file_path": "documentation/WidgetKit/widgettexture/glass.md",
@@ -1318,7 +1318,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/WidgetKit.json": {
       "file_path": "documentation/WidgetKit/WidgetKit.md",
-      "hash": "d9cced824a59ac805329008448d8eb0040577a88d7a0a27ad55d19c55580fc64"
+      "hash": "3c2cf8680f6f952da34a34e62bad207a99ccdf57f1bb80332e1d8c542e081b73"
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/accessing-location-information-in-widgets.json": {
       "file_path": "documentation/WidgetKit/accessing-location-information-in-widgets.md",
@@ -1326,7 +1326,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/accessorywidgetbackground.json": {
       "file_path": "documentation/WidgetKit/accessorywidgetbackground.md",
-      "hash": "b8a4359efe4030bd973294487314e6fbb1939e9c2d67d4f55fc6a4f56db003e8"
+      "hash": "44b90a819f3d52375be31e87a0540f64214c86bbbb4a06f1020ae9b4305f9bfd"
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/accessorywidgetbackground/init().json": {
       "file_path": "documentation/WidgetKit/accessorywidgetbackground/init().md",
@@ -1334,7 +1334,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/accessorywidgetgroup.json": {
       "file_path": "documentation/WidgetKit/accessorywidgetgroup.md",
-      "hash": "0b0faf0d128d589d67c6aa89537530466ee90d51ac4974dda844fe6b85eea5fe"
+      "hash": "88175662911173f95d6750bd2a84743debecb4950d18720463da726a95531b15"
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/accessorywidgetgroup/init(_:content:)-3ij0e.json": {
       "file_path": "documentation/WidgetKit/accessorywidgetgroup/init(_,content)-3ij0e.md",
@@ -1378,7 +1378,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/accessorywidgetgroupstyle.json": {
       "file_path": "documentation/WidgetKit/accessorywidgetgroupstyle.md",
-      "hash": "16b357ea73cbb77da53a0c326195118b9852d20510d8f4eb7c7c19b27d5b437e"
+      "hash": "4a23f155108db4fa48079b6474cc0a9254b499617930e22d5a393f6497018d9a"
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/accessorywidgetgroupstyle/automatic.json": {
       "file_path": "documentation/WidgetKit/accessorywidgetgroupstyle/automatic.md",
@@ -1402,7 +1402,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/activityfamily.json": {
       "file_path": "documentation/WidgetKit/activityfamily.md",
-      "hash": "0ec879da80c1af6a0964c3a46c2c5db0d97b903aca8d3600ddbdb1c342158a91"
+      "hash": "0693a062a77cec77ff6deaded603a5136940c1a59f840fd0557182facd9e16f4"
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/activityfamily/medium.json": {
       "file_path": "documentation/WidgetKit/activityfamily/medium.md",
@@ -1462,23 +1462,23 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/adding-interactivity-to-widgets-and-live-activities.json": {
       "file_path": "documentation/WidgetKit/adding-interactivity-to-widgets-and-live-activities.md",
-      "hash": "8d9a42592116b5e9b9425f8b309f152f46b063507d65a43687575fda7ad3463e"
+      "hash": "c59a86a66878c7089a721cf3a567c388493dce441d95de3e1f263649832d0411"
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/adding-refinements-and-configuration-to-controls.json": {
       "file_path": "documentation/WidgetKit/adding-refinements-and-configuration-to-controls.md",
-      "hash": "7f72eae49529d0862cf1ee5aadbb501206bb484998b1b694ba9fbbcbd47e18a4"
+      "hash": "6d9ac0167a17a7f7d02dc1c18bba75134882efda00b0eb1b3c6ce49d3470a1b1"
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/adding-standby-and-carplay-support-to-your-widget.json": {
       "file_path": "documentation/WidgetKit/adding-standby-and-carplay-support-to-your-widget.md",
-      "hash": "a497a56dc03b8d1d5285392c25fe7dcf6a79b9d3f241f1da40f348ed42450e7f"
+      "hash": "8cab74ad6c746e242c64764a9c5d792124a489c53247880a4a4a5e69b0175776"
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/animating-data-updates-in-widgets-and-live-activities.json": {
       "file_path": "documentation/WidgetKit/animating-data-updates-in-widgets-and-live-activities.md",
-      "hash": "ed5d12c0c6601311cd977c6209aaaa31306611c228bf4167ae78b2342b70af11"
+      "hash": "1c8d97d3f4dc097a45bf4369a6bbee266c92f37fdcdcd9c7ea92dfa82ef5d35c"
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/appintentconfiguration.json": {
       "file_path": "documentation/WidgetKit/appintentconfiguration.md",
-      "hash": "902351e7c3dd16b7ca18f1de1e118a8cf7a12c46043b899fb5773bbef5dff1fa"
+      "hash": "123e50404a8701b341d559e381012df63043477a7c42f6b56ea8ad295e0df8c6"
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/appintentconfiguration/init(kind:intent:provider:content:).json": {
       "file_path": "documentation/WidgetKit/appintentconfiguration/init(kind,intent,provider,content).md",
@@ -1630,7 +1630,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/controlpushhandler.json": {
       "file_path": "documentation/WidgetKit/controlpushhandler.md",
-      "hash": "a2af88ec9ee706597847c50d6d2da8533b0db7253c64e5a4c736d7445e0649d3"
+      "hash": "5e334e0723c20f1d95e965c51387d720bf38fdf3edd8a5472e0e2127bf0f95ee"
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/controlpushhandler/init().json": {
       "file_path": "documentation/WidgetKit/controlpushhandler/init().md",
@@ -1730,15 +1730,15 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/converting-a-clockkit-app.json": {
       "file_path": "documentation/WidgetKit/converting-a-clockkit-app.md",
-      "hash": "1db8c0a91f171fc5b310aa1d6e944790cdcb2f2717b0f338e59b88e1b6aa2d47"
+      "hash": "154a247116b94e5a5920ac5a99167757547115d7593bc1510ae15180046cc06e"
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/creating-a-widget-extension.json": {
       "file_path": "documentation/WidgetKit/creating-a-widget-extension.md",
-      "hash": "b3982224b4190833bfd588648ef56ea00fa6fdecfc8940040f3aec9dec30407c"
+      "hash": "67e0321ddc689b2577b0c5169be30681962b215d199ac06ae7cfe8509d4321aa"
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/creating-accessory-widgets-and-watch-complications.json": {
       "file_path": "documentation/WidgetKit/creating-accessory-widgets-and-watch-complications.md",
-      "hash": "7b2455a00e199da2fed34f40ba98761cb99af2f77df87a5ac29d9820cbc7c161"
+      "hash": "e8eb269514d0f316eb1190c89c7cafb4dc610586f967205a52a1524b2e84888e"
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/creating-controls-to-perform-actions-across-the-system.json": {
       "file_path": "documentation/WidgetKit/creating-controls-to-perform-actions-across-the-system.md",
@@ -1746,7 +1746,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/creating-views-for-widgets-live-activities-and-watch-complications.json": {
       "file_path": "documentation/WidgetKit/creating-views-for-widgets-live-activities-and-watch-complications.md",
-      "hash": "10200bf470cde43cc830861c434790e7485f56e3961733b3f031252abd97630d"
+      "hash": "4692a32f066ba4d2c3f629fcdf3558b0337a92bed67b2c0ff467353ece72df6c"
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/debugging-widgets.json": {
       "file_path": "documentation/WidgetKit/debugging-widgets.md",
@@ -1762,7 +1762,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/displaying-the-right-widget-background.json": {
       "file_path": "documentation/WidgetKit/displaying-the-right-widget-background.md",
-      "hash": "638f4c8349449803864919b3f76ac28aaf907859d5d0c4d212f55d8620426b0d"
+      "hash": "895caa40ee61657396ad5d250aa973cae82d5a66ca9aeb75f3838563536316a8"
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/dynamicisland.json": {
       "file_path": "documentation/WidgetKit/dynamicisland.md",
@@ -1786,11 +1786,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/dynamicislandexpandedcontent.json": {
       "file_path": "documentation/WidgetKit/dynamicislandexpandedcontent.md",
-      "hash": "480de1cca83f9e3454218e9b133231d49dfa1f984389e3a8ad9792fd3931819f"
+      "hash": "830b6cf711f84078f0ba4423b5a10a68422bdf69fadd987715e0d282ed8ff7e6"
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/dynamicislandexpandedcontentbuilder.json": {
       "file_path": "documentation/WidgetKit/dynamicislandexpandedcontentbuilder.md",
-      "hash": "a337b0008e5e2f2691d4b0d123eba302bf4e0982c973b67d09f7f0a5aaa5a875"
+      "hash": "c136c5d1ad66d9f08966e12c58c5f401b439a296656920eff8f2813a9b47ea4b"
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/dynamicislandexpandedcontentbuilder/buildpartialblock(accumulated:next:)-39sr0.json": {
       "file_path": "documentation/WidgetKit/dynamicislandexpandedcontentbuilder/buildpartialblock(accumulated,next)-39sr0.md",
@@ -1810,7 +1810,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/dynamicislandexpandedregion.json": {
       "file_path": "documentation/WidgetKit/dynamicislandexpandedregion.md",
-      "hash": "3b797d80bfed3636a995f7b5af426ad26c63ca4017a9484e3b8205fe5fcead22"
+      "hash": "c25cf150ce52a22fd09219144d2c00239d129a776eea9af246f409395f0607eb"
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/dynamicislandexpandedregion/contentmargins(_:_:).json": {
       "file_path": "documentation/WidgetKit/dynamicislandexpandedregion/contentmargins(_,_).md",
@@ -1818,11 +1818,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/dynamicislandexpandedregion/init(_:priority:content:).json": {
       "file_path": "documentation/WidgetKit/dynamicislandexpandedregion/init(_,priority,content).md",
-      "hash": "4578538b8b225062e28ca2e0b7ec003edeefdf82fea716cfb6ffff62d5a1f6f8"
+      "hash": "6b5d2d5dff1c5e04193cf9968e046a194e4011aa33440483862882505842227e"
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/dynamicislandexpandedregionposition.json": {
       "file_path": "documentation/WidgetKit/dynamicislandexpandedregionposition.md",
-      "hash": "701dd348150b86b023eadc6020c5c7f558eb83864a5be312a58905a9a30e0a07"
+      "hash": "21674ac914e5389eb838687329f2177854b7a9b38d1369ce8d92a65abe56302e"
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/dynamicislandexpandedregionposition/bottom.json": {
       "file_path": "documentation/WidgetKit/dynamicislandexpandedregionposition/bottom.md",
@@ -1842,7 +1842,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/dynamicislandexpandedregionverticalplacement.json": {
       "file_path": "documentation/WidgetKit/dynamicislandexpandedregionverticalplacement.md",
-      "hash": "fa0825d4b179f5d1da4f1827395c7a5a544e845100dc6029fd66985c362617c2"
+      "hash": "62e60ba210f945f48543ed688705547dfd81fe52b54bedf1c19a0a5ff59dbb3e"
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/dynamicislandexpandedregionverticalplacement/belowiftoowide.json": {
       "file_path": "documentation/WidgetKit/dynamicislandexpandedregionverticalplacement/belowiftoowide.md",
@@ -1878,7 +1878,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/intentconfiguration.json": {
       "file_path": "documentation/WidgetKit/intentconfiguration.md",
-      "hash": "21df4a7edaf9891be3d0aca647ac7f41ea097f757be3928499cc06b2f6429b0f"
+      "hash": "9e190e0f17135cfc753609899a1d72ab4b27cdcf2d076c8c0e2fe0f4161acc7f"
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/intentconfiguration/init(kind:intent:provider:content:).json": {
       "file_path": "documentation/WidgetKit/intentconfiguration/init(kind,intent,provider,content).md",
@@ -1954,7 +1954,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/levelofdetail.json": {
       "file_path": "documentation/WidgetKit/levelofdetail.md",
-      "hash": "d78c3b988397bd51da3d5e25e127986758627be7b3f491382d8d9f3364c10e1d"
+      "hash": "01857a1262b6d860d6f71dcc03e281988817de2bd1dcac662ca35ae9fdc5acfd"
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/levelofdetail/default.json": {
       "file_path": "documentation/WidgetKit/levelofdetail/default.md",
@@ -1966,7 +1966,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/linking-to-specific-app-scenes-from-your-widget-or-live-activity.json": {
       "file_path": "documentation/WidgetKit/linking-to-specific-app-scenes-from-your-widget-or-live-activity.md",
-      "hash": "c655bb0c216340ba9c28e9b55a52644ff0960eeb3f71ac2fc7756c647f3839e3"
+      "hash": "3a9b1c8b04eae7e38f48c7093341e7c5a0f83a27ddca10d9ae00d78c078512c2"
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/liveactivities-collection.json": {
       "file_path": "documentation/WidgetKit/liveactivities-collection.md",
@@ -1974,11 +1974,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/making-a-configurable-widget.json": {
       "file_path": "documentation/WidgetKit/making-a-configurable-widget.md",
-      "hash": "a5a1b128ebba6263a7e01ed4be8296b66061b3c0ed0ee3e78e62af27af302296"
+      "hash": "c9c3ed575660b9e3adc733637ca3d313f276d40c7fdd3aa914bf2362ea59fb90"
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/making-network-requests-in-a-widget-extension.json": {
       "file_path": "documentation/WidgetKit/making-network-requests-in-a-widget-extension.md",
-      "hash": "5d8c66849c2bd1330876c1b1a30b433ddc4c32b8fcfc9dff6f5ebbe1ad8cf2e0"
+      "hash": "642795409bb9000fde8e59e71c5c7ec51ad7f7c59225679a46a06b0961c48edb"
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/migrating-from-sirikit-intents-to-app-intents.json": {
       "file_path": "documentation/WidgetKit/migrating-from-sirikit-intents-to-app-intents.md",
@@ -1986,15 +1986,15 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/nsuseractivitytypeliveactivity.json": {
       "file_path": "documentation/WidgetKit/nsuseractivitytypeliveactivity.md",
-      "hash": "7f8ea680201f97a063480ec80477cf602876dd877f0c76b4774314093d3349f0"
+      "hash": "a0eef07208278cc0b4ecce389f65315d3ff3f3bb606ae3e146acfcebdc91352b"
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/optimizing-your-widget-for-accented-rendering-mode-and-liquid-glass.json": {
       "file_path": "documentation/WidgetKit/optimizing-your-widget-for-accented-rendering-mode-and-liquid-glass.md",
-      "hash": "44edf2ed2c55e796f80c4761545b0bf3512c01a1c0919463768643b5d81cdbab"
+      "hash": "b18f2f281d0f12e514e7e1d97582f4f49bf251042ca6bdf5ff0d24e7820d4f24"
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/preparing-widgets-for-additional-contexts-and-appearances.json": {
       "file_path": "documentation/WidgetKit/preparing-widgets-for-additional-contexts-and-appearances.md",
-      "hash": "900a06e191b64da1d8b430e6d1b3dc481d8122f1050a47b0fc2028fb29d34ab2"
+      "hash": "ebedaac722ee52b36e92f99b9943ac230624380721733a2a3773e6f91841162f"
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/preview(_:as:using:widget:contentstates:).json": {
       "file_path": "documentation/WidgetKit/preview(_,as,using,widget,contentstates).md",
@@ -2150,7 +2150,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/staticconfiguration.json": {
       "file_path": "documentation/WidgetKit/staticconfiguration.md",
-      "hash": "7fa882ca95d27356326172357a379079135940dde97145e509014863e73804b2"
+      "hash": "6bbdad40dbf2652d4a62d2aad35e9144362fd3b2af2f0caca2551f6040e5adcf"
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/staticconfiguration/init(kind:provider:content:).json": {
       "file_path": "documentation/WidgetKit/staticconfiguration/init(kind,provider,content).md",
@@ -2174,7 +2174,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/supporting-additional-widget-sizes.json": {
       "file_path": "documentation/WidgetKit/supporting-additional-widget-sizes.md",
-      "hash": "3cc364d914e2dea20efcac1e1230058270075a478431baece2d3dfab9c15727b"
+      "hash": "6b831ac2abeeee676ee01f05662bdafc07c131d186506afe114a3c61ce5a5073"
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/swiftui-views.json": {
       "file_path": "documentation/WidgetKit/swiftui-views.md",
@@ -2314,11 +2314,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/updating-widgets-with-widgetkit-push-notifications.json": {
       "file_path": "documentation/WidgetKit/updating-widgets-with-widgetkit-push-notifications.md",
-      "hash": "22436fe224574abfd8d1a7114d0e1a204561f17da000900741b25f1085b5179d"
+      "hash": "1b8038255841bc2f2737ccab47650977e2dd8284227bc560fc6fb64b8f998b25"
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/updating-your-widgets-for-visionos.json": {
       "file_path": "documentation/WidgetKit/updating-your-widgets-for-visionos.md",
-      "hash": "e5649f7edf57202967613eda84ab8a71ceeba25726d67825ca0ff6b70768f557"
+      "hash": "b92cbce6c45bc88b629a652dc3cccbe6752b9d069204152ee55ae8f414a59a69"
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/wgwidgetuserinfokeyactivityid.json": {
       "file_path": "documentation/WidgetKit/wgwidgetuserinfokeyactivityid.md",
@@ -2334,11 +2334,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/widget-suggestions-in-smart-stacks.json": {
       "file_path": "documentation/WidgetKit/widget-suggestions-in-smart-stacks.md",
-      "hash": "75bedaeefa523da2319127f33f93c94d117b8cc951eccb96020c8f54bc577f48"
+      "hash": "8ce6117845031511e3f239aa1b9b57f603fdb77dc220af9dbd5383b524d9cb76"
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/widgetaccentedrenderingmode.json": {
       "file_path": "documentation/WidgetKit/widgetaccentedrenderingmode.md",
-      "hash": "bb4b00bd1e5bfda423c911f33d648bea6116f108a95b9827f0b712f167b4a259"
+      "hash": "d6b0174ea961e8a3ecda71ad7aa510aa758183514c8204d0161180c0d82f39cb"
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/widgetaccentedrenderingmode/accented.json": {
       "file_path": "documentation/WidgetKit/widgetaccentedrenderingmode/accented.md",
@@ -2358,7 +2358,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/widgetcenter.json": {
       "file_path": "documentation/WidgetKit/widgetcenter.md",
-      "hash": "9d62d98f0da95842d1336a5ab370de64edffd8ddf22bb4e7d4de69866e10cb13"
+      "hash": "f9654eacdd0cbc560e9178c3c2dd4482cd394869de63ba7b5a03116115d1941e"
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/widgetcenter/currentconfigurations().json": {
       "file_path": "documentation/WidgetKit/widgetcenter/currentconfigurations().md",
@@ -2410,7 +2410,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/widgetfamily.json": {
       "file_path": "documentation/WidgetKit/widgetfamily.md",
-      "hash": "40867f55a05298aead3c706f772497a5f0cd40e8d5670c8a7af00b887f1188e0"
+      "hash": "25b967e903006f119e6962a836bcbd90e98f5f8d1273013b4f618eaecec1195c"
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/widgetfamily/accessorycircular.json": {
       "file_path": "documentation/WidgetKit/widgetfamily/accessorycircular.md",
@@ -2478,7 +2478,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/widgetlocation.json": {
       "file_path": "documentation/WidgetKit/widgetlocation.md",
-      "hash": "abb0777751d78910c72999919de54df14719cca5b131892f1ab0be3574d4258e"
+      "hash": "248c1cb12dc61840c4dccbf8fdb8db5f4625ddabeb83bc385633ba4ed1617a13"
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/widgetlocation/carplay.json": {
       "file_path": "documentation/WidgetKit/widgetlocation/carplay.md",
@@ -2510,7 +2510,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/widgetmountingstyle.json": {
       "file_path": "documentation/WidgetKit/widgetmountingstyle.md",
-      "hash": "9fd0d030351d45b05880b43de79d728cb06e4c6fd9cc8cbfecd175076b401aee"
+      "hash": "0dfe9b4bdc96e8af2fa137508f37b498351a51b5dfc7af9945ae4245d8212779"
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/widgetmountingstyle/elevated.json": {
       "file_path": "documentation/WidgetKit/widgetmountingstyle/elevated.md",
@@ -2522,7 +2522,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/widgetpreviewcontext.json": {
       "file_path": "documentation/WidgetKit/widgetpreviewcontext.md",
-      "hash": "7e3751d528ca3e9f303b9c47566b0cb387de67eab08e16e1219d4d2e0baa3a60"
+      "hash": "fe5cf1eaa13e1917ec81b523676e86537f23f5362b16d4ba5cef88aadca6fcb7"
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/widgetpreviewcontext/init(family:).json": {
       "file_path": "documentation/WidgetKit/widgetpreviewcontext/init(family).md",
@@ -2530,7 +2530,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/widgetpushhandler.json": {
       "file_path": "documentation/WidgetKit/widgetpushhandler.md",
-      "hash": "8031d3612965dfc0eb1457a555b72f4514cebb06ba9e6d25bc7f72052e684b7b"
+      "hash": "092e2b00c07fd817783f6e201ef6b7e9c653e0cb6fe35566197106b93bc5bf6a"
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/widgetpushhandler/init().json": {
       "file_path": "documentation/WidgetKit/widgetpushhandler/init().md",
@@ -2602,11 +2602,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/widgetrenderingmode.json": {
       "file_path": "documentation/WidgetKit/widgetrenderingmode.md",
-      "hash": "fde857350e2892dfbb6d3e8345c2f8604e2eae829b63d7f5fc8a67a95bf5739c"
+      "hash": "480db9c4ddc92b2b1aef964d8040824a11e010f2bbd3bc70e210eeff84f666df"
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/widgetrenderingmode/accented.json": {
       "file_path": "documentation/WidgetKit/widgetrenderingmode/accented.md",
-      "hash": "fe955d7c988b16524d0e0125089c255de8d3f3bc02386568bc9cc8b117284de0"
+      "hash": "764ee590b0966a8d3a0b7fcbd631e72c5c415dd6e5e90610c673092661f3436b"
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/widgetrenderingmode/fullcolor.json": {
       "file_path": "documentation/WidgetKit/widgetrenderingmode/fullcolor.md",
@@ -2618,11 +2618,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/widgets-and-complications-collection.json": {
       "file_path": "documentation/WidgetKit/widgets-and-complications-collection.md",
-      "hash": "0157ad8e14e49b41cdb794a6a47ffb36127cee6c481de8047700adf2c76ef50c"
+      "hash": "99e7b062b38ad1de468addf053c888f96767a6e49207055fbbb15177819121bd"
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/widgettexture.json": {
       "file_path": "documentation/WidgetKit/widgettexture.md",
-      "hash": "c78870944b56413c0b9ea2ccc9471cddf6feff7c46f1c9e95e3765e870850c8e"
+      "hash": "1a05c7e6595e3219703e21cc4c41aad9c2dca5fdd9683c34b3ea78c55acbc52e"
     },
     "https://developer.apple.com/tutorials/data/documentation/widgetkit/widgettexture/glass.json": {
       "file_path": "documentation/WidgetKit/widgettexture/glass.md",

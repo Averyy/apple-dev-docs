@@ -1,4 +1,4 @@
-# macOS 27.3 Golden Gate Beta 2 Release Notes
+# macOS 27.3 Golden Gate Beta 3 Release Notes
 
 **Framework**: macOS Release Notes  
 **Role**: Article
@@ -7,7 +7,7 @@ Update your apps to use new features, and test your apps against API changes.
 
 ## Overview
 
-The macOS 27.3 SDK provides support to develop apps for Mac computers running macOS 27.3 Golden Gate beta 2. The SDK comes bundled with Xcode 27.3. For information on the compatibility requirements for Xcode 27.3, see [Xcode 27.3 Release Notes](../Xcode-Release-Notes/xcode-27_3-release-notes.md).
+The macOS 27.3 SDK provides support to develop apps for Mac computers running macOS 27.3 Golden Gate beta 3. The SDK comes bundled with Xcode 27.3. For information on the compatibility requirements for Xcode 27.3, see [Xcode 27.3 Release Notes](../Xcode-Release-Notes/xcode-27_3-release-notes.md).
 
 ### App Intents
 
@@ -72,10 +72,10 @@ The macOS 27.3 SDK provides support to develop apps for Mac computers running ma
 
   If your apps use Full Disk Access for disk backup, or the new Accessibility settings to provide assistive technologies, you can request entitlements to deliver the same experience for new installations that they offered before macOS 27.3. Currently, known apps aren’t affected and will keep the same experience without an entitlement. Additional entitlement details will be available soon. (192585326)
 
-#### Known Issues
+#### Resolved Issues
 
-- Apps that received permission to control other apps through the new System & App Protection Override setting might encounter issues interacting with Safari and other applications that use WebKit. (192510863)
-- Apps that use the CoreGraphics API to post input events, such as mouse and keyboard events, might not display a live activity properly. This issue does not affect apps that use the Accessibility API or apps that install listening event taps. (192728601)
+- Fixed: Apps that received permission to control other apps through the new System & App Protection Override setting might encounter issues interacting with Safari and other applications that use WebKit. (192510863)
+- Fixed: Apps that use the CoreGraphics API to post input events, such as mouse and keyboard events, might not display a live activity properly. This issue does not affect apps that use the Accessibility API or apps that install listening event taps. (192728601)
 
 ### Rosetta
 
@@ -92,9 +92,9 @@ The macOS 27.3 SDK provides support to develop apps for Mac computers running ma
 
 ### Siri
 
-#### Known Issues
+#### Resolved Issues
 
-- On macOS, Siri cannot find app entities donated to Spotlight by third-party apps unless those entities conform to a schema. (191273925)
+- Fixed: On macOS, Siri cannot find app entities donated to Spotlight by third-party apps unless those entities conform to a schema. (191273925)
 
 ### Speech
 

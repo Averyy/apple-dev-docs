@@ -2,7 +2,7 @@
   "hashes": {
     "https://developer.apple.com/documentation/macos-release-notes": {
       "file_path": "documentation/macos-release-notes/macos-release-notes.md",
-      "hash": "05847322bbe383e2323832ffebd650bba889b5d2ae429e808d5829759fc2d24e"
+      "hash": "c2705af7e31d11758ac017edc0a3db32a3c9bbccdfbcbcae09ccc222a092a987"
     },
     "https://developer.apple.com/documentation/macos-release-notes/appkit-release-notes-for-macos-10_14": {
       "file_path": "documentation/macos-release-notes/appkit-release-notes-for-macos-10_14.md",
@@ -162,15 +162,15 @@
     },
     "https://developer.apple.com/documentation/macos-release-notes/macos-27-release-notes": {
       "file_path": "documentation/macos-release-notes/macos-27-release-notes.md",
-      "hash": "bb59953b13fe16411bba9f02d05b1c069df42612d74f57da1880e8004fa5e681"
+      "hash": "6d9452832d6ee7aab1a43c49e09cf7e09bd0abb704bcc0267591dcd5035e2c38"
     },
     "https://developer.apple.com/documentation/macos-release-notes/macos-27_2-release-notes": {
       "file_path": "documentation/macos-release-notes/macos-27_2-release-notes.md",
-      "hash": "23a11a5bbf93b55362cfd54e249e851edd4b69f9d89ec9dc3f04ba464fff300a"
+      "hash": "a601212d60e4e378525a07925c3a3cda3dca902d55b759af20a9bd5731c5ea1b"
     },
     "https://developer.apple.com/documentation/macos-release-notes/macos-27_3-release-notes": {
       "file_path": "documentation/macos-release-notes/macos-27_3-release-notes.md",
-      "hash": "a0452505832c357a63412dbc496065c962cf33269632520c989dea6bdbb649f9"
+      "hash": "b7c2117a2d97d04f16c8242b198c7c433a6be4cdbca1fa5e5c1576cf85ca8434"
     },
     "https://developer.apple.com/documentation/macos-release-notes/macos-big-sur-11_0_1-ios-ipados-apps-on-mac-release-notes": {
       "file_path": "documentation/macos-release-notes/macos-big-sur-11_0_1-ios-ipados-apps-on-mac-release-notes.md",
@@ -258,7 +258,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/macos-release-notes.json": {
       "file_path": "documentation/macos-release-notes/macos-release-notes.md",
-      "hash": "05847322bbe383e2323832ffebd650bba889b5d2ae429e808d5829759fc2d24e"
+      "hash": "c2705af7e31d11758ac017edc0a3db32a3c9bbccdfbcbcae09ccc222a092a987"
     },
     "https://developer.apple.com/tutorials/data/documentation/macos-release-notes/appkit-release-notes-for-macos-10_14.json": {
       "file_path": "documentation/macos-release-notes/appkit-release-notes-for-macos-10_14.md",
@@ -418,15 +418,15 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/macos-release-notes/macos-27-release-notes.json": {
       "file_path": "documentation/macos-release-notes/macos-27-release-notes.md",
-      "hash": "bb59953b13fe16411bba9f02d05b1c069df42612d74f57da1880e8004fa5e681"
+      "hash": "6d9452832d6ee7aab1a43c49e09cf7e09bd0abb704bcc0267591dcd5035e2c38"
     },
     "https://developer.apple.com/tutorials/data/documentation/macos-release-notes/macos-27_2-release-notes.json": {
       "file_path": "documentation/macos-release-notes/macos-27_2-release-notes.md",
-      "hash": "23a11a5bbf93b55362cfd54e249e851edd4b69f9d89ec9dc3f04ba464fff300a"
+      "hash": "a601212d60e4e378525a07925c3a3cda3dca902d55b759af20a9bd5731c5ea1b"
     },
     "https://developer.apple.com/tutorials/data/documentation/macos-release-notes/macos-27_3-release-notes.json": {
       "file_path": "documentation/macos-release-notes/macos-27_3-release-notes.md",
-      "hash": "a0452505832c357a63412dbc496065c962cf33269632520c989dea6bdbb649f9"
+      "hash": "b7c2117a2d97d04f16c8242b198c7c433a6be4cdbca1fa5e5c1576cf85ca8434"
     },
     "https://developer.apple.com/tutorials/data/documentation/macos-release-notes/macos-big-sur-11_0_1-ios-ipados-apps-on-mac-release-notes.json": {
       "file_path": "documentation/macos-release-notes/macos-big-sur-11_0_1-ios-ipados-apps-on-mac-release-notes.md",
