@@ -2,59 +2,59 @@
   "hashes": {
     "https://swiftpackageindex.com/apple/swift-configuration/main/data/documentation/configurationtesting.json": {
       "file_path": "documentation/SPI/swift-configuration/ConfigurationTesting/ConfigurationTesting.md",
-      "hash": "f0268be69ab92bcf4edb5677492af5837e9789db26c44dd17f7ee5bee423b8bb"
+      "hash": "1c5f7ee6c12048aa47aabad77625a595521cab2c07c1a7436bd4619fbe4d2939"
     },
     "https://swiftpackageindex.com/apple/swift-configuration/main/data/documentation/configurationtesting/providercompattest.json": {
       "file_path": "documentation/SPI/swift-configuration/ConfigurationTesting/providercompattest.md",
-      "hash": "d1d767a9b655a9730d163c710c2e0282a45e1062507d3d934b745bd9ac5a960e"
+      "hash": "e7893644764fb869fc8e78ad23c02fcf59bd8e75aa55bd7034544bd26ed323f3"
     },
     "https://swiftpackageindex.com/apple/swift-configuration/main/data/documentation/configurationtesting/providercompattest/init(provider:configuration:).json": {
       "file_path": "documentation/SPI/swift-configuration/ConfigurationTesting/providercompattest/init(provider,configuration).md",
-      "hash": "3b65f5d27cac375d96044e69527ff52fb796b0f2a21ffb79413e60e6e92dee5d"
+      "hash": "bdd4cd2727b00dc38d24003aa7fc242c5900e4da9b68041e97f3e5764881f1e2"
     },
     "https://swiftpackageindex.com/apple/swift-configuration/main/data/documentation/configurationtesting/providercompattest/runtest().json": {
       "file_path": "documentation/SPI/swift-configuration/ConfigurationTesting/providercompattest/runtest().md",
-      "hash": "8471be919040a9875732a70bcf8efcbfe4438c73cb5352ed5753da8617f424e5"
+      "hash": "da72d6b1a9d5ce9464e70b996e561a8d2c4bf5a9f81b284388c8ce451482f162"
     },
     "https://swiftpackageindex.com/apple/swift-configuration/main/data/documentation/configurationtesting/providercompattest/testconfiguration.json": {
       "file_path": "documentation/SPI/swift-configuration/ConfigurationTesting/providercompattest/testconfiguration.md",
-      "hash": "2db19e02f5cddc5bfe899d053087269964ce419ab7d885ecc25781941aa88900"
+      "hash": "ca129766968c49908ac3e95124d38a00ce36d896820fe668f1fdde83b1485651"
     },
     "https://swiftpackageindex.com/apple/swift-configuration/main/data/documentation/configurationtesting/providercompattest/testconfiguration/init(overrides:).json": {
       "file_path": "documentation/SPI/swift-configuration/ConfigurationTesting/providercompattest/testconfiguration/init(overrides).md",
-      "hash": "6d5dda908bedb48f191c49afe30748205f779f6e137e1ad5a6c6bf581aaf3c7b"
+      "hash": "ec1dd661b61ac544c10f707da36baac43ba7433a6f8d0605a5219face88a654e"
     },
     "https://swiftpackageindex.com/apple/swift-configuration/main/data/documentation/configurationtesting/providercompattest/testconfiguration/overrides.json": {
       "file_path": "documentation/SPI/swift-configuration/ConfigurationTesting/providercompattest/testconfiguration/overrides.md",
-      "hash": "4214f6d20baee6fe994235a28011fb9995f2924275d901be106307c14aa72bd3"
+      "hash": "ef954e7f2bf3d38358fd9ee606b958a8ee96696c515a2f97eb7b9735d4060c8a"
     },
     "https://swiftpackageindex.com/apple/swift-configuration/main/documentation/configurationtesting": {
       "file_path": "documentation/SPI/swift-configuration/ConfigurationTesting/ConfigurationTesting.md",
-      "hash": "f0268be69ab92bcf4edb5677492af5837e9789db26c44dd17f7ee5bee423b8bb"
+      "hash": "1c5f7ee6c12048aa47aabad77625a595521cab2c07c1a7436bd4619fbe4d2939"
     },
     "https://swiftpackageindex.com/apple/swift-configuration/main/documentation/configurationtesting/providercompattest": {
       "file_path": "documentation/SPI/swift-configuration/ConfigurationTesting/providercompattest.md",
-      "hash": "d1d767a9b655a9730d163c710c2e0282a45e1062507d3d934b745bd9ac5a960e"
+      "hash": "e7893644764fb869fc8e78ad23c02fcf59bd8e75aa55bd7034544bd26ed323f3"
     },
     "https://swiftpackageindex.com/apple/swift-configuration/main/documentation/configurationtesting/providercompattest/init(provider:configuration:)": {
       "file_path": "documentation/SPI/swift-configuration/ConfigurationTesting/providercompattest/init(provider,configuration).md",
-      "hash": "3b65f5d27cac375d96044e69527ff52fb796b0f2a21ffb79413e60e6e92dee5d"
+      "hash": "bdd4cd2727b00dc38d24003aa7fc242c5900e4da9b68041e97f3e5764881f1e2"
     },
     "https://swiftpackageindex.com/apple/swift-configuration/main/documentation/configurationtesting/providercompattest/runtest()": {
       "file_path": "documentation/SPI/swift-configuration/ConfigurationTesting/providercompattest/runtest().md",
-      "hash": "8471be919040a9875732a70bcf8efcbfe4438c73cb5352ed5753da8617f424e5"
+      "hash": "da72d6b1a9d5ce9464e70b996e561a8d2c4bf5a9f81b284388c8ce451482f162"
     },
     "https://swiftpackageindex.com/apple/swift-configuration/main/documentation/configurationtesting/providercompattest/testconfiguration": {
       "file_path": "documentation/SPI/swift-configuration/ConfigurationTesting/providercompattest/testconfiguration.md",
-      "hash": "2db19e02f5cddc5bfe899d053087269964ce419ab7d885ecc25781941aa88900"
+      "hash": "ca129766968c49908ac3e95124d38a00ce36d896820fe668f1fdde83b1485651"
     },
     "https://swiftpackageindex.com/apple/swift-configuration/main/documentation/configurationtesting/providercompattest/testconfiguration/init(overrides:)": {
       "file_path": "documentation/SPI/swift-configuration/ConfigurationTesting/providercompattest/testconfiguration/init(overrides).md",
-      "hash": "6d5dda908bedb48f191c49afe30748205f779f6e137e1ad5a6c6bf581aaf3c7b"
+      "hash": "ec1dd661b61ac544c10f707da36baac43ba7433a6f8d0605a5219face88a654e"
     },
     "https://swiftpackageindex.com/apple/swift-configuration/main/documentation/configurationtesting/providercompattest/testconfiguration/overrides": {
       "file_path": "documentation/SPI/swift-configuration/ConfigurationTesting/providercompattest/testconfiguration/overrides.md",
-      "hash": "4214f6d20baee6fe994235a28011fb9995f2924275d901be106307c14aa72bd3"
+      "hash": "ef954e7f2bf3d38358fd9ee606b958a8ee96696c515a2f97eb7b9735d4060c8a"
     }
   },
   "metadata": {

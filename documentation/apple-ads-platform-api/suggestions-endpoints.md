@@ -104,7 +104,7 @@ Use `SUGGESTION` when building a keyword list from scratch. Use `SEARCH` to chec
 - [Managing Reports](./reports.md)
   Retrieve performance data for campaigns, ad groups, ads, keywords, and search terms.
 - [Insights Endpoints](./insights-endpoints.md)
-  Query impression share and search term popularity data for your apps.
+  Query impression share, search term popularity, and low volume search term data for your apps.
 ### Suggestions
 - [Suggestions Data Objects](./suggestions-data-objects.md)
   Read the keyword, phrase, category, and Target CPA suggestions that the suggestions endpoints return.

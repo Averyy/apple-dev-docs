@@ -118,11 +118,13 @@ struct TotalCaffeineView: View {
 ## See Also
 
 ### visionOS widgets
-- [func widgetTexture(WidgetTexture) -> some WidgetConfiguration\n](../SwiftUI/widgetconfiguration/widgettexture%28_%29.md)
+- [func widgetTexture(WidgetTexture) -> some WidgetConfiguration
+](../SwiftUI/widgetconfiguration/widgettexture%28_%29.md)
   Specifies the widget texture for this widget.
 - [struct WidgetTexture](./widgettexture.md)
   Values that define the texture of the widget’s coating layer.
-- [func supportedMountingStyles([WidgetMountingStyle]) -> some WidgetConfiguration\n](../SwiftUI/widgetconfiguration/supportedmountingstyles%28_%29.md)
+- [func supportedMountingStyles([WidgetMountingStyle]) -> some WidgetConfiguration
+](../SwiftUI/widgetconfiguration/supportedmountingstyles%28_%29.md)
   Specifies the mounting style for this widget.
 - [struct WidgetMountingStyle](./widgetmountingstyle.md)
   Values that define the widget’s supported mounting style.

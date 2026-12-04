@@ -330,6 +330,8 @@ POST /v1/insights/apps/impression-share/query
 
 - [Search Term Popularity Query](./query-app-search-term-popularity-data.md)
   Retrieve the relative search volume ranking of search terms for a given App Store genre and country or region.
+- [Low Volume Search Term Query](./query-app-low-volume-search-term-data.md)
+  Retrieve aggregated weekly low volume search term data.
 
 
 ---

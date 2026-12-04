@@ -26,7 +26,7 @@ init(directoryPath: FilePath, allowMissing: Bool = false, secretsSpecifier: Secr
 
 ## Discussion
 
-This initializer scans the specified directory and loads all regular files as configuration values. Subdirectories are not traversed. Hidden files (starting with a dot) are skipped.
+This initializer scans the specified directory and loads all regular files as configuration values, following symlinks, such as the ones in a Kubernetes secret volume. Subdirectories are not traversed. Hidden files (starting with a dot) are skipped.
 
 ```swift
 // Load configuration from a directory

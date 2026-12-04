@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-10-30T08:08:07.953906",
+    "last_updated": "2026-12-04T08:23:54.312210",
     "total_files": 45,
     "source": "scrape_swift_docs.py",
     "render": {
@@ -49,9 +49,9 @@
     "swiftlang/swift-book:TSPL.docc/GuidedTour/AboutSwift.md": "e87bf7bc9bebfbd2c73b0d8b3af32cd808111a00c2520c9ca1543a1a36be401d",
     "swiftlang/swift-book:TSPL.docc/GuidedTour/Compatibility.md": "3978935ba3201d2f1e74a3e3b63a54a1412b141e33a684036b32a41230f9fe5a",
     "swiftlang/swift-book:TSPL.docc/GuidedTour/GuidedTour.md": "0becd1b48ee0baab2fd3432c70448f0c5edfa5fd1d36fa242aa08c4191391261",
-    "swiftlang/swift-org-website:documentation/cxx-interop/index.md": "91f5cd7560de8e27d116c2a5383581dd0972581e76e23ec1cf2f621aa6068b47",
+    "swiftlang/swift-org-website:documentation/cxx-interop/index.md": "7308102ba8ac8d3f0c31d05f518a4d231815c931aab8d6cc1ac8a16ebdfb48fb",
     "swiftlang/swift-org-website:documentation/cxx-interop/project-build-setup/index.md": "29827b8511437f85a8deaed828e858fd6f2c97e05b94bfd8c340751ddf8a141b",
-    "swiftlang/swift-org-website:documentation/cxx-interop/safe-interop/index.md": "473a3ec7219adf92007fe1b5bc32e726bb1fd34e93e216f4b801588a303fe4f8",
+    "swiftlang/swift-org-website:documentation/cxx-interop/safe-interop/index.md": "ef4bc1873feb4122f04088cd11370d4980495ba82bd879745b5949c376ab97b5",
     "swiftlang/swift-org-website:documentation/cxx-interop/status/index.md": "8e42e850673bacca2c987137e60080d692836a903ddf3b8dafb1d63b78aa0abd"
   }
 }

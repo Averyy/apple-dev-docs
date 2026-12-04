@@ -56,7 +56,7 @@ object ImpressionShareQueryRequest
 
 ## Properties
 
-- `filters` ([Filter]) *(required)*: Filter conditions. A filter on `promotedObjectId` is required. Omitting it will result in a 400 error.
+- `filters` ([Filter]) *(required)*: Filter conditions. A `promotedObjectId` filter is optional. See [`Filter`](./filter.md) for the supported operators.
 - `sorting` ([Sorting]): Sort criteria. Maximum 2 sort fields.
 - `timeRange` (ImpressionShareTimeRange) *(required)*: Specifies the date window to query. Timezone is fixed to UTC. See [`ImpressionShareTimeRange`](./impressionsharetimerange.md) for details.
 - `pagination` (RequestPagination): Pagination controls. Default `pageSize` is `100`. Maximum `pageSize` is `10000`. See [`RequestPagination`](./requestpagination.md) for details.
@@ -80,14 +80,20 @@ object ImpressionShareQueryRequest
   A single search term popularity data row.
 - [object SearchTermPopularityTimeRange](./searchtermpopularitytimerange.md)
   Time range for search term popularity queries.
-- [object ImpressionShareResultContainer](./impressionshareresultcontainer.md)
-  Container holding the array of impression share rows a query returns.
-- [object SearchTermPopularityResultContainer](./searchtermpopularityresultcontainer.md)
-  Container holding the array of search term popularity rows a query returns.
-- [object KeywordInsights](./keywordinsights.md)
-  Insights for keyword reporting rows.
-- [object ReportingKeywordBidRecommendation](./reportingkeywordbidrecommendation.md)
-  Keyword bid recommendation details, including a suggested bid amount.
+- [object LowVolumeSearchTermQueryRequest](./lowvolumesearchtermqueryrequest.md)
+  Defines the fields, filters, time range, sorting, and paging for a query.
+- [object LowVolumeSearchTermQueryResponse](./lowvolumesearchtermqueryresponse.md)
+  The low volume search term rows returned for a query, with paging details.
+- [object LowVolumeSearchTermRow](./lowvolumesearchtermrow.md)
+  One low volume search term’s metrics for an app, country or region, and week.
+- [object LowVolumeSearchTermTimeRange](./lowvolumesearchtermtimerange.md)
+  The date window to report on, up to 28 days.
+- [type LowVolumeSearchTermField](./lowvolumesearchtermfield.md)
+  Fields you can select, filter, and sort on.
+- [type LowVolumeSearchTermTimeZone](./lowvolumesearchtermtimezone.md)
+  The time zone for the report, fixed to UTC.
+- [type LowVolumeSearchTermGranularity](./lowvolumesearchtermgranularity.md)
+  The reporting period, fixed to a Sunday-through-Saturday week.
 
 
 ---

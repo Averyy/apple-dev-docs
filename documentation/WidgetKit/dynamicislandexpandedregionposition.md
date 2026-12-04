@@ -35,7 +35,8 @@ struct DynamicIslandExpandedRegionPosition
 ### Creating the expanded presentation
 - [init(DynamicIslandExpandedRegionPosition, priority: Double, content: () -> Content)](./dynamicislandexpandedregion/init%28_,priority,content%29.md)
   Creates the object that defines and positions the content of an expanded Live Activity in the Dynamic Island.
-- [func dynamicIsland(verticalPlacement: DynamicIslandExpandedRegionVerticalPlacement) -> some View\n](../SwiftUI/view/dynamicisland%28verticalplacement%29.md)
+- [func dynamicIsland(verticalPlacement: DynamicIslandExpandedRegionVerticalPlacement) -> some View
+](../SwiftUI/view/dynamicisland%28verticalplacement%29.md)
   Specifies the vertical placement for a view of an expanded Live Activity that appears in the Dynamic Island.
 - [struct DynamicIslandExpandedRegionVerticalPlacement](./dynamicislandexpandedregionverticalplacement.md)
   Vertical view positions of an expanded Live Activity that appears in the Dynamic Island.

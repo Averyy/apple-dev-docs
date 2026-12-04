@@ -58,6 +58,16 @@ The iOS & iPadOS 27.3 SDK provides support to develop apps for iPhone and iPad r
 #### Known Issues
 
 - Siri AI on HomeView might not be set up properly when paired with an iPhone or iPad running the iOS or iPadOS 27.3 beta. (192952891)
+- Testing the Siri AI Developer Preview requires iOS, iPadOS, macOS, or visionOS 27.3 or later, on a device that supports Apple Intelligence, in a region where Apple Intelligence and Siri AI are available. On a device that meets these requirements, the Developer Preview is available for your app when you do either of the following:
+
+  - Build your app with Xcode, sign it with a development profile, and run it on the device.
+  - Distribute your app to internal testers in TestFlight.
+
+  If you distribute your app to external testers in TestFlight or publish it on the App Store, the Developer Preview functionality is unavailable for your app. In those cases, Siri AI understands only actions and content that fit system-defined app schema domains.
+
+  > ❗ **Important**: During the Siri AI Developer Preview, the App Intents API and Siri functionality might change.
+
+  For more information, see [Siri AI Developer Preview](../AppIntents/siri-ai-developer-preview.md). (193355863)
 
 ### StoreKit
 
@@ -82,12 +92,6 @@ The iOS & iPadOS 27.3 SDK provides support to develop apps for iPhone and iPad r
 #### Resolved Issues
 
 - In apps built with the iOS 26 SDK, `ScrollEdgeEffectStyle.soft` renders a fully transparent edge above a `safeAreaBar(edge:)` when run on iOS 27. In iOS 27.3 and later, these apps get the iOS 27 soft edge effect. (188312290)
-
-### SwiftUI
-
-#### Resolved Issues
-
-- In apps built with the iOS 26 SDK,`ScrollEdgeEffectStyle.soft` rendered a fully transparent edge above a `safeAreaBar(edge:)` when running on iOS 27.  In iOS 27.3 and later, these apps get the iOS 27 soft edge effect. (188312290)
 
 ## See Also
 

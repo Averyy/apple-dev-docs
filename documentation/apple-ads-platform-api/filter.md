@@ -21,7 +21,21 @@ The `Filter` specifies a single field-level filter condition for a reporting req
 
 You can include multiple `Filter` objects in the `filters` array of a `AppsReportingRequest` or `BrandsReportingRequest` to narrow results by several criteria simultaneously. Supported operators vary by endpoint and field type: numeric fields support range operators like `GREATER_THAN` and `BETWEEN`. String fields support `EQUALS`, `IN`, and pattern operators like `STARTS_WITH`.
 
-Endpoints that accept a `Filter` are: [`Campaigns Report`](./get-app-campaign-reports.md), [`Ad Groups Report`](./get-app-ad-group-reports.md), [`Ads Report`](./get-app-ad-reports.md), [`Keywords Report`](./get-app-keyword-reports.md), [`Search Terms Report`](./get-app-search-term-reports.md), [`Campaigns Report (Brands)`](./get-brand-campaign-reports.md), [`Ad Groups Report (Brands)`](./get-brand-ad-group-reports.md), [`Ads Report (Brands)`](./get-brand-ad-reports.md), [`Keywords Report (Brands)`](./get-brand-keyword-reports.md), [`Search Terms Report (Brands)`](./get-brand-search-term-reports.md), [`Impression Share Query`](./query-app-impression-share-data.md), and [`Search Term Popularity Query`](./query-app-search-term-popularity-data.md).
+Endpoints that accept a `Filter` are:
+
+- [`Campaigns Report`](./get-app-campaign-reports.md)
+- [`Ad Groups Report`](./get-app-ad-group-reports.md)
+- [`Ads Report`](./get-app-ad-reports.md)
+- [`Keywords Report`](./get-app-keyword-reports.md)
+- [`Search Terms Report`](./get-app-search-term-reports.md)
+- [`Campaigns Report (Brands)`](./get-brand-campaign-reports.md)
+- [`Ad Groups Report (Brands)`](./get-brand-ad-group-reports.md)
+- [`Ads Report (Brands)`](./get-brand-ad-reports.md)
+- [`Keywords Report (Brands)`](./get-brand-keyword-reports.md)
+- [`Search Terms Report (Brands)`](./get-brand-search-term-reports.md)
+- [`Impression Share Query`](./query-app-impression-share-data.md)
+- [`Search Term Popularity Query`](./query-app-search-term-popularity-data.md)
+- [`Low Volume Search Term Query`](./query-app-low-volume-search-term-data.md)
 
 ### Example
 

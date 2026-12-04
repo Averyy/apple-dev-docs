@@ -25,7 +25,7 @@ Before you begin:
 
 Retrieve your brand with [`Query Brands`](./query-brands.md), as shown below. The response returns the brand `id` you use as the `promotedObjectId` throughout campaign creation.
 
-```json
+```http
 POST /v1/business-brands/query
 
 {
@@ -43,7 +43,7 @@ To fetch a single brand’s full details, use [`Get Brand by ID`](./get-brand-by
 
 ## Upload Creative Assets
 
-Ads on Apple Maps can use image assets. Use [`Upload Asset`](./upload-asset.md) to upload an image file. This endpoint takes `multipart/form-data`, not a JSON body: send the binary file alongside `promotedObjectId` and `promotedObjectType` as form fields. The response returns an `id` you reference as `assetId` in the ad creative, as shown here:
+Ads on Apple Maps can use image assets. Use [`Upload Asset`](./upload-asset.md) to upload an image file. This endpoint takes `multipart/form-data`, not a JSON body: send the binary file alongside `promotedObjectId` and `promotedObjectType` as form fields. Images must be at least 720 x 960 pixels and no larger than 4864 x 4864 pixels. The response returns an `id` you reference as `assetId` in the ad creative, as shown here:
 
 ```console
 curl -X POST https://api.ads.apple.com/v1/assets/upload \
@@ -54,13 +54,13 @@ curl -X POST https://api.ads.apple.com/v1/assets/upload \
   -F "promotedObjectType=BUSINESS_BRAND"
 ```
 
-After upload is complete, use [`Query Assets`](./query-assets.md) to list and filter your asset library by status, type, or brand, and use [`Get Asset`](./get-asset-by-id.md) to inspect a specific asset’s processing state. Assets must reach `ELIGIBLE` (`eligibility.status`) before you can use them in a creative.
+After upload is complete, use [`Query Assets`](./query-assets.md) to list and filter your asset library by type or brand, and use [`Get Asset`](./get-asset-by-id.md) to inspect a specific asset’s processing state. Assets must reach `ELIGIBLE` (`eligibility.status`) before you can use them in a creative.
 
 ## Build Location Groups
 
 Location groups organize the business locations you want to promote together under an ad group, rather than requiring you to set each location individually. Create a location group with [`Create Location Group`](./create-location-group.md) by supplying the required `adAccountId`, `brandId`, `groupType`, and a list of location IDs for `STATIC` groups, as shown here:
 
-```json
+```http
 POST /v1/location-groups
 
 {
@@ -79,7 +79,7 @@ POST /v1/location-groups
 Notes when creating location groups:
 
 - A group with a fixed, manually curated list of location IDs reaches `systemStatus: VALID` immediately.
-- `DYNAMIC` groups use rule-based criteria to automatically include matching locations and start with `systemStatus: PENDING` while Apple Ads evaluates the rules against the brand’s locations. Wait for `systemStatus: VALID` before referencing a `DYNAMIC` group in ad group targeting.
+- `DYNAMIC` groups use rule-based criteria to automatically include matching locations and start with `systemStatus: PENDING` while Apple Ads evaluates the rules against the brand’s locations. `groupTotal` is `null` until the group becomes `VALID`. Wait for `systemStatus: VALID` before referencing a `DYNAMIC` group in ad group targeting.
 - To find valid location IDs, query [`Query for Locations`](./query-locations.md), which returns Apple Ads locations for a brand and filters by country, name, or status.
 
 For more information, see [Managing Location Groups](./location-groups-overview.md).
@@ -132,7 +132,7 @@ After creation, `supplyPlacement` and `countryOrRegion` remain mutable and you c
 
 You can create a campaign with [`Create a Campaign`](./post-campaigns.md), like this:
 
-```json
+```http
 POST /v1/campaigns
 
 {
@@ -162,7 +162,7 @@ Create an ad group under your Apple Maps campaign with [`Create an Ad Group`](./
 
 For a full description of targeting dimensions, see [Ad Groups Endpoints](./adgroups-endpoints.md). Reference the location group IDs from the previous step in the `targeting.locationGroup` field to restrict delivery to your chosen locations. This ad group’s `bidStrategy` matches the `MAX_ENGAGEMENTS` / `TAP` pairing you set on the campaign.
 
-```json
+```http
 POST /v1/adgroups
 
 {
@@ -186,7 +186,7 @@ POST /v1/adgroups
 
 A creative ties together an asset, promotional text, and the destination (always the Apple Maps place card) into the ad unit shown in Apple Maps. You can create one with [`Create an Ad Creative`](./post-creatives.md), referencing the brand and the asset IDs from the previous steps, like this:
 
-```json
+```http
 POST /v1/creatives
 
 {
@@ -215,7 +215,7 @@ To audit your creative library, use [`Query Ad Creatives`](./post-creatives-quer
 
 With the creative and ad group ready, create the ad with [`Create an Ad`](./post-ads.md) to connect them, as in the code below. Ads for Apple Maps campaigns reference the creative ID you got from the Create a Creative section above.
 
-```json
+```http
 POST /v1/ads
 
 {
@@ -230,7 +230,7 @@ POST /v1/ads
 
 Apple Maps campaigns use the `business-brands` promoted object type in all report endpoints. You can retrieve campaign-level performance with [`Campaigns Report (Brands)`](./get-brand-campaign-reports.md) and drill into ad group or creative performance as needed, like this:
 
-```json
+```http
 POST /v1/reports/business-brands/campaigns/query
 
 {
@@ -254,7 +254,7 @@ With Apple Maps campaigns running, you can:
 
 - Audit your asset library over time with [`Query Assets`](./query-assets.md) and replace underperforming creatives.
 - Add keywords to ad groups with [`Create a Keyword`](./post-keywords.md) for the Search results placement within Maps.
-- Audit any changes made to campaigns or creatives using [`Query Change History`](./query-audit-summary-_-grouped-by-transaction.md).
+- Audit any changes made to campaigns or creatives using [`Query Change History`](./query-audit-summary-_-grouped-by-transaction.md), which requires an `entityType` filter.
 
 ## See Also
 

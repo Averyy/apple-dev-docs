@@ -151,7 +151,7 @@ Apply and dismiss operations return a history object rather than the original re
 - [Managing Reports](./reports.md)
   Retrieve performance data for campaigns, ad groups, ads, keywords, and search terms.
 - [Insights Endpoints](./insights-endpoints.md)
-  Query impression share and search term popularity data for your apps.
+  Query impression share, search term popularity, and low volume search term data for your apps.
 ### Recommendations
 - [Recommendations Data Objects](./recommendations-data-objects.md)
   Read budget and Target CPA recommendations and their history, and build the requests that apply them.

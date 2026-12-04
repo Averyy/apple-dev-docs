@@ -59,9 +59,11 @@ struct WidgetAccentedRenderingMode
   An adaptive background view that provides a standard appearance based on the the widget’s environment.
 - [struct WidgetLocation](./widgetlocation.md)
   Values that indicate different widget locations.
-- [func widgetAccentable(Bool) -> some View\n](../SwiftUI/view/widgetaccentable%28_%29.md)
+- [func widgetAccentable(Bool) -> some View
+](../SwiftUI/view/widgetaccentable%28_%29.md)
   Adds the view and all of its subviews to the accented group.
-- [func widgetAccentedRenderingMode(WidgetAccentedRenderingMode?) -> some View\n](../SwiftUI/image/widgetaccentedrenderingmode%28_%29.md)
+- [func widgetAccentedRenderingMode(WidgetAccentedRenderingMode?) -> some View
+](../SwiftUI/image/widgetaccentedrenderingmode%28_%29.md)
   Specifies the how to render an `Image` when using the `WidgetKit/WidgetRenderingMode/accented` mode.
 - [var widgetRenderingMode: WidgetRenderingMode](../SwiftUI/environmentvalues/widgetrenderingmode.md)
   The widget’s rendering mode, based on where the system is displaying it.

@@ -21,6 +21,21 @@ The visionOS 27.3 SDK provides support to develop apps for Apple Vision Pro devi
 
 - CIRAWFilter now relies on resources that aren’t included with the operating system. To download them, use the `downloadresources` and `downloadallresources` methods of CIRAWFilter. (190766743)
 
+### Siri
+
+#### Known Issues
+
+- Testing the Siri AI Developer Preview requires iOS, iPadOS, macOS, or visionOS 27.3 or later, on a device that supports Apple Intelligence, in a region where Apple Intelligence and Siri AI are available. On a device that meets these requirements, the Developer Preview is available for your app when you do either of the following:
+
+  - Build your app with Xcode, sign it with a development profile, and run it on the device.
+  - Distribute your app to internal testers in TestFlight.
+
+  If you distribute your app to external testers in TestFlight or publish it on the App Store, the Developer Preview functionality is unavailable for your app. In those cases, Siri AI understands only actions and content that fit system-defined app schema domains.
+
+  > ❗ **Important**: During the Siri AI Developer Preview, the App Intents API and Siri functionality might change.
+
+  For more information, see [Siri AI Developer Preview](../AppIntents/siri-ai-developer-preview.md). (193355863)
+
 ### StoreKit Testing in Xcode
 
 #### Resolved Issues

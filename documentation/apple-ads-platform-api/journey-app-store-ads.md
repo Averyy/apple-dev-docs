@@ -31,14 +31,14 @@ Before you begin:
 
 Start by confirming which organization and ad account you’re working under. [`Get User ACL`](./get-user-acls.md) returns the ad accounts and roles available to your token, as shown here:
 
-```console
-GET https://api.ads.apple.com/v1/acls
+```http
+GET /v1/acls
 ```
 
 For each ad account, [`Get Ad Account by ID`](./get-ad-accounts-_id_.md), shown below, returns full ad account details including currency, time zone, and payment model, all of which you need when creating campaigns and interpreting reports.
 
-```console
-GET https://api.ads.apple.com/v1/ad-accounts/{adAccountId}
+```http
+GET /v1/ad-accounts/{adAccountId}
 ```
 
 Confirm the `productFeatures` and `CONTENT_PROVIDER` delegation mentioned above are present on this ad account. To update an ad account’s delegations, use [`Update Ad Accounts`](./put-ad-accounts-_id_.md). The `delegations` field uses full-replacement semantics: a partial array removes unlisted entries, so always send the complete desired state.
@@ -47,14 +47,14 @@ Confirm the `productFeatures` and `CONTENT_PROVIDER` delegation mentioned above 
 
 To search the App Store catalog for your app and retrieve its Adam ID, use [`Search for Apps`](./searches-for-a-list-of-apps.md). The Adam ID is the `promotedObjectId` you set on every App Store campaign.
 
-```console
-GET https://api.ads.apple.com/v1/search/apps
+```http
+GET /v1/search/apps
 ```
 
 To retrieve full metadata (display name, category, supported device classes, and `availableStorefronts`), use [`Get App Details by Adam ID`](./get-app-details-by-adam-id.md), like this:
 
-```console
-GET https://api.ads.apple.com/v1/apps/{adamId}
+```http
+GET /v1/apps/{adamId}
 ```
 
 Check `availableStorefronts` to confirm which App Store countries or regions you can target before setting campaign targets. See [Search Apps Endpoints](./search-apps-endpoints.md) for more information.
@@ -63,7 +63,7 @@ Check `availableStorefronts` to confirm which App Store countries or regions you
 
 To confirm your app’s advertising eligibility status before you build a campaign, use [`Check App Eligibility`](./find-apps-eligibilities.md). Pass your app’s Adam ID to check which placements and App Store countries or regions are available, as shown here:
 
-```json
+```http
 POST /v1/eligibilities/apps/query
 
 {
@@ -129,7 +129,7 @@ After creation, `supplyPlacement` and `countryOrRegion` remain mutable and you c
 
 This example creates an `APPSTORE_SEARCH_RESULTS` placement campaign:
 
-```json
+```http
 POST /v1/campaigns
 
 {
@@ -142,8 +142,9 @@ POST /v1/campaigns
     "value": { "amount": "100.00", "currency": "USD" }
   },
   "targeting": {
-    "countryOrRegion": { "include": ["US"] },
-    "supplyPlacement": { "include": ["APPSTORE_SEARCH_RESULTS"] }
+    "supplySource": { "include": ["APPSTORE"] },
+    "supplyPlacement": { "include": ["APPSTORE_SEARCH_RESULTS"] },
+    "countryOrRegion": { "include": ["US"] }
   },
   "bidStrategy": {
     "bidStrategyType": "MANUAL_CPT",
@@ -157,7 +158,7 @@ POST /v1/campaigns
 
 Ad groups sit under a campaign and control targeting, scheduling, and bidding. Create one with [`Create an Ad Group`](./post-adgroups.md), supplying the `campaignId` from the previous step. App Store ad groups support audience targeting (device class, age, gender, app category, and app downloader), geo targeting (country, admin area, and locality), daypart, and keyword targeting. For a full description, see [Ad Groups Endpoints](./adgroups-endpoints.md).
 
-```json
+```http
 POST /v1/adgroups
 
 {
@@ -179,7 +180,7 @@ POST /v1/adgroups
 
 To add keywords to an ad group for Search results placement, use [`Create a Keyword`](./post-keywords.md) or [`Bulk Create Keywords`](./post-keywords-bulk-create.md). `matchType` is `BROAD` or `EXACT`, as shown in the example below. An optional per-keyword bid overrides the ad group default. For the full match type reference, see [`KeywordMatchType`](./keywordmatchtype.md).
 
-```json
+```http
 POST /v1/keywords/bulk-create
 
 {
@@ -225,7 +226,7 @@ Negative keywords prevent your ads from showing for unrelated searches. Apply th
 
 You can add negative keywords with [`Create a Negative Keyword`](./post-negative-keywords.md), as shown below. For large exclusion lists, you can use bulk creation via [`Bulk Create Negative Keywords`](./post-negative-keywords-bulk-create.md) and bulk removal via [`Bulk Delete Negative Keywords`](./post-negative-keywords-bulk-delete.md). See [Managing Keywords and Negative Keywords](./keywords-and-negative-keywords.md) for scoping rules and match type behavior.
 
-```json
+```http
 POST /v1/negative-keywords
 
 {
@@ -240,7 +241,7 @@ POST /v1/negative-keywords
 
 First, create the creative with [`Create an Ad Creative`](./post-creatives.md) using `creativeType: DEFAULT_PRODUCT_PAGE`, as the example below demonstrates. You also need `destination.parameters.adamId`, which should match the `promotedObjectId` you set when creating the campaign.
 
-```json
+```http
 POST /v1/creatives
 
 {
@@ -258,7 +259,7 @@ POST /v1/creatives
 
 The response’s `result.id` is the `creativeId` you reference below. Create the ad with [`Create an Ad`](./post-ads.md), and link it to the ad group and creative.
 
-```json
+```http
 POST /v1/ads
 
 {
@@ -275,7 +276,7 @@ To use a custom product page instead of the default, first retrieve available pa
 
 After your campaign is live, you can retrieve performance data with [`Campaigns Report`](./get-app-campaign-reports.md). All report calls follow the same `POST /query` structure with a required `timeRange` as shown below:
 
-```json
+```http
 POST /v1/reports/apps/campaigns/query
 
 {
@@ -291,7 +292,7 @@ POST /v1/reports/apps/campaigns/query
 }
 ```
 
-Search term reports show the actual queries that triggered your ads, so you can use them to discover new keyword opportunities and build out your [Managing Keywords and Negative Keywords](./keywords-and-negative-keywords.md) list. To understand which keywords and creatives are driving results, drill deeper with [`Ad Groups Report`](./get-app-ad-group-reports.md), [`Keywords Report`](./get-app-keyword-reports.md), and [`Search Terms Report`](./get-app-search-term-reports.md).
+Search term reports show the actual queries that triggered your ads, so you can use them to discover new keyword opportunities and build out your [Managing Keywords and Negative Keywords](./keywords-and-negative-keywords.md) list. To understand which keywords and creatives are driving results, drill deeper with [`Ad Groups Report`](./get-app-ad-group-reports.md), [`Keywords Report`](./get-app-keyword-reports.md), and [`Search Terms Report`](./get-app-search-term-reports.md). Standard search term reports hide terms with fewer than 10 impressions for an ad group on a day. To see those terms, use [`Low Volume Search Term Query`](./query-app-low-volume-search-term-data.md).
 
 ## Optimize Your Campaigns
 
@@ -300,6 +301,7 @@ With a campaign running and data flowing, you’re ready to optimize in the foll
 - To act on automated suggestions, use [`Query Daily Budget Recommendations`](./query-daily-budget-recommendations.md).
 - To understand how often your ads win auctions versus competitors, use [`Impression Share Query`](./query-app-impression-share-data.md).
 - To identify trending search terms in your category, use [`Search Term Popularity Query`](./query-app-search-term-popularity-data.md).
+- To find queries that trigger your ads but fall below the standard reporting threshold, use [`Low Volume Search Term Query`](./query-app-low-volume-search-term-data.md).
 - Scale keyword changes with [`Bulk Update Keywords`](./post-keywords-bulk-update.md), and scale removals with [`Bulk Delete Keywords`](./post-keywords-bulk-delete.md). To remove a single keyword, use [`Delete a Keyword`](./delete-keywords-_id_.md) instead. When looping over many campaigns or ad groups, watch the rate-limit headers described in [Applying Rate Limits](./rate-limits.md) and back off before hitting a `429`.
 
 ## See Also

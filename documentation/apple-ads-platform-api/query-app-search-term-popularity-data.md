@@ -244,6 +244,8 @@ POST /v1/insights/apps/search-term-popularity/query
 
 - [Impression Share Query](./query-app-impression-share-data.md)
   Retrieve impression share data showing how often your ads appear relative to total eligible impressions for a given search term and country.
+- [Low Volume Search Term Query](./query-app-low-volume-search-term-data.md)
+  Retrieve aggregated weekly low volume search term data.
 
 
 ---

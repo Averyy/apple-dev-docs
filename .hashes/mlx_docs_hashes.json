@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-01T08:07:23.550635",
+    "last_updated": "2026-12-04T08:27:05.736204",
     "total_files": 869,
     "source": "scrape_mlx_docs.py",
     "sources": {
@@ -731,7 +731,7 @@
     "github:ml-explore/mlx-c:README.md": "ef124b17ec085308c792f932c349c1473ff514eb8cb5e86643e48086f4dfd93b",
     "github:ml-explore/mlx-onnx:README.md": "2e04b452e163479ec382d7a2654a14301f2499ba879ac7cb5f71c235fb906871",
     "github:ml-explore/mlx-swift:README.md": "b59e8ecfdeceaf7fb525a182cc6e6d9990cd3d501a678224db093de9d763fd98",
-    "github:ml-explore/mlx-swift-lm:README.md": "3de43947c9472ff4dc99ac89bf759a83072ce98019878d2e465207cb83fedd24",
+    "github:ml-explore/mlx-swift-lm:README.md": "2fbde0f082a4513aa28f768ea9d8e819adf4fe9b72dcdf8b090d25370ae55b0a",
     "MLX:https://ml-explore.github.io/mlx/build/html/python/_autosummary/mlx.core.checkpoint.html": "bdeebd66a3bda4f59c302a373887c7ed7733e7ed53006080dd229d62fe05166d",
     "MLX:https://ml-explore.github.io/mlx/build/html/python/_autosummary/mlx.core.device_count.html": "d3f2ced8deb78354c6382e136fe684273681cc36d0014a56f2fa8ac696ddb887",
     "MLX:https://ml-explore.github.io/mlx/build/html/python/_autosummary/mlx.core.device_info.html": "a66eccb7b5d8ff1a5cb6390e81dcf10039bc44eac3bc3e56adbaa01007abaa81",
@@ -833,7 +833,7 @@
     "github:ml-explore/mlx-lm:mlx_lm/LEARNED_QUANTS.md": "afcf011dc7eaa338160969e039bc5426305af34ff8a489cb029cb4b269847fee",
     "github:ml-explore/mlx-lm:mlx_lm/BENCHMARKS.md": "924047e9fa7e680490ceff2792c03390e7a13576a73280ef81cefa1380447218",
     "github:ml-explore/mlx-swift-lm:Libraries/MLXHuggingFace/Documentation.docc/Documentation.md": "94167a46a23d74441c1251cf71706b8b586e2e5cd306ef7295d352faf6d3700e",
-    "github:ml-explore/mlx-swift-lm:Libraries/MLXRerankers/Documentation.docc/Documentation.md": "45bbe5d006bba22cb4dec003838c853e8b73eb7ae32a58f03e1a2784396c71da",
+    "github:ml-explore/mlx-swift-lm:Libraries/MLXRerankers/Documentation.docc/Documentation.md": "d5c6943479a1d1ab8fad76b00679cdd5646c74b3f514647ac9c5fe4d73a5baf0",
     "github:apple/game-porting-toolkit:docs/metal-shader-converter/README.md": "44bd88fb4b4c82ff65b78e2701f14e3803029d477a44e45482ee3aec08591940",
     "github:apple/game-porting-toolkit:docs/metal-shader-converter/binding-model.md": "a7d395492c1e6cb438412ade2e98644473809988dd83297ce6c82e009b3a7710",
     "github:apple/game-porting-toolkit:docs/metal-shader-converter/compiling-shaders.md": "ef9601317f3c1cf229ff0e52140f5ae076185c89129add241a1c3259761e2ea6",
@@ -844,7 +844,7 @@
     "github:apple/game-porting-toolkit:docs/metal-shader-converter/reference.md": "9fff3a2ec6199c9e15ef0cbf1bfbab01344f07b27e1a6ad45221bf06406bc8e0",
     "github:apple/game-porting-toolkit:docs/metal-shader-converter/reflection.md": "70b7eed758d80afb3bc67e44bfe4826cc9ec237b5227d499e0aad11f58b1b424",
     "github:apple/container:docs/cluster.md": "57d620ae643f76d0ce3cb9efddf0bd47a23c9ee4b3c3861c36bcc377e11866fa",
-    "github:apple/container:docs/command-reference.md": "95426671725679969a97cc2c005067c6b96ea613031c8d5569d2af8af92526bc",
+    "github:apple/container:docs/command-reference.md": "640c9fa20d7fcfd9a193a83784e99481906b24d0ff56aa1679e86037f9b3b027",
     "github:apple/container:docs/container-inspection.md": "a9daf9a3f12f4e8070228cfb0e6400f4609f7aac2f0474c69ce058b993c3ff4c",
     "github:apple/container:docs/container-machine.md": "038e35a1d343284cbfe8d4171511c0c5ecede892cb0e375364015681b9194653",
     "github:apple/container:docs/container-system-config.md": "ea86adcf868c8aa634e9f6946e4843db8ac1b7ae5d1fbc80baf8ff4ea3b94ca4",

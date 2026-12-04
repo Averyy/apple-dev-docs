@@ -149,9 +149,9 @@ New to the API? Start with the workflow guides. [Advertising Your App on the App
   Define time ranges, filters, sorting, and pagination for report requests, and read the shared metrics in responses.
 ### Insights
 - [Insights Endpoints](./insights-endpoints.md)
-  Query impression share and search term popularity data for your apps.
+  Query impression share, search term popularity, and low volume search term data for your apps.
 - [Insights Data Objects](./insights-data-objects.md)
-  Build the request and response objects for impression share and search term popularity queries.
+  Build the request and response objects for impression share, search term popularity, and low volume search term queries.
 ### Recommendations
 - [Recommendations Endpoints](./recommendations-endpoints.md)
   Query budget and Target CPA recommendations, then apply or dismiss them to adjust campaign spend and bids.

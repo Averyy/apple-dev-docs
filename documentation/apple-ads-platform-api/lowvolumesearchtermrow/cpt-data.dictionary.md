@@ -1,0 +1,34 @@
+# LowVolumeSearchTermRow.Cpt
+
+**Framework**: Apple Ads Platform API  
+**Kind**: dictionary  
+**Role**: Object
+
+Average cost per tap.
+
+**Availability**:
+- Apple Ads Platform API 1.0+
+
+## Declaration
+
+```
+object LowVolumeSearchTermRow.Cpt
+```
+
+## Discussion
+
+Average cost per tap (`localSpend` divided by `taps`), expressed as a `Money` object. `null` when `taps` is 0.
+
+See [`LowVolumeSearchTermRow`](../lowvolumesearchtermrow.md) for the full field reference.
+
+See also [`Money`](../money.md) for the amount and currency structure.
+
+## Properties
+
+- `currency` (string): The ISO 4217 currency code (for example, `"USD"`, `"EUR"`). Matches the ad account’s currency.
+- `amount` (string) *(required)*: The monetary amount as a decimal string (for example, `"1.40"`), represented as a string to preserve decimal precision.
+
+
+---
+
+*[View on Apple Developer](https://developer.apple.com/documentation/apple-ads-platform-api/lowvolumesearchtermrow/cpt-data.dictionary)*

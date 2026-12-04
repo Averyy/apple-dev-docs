@@ -90,11 +90,30 @@ The macOS 27.3 SDK provides support to develop apps for Mac computers running ma
 
 - SCSIControllerDriverKit now supports software controllers. A software controller declares itself by setting `kIOPropertySoftwareIOKey` (an `OSBoolean`, from `<IOKit/storage/IOStorageControllerCharacteristics.h>`) through `UserSetHBAProperties()`. The system honors this setting only before controller initialization completes, so it stays fixed for the life of the controller. Such a controller doesn’t create any DMA mappings, and your dext can access the data buffer associated with a particular I/O through the `UserCopyDataBuffer` API. (182426393) (FB23797269)
 
+### Shortcuts
+
+#### Known Issues
+
+- On macOS, the Dictate Text action might erroneously report that Dictation is disabled. (193531086)
+
 ### Siri
 
 #### Resolved Issues
 
 - Fixed: On macOS, Siri cannot find app entities donated to Spotlight by third-party apps unless those entities conform to a schema. (191273925)
+
+#### Known Issues
+
+- Testing the Siri AI Developer Preview requires iOS, iPadOS, macOS, or visionOS 27.3 or later, on a device that supports Apple Intelligence, in a region where Apple Intelligence and Siri AI are available. On a device that meets these requirements, the Developer Preview is available for your app when you do either of the following:
+
+  - Build your app with Xcode, sign it with a development profile, and run it on the device.
+  - Distribute your app to internal testers in TestFlight.
+
+  If you distribute your app to external testers in TestFlight or publish it on the App Store, the Developer Preview functionality is unavailable for your app. In those cases, Siri AI understands only actions and content that fit system-defined app schema domains.
+
+  > ❗ **Important**: During the Siri AI Developer Preview, the App Intents API and Siri functionality might change.
+
+  For more information, see [Siri AI Developer Preview](../AppIntents/siri-ai-developer-preview.md). (193355863)
 
 ### Speech
 

@@ -88,7 +88,7 @@ The `options.includeRows` field controls which additional rows appear in the res
 
 ### Related Documentation
 - [Insights Endpoints](./insights-endpoints.md)
-  Query impression share and search term popularity data for your apps.
+  Query impression share, search term popularity, and low volume search term data for your apps.
 - [Recommendations Endpoints](./recommendations-endpoints.md)
   Query budget and Target CPA recommendations, then apply or dismiss them to adjust campaign spend and bids.
 - [Suggestions Endpoints](./suggestions-endpoints.md)

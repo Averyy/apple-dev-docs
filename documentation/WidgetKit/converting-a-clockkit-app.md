@@ -346,15 +346,18 @@ func widgetConfiguration(from complicationDescriptor: CLKComplicationDescriptor)
   A view type that has a label at the top and three content views masked with a circle or rounded square.
 - [struct AccessoryWidgetGroupStyle](./accessorywidgetgroupstyle.md)
   The style for an accessory widget group view.
-- [func widgetCurvesContent(Bool) -> some View\n](../SwiftUI/view/widgetcurvescontent%28_%29.md)
+- [func widgetCurvesContent(Bool) -> some View
+](../SwiftUI/view/widgetcurvescontent%28_%29.md)
   Displays the widget’s content along a curve if the context allows it.
 - [func widgetLabel(_:)](../SwiftUI/view/widgetlabel%28_%29.md)
   Returns a localized text label that displays additional content outside the accessory family widget’s main SwiftUI view.
-- [func widgetLabel<Label>(label: () -> Label) -> some View\n](../SwiftUI/view/widgetlabel%28label%29.md)
+- [func widgetLabel<Label>(label: () -> Label) -> some View
+](../SwiftUI/view/widgetlabel%28label%29.md)
   Creates a label for displaying additional content outside an accessory family widget’s main SwiftUI view.
 - [var showsWidgetLabel: Bool](../SwiftUI/environmentvalues/showswidgetlabel.md)
   A Boolean value that indicates whether an accessory family widget can display an accessory label.
-- [func accessoryWidgetGroupStyle(AccessoryWidgetGroupStyle) -> some View\n](../SwiftUI/view/accessorywidgetgroupstyle%28_%29.md)
+- [func accessoryWidgetGroupStyle(AccessoryWidgetGroupStyle) -> some View
+](../SwiftUI/view/accessorywidgetgroupstyle%28_%29.md)
   The view modifier that can be applied to `AccessoryWidgetGroup` to specify the shape the three content views will be masked with. The value of `style` is set to `.automatic`, which is `.circular` by default.
 
 
