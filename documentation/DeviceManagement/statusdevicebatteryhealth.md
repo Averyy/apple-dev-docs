@@ -66,6 +66,8 @@ For more information about battery health, see the following support articles:
 ## See Also
 
 ### Device property items
+- [object StatusDeviceBatteryShipMode](./statusdevicebatteryshipmode.md)
+  The status item that reports the device’s battery ship mode.
 - [object StatusDeviceModelFamily](./statusdevicemodelfamily.md)
   The status item that reports the device’s hardware model family.
 - [object StatusDeviceModelIdentifier](./statusdevicemodelidentifier.md)

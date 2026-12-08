@@ -7,7 +7,7 @@
 A Boolean value that indicates whether the item shows the built-in button that manages the share.
 
 **Availability**:
-- macOS 27.3+ (Beta)
+- macOS 27.3+
 
 ## Declaration
 

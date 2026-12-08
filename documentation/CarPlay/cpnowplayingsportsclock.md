@@ -22,6 +22,10 @@ class CPNowPlayingSportsClock
 @interface CPNowPlayingSportsClock : NSObject
 ```
 
+## Mentions
+
+- [Configuring the Now Playing interface for your app](./configuring-the-now-playing-interface-for-your-app.md)
+
 ## Overview
 
 Use a `CPNowPlayingSportsClock` object to specify clock-related information for the current section of a sporting event. Clocks in sporting events either count up to reflect the elapsed time of the match or count down to indicate the amount of time remaining. For example, the clock in a hockey game counts down from an initial value of 20 minutes.

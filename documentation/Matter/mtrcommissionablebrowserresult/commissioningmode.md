@@ -4,6 +4,8 @@
 **Kind**: property  
 **Role**: Instance Property
 
+A boolean indicating whether the device has a commissioning window open.
+
 **Availability**:
 - iOS 17.0+
 - iPadOS 17.0+

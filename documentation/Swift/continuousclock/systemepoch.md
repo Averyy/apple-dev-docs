@@ -19,6 +19,14 @@
 var systemEpoch: ContinuousClock.Instant { get }
 ```
 
+## See Also
+
+### Accessing Points in Time
+- [static var now: ContinuousClock.Instant](./now-swift.type.property.md)
+  The current continuous instant.
+- [ContinuousClock.Instant](./instant.md)
+  A continuous point in time used for `ContinuousClock`.
+
 
 ---
 

@@ -2,7 +2,7 @@
 
 **Framework**: AVFoundation  
 **Role**: Sample Code  
-**Download**: [UsingAVFoundationToPlayAndPersistHTTPLiveStreams.zip](https://docs-assets.developer.apple.com/published/24fb505506c6/UsingAVFoundationToPlayAndPersistHTTPLiveStreams.zip)
+**Download**: [UsingAVFoundationToPlayAndPersistHTTPLiveStreams.zip](https://docs-assets.developer.apple.com/published/9f671fd24937/UsingAVFoundationToPlayAndPersistHTTPLiveStreams.zip)
 
 Play HTTP Live Streams and persist streams on disk for offline playback using AVFoundation.
 
@@ -10,7 +10,7 @@ Play HTTP Live Streams and persist streams on disk for offline playback using AV
 - iOS 18.0+
 - iPadOS 18.0+
 - Mac Catalyst 18.0+
-- Xcode 16.0+
+- Xcode 27.0+
 
 ## Overview
 
@@ -22,7 +22,7 @@ The sample creates and initializes an [`AVAssetDownloadConfiguration`](./avasset
 
 ### Configure the sample code project
 
-Build and run the sample on an actual device or a simulator device running iOS 15 or later.
+Build and run the sample on an actual device or a simulator device running iOS 18 or later.
 
 If you want to add your own streams to test with this sample, add an entry into the `Streams.plist` file in the Xcode project. There are two important keys you need to provide values for:
 

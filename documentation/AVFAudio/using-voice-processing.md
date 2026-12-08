@@ -2,7 +2,7 @@
 
 **Framework**: AVFAudio  
 **Role**: Sample Code  
-**Download**: [UsingVoiceProcessing.zip](https://docs-assets.developer.apple.com/published/8599a413511b/UsingVoiceProcessing.zip)
+**Download**: [UsingVoiceProcessing.zip](https://docs-assets.developer.apple.com/published/d51e58028b2c/UsingVoiceProcessing.zip)
 
 Add voice-processing capabilities to your app by using audio engine.
 
@@ -10,7 +10,7 @@ Add voice-processing capabilities to your app by using audio engine.
 - iOS 17.0+
 - iPadOS 17.0+
 - Mac Catalyst 17.0+
-- Xcode 15.4+
+- Xcode 27.0+
 
 ## Overview
 

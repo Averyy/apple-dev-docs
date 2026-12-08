@@ -5,6 +5,8 @@
 **Role**: Instance Property  
 **Required**: Yes
 
+The size, in bytes, of the payload type as the shader declares it.
+
 **Availability**:
 - iOS 16.0+
 - iPadOS 16.0+
@@ -22,6 +24,16 @@ var objectPayloadDataSize: Int { get }
 ```objc
 @property (readonly) NSUInteger objectPayloadDataSize;
 ```
+
+## Discussion
+
+This value is `sizeof(T)` for the payload type `T`.
+
+## See Also
+
+### Inspecting the payload layout
+- [var objectPayloadAlignment: Int](./objectpayloadalignment.md)
+  The alignment, in bytes, of the payload type.
 
 
 ---

@@ -33,11 +33,10 @@ Before you enable evaluation, you should validate key paths, selectors, and othe
 
 ## See Also
 
-### Evaluating a Predicate
-- [func evaluate(with: Any?) -> Bool](./evaluate%28with%29.md)
-  Returns a Boolean value that indicates whether the specified object matches the conditions that the predicate specifies.
-- [func evaluate(with: Any?, substitutionVariables: [String : Any]?) -> Bool](./evaluate%28with,substitutionvariables%29.md)
-  Returns a Boolean value that indicates whether the specified object matches the conditions that the predicate specifies after substituting in the values from a specified variables dictionary.
+### Validating a predicate
+- [func allowEvaluation(validator: any NSPredicateValidating) throws](./allowevaluation%28validator%29.md)
+- [protocol NSPredicateValidating](../nspredicatevalidating.md)
+  A protocol that defines methods for validating predicates.
 
 
 ---

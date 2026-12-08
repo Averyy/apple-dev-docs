@@ -202,12 +202,12 @@ This configuration allows all Safari extensions, but one isn’t allowed for use
   The declaration to configure app settings.
 - [object AudioAccessorySettings](./audioaccessorysettings.md)
   The declaration to configure audio accessory settings.
+- [object BatterySettings](./batterysettings.md)
+  The declaration to configure battery settings.
 - [object ContentCaching](./contentcaching.md)
   The declaration to configure the Content Caching service.
 - [object DiskManagementSettings](./diskmanagementsettings.md)
   The declaration to configure disk management settings on the device.
-- [object ExtensibleSSO](./extensiblesso.md)
-  The declaration to configure Extensible Single Sign-On.
 
 
 ---

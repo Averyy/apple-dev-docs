@@ -36,6 +36,8 @@ An individual entry in a transcript may represent instructions from you to the m
   Instructions, typically provided by you, the developer.
 - [case prompt(Transcript.Prompt)](./entry/prompt%28_%29.md)
   A prompt, typically sourced from an end user.
+- [case data(Transcript.DataEntry)](./entry/data%28_%29.md)
+  An entry representing a custom type encoded as data.
 - [case response(Transcript.Response)](./entry/response%28_%29.md)
   A response from the model.
 - [case reasoning(Transcript.Reasoning)](./entry/reasoning%28_%29.md)
@@ -52,9 +54,6 @@ An individual entry in a transcript may represent instructions from you to the m
   A tool output provided back to the model.
 - [Transcript.ToolOutput](./tooloutput.md)
   A tool output provided back to the model.
-### Enumeration Cases
-- [case data(Transcript.DataEntry)](./entry/data%28_%29.md)
-  An entry representing a custom type encoded as data.
 
 ## Relationships
 
@@ -70,6 +69,8 @@ An individual entry in a transcript may represent instructions from you to the m
 ## See Also
 
 ### Transcript entries
+- [Transcript.DataEntry](./dataentry.md)
+  A top-level transcript entry payload in a serialized, portable format.
 - [Transcript.Instructions](./instructions.md)
   Instructions you provide to the model that define its behavior.
 - [Transcript.Prompt](./prompt.md)

@@ -29,7 +29,9 @@ class MTRTestClusterClusterTestNotHandledParams
 
 ### Instance Properties
 - [var serverSideProcessingTimeout: NSNumber?](./mtrtestclusterclustertestnothandledparams/serversideprocessingtimeout.md)
+  Controls how much time, in seconds, we will allow for the server to process the command.
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrtestclusterclustertestnothandledparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 
 ## Relationships
 

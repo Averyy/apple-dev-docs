@@ -39,6 +39,10 @@ Use this convenience function in situations that expect a [`Duration.UnitsFormat
 ### Creating a units format style
 - [init<ValueRange>(allowedUnits: Set<Duration.UnitsFormatStyle.Unit>, width: Duration.UnitsFormatStyle.UnitWidth, maximumUnitCount: Int?, zeroValueUnits: Duration.UnitsFormatStyle.ZeroValueUnitsDisplayStrategy, valueLengthLimits: ValueRange, fractionalPart: Duration.UnitsFormatStyle.FractionalPartDisplayStrategy)](./init%28allowedunits,width,maximumunitcount,zerovalueunits,valuelengthlimits,fractionalpart%29.md)
   Creates a units format style using the given parameters.
+- [static func units(allowed: Set<Duration.UnitsFormatStyle.Unit>, width: Duration.UnitsFormatStyle.UnitWidth, maximumUnitCount: Int?, zeroValueUnits: Duration.UnitsFormatStyle.ZeroValueUnitsDisplayStrategy, valueLength: Int?, fractionalPart: Duration.UnitsFormatStyle.FractionalPartDisplayStrategy) -> Self](../../../Foundation/formatstyle/units%28allowed,width,maximumunitcount,zerovalueunits,valuelength,fractionalpart%29.md)
+  Returns a style for formatting a duration that uses the specified units.
+- [static func units<ValueRange>(allowed: Set<Duration.UnitsFormatStyle.Unit>, width: Duration.UnitsFormatStyle.UnitWidth, maximumUnitCount: Int?, zeroValueUnits: Duration.UnitsFormatStyle.ZeroValueUnitsDisplayStrategy, valueLengthLimits: ValueRange, fractionalPart: Duration.UnitsFormatStyle.FractionalPartDisplayStrategy) -> Self](../../../Foundation/formatstyle/units%28allowed,width,maximumunitcount,zerovalueunits,valuelengthlimits,fractionalpart%29.md)
+  Returns a style for formatting a duration range that uses the specified units, with padding/truncating behavior defined as a range.
 
 
 ---

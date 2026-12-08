@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Set an MTROTAProviderDelegate to call (on the provided queue).  Only needs to be called if this controller should be able to handle OTA for devices.
+
 **Availability**:
 - iOS 17.6+
 - iPadOS 17.6+

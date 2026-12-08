@@ -47,6 +47,8 @@ Display the standard buttons in your Now Playing interface. If your app manages 
 ## See Also
 
 ### Now playing
+- [Configuring the Now Playing interface for your app](./configuring-the-now-playing-interface-for-your-app.md)
+  Configure the Now Playing interface with controls that manage playback or show sporting event information.
 - [class CPNowPlayingTemplate](./cpnowplayingtemplate.md)
   A shared system template that shows the currently selected audio content and offers controls to manage playback.
 - [protocol CPNowPlayingTemplateObserver](./cpnowplayingtemplateobserver.md)

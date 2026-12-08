@@ -7,7 +7,7 @@
 Returns the feature’s current authorization status for an accessory.
 
 **Availability**:
-- iOS 27.3+ (Beta)
+- iOS 27.3+
 
 ## Declaration
 

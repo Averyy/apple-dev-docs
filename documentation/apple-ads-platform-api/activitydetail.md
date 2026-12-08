@@ -4,7 +4,7 @@
 **Kind**: dictionary  
 **Role**: Object
 
-A group of field-level changes that occurred within a single activity context in a change details record.
+A group of field-level changes that occurred within a single activity context.
 
 **Availability**:
 - Apple Ads Platform API 1.0+
@@ -47,6 +47,8 @@ To access individual field changes, iterate the `changes` array on each `Activit
 
 The API encodes all values in `oldValues` and `newValues` as strings, regardless of the underlying field type. Parse them according to the field’s expected type.
 
+The `field` values are API field names on the entity named by the parent record’s `entityType`. To look up what a field means, see the data object for that entity, such as [`Campaign`](./campaign.md), [`AdGroup`](./adgroup.md), [`Keyword`](./keyword.md), or [`Ad`](./ad.md).
+
 ### Example
 
 ```json
@@ -76,7 +78,7 @@ The API encodes all values in `oldValues` and `newValues` as strings, regardless
 ## Properties
 
 - `transactionId` (string): The identifier of the transaction this activity belongs to. Matches the `transactionId` on the parent [`ChangeDetails`](./changedetails.md) record. Read-only.
-- `changes` ([ActivityDetail.Changes]): An array of [`ActivityDetail.Changes`](./activitydetail/changes-data.dictionary.md) field change objects, one per field that changed in this activity. Each object contains three keys: `field` (string, the API field name that changed), `oldValues` (array of string, values before the change, empty for `CREATE` events), and `newValues` (array of string, values after the change, empty for `DELETE` events). Read-only.
+- `changes` ([ActivityDetail.Changes]): An array of [`ActivityDetail.Changes`](./activitydetail/changes-data.dictionary.md) field change objects, one per field that changed in this activity. Each object contains three keys: `field` (string, the API field name that changed), `oldValues` (array of string, values before the change, empty for `CREATE` events), and `newValues` (array of string, values after the change). Read-only.
 
 ## See Also
 

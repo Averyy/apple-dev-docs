@@ -129,6 +129,9 @@ Unconditionally unwrapping a `nil` instance with `!` triggers a runtime error.
   The absence of a value.
 - [init(nilLiteral: ())](./optional/init%28nilliteral%29.md)
   Creates an instance initialized with `nil`.
+### Taking a Value
+- [func take() -> Optional<Wrapped>](./optional/take%28%29.md)
+  Takes the wrapped value being stored in this instance and returns it while also setting the instance to `nil`. If there is no value being stored in this instance, this returns `nil` instead.
 ### Transforming an Optional Value
 - [func map<E, U>((Wrapped) throws(E) -> U) throws(E) -> U?](./optional/map%28_%29.md)
   Evaluates the given closure when this `Optional` instance is not `nil`, passing the unwrapped value as a parameter.
@@ -140,6 +143,18 @@ Unconditionally unwrapping a `nil` instance with `!` triggers a runtime error.
 - [func ?? <T>(consuming T?, @autoclosure () throws -> T?) rethrows -> T?](./opop%28_,_%29-1fjjj.md)
   Performs a nil-coalescing operation, returning the wrapped value of an `Optional` instance or a default `Optional` value.
 ### Comparing Optional Values
+- [static func == (Wrapped?, Wrapped?) -> Bool](./optional/eqeq%28_,_%29-m6x.md)
+  Returns a Boolean value indicating whether two optional instances are equal.
+- [static func == (_OptionalNilComparisonType, borrowing Wrapped?) -> Bool](./optional/eqeq%28_,_%29-1j2c8.md)
+  Returns a Boolean value indicating whether the right-hand-side argument is `nil`.
+- [static func == (borrowing Wrapped?, _OptionalNilComparisonType) -> Bool](./optional/eqeq%28_,_%29-2tyup.md)
+  Returns a Boolean value indicating whether the left-hand-side argument is `nil`.
+- [static func != (borrowing Self, borrowing Self) -> Bool](./optional/noteq%28_,_%29-9vqn3.md)
+  Returns a Boolean value indicating whether two values are not equal.
+- [static func != (_OptionalNilComparisonType, borrowing Wrapped?) -> Bool](./optional/noteq%28_,_%29-6y4t6.md)
+  Returns a Boolean value indicating whether the right-hand-side argument is not `nil`.
+- [static func != (borrowing Wrapped?, _OptionalNilComparisonType) -> Bool](./optional/noteq%28_,_%29-9e46a.md)
+  Returns a Boolean value indicating whether the left-hand-side argument is not `nil`.
 - [static func ~= (_OptionalNilComparisonType, borrowing Wrapped?) -> Bool](./optional/tildeeq%28_,_%29.md)
   Returns a Boolean value indicating whether an argument matches `nil`.
 ### Encoding and Decoding
@@ -164,18 +179,6 @@ Unconditionally unwrapping a `nil` instance with `!` triggers a runtime error.
 ### Deprecated
 - [var hashValue: Int](./optional/hashvalue.md)
   The hash value.
-### Operators
-- [static func != (_OptionalNilComparisonType, borrowing Wrapped?) -> Bool](./optional/noteq%28_,_%29-6y4t6.md)
-  Returns a Boolean value indicating whether the right-hand-side argument is not `nil`.
-- [static func != (borrowing Wrapped?, _OptionalNilComparisonType) -> Bool](./optional/noteq%28_,_%29-9e46a.md)
-  Returns a Boolean value indicating whether the left-hand-side argument is not `nil`.
-- [static func == (_OptionalNilComparisonType, borrowing Wrapped?) -> Bool](./optional/eqeq%28_,_%29-1j2c8.md)
-  Returns a Boolean value indicating whether the right-hand-side argument is `nil`.
-- [static func == (borrowing Wrapped?, _OptionalNilComparisonType) -> Bool](./optional/eqeq%28_,_%29-2tyup.md)
-  Returns a Boolean value indicating whether the left-hand-side argument is `nil`.
-### Instance Methods
-- [func take() -> Optional<Wrapped>](./optional/take%28%29.md)
-  Takes the wrapped value being stored in this instance and returns it while also setting the instance to `nil`. If there is no value being stored in this instance, this returns `nil` instead.
 ### Type Aliases
 - [typealias PartiallyGenerated](./optional/partiallygenerated.md)
   A representation of partially generated content for the wrapped type.

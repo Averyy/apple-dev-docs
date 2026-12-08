@@ -35,6 +35,7 @@ class MTROtaSoftwareUpdateProviderClusterQueryImageResponseParams
 - [var softwareVersionString: String?](./mtrotasoftwareupdateproviderclusterqueryimageresponseparams-48oao/softwareversionstring.md)
 - [var status: NSNumber](./mtrotasoftwareupdateproviderclusterqueryimageresponseparams-48oao/status.md)
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrotasoftwareupdateproviderclusterqueryimageresponseparams-48oao/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 - [var updateToken: Data?](./mtrotasoftwareupdateproviderclusterqueryimageresponseparams-48oao/updatetoken.md)
 - [var userConsentNeeded: NSNumber?](./mtrotasoftwareupdateproviderclusterqueryimageresponseparams-48oao/userconsentneeded.md)
 

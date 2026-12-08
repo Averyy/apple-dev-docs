@@ -39,6 +39,18 @@ The `-` operator implements the subtraction operation defined by the [IEEE 754 s
 - `lhs`: A numeric value.
 - `rhs`: The value to subtract from `lhs`.
 
+## See Also
+
+### Performing arithmetic
+- [static func + (Self, Self) -> Self](./plus%28_,_%29.md)
+  Adds two values and produces their sum, rounded to a representable value.
+- [static func - (Self) -> Self](./minus%28_%29.md)
+  Calculates the additive inverse of a value.
+- [static func * (Self, Self) -> Self](./star%28_,_%29.md)
+  Multiplies two values and produces their product, rounding to a representable value.
+- [static func / (Self, Self) -> Self](./op%28_,_%29.md)
+  Returns the quotient of dividing the first value by the second, rounded to a representable value.
+
 
 ---
 

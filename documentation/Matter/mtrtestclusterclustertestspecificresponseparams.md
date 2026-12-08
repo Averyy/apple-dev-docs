@@ -30,6 +30,7 @@ class MTRTestClusterClusterTestSpecificResponseParams
 ### Instance Properties
 - [var returnValue: NSNumber](./mtrtestclusterclustertestspecificresponseparams/returnvalue.md)
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrtestclusterclustertestspecificresponseparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 
 ## Relationships
 

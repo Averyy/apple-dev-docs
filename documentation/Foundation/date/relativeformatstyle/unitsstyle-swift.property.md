@@ -23,7 +23,7 @@ var unitsStyle: Date.RelativeFormatStyle.UnitsStyle
 
 ## Discussion
 
-Express relative date format units in either `wide`, `narrow`, `abbreviated`, or `spellOut` styles. For example:
+Express relative date format units in either [`wide`](./unitsstyle-swift.struct/wide.md), [`narrow`](./unitsstyle-swift.struct/narrow.md), [`abbreviated`](./unitsstyle-swift.struct/abbreviated.md), or [`spellOut`](./unitsstyle-swift.struct/spellout.md) styles. For example:
 
 ```swift
 if let past = Calendar.current.date(byAdding: .day, value: -14, to: Date()) {

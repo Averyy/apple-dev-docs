@@ -2,7 +2,7 @@
   "hashes": {
     "https://developer.apple.com/documentation/MetalFX": {
       "file_path": "documentation/MetalFX/MetalFX.md",
-      "hash": "186dabdca5fd3c21f09e99e598edf90d761a05c2e760611df77b2bf9b71b7b3f"
+      "hash": "598ebd78446369b2997eb098f279b965975fda83079a5ae170bde75f70827486"
     },
     "https://developer.apple.com/documentation/metalfx/applying-temporal-antialiasing-and-upscaling-using-metalfx": {
       "file_path": "documentation/MetalFX/applying-temporal-antialiasing-and-upscaling-using-metalfx.md",
@@ -1078,7 +1078,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/MetalFX.json": {
       "file_path": "documentation/MetalFX/MetalFX.md",
-      "hash": "186dabdca5fd3c21f09e99e598edf90d761a05c2e760611df77b2bf9b71b7b3f"
+      "hash": "598ebd78446369b2997eb098f279b965975fda83079a5ae170bde75f70827486"
     },
     "https://developer.apple.com/tutorials/data/documentation/metalfx/applying-temporal-antialiasing-and-upscaling-using-metalfx.json": {
       "file_path": "documentation/MetalFX/applying-temporal-antialiasing-and-upscaling-using-metalfx.md",

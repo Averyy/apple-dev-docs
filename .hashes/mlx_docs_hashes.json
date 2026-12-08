@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-04T08:27:05.736204",
+    "last_updated": "2026-12-08T08:05:54.474805",
     "total_files": 869,
     "source": "scrape_mlx_docs.py",
     "sources": {
@@ -833,7 +833,7 @@
     "github:ml-explore/mlx-lm:mlx_lm/LEARNED_QUANTS.md": "afcf011dc7eaa338160969e039bc5426305af34ff8a489cb029cb4b269847fee",
     "github:ml-explore/mlx-lm:mlx_lm/BENCHMARKS.md": "924047e9fa7e680490ceff2792c03390e7a13576a73280ef81cefa1380447218",
     "github:ml-explore/mlx-swift-lm:Libraries/MLXHuggingFace/Documentation.docc/Documentation.md": "94167a46a23d74441c1251cf71706b8b586e2e5cd306ef7295d352faf6d3700e",
-    "github:ml-explore/mlx-swift-lm:Libraries/MLXRerankers/Documentation.docc/Documentation.md": "d5c6943479a1d1ab8fad76b00679cdd5646c74b3f514647ac9c5fe4d73a5baf0",
+    "github:ml-explore/mlx-swift-lm:Libraries/MLXRerankers/Documentation.docc/Documentation.md": "46a8dc32642b90c8514c68308afe8ef494af6c6eb9dacd26d3de0e1f80ee6623",
     "github:apple/game-porting-toolkit:docs/metal-shader-converter/README.md": "44bd88fb4b4c82ff65b78e2701f14e3803029d477a44e45482ee3aec08591940",
     "github:apple/game-porting-toolkit:docs/metal-shader-converter/binding-model.md": "a7d395492c1e6cb438412ade2e98644473809988dd83297ce6c82e009b3a7710",
     "github:apple/game-porting-toolkit:docs/metal-shader-converter/compiling-shaders.md": "ef9601317f3c1cf229ff0e52140f5ae076185c89129add241a1c3259761e2ea6",
@@ -874,7 +874,7 @@
     "github:swiftlang/swift-format:Documentation/Development.md": "bb253fa39bf1e20479c46aa614f62b227f628c1419391262c977176d4c86299e",
     "github:swiftlang/swift-format:Documentation/IgnoringSource.md": "a57aa595a8c07690b908b5285e8ba94fe36ec31d98a44e4f90bed71fc4dc65f1",
     "github:swiftlang/swift-format:Documentation/PrettyPrinter.md": "8d2ea148360c888d1728abe03722f72c2b413626eb131d666c0d8a19151cca82",
-    "github:swiftlang/swift-format:Documentation/RuleDocumentation.md": "5f520184ab84b55cbdf8bfc5fe26b99204de18518751a25f84fdcf877efac6c8",
+    "github:swiftlang/swift-format:Documentation/RuleDocumentation.md": "11090c25d77313dbec0aefb0cd287543ee3a9496592794267e08bc1e89d521c7",
     "App-Store:https://developer.apple.com/app-store/review/guidelines/": "c45988908f32977bbab5d8ac5ae2e1033d10d6340004aba3a7849535dbc911f6",
     "App-Store:https://developer.apple.com/app-store/app-privacy-details/": "cdc97e2ae1144946632a4dd0e229d33824201dd26dff33e8c0e43d4f8e6e6c17",
     "App-Store:https://developer.apple.com/app-store/user-privacy-and-data-use/": "7a41460b36d2673f132b2576c76d0a2fc574674e744e6a92f7d5a2922fb4749c",

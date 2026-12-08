@@ -38,6 +38,20 @@ A conforming type may use any integer radix, but values other than 2 (for binary
 - [static var radix: Int](./radix-322z3.md)
   The radix, or base of exponentiation, for a floating-point type.
 
+## See Also
+
+### Accessing numeric constants
+- [static var infinity: Self](./infinity.md)
+  Positive infinity.
+- [static var nan: Self](./nan.md)
+  A quiet NaN (“not a number”).
+- [static var pi: Self](./pi.md)
+  The mathematical constant pi (π), approximately equal to 3.14159.
+- [static var signalingNaN: Self](./signalingnan.md)
+  A signaling NaN (“not a number”).
+- [static var ulpOfOne: Self](./ulpofone.md)
+  The unit in the last place of 1.0.
+
 
 ---
 

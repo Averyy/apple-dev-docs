@@ -4,11 +4,17 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Returns a persistent URL uniquely identifying the representation.
+
 ## Declaration
 
 ```objc
 - (NSURL *) url;
 ```
+
+## Return Value
+
+A persistent URL uniquely identifying the representation.
 
 
 ---

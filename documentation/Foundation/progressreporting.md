@@ -56,6 +56,12 @@ You are responsible for setting and updating the [`ProgressReporting`](./progres
 ## See Also
 
 ### Progress
+- [class ProgressManager](./progressmanager.md)
+  An object that conveys ongoing progress to the user for a specified task.
+- [struct Subprogress](./subprogress.md)
+  Subprogress is used to establish parent-child relationship between two instances of `ProgressManager`.
+- [class ProgressReporter](./progressreporter.md)
+  ProgressReporter is a wrapper for ProgressManager that carries information about ProgressManager.
 - [class Progress](./progress.md)
   An object that conveys ongoing progress to the user for a specified task.
 

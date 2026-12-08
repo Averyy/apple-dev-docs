@@ -5,6 +5,8 @@
 **Role**: Instance Method  
 **Required**: Yes
 
+Requests reading attribute cache
+
 **Availability**:
 - iOS 16.0+
 - iPadOS 16.0+

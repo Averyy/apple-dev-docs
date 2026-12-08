@@ -146,6 +146,9 @@ As with any class cluster, subclasses of `NSNumber` must override the primitive 
   Returns an `NSComparisonResult` value that indicates whether the number object’s value is greater than, equal to, or less than a given number.
 - [func isEqual(to: NSNumber) -> Bool](./nsnumber/isequal%28to%29.md)
   Returns a Boolean value that indicates whether the number object’s value and a given number are equal.
+### Accessing Type Information
+- [var objCType: UnsafePointer<CChar>](./nsvalue/objctype.md)
+  A C string containing the Objective-C type of the data contained in the value object.
 ### Number Validation
 - [func NSDecimalIsNotANumber(UnsafePointer<Decimal>) -> Bool](./nsdecimalisnotanumber%28_%29.md)
   Returns a Boolean that indicates whether a given decimal contains a valid number.

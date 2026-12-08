@@ -73,21 +73,34 @@ Each inset defines the portion of the image that doesn’t stretch in the given 
 
 ### Compare images
 
-The [`isEqual(_:)`](../ObjectiveC/nsobjectprotocol/isequal%28_%29.md) method is the only reliable way to determine whether two image objects contain the same image data. The following code illustrates the correct and incorrect ways to compare images.
+Two images are equal when they share the same backing image storage and have matching properties, such as scale, orientation, and rendering mode. Having matching pixel values doesn’t make two images equal, so two images you create separately from the same pixel data, or load from different files with identical content, can compare as unequal. Two distinct image objects that wrap the same storage, such as two calls to load a named image that resolve to the same cached data, compare as equal.
+
+In Swift, use `==` to determine whether two image objects share the same backing image storage. The operator calls `isEqual(_:)` and handles `nil` operands correctly. In Objective-C, use `isEqual:` to perform the same check. Don’t use `==` in Objective-C to compare images, because it only compares pointer addresses.
+
+To determine whether two images contain identical content, convert each image to a data object and compare the data objects using `==` in Swift or `isEqualToData:` in Objective-C.
 
 **Swift**:
 
 ```swift
 // Load the same image twice.
 let image1 = UIImage(named: "MyImage")
-let image2 = UIImage(named: "MyImage") 
+let image2 = UIImage(named: "MyImage")
 
-// The image objects may be different, but the contents are still equal.
-if image1 != nil && image1!.isEqual(image2) {
-    // Correct. This technique compares the image data correctly.
-} 
+// The image objects may be different, but they resolve to the same cached data.
 if image1 == image2 {
-    // Incorrect! Direct object comparisons may not work.
+    // The expression evaluates to `true` because the images share
+    // the same backing image and have matching properties.
+}
+
+// Compare the actual image content of two images.
+func compareImageData(_ image1: UIImage, _ image2: UIImage) -> Bool {
+    // Create PNG data objects for each image.
+    guard let image1Data = image1.pngData(), let image2Data = image2.pngData() else {
+        return false
+    }
+
+    // Compare the byte data of each PNG.
+    return (image1Data == image2Data)
 }
 ```
 
@@ -97,14 +110,31 @@ if image1 == image2 {
 // Load the same image twice.
 UIImage* image1 = [UIImage imageNamed:@"MyImage"];
 UIImage* image2 = [UIImage imageNamed:@"MyImage"];
- 
-// The image objects may be different, but the contents are still equal
+
+// The image objects may be different, but they resolve to the same cached data.
 if ([image1 isEqual:image2]) {
-   // Correct. This technique compares the image data correctly.
+   // The expression evaluates to `true` because the images share
+   // the same backing image and have matching properties.
 }
- 
-if (image1 == image2) {
-   // Incorrect! Direct object comparisons may not work.
+
+// Compare the actual image content of two images.
+- (BOOL)compare:(UIImage *)image1 to:(UIImage *)image2 {
+    // Verify that neither image pointer is nil before creating a PNG representation.
+    if (image1 == nil || image2 == nil) {
+        return NO;
+    }
+
+    // Create a PNG representation of both images.
+    NSData *imageData1 = UIImagePNGRepresentation(image1);
+    NSData *imageData2 = UIImagePNGRepresentation(image2);
+
+    // Verify that both PNG representations were successfully created.
+    if (imageData1 == nil || imageData2 == nil) {
+        return NO;
+    }
+
+    // Compare the byte data of each PNG.
+    return [imageData1 isEqualToData:imageData2];
 }
 ```
 

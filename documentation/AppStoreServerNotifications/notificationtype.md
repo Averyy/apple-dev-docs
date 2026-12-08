@@ -17,7 +17,7 @@ string notificationType
 
 ## Possible Values
 
-- `CONSUMPTION_REQUEST`: A notification type that indicates that the customer initiated a refund request for a consumable In-App Purchase or auto-renewable subscription, and the App Store is requesting that you provide consumption data. For more information, see [`Send Consumption Information`](../AppStoreServerAPI/send-consumption-information.md).
+- `CONSUMPTION_REQUEST`: A notification type that indicates that the customer initiated a refund request for any product type (consumable, non-consumable, non-renewing subscription, or auto-renewable subscription), and the App Store is requesting that you provide consumption data. For more information, see [`Send Consumption Information`](../AppStoreServerAPI/send-consumption-information.md).
 - `DID_CHANGE_RENEWAL_PREF`: A notification type that, along with its [`subtype`](./subtype.md), indicates that the customer made a change to their subscription plan. If the `subtype` is `UPGRADE`, the customer upgraded their subscription. The upgrade goes into effect immediately, starting a new billing period, and the customer receives a prorated refund for the unused portion of the previous period. If the `subtype` is `DOWNGRADE`, the customer downgraded their subscription. Downgrades take effect at the next renewal date and don’t affect the currently active plan.
 
   If the `subtype` is empty, the customer changed their renewal preference back to the current subscription, effectively canceling a downgrade.

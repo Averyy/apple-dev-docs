@@ -21,6 +21,8 @@ An `AdGroup` is the primary unit for governing ad delivery within a campaign. Mu
 
 Fields you can filter and sort on when querying ad groups are listed in [`Query Ad Groups`](./post-adgroups-query.md).
 
+To review who changed this object and when, query [`Query Change History`](./query-audit-summary-grouped-by-transaction.md) with `entityType` set to `AdGroup`.
+
 ### Example
 
 ```json

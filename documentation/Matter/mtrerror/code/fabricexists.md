@@ -4,6 +4,8 @@
 **Kind**: case  
 **Role**: Case
 
+MTRErrorCodeFabricExists is returned when trying to commission a device into a fabric when it’s already part of that fabric.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

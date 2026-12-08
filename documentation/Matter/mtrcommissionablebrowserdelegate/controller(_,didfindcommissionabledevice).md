@@ -5,6 +5,8 @@
 **Role**: Instance Method  
 **Required**: Yes
 
+Tells the delegate the commissionable manager discovered a device while scanning for devices.
+
 **Availability**:
 - iOS 17.0+
 - iPadOS 17.0+

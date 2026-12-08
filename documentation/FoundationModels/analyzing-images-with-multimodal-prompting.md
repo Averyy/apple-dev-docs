@@ -159,7 +159,7 @@ For more information on creating tools, see [Expanding generation with tool call
 
 ## See Also
 
-### Prompt attachments
+### Multimodal input
 - [struct Attachment](./attachment.md)
   An asset provided to the model.
 - [struct ImageAttachmentContent](./imageattachmentcontent.md)

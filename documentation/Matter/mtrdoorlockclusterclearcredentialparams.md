@@ -28,7 +28,9 @@ class MTRDoorLockClusterClearCredentialParams
 ### Instance Properties
 - [var credential: MTRDoorLockClusterCredentialStruct?](./mtrdoorlockclusterclearcredentialparams/credential.md)
 - [var serverSideProcessingTimeout: NSNumber?](./mtrdoorlockclusterclearcredentialparams/serversideprocessingtimeout.md)
+  Controls how much time, in seconds, we will allow for the server to process the command.
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrdoorlockclusterclearcredentialparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 
 ## Relationships
 

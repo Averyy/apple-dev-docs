@@ -52,7 +52,7 @@ Serialize and deserialize instances of your types with implicit or customized en
 
 ## See Also
 
-### Tools for Your Types
+### Tools for your types
 - [Basic Behaviors](./basic-behaviors.md)
   Use your custom types in operations that depend on testing for equality or order and as members of sets and dictionaries.
 - [Initialization with Literals](./initialization-with-literals.md)

@@ -31,7 +31,7 @@ NSBundleOnDemandResourceInvalidTagError
 - [NSBundleOnDemandResourceExceededMaximumSizeError](./nsbundleondemandresourceexceededmaximumsizeerror-c.enum.case.md)
   The application exceeded the amount of on-demand resources content in use at one time.
 - [NSBundleOnDemandResourceOutOfSpaceError](./nsbundleondemandresourceoutofspaceerror-c.enum.case.md)
-  Insufficient space available to download the requested On Demand Resources.
+  Insufficient space available to download the requested on-demand resources.
 
 
 ---

@@ -29,6 +29,8 @@ init(pattern: Duration.TimeFormatStyle.Pattern, locale: Locale = .autoupdatingCu
 ## See Also
 
 ### Creating a time format style
+- [static func time(pattern: Duration.TimeFormatStyle.Pattern) -> Self](../../../Foundation/formatstyle/time%28pattern%29.md)
+  Returns a style for formatting a duration using a provided pattern.
 - [Duration.TimeFormatStyle.Pattern](./pattern-swift.struct.md)
   The units — including hours, minutes, or seconds — and the configuration of those units, used to format a duration.
 

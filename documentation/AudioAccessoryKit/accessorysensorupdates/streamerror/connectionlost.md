@@ -4,7 +4,7 @@
 **Kind**: case  
 **Role**: Case
 
-The XPC connection was permanently lost; the stream is finished.
+A value that indicates that the stream ends because the XPC connection fails.
 
 **Availability**:
 - iOS 27.0+

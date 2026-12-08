@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Notify the delegate when commissioning is completed.
+
 **Availability**:
 - iOS 16.4+ - Deprecated in 17.0
 - iPadOS 16.4+ - Deprecated in 17.0

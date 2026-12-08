@@ -66,6 +66,8 @@ Each[`CPListImageRowItem`](./cplistimagerowitem.md) object in your list contains
 ## See Also
 
 ### Lists
+- [Creating a list-based interface for your CarPlay app](./creating-a-list-based-interface-for-your-carplay-app.md)
+  Display content as a scrollable list of rows, and configure each row with a single item or multiple items.
 - [class CPListTemplate](./cplisttemplate.md)
   A template that displays a single-column list of items in one of several visual styles.
 - [class CPListSection](./cplistsection.md)

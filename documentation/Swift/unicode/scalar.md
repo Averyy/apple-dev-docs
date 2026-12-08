@@ -93,11 +93,19 @@ print(airplane)
   Returns a Boolean value indicating whether two values are not equal.
 - [static func < (Unicode.Scalar, Unicode.Scalar) -> Bool](./scalar/op%28_,_%29.md)
   Returns a Boolean value indicating whether the value of the first argument is less than that of the second argument.
+- [static func <= (borrowing Self, borrowing Self) -> Bool](./scalar/opeq%28_,_%29-7hkwk.md)
+  Returns a Boolean value indicating whether the value of the first argument is less than or equal to that of the second argument.
+- [static func > (borrowing Self, borrowing Self) -> Bool](./scalar/op%28_,_%29-4qx8y.md)
+  Returns a Boolean value indicating whether the value of the first argument is greater than that of the second argument.
+- [static func >= (borrowing Self, borrowing Self) -> Bool](./scalar/opeq%28_,_%29-2g2qx.md)
+  Returns a Boolean value indicating whether the value of the first argument is greater than or equal to that of the second argument.
 ### Creating Ranges of Scalars
 - [static func ... (Self) -> PartialRangeFrom<Self>](./scalar/dotdotdot%28_%29-9u9rz.md)
   Returns a partial range extending upward from a lower bound.
 - [static func ... (Self) -> PartialRangeThrough<Self>](./scalar/dotdotdot%28_%29-7lhvp.md)
   Returns a partial range up to, and including, its upper bound.
+- [static func ... (Self, Self) -> ClosedRange<Self>](./scalar/dotdotdot%28_,_%29.md)
+  Returns a closed range that contains both of its bounds.
 - [static func ... (Self, Self) -> ClosedRange<Self>](./scalar/dotdotdot%28_,_%29.md)
   Returns a closed range that contains both of its bounds.
 - [static func ..< (Self) -> PartialRangeUpTo<Self>](./scalar/dotdotop%28_%29.md)

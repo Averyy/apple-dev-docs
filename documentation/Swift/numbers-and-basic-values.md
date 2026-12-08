@@ -47,7 +47,7 @@ Model data with numbers, Boolean values, and other fundamental types.
 
 ## See Also
 
-### Values and Collections
+### Values and collections
 - [Strings and Text](./strings-and-text.md)
   Work with text using Unicode-safe strings.
 - [Collections](./collections.md)

@@ -32,7 +32,7 @@ The following platform and GPU combinations support Metal 3:
 | --- | --- |
 | iOS | A14 and later |
 | iPadOS | A14 and later ![](https://developer.apple.com/tutorials/images/com.apple.metal/spacer.png) M1 and later |
-| macOS | M1 and later ![](https://developer.apple.com/tutorials/images/com.apple.metal/spacer.png) AMD Vega ![](https://developer.apple.com/tutorials/images/com.apple.metal/spacer.png) AMD 5000-series ![](https://developer.apple.com/tutorials/images/com.apple.metal/spacer.png) AMD 6000-series ![](https://developer.apple.com/tutorials/images/com.apple.metal/spacer.png) Intel Iris Pro Graphics  ![](https://developer.apple.com/tutorials/images/com.apple.metal/spacer.png) Intel UHD Graphics 630 |
+| macOS | M1 and later ![](https://developer.apple.com/tutorials/images/com.apple.metal/spacer.png) AMD Vega ![](https://developer.apple.com/tutorials/images/com.apple.metal/spacer.png) AMD 5000-series ![](https://developer.apple.com/tutorials/images/com.apple.metal/spacer.png) AMD 6000-series ![](https://developer.apple.com/tutorials/images/com.apple.metal/spacer.png) Intel Iris Plus Graphics ![](https://developer.apple.com/tutorials/images/com.apple.metal/spacer.png) Intel HD Graphics 630 |
 
 ## See Also
 

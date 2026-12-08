@@ -4,6 +4,8 @@
 **Kind**: property  
 **Role**: Instance Property
 
+The transport used by the current session with this device, or `MTRTransportTypeUndefined` if no session is currently active.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+

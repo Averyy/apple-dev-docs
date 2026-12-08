@@ -34,6 +34,7 @@ class MTRDoorLockClusterGetUserResponseParams
 - [var lastModifiedFabricIndex: NSNumber?](./mtrdoorlockclustergetuserresponseparams/lastmodifiedfabricindex.md)
 - [var nextUserIndex: NSNumber?](./mtrdoorlockclustergetuserresponseparams/nextuserindex.md)
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrdoorlockclustergetuserresponseparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 - [var userIndex: NSNumber](./mtrdoorlockclustergetuserresponseparams/userindex.md)
 - [var userName: String?](./mtrdoorlockclustergetuserresponseparams/username.md)
 - [var userStatus: NSNumber?](./mtrdoorlockclustergetuserresponseparams/userstatus.md)

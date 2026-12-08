@@ -51,6 +51,7 @@ To create a pipeline state, call the appropriate [`MTLDevice`](./mtldevice.md) m
   The number of threads that the GPU executes simultaneously.
 - [var staticThreadgroupMemoryLength: Int](./mtlcomputepipelinestate/staticthreadgroupmemorylength.md)
   The length, in bytes, of statically allocated threadgroup memory.
+- [var requiredThreadsPerThreadgroup: MTLSize](./mtlcomputepipelinestate/requiredthreadsperthreadgroup.md)
 ### Checking imageblock attributes
 - [func imageblockMemoryLength(forDimensions: MTLSize) -> Int](./mtlcomputepipelinestate/imageblockmemorylength%28fordimensions%29.md)
   Returns the length of reserved memory for an imageblock of a given size.
@@ -60,32 +61,31 @@ To create a pipeline state, call the appropriate [`MTLDevice`](./mtldevice.md) m
 ### Checking shader validation
 - [var shaderValidation: MTLShaderValidation](./mtlcomputepipelinestate/shadervalidation.md)
   The current state of shader validation for the pipeline.
+### Checking argument bindings
+- [var reflection: MTLComputePipelineReflection?](./mtlcomputepipelinestate/reflection.md)
+  The compute pipeline’s reflection information, if available.
+### Checking compute pass progress settings
+- [var forwardProgressUsage: MTLForwardProgressUsage](./mtlcomputepipelinestate/forwardprogressusage.md)
+  A forward progress strategy the framework applies to the pipeline.
+- [func recommendedPersistentThreadgroupsPerGrid(forThreadsPerThreadgroup: MTLSize) -> Int](./mtlcomputepipelinestate/recommendedpersistentthreadgroupspergrid%28forthreadsperthreadgroup%29.md)
+  Returns the number of threadgroups per grid that achieves the best throughput for a threads-per-threadgroup size.
 ### Creating function handles
 - [func functionHandle(function: any MTLFunction) -> (any MTLFunctionHandle)?](./mtlcomputepipelinestate/functionhandle%28function%29-7d523.md)
   Creates a function handle for a visible function.
+- [func functionHandle(function: any MTL4BinaryFunction) -> (any MTLFunctionHandle)?](./mtlcomputepipelinestate/functionhandle%28function%29-8spaa.md)
+  Gets the function handle for a function this pipeline links at the binary level.
+- [func functionHandle(withName: String) -> (any MTLFunctionHandle)?](./mtlcomputepipelinestate/functionhandle%28withname%29.md)
+  Gets the function handle for a function this pipeline links at the Metal IR level by name.
 ### Adding visible functions
 - [func makeComputePipelineStateWithAdditionalBinaryFunctions(functions: [any MTLFunction]) throws -> any MTLComputePipelineState](./mtlcomputepipelinestate/makecomputepipelinestatewithadditionalbinaryfunctions%28functions%29.md)
   Creates a new pipeline state object with additional callable functions.
+- [func makeComputePipelineState(additionalBinaryFunctions: [any MTL4BinaryFunction]) throws -> any MTLComputePipelineState](./mtlcomputepipelinestate/makecomputepipelinestate%28additionalbinaryfunctions%29.md)
+  Allocates a new compute pipeline state by adding binary functions to this pipeline state.
 ### Creating function tables
 - [func makeVisibleFunctionTable(descriptor: MTLVisibleFunctionTableDescriptor) -> (any MTLVisibleFunctionTable)?](./mtlcomputepipelinestate/makevisiblefunctiontable%28descriptor%29.md)
   Creates a new visible function table.
 - [func makeIntersectionFunctionTable(descriptor: MTLIntersectionFunctionTableDescriptor) -> (any MTLIntersectionFunctionTable)?](./mtlcomputepipelinestate/makeintersectionfunctiontable%28descriptor%29.md)
   Creates a new intersection function table.
-### Instance Properties
-- [var forwardProgressUsage: MTLForwardProgressUsage](./mtlcomputepipelinestate/forwardprogressusage.md)
-  A forward progress strategy the framework applies to the pipeline.
-- [var reflection: MTLComputePipelineReflection?](./mtlcomputepipelinestate/reflection.md)
-  The compute pipeline’s reflection information, if available.
-- [var requiredThreadsPerThreadgroup: MTLSize](./mtlcomputepipelinestate/requiredthreadsperthreadgroup.md)
-### Instance Methods
-- [func functionHandle(function: any MTL4BinaryFunction) -> (any MTLFunctionHandle)?](./mtlcomputepipelinestate/functionhandle%28function%29-8spaa.md)
-  Gets the function handle for a function this pipeline links at the binary level.
-- [func functionHandle(withName: String) -> (any MTLFunctionHandle)?](./mtlcomputepipelinestate/functionhandle%28withname%29.md)
-  Gets the function handle for a function this pipeline links at the Metal IR level by name.
-- [func makeComputePipelineState(additionalBinaryFunctions: [any MTL4BinaryFunction]) throws -> any MTLComputePipelineState](./mtlcomputepipelinestate/makecomputepipelinestate%28additionalbinaryfunctions%29.md)
-  Allocates a new compute pipeline state by adding binary functions to this pipeline state.
-- [func recommendedPersistentThreadgroupsPerGrid(forThreadsPerThreadgroup: MTLSize) -> Int](./mtlcomputepipelinestate/recommendedpersistentthreadgroupspergrid%28forthreadsperthreadgroup%29.md)
-  Returns the number of threadgroups per grid that achieves the best throughput for a threads-per-threadgroup size.
 
 ## Relationships
 
@@ -102,6 +102,10 @@ To create a pipeline state, call the appropriate [`MTLDevice`](./mtldevice.md) m
   Describes a compute pipeline state.
 - [class MTLComputePipelineDescriptor](./mtlcomputepipelinedescriptor.md)
   An instance describing the desired GPU state for a kernel call in a compute pass.
+- [enum MTLForwardProgressUsage](./mtlforwardprogressusage.md)
+  Options for how a pipeline depends on blocking synchronization across SIMD groups.
+- [enum MTLContentionRelief](./mtlcontentionrelief.md)
+  Options that control whether the compiler inserts contention relief.
 - [class MTLStageInputOutputDescriptor](./mtlstageinputoutputdescriptor.md)
   A description of the input and output data of a function.
 - [class MTLPipelineBufferDescriptor](./mtlpipelinebufferdescriptor.md)

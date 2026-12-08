@@ -51,6 +51,13 @@ struct Instant
 - [Sendable](../sendable.md)
 - [SendableMetatype](../sendablemetatype.md)
 
+## See Also
+
+### Accessing Points in Time
+- [static var now: SuspendingClock.Instant](./now-swift.type.property.md)
+  The current instant accounting for machine suspension.
+- [var systemEpoch: SuspendingClock.Instant](./systemepoch.md)
+
 
 ---
 

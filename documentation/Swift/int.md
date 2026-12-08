@@ -163,6 +163,9 @@ On 32-bit platforms, `Int` is the same size as `Int32`, and on 64-bit platforms,
   Hashes the essential components of this value by feeding them into the given hasher.
 - [var customMirror: Mirror](./int/custommirror.md)
   A mirror that reflects the `Int` instance.
+### Using an Integer as a Data Value
+- [init(from: any Decoder) throws](./int/init%28from%29.md)
+  Creates a new instance by decoding from the given decoder.
 ### Infrequently Used Functionality
 - [init()](./int/init%28%29.md)
   Creates a new value equal to zero.
@@ -195,20 +198,6 @@ On 32-bit platforms, `Int` is the same size as `Int32`, and on 64-bit platforms,
   Storage for a vector of 32 integers.
 - [struct SIMD64Storage](./int/simd64storage.md)
   Storage for a vector of 64 integers.
-### Operators
-- [static func != (Int, Int) -> Bool](./int/noteq%28_,_%29.md)
-- [static func &>>= (inout Int, Int)](./int/ampopopeq%28_,_%29-2i06i.md)
-  Calculates the result of shifting a value’s binary representation the specified number of digits to the right, masking the shift amount to the type’s bit width, and stores the result in the left-hand-side variable.
-- [static func &<<= (inout Int, Int)](./int/ampopopeq%28_,_%29-58orm.md)
-  Returns the result of shifting a value’s binary representation the specified number of digits to the left, masking the shift amount to the type’s bit width, and stores the result in the left-hand-side variable.
-- [static func < (Int, Int) -> Bool](./int/op%28_,_%29-3wpum.md)
-  Returns a Boolean value indicating whether the value of the first argument is less than that of the second argument.
-- [static func ^= (inout Int, Int)](./int/opeq%28_,_%29-1ypi9.md)
-  Stores the result of performing a bitwise XOR operation on the two given values in the left-hand-side variable.
-- [static func %= (inout Int, Int)](./int/opeq%28_,_%29-30t77.md)
-  Divides the first value by the second and stores the remainder in the left-hand-side variable.
-- [static func |= (inout Int, Int)](./int/opeq%28_,_%29-4b29i.md)
-  Stores the result of performing a bitwise OR operation on the two given values in the left-hand-side variable.
 ### Type Aliases
 - [typealias Specification](./int/specification.md)
 - [typealias UnwrappedType](./int/unwrappedtype.md)
@@ -290,17 +279,11 @@ On 32-bit platforms, `Int` is the same size as `Int32`, and on 64-bit platforms,
 
 ## See Also
 
-### Standard Library
+### Numeric Values
 - [struct Double](./double.md)
   A double-precision (64-bit), floating-point value type.
-- [struct String](./string.md)
-  A Unicode string value that is a collection of characters.
-- [struct Array](./array.md)
-  An ordered, random-access collection.
-- [struct Dictionary](./dictionary.md)
-  A collection whose elements are key-value pairs.
-- [Swift Standard Library](./swift-standard-library.md)
-  Solve complex problems and write high-performance, readable code.
+- [struct Float](./float.md)
+  A single-precision (32-bit), floating-point value type.
 
 
 ---

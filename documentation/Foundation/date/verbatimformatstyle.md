@@ -62,6 +62,8 @@ struct VerbatimFormatStyle
   A style for formatting a date and time.
 - [struct FormatStyle](./formatstyle.md)
   A structure that creates a locale-appropriate string representation of a date instance and converts strings of dates and times into date instances.
+- [static var iso8601: Date.ISO8601FormatStyle](../formatstyle/iso8601-773rn.md)
+  A style for formatting a date in accordance with the ISO-8601 standard.
 - [struct ISO8601FormatStyle](./iso8601formatstyle.md)
   A type that converts between dates and their ISO-8601 string representations.
 - [static func verbatim(Date.FormatString, locale: Locale?, timeZone: TimeZone, calendar: Calendar) -> Date.VerbatimFormatStyle](../formatstyle/verbatim%28_,locale,timezone,calendar%29.md)

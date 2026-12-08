@@ -28,6 +28,11 @@ init(id: Int, time: CMTime, duration: CMTime, direction: FadeCommand.FadeDirecti
 - `color`: The fade color.
 - `offset`: The offset from the start time of this command. This parameter is usually unused and let in control of a `PresentationDescriptorReader`.
 
+## See Also
+
+### Initializers
+- [init(from: any Decoder) throws](./init%28from%29.md)
+
 
 ---
 

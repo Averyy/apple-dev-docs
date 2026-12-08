@@ -27,7 +27,7 @@ Tell the geocoder to return results in this region. For example, constrain the g
 - [language](./language.md)
   The language to use when displaying the lookup results.
 - [limitToCountries](./limittocountries.md)
-  A list of countries for constraining the lookup results.
+  A list of countries or regions the framework should use to constrain the lookup results.
 - [signal](./signal.md)
   A signal object allowing you to cancel the request.
 

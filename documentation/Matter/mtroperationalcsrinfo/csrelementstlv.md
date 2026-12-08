@@ -4,6 +4,8 @@
 **Kind**: property  
 **Role**: Instance Property
 
+TLV-encoded nocsr-elements structure.  This includes the “csr” and “csrNonce” fields, and can include additional vendor-specific information.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+

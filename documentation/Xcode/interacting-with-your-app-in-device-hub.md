@@ -52,6 +52,7 @@ To ensure your iOS app adapts seamlessly to both iPhone Duo displays, simulate f
 - To close the iPhone Duo, click the Closed button on the right of the Rotate Right button.
 - To partially open the iPhone Duo, click the Partially Open button in the middle of the three device pose buttons.
 - To fully open the iPhone Duo, click the Open button on the far right.
+- To activate StandBy on iPhone Duo, choose Device > Show Standby.
 
 To fold the device to any angle, hold the Option key while dragging the slider that appears below the bezel.
 
@@ -67,6 +68,7 @@ Use the pointer, trackpad or Magic Mouse, keyboard, and menu items to make gestu
 | Double-tap | Double-click. |
 | Touch and hold | Click and hold. |
 | Activate Siri | Hold the Sleep/Wake button on the device bezel or choose Controls > Siri. |
+| Simulate fall | Choose Device > Simulate Fall, then choose Confirmed, Dismissed, Rejected, or Unresponsive. For more information, see [`CMFallDetectionManager`](../CoreMotion/cmfalldetectionmanager.md). |
 
 Activate device buttons using menu items or by clicking on parts of the device bezel:
 
@@ -90,9 +92,21 @@ Use the pointer, keyboard, and menu items to make gestures on a simulated tvOS d
 | Trigger the action for the current focus | Press the Return key. |
 | Move up one level in the navigation hierarchy | Press the Escape key. |
 
-### Slow down animations to diagnose problems
+## Slow down animations to diagnose problems
 
 You can slow down the rate of animations to help identify any layout, logic, or performance issues that interfere with smooth animations. To turn on or off slow animations, choose Device > Slow Animations.
+
+## Observe your app under memory pressure
+
+You can simulate a low-memory condition to observe how your app behaves. To simulate a memory pressure notification in Device Hub, choose Device > Simulate Memory Warning. For more information, see [Responding to low-memory warnings](./responding-to-low-memory-warnings.md).
+
+## Exercise keyboard features
+
+The Device > Keyboard submenu provides several keyboard features:
+
+- Toggle the device software keyboard with the Toggle Software Keyboard item.
+- Capture keyboard input with the Keyboard Capture item.
+- Simulate a hardware keyboard with the Simulate Hardware Keyboard item.
 
 ## Handle camera and microphone access conflicts on physical devices
 
@@ -103,6 +117,16 @@ Before you can start interacting with a physical device in Device Hub, quit any 
 While you interact with the device, lower-priority apps that access the camera or microphone, such as Camera and Voice Memos, don’t have access to those sensors and may record silence and empty video.
 
 If you launch higher-priority apps on the device that access the camera or microphone, such as Phone or FaceTime, Device Hub stops the interaction. To continue interacting with the device, quit the apps that use the camera or microphone on the device and click View Screen in Device Hub again.
+
+## Monitor and turn off remote control on physical devices
+
+While you view or interact with a physical device in Device Hub, the device displays an indicator that your Mac is controlling it. A person using the device can see which Mac is connected and end the session from the device and Device Hub stops the interaction.
+
+When a physical device stops a session, it unpairs the device in Device Hub. To use it in Device Hub, pair the device again.
+
+The device’s recent activity lists the paired computers that have access and the screenshots and video recordings that you capture in Device Hub. A person using the device can share or export this activity. To capture screenshots and recordings, see [Capturing screenshots and videos from devices](./capturing-screenshots-and-videos-from-devices.md).
+
+Screenshots and recordings can include personal information that appears on the device. Get permission from the device’s owner before you control or record a device that isn’t yours and capture only what you need. For steps on iPhone to review activity and manage access, see [Manage Device Hub access on your iPhone](https://support.apple.com/guide/personal-safety/ips37dbab2a1/web) in the Apple Personal Safety User Guide.
 
 ## See Also
 

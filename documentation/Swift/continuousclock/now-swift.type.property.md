@@ -21,6 +21,13 @@ The current continuous instant.
 static var now: ContinuousClock.Instant { get }
 ```
 
+## See Also
+
+### Accessing Points in Time
+- [var systemEpoch: ContinuousClock.Instant](./systemepoch.md)
+- [ContinuousClock.Instant](./instant.md)
+  A continuous point in time used for `ContinuousClock`.
+
 
 ---
 

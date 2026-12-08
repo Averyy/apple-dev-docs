@@ -118,7 +118,7 @@
     },
     "https://developer.apple.com/documentation/bundleresources/entitlements": {
       "file_path": "documentation/BundleResources/entitlements.md",
-      "hash": "e70839e8fbbd2fd6b35d0e31b683fc08ec69b688f4d256aabde90e21e74d1597"
+      "hash": "8e9f50dcc8766dac6d4f1b984b04bfec18f66cc831bd9f01368b24096f3dc404"
     },
     "https://developer.apple.com/documentation/bundleresources/entitlements/aps-environment": {
       "file_path": "documentation/BundleResources/entitlements/aps-environment.md",
@@ -594,11 +594,11 @@
     },
     "https://developer.apple.com/documentation/bundleresources/entitlements/com.apple.developer.identity-document-services.document-provider.mobile-document-types": {
       "file_path": "documentation/BundleResources/entitlements/com.apple.developer.identity-document-services.document-provider.mobile-document-types.md",
-      "hash": "a0b440a5807199bd8372177db6501f3aa72517dfacafcbbee95538a0acc43b9f"
+      "hash": "c640f6af787f79056c104e6bdf23f646ebb736418e8e9ece15593ef1f99598f4"
     },
     "https://developer.apple.com/documentation/bundleresources/entitlements/com.apple.developer.identity-document-services.document-provider.verifiable-credential-types": {
       "file_path": "documentation/BundleResources/entitlements/com.apple.developer.identity-document-services.document-provider.verifiable-credential-types.md",
-      "hash": "46ea9357f746acc67aae0a988ae17aab0f69962a655aba189942cae5a578902e"
+      "hash": "8ac1393a6a420fb6deaf32597b1e744ff5b2d80eabc82e17d08744900c5baee7"
     },
     "https://developer.apple.com/documentation/bundleresources/entitlements/com.apple.developer.in-app-identity-presentment": {
       "file_path": "documentation/BundleResources/entitlements/com.apple.developer.in-app-identity-presentment.md",
@@ -3838,7 +3838,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/bundleresources/entitlements.json": {
       "file_path": "documentation/BundleResources/entitlements.md",
-      "hash": "e70839e8fbbd2fd6b35d0e31b683fc08ec69b688f4d256aabde90e21e74d1597"
+      "hash": "8e9f50dcc8766dac6d4f1b984b04bfec18f66cc831bd9f01368b24096f3dc404"
     },
     "https://developer.apple.com/tutorials/data/documentation/bundleresources/entitlements/aps-environment.json": {
       "file_path": "documentation/BundleResources/entitlements/aps-environment.md",
@@ -4314,11 +4314,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/bundleresources/entitlements/com.apple.developer.identity-document-services.document-provider.mobile-document-types.json": {
       "file_path": "documentation/BundleResources/entitlements/com.apple.developer.identity-document-services.document-provider.mobile-document-types.md",
-      "hash": "a0b440a5807199bd8372177db6501f3aa72517dfacafcbbee95538a0acc43b9f"
+      "hash": "c640f6af787f79056c104e6bdf23f646ebb736418e8e9ece15593ef1f99598f4"
     },
     "https://developer.apple.com/tutorials/data/documentation/bundleresources/entitlements/com.apple.developer.identity-document-services.document-provider.verifiable-credential-types.json": {
       "file_path": "documentation/BundleResources/entitlements/com.apple.developer.identity-document-services.document-provider.verifiable-credential-types.md",
-      "hash": "46ea9357f746acc67aae0a988ae17aab0f69962a655aba189942cae5a578902e"
+      "hash": "8ac1393a6a420fb6deaf32597b1e744ff5b2d80eabc82e17d08744900c5baee7"
     },
     "https://developer.apple.com/tutorials/data/documentation/bundleresources/entitlements/com.apple.developer.in-app-identity-presentment.json": {
       "file_path": "documentation/BundleResources/entitlements/com.apple.developer.in-app-identity-presentment.md",

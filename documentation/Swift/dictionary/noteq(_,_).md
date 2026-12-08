@@ -37,6 +37,8 @@ This is the default implementation of the not-equal-to operator (`!=`) for any t
 ### Comparing Dictionaries
 - [static func == ([Key : Value], [Key : Value]) -> Bool](./eqeq%28_,_%29.md)
   Returns a Boolean value indicating whether two values are equal.
+- [func isTriviallyIdentical(to: Dictionary<Key, Value>) -> Bool](./istriviallyidentical%28to%29.md)
+  Returns a boolean value indicating whether this dictionary is identical to `other`.
 
 
 ---

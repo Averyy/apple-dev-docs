@@ -43,6 +43,8 @@ This method is useful for creating `NSDate` objects from time_t values returned 
   Creates and returns a new date object set to the current date and time.
 - [+ dateWithTimeIntervalSinceNow:](./datewithtimeintervalsincenow_.md)
   Creates and returns a date object set to a given number of seconds from the current date and time.
+- [+ dateWithTimeInterval:sinceDate:](./datewithtimeinterval_sincedate_.md)
+  Creates and returns a date object set to a given number of seconds from the specified date.
 - [+ dateWithTimeIntervalSinceReferenceDate:](./datewithtimeintervalsincereferencedate_.md)
   Creates and returns a date object set to a given number of seconds from 00:00:00 UTC on 1 January 2001.
 

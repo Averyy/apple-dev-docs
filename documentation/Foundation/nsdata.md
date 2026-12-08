@@ -79,6 +79,10 @@ For more information, see [Securing File Operations](https://developer.apple.com
   Initializes a data object with the content of the file at a given path.
 - [init(contentsOfFile: String, options: NSData.ReadingOptions) throws](./nsdata/init%28contentsoffile,options%29.md)
   Initializes a data object with the content of the file at a given path.
+- [init?(contentsOf: URL)](./nsdata/init%28contentsof%29.md)
+  Creates a data object from the data at the specified file URL, or returns `nil` if the system can’t create one.
+- [init(contentsOf: URL, options: NSData.ReadingOptions) throws](./nsdata/init%28contentsof,options%29.md)
+  Creates a data object from the data at the provided file URL using specific reading options.
 - [NSData.ReadingOptions](./nsdata/readingoptions.md)
   Options for methods used to read data objects.
 - [init?(contentsOfMappedFile: String)](./nsdata/init%28contentsofmappedfile%29.md)
@@ -89,6 +93,10 @@ For more information, see [Securing File Operations](https://developer.apple.com
   Creates a data object by reading every byte from the file at a given path.
 - [+ dataWithContentsOfFile:options:error:](./nsdata/datawithcontentsoffile_options_error_.md)
   Creates a data object by reading every byte from the file at a given path.
+- [+ dataWithContentsOfURL:](./nsdata/datawithcontentsofurl_.md)
+  Creates a data object from the data at the specified file URL.
+- [+ dataWithContentsOfURL:options:error:](./nsdata/datawithcontentsofurl_options_error_.md)
+  Creates a data object from the data at the provided file URL using specific reading options.
 ### Writing Data to a File
 - [func write(toFile: String, atomically: Bool) -> Bool](./nsdata/write%28tofile,atomically%29.md)
   Writes the data object’s bytes to the file specified by a given path.
@@ -164,17 +172,8 @@ For more information, see [Securing File Operations](https://developer.apple.com
 - [init?(base64Encoded: Data, options: NSData.Base64DecodingOptions)](./nsdata/init%28base64encoded,options%29-4t5yq.md)
   Initializes a data object with the given Base64 encoded data.
 - [init?(coder: NSCoder)](./nsdata/init%28coder%29.md)
-- [init?(contentsOf: URL)](./nsdata/init%28contentsof%29.md)
-  Creates a data object from the data at the specified file URL, or returns `nil` if the system can’t create one.
-- [init(contentsOf: URL, options: NSData.ReadingOptions) throws](./nsdata/init%28contentsof,options%29.md)
-  Creates a data object from the data at the provided file URL using specific reading options.
 ### Default Implementations
 - [NSData Implementations](./nsdata/nsdata-implementations.md)
-### Type Methods
-- [+ dataWithContentsOfURL:](./nsdata/datawithcontentsofurl_.md)
-  Creates a data object from the data at the specified file URL.
-- [+ dataWithContentsOfURL:options:error:](./nsdata/datawithcontentsofurl_options_error_.md)
-  Creates a data object from the data at the provided file URL using specific reading options.
 
 ## Relationships
 

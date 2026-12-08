@@ -25,9 +25,9 @@ MTLStorageModeManaged
 ## Mentions
 
 - [Synchronizing a managed resource in macOS](../synchronizing-a-managed-resource-in-macos.md)
+- [Choosing a resource storage mode for Intel and AMD GPUs](../choosing-a-resource-storage-mode-for-intel-and-amd-gpus.md)
 - [Optimizing texture data](../optimizing-texture-data.md)
 - [Adjusting for GPU memory bandwidth tradeoffs](../adjusting-for-gpu-memory-bandwidth-tradeoffs.md)
-- [Choosing a resource storage mode for Intel and AMD GPUs](../choosing-a-resource-storage-mode-for-intel-and-amd-gpus.md)
 - [Improving CPU performance by using argument buffers](../improving-cpu-performance-by-using-argument-buffers.md)
 - [Setting resource storage modes](../setting-resource-storage-modes.md)
 

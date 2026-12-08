@@ -2,7 +2,7 @@
   "hashes": {
     "https://developer.apple.com/documentation/AVFoundation": {
       "file_path": "documentation/AVFoundation/AVFoundation.md",
-      "hash": "8efbea26719ac55a548e6c36a42f0537b2c85832c59b1123f423e2a149aa2315"
+      "hash": "9c0fa74b01493dc4ea6be8c58b4d2867566fbc1eaba6f33f3f6ab3910abe59d9"
     },
     "https://developer.apple.com/documentation/avfoundation/1805461-init": {
       "file_path": "documentation/AVFoundation/api-1805461-init.md",
@@ -3186,7 +3186,7 @@
     },
     "https://developer.apple.com/documentation/avfoundation/avcambarcode-detecting-barcodes-and-faces": {
       "file_path": "documentation/AVFoundation/avcambarcode-detecting-barcodes-and-faces.md",
-      "hash": "19d90e3309a6246ac3989b7f743587feeb08994e676a3070c1d64dfe4f1968ae"
+      "hash": "49bfda7b8022e261f7e1dd0fee98e8666763d823eb2db928989f4a44dc74d9d9"
     },
     "https://developer.apple.com/documentation/avfoundation/avcameracalibrationdata": {
       "file_path": "documentation/AVFoundation/avcameracalibrationdata.md",
@@ -12174,7 +12174,7 @@
     },
     "https://developer.apple.com/documentation/avfoundation/avmetadataidentifier": {
       "file_path": "documentation/AVFoundation/avmetadataidentifier.md",
-      "hash": "5df02c35d35b9c427deb10d9e842fb5cd1dd66a85dcc015f78d91951a1c634d1"
+      "hash": "b68242194ab2350caa7c21b652ca7ff2ce1ab8cb77c74f952f2b663674e16065"
     },
     "https://developer.apple.com/documentation/avfoundation/avmetadataidentifier/commonidentifieraccessibilitydescription": {
       "file_path": "documentation/AVFoundation/avmetadataidentifier/commonidentifieraccessibilitydescription.md",
@@ -12726,11 +12726,11 @@
     },
     "https://developer.apple.com/documentation/avfoundation/avmetadataidentifier/isouserdataaudiostreamloudness": {
       "file_path": "documentation/AVFoundation/avmetadataidentifier/isouserdataaudiostreamloudness.md",
-      "hash": "1431b61024fdfeba117665bbceb87f352ba8de20a403c6e053250c71a8c6566f"
+      "hash": "522188481a1a031d36383e7ad3149b5bdbf18fc6912cb55a9fe065e92823d757"
     },
     "https://developer.apple.com/documentation/avfoundation/avmetadataidentifier/isouserdatacontenttypeforloudnesscontrol": {
       "file_path": "documentation/AVFoundation/avmetadataidentifier/isouserdatacontenttypeforloudnesscontrol.md",
-      "hash": "d53755916eae81f4910129be633a0c21841f62e4f49b6274352d66c7517e24eb"
+      "hash": "54df2ceb9483db98ddb450eaaac3df00b6a7d19fa24648a6d1aa28efbce8d2a4"
     },
     "https://developer.apple.com/documentation/avfoundation/avmetadataidentifier/isouserdatacopyright": {
       "file_path": "documentation/AVFoundation/avmetadataidentifier/isouserdatacopyright.md",
@@ -13230,7 +13230,7 @@
     },
     "https://developer.apple.com/documentation/avfoundation/avmetadataidentifier/quicktimeuserdataaudiostreamloudness": {
       "file_path": "documentation/AVFoundation/avmetadataidentifier/quicktimeuserdataaudiostreamloudness.md",
-      "hash": "dd7290c2ffc2d227808e0f9370eeb064c6a26080113f24abe03d15d614497826"
+      "hash": "0604b0bbe73031b1ce25667d70c006f47e560ae7944ce2df1d6eacf84d9e61c6"
     },
     "https://developer.apple.com/documentation/avfoundation/avmetadataidentifier/quicktimeuserdataauthor": {
       "file_path": "documentation/AVFoundation/avmetadataidentifier/quicktimeuserdataauthor.md",
@@ -13250,7 +13250,7 @@
     },
     "https://developer.apple.com/documentation/avfoundation/avmetadataidentifier/quicktimeuserdatacontenttypeforloudnesscontrol": {
       "file_path": "documentation/AVFoundation/avmetadataidentifier/quicktimeuserdatacontenttypeforloudnesscontrol.md",
-      "hash": "fc00b359ca8feff6ef4c9b6fcfa6117fd8ec60c85a073563609c09535c18bed2"
+      "hash": "91513cb7c00b0c54ae2f4f42f9628269e6aafb2d78460b2640550b9c508cc97d"
     },
     "https://developer.apple.com/documentation/avfoundation/avmetadataidentifier/quicktimeuserdatacopyright": {
       "file_path": "documentation/AVFoundation/avmetadataidentifier/quicktimeuserdatacopyright.md",
@@ -15490,7 +15490,7 @@
     },
     "https://developer.apple.com/documentation/avfoundation/avmulticampip-capturing-from-multiple-cameras": {
       "file_path": "documentation/AVFoundation/avmulticampip-capturing-from-multiple-cameras.md",
-      "hash": "497402b9ce528465351b237368f706ea712f281648f1fa52e6de1e8de802e805"
+      "hash": "a881c1f4ef30591befa3d1f3faa8e42bc0443fac7ed9ffb6ac215fdfe0cfe3cc"
     },
     "https://developer.apple.com/documentation/avfoundation/avmutableassetdownloadstoragemanagementpolicy": {
       "file_path": "documentation/AVFoundation/avmutableassetdownloadstoragemanagementpolicy.md",
@@ -20746,7 +20746,7 @@
     },
     "https://developer.apple.com/documentation/avfoundation/avurlasset": {
       "file_path": "documentation/AVFoundation/avurlasset.md",
-      "hash": "20dff8710664b27543f7063d05d4979f443ff501c0a9355b478a22d33ee5c05d"
+      "hash": "72e28e7a1c2aaf928dd3b1a0da3ea2f2cf81a5158f3ddf3703a7ab317fbd7b40"
     },
     "https://developer.apple.com/documentation/avfoundation/avurlasset-async-properties": {
       "file_path": "documentation/AVFoundation/avurlasset-async-properties.md",
@@ -20818,7 +20818,7 @@
     },
     "https://developer.apple.com/documentation/avfoundation/avurlasset/setupconnection(for:options:completionhandler:)": {
       "file_path": "documentation/AVFoundation/avurlasset/setupconnection(for,options,completionhandler).md",
-      "hash": "21ae44690e5bd95d71443969fa6246cab0fbd49b76cf07db253e89a6474a0073"
+      "hash": "c8b3945b552bd192272c3602f7dd29a9d4eff9b456f3a4ffa896caf43ae830e4"
     },
     "https://developer.apple.com/documentation/avfoundation/avurlasset/sidecarurl": {
       "file_path": "documentation/AVFoundation/avurlasset/sidecarurl.md",
@@ -22258,7 +22258,7 @@
     },
     "https://developer.apple.com/documentation/avfoundation/integrating-airplay-for-long-form-video-apps": {
       "file_path": "documentation/AVFoundation/integrating-airplay-for-long-form-video-apps.md",
-      "hash": "d424f4e637e96d72127c26da01d51b55c3b6242b4d9af71b68a54816e4674670"
+      "hash": "0fd7dba0a6d495d45d314dd39362333056ba465f2b8bf85aea491676a6f8676f"
     },
     "https://developer.apple.com/documentation/avfoundation/linear-pcm-format-settings": {
       "file_path": "documentation/AVFoundation/linear-pcm-format-settings.md",
@@ -22410,7 +22410,7 @@
     },
     "https://developer.apple.com/documentation/avfoundation/supporting-remote-interactions-in-tvos": {
       "file_path": "documentation/AVFoundation/supporting-remote-interactions-in-tvos.md",
-      "hash": "3343d99068d421769d235dfd630ca60c91171d3d5fa1f168f2c27892ac47c356"
+      "hash": "58c8bcce6e3595b04b188ab3a10ca7bed901482d17ddcd8ac4012ae13f437119"
     },
     "https://developer.apple.com/documentation/avfoundation/system-video-effects-and-microphone-modes": {
       "file_path": "documentation/AVFoundation/system-video-effects-and-microphone-modes.md",
@@ -22430,7 +22430,7 @@
     },
     "https://developer.apple.com/documentation/avfoundation/using-avfoundation-to-play-and-persist-http-live-streams": {
       "file_path": "documentation/AVFoundation/using-avfoundation-to-play-and-persist-http-live-streams.md",
-      "hash": "98c988b6ba7e25772c52b75c7ef42a260c4266c7611b95e43b1319692e8c015e"
+      "hash": "6d8e8d84cc4884b727cd3775aae87a358fa44e4282b27d0b047be5d699701681"
     },
     "https://developer.apple.com/documentation/avfoundation/using-hevc-video-with-alpha": {
       "file_path": "documentation/AVFoundation/using-hevc-video-with-alpha.md",
@@ -22450,7 +22450,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/AVFoundation.json": {
       "file_path": "documentation/AVFoundation/AVFoundation.md",
-      "hash": "8efbea26719ac55a548e6c36a42f0537b2c85832c59b1123f423e2a149aa2315"
+      "hash": "9c0fa74b01493dc4ea6be8c58b4d2867566fbc1eaba6f33f3f6ab3910abe59d9"
     },
     "https://developer.apple.com/tutorials/data/documentation/avfoundation/1805461-init.json": {
       "file_path": "documentation/AVFoundation/api-1805461-init.md",
@@ -25634,7 +25634,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/avfoundation/avcambarcode-detecting-barcodes-and-faces.json": {
       "file_path": "documentation/AVFoundation/avcambarcode-detecting-barcodes-and-faces.md",
-      "hash": "19d90e3309a6246ac3989b7f743587feeb08994e676a3070c1d64dfe4f1968ae"
+      "hash": "49bfda7b8022e261f7e1dd0fee98e8666763d823eb2db928989f4a44dc74d9d9"
     },
     "https://developer.apple.com/tutorials/data/documentation/avfoundation/avcameracalibrationdata.json": {
       "file_path": "documentation/AVFoundation/avcameracalibrationdata.md",
@@ -34622,7 +34622,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/avfoundation/avmetadataidentifier.json": {
       "file_path": "documentation/AVFoundation/avmetadataidentifier.md",
-      "hash": "5df02c35d35b9c427deb10d9e842fb5cd1dd66a85dcc015f78d91951a1c634d1"
+      "hash": "b68242194ab2350caa7c21b652ca7ff2ce1ab8cb77c74f952f2b663674e16065"
     },
     "https://developer.apple.com/tutorials/data/documentation/avfoundation/avmetadataidentifier/commonidentifieraccessibilitydescription.json": {
       "file_path": "documentation/AVFoundation/avmetadataidentifier/commonidentifieraccessibilitydescription.md",
@@ -35174,11 +35174,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/avfoundation/avmetadataidentifier/isouserdataaudiostreamloudness.json": {
       "file_path": "documentation/AVFoundation/avmetadataidentifier/isouserdataaudiostreamloudness.md",
-      "hash": "1431b61024fdfeba117665bbceb87f352ba8de20a403c6e053250c71a8c6566f"
+      "hash": "522188481a1a031d36383e7ad3149b5bdbf18fc6912cb55a9fe065e92823d757"
     },
     "https://developer.apple.com/tutorials/data/documentation/avfoundation/avmetadataidentifier/isouserdatacontenttypeforloudnesscontrol.json": {
       "file_path": "documentation/AVFoundation/avmetadataidentifier/isouserdatacontenttypeforloudnesscontrol.md",
-      "hash": "d53755916eae81f4910129be633a0c21841f62e4f49b6274352d66c7517e24eb"
+      "hash": "54df2ceb9483db98ddb450eaaac3df00b6a7d19fa24648a6d1aa28efbce8d2a4"
     },
     "https://developer.apple.com/tutorials/data/documentation/avfoundation/avmetadataidentifier/isouserdatacopyright.json": {
       "file_path": "documentation/AVFoundation/avmetadataidentifier/isouserdatacopyright.md",
@@ -35678,7 +35678,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/avfoundation/avmetadataidentifier/quicktimeuserdataaudiostreamloudness.json": {
       "file_path": "documentation/AVFoundation/avmetadataidentifier/quicktimeuserdataaudiostreamloudness.md",
-      "hash": "dd7290c2ffc2d227808e0f9370eeb064c6a26080113f24abe03d15d614497826"
+      "hash": "0604b0bbe73031b1ce25667d70c006f47e560ae7944ce2df1d6eacf84d9e61c6"
     },
     "https://developer.apple.com/tutorials/data/documentation/avfoundation/avmetadataidentifier/quicktimeuserdataauthor.json": {
       "file_path": "documentation/AVFoundation/avmetadataidentifier/quicktimeuserdataauthor.md",
@@ -35698,7 +35698,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/avfoundation/avmetadataidentifier/quicktimeuserdatacontenttypeforloudnesscontrol.json": {
       "file_path": "documentation/AVFoundation/avmetadataidentifier/quicktimeuserdatacontenttypeforloudnesscontrol.md",
-      "hash": "fc00b359ca8feff6ef4c9b6fcfa6117fd8ec60c85a073563609c09535c18bed2"
+      "hash": "91513cb7c00b0c54ae2f4f42f9628269e6aafb2d78460b2640550b9c508cc97d"
     },
     "https://developer.apple.com/tutorials/data/documentation/avfoundation/avmetadataidentifier/quicktimeuserdatacopyright.json": {
       "file_path": "documentation/AVFoundation/avmetadataidentifier/quicktimeuserdatacopyright.md",
@@ -37938,7 +37938,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/avfoundation/avmulticampip-capturing-from-multiple-cameras.json": {
       "file_path": "documentation/AVFoundation/avmulticampip-capturing-from-multiple-cameras.md",
-      "hash": "497402b9ce528465351b237368f706ea712f281648f1fa52e6de1e8de802e805"
+      "hash": "a881c1f4ef30591befa3d1f3faa8e42bc0443fac7ed9ffb6ac215fdfe0cfe3cc"
     },
     "https://developer.apple.com/tutorials/data/documentation/avfoundation/avmutableassetdownloadstoragemanagementpolicy.json": {
       "file_path": "documentation/AVFoundation/avmutableassetdownloadstoragemanagementpolicy.md",
@@ -43202,7 +43202,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/avfoundation/avurlasset.json": {
       "file_path": "documentation/AVFoundation/avurlasset.md",
-      "hash": "20dff8710664b27543f7063d05d4979f443ff501c0a9355b478a22d33ee5c05d"
+      "hash": "72e28e7a1c2aaf928dd3b1a0da3ea2f2cf81a5158f3ddf3703a7ab317fbd7b40"
     },
     "https://developer.apple.com/tutorials/data/documentation/avfoundation/avurlasset/assetcache.json": {
       "file_path": "documentation/AVFoundation/avurlasset/assetcache.md",
@@ -43266,7 +43266,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/avfoundation/avurlasset/setupconnection(for:options:completionhandler:).json": {
       "file_path": "documentation/AVFoundation/avurlasset/setupconnection(for,options,completionhandler).md",
-      "hash": "21ae44690e5bd95d71443969fa6246cab0fbd49b76cf07db253e89a6474a0073"
+      "hash": "c8b3945b552bd192272c3602f7dd29a9d4eff9b456f3a4ffa896caf43ae830e4"
     },
     "https://developer.apple.com/tutorials/data/documentation/avfoundation/avurlasset/sidecarurl.json": {
       "file_path": "documentation/AVFoundation/avurlasset/sidecarurl.md",
@@ -44706,7 +44706,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/avfoundation/integrating-airplay-for-long-form-video-apps.json": {
       "file_path": "documentation/AVFoundation/integrating-airplay-for-long-form-video-apps.md",
-      "hash": "d424f4e637e96d72127c26da01d51b55c3b6242b4d9af71b68a54816e4674670"
+      "hash": "0fd7dba0a6d495d45d314dd39362333056ba465f2b8bf85aea491676a6f8676f"
     },
     "https://developer.apple.com/tutorials/data/documentation/avfoundation/linear-pcm-format-settings.json": {
       "file_path": "documentation/AVFoundation/linear-pcm-format-settings.md",
@@ -44858,7 +44858,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/avfoundation/supporting-remote-interactions-in-tvos.json": {
       "file_path": "documentation/AVFoundation/supporting-remote-interactions-in-tvos.md",
-      "hash": "3343d99068d421769d235dfd630ca60c91171d3d5fa1f168f2c27892ac47c356"
+      "hash": "58c8bcce6e3595b04b188ab3a10ca7bed901482d17ddcd8ac4012ae13f437119"
     },
     "https://developer.apple.com/tutorials/data/documentation/avfoundation/system-video-effects-and-microphone-modes.json": {
       "file_path": "documentation/AVFoundation/system-video-effects-and-microphone-modes.md",
@@ -44878,7 +44878,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/avfoundation/using-avfoundation-to-play-and-persist-http-live-streams.json": {
       "file_path": "documentation/AVFoundation/using-avfoundation-to-play-and-persist-http-live-streams.md",
-      "hash": "98c988b6ba7e25772c52b75c7ef42a260c4266c7611b95e43b1319692e8c015e"
+      "hash": "6d8e8d84cc4884b727cd3775aae87a358fa44e4282b27d0b047be5d699701681"
     },
     "https://developer.apple.com/tutorials/data/documentation/avfoundation/using-hevc-video-with-alpha.json": {
       "file_path": "documentation/AVFoundation/using-hevc-video-with-alpha.md",

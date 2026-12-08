@@ -22,26 +22,39 @@ Assets can have multiple representations, for example a photo which was captured
 
 ## Topics
 
-### Constants
-- [Property Keys](./property-keys.md)
-  Constants for the keys for the properties you can get from an asset.
-- [Invalid Property Value](./invalid-property-value.md)
-  A constant to indicate that a property accessed by `ALAsset/value(forProperty:)` is invalid.
-- [Asset Types](./asset-types.md)
-  Constants that specify the type of an asset.
-### Instance Properties
-- [editable](./alasset/editable.md)
-- [originalAsset](./alasset/originalasset.md)
-### Instance Methods
-- [- aspectRatioThumbnail](./alasset/aspectratiothumbnail.md)
-- [- defaultRepresentation](./alasset/defaultrepresentation.md)
-- [- representationForUTI:](./alasset/representationforuti_.md)
-- [- setImageData:metadata:completionBlock:](./alasset/setimagedata_metadata_completionblock_.md)
-- [- setVideoAtPath:completionBlock:](./alasset/setvideoatpath_completionblock_.md)
-- [- thumbnail](./alasset/thumbnail.md)
+### Asset properties
 - [- valueForProperty:](./alasset/valueforproperty_.md)
+  Returns the value for a given property.
+- [editable](./alasset/editable.md)
+  Indicates whether the asset is editable.
+- [originalAsset](./alasset/originalasset.md)
+  The original version of the asset.
+### Accessing representations
+- [- defaultRepresentation](./alasset/defaultrepresentation.md)
+  Returns an asset representation object for the default representation.
+- [- representationForUTI:](./alasset/representationforuti_.md)
+  Returns an asset representation object for a given representation UTI.
+- [- thumbnail](./alasset/thumbnail.md)
+  Returns a thumbnail representation of the asset.
+- [- aspectRatioThumbnail](./alasset/aspectratiothumbnail.md)
+  Returns an aspect ratio thumbnail of the asset.
+### Setting new image and video data
+- [- setImageData:metadata:completionBlock:](./alasset/setimagedata_metadata_completionblock_.md)
+  Replaces the image data in the receiver with given image data
+- [- setVideoAtPath:completionBlock:](./alasset/setvideoatpath_completionblock_.md)
+  Replaces the video data in receiver with the video at a given URL.
+### Saving to the Saved Photos album
 - [- writeModifiedImageDataToSavedPhotosAlbum:metadata:completionBlock:](./alasset/writemodifiedimagedatatosavedphotosalbum_metadata_completionblock_.md)
+  Saves image data to the Saved Photos album.
 - [- writeModifiedVideoAtPathToSavedPhotosAlbum:completionBlock:](./alasset/writemodifiedvideoatpathtosavedphotosalbum_completionblock_.md)
+  Saves the video at a specified path to the Saved Photos album.
+### Constants
+- [Property keys](./property-keys.md)
+  Constants for the keys for the properties you can get from an asset.
+- [Invalid property value](./invalid-property-value.md)
+  A constant to indicate that a property accessed by [`valueForProperty:`](./alasset/valueforproperty_.md) is invalid.
+- [Asset types](./asset-types.md)
+  Constants that specify the type of an asset.
 
 ## Relationships
 

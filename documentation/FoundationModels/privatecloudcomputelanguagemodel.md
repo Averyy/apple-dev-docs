@@ -45,27 +45,28 @@ Before using the model, verify its availability. Model availability depends on w
 ### Creating an instance
 - [convenience init()](./privatecloudcomputelanguagemodel/init%28%29.md)
   Creates a Private Cloud Compute language model instance.
-### Inspecting the availability
+- [com.apple.developer.private-cloud-compute](../BundleResources/entitlements/com.apple.developer.private-cloud-compute.md)
+  A Boolean value that indicates whether the app can use Private Cloud Compute.
+### Checking model availability
 - [var isAvailable: Bool](./privatecloudcomputelanguagemodel/isavailable.md)
   A Boolean value that indicates whether the system is entirely ready.
 - [var availability: PrivateCloudComputeLanguageModel.Availability](./privatecloudcomputelanguagemodel/availability-swift.property.md)
   The availability of the language model.
 - [PrivateCloudComputeLanguageModel.Availability](./privatecloudcomputelanguagemodel/availability-swift.enum.md)
   The availability status for a specific PCC language model.
-### Getting the quota
+### Getting quota usage
 - [var quotaUsage: PrivateCloudComputeLanguageModel.QuotaUsage](./privatecloudcomputelanguagemodel/quotausage-swift.property.md)
   The usage quota for this model.
 - [PrivateCloudComputeLanguageModel.QuotaUsage](./privatecloudcomputelanguagemodel/quotausage-swift.struct.md)
   The usage quota state for a Private Cloud Compute language model.
-### Accessing the context size
+### Inspecting model capabilities
 - [var contextSize: Int](./privatecloudcomputelanguagemodel/contextsize.md)
   The maximum context size in tokens supported by the model.
-### Handling language and locales
 - [var supportedLanguages: Set<Locale.Language>](./privatecloudcomputelanguagemodel/supportedlanguages.md)
   Languages that the model supports.
 - [func supportsLocale(Locale) async throws -> Bool](./privatecloudcomputelanguagemodel/supportslocale%28_%29.md)
   Returns a Boolean value that indicates whether the given locale is supported by the model.
-### Accessing the error
+### Handling errors
 - [PrivateCloudComputeLanguageModel.Error](./privatecloudcomputelanguagemodel/error.md)
   Errors that may occur when using Private Cloud Compute.
 ### Default Implementations
@@ -86,8 +87,12 @@ Before using the model, verify its availability. Model availability depends on w
 ### Apple Foundation Models
 - [Detecting available Apple Foundation Models](./detecting-available-apple-foundation-models.md)
   Discover which Apple Foundation Models your app can use across devices and platforms.
+- [Adding server-side intelligence with Private Cloud Compute](./adding-server-side-intelligence-with-private-cloud-compute.md)
+  Access a larger context window and stronger reasoning by routing session requests through Private Cloud Compute.
 - [class SystemLanguageModel](./systemlanguagemodel.md)
   An on-device Apple Foundation Model capable of text generation tasks.
+- [com.apple.developer.private-cloud-compute](../BundleResources/entitlements/com.apple.developer.private-cloud-compute.md)
+  A Boolean value that indicates whether the app can use Private Cloud Compute.
 
 
 ---

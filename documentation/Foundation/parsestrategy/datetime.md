@@ -55,6 +55,12 @@ let meetingDate = Date()
 meetingDate.formatted(.dateTime)) // 10/28/2020, 12:13 AM
 ```
 
+## See Also
+
+### Commonly-used format styles
+- [static var iso8601: Date.ISO8601FormatStyle](./iso8601-8z0au.md)
+  A style for formatting a date in accordance with the ISO-8601 standard.
+
 
 ---
 

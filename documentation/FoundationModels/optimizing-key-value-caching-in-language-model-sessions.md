@@ -170,19 +170,13 @@ For more information about profiling and optimization techniques with Instrument
 
 ## See Also
 
-### Custom language model provider
-- [Running a Core AI model in a Foundation Models session](./running-a-core-ai-model-in-a-foundation-models-session.md)
-  Send requests on device to an open source model you export with Core AI to get a consistent API experience.
-- [protocol LanguageModel](./languagemodel.md)
-  A protocol that you use to interface with a model.
-- [struct LanguageModelCapabilities](./languagemodelcapabilities.md)
-  A set of capabilities that a language model provides.
-- [protocol LanguageModelExecutor](./languagemodelexecutor.md)
-  A protocol that defines the interface for responding to session requests.
-- [struct LanguageModelExecutorGenerationChannel](./languagemodelexecutorgenerationchannel.md)
-  A type you use to send model output deltas and updates to the framework.
-- [struct LanguageModelExecutorGenerationRequest](./languagemodelexecutorgenerationrequest.md)
-  A type that contains the details for a generation request.
+### Quality and performance
+- [Analyzing the runtime performance of your Foundation Models app](./analyzing-the-runtime-performance-of-your-foundation-models-app.md)
+  Measure how prompts, responses, and tool calls affect token consumption and response times in Instruments.
+- [Evaluating prompts to measure performance and improve model responses](./evaluating-prompts-to-measure-performance-and-improve-model-responses.md)
+  Systematically measure and improve the quality of your prompts by using structured evaluation.
+- [Evaluating language model responses](../Evaluations/evaluating-language-model-responses.md)
+  Build an evaluation that runs your intelligence-powered feature against samples and scores each response.
 
 
 ---

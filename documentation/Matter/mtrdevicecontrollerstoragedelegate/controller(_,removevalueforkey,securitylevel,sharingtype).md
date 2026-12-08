@@ -5,6 +5,8 @@
 **Role**: Instance Method  
 **Required**: Yes
 
+Remove the stored value for the given key.  Returns whether the remove succeeded.
+
 **Availability**:
 - iOS 17.6+
 - iPadOS 17.6+

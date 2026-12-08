@@ -28,6 +28,8 @@ If the error doesn’t involve cancellation of a background task, this property 
 ## See Also
 
 ### Error details
+- [var errorCode: Int](./errorcode.md)
+- [var errorUserInfo: [String : Any]](./erroruserinfo.md)
 - [var failingURL: URL?](./failingurl.md)
   The URL which caused a load to fail.
 - [var failureURLPeerTrust: SecTrust?](./failureurlpeertrust.md)

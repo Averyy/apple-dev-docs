@@ -9,7 +9,7 @@ A static property that allows you to access the distance enumeration.
 **Availability**:
 - MapKit JS 5.13+ - Deprecated in 6.0
 
-> **Deprecated**: Please use mapkit.DistanceUnitSystem instead.
+> **Deprecated**: Use [`DistanceUnitSystem`](../mapkit/distanceunitsystem.md) instead.
 
 ## Declaration
 

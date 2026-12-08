@@ -2,7 +2,7 @@
 
 **Framework**: AVFAudio  
 **Role**: Sample Code  
-**Download**: [CreatingCustomAudioEffects.zip](https://docs-assets.developer.apple.com/published/01d31f3fd2d8/CreatingCustomAudioEffects.zip)
+**Download**: [CreatingCustomAudioEffects.zip](https://docs-assets.developer.apple.com/published/f93d437650e8/CreatingCustomAudioEffects.zip)
 
 Add custom audio-effect processing to apps like Logic Pro X and GarageBand by creating Audio Unit (AU) plug-ins.
 
@@ -11,7 +11,7 @@ Add custom audio-effect processing to apps like Logic Pro X and GarageBand by cr
 - iPadOS 17.0+
 - Mac Catalyst 17.0+
 - macOS 14.0+
-- Xcode 15.4+
+- Xcode 27.0+
 
 ## Overview
 

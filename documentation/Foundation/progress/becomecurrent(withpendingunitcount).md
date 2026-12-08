@@ -40,6 +40,8 @@ Use this method to build a tree of progress objects, as [Reporting Progress for 
 ### Accessing the Current Progress Object
 - [class func current() -> Progress?](./current%28%29.md)
   Returns the progress instance, if any.
+- [func addChild(Progress, withPendingUnitCount: Int64)](./addchild%28_,withpendingunitcount%29-9yrs3.md)
+  Adds a process object as a suboperation of a progress tree.
 - [func performAsCurrent<ReturnType>(withPendingUnitCount: Int64, using: () throws -> ReturnType) rethrows -> ReturnType](./performascurrent%28withpendingunitcount,using%29.md)
   Retrieves the current thread’s progress object, executes the specified block, and increments the progress object by the specified units of work.
 - [func resignCurrent()](./resigncurrent%28%29.md)

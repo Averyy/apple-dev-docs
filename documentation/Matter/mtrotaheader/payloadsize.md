@@ -4,6 +4,8 @@
 **Kind**: property  
 **Role**: Instance Property
 
+The size of the actual image payload, which follows the header in the OTA file.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

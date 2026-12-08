@@ -61,7 +61,7 @@ If you know that a certificate comes unaltered from its sender, you can be confi
   Retrieves the policies used by a given trust management object.
 - [func SecTrustCopyProperties(SecTrust) -> CFArray?](./sectrustcopyproperties%28_%29.md)
   Returns an array containing the properties of a trust object.
-### Advanced Trust Configuation
+### Advanced Trust Configuration
 - [Configuring a Trust](./configuring-a-trust.md)
   Work around a recoverable trust failure.
 - [func SecTrustSetVerifyDate(SecTrust, CFDate) -> OSStatus](./sectrustsetverifydate%28_,_%29.md)
@@ -111,6 +111,13 @@ If you know that a certificate comes unaltered from its sender, you can be confi
   The trust settings domains.
 - [kSecTrustSettingsDefaultRootCertSetting](./ksectrustsettingsdefaultrootcertsetting.md)
   A value indicating the default root certificate trust settings when used as a certificate object in a trust settings API function.
+### 2-QWAC
+- [func SecTrustCreateAndVerifyQWACTLSBinding(CFData, SecTrust, UnsafeMutablePointer<CFError?>?) -> SecTrust?](./sectrustcreateandverifyqwactlsbinding%28_,_,_%29.md)
+  Validates a 2-QWAC TLS certificate binding against an established TLS connection, and returns an evaluated trust object for the 2-QWAC.
+- [enum SecQWACTLSBindingError](./secqwactlsbindingerror.md)
+  Error codes specific to 2-QWAC (qualified website authentication certificate) binding verification.
+- [let kSecQWACTLSBindingErrorDomain: CFString](./ksecqwactlsbindingerrordomain.md)
+  The `CFError` domain for errors that `SecTrustCreateAndVerifyQWACTLSBinding(_:_:_:)` returns.
 ### Legacy Symbols
 - [func SecTrustEvaluate(SecTrust, UnsafeMutablePointer<SecTrustResultType>) -> OSStatus](./sectrustevaluate%28_,_%29.md)
   Evaluates trust for the specified certificate and policies.

@@ -19,6 +19,16 @@
 typealias Group = DynamicInstructionsGroup
 ```
 
+## See Also
+
+### Implementing dynamic instructions
+- [var body: Self.Body](./body-swift.property.md)
+  The content of the dynamic instructions.
+- [associatedtype Body : DynamicInstructions](./body-swift.associatedtype.md)
+  The type of dynamic instructions that represent these instructions.
+- [DynamicInstructions.ForEach](./foreach.md)
+  A shorthand for producing content for each element of a collection.
+
 
 ---
 

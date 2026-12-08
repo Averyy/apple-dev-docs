@@ -4,6 +4,8 @@
 **Kind**: init  
 **Role**: Initializer
 
+Get an MTRDevice object representing a device with a specific node ID associated with a specific controller.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -22,6 +24,10 @@ init(nodeID: NSNumber, controller: MTRDeviceController)
 ```objc
 + (MTRDevice *) deviceWithNodeID:(NSNumber *) nodeID controller:(MTRDeviceController *) controller;
 ```
+
+## Discussion
+
+MTRDevice objects are stateful, and callers should hold on to the MTRDevice while they are using it.
 
 
 ---

@@ -27,13 +27,16 @@ class MTRAccessGrant
 
 ### Initializers
 - [init(forAllNodesWith: MTRAccessControlEntryPrivilege)](./mtraccessgrant/init%28forallnodeswith%29.md)
+  Grant access to any node on the fabric, as long as it’s communicating with us over a unicast authenticated channel.
 - [init?(forCASEAuthenticatedTag: NSNumber, privilege: MTRAccessControlEntryPrivilege)](./mtraccessgrant/init%28forcaseauthenticatedtag,privilege%29.md)
 - [init?(forGroupID: NSNumber, privilege: MTRAccessControlEntryPrivilege)](./mtraccessgrant/init%28forgroupid,privilege%29.md)
 - [init?(forNodeID: NSNumber, privilege: MTRAccessControlEntryPrivilege)](./mtraccessgrant/init%28fornodeid,privilege%29.md)
+  Grant access at the provided level to a specific node on the fabric.  The provided nodeID must be an operational node identifier.
 - [init(forAllNodesWithPrivilege: MTRAccessControlEntryPrivilege)](./mtraccessgrant/init%28forallnodeswithprivilege%29.md)
 ### Instance Properties
 - [var authenticationMode: MTRAccessControlEntryAuthMode](./mtraccessgrant/authenticationmode.md)
 - [var grantedPrivilege: MTRAccessControlEntryPrivilege](./mtraccessgrant/grantedprivilege.md)
+  The privilege that has been granted
 - [var subjectID: NSNumber?](./mtraccessgrant/subjectid.md)
 
 ## Relationships

@@ -30,7 +30,9 @@ class MTRThermostatClusterSetWeeklyScheduleParams
 - [var modeForSequence: NSNumber](./mtrthermostatclustersetweeklyscheduleparams/modeforsequence.md)
 - [var numberOfTransitionsForSequence: NSNumber](./mtrthermostatclustersetweeklyscheduleparams/numberoftransitionsforsequence.md)
 - [var serverSideProcessingTimeout: NSNumber?](./mtrthermostatclustersetweeklyscheduleparams/serversideprocessingtimeout.md)
+  Controls how much time, in seconds, we will allow for the server to process the command.
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrthermostatclustersetweeklyscheduleparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 - [var transitions: [Any]](./mtrthermostatclustersetweeklyscheduleparams/transitions.md)
 
 ## Relationships

@@ -361,6 +361,8 @@ Specify `com.apple.applicationaccess` as the payload type.
   **Default**: `true`
 - `allowContentCaching` (boolean): If `false`, the system disables content caching. This restriction is not supported on the user channel.
 
+  For declarative management, use the `DenyActivation` key in the `com.apple.configuration.content-cache.settings` configuration, which is the inverse of this restriction.
+
   Available: macOS 10.13+
 
   **Default**: `true`

@@ -23,9 +23,9 @@ init(stringInterpolation: String.LocalizationValue.StringInterpolation)
 
 ## Discussion
 
-To create a localized string key from a string interpolation, use the `\()` string interpolation syntax. Swift matches the parameter types in the expression to one of the `appendInterpolation` methods in `LocalizedStringResource/StringInterpolation`.
+To create a localized string key from a string interpolation, use the `\()` string interpolation syntax. Swift matches the parameter types in the expression to one of the `appendInterpolation` methods in `String.LocalizationValue.StringInterpolation`.
 
-This initializer uses the default values from `LocalizedStringResource/init(_:table:locale:bundle:comment:)` for the `table`, `locale`, `bundle`, and `comment`.
+This initializer uses the default values from [`init(_:table:locale:bundle:comment:)`](./init%28_,table,locale,bundle,comment%29-69k32.md) for the `table`, `locale`, `bundle`, and `comment`.
 
 ## Parameters
 

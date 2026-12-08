@@ -20,7 +20,7 @@ In iOS 6.0 and later, the user information dictionary describes what changed:
 
 - If the user information dictionary is `nil`, reload all assets and asset groups.
 - If the user information dictionary an empty dictionary, there is no need to reload assets and asset groups.
-- If the user information dictionary is not empty, reload the effected assets and asset groups. For the keys used, see [Notification Keys](./notification-keys.md).
+- If the user information dictionary is not empty, reload the effected assets and asset groups. For the keys used, see [Notification keys](./notification-keys.md).
 
 This notification is sent on an arbitrary thread.
 

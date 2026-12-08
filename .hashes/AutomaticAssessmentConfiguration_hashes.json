@@ -70,7 +70,7 @@
     },
     "https://developer.apple.com/documentation/automaticassessmentconfiguration/aeassessmentapplication": {
       "file_path": "documentation/AutomaticAssessmentConfiguration/aeassessmentapplication.md",
-      "hash": "ee6268e13e67053caff577bfd20fa143f3a76ec288cfd8609d4af85d30a0244b"
+      "hash": "5bf0c4a1f112a1546630bd4a972a9875af59142d4b2328d01c1ffb3b0c08485f"
     },
     "https://developer.apple.com/documentation/automaticassessmentconfiguration/aeassessmentapplication/bundleidentifier": {
       "file_path": "documentation/AutomaticAssessmentConfiguration/aeassessmentapplication/bundleidentifier.md",
@@ -138,7 +138,7 @@
     },
     "https://developer.apple.com/documentation/automaticassessmentconfiguration/aeassessmentconfiguration": {
       "file_path": "documentation/AutomaticAssessmentConfiguration/aeassessmentconfiguration.md",
-      "hash": "771b10ee819fcebe2f5215784238354719479b2c26c22300725e94254e15ffea"
+      "hash": "d1c30ffb85e5fa4143ed9be4c7b2674dbba75dd6a94929987ec84d634cf6edbb"
     },
     "https://developer.apple.com/documentation/automaticassessmentconfiguration/aeassessmentconfiguration/allowedapplemenuitems": {
       "file_path": "documentation/AutomaticAssessmentConfiguration/aeassessmentconfiguration/allowedapplemenuitems.md",
@@ -310,7 +310,7 @@
     },
     "https://developer.apple.com/documentation/automaticassessmentconfiguration/aeassessmentconfiguration/configurationsbyapplication": {
       "file_path": "documentation/AutomaticAssessmentConfiguration/aeassessmentconfiguration/configurationsbyapplication.md",
-      "hash": "2e26023e300887cc2c0491187c6f960bf4f234f58e51deb18a4363fe5a06e42d"
+      "hash": "502b5811285e86bc8c407fccc23c5903d04f0e32884b59e7fcee3f798b85342a"
     },
     "https://developer.apple.com/documentation/automaticassessmentconfiguration/aeassessmentconfiguration/configurationsbybinaryexecutable": {
       "file_path": "documentation/AutomaticAssessmentConfiguration/aeassessmentconfiguration/configurationsbybinaryexecutable.md",
@@ -318,11 +318,11 @@
     },
     "https://developer.apple.com/documentation/automaticassessmentconfiguration/aeassessmentconfiguration/mainparticipantconfiguration": {
       "file_path": "documentation/AutomaticAssessmentConfiguration/aeassessmentconfiguration/mainparticipantconfiguration.md",
-      "hash": "a9954c433ceb06293beae8fc7c6ed93bd99d9cb1e39b9580f2c8d56b38cab1dd"
+      "hash": "90f2b29fe9328bc56a235a9c71a4523b3a51d9f6af8e3e56db670234a3c5b1d6"
     },
     "https://developer.apple.com/documentation/automaticassessmentconfiguration/aeassessmentconfiguration/remove(_:)-313bq": {
       "file_path": "documentation/AutomaticAssessmentConfiguration/aeassessmentconfiguration/remove(_)-313bq.md",
-      "hash": "ed4367e3e8f7b971ee0feaca05882ba705ec72119f51a876aad6fdcb1d528924"
+      "hash": "91b78bebcbea15a58e207d0949ccca042e635cefc3d7ce7e92f5c66156d37880"
     },
     "https://developer.apple.com/documentation/automaticassessmentconfiguration/aeassessmentconfiguration/remove(_:)-9pylg": {
       "file_path": "documentation/AutomaticAssessmentConfiguration/aeassessmentconfiguration/remove(_)-9pylg.md",
@@ -354,11 +354,11 @@
     },
     "https://developer.apple.com/documentation/automaticassessmentconfiguration/aeassessmentconfiguration/setconfiguration(_:for:)-2tjgb": {
       "file_path": "documentation/AutomaticAssessmentConfiguration/aeassessmentconfiguration/setconfiguration(_,for)-2tjgb.md",
-      "hash": "93b5c2fa230d897a2f52b7ff6e35b48f8dffb48ff38fa8629a201240a6f2ee9c"
+      "hash": "dbe492300be328c1d4627883def3f3ba238ee6eee45001a3ae4fd21d8c02bfd0"
     },
     "https://developer.apple.com/documentation/automaticassessmentconfiguration/aeassessmenterror": {
       "file_path": "documentation/AutomaticAssessmentConfiguration/aeassessmenterror.md",
-      "hash": "578fdc1813b15f030b662f17f9267a58090aa33aaaaf31ec4574213c5032fa57"
+      "hash": "d12ec3d83280eaa6c4bf7b71288d835336fa25c2942f306bad2a611072f14db4"
     },
     "https://developer.apple.com/documentation/automaticassessmentconfiguration/aeassessmenterror/code": {
       "file_path": "documentation/AutomaticAssessmentConfiguration/aeassessmenterror/code.md",
@@ -394,7 +394,7 @@
     },
     "https://developer.apple.com/documentation/automaticassessmentconfiguration/aeassessmenterror/errordomain": {
       "file_path": "documentation/AutomaticAssessmentConfiguration/aeassessmenterror/errordomain.md",
-      "hash": "9cdeb8129357a3b6b6277e07683665c12da3a199ddb39c5e8ee607c84428d76c"
+      "hash": "71c03c771f84ee1d6ae3cd88e9ac782b2d1a9dc4658f87461f42864c202b9dc6"
     },
     "https://developer.apple.com/documentation/automaticassessmentconfiguration/aeassessmenterror/multipleparticipantsnotsupported": {
       "file_path": "documentation/AutomaticAssessmentConfiguration/aeassessmenterror/multipleparticipantsnotsupported.md",
@@ -426,7 +426,7 @@
     },
     "https://developer.apple.com/documentation/automaticassessmentconfiguration/aeassessmentparticipantconfiguration": {
       "file_path": "documentation/AutomaticAssessmentConfiguration/aeassessmentparticipantconfiguration.md",
-      "hash": "f16feef12590400bbf2b387c4248a1a67f5b820e47c263a739c925de83f18e50"
+      "hash": "324c9990fc8bfe7e33f48444dc4c71918d4afc2fb75b62fc004de6057e2fe212"
     },
     "https://developer.apple.com/documentation/automaticassessmentconfiguration/aeassessmentparticipantconfiguration/allowedmenuitemlanguageidentifiers": {
       "file_path": "documentation/AutomaticAssessmentConfiguration/aeassessmentparticipantconfiguration/allowedmenuitemlanguageidentifiers.md",
@@ -694,7 +694,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/automaticassessmentconfiguration/aeassessmentapplication.json": {
       "file_path": "documentation/AutomaticAssessmentConfiguration/aeassessmentapplication.md",
-      "hash": "ee6268e13e67053caff577bfd20fa143f3a76ec288cfd8609d4af85d30a0244b"
+      "hash": "5bf0c4a1f112a1546630bd4a972a9875af59142d4b2328d01c1ffb3b0c08485f"
     },
     "https://developer.apple.com/tutorials/data/documentation/automaticassessmentconfiguration/aeassessmentapplication/bundleidentifier.json": {
       "file_path": "documentation/AutomaticAssessmentConfiguration/aeassessmentapplication/bundleidentifier.md",
@@ -762,7 +762,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/automaticassessmentconfiguration/aeassessmentconfiguration.json": {
       "file_path": "documentation/AutomaticAssessmentConfiguration/aeassessmentconfiguration.md",
-      "hash": "771b10ee819fcebe2f5215784238354719479b2c26c22300725e94254e15ffea"
+      "hash": "d1c30ffb85e5fa4143ed9be4c7b2674dbba75dd6a94929987ec84d634cf6edbb"
     },
     "https://developer.apple.com/tutorials/data/documentation/automaticassessmentconfiguration/aeassessmentconfiguration/allowedapplemenuitems.json": {
       "file_path": "documentation/AutomaticAssessmentConfiguration/aeassessmentconfiguration/allowedapplemenuitems.md",
@@ -934,7 +934,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/automaticassessmentconfiguration/aeassessmentconfiguration/configurationsbyapplication.json": {
       "file_path": "documentation/AutomaticAssessmentConfiguration/aeassessmentconfiguration/configurationsbyapplication.md",
-      "hash": "2e26023e300887cc2c0491187c6f960bf4f234f58e51deb18a4363fe5a06e42d"
+      "hash": "502b5811285e86bc8c407fccc23c5903d04f0e32884b59e7fcee3f798b85342a"
     },
     "https://developer.apple.com/tutorials/data/documentation/automaticassessmentconfiguration/aeassessmentconfiguration/configurationsbybinaryexecutable.json": {
       "file_path": "documentation/AutomaticAssessmentConfiguration/aeassessmentconfiguration/configurationsbybinaryexecutable.md",
@@ -942,11 +942,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/automaticassessmentconfiguration/aeassessmentconfiguration/mainparticipantconfiguration.json": {
       "file_path": "documentation/AutomaticAssessmentConfiguration/aeassessmentconfiguration/mainparticipantconfiguration.md",
-      "hash": "a9954c433ceb06293beae8fc7c6ed93bd99d9cb1e39b9580f2c8d56b38cab1dd"
+      "hash": "90f2b29fe9328bc56a235a9c71a4523b3a51d9f6af8e3e56db670234a3c5b1d6"
     },
     "https://developer.apple.com/tutorials/data/documentation/automaticassessmentconfiguration/aeassessmentconfiguration/remove(_:)-313bq.json": {
       "file_path": "documentation/AutomaticAssessmentConfiguration/aeassessmentconfiguration/remove(_)-313bq.md",
-      "hash": "ed4367e3e8f7b971ee0feaca05882ba705ec72119f51a876aad6fdcb1d528924"
+      "hash": "91b78bebcbea15a58e207d0949ccca042e635cefc3d7ce7e92f5c66156d37880"
     },
     "https://developer.apple.com/tutorials/data/documentation/automaticassessmentconfiguration/aeassessmentconfiguration/remove(_:)-9pylg.json": {
       "file_path": "documentation/AutomaticAssessmentConfiguration/aeassessmentconfiguration/remove(_)-9pylg.md",
@@ -978,11 +978,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/automaticassessmentconfiguration/aeassessmentconfiguration/setconfiguration(_:for:)-2tjgb.json": {
       "file_path": "documentation/AutomaticAssessmentConfiguration/aeassessmentconfiguration/setconfiguration(_,for)-2tjgb.md",
-      "hash": "93b5c2fa230d897a2f52b7ff6e35b48f8dffb48ff38fa8629a201240a6f2ee9c"
+      "hash": "dbe492300be328c1d4627883def3f3ba238ee6eee45001a3ae4fd21d8c02bfd0"
     },
     "https://developer.apple.com/tutorials/data/documentation/automaticassessmentconfiguration/aeassessmenterror.json": {
       "file_path": "documentation/AutomaticAssessmentConfiguration/aeassessmenterror.md",
-      "hash": "578fdc1813b15f030b662f17f9267a58090aa33aaaaf31ec4574213c5032fa57"
+      "hash": "d12ec3d83280eaa6c4bf7b71288d835336fa25c2942f306bad2a611072f14db4"
     },
     "https://developer.apple.com/tutorials/data/documentation/automaticassessmentconfiguration/aeassessmenterror/code.json": {
       "file_path": "documentation/AutomaticAssessmentConfiguration/aeassessmenterror/code.md",
@@ -1018,7 +1018,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/automaticassessmentconfiguration/aeassessmenterror/errordomain.json": {
       "file_path": "documentation/AutomaticAssessmentConfiguration/aeassessmenterror/errordomain.md",
-      "hash": "9cdeb8129357a3b6b6277e07683665c12da3a199ddb39c5e8ee607c84428d76c"
+      "hash": "71c03c771f84ee1d6ae3cd88e9ac782b2d1a9dc4658f87461f42864c202b9dc6"
     },
     "https://developer.apple.com/tutorials/data/documentation/automaticassessmentconfiguration/aeassessmenterror/multipleparticipantsnotsupported.json": {
       "file_path": "documentation/AutomaticAssessmentConfiguration/aeassessmenterror/multipleparticipantsnotsupported.md",
@@ -1050,7 +1050,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/automaticassessmentconfiguration/aeassessmentparticipantconfiguration.json": {
       "file_path": "documentation/AutomaticAssessmentConfiguration/aeassessmentparticipantconfiguration.md",
-      "hash": "f16feef12590400bbf2b387c4248a1a67f5b820e47c263a739c925de83f18e50"
+      "hash": "324c9990fc8bfe7e33f48444dc4c71918d4afc2fb75b62fc004de6057e2fe212"
     },
     "https://developer.apple.com/tutorials/data/documentation/automaticassessmentconfiguration/aeassessmentparticipantconfiguration/allowedmenuitemlanguageidentifiers.json": {
       "file_path": "documentation/AutomaticAssessmentConfiguration/aeassessmentparticipantconfiguration/allowedmenuitemlanguageidentifiers.md",

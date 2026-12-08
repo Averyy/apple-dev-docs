@@ -21,11 +21,11 @@ convenience init(useCase: SystemLanguageModel.UseCase = .general, guardrails: Sy
 
 ## See Also
 
-### Creating a model for a use case
+### Accessing the model
+- [static var `default`: SystemLanguageModel](./default.md)
+  The base version of the model.
 - [SystemLanguageModel.UseCase](./usecase.md)
   A type that represents the use case for prompting.
-- [SystemLanguageModel.Guardrails](./guardrails.md)
-  A set of controls that flag sensitive content from model input and output.
 
 
 ---

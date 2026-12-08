@@ -36,6 +36,12 @@ struct MyInstructions: DynamicInstructions {
 }
 ```
 
+## See Also
+
+### Responding to events
+- [func onDeactivate(perform: sending () async -> Void) -> some DynamicInstructions](./ondeactivate%28perform%29.md)
+  Runs an action when these dynamic instructions become inactive.
+
 
 ---
 

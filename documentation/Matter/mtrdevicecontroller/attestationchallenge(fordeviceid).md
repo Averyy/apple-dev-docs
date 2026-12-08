@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Return the attestation challenge for the secure session of the device being commissioned.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -22,6 +24,10 @@ func attestationChallenge(forDeviceID deviceID: NSNumber) -> Data?
 ```objc
 - (NSData *) attestationChallengeForDeviceID:(NSNumber *) deviceID;
 ```
+
+## Discussion
+
+Attempts to retrieve the attestation challenge for a commissionee with the given Device ID. Returns nil if given Device ID does not match an active commissionee, or if a Secure Session is not availale.
 
 
 ---

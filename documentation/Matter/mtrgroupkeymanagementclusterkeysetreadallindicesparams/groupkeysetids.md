@@ -4,6 +4,8 @@
 **Kind**: property  
 **Role**: Instance Property
 
+This command used to incorrectly have a groupKeySetIDs field.
+
 **Availability**:
 - iOS 16.1+ - Deprecated in 17.0
 - iPadOS 16.1+ - Deprecated in 17.0

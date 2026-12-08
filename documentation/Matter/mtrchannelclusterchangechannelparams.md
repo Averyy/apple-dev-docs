@@ -28,7 +28,9 @@ class MTRChannelClusterChangeChannelParams
 ### Instance Properties
 - [var match: String](./mtrchannelclusterchangechannelparams/match.md)
 - [var serverSideProcessingTimeout: NSNumber?](./mtrchannelclusterchangechannelparams/serversideprocessingtimeout.md)
+  Controls how much time, in seconds, we will allow for the server to process the command.
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrchannelclusterchangechannelparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 
 ## Relationships
 

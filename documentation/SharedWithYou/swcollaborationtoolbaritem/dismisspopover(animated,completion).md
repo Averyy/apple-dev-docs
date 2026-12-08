@@ -5,7 +5,7 @@
 **Role**: Instance Method
 
 **Availability**:
-- macOS 27.3+ (Beta)
+- macOS 27.3+
 
 ## Declaration
 

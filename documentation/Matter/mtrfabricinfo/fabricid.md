@@ -4,6 +4,8 @@
 **Kind**: property  
 **Role**: Instance Property
 
+Fabric identifier (scoped to the root public key) for the fabric.
+
 **Availability**:
 - iOS 16.5+
 - iPadOS 16.5+

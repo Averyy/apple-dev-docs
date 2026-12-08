@@ -21,6 +21,8 @@ The `Pagination` object is returned in the `pagination` field of [`BaseAuditResp
 
 To page through results, increment `offset` by `pageSize` on each subsequent request until `offset >= totalCount`. When `needTotals` is `"false"` in the [`AuditQuery`](./auditquery.md) options, page forward instead until the response `result` array is empty.
 
+The detail endpoint pages differently. [`Get Change History Detail`](./get-change-details-by-detailid.md) uses `limit` and `offset` to page through the `changes` array within a single record, so this object doesn’t describe that paging.
+
 ### Example
 
 ```json
@@ -48,9 +50,9 @@ To page through results, increment `offset` by `pageSize` on each subsequent req
 - [object AuditQuery](./auditquery.md)
   Request body for the Query Change History endpoint.
 - [object AuditFilter](./auditfilter.md)
-  A single filter condition in an audit query request, specifying the field to filter on, the comparison operator, and one or more values to match against.
+  A single filter condition in an audit query request.
 - [object AuditSorting](./auditsorting.md)
-  A sort directive in an audit query request, specifying a field to sort by and the direction.
+  A sort directive in an audit query request.
 
 
 ---

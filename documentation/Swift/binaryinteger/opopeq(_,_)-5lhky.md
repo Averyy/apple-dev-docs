@@ -81,6 +81,16 @@ r >>= 11
 - [static func >>= <Other>(inout Self, Other)](./opopeq%28_,_%29-9725q.md)
   Stores the result of shifting a value’s binary representation the specified number of digits to the right in the left-hand-side variable.
 
+## See Also
+
+### Bit Shift
+- [static func << <RHS>(Self, RHS) -> Self](./opop%28_,_%29-28lmu.md)
+  Returns the result of shifting a value’s binary representation the specified number of digits to the left.
+- [static func <<= <RHS>(inout Self, RHS)](./opopeq%28_,_%29-9pzpp.md)
+  Stores the result of shifting a value’s binary representation the specified number of digits to the left in the left-hand-side variable.
+- [static func >> <RHS>(Self, RHS) -> Self](./opop%28_,_%29-4vnij.md)
+  Returns the result of shifting a value’s binary representation the specified number of digits to the right.
+
 
 ---
 

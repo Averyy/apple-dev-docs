@@ -25,6 +25,38 @@ var characters: String { get set }
 
 Previous versions of Swift provided this view since String itself was not a collection. String is now a collection of characters, so this type is now just an alias for String.
 
+## See Also
+
+### Finding Characters
+- [var utf8Span: UTF8Span](./utf8span.md)
+  A UTF-8 span over the code units that make up this string.
+- [func contains(Self.Element) -> Bool](./contains%28_%29.md)
+  Returns a Boolean value indicating whether the sequence contains the given element.
+- [func allSatisfy((Self.Element) throws -> Bool) rethrows -> Bool](./allsatisfy%28_%29.md)
+  Returns a Boolean value indicating whether every element of a sequence satisfies a given predicate.
+- [func contains(where: (Self.Element) throws -> Bool) rethrows -> Bool](./contains%28where%29.md)
+  Returns a Boolean value indicating whether the sequence contains an element that satisfies the given predicate.
+- [func first(where: (Self.Element) throws -> Bool) rethrows -> Self.Element?](./first%28where%29.md)
+  Returns the first element of the sequence that satisfies the given predicate.
+- [func firstIndex(of: Self.Element) -> Self.Index?](./firstindex%28of%29.md)
+  Returns the first index where the specified value appears in the collection.
+- [func firstIndex(where: (Self.Element) throws -> Bool) rethrows -> Self.Index?](./firstindex%28where%29.md)
+  Returns the first index in which an element of the collection satisfies the given predicate.
+- [func last(where: (Self.Element) throws -> Bool) rethrows -> Self.Element?](./last%28where%29.md)
+  Returns the last element of the sequence that satisfies the given predicate.
+- [func lastIndex(of: Self.Element) -> Self.Index?](./lastindex%28of%29.md)
+  Returns the last index where the specified value appears in the collection.
+- [func lastIndex(where: (Self.Element) throws -> Bool) rethrows -> Self.Index?](./lastindex%28where%29.md)
+  Returns the index of the last element in the collection that matches the given predicate.
+- [func max() -> Self.Element?](./max%28%29.md)
+  Returns the maximum element in the sequence.
+- [func max<T>(T, T) -> T](./max%28_,_%29.md)
+- [func max(by: (Self.Element, Self.Element) throws -> Bool) rethrows -> Self.Element?](./max%28by%29.md)
+  Returns the maximum element in the sequence, using the given predicate as the comparison between elements.
+- [func min() -> Self.Element?](./min%28%29.md)
+  Returns the minimum element in the sequence.
+- [func min<T>(T, T) -> T](./min%28_,_%29.md)
+
 
 ---
 

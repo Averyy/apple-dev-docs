@@ -7,7 +7,7 @@
 A value in the configuration passed to a streaming provider.
 
 **Availability**:
-- visionOS 27.3+ (Beta)
+- visionOS 27.3+
 
 ## Declaration
 

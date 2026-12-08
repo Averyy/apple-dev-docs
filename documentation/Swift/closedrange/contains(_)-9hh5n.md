@@ -35,6 +35,16 @@ A `ClosedRange` instance contains both its lower and upper bound. `element` is c
 
 - `element`: The element to check for containment.
 
+## See Also
+
+### Checking for Containment
+- [func contains(ClosedRange<Bound>) -> Bool](./contains%28_%29-822cl.md)
+  Returns a Boolean value indicating whether the given closed range is contained within this closed range.
+- [func contains(Range<Bound>) -> Bool](./contains%28_%29-29358.md)
+  Returns a Boolean value indicating whether the given range is contained within this closed range.
+- [static func ~= (Self, Self.Bound) -> Bool](./tildeeq%28_,_%29.md)
+  Returns a Boolean value indicating whether a value is included in a range.
+
 
 ---
 

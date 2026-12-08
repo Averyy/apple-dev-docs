@@ -18,14 +18,17 @@
 >
 > In the Photos framework, the [`PHFetchOptions`](../Photos/phfetchoptions.md) class provides functionality for filtering requests for assets or collections.
 
-You use filters with the `ALAssetsGroup/setAssetsFilter(_:)` method in [`ALAssetsGroup`](./alassetsgroup.md).
+You use filters with the [`setAssetsFilter:`](./alassetsgroup/setassetsfilter_.md) method in [`ALAssetsGroup`](./alassetsgroup.md).
 
 ## Topics
 
-### Type Methods
+### Creating filters
 - [+ allAssets](./alassetsfilter/allassets.md)
+  Returns a filter that gets all assets in the assets group.
 - [+ allPhotos](./alassetsfilter/allphotos.md)
+  Returns a filter that gets all photos in the assets group.
 - [+ allVideos](./alassetsfilter/allvideos.md)
+  Returns a filter that gets all videos in the assets group.
 
 ## Relationships
 

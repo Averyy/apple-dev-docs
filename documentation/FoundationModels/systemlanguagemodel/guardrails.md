@@ -40,14 +40,6 @@ struct Guardrails
 - [Sendable](../../Swift/sendable.md)
 - [SendableMetatype](../../Swift/sendablemetatype.md)
 
-## See Also
-
-### Creating a model for a use case
-- [convenience init(useCase: SystemLanguageModel.UseCase, guardrails: SystemLanguageModel.Guardrails)](./init%28usecase,guardrails%29.md)
-  Creates a system language model instance for a specific use case.
-- [SystemLanguageModel.UseCase](./usecase.md)
-  A type that represents the use case for prompting.
-
 
 ---
 

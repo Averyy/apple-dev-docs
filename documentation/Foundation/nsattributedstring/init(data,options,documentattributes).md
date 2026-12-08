@@ -40,7 +40,7 @@ Don’t call this method from a background thread if the `options` dictionary in
 ## Parameters
 
 - `data`: The data from which to create the string.
-- `options`: Attributes for interpreting the document contents. Specify the [`documentType`](./documentattributekey/documenttype.md) or [`fileType`](./documentreadingoptionkey/filetype.md) option to interpret the data as a specific type. When sharing files between different platforms, specify the [`sourceTextScaling`](./documentreadingoptionkey/sourcetextscaling.md) or [`targetTextScaling`](./documentreadingoptionkey/targettextscaling.md) options for any required text scaling behaviors. Specify the [`characterEncoding`](./documentattributekey/characterencoding.md) attribute for plain-text files. Specify the [`defaultAttributes`](./documentattributekey/defaultattributes.md) key to apply document attributes to the returned string. If you specify an empty dictionary, the method identifies the data format from the data itself.
+- `options`: Attributes for interpreting the document contents. Specify the [`documentType`](./documentattributekey/documenttype.md) or [`fileType`](./documentreadingoptionkey/filetype.md) option to interpret the data as a specific type. When sharing files between different platforms, specify the [`sourceTextScaling`](./documentreadingoptionkey/sourcetextscaling.md) or [`targetTextScaling`](./documentreadingoptionkey/targettextscaling.md) options for any required text scaling behaviors. Specify the [`characterEncoding`](./documentattributekey/characterencoding.md) attribute for plain-text files. Specify the [`defaultAttributes`](./documentattributekey/defaultattributes.md) key to apply document attributes to the returned string. If you specify an empty dictionary, the method identifies the data format from the data itself. For Objective-C, use the options defined by AppKit or UIKit, as listed in [Document reading option keys](../document-reading-option-keys.md).
 - `dict`: An in-out dictionary containing document-level attributes. On output, this method updates the dictionary to contain any document-specific keys found in the data. Specify `nil` if you don’t want the document attributes.
 
 ## See Also
@@ -50,6 +50,8 @@ Don’t call this method from a background thread if the `options` dictionary in
   Creates an attributed string from Microsoft Word format data in the specified data object.
 - [init(URL: URL, options: [NSAttributedString.DocumentReadingOptionKey : Any], documentAttributes: AutoreleasingUnsafeMutablePointer<NSDictionary?>?) throws](./init%28url,options,documentattributes%29.md)
   Creates an attributed string from the contents of the specified URL.
+- [Document reading option keys](../document-reading-option-keys.md)
+  Keys for constructing an attributed string from data on disk.
 
 
 ---

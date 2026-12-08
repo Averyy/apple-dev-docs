@@ -24,7 +24,7 @@ struct PartiallyGenerated
 
 ## Topics
 
-### Instance Properties
+### Getting the label
 - [var attachmentLabel: String.PartiallyGenerated?](./partiallygenerated/attachmentlabel.md)
   The label of the referenced image as the model generates it.
 

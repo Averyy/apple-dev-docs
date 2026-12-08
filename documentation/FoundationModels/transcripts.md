@@ -19,14 +19,16 @@ To present or analyze a transcript, iterate its entries and switch over the segm
 
 ## Topics
 
-### Essentials
-- [Inspecting session transcripts and reporting model feedback](./inspecting-session-transcripts-and-reporting-model-feedback.md)
-  Review session history to display the conversation in your app’s UI, manage the context window, or diagnose and report unexpected model output.
+### Transcript
 - [struct Transcript](./transcript.md)
   A linear history of entries that reflect an interaction with a session.
+- [Transcript.HistoryView](./transcript/historyview.md)
+  A mutable view into the conversational entries of a transcript.
 ### Transcript entries
 - [Transcript.Entry](./transcript/entry.md)
   An entry in a transcript.
+- [Transcript.DataEntry](./transcript/dataentry.md)
+  A top-level transcript entry payload in a serialized, portable format.
 - [Transcript.Instructions](./transcript/instructions.md)
   Instructions you provide to the model that define its behavior.
 - [Transcript.Prompt](./transcript/prompt.md)
@@ -49,6 +51,8 @@ To present or analyze a transcript, iterate its entries and switch over the segm
   The types of attached content.
 - [Transcript.ImageAttachment](./transcript/imageattachment.md)
   An image attachment in a transcript entry.
+- [Transcript.DataAttachment](./transcript/dataattachment.md)
+  A data attachment payload in a serialized, portable format.
 ### Tool calls
 - [Transcript.ToolDefinition](./transcript/tooldefinition.md)
   A definition of a tool.
@@ -61,6 +65,15 @@ To present or analyze a transcript, iterate its entries and switch over the segm
 ### Output formatting
 - [Transcript.ResponseFormat](./transcript/responseformat.md)
   A response format that the model must conform its output to.
+### Error policy
+- [struct TranscriptErrorHandlingPolicy](./transcripterrorhandlingpolicy.md)
+  Options for controlling how a language model session manages the transcript when errors occur.
+
+## See Also
+
+### Session transcript
+- [Inspecting session transcripts and reporting model feedback](./inspecting-session-transcripts-and-reporting-model-feedback.md)
+  Review session history to display the conversation in your app’s UI, manage the context window, or diagnose and report unexpected model output.
 
 
 ---

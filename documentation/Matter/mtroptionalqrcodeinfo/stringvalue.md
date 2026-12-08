@@ -4,6 +4,8 @@
 **Kind**: property  
 **Role**: Instance Property
 
+The value held in this extension element, if `type` is `MTROptionalQRCodeInfoTypeString`, or nil otherwise.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

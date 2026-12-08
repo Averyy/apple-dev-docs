@@ -23,7 +23,7 @@ case searchQuery(String)
 
 ## Mentions
 
-- [Responding to audio search and playback requests](../../responding-to-audio-search-and-playback-requests.md)
+- [Responding to media search and playback requests](../../responding-to-media-search-and-playback-requests.md)
 
 ## Discussion
 

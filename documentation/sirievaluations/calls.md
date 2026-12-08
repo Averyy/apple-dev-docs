@@ -7,10 +7,10 @@
 An expectation that Siri calls, or doesn’t call, a set of intents during a turn or scenario.
 
 **Availability**:
-- iOS 27.3+ (Beta)
-- iPadOS 27.3+ (Beta)
-- macOS 27.3+ (Beta)
-- visionOS 27.3+ (Beta)
+- iOS 27.3+
+- iPadOS 27.3+
+- macOS 27.3+
+- visionOS 27.3+
 
 ## Declaration
 

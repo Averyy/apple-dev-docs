@@ -45,6 +45,18 @@ z %= -5
 - `lhs`: The value to divide.
 - `rhs`: The value to divide `lhs` by. `rhs` must not be zero.
 
+## See Also
+
+### Arithmetic with Assignment
+- [static func += (inout Self, Self)](./pluseq%28_,_%29.md)
+  Adds two values and stores the result in the left-hand-side variable.
+- [static func -= (inout Self, Self)](./minuseq%28_,_%29.md)
+  Subtracts the second value from the first and stores the difference in the left-hand-side variable.
+- [static func *= (inout Self, Self)](./stareq%28_,_%29.md)
+  Multiplies two values and stores the result in the left-hand-side variable.
+- [static func /= (inout Self, Self)](./opeq%28_,_%29-20xv1.md)
+  Divides the first value by the second and stores the quotient in the left-hand-side variable.
+
 
 ---
 

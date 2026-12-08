@@ -41,7 +41,8 @@ struct MyInstructions: DynamicInstructions {
 
 ## Topics
 
-### Initializers
+### Creating an instance
+- [DynamicInstructions.Group](./dynamicinstructions/group.md)
 - [init(content: () -> Content)](./dynamicinstructionsgroup/init%28content%29.md)
   Creates a group from the content you specify.
 
@@ -49,6 +50,13 @@ struct MyInstructions: DynamicInstructions {
 
 ### Conforms To
 - [DynamicInstructions](./dynamicinstructions.md)
+
+## See Also
+
+### Grouping content
+- [DynamicInstructions.Group](./dynamicinstructions/group.md)
+- [struct TupleDynamicInstructions](./tupledynamicinstructions.md)
+  A dynamic instructions type that represents a tuple.
 
 
 ---

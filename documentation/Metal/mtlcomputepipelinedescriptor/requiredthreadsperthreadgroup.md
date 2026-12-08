@@ -26,6 +26,18 @@ var requiredThreadsPerThreadgroup: MTLSize { get set }
 
 Sets the required threads-per-threadgroup during dispatches. The `threadsPerThreadgroup` argument of any dispatch must match this value if it is set. Setting this to a size of 0 in every dimension disables this property
 
+## See Also
+
+### Configuring the compute execution environment
+- [var computeFunction: (any MTLFunction)?](./computefunction.md)
+  The compute kernel the pipeline calls.
+- [var threadGroupSizeIsMultipleOfThreadExecutionWidth: Bool](./threadgroupsizeismultipleofthreadexecutionwidth.md)
+  A Boolean value that indicates whether the threadgroup size is always a multiple of the thread execution width.
+- [var maxTotalThreadsPerThreadgroup: Int](./maxtotalthreadsperthreadgroup.md)
+  A property that limits the number of threads you can dispatch in a threadgroup for the compute function.
+- [var maxCallStackDepth: Int](./maxcallstackdepth.md)
+  The maximum call stack depth for indirect function calls in compute shaders.
+
 
 ---
 

@@ -63,7 +63,7 @@ Store and organize data using arrays, dictionaries, sets, and other data structu
 
 ## See Also
 
-### Values and Collections
+### Values and collections
 - [Numbers and Basic Values](./numbers-and-basic-values.md)
   Model data with numbers, Boolean values, and other fundamental types.
 - [Strings and Text](./strings-and-text.md)

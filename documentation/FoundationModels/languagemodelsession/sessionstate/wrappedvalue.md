@@ -21,6 +21,12 @@ The underlying value.
 var wrappedValue: Value { get nonmutating set }
 ```
 
+## See Also
+
+### Getting the value
+- [var projectedValue: LanguageModelSession.SessionBinding<Value>](./projectedvalue.md)
+  A binding to this state for passing to child components.
+
 
 ---
 

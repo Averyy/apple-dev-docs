@@ -22,7 +22,7 @@ func addObserver(_ observer: Any, selector: Selector, name: NSNotification.Name?
 
 ## Discussion
 
-The receiver does not retain `notificationObserver`. Therefore, you should always send `NotificationCenter/removeObserver(_:)` or [`removeObserver(_:name:object:)`](./removeobserver%28_,name,object%29.md) to the receiver before releasing `notificationObserver`.
+The receiver does not retain `notificationObserver`. Therefore, you should always send [`removeObserver(_:)`](../notificationcenter/removeobserver%28_%29-2yciv.md) or [`removeObserver(_:name:object:)`](./removeobserver%28_,name,object%29.md) to the receiver before releasing `notificationObserver`.
 
 ## Parameters
 

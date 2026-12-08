@@ -33,6 +33,16 @@ Because `Range` represents a half-open range, a `Range` instance does not contai
 
 - `element`: The element to check for containment.
 
+## See Also
+
+### Checking for Containment
+- [func contains(ClosedRange<Bound>) -> Bool](./contains%28_%29-680jp.md)
+  Returns a Boolean value indicating whether the given closed range is contained within this range.
+- [func contains(Range<Bound>) -> Bool](./contains%28_%29-4xxju.md)
+  Returns a Boolean value indicating whether the given range is contained within this range.
+- [static func ~= (Self, Self.Bound) -> Bool](./tildeeq%28_,_%29.md)
+  Returns a Boolean value indicating whether a value is included in a range.
+
 
 ---
 

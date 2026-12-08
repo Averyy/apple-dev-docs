@@ -5134,7 +5134,7 @@
     },
     "https://developer.apple.com/documentation/cloudkit/designing-and-creating-a-cloudkit-database": {
       "file_path": "documentation/CloudKit/designing-and-creating-a-cloudkit-database.md",
-      "hash": "aab91f0e721b3fc1953247f9f743f4c569c008cb8bbecf7e447df45906b220e0"
+      "hash": "5d776345de7f7625ef2b3ae09262d36c93b59f833b53e4ec1717c4cd3beef93e"
     },
     "https://developer.apple.com/documentation/cloudkit/enabling-cloudkit-in-your-app": {
       "file_path": "documentation/CloudKit/enabling-cloudkit-in-your-app.md",
@@ -5194,7 +5194,7 @@
     },
     "https://developer.apple.com/documentation/cloudkit/shared-records": {
       "file_path": "documentation/CloudKit/shared-records.md",
-      "hash": "156608bf22a6971b1f8d39d4866eedd1fc7ea90199ac66038c9f828efb4d630d"
+      "hash": "6e28490b781ef760cb3c3c1f35d8af617fe21299b1bdbf5340b31e9e7b0dec5d"
     },
     "https://developer.apple.com/documentation/cloudkit/sharing-cloudkit-data-with-other-icloud-users": {
       "file_path": "documentation/CloudKit/sharing-cloudkit-data-with-other-icloud-users.md",
@@ -10334,7 +10334,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/cloudkit/designing-and-creating-a-cloudkit-database.json": {
       "file_path": "documentation/CloudKit/designing-and-creating-a-cloudkit-database.md",
-      "hash": "aab91f0e721b3fc1953247f9f743f4c569c008cb8bbecf7e447df45906b220e0"
+      "hash": "5d776345de7f7625ef2b3ae09262d36c93b59f833b53e4ec1717c4cd3beef93e"
     },
     "https://developer.apple.com/tutorials/data/documentation/cloudkit/enabling-cloudkit-in-your-app.json": {
       "file_path": "documentation/CloudKit/enabling-cloudkit-in-your-app.md",
@@ -10394,7 +10394,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/cloudkit/shared-records.json": {
       "file_path": "documentation/CloudKit/shared-records.md",
-      "hash": "156608bf22a6971b1f8d39d4866eedd1fc7ea90199ac66038c9f828efb4d630d"
+      "hash": "6e28490b781ef760cb3c3c1f35d8af617fe21299b1bdbf5340b31e9e7b0dec5d"
     },
     "https://developer.apple.com/tutorials/data/documentation/cloudkit/sharing-cloudkit-data-with-other-icloud-users.json": {
       "file_path": "documentation/CloudKit/sharing-cloudkit-data-with-other-icloud-users.md",

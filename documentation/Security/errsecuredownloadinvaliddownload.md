@@ -4,6 +4,8 @@
 **Kind**: case  
 **Role**: Enumeration Case
 
+Encountered invalid data during secure download.
+
 **Availability**:
 - Mac Catalyst 13.0+
 - macOS 10.0+

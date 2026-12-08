@@ -22,19 +22,35 @@ A given asset in the library may have more than one representation. For example,
 
 ## Topics
 
-### Instance Methods
+### Getting image representations
 - [- CGImageWithOptions:](./alassetrepresentation/cgimagewithoptions_.md)
-- [- UTI](./alassetrepresentation/uti.md)
-- [- dimensions](./alassetrepresentation/dimensions.md)
-- [- filename](./alassetrepresentation/filename.md)
+  Returns a full resolution CGImage of the representation.
 - [- fullResolutionImage](./alassetrepresentation/fullresolutionimage.md)
+  Returns a CGImage representation of the asset.
 - [- fullScreenImage](./alassetrepresentation/fullscreenimage.md)
-- [- getBytes:fromOffset:length:error:](./alassetrepresentation/getbytes_fromoffset_length_error_.md)
-- [- metadata](./alassetrepresentation/metadata.md)
+  Returns a CGImage of the representation that is appropriate for displaying full screen.
+### Getting image attributes
 - [- orientation](./alassetrepresentation/orientation.md)
+  Returns the representation’s orientation.
 - [- scale](./alassetrepresentation/scale.md)
+  Returns the representation’s scale.
+- [- dimensions](./alassetrepresentation/dimensions.md)
+  Returns the representation’s dimensions.
+- [- filename](./alassetrepresentation/filename.md)
+  Returns a string representing the filename of the representation on disk.
+### Getting raw data
 - [- size](./alassetrepresentation/size.md)
+  Returns the size in bytes of the file for the representation.
+- [- getBytes:fromOffset:length:error:](./alassetrepresentation/getbytes_fromoffset_length_error_.md)
+  Copies a specified range of bytes into a given buffer.
+### Getting metadata
+- [- UTI](./alassetrepresentation/uti.md)
+  Returns the representation’s UTI.
+- [- metadata](./alassetrepresentation/metadata.md)
+  Returns a dictionary of dictionaries of metadata for the representation.
+### Getting a URL
 - [- url](./alassetrepresentation/url.md)
+  Returns a persistent URL uniquely identifying the representation.
 
 ## Relationships
 

@@ -33,6 +33,12 @@ A new compute pipeline state with access to the provided functions. When this va
 
 - `functions`: The list of additional functions that you want to be able to call.
 
+## See Also
+
+### Adding visible functions
+- [func makeComputePipelineState(additionalBinaryFunctions: [any MTL4BinaryFunction]) throws -> any MTLComputePipelineState](./makecomputepipelinestate%28additionalbinaryfunctions%29.md)
+  Allocates a new compute pipeline state by adding binary functions to this pipeline state.
+
 
 ---
 

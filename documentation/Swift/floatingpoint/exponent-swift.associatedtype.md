@@ -22,6 +22,26 @@ A type that can represent any written exponent.
 associatedtype Exponent : SignedInteger
 ```
 
+## See Also
+
+### Querying a floating point value
+- [var sign: FloatingPointSign](./sign.md)
+  The sign of the floating-point value.
+- [var significand: Self](./significand.md)
+  The significand of the floating-point value.
+- [var exponent: Self.Exponent](./exponent-swift.property.md)
+  The exponent of the floating-point value.
+- [var floatingPointClass: FloatingPointClassification](./floatingpointclass.md)
+  The classification of this value.
+- [enum FloatingPointClassification](../floatingpointclassification.md)
+  The IEEE 754 floating-point classes.
+- [var ulp: Self](./ulp.md)
+  The unit in the last place of this value.
+- [var nextDown: Self](./nextdown.md)
+  The greatest representable value that compares less than this value.
+- [var nextUp: Self](./nextup.md)
+  The least representable value that compares greater than this value.
+
 
 ---
 

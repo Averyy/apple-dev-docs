@@ -4,6 +4,8 @@
 **Kind**: property  
 **Role**: Instance Property
 
+A uint16_t stored as 2-bytes in host order representing the Thread PAN ID
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

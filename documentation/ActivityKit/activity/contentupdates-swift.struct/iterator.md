@@ -9,8 +9,8 @@ An iterator for accessing individual data entries from the series.
 **Availability**:
 - iOS 16.2+
 - iPadOS 16.2+
-- Mac Catalyst 27.3+ (Beta)
-- macOS 27.3+ (Beta)
+- Mac Catalyst 27.3+
+- macOS 27.3+
 
 ## Declaration
 

@@ -30,7 +30,9 @@ class MTRTestClusterClusterTestListInt8UReverseRequestParams
 ### Instance Properties
 - [var arg1: [Any]](./mtrtestclusterclustertestlistint8ureverserequestparams/arg1.md)
 - [var serverSideProcessingTimeout: NSNumber?](./mtrtestclusterclustertestlistint8ureverserequestparams/serversideprocessingtimeout.md)
+  Controls how much time, in seconds, we will allow for the server to process the command.
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrtestclusterclustertestlistint8ureverserequestparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 
 ## Relationships
 

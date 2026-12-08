@@ -8,7 +8,7 @@
 Sends data to the data provider extension.
 
 **Availability**:
-- iOS 27.3+ (Beta)
+- iOS 27.3+
 
 ## Declaration
 

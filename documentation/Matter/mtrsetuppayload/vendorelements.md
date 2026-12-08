@@ -4,6 +4,8 @@
 **Kind**: property  
 **Role**: Instance Property
 
+The list of Manufacturer-specific extension elements contained in the setup code. May be empty.
+
 **Availability**:
 - iOS 17.6+
 - iPadOS 17.6+

@@ -17,7 +17,8 @@ const MapLoadPriority: Readonly<{
     readonly PointsOfInterest: "PointsOfInterest";
     readonly None: null;
 }>
-type MapLoadPriority = (typeof MapLoadPriority)[keyof typeof MapLoadPriority];
+type MapLoadPriority =
+    (typeof MapLoadPriority)[keyof typeof MapLoadPriority];
 ```
 
 ## Topics

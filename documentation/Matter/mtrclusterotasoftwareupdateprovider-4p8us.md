@@ -30,6 +30,7 @@ class MTRClusterOtaSoftwareUpdateProvider
 ### Initializers
 - [init?(device: MTRDevice, endpoint: UInt16, queue: dispatch_queue_t)](./mtrclusterotasoftwareupdateprovider-4p8us/init%28device,endpoint,queue%29.md)
 - [init?(device: MTRDevice, endpointID: NSNumber, queue: dispatch_queue_t)](./mtrclusterotasoftwareupdateprovider-wrfu/init%28device,endpointid,queue%29.md)
+  For all instance methods that take a completion (i.e. command invocations), the completion will be called on the provided queue.
 ### Instance Methods
 - [func applyUpdateRequest(with: MTROtaSoftwareUpdateProviderClusterApplyUpdateRequestParams, expectedValues: [[String : Any]]?, expectedValueInterval: NSNumber?, completionHandler: (MTROtaSoftwareUpdateProviderClusterApplyUpdateResponseParams?, (any Error)?) -> Void)](./mtrclusterotasoftwareupdateprovider-4p8us/applyupdaterequest%28with,expectedvalues,expectedvalueinterval,completionhandler%29.md)
 - [func notifyUpdateApplied(with: MTROtaSoftwareUpdateProviderClusterNotifyUpdateAppliedParams, expectedValues: [[String : Any]]?, expectedValueInterval: NSNumber?, completionHandler: ((any Error)?) -> Void)](./mtrclusterotasoftwareupdateprovider-4p8us/notifyupdateapplied%28with,expectedvalues,expectedvalueinterval,completionhandler%29.md)

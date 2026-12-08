@@ -27,7 +27,9 @@ class MTRWriteParams
 
 ### Instance Properties
 - [var dataVersion: NSNumber?](./mtrwriteparams/dataversion.md)
+  Sets the data version for the Write Request for the interaction.
 - [var timedWriteTimeout: NSNumber?](./mtrwriteparams/timedwritetimeout.md)
+  Controls whether the write is a timed write.
 ### Initializers
 - [init?(coder: NSCoder)](./mtrwriteparams/init%28coder%29.md)
 

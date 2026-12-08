@@ -4,6 +4,8 @@
 **Kind**: protocol  
 **Role**: Protocol
 
+A description of the payload that an object function passes to a mesh function.
+
 **Availability**:
 - iOS 16.0+
 - iPadOS 16.0+
@@ -22,11 +24,19 @@ protocol MTLObjectPayloadBinding : MTLBinding
 @protocol MTLObjectPayloadBinding <MTLBinding>
 ```
 
+## Overview
+
+Metal returns an object of this type when the [`type`](./mtlbinding/type.md) property is [`MTLBindingType.objectPayload`](./mtlbindingtype/objectpayload.md).
+
+The payload appears in [`objectBindings`](./mtlrenderpipelinereflection/objectbindings.md) with read-write access when the object function writes into it. The payload appears in [`meshBindings`](./mtlrenderpipelinereflection/meshbindings.md) with read-only access when the mesh function reads from it. The [`index`](./mtlbinding/index.md) property has no meaning for this binding.
+
 ## Topics
 
-### Instance Properties
+### Inspecting the payload layout
 - [var objectPayloadAlignment: Int](./mtlobjectpayloadbinding/objectpayloadalignment.md)
+  The alignment, in bytes, of the payload type.
 - [var objectPayloadDataSize: Int](./mtlobjectpayloadbinding/objectpayloaddatasize.md)
+  The size, in bytes, of the payload type as the shader declares it.
 
 ## Relationships
 
@@ -48,11 +58,16 @@ protocol MTLObjectPayloadBinding : MTLBinding
 - [typealias MTLAutoreleasedRenderPipelineReflection](./mtlautoreleasedrenderpipelinereflection.md)
   A convenience type alias for an autoreleased pipeline reflection instance.
 - [enum MTLBindingType](./mtlbindingtype.md)
+  The kinds of resources that you bind to a shader function or pipeline.
 - [protocol MTLBinding](./mtlbinding.md)
+  Properties that all bindings share.
 - [enum MTLBindingAccess](./mtlbindingaccess.md)
 - [protocol MTLBufferBinding](./mtlbufferbinding.md)
+  A description of a buffer that a shader function uses.
 - [protocol MTLTextureBinding](./mtltexturebinding.md)
+  A description of a texture that a shader function uses.
 - [protocol MTLThreadgroupBinding](./mtlthreadgroupbinding.md)
+  A description of threadgroup memory that a shader function uses.
 
 
 ---

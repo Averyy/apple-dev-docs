@@ -50,6 +50,10 @@ The formatted string omits any units that aren’t needed to accurately represen
   Creates a units format style using the given parameters.
 - [init<ValueRange>(allowedUnits: Set<Duration.UnitsFormatStyle.Unit>, width: Duration.UnitsFormatStyle.UnitWidth, maximumUnitCount: Int?, zeroValueUnits: Duration.UnitsFormatStyle.ZeroValueUnitsDisplayStrategy, valueLengthLimits: ValueRange, fractionalPart: Duration.UnitsFormatStyle.FractionalPartDisplayStrategy)](./unitsformatstyle/init%28allowedunits,width,maximumunitcount,zerovalueunits,valuelengthlimits,fractionalpart%29.md)
   Creates a units format style using the given parameters.
+- [static func units(allowed: Set<Duration.UnitsFormatStyle.Unit>, width: Duration.UnitsFormatStyle.UnitWidth, maximumUnitCount: Int?, zeroValueUnits: Duration.UnitsFormatStyle.ZeroValueUnitsDisplayStrategy, valueLength: Int?, fractionalPart: Duration.UnitsFormatStyle.FractionalPartDisplayStrategy) -> Self](../../Foundation/formatstyle/units%28allowed,width,maximumunitcount,zerovalueunits,valuelength,fractionalpart%29.md)
+  Returns a style for formatting a duration that uses the specified units.
+- [static func units<ValueRange>(allowed: Set<Duration.UnitsFormatStyle.Unit>, width: Duration.UnitsFormatStyle.UnitWidth, maximumUnitCount: Int?, zeroValueUnits: Duration.UnitsFormatStyle.ZeroValueUnitsDisplayStrategy, valueLengthLimits: ValueRange, fractionalPart: Duration.UnitsFormatStyle.FractionalPartDisplayStrategy) -> Self](../../Foundation/formatstyle/units%28allowed,width,maximumunitcount,zerovalueunits,valuelengthlimits,fractionalpart%29.md)
+  Returns a style for formatting a duration range that uses the specified units, with padding/truncating behavior defined as a range.
 ### Formatting a duration
 - [func format(Duration) -> String](./unitsformatstyle/format%28_%29.md)
   Creates a locale-aware string representation from a duration value.

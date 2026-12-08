@@ -37,6 +37,7 @@ class MTRElectricalMeasurementClusterGetMeasurementProfileResponseCommandParams
 - [var startTime: NSNumber](./mtrelectricalmeasurementclustergetmeasurementprofileresponsecommandparams/starttime.md)
 - [var status: NSNumber](./mtrelectricalmeasurementclustergetmeasurementprofileresponsecommandparams/status.md)
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrelectricalmeasurementclustergetmeasurementprofileresponsecommandparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 
 ## Relationships
 

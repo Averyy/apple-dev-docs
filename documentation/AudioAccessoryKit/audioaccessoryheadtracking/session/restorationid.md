@@ -4,7 +4,7 @@
 **Kind**: property  
 **Role**: Instance Property
 
-A stable identifier the system uses to bring this extension out of suspension when sensor traffic arrives for this accessory.
+An identifier that the system uses to wake your extension when sensor data arrives for the accessory.
 
 **Availability**:
 - iOS 27.0+
@@ -17,7 +17,15 @@ final let restorationID: String?
 
 ## Discussion
 
-`nil` if the host could not provide a restoration identifier for the underlying accessory transport.
+When the system wakes your extension from suspension, compare the value of this property to its previous value. An equal value means the new session corresponds to same accessory as before, and that you can resume sending it sensor data.
+
+This property is `nil` when the system can’t provide a restoration ID for the accessory’s underlying connection.
+
+## See Also
+
+### Inspecting the session
+- [var isHeadTrackingActive: Bool](./isheadtrackingactive.md)
+  A value that indicates whether head tracking is on for the accessory.
 
 
 ---

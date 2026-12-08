@@ -27,7 +27,7 @@ var dateTimeStyle: RelativeDateTimeFormatter.DateTimeStyle { get set }
 
 ## Discussion
 
-Default is `numeric`.
+Default is [`RelativeDateTimeFormatter.DateTimeStyle.numeric`](./datetimestyle-swift.enum/numeric.md).
 
 ```swift
 let components = DateComponents(weekOfMonth: -1)
@@ -37,7 +37,7 @@ print(formatter.localizedString(from: components))
 // Outputs:  1 week ago
 ```
 
-To display relative dates using named styles, set this property to `named`.
+To display relative dates using named styles, set this property to [`RelativeDateTimeFormatter.DateTimeStyle.named`](./datetimestyle-swift.enum/named.md).
 
 ```swift
 let components = DateComponents(weekOfMonth: -1)

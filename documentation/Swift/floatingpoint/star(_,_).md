@@ -39,6 +39,18 @@ The `*` operator implements the multiplication operation defined by the [IEEE 75
 - `lhs`: The first value to multiply.
 - `rhs`: The second value to multiply.
 
+## See Also
+
+### Performing arithmetic
+- [static func + (Self, Self) -> Self](./plus%28_,_%29.md)
+  Adds two values and produces their sum, rounded to a representable value.
+- [static func - (Self, Self) -> Self](./minus%28_,_%29.md)
+  Subtracts one value from another and produces their difference, rounded to a representable value.
+- [static func - (Self) -> Self](./minus%28_%29.md)
+  Calculates the additive inverse of a value.
+- [static func / (Self, Self) -> Self](./op%28_,_%29.md)
+  Returns the quotient of dividing the first value by the second, rounded to a representable value.
+
 
 ---
 

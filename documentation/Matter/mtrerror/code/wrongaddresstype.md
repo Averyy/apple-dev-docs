@@ -4,6 +4,8 @@
 **Kind**: case  
 **Role**: Case
 
+MTRErrorCodeGeneralError represents a generic Matter error with no further categorization.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -22,6 +24,10 @@ case wrongAddressType
 ```c
 MTRErrorCodeWrongAddressType
 ```
+
+## Discussion
+
+The userInfo will have a key named @“errorCode” whose value will be an integer representing the underlying Matter error code.  These integer values should not be assumed to be stable across releases, but may be useful in logging and debugging.
 
 
 ---

@@ -32,6 +32,14 @@ This is the default implementation of the not-equal-to operator (`!=`) for any t
 - `lhs`: A value to compare.
 - `rhs`: Another value to compare.
 
+## See Also
+
+### Comparing Pointers
+- [static func == (Self, Self) -> Bool](./eqeq%28_,_%29-4wfti.md)
+  Returns a Boolean value indicating whether two values are equal.
+- [static func != <Other>(Self, Other) -> Bool](./noteq%28_,_%29-48qvt.md)
+  Returns a Boolean value indicating whether two pointers represent different memory addresses.
+
 
 ---
 

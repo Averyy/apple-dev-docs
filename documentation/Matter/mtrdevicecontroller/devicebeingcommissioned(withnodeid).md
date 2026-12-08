@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Get an MTRBaseDevice for a commissioning session that was set up for the given node ID.  Returns nil if no such commissioning session is available.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+

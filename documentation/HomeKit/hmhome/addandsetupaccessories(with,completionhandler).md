@@ -11,7 +11,7 @@ Finds and adds nearby accessories to the home using a HomeKit code provided by y
 - iPadOS 11.3+ - Deprecated in 15.0
 - Mac Catalyst 11.3+ - Deprecated in 15.0
 
-> **Deprecated**: Use -[HMAccessorySetupManager performAccessorySetupUsingRequest:completionHandler:] instead
+> **Deprecated**: Use [`performAccessorySetup(using:completionHandler:)`](../hmaccessorysetupmanager/performaccessorysetup%28using,completionhandler%29.md) instead.
 
 ## Declaration
 

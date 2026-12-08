@@ -112,7 +112,7 @@ When you create an `IMKCandidates` object, you attach it to the `IMKServer` obje
 - [class IMKInputController](./imkinputcontroller.md)
   The `IMKInputController` class provides a base class for custom input controller classes. The [`IMKServer`](./imkserver.md)  class, which is allocated in the main function of an input method, creates an input controller object for each input session created by a client application. For every input session there is a corresponding `IMKInputController` object.
 - [class IMKServer](./imkserver.md)
-  The `IMKServer` class manages client connections to your input method.  When you write the main function for your input method, you create an `IMKServer` object.  You should never need to override this class.
+  A class that manages client connections to your input method.
 
 
 ---

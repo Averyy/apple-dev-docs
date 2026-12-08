@@ -24,6 +24,8 @@ case alarm
   An incoming call notification.
 - [AlertingContext.Kind.timer](./timer.md)
   A timer notification.
+- [AlertingContext.Kind.activeCall](./activecall.md)
+  An active call notification.
 
 
 ---

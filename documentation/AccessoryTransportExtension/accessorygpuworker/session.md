@@ -7,7 +7,7 @@
 A class that represents the data provider within a session.
 
 **Availability**:
-- iOS 27.3+ (Beta)
+- iOS 27.3+
 
 ## Declaration
 

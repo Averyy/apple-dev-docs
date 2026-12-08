@@ -4,6 +4,8 @@
 **Kind**: init  
 **Role**: Initializer
 
+Initialize as a readonly attribute.  The value is a data-value as documented in MTRBaseDevice.h.
+
 **Availability**:
 - iOS 17.6+
 - iPadOS 17.6+
@@ -22,6 +24,12 @@ init?(readonlyAttributeWithID attributeID: NSNumber, initialValue value: [String
 ```objc
 - (instancetype) initReadonlyAttributeWithID:(NSNumber *) attributeID initialValue:(NSDictionary<NSString *,id> *) value requiredPrivilege:(MTRAccessControlEntryPrivilege) requiredPrivilege;
 ```
+
+## Discussion
+
+Will fail if the attribute ID is not valid per the Matter specification or the attribute value is not a valid data-value.
+
+requiredPrivilege is the privilege required to read the attribute. This initializer may fail if the provided attributeID is a global attribute and the provided requiredPrivilege value is not correct for that attribute ID.
 
 
 ---

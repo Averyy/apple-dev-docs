@@ -1322,11 +1322,11 @@
     },
     "https://developer.apple.com/documentation/virtualization/vzmacgraphicsdisplay": {
       "file_path": "documentation/Virtualization/vzmacgraphicsdisplay.md",
-      "hash": "8b7bf9ebbe7d00e2bd7c435129f06540543226e9ab760859040f00a6c678470d"
+      "hash": "ba68830494d5e579b94a9aa7f9d154806617cb8abc94919aa627d4ab17a1ca67"
     },
     "https://developer.apple.com/documentation/virtualization/vzmacgraphicsdisplay/ishdrenabled": {
       "file_path": "documentation/Virtualization/vzmacgraphicsdisplay/ishdrenabled.md",
-      "hash": "a2a90d87bbe2dab761cfa88de128c3711306ff4a7d3cbaa714ca848027362f0c"
+      "hash": "8961a9c4a4f2597a7f47b88b3804aaf79adca72c4117317d4a91f3cb52df76a7"
     },
     "https://developer.apple.com/documentation/virtualization/vzmacgraphicsdisplay/pixelsperinch": {
       "file_path": "documentation/Virtualization/vzmacgraphicsdisplay/pixelsperinch.md",
@@ -1334,15 +1334,15 @@
     },
     "https://developer.apple.com/documentation/virtualization/vzmacgraphicsdisplayconfiguration": {
       "file_path": "documentation/Virtualization/vzmacgraphicsdisplayconfiguration.md",
-      "hash": "1ddae7794b7b45e42a5e1e6cb932ab688305bcf2c766b693edf5e642f2ce8338"
+      "hash": "7f710ebdbbb27482ccc562e9d215517be6a99d407ff1a4ced18bca2c21a7f414"
     },
     "https://developer.apple.com/documentation/virtualization/vzmacgraphicsdisplayconfiguration/enablehdr": {
       "file_path": "documentation/Virtualization/vzmacgraphicsdisplayconfiguration/enablehdr.md",
-      "hash": "e5cc5e368a302f5ff9480ade554f6914c620691ec176861b6768ea761fed7a96"
+      "hash": "eddc55ac27a80d57ce72425f1643b8e3af35a5d5861f986a42a9de7f3eac94e9"
     },
     "https://developer.apple.com/documentation/virtualization/vzmacgraphicsdisplayconfiguration/heightinpixels": {
       "file_path": "documentation/Virtualization/vzmacgraphicsdisplayconfiguration/heightinpixels.md",
-      "hash": "5bfdfa74117b1956c631c53d64002bd7764a29b9a5cb87146e915901fd520c0b"
+      "hash": "a2e18e105e66abe60159caf7b2157e37d7b0abb30bec1acdb13abcee6db7e49d"
     },
     "https://developer.apple.com/documentation/virtualization/vzmacgraphicsdisplayconfiguration/init(for:sizeinpoints:)": {
       "file_path": "documentation/Virtualization/vzmacgraphicsdisplayconfiguration/init(for,sizeinpoints).md",
@@ -1358,11 +1358,11 @@
     },
     "https://developer.apple.com/documentation/virtualization/vzmacgraphicsdisplayconfiguration/pixelsperinch": {
       "file_path": "documentation/Virtualization/vzmacgraphicsdisplayconfiguration/pixelsperinch.md",
-      "hash": "876c8ac66c73f4d136b3319030a6a01399c8ffb1138888661a965e407e33bf6e"
+      "hash": "1c8ed25ec36a9cadfc0ccab524209827def010ab508be3fb09dc446bd3c02d66"
     },
     "https://developer.apple.com/documentation/virtualization/vzmacgraphicsdisplayconfiguration/widthinpixels": {
       "file_path": "documentation/Virtualization/vzmacgraphicsdisplayconfiguration/widthinpixels.md",
-      "hash": "4dae92821e13afd6286e9e7d3b019a84f91668bab9af79baadeccae319a140c7"
+      "hash": "f3f002026725f9b1e1f4b937e3ff478edc80abb49b06a7bbaa7051f41c24614d"
     },
     "https://developer.apple.com/documentation/virtualization/vzmacguestprovisioningoptions": {
       "file_path": "documentation/Virtualization/vzmacguestprovisioningoptions.md",
@@ -4026,11 +4026,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/virtualization/vzmacgraphicsdisplay.json": {
       "file_path": "documentation/Virtualization/vzmacgraphicsdisplay.md",
-      "hash": "8b7bf9ebbe7d00e2bd7c435129f06540543226e9ab760859040f00a6c678470d"
+      "hash": "ba68830494d5e579b94a9aa7f9d154806617cb8abc94919aa627d4ab17a1ca67"
     },
     "https://developer.apple.com/tutorials/data/documentation/virtualization/vzmacgraphicsdisplay/ishdrenabled.json": {
       "file_path": "documentation/Virtualization/vzmacgraphicsdisplay/ishdrenabled.md",
-      "hash": "a2a90d87bbe2dab761cfa88de128c3711306ff4a7d3cbaa714ca848027362f0c"
+      "hash": "8961a9c4a4f2597a7f47b88b3804aaf79adca72c4117317d4a91f3cb52df76a7"
     },
     "https://developer.apple.com/tutorials/data/documentation/virtualization/vzmacgraphicsdisplay/pixelsperinch.json": {
       "file_path": "documentation/Virtualization/vzmacgraphicsdisplay/pixelsperinch.md",
@@ -4038,15 +4038,15 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/virtualization/vzmacgraphicsdisplayconfiguration.json": {
       "file_path": "documentation/Virtualization/vzmacgraphicsdisplayconfiguration.md",
-      "hash": "1ddae7794b7b45e42a5e1e6cb932ab688305bcf2c766b693edf5e642f2ce8338"
+      "hash": "7f710ebdbbb27482ccc562e9d215517be6a99d407ff1a4ced18bca2c21a7f414"
     },
     "https://developer.apple.com/tutorials/data/documentation/virtualization/vzmacgraphicsdisplayconfiguration/enablehdr.json": {
       "file_path": "documentation/Virtualization/vzmacgraphicsdisplayconfiguration/enablehdr.md",
-      "hash": "e5cc5e368a302f5ff9480ade554f6914c620691ec176861b6768ea761fed7a96"
+      "hash": "eddc55ac27a80d57ce72425f1643b8e3af35a5d5861f986a42a9de7f3eac94e9"
     },
     "https://developer.apple.com/tutorials/data/documentation/virtualization/vzmacgraphicsdisplayconfiguration/heightinpixels.json": {
       "file_path": "documentation/Virtualization/vzmacgraphicsdisplayconfiguration/heightinpixels.md",
-      "hash": "5bfdfa74117b1956c631c53d64002bd7764a29b9a5cb87146e915901fd520c0b"
+      "hash": "a2e18e105e66abe60159caf7b2157e37d7b0abb30bec1acdb13abcee6db7e49d"
     },
     "https://developer.apple.com/tutorials/data/documentation/virtualization/vzmacgraphicsdisplayconfiguration/init(for:sizeinpoints:).json": {
       "file_path": "documentation/Virtualization/vzmacgraphicsdisplayconfiguration/init(for,sizeinpoints).md",
@@ -4062,11 +4062,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/virtualization/vzmacgraphicsdisplayconfiguration/pixelsperinch.json": {
       "file_path": "documentation/Virtualization/vzmacgraphicsdisplayconfiguration/pixelsperinch.md",
-      "hash": "876c8ac66c73f4d136b3319030a6a01399c8ffb1138888661a965e407e33bf6e"
+      "hash": "1c8ed25ec36a9cadfc0ccab524209827def010ab508be3fb09dc446bd3c02d66"
     },
     "https://developer.apple.com/tutorials/data/documentation/virtualization/vzmacgraphicsdisplayconfiguration/widthinpixels.json": {
       "file_path": "documentation/Virtualization/vzmacgraphicsdisplayconfiguration/widthinpixels.md",
-      "hash": "4dae92821e13afd6286e9e7d3b019a84f91668bab9af79baadeccae319a140c7"
+      "hash": "f3f002026725f9b1e1f4b937e3ff478edc80abb49b06a7bbaa7051f41c24614d"
     },
     "https://developer.apple.com/tutorials/data/documentation/virtualization/vzmacguestprovisioningoptions.json": {
       "file_path": "documentation/Virtualization/vzmacguestprovisioningoptions.md",

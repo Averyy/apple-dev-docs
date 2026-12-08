@@ -52,7 +52,7 @@ struct ToolCallError
 
 ## See Also
 
-### Errors
+### Handling errors
 - [LanguageModelSession.Error](./error.md)
   A failure caused by incorrect use of a language model session.
 - [LanguageModelSession.GenerationError](./generationerror.md)

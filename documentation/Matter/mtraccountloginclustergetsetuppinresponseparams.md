@@ -30,6 +30,7 @@ class MTRAccountLoginClusterGetSetupPINResponseParams
 ### Instance Properties
 - [var setupPIN: String](./mtraccountloginclustergetsetuppinresponseparams/setuppin.md)
 - [var timedInvokeTimeoutMs: NSNumber?](./mtraccountloginclustergetsetuppinresponseparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 
 ## Relationships
 

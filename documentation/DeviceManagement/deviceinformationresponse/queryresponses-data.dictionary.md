@@ -50,6 +50,9 @@ object DeviceInformationResponse.QueryResponses
 - `AppAnalyticsEnabled` (boolean): If `true`, the device is sharing app analytics. Requires the Device Information access right.
 
   Available: iOS 9.3+ | iPadOS 9.3+ | visionOS 1.1+ | watchOS 10+
+- `AuthenticatedTemporarySession` (boolean): If `true`, Authenticated Guest Mode is turned on.
+
+  Available: iOS 27.3+ | iPadOS 27.3+
 - `AutoSetupAdminAccounts` ([DeviceInformationResponse.QueryResponses.AutoSetupAdminAccountsItem]): The contents of [`DeviceInformationResponse.QueryResponses.AutoSetupAdminAccountsItem`](./queryresponses-data.dictionary/autosetupadminaccountsitem.md), which Setup Assistant automatically creates during ADE enrollment. Requires the Device Information access right.
 
   Available: macOS 10.11+
@@ -354,6 +357,9 @@ object DeviceInformationResponse.QueryResponses
 
   Available: iOS 14+ | iPadOS 14+ | tvOS 14+ | visionOS 1.1+ | watchOS 10+
 - `UDID` (string): The unique identifier of the device.
+- `UseManagedAccountPasswordAsDevicePasscode` (boolean): If `true`, the password of the Managed Apple Account is used as the device passcode.
+
+  Available: iOS 27.3+ | iPadOS 27.3+
 - `UserSessionTimeout` (integer): The timeout interval for the user session. A value of `0` indicates that there’s no timeout.
 
   Available: iOS 14.5+ | iPadOS 14.5+

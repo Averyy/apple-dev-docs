@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Notify the delegate when commissioning status gets updated.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+

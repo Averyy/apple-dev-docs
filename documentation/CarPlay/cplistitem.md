@@ -22,6 +22,10 @@ class CPListItem
 @interface CPListItem : NSObject
 ```
 
+## Mentions
+
+- [Creating a list-based interface for your CarPlay app](./creating-a-list-based-interface-for-your-carplay-app.md)
+
 ## Overview
 
 A `CPListItem` object manages the content for a single row in a list interface. The row contains primary and secondary text elements and an image to describe one piece of your app’s content. For example, a row of this type might describe a single song, album, or playlist. CarPlay handles the presentation of the data you provide, adjusting the row’s layout automatically to accommodate additional elements such as an accessory or Now Playing indicator.
@@ -110,6 +114,8 @@ Use this type for simple lists in which each row corresponds to a single data it
 ## See Also
 
 ### Lists
+- [Creating a list-based interface for your CarPlay app](./creating-a-list-based-interface-for-your-carplay-app.md)
+  Display content as a scrollable list of rows, and configure each row with a single item or multiple items.
 - [class CPListTemplate](./cplisttemplate.md)
   A template that displays a single-column list of items in one of several visual styles.
 - [class CPListSection](./cplistsection.md)

@@ -52,6 +52,8 @@ The stream must be opened before it can be used.
 - [+ outputStreamToBuffer:capacity:](../nsoutputstream/outputstreamtobuffer_capacity_.md)
   Creates and returns an initialized output stream that can write to a provided buffer.
 ### Related Documentation
+- [+ outputStreamWithURL:append:](../nsoutputstream/outputstreamwithurl_append_.md)
+  Creates and returns an initialized output stream for writing to a specified URL.
 - [+ outputStreamToFileAtPath:append:](../nsoutputstream/outputstreamtofileatpath_append_.md)
   Creates and returns an initialized output stream for writing to a specified file.
 

@@ -102,13 +102,15 @@ Finally, thoroughly test your instructions to ensure the model is responding in 
 
 ## See Also
 
-### System language model
-- [Categorizing and organizing data with content tags](./categorizing-and-organizing-data-with-content-tags.md)
-  Identify topics, actions, objects, and emotions in input text with a content tagging model.
-- [class SystemLanguageModel](./systemlanguagemodel.md)
-  An on-device Apple Foundation Model capable of text generation tasks.
-- [enum LanguageModelError](./languagemodelerror.md)
-  A failure that may occur while generating a response when using any language model.
+### Prompts
+- [Prompting an on-device foundation model](./prompting-an-on-device-foundation-model.md)
+  Tailor your prompts to get effective results from an on-device model.
+- [Improving the safety of generative model output](./improving-the-safety-of-generative-model-output.md)
+  Create generative experiences that appropriately handle sensitive inputs and respect people.
+- [Updating prompts for new model versions](./updating-prompts-for-new-model-versions.md)
+  Manage the prompts your app uses by versioning them to make the most out of model improvements.
+- [struct Prompt](./prompt.md)
+  A prompt from a person to the model.
 
 
 ---

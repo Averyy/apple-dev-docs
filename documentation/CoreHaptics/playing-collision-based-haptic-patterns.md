@@ -2,15 +2,15 @@
 
 **Framework**: Core Haptics  
 **Role**: Sample Code  
-**Download**: [PlayingCollisionBasedHapticPatterns.zip](https://docs-assets.developer.apple.com/published/fd8a00b4273b/PlayingCollisionBasedHapticPatterns.zip)
+**Download**: [PlayingCollisionBasedHapticPatterns.zip](https://docs-assets.developer.apple.com/published/bf7e7c0e983d/PlayingCollisionBasedHapticPatterns.zip)
 
 Play a custom haptic pattern whose strength depends on an object’s collision speed.
 
 **Availability**:
-- iOS 13.0+
-- iPadOS 13.0+
-- Mac Catalyst 13.0+
-- Xcode 12.0+
+- iOS 17.0+
+- iPadOS 17.0+
+- Mac Catalyst 17.0+
+- Xcode 27.0+
 
 ## Overview
 
@@ -18,7 +18,7 @@ The sample code project, HapticBounce, demonstrates how to play a haptic with au
 
 Although the sample app uses UIKit Dynamics and UIKit for simplicity and familiarity with UIKit classes, but your app can also use a 2D engine like SpriteKit to represent interactive object collisions.
 
-> **Note**: HapticBounce requires Xcode 11 or later. Simulator doesn’t support a haptic interface, so build and run this sample on an iPhone 8, 8 Plus, X, XR, XS, or XS Max running iOS 13 or later.
+> **Note**: HapticBounce requires Xcode 27 or later. Simulator doesn’t support a haptic interface, so build and run this sample on an iPhone running iOS 17 or later.
 
 ### Configure the App to Play Haptics
 

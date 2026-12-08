@@ -6,211 +6,211 @@
     },
     "https://developer.apple.com/documentation/identitydocumentservices/digitalcredentialsquery": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery.md",
-      "hash": "5d48e55413795cf86ff519bbaf4c0bea05190af6ed73112866192ad7dde3022b"
+      "hash": "e55529e7f6b2ff517f0d3c207206cc74fdfe63de6323385274bfc31b4bd947a6"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/digitalcredentialsquery/claimsquery": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/claimsquery.md",
-      "hash": "54074c591812e970a80867fdd90e00a54d4fbba9e21a6acf8c8d22b442b4583e"
+      "hash": "14152a686e3a18d955b998dd57952e709de80a4e9b92c3a879d33f7e6b00623b"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/digitalcredentialsquery/claimsquery/acceptedvalue": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/claimsquery/acceptedvalue.md",
-      "hash": "9230fd9ff47f3afa5a72c0f8a1d1087e364756a8cb0fc82701eb081532420747"
+      "hash": "6b9c064902b09a802b0a574e88b6b5b8552117388b69ae2a252e14b9aa017bd1"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/digitalcredentialsquery/claimsquery/acceptedvalue/boolean(_:)": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/claimsquery/acceptedvalue/boolean(_).md",
-      "hash": "45bf05afc61cc88f5274e00f5441bc6f339aada93f57048edb72abdeaa8fbd24"
+      "hash": "55175b8557b7ab2f70aa1a28f408c0027329e3055a07d136c9edbe0ac5acf75c"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/digitalcredentialsquery/claimsquery/acceptedvalue/integer(_:)": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/claimsquery/acceptedvalue/integer(_).md",
-      "hash": "eb4197dbc214f8ba4886fae357a0eb6ce013e2f761bd73683c5b4b2533f0ec95"
+      "hash": "81856063663d51c75f41e3c1ca43d34adf992f425ad369e2869f2fb3a9fe16a7"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/digitalcredentialsquery/claimsquery/acceptedvalue/string(_:)": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/claimsquery/acceptedvalue/string(_).md",
-      "hash": "9d0a4a8f21edb94bb036560b802b9156b4d124d54804c30337209570f1f84786"
+      "hash": "0449f418f33966aa8af3fe25f22da1022677aad6ba6b20dce11a1a3493600c7f"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/digitalcredentialsquery/claimsquery/claimpath": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/claimsquery/claimpath.md",
-      "hash": "7b3b7e60e8b646b63c8d065bad0c61596534ed5eb3526b677e49019c46ad135f"
+      "hash": "9a7606ea44ddb987b6c302298b9baf28880dcf67119c770fe971e9b7363049f1"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/digitalcredentialsquery/claimsquery/claimpath/components": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/claimsquery/claimpath/components.md",
-      "hash": "720d1412d498d13835c0fe875591bf9e56cb0779361dac075293d7d397d80ae7"
+      "hash": "299279da1ee835e018d36c8e04cdb8c12aa09950e4244c87d5dfbd706525b0e0"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/digitalcredentialsquery/claimsquery/claimpath/init(_:)": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/claimsquery/claimpath/init(_).md",
-      "hash": "b2688974df3f47e45d47ddfd60dc086a7cfe4107ad521da5a8a1f2f5b41aa2e2"
+      "hash": "e2013fb8061dcba6135b3dc7fed979889c3485a3c6882bc6f2f16d0674b03a26"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/digitalcredentialsquery/claimsquery/claimpath/init(arrayliteral:)": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/claimsquery/claimpath/init(arrayliteral).md",
-      "hash": "6136b73dd772400d59f3e6ee201834fd23d38db91145d9cf1d57d2720c9a7de9"
+      "hash": "c5123f53c08c7f8720cf396b782f083136986d0b347c3b49fa9113eda87201d7"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/digitalcredentialsquery/claimsquery/id": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/claimsquery/id.md",
-      "hash": "d6044c36c8d8e8b19aa7a01357fc2dc793e7d61b00a8ba78ad6b17ca2dc25893"
+      "hash": "27c60c071a5c3a2d4f903c32680d104172b99879c7e4447e5dcc768b4d51bc22"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/digitalcredentialsquery/claimsquery/init(id:path:values:intenttoretain:)": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/claimsquery/init(id,path,values,intenttoretain).md",
-      "hash": "6e286a38af194d0b55348947fc74a584f76127dec946282380fe753d9d5b1c2c"
+      "hash": "cd98b9df6a4c02c90c9eb5856311f1c9fbedf75c74f36a7a4cf54d701a83b280"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/digitalcredentialsquery/claimsquery/intenttoretain": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/claimsquery/intenttoretain.md",
-      "hash": "ffe1df75ecbe7121e05215008b06e29eb7de995c83b34f659c9fecb5131b56f4"
+      "hash": "5f182845ba4e9646716598ca267e7589bfe01ed49703185c275d4d93b625fb62"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/digitalcredentialsquery/claimsquery/path": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/claimsquery/path.md",
-      "hash": "d47ff89a01da724ad6ec2be69caf671be40556ff0e54fd913d504d1fdb1ad7ec"
+      "hash": "c40f7dcae4345822d9ed32603e04604761e4db89f9adda05853b34572692e45a"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/digitalcredentialsquery/claimsquery/pathcomponent": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/claimsquery/pathcomponent.md",
-      "hash": "8926a52754ac1c0f7e05c9d7fd95c6ba947647c687b27d560d9d3a21293f4c44"
+      "hash": "be1cf839bfdca566bce966115b1aa16841b2e61a4b202b3d16f02ca2a68e4b97"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/digitalcredentialsquery/claimsquery/pathcomponent/allarrayelements": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/claimsquery/pathcomponent/allarrayelements.md",
-      "hash": "b8fdaf3849085239e38a2cd5aebae74647b1c1c6f219be088f58c09643760356"
+      "hash": "7f6a09cded2181077ccdd796a47c67066b81fa8ff489f1806c6928a4fd6b9d62"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/digitalcredentialsquery/claimsquery/pathcomponent/arrayelement(index:)": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/claimsquery/pathcomponent/arrayelement(index).md",
-      "hash": "02aafea3214cee486929ba4c9b863e98b0a4cef87f5a241960566d8dbfb41414"
+      "hash": "c3d4b4531d0a4f246cea40f2d582d6f5ee969b4f39a1ba991dfcc9e645046b91"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/digitalcredentialsquery/claimsquery/pathcomponent/key(_:)": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/claimsquery/pathcomponent/key(_).md",
-      "hash": "fb860ecff8d543e7859dc2c9997dc9ee3ffde592375251f1a82acbee87aff31d"
+      "hash": "af26a4d587c35afa47096ac97607fb4ae9c03034fc0279f0a6f012eaf92efd1e"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/digitalcredentialsquery/claimsquery/values": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/claimsquery/values.md",
-      "hash": "5872661bf2c364b6a97a1820c2d86f1b786110d790f2f77590aac7302376a27c"
+      "hash": "990ae4dd05d57d027991729d31895ec1ee8d3f0d9e0dc884473284eebc58ca9f"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/digitalcredentialsquery/credentialformat": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/credentialformat.md",
-      "hash": "61da8ff3c8f77fda8ca1add7c92c02567cb755ff82f4ad3d597a59263af4db95"
+      "hash": "574aab835e6126cfd7f04ca10760f42892daeeba47b3a32249c298fb7ca108a0"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/digitalcredentialsquery/credentialformat/dcsdjwt": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/credentialformat/dcsdjwt.md",
-      "hash": "7ae08cf4271badf00778d75b4e9e89ecdeb39ceccf2b3d03f3ce1c34bd793096"
+      "hash": "57b1ecdec453415eaf763e27e137401d97e0b3fa7a8431fbb4929bb1e929cb3f"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/digitalcredentialsquery/credentialformat/msomdoc": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/credentialformat/msomdoc.md",
-      "hash": "b876397911f4d869f4bea77bb7f6a33b344a842e960ccf5bffdc04a3b7f69968"
+      "hash": "85a5a79e71cef6eaf4f5f132b2ea17e08b9528b685e9f3e7db96b759805416f0"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/digitalcredentialsquery/credentialformat/unknown": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/credentialformat/unknown.md",
-      "hash": "49f97327def4d1261fb2a67121d32fe7c2c57f57f94b6b1a2e63544b7a42bf99"
+      "hash": "f469830ac69ce9a3ab4e9e188abd937b41f488d4ddb585396713d2b839e8acd0"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/digitalcredentialsquery/credentialquery": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/credentialquery.md",
-      "hash": "a1ebcd52deac874be12ac27411c6997e0ebd4860d01d9cd53c702ccf6cc94b27"
+      "hash": "8a6bcdcd12562acefddf6f39bad0ccb91d0835583be926c2a704d95dea890976"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/digitalcredentialsquery/credentialquery/claims": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/credentialquery/claims.md",
-      "hash": "60a4c72abfcadfbee0eab1a0ebaa1c9ff1a0ce13fe65e3c82811fbedfbe8889b"
+      "hash": "160b6adf25554926e3d5c03d02989ad2e15baf83ddaea1909f6ac5909efd3046"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/digitalcredentialsquery/credentialquery/claimsets": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/credentialquery/claimsets.md",
-      "hash": "9540d3339ecb5ee81ddffd5aad1c2e27604c76d7a728384fcdd5dfb3ee5ee5f2"
+      "hash": "3073b8b984213bc7c240b422f93a749d71c0350647d4da8047ad61ef0205a3c4"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/digitalcredentialsquery/credentialquery/format": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/credentialquery/format.md",
-      "hash": "751cd218df2c6a8b8b9c031417c8f5799d1d1bc9d8971acae6171fa16c783e0c"
+      "hash": "22641a546a7526ae27839fed0b5874aaeb57b400628ee5884c83380f315d8e25"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/digitalcredentialsquery/credentialquery/id": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/credentialquery/id.md",
-      "hash": "d48d7842b4c08ed3ae8ef4194361c34d5115b2c096fd460b12f9204b29db0c45"
+      "hash": "d5418f0eca72e477fd1d4906a4352c704a728013f928bcac43c3a1b2f63e698a"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/digitalcredentialsquery/credentialquery/init(id:format:multiple:meta:trustedauthorities:requirecryptographicholderbinding:claims:claimsets:)": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/credentialquery/init(id,format,multiple,meta,trustedauthorities,requirecryptographicholderbinding,claims,claimsets).md",
-      "hash": "f0dc5eec3856df59c218b2937af153c06a8459a05284ee0c3be3dd8894831b63"
+      "hash": "69f944382ed12866d2c3f8f42c4b8eb781f8d77d4a68a9382ac54a399d07f032"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/digitalcredentialsquery/credentialquery/meta": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/credentialquery/meta.md",
-      "hash": "a2e4223eba3f10afd8af8d386fa81d7b8b8b943202b19ecc8d02100bbfa51201"
+      "hash": "78fa9551b2868c4eebe2dabeaee2ebb42a86fa63f13904a8500285de1a20c199"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/digitalcredentialsquery/credentialquery/multiple": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/credentialquery/multiple.md",
-      "hash": "055d4c164a2bc8406a2862e5b93b1e032f591cf20f4153b860045a71c4fd9e86"
+      "hash": "0a1b9136f2cfd163067ad41cc7d3b01bd42648e7bd0fbab8c9ba1b5fe749ea4d"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/digitalcredentialsquery/credentialquery/requirecryptographicholderbinding": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/credentialquery/requirecryptographicholderbinding.md",
-      "hash": "bc9d24d15e1e445efe17ab60cf18a513ac8beea8cc80b3b4b70ae1c4a9cf2f8b"
+      "hash": "7ae318d589dff46f38a7eaf911bd53d1c488849b9ff6e4d267107436967a59a9"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/digitalcredentialsquery/credentialquery/trustedauthorities": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/credentialquery/trustedauthorities.md",
-      "hash": "76ccf39193309be2a49df22560a2c02f1dc2847583110f72476bb0b0a5453430"
+      "hash": "a8ae365d9be5e49ccbe7a6528b93792552cef9c4f1ab4050197c91acb18df772"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/digitalcredentialsquery/credentials": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/credentials.md",
-      "hash": "a6bc0263c504634ba238f85cb867575652d49cdbc1c188ebfacc4f8a5df6faf6"
+      "hash": "ffed3709f55d3db999a985cbf46423f95874f7c06230635568b6be2fba9be345"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/digitalcredentialsquery/credentialsetquery": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/credentialsetquery.md",
-      "hash": "8e9eae703234760ca9c1d03c4dc547c156b23535d23be4a5d661702e950dbc51"
+      "hash": "92c91cde54e624b1b3efc37a92d443ed0479e41dccf181deec3719e883a72657"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/digitalcredentialsquery/credentialsetquery/init(options:isrequired:)": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/credentialsetquery/init(options,isrequired).md",
-      "hash": "8b9f25ba12d917aa13d7369bc379911b92d14120b00ef23831d16bdac25277d7"
+      "hash": "911556f639ef7302f0aae0b67b9367efdbb6ce55be4846b5c439c458493481ae"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/digitalcredentialsquery/credentialsetquery/isrequired": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/credentialsetquery/isrequired.md",
-      "hash": "1d4c316044d6d40c1d3ae634972ec9655bb47831902361aa1ae805ea35a4b261"
+      "hash": "e0113fccb8ee73726d2a4a3875f5f4c6ab0eaf33f3fc47f584a911e909e4f787"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/digitalcredentialsquery/credentialsetquery/options": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/credentialsetquery/options.md",
-      "hash": "75867839122b98e255bf96c231564b47c8c349ce793dafdb4fec055b9983c0fe"
+      "hash": "a25a4114c58c925bb9625cea92c8e9309b9cee019d0c8c8188b3abb8c7c8da52"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/digitalcredentialsquery/credentialsets": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/credentialsets.md",
-      "hash": "ac678643138827bb6b11e647c11a48a81943f6223096af74caeed8f389e24838"
+      "hash": "6e2ee3dbb3d6ed68dcfbd62075b94e148adfe3bf69a80c975508241d38836b70"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/digitalcredentialsquery/init(credentials:credentialsets:)": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/init(credentials,credentialsets).md",
-      "hash": "f02edefe4949ca4c3e4c7aa406f05e28e41cc8dc24a745d446b2ea7e58cf6a80"
+      "hash": "6980d5271edbf3f4ce1ff590494c024ad86b8e74781c20efcc68aede93a6147d"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/digitalcredentialsquery/metadata": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/metadata.md",
-      "hash": "33c23153840e906884b85e03b1d710afbf8ccaa31e005236ca31aa027bc4deed"
+      "hash": "77bb7d622bc5805941e9e4d443aa6a308834396498ccdf12f86fac56c8cfebe0"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/digitalcredentialsquery/metadata/documenttype": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/metadata/documenttype.md",
-      "hash": "f53cfb3b38b9a89c9c5cc4d11297a798158c87c99cbe349cabfe06ca17f53d04"
+      "hash": "8780055901bcdd91986d415d0730ab50cb36adde5a246a3d062f2f1e0e072e27"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/digitalcredentialsquery/metadata/init(documenttype:verifiablecredentialtypes:)": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/metadata/init(documenttype,verifiablecredentialtypes).md",
-      "hash": "da39cb452e867181515a029c5f375ae1902071161d2d128957c702980ca60c50"
+      "hash": "d3afdeabc9dc2b23118378504758ed8e02929f277ab0dd38be73c34f9ff35ff1"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/digitalcredentialsquery/metadata/verifiablecredentialtypes": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/metadata/verifiablecredentialtypes.md",
-      "hash": "57aa5eaf5671f80c7ba517499fd54a0b070f915837fa9b83d53606972b1cbd9a"
+      "hash": "aa9dc9c7ba70fb8ec74d22839fd37b854cc57cc9c7db8df189d7e3de145a9715"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/digitalcredentialsquery/trustedauthoritiesquery": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/trustedauthoritiesquery.md",
-      "hash": "4ba7fdb5d9309795844da46277b9956f7bd3cd2c18d5b4c25ba743e521893e8d"
+      "hash": "e96f8f54d7f66ca41d2d4e4ac8d9a68f80c707621086445305e430ea940af4b1"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/digitalcredentialsquery/trustedauthoritiesquery/authoritytype": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/trustedauthoritiesquery/authoritytype.md",
-      "hash": "1a92978cdd5ee666a02fb6d231bf726c0a215186b91bcdfc338c01c55e21e63b"
+      "hash": "e983f1e74cd009d7ebf2287fc7cacec566f3f3248c8332c8441b099f809d74a5"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/digitalcredentialsquery/trustedauthoritiesquery/authoritytype/authoritykeyidentifier": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/trustedauthoritiesquery/authoritytype/authoritykeyidentifier.md",
-      "hash": "1ec5311f40196176e9c478f18534e1a3911be3219abb32c2f0380cbbeefc777c"
+      "hash": "6ef2542f2c7734088512cc515be443597ab010b070da42c23613d8ff27832812"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/digitalcredentialsquery/trustedauthoritiesquery/authoritytype/etsitrustedlist": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/trustedauthoritiesquery/authoritytype/etsitrustedlist.md",
-      "hash": "39bee5584ea4dfa0d681e7034efb1679e66a32ae72ee5d6d96eb9c43edf8df36"
+      "hash": "9b9bc09486768217de32074819d9ffc1b770dfab869141167409f3ee67ee4c81"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/digitalcredentialsquery/trustedauthoritiesquery/authoritytype/openidfederation": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/trustedauthoritiesquery/authoritytype/openidfederation.md",
-      "hash": "fe28ab7fc358fb33433b9861b72b1465c11c84276e793625622aa9881e47c66d"
+      "hash": "aafb4cfe9a425203c5308b435c26c1d2d34d70fcd917fdbc2f9202a9ec202c79"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/digitalcredentialsquery/trustedauthoritiesquery/init(type:values:)": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/trustedauthoritiesquery/init(type,values).md",
-      "hash": "636f2473f6d99117682e125c1f779e9288c4fa4711bee428d48c60579b2549ba"
+      "hash": "d981f090458bddd973208672501530b3bc872b6b18afb700e58beaeb119d501e"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/digitalcredentialsquery/trustedauthoritiesquery/type": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/trustedauthoritiesquery/type.md",
-      "hash": "80956ecdacd167c4fd1cbbc696f11ddf7fc1b4a2602940ac6215da56bdcf9ed0"
+      "hash": "ffb4ea39d77b9c7e1a391a14ceff0f6de7b34f61f5e77d2bed26be7bf404d09c"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/digitalcredentialsquery/trustedauthoritiesquery/values": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/trustedauthoritiesquery/values.md",
-      "hash": "c7b4cafc0fa276f869210941123c671e78fc8d193d791cba04e093880a788402"
+      "hash": "adb60a994223dcd1ebb61c040a771cff3598a760e0496c247f33c558a4f72ff1"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/identitydocumentpresentmenterror": {
       "file_path": "documentation/IdentityDocumentServices/identitydocumentpresentmenterror.md",
@@ -366,7 +366,7 @@
     },
     "https://developer.apple.com/documentation/identitydocumentservices/identitydocumentwebpresentmentrawrequest/requesttype-swift.enum/openid4vp(_:)": {
       "file_path": "documentation/IdentityDocumentServices/identitydocumentwebpresentmentrawrequest/requesttype-swift.enum/openid4vp(_).md",
-      "hash": "f9339a7291fca5e90527bfe48d45d089380e4b767fc2e9c18d3f3b231665644d"
+      "hash": "67a1742de55fb8dc8afd5014071eb2ebc6f19b0f10e5c68e41f4d8f25ff42417"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/identitydocumentwebpresentmentrawrequest/requesttype-swift.property": {
       "file_path": "documentation/IdentityDocumentServices/identitydocumentwebpresentmentrawrequest/requesttype-swift.property.md",
@@ -386,7 +386,7 @@
     },
     "https://developer.apple.com/documentation/identitydocumentservices/identitydocumentwebpresentmentrawrequestvalidator/validateopenid4vprequest(_:exchangeprotocol:origin:)": {
       "file_path": "documentation/IdentityDocumentServices/identitydocumentwebpresentmentrawrequestvalidator/validateopenid4vprequest(_,exchangeprotocol,origin).md",
-      "hash": "64a349e837e3b4cd1dab39aa4a08d416f023fae08d4099f210322ac41c13fe2b"
+      "hash": "1da6d07417097f5b816a52f706cfa9fe5a7036a971951610e10c222520133ee6"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/identitydocumentwebpresentmentrequest": {
       "file_path": "documentation/IdentityDocumentServices/identitydocumentwebpresentmentrequest.md",
@@ -398,7 +398,7 @@
     },
     "https://developer.apple.com/documentation/identitydocumentservices/implementing-as-an-identity-document-provider": {
       "file_path": "documentation/IdentityDocumentServices/implementing-as-an-identity-document-provider.md",
-      "hash": "37dce25841873db02bd768d2c8c72ac56d5f8719113593beffb982e610441d5c"
+      "hash": "fce02e917b78a85416aee334b2a7b80b60f99667c489018420d9cb9eb498f842"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/iso18013mobiledocumentrequest": {
       "file_path": "documentation/IdentityDocumentServices/iso18013mobiledocumentrequest.md",
@@ -534,111 +534,111 @@
     },
     "https://developer.apple.com/documentation/identitydocumentservices/openid4vpexchangeprotocolidentifier": {
       "file_path": "documentation/IdentityDocumentServices/openid4vpexchangeprotocolidentifier.md",
-      "hash": "2e8b145115700419c25f33e3163bb84b2ea3d3ea695d9046c33ece87c765ff98"
+      "hash": "1145b0f6c8c0b9fbf09dbbc2dd2ffda7c4a2d500fc369b7f294de99a5daf3eaf"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/openid4vpexchangeprotocolidentifier/multisignedv1": {
       "file_path": "documentation/IdentityDocumentServices/openid4vpexchangeprotocolidentifier/multisignedv1.md",
-      "hash": "8921d2e8ea3a32edc3db1ce289c1570e2d2c35148c83242143805a938b954133"
+      "hash": "11c9b225fdcc0cc142c33bebfd408d39d72c0098f18d363f9b7eb16907fb07e5"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/openid4vpexchangeprotocolidentifier/signedv1": {
       "file_path": "documentation/IdentityDocumentServices/openid4vpexchangeprotocolidentifier/signedv1.md",
-      "hash": "39ff8a22eead774152a457010142c3d7a82d9564785c62ff12bd7f0e92e0733c"
+      "hash": "c9d46e687cf00bbef7ceef8e131393a3a3d2fd6b920e9b9d447e9a39b16047c8"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/openid4vpexchangeprotocolidentifier/unsignedv1": {
       "file_path": "documentation/IdentityDocumentServices/openid4vpexchangeprotocolidentifier/unsignedv1.md",
-      "hash": "ba2f1d210020bfd87f1712cc0abe75a73c14727c41f25248c0455dfae463282e"
+      "hash": "891139f2b1f61a948bf0eec2807be5a5d696bbb2bd237624dae16f49a4bc9454"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/openid4vprequest": {
       "file_path": "documentation/IdentityDocumentServices/openid4vprequest.md",
-      "hash": "ac267677c489892c1d5ecb453242e17a2f897f3d1c227e322ebf18c76567d46b"
+      "hash": "bcb3815877fa3d785f9df809a276ca0dc936dc93748e8164f530ff3dd2d4253b"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/openid4vprequest/clientidentifierprefix": {
       "file_path": "documentation/IdentityDocumentServices/openid4vprequest/clientidentifierprefix.md",
-      "hash": "20faf3b31b55ded80a1e652939e51e86a9370246e61ee4bb6f8e778919e39d2d"
+      "hash": "8343d4af3b62ca4f917f6583b09c1257b2358a0b1bb26812e564980423932844"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/openid4vprequest/clientidentifierprefix/decentralizedidentifier": {
       "file_path": "documentation/IdentityDocumentServices/openid4vprequest/clientidentifierprefix/decentralizedidentifier.md",
-      "hash": "38adbbe090a1834fb0d764e233fe94e686fa821f67821a99b618253751e304ad"
+      "hash": "be9fd4f0ca9301c41ce1e68d3e5c32d2e2fd500c275f26b695ea5b66a08090fb"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/openid4vprequest/clientidentifierprefix/init(rawvalue:)": {
       "file_path": "documentation/IdentityDocumentServices/openid4vprequest/clientidentifierprefix/init(rawvalue).md",
-      "hash": "6f365158fdef78225ee9c95ba2745e3d84c5205c0a644b7567d7563734fce773"
+      "hash": "3afde7e62ef04ee46bf2c21d3b062cc8a83d7b4ca4080bdb3236036b08fe9295"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/openid4vprequest/clientidentifierprefix/openidfederation": {
       "file_path": "documentation/IdentityDocumentServices/openid4vprequest/clientidentifierprefix/openidfederation.md",
-      "hash": "665c27465c61b71644d1a2bd7e46e40934455f14aafb2c4852134ba3fdafb537"
+      "hash": "48cb008a16b752596fdaaa5e30781fb810789238f2af4a45b4b52275d8d8896d"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/openid4vprequest/clientidentifierprefix/rawvalue": {
       "file_path": "documentation/IdentityDocumentServices/openid4vprequest/clientidentifierprefix/rawvalue.md",
-      "hash": "ccf0957b8a8d4c6c4f36a4b2126967bbfe7293c61498576be85e098c9de78814"
+      "hash": "c60ee370d0035e1fd1e9820c6e5e49fdd1907f4080d9c51c22cf96ca78c3ae7b"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/openid4vprequest/clientidentifierprefix/verifierattestation": {
       "file_path": "documentation/IdentityDocumentServices/openid4vprequest/clientidentifierprefix/verifierattestation.md",
-      "hash": "85581f2e7d6bdb08456e494ef1f5fadac2e216b2da9ffd06ebab45f1f283a4c8"
+      "hash": "e5a826a24f1da1d6897732a933bd7863e6146ba9123f4d8034cbfd3b4ddf4eb3"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/openid4vprequest/clientidentifierprefix/x509_san_dns": {
       "file_path": "documentation/IdentityDocumentServices/openid4vprequest/clientidentifierprefix/x509_san_dns.md",
-      "hash": "c9c46fde7e768246d180d59dd8b2d4382f0b6829b7769c1f589f9a68c1c26960"
+      "hash": "af058c9963fa7dd72ed097588e9a6bede8caaad05026b57bf62b31afaedc234d"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/openid4vprequest/clientidentifierprefix/x509hash": {
       "file_path": "documentation/IdentityDocumentServices/openid4vprequest/clientidentifierprefix/x509hash.md",
-      "hash": "fd982af864308bf8bfd5254bb3fcbb32b1233eb817fa88b6c440ed5d6e502803"
+      "hash": "17c31acdf3ecc9901424ee3c910af482a90a379b974be4f426b4ff4accc00f9b"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/openid4vprequest/exchangeprotocol": {
       "file_path": "documentation/IdentityDocumentServices/openid4vprequest/exchangeprotocol.md",
-      "hash": "ac6b44c65a9ecdf70fcce4526d6149864661cd0fd2755f86b99d21d48ffa3140"
+      "hash": "e2314923846d4d4b3776be7216372824b438e20a9ad9cb6908d0efa73dae8136"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/openid4vprequest/init(exchangeprotocol:query:requestauthentications:)": {
       "file_path": "documentation/IdentityDocumentServices/openid4vprequest/init(exchangeprotocol,query,requestauthentications).md",
-      "hash": "7f6699a8fdb6ad29c50f3faf5d93bfc22f276f66e99baaa8ee4f4d06c7ac743c"
+      "hash": "413413239d5d7839facbb3807d190c03a34562752fd12f2cbbddb748241f16f6"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/openid4vprequest/query": {
       "file_path": "documentation/IdentityDocumentServices/openid4vprequest/query.md",
-      "hash": "b9a2fd2bf4ba73fe14c918e42109ffc5c0a87c6a3859f622cc557ebfe7f22040"
+      "hash": "eab5f2dacf43740569a07586cfa27c625b281750227df66859d345fa66d83cde"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/openid4vprequest/requestauthentication": {
       "file_path": "documentation/IdentityDocumentServices/openid4vprequest/requestauthentication.md",
-      "hash": "c14d3ca8eb6a08f1418ffab9412502b1d61ca7cab3e93386f103c06897d719dd"
+      "hash": "fd1b3c2d0815069a41ca8b5c6b3c031814cf431e318823b61b6fd04bf7c0ed54"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/openid4vprequest/requestauthentication/certificatechain": {
       "file_path": "documentation/IdentityDocumentServices/openid4vprequest/requestauthentication/certificatechain.md",
-      "hash": "5ad275f38002112fbace9b3b280a70aac85eba5180288f1144155dc32dc88506"
+      "hash": "b6041c7e2665af29c8b579d1cdf9a12192c4f368b071fb4a6b49f3bc20c2dedd"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/openid4vprequest/requestauthentication/clientidentifier": {
       "file_path": "documentation/IdentityDocumentServices/openid4vprequest/requestauthentication/clientidentifier.md",
-      "hash": "113bff3169f7cbd279df24ed203491bb6d63a3844cfd4e85e2d424ca22ff0f39"
+      "hash": "8f7bc150c5658a8d979d6b800c5c37c047f7240d9af7e3d7cac373d23433e2ed"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/openid4vprequest/requestauthentication/identifier": {
       "file_path": "documentation/IdentityDocumentServices/openid4vprequest/requestauthentication/identifier.md",
-      "hash": "80b018b8b1c8116e65589d1e1e5082986931c30cbfa3876012f6de0807a217f3"
+      "hash": "6562f725b465d77788f468f977fec1372f83756d6e60793594e4cecf803190fc"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/openid4vprequest/requestauthentication/init(prefix:identifier:certificatechain:)": {
       "file_path": "documentation/IdentityDocumentServices/openid4vprequest/requestauthentication/init(prefix,identifier,certificatechain).md",
-      "hash": "468025775e1959585bf1a64bd38fbf0b0a641a39b21a6b8eab4b77344df8ce85"
+      "hash": "afb4b92f0b0e189b54746a8a0f113d6ac395fd87a01b36a8d667fcb620e57843"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/openid4vprequest/requestauthentication/prefix": {
       "file_path": "documentation/IdentityDocumentServices/openid4vprequest/requestauthentication/prefix.md",
-      "hash": "70f557a3492890a08b3470075b484eca4c6c4d844e7ae9d7347c004d78a287ab"
+      "hash": "06962620d4cd034fd993f4527ccf4c13da62dbac8172429bf7c3fddf697a261a"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/openid4vprequest/requestauthentications": {
       "file_path": "documentation/IdentityDocumentServices/openid4vprequest/requestauthentications.md",
-      "hash": "d9c88bbab2d3e99f22c3f579b0edd45a50ea22baf56810b5e067c8dca89238c7"
+      "hash": "01e2f4916fdf128dda03320981872917c7b0e95a99ace3b66a59c30fdc43d8cd"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/openid4vpresponse": {
       "file_path": "documentation/IdentityDocumentServices/openid4vpresponse.md",
-      "hash": "6a8703e81e01e684410a78520798a96df7d0c32502bec88b1440df9486d0df16"
+      "hash": "e8088fa4a87b71d5db1f40d6f5d9c6bec5cf8ef460df4655bfc5f9d5d288ab0b"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/openid4vpresponse/exchangeprotocol": {
       "file_path": "documentation/IdentityDocumentServices/openid4vpresponse/exchangeprotocol.md",
-      "hash": "d321b634967d1128d2c4ab58a348b3f5781a2d810b9dc1d1b96a57885881bc12"
+      "hash": "689bb236b8efb812801a9238e5ebc2f3e3ef0fce1f39c2ac6eacb8d14dcbd871"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/openid4vpresponse/init(exchangeprotocol:responsedata:)": {
       "file_path": "documentation/IdentityDocumentServices/openid4vpresponse/init(exchangeprotocol,responsedata).md",
-      "hash": "df55761b84aa8ef4040f709e95bcbc9a68becb957496d147ded84ee2303d4159"
+      "hash": "be33d56a6838b08ebae5aacdd0ce5a69339f2dd814a644bdeae4fe31eed499f0"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/openid4vpresponse/responsedata": {
       "file_path": "documentation/IdentityDocumentServices/openid4vpresponse/responsedata.md",
-      "hash": "c4c5bce446250a58191bf3136b109bbad921f04bc57203f28bfafcd8e82f3e82"
+      "hash": "4181ddfb55a83c1aee10d97972daa7f366d5283afc01252b2239b474b9019190"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/requesting-a-mobile-document-on-the-web": {
       "file_path": "documentation/IdentityDocumentServices/requesting-a-mobile-document-on-the-web.md",
@@ -646,31 +646,31 @@
     },
     "https://developer.apple.com/documentation/identitydocumentservices/verifiablecredentialregistration": {
       "file_path": "documentation/IdentityDocumentServices/verifiablecredentialregistration.md",
-      "hash": "bf9a174ed1bcc0396971a30feb6f1550d2ac1b8ef280a7029bba5a4419b49716"
+      "hash": "277e91e2606ecc350c1d8291a43bd1edf6495671407c9d0cd90c4c91f1432b29"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/verifiablecredentialregistration/documentidentifier": {
       "file_path": "documentation/IdentityDocumentServices/verifiablecredentialregistration/documentidentifier.md",
-      "hash": "d3267d1fdd5f2f8e8761fda531e5d07d2c76972c057932ca2abaac2b8d172a6c"
+      "hash": "ecb180e19bbbd821e9898b1b96f499480a4db5561740638229d50b2c6a611095"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/verifiablecredentialregistration/init(verifiablecredentialtypes:supportedissuerkeyidentifiers:supportedauthoritykeyidentifiers:documentidentifier:invalidationdate:)": {
       "file_path": "documentation/IdentityDocumentServices/verifiablecredentialregistration/init(verifiablecredentialtypes,supportedissuerkeyidentifiers,supportedauthoritykeyidentifiers,documentidentifier,invalidationdate).md",
-      "hash": "dd528d8d599044c8c456659830b86248468a9d5a24ad88bffb18db505503b334"
+      "hash": "f9ac0db11174dc77335448b203f79f044a1f4356f8e54c83c62c385fa913a6e2"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/verifiablecredentialregistration/invalidationdate": {
       "file_path": "documentation/IdentityDocumentServices/verifiablecredentialregistration/invalidationdate.md",
-      "hash": "fdab8b8c1f57f4ef7c4c57b1d3b47959f0d4dec8c94bf4994b4fed45fc08595f"
+      "hash": "191cf85ede4fb9d16c46e7518678d4efb28c96bf039a4fe1db4d9900994670de"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/verifiablecredentialregistration/supportedauthoritykeyidentifiers": {
       "file_path": "documentation/IdentityDocumentServices/verifiablecredentialregistration/supportedauthoritykeyidentifiers.md",
-      "hash": "fe168bf40afdc237ba396fa5e7ca313c17824889cf58619f75dae2197690c2e3"
+      "hash": "fba6b57289ee8e7ecbcecea17889e878f19ce855a8c043f1bed83f7681cd24ae"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/verifiablecredentialregistration/supportedissuerkeyidentifiers": {
       "file_path": "documentation/IdentityDocumentServices/verifiablecredentialregistration/supportedissuerkeyidentifiers.md",
-      "hash": "cde86e84443d795326a09ce40d1724db32ff4e5b185534458323c32453446924"
+      "hash": "2a070510fc67c5bfc9ea7f77f11b7aa3948842b5184de53e30c7e255a93507a2"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/verifiablecredentialregistration/verifiablecredentialtypes": {
       "file_path": "documentation/IdentityDocumentServices/verifiablecredentialregistration/verifiablecredentialtypes.md",
-      "hash": "77fb12923d44ecc602664786e5d699cecebc18665d0c3dd751671c639430b46d"
+      "hash": "caf78aed9528a88dc2e39a8dec495336eacfb3e077bf86d3c6b86dbd137ba984"
     },
     "https://developer.apple.com/documentation/identitydocumentservices/verifying-a-mobile-document-from-a-passport": {
       "file_path": "documentation/IdentityDocumentServices/verifying-a-mobile-document-from-a-passport.md",
@@ -682,211 +682,211 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/digitalcredentialsquery.json": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery.md",
-      "hash": "5d48e55413795cf86ff519bbaf4c0bea05190af6ed73112866192ad7dde3022b"
+      "hash": "e55529e7f6b2ff517f0d3c207206cc74fdfe63de6323385274bfc31b4bd947a6"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/digitalcredentialsquery/claimsquery.json": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/claimsquery.md",
-      "hash": "54074c591812e970a80867fdd90e00a54d4fbba9e21a6acf8c8d22b442b4583e"
+      "hash": "14152a686e3a18d955b998dd57952e709de80a4e9b92c3a879d33f7e6b00623b"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/digitalcredentialsquery/claimsquery/acceptedvalue.json": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/claimsquery/acceptedvalue.md",
-      "hash": "9230fd9ff47f3afa5a72c0f8a1d1087e364756a8cb0fc82701eb081532420747"
+      "hash": "6b9c064902b09a802b0a574e88b6b5b8552117388b69ae2a252e14b9aa017bd1"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/digitalcredentialsquery/claimsquery/acceptedvalue/boolean(_:).json": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/claimsquery/acceptedvalue/boolean(_).md",
-      "hash": "45bf05afc61cc88f5274e00f5441bc6f339aada93f57048edb72abdeaa8fbd24"
+      "hash": "55175b8557b7ab2f70aa1a28f408c0027329e3055a07d136c9edbe0ac5acf75c"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/digitalcredentialsquery/claimsquery/acceptedvalue/integer(_:).json": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/claimsquery/acceptedvalue/integer(_).md",
-      "hash": "eb4197dbc214f8ba4886fae357a0eb6ce013e2f761bd73683c5b4b2533f0ec95"
+      "hash": "81856063663d51c75f41e3c1ca43d34adf992f425ad369e2869f2fb3a9fe16a7"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/digitalcredentialsquery/claimsquery/acceptedvalue/string(_:).json": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/claimsquery/acceptedvalue/string(_).md",
-      "hash": "9d0a4a8f21edb94bb036560b802b9156b4d124d54804c30337209570f1f84786"
+      "hash": "0449f418f33966aa8af3fe25f22da1022677aad6ba6b20dce11a1a3493600c7f"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/digitalcredentialsquery/claimsquery/claimpath.json": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/claimsquery/claimpath.md",
-      "hash": "7b3b7e60e8b646b63c8d065bad0c61596534ed5eb3526b677e49019c46ad135f"
+      "hash": "9a7606ea44ddb987b6c302298b9baf28880dcf67119c770fe971e9b7363049f1"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/digitalcredentialsquery/claimsquery/claimpath/components.json": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/claimsquery/claimpath/components.md",
-      "hash": "720d1412d498d13835c0fe875591bf9e56cb0779361dac075293d7d397d80ae7"
+      "hash": "299279da1ee835e018d36c8e04cdb8c12aa09950e4244c87d5dfbd706525b0e0"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/digitalcredentialsquery/claimsquery/claimpath/init(_:).json": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/claimsquery/claimpath/init(_).md",
-      "hash": "b2688974df3f47e45d47ddfd60dc086a7cfe4107ad521da5a8a1f2f5b41aa2e2"
+      "hash": "e2013fb8061dcba6135b3dc7fed979889c3485a3c6882bc6f2f16d0674b03a26"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/digitalcredentialsquery/claimsquery/claimpath/init(arrayliteral:).json": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/claimsquery/claimpath/init(arrayliteral).md",
-      "hash": "6136b73dd772400d59f3e6ee201834fd23d38db91145d9cf1d57d2720c9a7de9"
+      "hash": "c5123f53c08c7f8720cf396b782f083136986d0b347c3b49fa9113eda87201d7"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/digitalcredentialsquery/claimsquery/id.json": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/claimsquery/id.md",
-      "hash": "d6044c36c8d8e8b19aa7a01357fc2dc793e7d61b00a8ba78ad6b17ca2dc25893"
+      "hash": "27c60c071a5c3a2d4f903c32680d104172b99879c7e4447e5dcc768b4d51bc22"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/digitalcredentialsquery/claimsquery/init(id:path:values:intenttoretain:).json": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/claimsquery/init(id,path,values,intenttoretain).md",
-      "hash": "6e286a38af194d0b55348947fc74a584f76127dec946282380fe753d9d5b1c2c"
+      "hash": "cd98b9df6a4c02c90c9eb5856311f1c9fbedf75c74f36a7a4cf54d701a83b280"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/digitalcredentialsquery/claimsquery/intenttoretain.json": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/claimsquery/intenttoretain.md",
-      "hash": "ffe1df75ecbe7121e05215008b06e29eb7de995c83b34f659c9fecb5131b56f4"
+      "hash": "5f182845ba4e9646716598ca267e7589bfe01ed49703185c275d4d93b625fb62"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/digitalcredentialsquery/claimsquery/path.json": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/claimsquery/path.md",
-      "hash": "d47ff89a01da724ad6ec2be69caf671be40556ff0e54fd913d504d1fdb1ad7ec"
+      "hash": "c40f7dcae4345822d9ed32603e04604761e4db89f9adda05853b34572692e45a"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/digitalcredentialsquery/claimsquery/pathcomponent.json": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/claimsquery/pathcomponent.md",
-      "hash": "8926a52754ac1c0f7e05c9d7fd95c6ba947647c687b27d560d9d3a21293f4c44"
+      "hash": "be1cf839bfdca566bce966115b1aa16841b2e61a4b202b3d16f02ca2a68e4b97"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/digitalcredentialsquery/claimsquery/pathcomponent/allarrayelements.json": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/claimsquery/pathcomponent/allarrayelements.md",
-      "hash": "b8fdaf3849085239e38a2cd5aebae74647b1c1c6f219be088f58c09643760356"
+      "hash": "7f6a09cded2181077ccdd796a47c67066b81fa8ff489f1806c6928a4fd6b9d62"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/digitalcredentialsquery/claimsquery/pathcomponent/arrayelement(index:).json": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/claimsquery/pathcomponent/arrayelement(index).md",
-      "hash": "02aafea3214cee486929ba4c9b863e98b0a4cef87f5a241960566d8dbfb41414"
+      "hash": "c3d4b4531d0a4f246cea40f2d582d6f5ee969b4f39a1ba991dfcc9e645046b91"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/digitalcredentialsquery/claimsquery/pathcomponent/key(_:).json": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/claimsquery/pathcomponent/key(_).md",
-      "hash": "fb860ecff8d543e7859dc2c9997dc9ee3ffde592375251f1a82acbee87aff31d"
+      "hash": "af26a4d587c35afa47096ac97607fb4ae9c03034fc0279f0a6f012eaf92efd1e"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/digitalcredentialsquery/claimsquery/values.json": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/claimsquery/values.md",
-      "hash": "5872661bf2c364b6a97a1820c2d86f1b786110d790f2f77590aac7302376a27c"
+      "hash": "990ae4dd05d57d027991729d31895ec1ee8d3f0d9e0dc884473284eebc58ca9f"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/digitalcredentialsquery/credentialformat.json": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/credentialformat.md",
-      "hash": "61da8ff3c8f77fda8ca1add7c92c02567cb755ff82f4ad3d597a59263af4db95"
+      "hash": "574aab835e6126cfd7f04ca10760f42892daeeba47b3a32249c298fb7ca108a0"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/digitalcredentialsquery/credentialformat/dcsdjwt.json": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/credentialformat/dcsdjwt.md",
-      "hash": "7ae08cf4271badf00778d75b4e9e89ecdeb39ceccf2b3d03f3ce1c34bd793096"
+      "hash": "57b1ecdec453415eaf763e27e137401d97e0b3fa7a8431fbb4929bb1e929cb3f"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/digitalcredentialsquery/credentialformat/msomdoc.json": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/credentialformat/msomdoc.md",
-      "hash": "b876397911f4d869f4bea77bb7f6a33b344a842e960ccf5bffdc04a3b7f69968"
+      "hash": "85a5a79e71cef6eaf4f5f132b2ea17e08b9528b685e9f3e7db96b759805416f0"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/digitalcredentialsquery/credentialformat/unknown.json": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/credentialformat/unknown.md",
-      "hash": "49f97327def4d1261fb2a67121d32fe7c2c57f57f94b6b1a2e63544b7a42bf99"
+      "hash": "f469830ac69ce9a3ab4e9e188abd937b41f488d4ddb585396713d2b839e8acd0"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/digitalcredentialsquery/credentialquery.json": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/credentialquery.md",
-      "hash": "a1ebcd52deac874be12ac27411c6997e0ebd4860d01d9cd53c702ccf6cc94b27"
+      "hash": "8a6bcdcd12562acefddf6f39bad0ccb91d0835583be926c2a704d95dea890976"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/digitalcredentialsquery/credentialquery/claims.json": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/credentialquery/claims.md",
-      "hash": "60a4c72abfcadfbee0eab1a0ebaa1c9ff1a0ce13fe65e3c82811fbedfbe8889b"
+      "hash": "160b6adf25554926e3d5c03d02989ad2e15baf83ddaea1909f6ac5909efd3046"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/digitalcredentialsquery/credentialquery/claimsets.json": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/credentialquery/claimsets.md",
-      "hash": "9540d3339ecb5ee81ddffd5aad1c2e27604c76d7a728384fcdd5dfb3ee5ee5f2"
+      "hash": "3073b8b984213bc7c240b422f93a749d71c0350647d4da8047ad61ef0205a3c4"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/digitalcredentialsquery/credentialquery/format.json": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/credentialquery/format.md",
-      "hash": "751cd218df2c6a8b8b9c031417c8f5799d1d1bc9d8971acae6171fa16c783e0c"
+      "hash": "22641a546a7526ae27839fed0b5874aaeb57b400628ee5884c83380f315d8e25"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/digitalcredentialsquery/credentialquery/id.json": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/credentialquery/id.md",
-      "hash": "d48d7842b4c08ed3ae8ef4194361c34d5115b2c096fd460b12f9204b29db0c45"
+      "hash": "d5418f0eca72e477fd1d4906a4352c704a728013f928bcac43c3a1b2f63e698a"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/digitalcredentialsquery/credentialquery/init(id:format:multiple:meta:trustedauthorities:requirecryptographicholderbinding:claims:claimsets:).json": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/credentialquery/init(id,format,multiple,meta,trustedauthorities,requirecryptographicholderbinding,claims,claimsets).md",
-      "hash": "f0dc5eec3856df59c218b2937af153c06a8459a05284ee0c3be3dd8894831b63"
+      "hash": "69f944382ed12866d2c3f8f42c4b8eb781f8d77d4a68a9382ac54a399d07f032"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/digitalcredentialsquery/credentialquery/meta.json": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/credentialquery/meta.md",
-      "hash": "a2e4223eba3f10afd8af8d386fa81d7b8b8b943202b19ecc8d02100bbfa51201"
+      "hash": "78fa9551b2868c4eebe2dabeaee2ebb42a86fa63f13904a8500285de1a20c199"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/digitalcredentialsquery/credentialquery/multiple.json": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/credentialquery/multiple.md",
-      "hash": "055d4c164a2bc8406a2862e5b93b1e032f591cf20f4153b860045a71c4fd9e86"
+      "hash": "0a1b9136f2cfd163067ad41cc7d3b01bd42648e7bd0fbab8c9ba1b5fe749ea4d"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/digitalcredentialsquery/credentialquery/requirecryptographicholderbinding.json": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/credentialquery/requirecryptographicholderbinding.md",
-      "hash": "bc9d24d15e1e445efe17ab60cf18a513ac8beea8cc80b3b4b70ae1c4a9cf2f8b"
+      "hash": "7ae318d589dff46f38a7eaf911bd53d1c488849b9ff6e4d267107436967a59a9"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/digitalcredentialsquery/credentialquery/trustedauthorities.json": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/credentialquery/trustedauthorities.md",
-      "hash": "76ccf39193309be2a49df22560a2c02f1dc2847583110f72476bb0b0a5453430"
+      "hash": "a8ae365d9be5e49ccbe7a6528b93792552cef9c4f1ab4050197c91acb18df772"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/digitalcredentialsquery/credentials.json": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/credentials.md",
-      "hash": "a6bc0263c504634ba238f85cb867575652d49cdbc1c188ebfacc4f8a5df6faf6"
+      "hash": "ffed3709f55d3db999a985cbf46423f95874f7c06230635568b6be2fba9be345"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/digitalcredentialsquery/credentialsetquery.json": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/credentialsetquery.md",
-      "hash": "8e9eae703234760ca9c1d03c4dc547c156b23535d23be4a5d661702e950dbc51"
+      "hash": "92c91cde54e624b1b3efc37a92d443ed0479e41dccf181deec3719e883a72657"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/digitalcredentialsquery/credentialsetquery/init(options:isrequired:).json": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/credentialsetquery/init(options,isrequired).md",
-      "hash": "8b9f25ba12d917aa13d7369bc379911b92d14120b00ef23831d16bdac25277d7"
+      "hash": "911556f639ef7302f0aae0b67b9367efdbb6ce55be4846b5c439c458493481ae"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/digitalcredentialsquery/credentialsetquery/isrequired.json": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/credentialsetquery/isrequired.md",
-      "hash": "1d4c316044d6d40c1d3ae634972ec9655bb47831902361aa1ae805ea35a4b261"
+      "hash": "e0113fccb8ee73726d2a4a3875f5f4c6ab0eaf33f3fc47f584a911e909e4f787"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/digitalcredentialsquery/credentialsetquery/options.json": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/credentialsetquery/options.md",
-      "hash": "75867839122b98e255bf96c231564b47c8c349ce793dafdb4fec055b9983c0fe"
+      "hash": "a25a4114c58c925bb9625cea92c8e9309b9cee019d0c8c8188b3abb8c7c8da52"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/digitalcredentialsquery/credentialsets.json": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/credentialsets.md",
-      "hash": "ac678643138827bb6b11e647c11a48a81943f6223096af74caeed8f389e24838"
+      "hash": "6e2ee3dbb3d6ed68dcfbd62075b94e148adfe3bf69a80c975508241d38836b70"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/digitalcredentialsquery/init(credentials:credentialsets:).json": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/init(credentials,credentialsets).md",
-      "hash": "f02edefe4949ca4c3e4c7aa406f05e28e41cc8dc24a745d446b2ea7e58cf6a80"
+      "hash": "6980d5271edbf3f4ce1ff590494c024ad86b8e74781c20efcc68aede93a6147d"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/digitalcredentialsquery/metadata.json": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/metadata.md",
-      "hash": "33c23153840e906884b85e03b1d710afbf8ccaa31e005236ca31aa027bc4deed"
+      "hash": "77bb7d622bc5805941e9e4d443aa6a308834396498ccdf12f86fac56c8cfebe0"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/digitalcredentialsquery/metadata/documenttype.json": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/metadata/documenttype.md",
-      "hash": "f53cfb3b38b9a89c9c5cc4d11297a798158c87c99cbe349cabfe06ca17f53d04"
+      "hash": "8780055901bcdd91986d415d0730ab50cb36adde5a246a3d062f2f1e0e072e27"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/digitalcredentialsquery/metadata/init(documenttype:verifiablecredentialtypes:).json": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/metadata/init(documenttype,verifiablecredentialtypes).md",
-      "hash": "da39cb452e867181515a029c5f375ae1902071161d2d128957c702980ca60c50"
+      "hash": "d3afdeabc9dc2b23118378504758ed8e02929f277ab0dd38be73c34f9ff35ff1"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/digitalcredentialsquery/metadata/verifiablecredentialtypes.json": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/metadata/verifiablecredentialtypes.md",
-      "hash": "57aa5eaf5671f80c7ba517499fd54a0b070f915837fa9b83d53606972b1cbd9a"
+      "hash": "aa9dc9c7ba70fb8ec74d22839fd37b854cc57cc9c7db8df189d7e3de145a9715"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/digitalcredentialsquery/trustedauthoritiesquery.json": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/trustedauthoritiesquery.md",
-      "hash": "4ba7fdb5d9309795844da46277b9956f7bd3cd2c18d5b4c25ba743e521893e8d"
+      "hash": "e96f8f54d7f66ca41d2d4e4ac8d9a68f80c707621086445305e430ea940af4b1"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/digitalcredentialsquery/trustedauthoritiesquery/authoritytype.json": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/trustedauthoritiesquery/authoritytype.md",
-      "hash": "1a92978cdd5ee666a02fb6d231bf726c0a215186b91bcdfc338c01c55e21e63b"
+      "hash": "e983f1e74cd009d7ebf2287fc7cacec566f3f3248c8332c8441b099f809d74a5"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/digitalcredentialsquery/trustedauthoritiesquery/authoritytype/authoritykeyidentifier.json": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/trustedauthoritiesquery/authoritytype/authoritykeyidentifier.md",
-      "hash": "1ec5311f40196176e9c478f18534e1a3911be3219abb32c2f0380cbbeefc777c"
+      "hash": "6ef2542f2c7734088512cc515be443597ab010b070da42c23613d8ff27832812"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/digitalcredentialsquery/trustedauthoritiesquery/authoritytype/etsitrustedlist.json": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/trustedauthoritiesquery/authoritytype/etsitrustedlist.md",
-      "hash": "39bee5584ea4dfa0d681e7034efb1679e66a32ae72ee5d6d96eb9c43edf8df36"
+      "hash": "9b9bc09486768217de32074819d9ffc1b770dfab869141167409f3ee67ee4c81"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/digitalcredentialsquery/trustedauthoritiesquery/authoritytype/openidfederation.json": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/trustedauthoritiesquery/authoritytype/openidfederation.md",
-      "hash": "fe28ab7fc358fb33433b9861b72b1465c11c84276e793625622aa9881e47c66d"
+      "hash": "aafb4cfe9a425203c5308b435c26c1d2d34d70fcd917fdbc2f9202a9ec202c79"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/digitalcredentialsquery/trustedauthoritiesquery/init(type:values:).json": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/trustedauthoritiesquery/init(type,values).md",
-      "hash": "636f2473f6d99117682e125c1f779e9288c4fa4711bee428d48c60579b2549ba"
+      "hash": "d981f090458bddd973208672501530b3bc872b6b18afb700e58beaeb119d501e"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/digitalcredentialsquery/trustedauthoritiesquery/type.json": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/trustedauthoritiesquery/type.md",
-      "hash": "80956ecdacd167c4fd1cbbc696f11ddf7fc1b4a2602940ac6215da56bdcf9ed0"
+      "hash": "ffb4ea39d77b9c7e1a391a14ceff0f6de7b34f61f5e77d2bed26be7bf404d09c"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/digitalcredentialsquery/trustedauthoritiesquery/values.json": {
       "file_path": "documentation/IdentityDocumentServices/digitalcredentialsquery/trustedauthoritiesquery/values.md",
-      "hash": "c7b4cafc0fa276f869210941123c671e78fc8d193d791cba04e093880a788402"
+      "hash": "adb60a994223dcd1ebb61c040a771cff3598a760e0496c247f33c558a4f72ff1"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/identitydocumentpresentmenterror.json": {
       "file_path": "documentation/IdentityDocumentServices/identitydocumentpresentmenterror.md",
@@ -1042,7 +1042,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/identitydocumentwebpresentmentrawrequest/requesttype-swift.enum/openid4vp(_:).json": {
       "file_path": "documentation/IdentityDocumentServices/identitydocumentwebpresentmentrawrequest/requesttype-swift.enum/openid4vp(_).md",
-      "hash": "f9339a7291fca5e90527bfe48d45d089380e4b767fc2e9c18d3f3b231665644d"
+      "hash": "67a1742de55fb8dc8afd5014071eb2ebc6f19b0f10e5c68e41f4d8f25ff42417"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/identitydocumentwebpresentmentrawrequest/requesttype-swift.property.json": {
       "file_path": "documentation/IdentityDocumentServices/identitydocumentwebpresentmentrawrequest/requesttype-swift.property.md",
@@ -1062,7 +1062,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/identitydocumentwebpresentmentrawrequestvalidator/validateopenid4vprequest(_:exchangeprotocol:origin:).json": {
       "file_path": "documentation/IdentityDocumentServices/identitydocumentwebpresentmentrawrequestvalidator/validateopenid4vprequest(_,exchangeprotocol,origin).md",
-      "hash": "64a349e837e3b4cd1dab39aa4a08d416f023fae08d4099f210322ac41c13fe2b"
+      "hash": "1da6d07417097f5b816a52f706cfa9fe5a7036a971951610e10c222520133ee6"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/identitydocumentwebpresentmentrequest.json": {
       "file_path": "documentation/IdentityDocumentServices/identitydocumentwebpresentmentrequest.md",
@@ -1074,7 +1074,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/implementing-as-an-identity-document-provider.json": {
       "file_path": "documentation/IdentityDocumentServices/implementing-as-an-identity-document-provider.md",
-      "hash": "37dce25841873db02bd768d2c8c72ac56d5f8719113593beffb982e610441d5c"
+      "hash": "fce02e917b78a85416aee334b2a7b80b60f99667c489018420d9cb9eb498f842"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/iso18013mobiledocumentrequest.json": {
       "file_path": "documentation/IdentityDocumentServices/iso18013mobiledocumentrequest.md",
@@ -1210,111 +1210,111 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/openid4vpexchangeprotocolidentifier.json": {
       "file_path": "documentation/IdentityDocumentServices/openid4vpexchangeprotocolidentifier.md",
-      "hash": "2e8b145115700419c25f33e3163bb84b2ea3d3ea695d9046c33ece87c765ff98"
+      "hash": "1145b0f6c8c0b9fbf09dbbc2dd2ffda7c4a2d500fc369b7f294de99a5daf3eaf"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/openid4vpexchangeprotocolidentifier/multisignedv1.json": {
       "file_path": "documentation/IdentityDocumentServices/openid4vpexchangeprotocolidentifier/multisignedv1.md",
-      "hash": "8921d2e8ea3a32edc3db1ce289c1570e2d2c35148c83242143805a938b954133"
+      "hash": "11c9b225fdcc0cc142c33bebfd408d39d72c0098f18d363f9b7eb16907fb07e5"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/openid4vpexchangeprotocolidentifier/signedv1.json": {
       "file_path": "documentation/IdentityDocumentServices/openid4vpexchangeprotocolidentifier/signedv1.md",
-      "hash": "39ff8a22eead774152a457010142c3d7a82d9564785c62ff12bd7f0e92e0733c"
+      "hash": "c9d46e687cf00bbef7ceef8e131393a3a3d2fd6b920e9b9d447e9a39b16047c8"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/openid4vpexchangeprotocolidentifier/unsignedv1.json": {
       "file_path": "documentation/IdentityDocumentServices/openid4vpexchangeprotocolidentifier/unsignedv1.md",
-      "hash": "ba2f1d210020bfd87f1712cc0abe75a73c14727c41f25248c0455dfae463282e"
+      "hash": "891139f2b1f61a948bf0eec2807be5a5d696bbb2bd237624dae16f49a4bc9454"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/openid4vprequest.json": {
       "file_path": "documentation/IdentityDocumentServices/openid4vprequest.md",
-      "hash": "ac267677c489892c1d5ecb453242e17a2f897f3d1c227e322ebf18c76567d46b"
+      "hash": "bcb3815877fa3d785f9df809a276ca0dc936dc93748e8164f530ff3dd2d4253b"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/openid4vprequest/clientidentifierprefix.json": {
       "file_path": "documentation/IdentityDocumentServices/openid4vprequest/clientidentifierprefix.md",
-      "hash": "20faf3b31b55ded80a1e652939e51e86a9370246e61ee4bb6f8e778919e39d2d"
+      "hash": "8343d4af3b62ca4f917f6583b09c1257b2358a0b1bb26812e564980423932844"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/openid4vprequest/clientidentifierprefix/decentralizedidentifier.json": {
       "file_path": "documentation/IdentityDocumentServices/openid4vprequest/clientidentifierprefix/decentralizedidentifier.md",
-      "hash": "38adbbe090a1834fb0d764e233fe94e686fa821f67821a99b618253751e304ad"
+      "hash": "be9fd4f0ca9301c41ce1e68d3e5c32d2e2fd500c275f26b695ea5b66a08090fb"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/openid4vprequest/clientidentifierprefix/init(rawvalue:).json": {
       "file_path": "documentation/IdentityDocumentServices/openid4vprequest/clientidentifierprefix/init(rawvalue).md",
-      "hash": "6f365158fdef78225ee9c95ba2745e3d84c5205c0a644b7567d7563734fce773"
+      "hash": "3afde7e62ef04ee46bf2c21d3b062cc8a83d7b4ca4080bdb3236036b08fe9295"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/openid4vprequest/clientidentifierprefix/openidfederation.json": {
       "file_path": "documentation/IdentityDocumentServices/openid4vprequest/clientidentifierprefix/openidfederation.md",
-      "hash": "665c27465c61b71644d1a2bd7e46e40934455f14aafb2c4852134ba3fdafb537"
+      "hash": "48cb008a16b752596fdaaa5e30781fb810789238f2af4a45b4b52275d8d8896d"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/openid4vprequest/clientidentifierprefix/rawvalue.json": {
       "file_path": "documentation/IdentityDocumentServices/openid4vprequest/clientidentifierprefix/rawvalue.md",
-      "hash": "ccf0957b8a8d4c6c4f36a4b2126967bbfe7293c61498576be85e098c9de78814"
+      "hash": "c60ee370d0035e1fd1e9820c6e5e49fdd1907f4080d9c51c22cf96ca78c3ae7b"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/openid4vprequest/clientidentifierprefix/verifierattestation.json": {
       "file_path": "documentation/IdentityDocumentServices/openid4vprequest/clientidentifierprefix/verifierattestation.md",
-      "hash": "85581f2e7d6bdb08456e494ef1f5fadac2e216b2da9ffd06ebab45f1f283a4c8"
+      "hash": "e5a826a24f1da1d6897732a933bd7863e6146ba9123f4d8034cbfd3b4ddf4eb3"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/openid4vprequest/clientidentifierprefix/x509_san_dns.json": {
       "file_path": "documentation/IdentityDocumentServices/openid4vprequest/clientidentifierprefix/x509_san_dns.md",
-      "hash": "c9c46fde7e768246d180d59dd8b2d4382f0b6829b7769c1f589f9a68c1c26960"
+      "hash": "af058c9963fa7dd72ed097588e9a6bede8caaad05026b57bf62b31afaedc234d"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/openid4vprequest/clientidentifierprefix/x509hash.json": {
       "file_path": "documentation/IdentityDocumentServices/openid4vprequest/clientidentifierprefix/x509hash.md",
-      "hash": "fd982af864308bf8bfd5254bb3fcbb32b1233eb817fa88b6c440ed5d6e502803"
+      "hash": "17c31acdf3ecc9901424ee3c910af482a90a379b974be4f426b4ff4accc00f9b"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/openid4vprequest/exchangeprotocol.json": {
       "file_path": "documentation/IdentityDocumentServices/openid4vprequest/exchangeprotocol.md",
-      "hash": "ac6b44c65a9ecdf70fcce4526d6149864661cd0fd2755f86b99d21d48ffa3140"
+      "hash": "e2314923846d4d4b3776be7216372824b438e20a9ad9cb6908d0efa73dae8136"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/openid4vprequest/init(exchangeprotocol:query:requestauthentications:).json": {
       "file_path": "documentation/IdentityDocumentServices/openid4vprequest/init(exchangeprotocol,query,requestauthentications).md",
-      "hash": "7f6699a8fdb6ad29c50f3faf5d93bfc22f276f66e99baaa8ee4f4d06c7ac743c"
+      "hash": "413413239d5d7839facbb3807d190c03a34562752fd12f2cbbddb748241f16f6"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/openid4vprequest/query.json": {
       "file_path": "documentation/IdentityDocumentServices/openid4vprequest/query.md",
-      "hash": "b9a2fd2bf4ba73fe14c918e42109ffc5c0a87c6a3859f622cc557ebfe7f22040"
+      "hash": "eab5f2dacf43740569a07586cfa27c625b281750227df66859d345fa66d83cde"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/openid4vprequest/requestauthentication.json": {
       "file_path": "documentation/IdentityDocumentServices/openid4vprequest/requestauthentication.md",
-      "hash": "c14d3ca8eb6a08f1418ffab9412502b1d61ca7cab3e93386f103c06897d719dd"
+      "hash": "fd1b3c2d0815069a41ca8b5c6b3c031814cf431e318823b61b6fd04bf7c0ed54"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/openid4vprequest/requestauthentication/certificatechain.json": {
       "file_path": "documentation/IdentityDocumentServices/openid4vprequest/requestauthentication/certificatechain.md",
-      "hash": "5ad275f38002112fbace9b3b280a70aac85eba5180288f1144155dc32dc88506"
+      "hash": "b6041c7e2665af29c8b579d1cdf9a12192c4f368b071fb4a6b49f3bc20c2dedd"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/openid4vprequest/requestauthentication/clientidentifier.json": {
       "file_path": "documentation/IdentityDocumentServices/openid4vprequest/requestauthentication/clientidentifier.md",
-      "hash": "113bff3169f7cbd279df24ed203491bb6d63a3844cfd4e85e2d424ca22ff0f39"
+      "hash": "8f7bc150c5658a8d979d6b800c5c37c047f7240d9af7e3d7cac373d23433e2ed"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/openid4vprequest/requestauthentication/identifier.json": {
       "file_path": "documentation/IdentityDocumentServices/openid4vprequest/requestauthentication/identifier.md",
-      "hash": "80b018b8b1c8116e65589d1e1e5082986931c30cbfa3876012f6de0807a217f3"
+      "hash": "6562f725b465d77788f468f977fec1372f83756d6e60793594e4cecf803190fc"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/openid4vprequest/requestauthentication/init(prefix:identifier:certificatechain:).json": {
       "file_path": "documentation/IdentityDocumentServices/openid4vprequest/requestauthentication/init(prefix,identifier,certificatechain).md",
-      "hash": "468025775e1959585bf1a64bd38fbf0b0a641a39b21a6b8eab4b77344df8ce85"
+      "hash": "afb4b92f0b0e189b54746a8a0f113d6ac395fd87a01b36a8d667fcb620e57843"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/openid4vprequest/requestauthentication/prefix.json": {
       "file_path": "documentation/IdentityDocumentServices/openid4vprequest/requestauthentication/prefix.md",
-      "hash": "70f557a3492890a08b3470075b484eca4c6c4d844e7ae9d7347c004d78a287ab"
+      "hash": "06962620d4cd034fd993f4527ccf4c13da62dbac8172429bf7c3fddf697a261a"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/openid4vprequest/requestauthentications.json": {
       "file_path": "documentation/IdentityDocumentServices/openid4vprequest/requestauthentications.md",
-      "hash": "d9c88bbab2d3e99f22c3f579b0edd45a50ea22baf56810b5e067c8dca89238c7"
+      "hash": "01e2f4916fdf128dda03320981872917c7b0e95a99ace3b66a59c30fdc43d8cd"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/openid4vpresponse.json": {
       "file_path": "documentation/IdentityDocumentServices/openid4vpresponse.md",
-      "hash": "6a8703e81e01e684410a78520798a96df7d0c32502bec88b1440df9486d0df16"
+      "hash": "e8088fa4a87b71d5db1f40d6f5d9c6bec5cf8ef460df4655bfc5f9d5d288ab0b"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/openid4vpresponse/exchangeprotocol.json": {
       "file_path": "documentation/IdentityDocumentServices/openid4vpresponse/exchangeprotocol.md",
-      "hash": "d321b634967d1128d2c4ab58a348b3f5781a2d810b9dc1d1b96a57885881bc12"
+      "hash": "689bb236b8efb812801a9238e5ebc2f3e3ef0fce1f39c2ac6eacb8d14dcbd871"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/openid4vpresponse/init(exchangeprotocol:responsedata:).json": {
       "file_path": "documentation/IdentityDocumentServices/openid4vpresponse/init(exchangeprotocol,responsedata).md",
-      "hash": "df55761b84aa8ef4040f709e95bcbc9a68becb957496d147ded84ee2303d4159"
+      "hash": "be33d56a6838b08ebae5aacdd0ce5a69339f2dd814a644bdeae4fe31eed499f0"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/openid4vpresponse/responsedata.json": {
       "file_path": "documentation/IdentityDocumentServices/openid4vpresponse/responsedata.md",
-      "hash": "c4c5bce446250a58191bf3136b109bbad921f04bc57203f28bfafcd8e82f3e82"
+      "hash": "4181ddfb55a83c1aee10d97972daa7f366d5283afc01252b2239b474b9019190"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/requesting-a-mobile-document-on-the-web.json": {
       "file_path": "documentation/IdentityDocumentServices/requesting-a-mobile-document-on-the-web.md",
@@ -1322,31 +1322,31 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/verifiablecredentialregistration.json": {
       "file_path": "documentation/IdentityDocumentServices/verifiablecredentialregistration.md",
-      "hash": "bf9a174ed1bcc0396971a30feb6f1550d2ac1b8ef280a7029bba5a4419b49716"
+      "hash": "277e91e2606ecc350c1d8291a43bd1edf6495671407c9d0cd90c4c91f1432b29"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/verifiablecredentialregistration/documentidentifier.json": {
       "file_path": "documentation/IdentityDocumentServices/verifiablecredentialregistration/documentidentifier.md",
-      "hash": "d3267d1fdd5f2f8e8761fda531e5d07d2c76972c057932ca2abaac2b8d172a6c"
+      "hash": "ecb180e19bbbd821e9898b1b96f499480a4db5561740638229d50b2c6a611095"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/verifiablecredentialregistration/init(verifiablecredentialtypes:supportedissuerkeyidentifiers:supportedauthoritykeyidentifiers:documentidentifier:invalidationdate:).json": {
       "file_path": "documentation/IdentityDocumentServices/verifiablecredentialregistration/init(verifiablecredentialtypes,supportedissuerkeyidentifiers,supportedauthoritykeyidentifiers,documentidentifier,invalidationdate).md",
-      "hash": "dd528d8d599044c8c456659830b86248468a9d5a24ad88bffb18db505503b334"
+      "hash": "f9ac0db11174dc77335448b203f79f044a1f4356f8e54c83c62c385fa913a6e2"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/verifiablecredentialregistration/invalidationdate.json": {
       "file_path": "documentation/IdentityDocumentServices/verifiablecredentialregistration/invalidationdate.md",
-      "hash": "fdab8b8c1f57f4ef7c4c57b1d3b47959f0d4dec8c94bf4994b4fed45fc08595f"
+      "hash": "191cf85ede4fb9d16c46e7518678d4efb28c96bf039a4fe1db4d9900994670de"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/verifiablecredentialregistration/supportedauthoritykeyidentifiers.json": {
       "file_path": "documentation/IdentityDocumentServices/verifiablecredentialregistration/supportedauthoritykeyidentifiers.md",
-      "hash": "fe168bf40afdc237ba396fa5e7ca313c17824889cf58619f75dae2197690c2e3"
+      "hash": "fba6b57289ee8e7ecbcecea17889e878f19ce855a8c043f1bed83f7681cd24ae"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/verifiablecredentialregistration/supportedissuerkeyidentifiers.json": {
       "file_path": "documentation/IdentityDocumentServices/verifiablecredentialregistration/supportedissuerkeyidentifiers.md",
-      "hash": "cde86e84443d795326a09ce40d1724db32ff4e5b185534458323c32453446924"
+      "hash": "2a070510fc67c5bfc9ea7f77f11b7aa3948842b5184de53e30c7e255a93507a2"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/verifiablecredentialregistration/verifiablecredentialtypes.json": {
       "file_path": "documentation/IdentityDocumentServices/verifiablecredentialregistration/verifiablecredentialtypes.md",
-      "hash": "77fb12923d44ecc602664786e5d699cecebc18665d0c3dd751671c639430b46d"
+      "hash": "caf78aed9528a88dc2e39a8dec495336eacfb3e077bf86d3c6b86dbd137ba984"
     },
     "https://developer.apple.com/tutorials/data/documentation/identitydocumentservices/verifying-a-mobile-document-from-a-passport.json": {
       "file_path": "documentation/IdentityDocumentServices/verifying-a-mobile-document-from-a-passport.md",

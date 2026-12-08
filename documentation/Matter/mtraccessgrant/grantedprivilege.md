@@ -4,6 +4,8 @@
 **Kind**: property  
 **Role**: Instance Property
 
+The privilege that has been granted
+
 **Availability**:
 - iOS 17.6+
 - iPadOS 17.6+

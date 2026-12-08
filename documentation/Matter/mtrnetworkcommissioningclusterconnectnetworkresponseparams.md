@@ -32,6 +32,7 @@ class MTRNetworkCommissioningClusterConnectNetworkResponseParams
 - [var errorValue: NSNumber?](./mtrnetworkcommissioningclusterconnectnetworkresponseparams/errorvalue.md)
 - [var networkingStatus: NSNumber](./mtrnetworkcommissioningclusterconnectnetworkresponseparams/networkingstatus.md)
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrnetworkcommissioningclusterconnectnetworkresponseparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 
 ## Relationships
 

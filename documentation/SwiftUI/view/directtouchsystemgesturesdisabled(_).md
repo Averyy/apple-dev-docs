@@ -7,8 +7,8 @@
 Disables direct-touch system gestures.
 
 **Availability**:
-- Mac Catalyst 27.3+ (Beta)
-- macOS 27.3+ (Beta)
+- Mac Catalyst 27.3+
+- macOS 27.3+
 
 ## Declaration
 
@@ -53,6 +53,40 @@ This modifier has no effect on indirect gestures, such as those a person perform
 ## Parameters
 
 - `prefersDisabled`: A Boolean value that indicates whether to disable multitouch system gestures.
+
+## See Also
+
+### Taps and gestures
+- [func onTapGesture(count: Int, perform: () -> Void) -> some View](./ontapgesture%28count,perform%29.md)
+  Adds an action to perform when this view recognizes a tap gesture.
+- [func onTapGesture(count: Int, coordinateSpace: some CoordinateSpaceProtocol, inputKinds: GestureInputKinds, perform: (CGPoint) -> Void) -> some View](./ontapgesture%28count,coordinatespace,inputkinds,perform%29.md)
+  Adds an action to perform when this view recognizes a tap gesture, and provides the action with the location of the interaction.
+- [func onLongPressGesture(minimumDuration: Double, maximumDistance: CGFloat, perform: () -> Void, onPressingChanged: ((Bool) -> Void)?) -> some View](./onlongpressgesture%28minimumduration,maximumdistance,perform,onpressingchanged%29.md)
+  Adds an action to perform when this view recognizes a long press gesture.
+- [func onLongPressGesture(minimumDuration: Double, maximumDistance: CGFloat, inputKinds: GestureInputKinds, perform: () -> Void, onPressingChanged: ((Bool) -> Void)?) -> some View](./onlongpressgesture%28minimumduration,maximumdistance,inputkinds,perform,onpressingchanged%29.md)
+  Adds an action to perform when this view recognizes a long press gesture.
+- [func onLongPressGesture(minimumDuration: Double, perform: () -> Void, onPressingChanged: ((Bool) -> Void)?) -> some View](./onlongpressgesture%28minimumduration,perform,onpressingchanged%29.md)
+  Adds an action to perform when this view recognizes a long press gesture.
+- [func onLongTouchGesture(minimumDuration: Double, perform: () -> Void, onTouchingChanged: ((Bool) -> Void)?) -> some View](./onlongtouchgesture%28minimumduration,perform,ontouchingchanged%29.md)
+  Adds an action to perform when this view recognizes a remote long touch gesture. A long touch gesture is when the finger is on the remote touch surface without actually pressing.
+- [func gesture(_:)](./gesture%28_%29.md)
+  Attaches an [`NSGestureRecognizerRepresentable`](../nsgesturerecognizerrepresentable.md) to the view.
+- [func gesture<T>(T, isEnabled: Bool) -> some View](./gesture%28_,isenabled%29.md)
+  Attaches a gesture to the view with a lower precedence than gestures defined by the view.
+- [func gesture<T>(T, name: String, isEnabled: Bool) -> some View](./gesture%28_,name,isenabled%29.md)
+  Attaches a gesture to the view with a lower precedence than gestures defined by the view.
+- [func gesture<T>(T, including: GestureMask) -> some View](./gesture%28_,including%29.md)
+  Attaches a gesture to the view with a lower precedence than gestures defined by the view.
+- [func highPriorityGesture<T>(T, including: GestureMask) -> some View](./highprioritygesture%28_,including%29.md)
+  Attaches a gesture to the view with a higher precedence than gestures defined by the view.
+- [func highPriorityGesture<T>(T, isEnabled: Bool) -> some View](./highprioritygesture%28_,isenabled%29.md)
+  Attaches a gesture to the view with a higher precedence than gestures defined by the view.
+- [func highPriorityGesture<T>(T, name: String, isEnabled: Bool) -> some View](./highprioritygesture%28_,name,isenabled%29.md)
+  Attaches a gesture to the view with a higher precedence than gestures defined by the view.
+- [func simultaneousGesture<T>(T, including: GestureMask) -> some View](./simultaneousgesture%28_,including%29.md)
+  Attaches a gesture to the view to process simultaneously with gestures defined by the view.
+- [func simultaneousGesture<T>(T, isEnabled: Bool) -> some View](./simultaneousgesture%28_,isenabled%29.md)
+  Attaches a gesture to the view to process simultaneously with gestures defined by the view.
 
 
 ---

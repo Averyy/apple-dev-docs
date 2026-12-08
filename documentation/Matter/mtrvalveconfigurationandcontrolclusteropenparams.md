@@ -28,8 +28,10 @@ class MTRValveConfigurationAndControlClusterOpenParams
 ### Instance Properties
 - [var openDuration: NSNumber?](./mtrvalveconfigurationandcontrolclusteropenparams/openduration.md)
 - [var serverSideProcessingTimeout: NSNumber?](./mtrvalveconfigurationandcontrolclusteropenparams/serversideprocessingtimeout.md)
+  Controls how much time, in seconds, we will allow for the server to process the command.
 - [var targetLevel: NSNumber?](./mtrvalveconfigurationandcontrolclusteropenparams/targetlevel.md)
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrvalveconfigurationandcontrolclusteropenparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 
 ## Relationships
 

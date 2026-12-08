@@ -27,8 +27,10 @@ class MTROTASoftwareUpdateProviderClusterNotifyUpdateAppliedParams
 
 ### Instance Properties
 - [var serverSideProcessingTimeout: NSNumber?](./mtrotasoftwareupdateproviderclusternotifyupdateappliedparams-5eau8/serversideprocessingtimeout.md)
+  Controls how much time, in seconds, we will allow for the server to process the command.
 - [var softwareVersion: NSNumber](./mtrotasoftwareupdateproviderclusternotifyupdateappliedparams-5eau8/softwareversion.md)
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrotasoftwareupdateproviderclusternotifyupdateappliedparams-5eau8/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 - [var updateToken: Data](./mtrotasoftwareupdateproviderclusternotifyupdateappliedparams-5eau8/updatetoken.md)
 
 ## Relationships

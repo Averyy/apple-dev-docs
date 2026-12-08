@@ -29,6 +29,14 @@ init(_ keyAndValue: String.LocalizationValue, table: String? = nil, locale: Loca
 - `bundle`: A [`LocalizedStringResource.BundleDescription`](./bundledescription.md) that indicates where to locate the table’s strings file. By default, the resource uses the main bundle.
 - `comment`: The comment to place above the key-value pair in the strings file. This parameter provides the translator with some context about the localized string’s presentation to the user.
 
+## See Also
+
+### Creating a localized string resource
+- [init(String.LocalizationValue, table: String?, locale: Locale, bundle: Bundle, comment: StaticString?)](./init%28_,table,locale,bundle,comment%29-8o153.md)
+- [init(StaticString, defaultValue: String.LocalizationValue, table: String?, locale: Locale, bundle: LocalizedStringResource.BundleDescription, comment: StaticString?)](./init%28_,defaultvalue,table,locale,bundle,comment%29-1apqa.md)
+  Creates a localized string resource from a static string and its bundle properties.
+- [init(StaticString, defaultValue: String.LocalizationValue, table: String?, locale: Locale, bundle: Bundle, comment: StaticString?)](./init%28_,defaultvalue,table,locale,bundle,comment%29-8jyvr.md)
+
 
 ---
 

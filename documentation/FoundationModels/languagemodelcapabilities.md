@@ -68,19 +68,17 @@ When a model doesn’t support a capability, the framework can refuse to dispatc
 
 ## See Also
 
-### Custom language model provider
+### Custom language models
 - [Running a Core AI model in a Foundation Models session](./running-a-core-ai-model-in-a-foundation-models-session.md)
   Send requests on device to an open source model you export with Core AI to get a consistent API experience.
-- [Optimizing key-value caching in language model sessions](./optimizing-key-value-caching-in-language-model-sessions.md)
-  Prevent repeated token processing by preserving the cached state across turns.
 - [protocol LanguageModel](./languagemodel.md)
   A protocol that you use to interface with a model.
+- [protocol DataAttachmentRepresentable](./dataattachmentrepresentable.md)
+  A type that you use as the content of a data attachment.
+- [protocol DataEntryRepresentable](./dataentryrepresentable.md)
+  A type that a model can produce and represent as a top-level transcript entry.
 - [protocol LanguageModelExecutor](./languagemodelexecutor.md)
   A protocol that defines the interface for responding to session requests.
-- [struct LanguageModelExecutorGenerationChannel](./languagemodelexecutorgenerationchannel.md)
-  A type you use to send model output deltas and updates to the framework.
-- [struct LanguageModelExecutorGenerationRequest](./languagemodelexecutorgenerationrequest.md)
-  A type that contains the details for a generation request.
 
 
 ---

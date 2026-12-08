@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Type Method
 
+Returns an encoded values object to send over XPC for read, write and command interactions
+
 **Availability**:
 - iOS 16.0+
 - iPadOS 16.0+

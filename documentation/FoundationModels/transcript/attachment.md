@@ -23,10 +23,9 @@ The types of attached content.
 
 ## Topics
 
-### Image attachment case
+### Multimedia attachments
 - [case image(Transcript.ImageAttachment)](./attachment/image%28_%29.md)
   An attached image.
-### Enumeration Cases
 - [case data(Transcript.DataAttachment)](./attachment/data%28_%29.md)
   An attached data payload identified by a content type identifier.
 
@@ -42,6 +41,8 @@ The types of attached content.
 ### Attachments
 - [Transcript.ImageAttachment](./imageattachment.md)
   An image attachment in a transcript entry.
+- [Transcript.DataAttachment](./dataattachment.md)
+  A data attachment payload in a serialized, portable format.
 
 
 ---

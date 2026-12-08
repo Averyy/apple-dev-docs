@@ -4,6 +4,8 @@
 **Kind**: typealias  
 **Role**: Type Alias
 
+Handler for openCommissioningWindowWithSetupPasscode.
+
 **Availability**:
 - iOS 16.2+
 - iPadOS 16.2+

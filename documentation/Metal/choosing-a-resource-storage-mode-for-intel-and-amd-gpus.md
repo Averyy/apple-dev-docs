@@ -13,7 +13,7 @@ The Metal framework’s resource storage mode API works for both unified and dis
 
 ### Understand the different Metal memory modes
 
-In both memory models, a resource with an [`MTLStorageMode.shared`](./mtlstoragemode/shared.md) mode resides in system memory accessible to both the CPU and the GPU. Shared resources are only available on systems with integrated graphics, such as Apple silicon and integrated GPUs on Intel-based Mac computers.
+In both memory models, a resource with an [`MTLStorageMode.shared`](./mtlstoragemode/shared.md) mode resides in system memory accessible to both the CPU and the GPU. All GPU types support the shared storage mode for buffers, but Intel and AMD GPUs don’t support it for textures. For textures on those GPUs, use the [`MTLStorageMode.private`](./mtlstoragemode/private.md) or [`MTLStorageMode.managed`](./mtlstoragemode/managed.md) storage mode.
 
 ![A system diagram that shows the memory location of a shared mode resource in system memory that connects to the GPU and CPU with bidirectional arrows.](https://developer.apple.com/tutorials/images/com.apple.metal/choosing-a-resource-storage-mode-for-intel-and-amd-gpus-1@2x.png)
 

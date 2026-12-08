@@ -4,6 +4,8 @@
 **Kind**: property  
 **Role**: Instance Property
 
+Controls whether events will be reported urgently. The default value is YES.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -22,6 +24,12 @@ var shouldReportEventsUrgently: Bool { get set }
 ```objc
 @property (nonatomic, assign, getter=shouldReportEventsUrgently) BOOL reportEventsUrgently;
 ```
+
+## Discussion
+
+If YES, the events will be reported as soon as the minInterval does not prevent it.
+
+If NO, the events will be reported at the maximum interval.
 
 
 ---

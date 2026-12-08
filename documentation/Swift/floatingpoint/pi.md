@@ -33,6 +33,20 @@ print(Double.pi)
 // Prints "3.14159265358979"
 ```
 
+## See Also
+
+### Accessing numeric constants
+- [static var infinity: Self](./infinity.md)
+  Positive infinity.
+- [static var nan: Self](./nan.md)
+  A quiet NaN (“not a number”).
+- [static var radix: Int](./radix.md)
+  The radix, or base of exponentiation, for a floating-point type.
+- [static var signalingNaN: Self](./signalingnan.md)
+  A signaling NaN (“not a number”).
+- [static var ulpOfOne: Self](./ulpofone.md)
+  The unit in the last place of 1.0.
+
 
 ---
 

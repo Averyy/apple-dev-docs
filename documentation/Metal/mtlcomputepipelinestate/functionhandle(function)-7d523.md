@@ -33,6 +33,14 @@ A handle to the visible function. When this value is `nil`, an error occurred du
 
 - `function`: An [`MTLFunction`](../mtlfunction.md) instance that represents the visible function to create a handle for.
 
+## See Also
+
+### Creating function handles
+- [func functionHandle(function: any MTL4BinaryFunction) -> (any MTLFunctionHandle)?](./functionhandle%28function%29-8spaa.md)
+  Gets the function handle for a function this pipeline links at the binary level.
+- [func functionHandle(withName: String) -> (any MTLFunctionHandle)?](./functionhandle%28withname%29.md)
+  Gets the function handle for a function this pipeline links at the Metal IR level by name.
+
 
 ---
 

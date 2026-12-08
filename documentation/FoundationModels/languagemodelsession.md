@@ -67,20 +67,6 @@ Use Instruments to analyze token consumption while your app is running and to lo
   Creates a session with dynamic instructions.
 - [LanguageModelSession.DynamicProfile](./languagemodelsession/dynamicprofile.md)
   A dynamic profile that contains one or more profiles.
-- [LanguageModelSession.DynamicProfileModifier](./languagemodelsession/dynamicprofilemodifier.md)
-  A protocol for creating reusable wrappers around dynamic profile content.
-- [LanguageModelSession.ConditionalDynamicProfile](./languagemodelsession/conditionaldynamicprofile.md)
-  A dynamic profile that resolves to one of two profiles, depending on a condition.
-- [LanguageModelSession.DynamicProfileBuilder](./languagemodelsession/dynamicprofilebuilder.md)
-  A type that represents a dynamic profile builder.
-- [LanguageModelSession.DynamicProfileModifierContent](./languagemodelsession/dynamicprofilemodifiercontent.md)
-  A type that represents the dynamic profile a modifier applies to.
-- [LanguageModelSession.ModifiedDynamicProfile](./languagemodelsession/modifieddynamicprofile.md)
-  A dynamic profile with a modifier applied to it.
-- [LanguageModelSession.AnyDynamicProfile](./languagemodelsession/anydynamicprofile.md)
-  A type-erased dynamic profile.
-- [LanguageModelSession.Profile](./languagemodelsession/profile.md)
-  A profile that contains dynamic instructions.
 ### Preloading the model
 - [func prewarm(promptPrefix: Prompt?)](./languagemodelsession/prewarm%28promptprefix%29.md)
   Loads the resources required for this session into memory ahead of a request.
@@ -167,21 +153,41 @@ Use Instruments to analyze token consumption while your app is running and to lo
   Logs and serializes a feedback attachment that includes the response text you expected.
 - [struct LanguageModelFeedback](./languagemodelfeedback.md)
   Feedback appropriate for logging or attaching to Feedback Assistant.
-### Session properties
+### Accessing session state
+- [LanguageModelSession.SessionState](./languagemodelsession/sessionstate.md)
+  A property wrapper type that stores session state.
 - [LanguageModelSession.SessionProperty](./languagemodelsession/sessionproperty.md)
   A property wrapper that provides access to properties from within profiles, dynamic instructions, and tools.
-### Errors
+- [LanguageModelSession.SessionBinding](./languagemodelsession/sessionbinding.md)
+  A property wrapper type that provides a binding to session state from a parent scope.
+- [class SessionPropertyValues](./sessionpropertyvalues.md)
+  A container for property values.
+- [protocol SessionPropertyKey](./sessionpropertykey.md)
+  A protocol for defining a custom session property key.
+- [macro SessionPropertyEntry()](./sessionpropertyentry%28%29.md)
+### Handling errors
 - [LanguageModelSession.Error](./languagemodelsession/error.md)
   A failure caused by incorrect use of a language model session.
 - [LanguageModelSession.ToolCallError](./languagemodelsession/toolcallerror.md)
   An error that occurs while a language model is calling a tool.
 - [LanguageModelSession.GenerationError](./languagemodelsession/generationerror.md)
   An error that may occur while generating a response.
+### Protocols
+- [LanguageModelSession.DynamicProfileModifier](./languagemodelsession/dynamicprofilemodifier.md)
+  A protocol for creating reusable wrappers around dynamic profile content.
 ### Structures
-- [LanguageModelSession.SessionBinding](./languagemodelsession/sessionbinding.md)
-  A property wrapper type that provides a binding to session state from a parent scope.
-- [LanguageModelSession.SessionState](./languagemodelsession/sessionstate.md)
-  A property wrapper type that stores session state.
+- [LanguageModelSession.AnyDynamicProfile](./languagemodelsession/anydynamicprofile.md)
+  A type-erased dynamic profile.
+- [LanguageModelSession.ConditionalDynamicProfile](./languagemodelsession/conditionaldynamicprofile.md)
+  A dynamic profile that resolves to one of two profiles, depending on a condition.
+- [LanguageModelSession.DynamicProfileBuilder](./languagemodelsession/dynamicprofilebuilder.md)
+  A type that represents a dynamic profile builder.
+- [LanguageModelSession.DynamicProfileModifierContent](./languagemodelsession/dynamicprofilemodifiercontent.md)
+  A type that represents the dynamic profile a modifier applies to.
+- [LanguageModelSession.ModifiedDynamicProfile](./languagemodelsession/modifieddynamicprofile.md)
+  A dynamic profile with a modifier applied to it.
+- [LanguageModelSession.Profile](./languagemodelsession/profile.md)
+  A profile that contains dynamic instructions.
 
 ## Relationships
 
@@ -194,17 +200,11 @@ Use Instruments to analyze token consumption while your app is running and to lo
 
 ## See Also
 
-### Sessions and prompts
-- [Prompting an on-device foundation model](./prompting-an-on-device-foundation-model.md)
-  Tailor your prompts to get effective results from an on-device model.
+### Sessions
 - [Managing the context window](./managing-the-context-window.md)
   Optimize your app’s token usage when prompting a model with the Foundation Models framework.
-- [Updating prompts for new model versions](./updating-prompts-for-new-model-versions.md)
-  Manage the prompts your app uses by versioning them to make the most out of model improvements.
 - [struct Instructions](./instructions.md)
   Details you provide that define the model’s intended behavior on prompts.
-- [struct Prompt](./prompt.md)
-  A prompt from a person to the model.
 - [struct GenerationOptions](./generationoptions.md)
   Options that control how the model generates its response to a prompt.
 - [struct ContextOptions](./contextoptions.md)

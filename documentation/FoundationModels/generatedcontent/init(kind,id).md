@@ -32,7 +32,7 @@ This initializer provides a convenient way to create content from its kind repre
 
 ## See Also
 
-### Creating generated content
+### Converting between type representations
 - [init(_:)](./init%28_%29.md)
   Creates generated content from another value.
 - [init(some ConvertibleToGeneratedContent, id: GenerationID)](./init%28_,id%29.md)
@@ -45,8 +45,10 @@ This initializer provides a convenient way to create content from its kind repre
   Creates generated content from key-value pairs, resolving duplicate keys with a combining closure.
 - [init(json: String) throws](./init%28json%29.md)
   Creates equivalent content from a JSON string.
-- [GeneratedContent.ParsingError](./parsingerror.md)
-  A failure that occurs when a string cannot be parsed into generated content.
+- [protocol ConvertibleToGeneratedContent](../convertibletogeneratedcontent.md)
+  A type that can be converted to generated content.
+- [protocol ConvertibleFromGeneratedContent](../convertiblefromgeneratedcontent.md)
+  A type that can be initialized from generated content.
 
 
 ---

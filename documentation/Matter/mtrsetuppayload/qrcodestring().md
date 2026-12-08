@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Creates a QR Code payload from this setup payload. Returns nil if this payload cannot be represented as a valid QR Code.
+
 **Availability**:
 - iOS 17.6+
 - iPadOS 17.6+
@@ -22,6 +24,16 @@ func qrCodeString() -> String?
 ```objc
 - (NSString *) qrCodeString;
 ```
+
+## Discussion
+
+The following properties must be populated for a valid QR Code:
+
+- setupPasscode
+- discriminator (must be long)
+- discoveryCapabilities (not MTRDiscoveryCapabilitiesUnknown)
+
+If this object represents a `concatenated` payload, then this property will include the QR Code strings of all the underlying `subPayloads.`
 
 
 ---

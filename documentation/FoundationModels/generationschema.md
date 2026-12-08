@@ -32,20 +32,23 @@ Generation schemas guide the output of a language model to deterministically ens
 ## Topics
 
 ### Creating a generation schema
-- [init(root: DynamicGenerationSchema, dependencies: [DynamicGenerationSchema]) throws](./generationschema/init%28root,dependencies%29.md)
-  Creates a schema by providing an array of dynamic schemas.
 - [init(type:description:anyOf:)](./generationschema/init%28type,description,anyof%29.md)
   Creates a schema for a string enumeration.
 - [init(type: any Generable.Type, description: String?, properties: [GenerationSchema.Property])](./generationschema/init%28type,description,properties%29.md)
   Creates a schema by providing an array of properties.
 - [init(type: any Generable.Type, description: String?, representNilExplicitlyInGeneratedContent: Bool, properties: [GenerationSchema.Property])](./generationschema/init%28type,description,representnilexplicitlyingeneratedcontent,properties%29.md)
   Creates a schema by providing an array of properties.
+- [init(root: DynamicGenerationSchema, dependencies: [DynamicGenerationSchema]) throws](./generationschema/init%28root,dependencies%29.md)
+  Creates a schema by providing an array of dynamic schemas.
+### Creating schema properties
 - [GenerationSchema.Property](./generationschema/property.md)
   A named, strongly typed member of an object type with an optional description and guides.
-### Accessing the name
+### Inspecting the schema
 - [var name: String](./generationschema/name.md)
   The name of this generation schema.
-### Errors
+- [var debugDescription: String](../Swift/customdebugstringconvertible/debugdescription.md)
+  A textual representation of this instance, suitable for debugging.
+### Handling errors
 - [GenerationSchema.SchemaError](./generationschema/schemaerror.md)
   An error that occurs when there is a problem creating a generation schema.
 
@@ -62,9 +65,13 @@ Generation schemas guide the output of a language model to deterministically ens
 
 ## See Also
 
-### Structured output
+### Guided generation
 - [Generating Swift data structures with guided generation](./generating-swift-data-structures-with-guided-generation.md)
   Create robust apps by describing output you want programmatically.
+- [Adding intelligent app features with generative models](./adding-intelligent-app-features-with-generative-models.md)
+  Build robust apps with guided generation and tool calling by adopting the Foundation Models framework.
+- [Generate dynamic game content with guided generation and tools](./generate-dynamic-game-content-with-guided-generation-and-tools.md)
+  Make gameplay more lively with AI generated dialog and encounters personalized to the player.
 - [macro Generable(description: String?)](./generable%28description%29.md)
 - [macro Guide(description: String)](./guide%28description%29.md)
 - [protocol Generable](./generable.md)
@@ -73,10 +80,6 @@ Generation schemas guide the output of a language model to deterministically ens
   The dynamic counterpart to the generation schema type that you use to construct schemas at runtime.
 - [struct GeneratedContent](./generatedcontent.md)
   A type that represents structured, generated content.
-- [protocol ConvertibleToGeneratedContent](./convertibletogeneratedcontent.md)
-  A type that can be converted to generated content.
-- [protocol ConvertibleFromGeneratedContent](./convertiblefromgeneratedcontent.md)
-  A type that can be initialized from generated content.
 
 
 ---

@@ -63,7 +63,7 @@ Create a sharing service picker and configure it with a delegate object to monit
 
 ### App Services
 - [class NSSharingService](./nssharingservice.md)
-  An object that facilitates the sharing of content with social media services, or with apps like Mail or Safari.
+  An object that shares content with system services, apps like Mail or Safari, or custom services that you define.
 - [protocol NSPreviewRepresentableActivityItem](./nspreviewrepresentableactivityitem.md)
   An interface you adopt in custom objects that you want to share using the macOS share sheet.
 - [class NSSharingServicePickerToolbarItem](./nssharingservicepickertoolbaritem.md)

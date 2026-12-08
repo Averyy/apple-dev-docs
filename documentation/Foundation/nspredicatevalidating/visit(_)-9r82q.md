@@ -23,6 +23,13 @@ optional func visit(_ operatorType: NSComparisonPredicate.Operator) throws
 - (BOOL) visitOperatorType:(NSPredicateOperatorType) operatorType error:(NSError **) error;
 ```
 
+## See Also
+
+### Performing predicate validation
+- [func visit(NSPredicate) throws](./visit%28_%29-491gq.md)
+- [func visit(NSExpression) throws](./visit%28_%29-9s9ho.md)
+- [func visitExpressionKeyPath(NSExpression, scope: String?, key: String?) throws](./visitexpressionkeypath%28_,scope,key%29.md)
+
 
 ---
 

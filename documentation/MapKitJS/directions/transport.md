@@ -9,7 +9,7 @@ A static property that refers to an object that describes the available transpor
 **Availability**:
 - MapKit JS 5.0+ - Deprecated in 6.0
 
-> **Deprecated**: Please use mapkit.TransportType instead.
+> **Deprecated**: Use [`TransportType`](../mapkit/transporttype.md) instead.
 
 ## Declaration
 

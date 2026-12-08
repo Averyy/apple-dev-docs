@@ -10,7 +10,7 @@ Share live updates from your app as Live Activities that appear in the Dynamic I
 - iOS 16.1+
 - iPadOS 16.1+
 - Mac Catalyst 16.1+
-- macOS 27.3+ (Beta)
+- macOS 27.3+
 
 ## Overview
 

@@ -7,11 +7,11 @@
 Creates a Photos picker with its label generated from a localized string key that selects a collection of `PhotosPickerItem`, constrained to a range of selection counts.
 
 **Availability**:
-- iOS 27.3+ (Beta)
-- iPadOS 27.3+ (Beta)
-- Mac Catalyst 27.3+ (Beta)
-- macOS 27.3+ (Beta)
-- visionOS 27.3+ (Beta)
+- iOS 27.3+
+- iPadOS 27.3+
+- Mac Catalyst 27.3+
+- macOS 27.3+
+- visionOS 27.3+
 
 ## Declaration
 
@@ -30,7 +30,7 @@ The user explicitly grants access only to items they choose, so photo library ac
 
 - `titleKey`: A localized string key that describes the purpose of showing the picker.
 - `selection`: All items being shown and selected in the Photos picker.
-- `selectionRange`: The number of items that can be selected. For example, `1...10` requires between 1 and 10 items, `3...` requires at least 3 items without an upper limit, and `...5` allows up to 5 items with the default minimum. An upper bound below 1 is treated as 1, and a lower bound above the upper bound is lowered to it.
+- `selectionRange`: The number of items that can be selected. Leaving a range unbounded applies the default limits.
 - `selectionBehavior`: The selection behavior of the Photos picker. Default is `.default`.
 - `filter`: Types of items that can be shown. Default is `nil`. Setting it to `nil` means all supported types can be shown.
 - `preferredItemEncoding`: The encoding disambiguation policy of selected items. Default is `.automatic`. Setting it to `.automatic` means the best encoding determined by the system will be used.

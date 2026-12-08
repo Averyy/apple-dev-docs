@@ -103,7 +103,7 @@ The system supports user channel installation in macOS 11 and later.
 
 ## Properties
 
-- `AuthenticationMethod` (string) *(deprecated)*: The Platform SSO authentication method the extension uses. Requires that the SSO Extension also supports the method. Don’t use this. Use the `AuthenticationMethod` key in the `PlatformSSO` dictionary instead.
+- `AuthenticationMethod` (string) *(deprecated)*: The Platform SSO authentication method the extension uses. Requires the SSO extension to also support the method. Don’t use this. Use the `AuthenticationMethod` key in the `PlatformSSO` dictionary instead.
 
   Available: macOS 13+
   Deprecated: macOS 14+

@@ -78,7 +78,7 @@ To use the search service, create an instance of a search object with the desire
 - [includeQueries](./search/includequeries.md)
   A Boolean value that indicates whether the search results include queries.
 - [limitToCountries](./search/limittocountries.md)
-  A string that constrains search results to be within the provided countries.
+  A string that constrains search results to be within the provided countries or regions.
 - [pointOfInterestFilter](./search/pointofinterestfilter.md)
   A filter to use to include or exclude point-of-interest categories.
 - [region](./search/region.md)

@@ -33,6 +33,8 @@ var lazy: LazySequence<Self> { get }
   Returns the result of combining the elements of the sequence using the given closure.
 - [func reduce<Result>(into: Result, (inout Result, Self.Element) throws -> ()) rethrows -> Result](./reduce%28into,_%29.md)
   Returns the result of combining the elements of the sequence using the given closure.
+- [func withMutableCharacters<R>((inout String) -> R) -> R](./withmutablecharacters%28_%29.md)
+  Applies the given closure to a mutable view of the string’s characters.
 
 
 ---

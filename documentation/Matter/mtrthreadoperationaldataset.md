@@ -34,11 +34,17 @@ class MTRThreadOperationalDataset
 ### Instance Properties
 - [var channel: UInt16](./mtrthreadoperationaldataset/channel.md)
 - [var channelNumber: NSNumber](./mtrthreadoperationaldataset/channelnumber.md)
+  The Thread network channel.  Always an unsigned 16-bit integer.
 - [var extendedPANID: Data](./mtrthreadoperationaldataset/extendedpanid.md)
+  The Thread Network extendended PAN ID
 - [var masterKey: Data](./mtrthreadoperationaldataset/masterkey.md)
+  The 16 byte Master Key
 - [var networkName: String](./mtrthreadoperationaldataset/networkname.md)
+  The Thread Network name
 - [var panID: Data](./mtrthreadoperationaldataset/panid.md)
+  A uint16_t stored as 2-bytes in host order representing the Thread PAN ID
 - [var psKc: Data](./mtrthreadoperationaldataset/pskc.md)
+  The Thread PSKc
 ### Instance Methods
 - [func data() -> Data](./mtrthreadoperationaldataset/data%28%29.md)
 ### Default Implementations

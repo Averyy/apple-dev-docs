@@ -44,13 +44,12 @@ let response = try await session.respond(to: "Tell me a joke!")
 ### Inspecting model capabilities
 - [var capabilities: LanguageModelCapabilities](./languagemodel/capabilities.md)
   The capabilities of this language model.
+- [func supportsDataAttachmentType(UTType) async throws -> Bool](./languagemodel/supportsdataattachmenttype%28_%29.md)
+- [func supportsDataEntryType(UTType) async throws -> Bool](./languagemodel/supportsdataentrytype%28_%29.md)
 ### Getting the executor configuration
 - [var executorConfiguration: Self.Executor.Configuration](./languagemodel/executorconfiguration.md)
   A configuration for an executor capable of running this model.
 - [associatedtype Executor : LanguageModelExecutor](./languagemodel/executor.md)
-### Instance Methods
-- [func supportsDataAttachmentType(UTType) async throws -> Bool](./languagemodel/supportsdataattachmenttype%28_%29.md)
-- [func supportsDataEntryType(UTType) async throws -> Bool](./languagemodel/supportsdataentrytype%28_%29.md)
 
 ## Relationships
 
@@ -63,19 +62,17 @@ let response = try await session.respond(to: "Tell me a joke!")
 
 ## See Also
 
-### Custom language model provider
+### Custom language models
 - [Running a Core AI model in a Foundation Models session](./running-a-core-ai-model-in-a-foundation-models-session.md)
   Send requests on device to an open source model you export with Core AI to get a consistent API experience.
-- [Optimizing key-value caching in language model sessions](./optimizing-key-value-caching-in-language-model-sessions.md)
-  Prevent repeated token processing by preserving the cached state across turns.
 - [struct LanguageModelCapabilities](./languagemodelcapabilities.md)
   A set of capabilities that a language model provides.
+- [protocol DataAttachmentRepresentable](./dataattachmentrepresentable.md)
+  A type that you use as the content of a data attachment.
+- [protocol DataEntryRepresentable](./dataentryrepresentable.md)
+  A type that a model can produce and represent as a top-level transcript entry.
 - [protocol LanguageModelExecutor](./languagemodelexecutor.md)
   A protocol that defines the interface for responding to session requests.
-- [struct LanguageModelExecutorGenerationChannel](./languagemodelexecutorgenerationchannel.md)
-  A type you use to send model output deltas and updates to the framework.
-- [struct LanguageModelExecutorGenerationRequest](./languagemodelexecutorgenerationrequest.md)
-  A type that contains the details for a generation request.
 
 
 ---

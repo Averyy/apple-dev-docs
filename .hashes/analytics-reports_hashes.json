@@ -514,7 +514,7 @@
     },
     "https://developer.apple.com/documentation/analytics-reports/subscription-event": {
       "file_path": "documentation/analytics-reports/subscription-event.md",
-      "hash": "167935de2d39006b01550c0879faa75353bf6a35715b05fdc3275705eaefa785"
+      "hash": "64d735aa67db21f718b5d37ef2967242f0a0679508598d521db001ce07ca8d71"
     },
     "https://developer.apple.com/documentation/analytics-reports/subscription-state": {
       "file_path": "documentation/analytics-reports/subscription-state.md",
@@ -1082,7 +1082,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/analytics-reports/subscription-event.json": {
       "file_path": "documentation/analytics-reports/subscription-event.md",
-      "hash": "167935de2d39006b01550c0879faa75353bf6a35715b05fdc3275705eaefa785"
+      "hash": "64d735aa67db21f718b5d37ef2967242f0a0679508598d521db001ce07ca8d71"
     },
     "https://developer.apple.com/tutorials/data/documentation/analytics-reports/subscription-state.json": {
       "file_path": "documentation/analytics-reports/subscription-state.md",

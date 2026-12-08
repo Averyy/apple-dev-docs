@@ -28,7 +28,9 @@ class MTRBooleanStateConfigurationClusterSuppressAlarmParams
 ### Instance Properties
 - [var alarmsToSuppress: NSNumber](./mtrbooleanstateconfigurationclustersuppressalarmparams/alarmstosuppress.md)
 - [var serverSideProcessingTimeout: NSNumber?](./mtrbooleanstateconfigurationclustersuppressalarmparams/serversideprocessingtimeout.md)
+  Controls how much time, in seconds, we will allow for the server to process the command.
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrbooleanstateconfigurationclustersuppressalarmparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 
 ## Relationships
 

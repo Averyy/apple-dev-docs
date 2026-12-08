@@ -29,6 +29,12 @@ var forwardProgressUsage: MTLForwardProgressUsage { get }
 
 When you create the pipeline with a [`forwardProgressUsage`](../mtlcomputepipelinedescriptor/forwardprogressusage.md) value of [`MTLForwardProgressUsage.automatic`](../mtlforwardprogressusage/automatic.md), this property reflects the usage mode the framework selects. Otherwise, the property reflects the descriptor’s value at the time you create the pipeline.
 
+## See Also
+
+### Checking compute pass progress settings
+- [func recommendedPersistentThreadgroupsPerGrid(forThreadsPerThreadgroup: MTLSize) -> Int](./recommendedpersistentthreadgroupspergrid%28forthreadsperthreadgroup%29.md)
+  Returns the number of threadgroups per grid that achieves the best throughput for a threads-per-threadgroup size.
+
 
 ---
 

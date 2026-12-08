@@ -26,6 +26,9 @@ A node’s URI is derived from its namespace or a document’s URI; for document
 
 ## See Also
 
+### Related Documentation
+- [setURI:](../nsxmlnode-seturi.md)
+  Sets the URI of the receiver.
 ### Managing XML Node Objects
 - [var index: Int](./index.md)
   Returns the index of the receiver identifying its position relative to its sibling nodes.

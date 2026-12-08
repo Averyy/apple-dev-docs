@@ -42,6 +42,8 @@ To ensure that you report progress in known units of work, you typically work wi
 ### Accessing the Current Progress Object
 - [func becomeCurrent(withPendingUnitCount: Int64)](./becomecurrent%28withpendingunitcount%29.md)
   Sets the progress object as the current object of the current thread, and assigns the amount of work for the next suboperation progress object to perform.
+- [func addChild(Progress, withPendingUnitCount: Int64)](./addchild%28_,withpendingunitcount%29-9yrs3.md)
+  Adds a process object as a suboperation of a progress tree.
 - [func performAsCurrent<ReturnType>(withPendingUnitCount: Int64, using: () throws -> ReturnType) rethrows -> ReturnType](./performascurrent%28withpendingunitcount,using%29.md)
   Retrieves the current thread’s progress object, executes the specified block, and increments the progress object by the specified units of work.
 - [func resignCurrent()](./resigncurrent%28%29.md)

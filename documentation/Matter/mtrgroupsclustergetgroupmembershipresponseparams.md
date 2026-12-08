@@ -31,6 +31,7 @@ class MTRGroupsClusterGetGroupMembershipResponseParams
 - [var capacity: NSNumber?](./mtrgroupsclustergetgroupmembershipresponseparams/capacity.md)
 - [var groupList: [Any]](./mtrgroupsclustergetgroupmembershipresponseparams/grouplist.md)
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrgroupsclustergetgroupmembershipresponseparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 
 ## Relationships
 

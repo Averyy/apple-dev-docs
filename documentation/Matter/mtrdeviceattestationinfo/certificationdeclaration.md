@@ -4,6 +4,8 @@
 **Kind**: property  
 **Role**: Instance Property
 
+The certification declaration of the device.  This is a DER-encoded string representing a CMS-formatted certification declaration.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+

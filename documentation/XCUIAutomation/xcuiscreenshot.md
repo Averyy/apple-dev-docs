@@ -34,7 +34,9 @@ Screenshots capture the current UI state of classes that conform to the [`XCUISc
 The following code demonstrates taking screenshots of a screen and a UI element:
 
 ```swift
-func testTakeScreenshots() {
+@MainActor
+@Test
+func takeScreenshots() {
 
     // Take a screenshot of the current device's main screen.
     let mainScreenScreenshot = XCUIScreen.main.screenshot()
@@ -46,6 +48,8 @@ func testTakeScreenshots() {
 
 }
 ```
+
+If you use [Swift Testing](../Testing/Testing.md) for your UI automation tests, you can attach data from a screenshot of your app’s UI to a test for later analysis. Call [`record(_:named:sourceLocation:)`](../Testing/attachment/record%28_,named,sourcelocation%29.md) with a value that conforms to [`Attachable`](../Testing/attachable.md).
 
 If you use [XCTest](../XCTest/XCTest.md) for your UI automation tests, you can attach a screenshot of your app’s UI to a test or activity to store it for later analysis. Create an attachment for a screenshot by calling the [`XCTAttachment`](../XCTest/xctattachment.md) initializer [`init(screenshot:)`](../XCTest/xctattachment/init%28screenshot%29.md) or [`init(screenshot:quality:)`](../XCTest/xctattachment/init%28screenshot,quality%29.md). Add the attachment to a test or activity by calling the [`XCTActivity`](../XCTest/xctactivity.md) method [`add(_:)`](../XCTest/xctactivity/add%28_%29.md). For more information, see [Adding Attachments to Tests, Activities, and Issues](../XCTest/adding-attachments-to-tests-activities-and-issues.md).
 

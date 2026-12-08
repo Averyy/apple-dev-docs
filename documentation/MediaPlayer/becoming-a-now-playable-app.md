@@ -2,17 +2,17 @@
 
 **Framework**: Media Player  
 **Role**: Sample Code  
-**Download**: [BecomingANowPlayableApp.zip](https://docs-assets.developer.apple.com/published/6eacaf8a4885/BecomingANowPlayableApp.zip)
+**Download**: [BecomingANowPlayableApp.zip](https://docs-assets.developer.apple.com/published/1b4b5f4774c4/BecomingANowPlayableApp.zip)
 
 Ensure your app is eligible to become the Now Playing app by adopting best practices for providing Now Playing info and registering for remote command center actions.
 
 **Availability**:
-- iOS 12.2+
-- iPadOS 12.2+
-- Mac Catalyst 12.2+
-- macOS 10.14+
-- tvOS 12.2+
-- Xcode 14.3+
+- iOS 17.0+
+- iPadOS 17.0+
+- Mac Catalyst 17.0+
+- macOS 14.0+
+- tvOS 17.0+
+- Xcode 27.0+
 
 ## Overview
 

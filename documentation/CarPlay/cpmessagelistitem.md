@@ -21,6 +21,10 @@ class CPMessageListItem
 @interface CPMessageListItem : NSObject
 ```
 
+## Mentions
+
+- [Creating a list-based interface for your CarPlay app](./creating-a-list-based-interface-for-your-carplay-app.md)
+
 ## Overview
 
 When your communication app displays a list of someone’s contacts or conversations, create the rows of your list using `CPMessageListItem` objects instead of a custom type. Message list items offer a standard way for communication apps to share conversation and contact information, while still giving you ways to customize the content for your app. Each row shows the name of the thread or contact and offers ways to display additional text and images. Rows also offer ways to show common information. For example, message list items offer standard ways to mark a conversation as unread or mark a contact as a favorite.

@@ -56,8 +56,6 @@ Set the `toolPickerVisibility` property on a `PKResponderState` to control wheth
 ## See Also
 
 ### Tools
-- [Configuring the PencilKit tool picker](./configuring-the-pencilkit-tool-picker.md)
-  Incorporate a custom PencilKit tool picker with a variety of system and custom tools into a drawing app.
 - [PKToolPicker](./pktoolpicker.md)
   A tool palette that displays a selection of drawing tools and colors for tools that a person can choose from.
 - [PKInkingTool](./pkinkingtoolreference.md)

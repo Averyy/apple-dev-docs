@@ -734,6 +734,7 @@ A cluster defines data and a set of related commands that operate on that data. 
 - [typealias MTRCertificateTLVBytes](./mtrcertificatetlvbytes.md)
 - [typealias MTRDeviceControllerGetterHandler](./mtrdevicecontrollergetterhandler.md)
 - [typealias MTRDeviceOpenCommissioningWindowHandler](./mtrdeviceopencommissioningwindowhandler.md)
+  Handler for openCommissioningWindowWithSetupPasscode.
 - [typealias MTRDeviceReportHandler](./mtrdevicereporthandler.md)
 - [typealias MTRDeviceResponseHandler](./mtrdeviceresponsehandler.md)
 - [typealias MTRDeviceResubscriptionScheduledHandler](./mtrdeviceresubscriptionscheduledhandler.md)
@@ -770,6 +771,7 @@ A cluster defines data and a set of related commands that operate on that data. 
 - [let MTRSignedIntegerValueType: String](./mtrsignedintegervaluetype.md)
 - [let MTRSizeThreadMasterKey: Int](./mtrsizethreadmasterkey.md)
 - [let MTRSizeThreadNetworkName: Int](./mtrsizethreadnetworkname.md)
+  The expected lengths of each of the NSData fields in the MTRThreadOperationalDataset
 - [let MTRSizeThreadPANID: Int](./mtrsizethreadpanid.md)
 - [let MTRSizeThreadPSKc: Int](./mtrsizethreadpskc.md)
 - [let MTRStructureValueType: String](./mtrstructurevaluetype.md)

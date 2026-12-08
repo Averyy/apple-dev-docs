@@ -36,6 +36,8 @@ C macros that are more complex than simple constant definitions have no counterp
 ## See Also
 
 ### C APIs
+- [Customizing Your C Code for Swift](./customizing-your-c-code-for-swift.md)
+  Use the `CF_SWIFT_NAME` macro to group functions that have related behavior.
 - [Using Imported C Structs and Unions in Swift](./using-imported-c-structs-and-unions-in-swift.md)
   Learn how Swift represents imported C structures and unions, including types with bitfields and unnamed fields.
 - [Using Imported C Functions in Swift](./using-imported-c-functions-in-swift.md)

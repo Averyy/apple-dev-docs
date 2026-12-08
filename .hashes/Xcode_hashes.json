@@ -16,10 +16,6 @@
       "file_path": "documentation/Xcode/accessing-the-device-s-location-efficiently.md",
       "hash": "39a46afe6eced528c19dbe9be9cda3daf9d647bb7bdae0758eb245b4c4136e2b"
     },
-    "https://developer.apple.com/documentation/xcode/acquiring-crash-reports-and-diagnostic-logs": {
-      "file_path": "documentation/Xcode/acquiring-crash-reports-and-diagnostic-logs.md",
-      "hash": "a79cfe093248a70d98ba948ba27d70aacb2f2c8190b844ead2141d2747b2b2dc"
-    },
     "https://developer.apple.com/documentation/xcode/acquiring-operating-system-symbol-information": {
       "file_path": "documentation/Xcode/acquiring-operating-system-symbol-information.md",
       "hash": "ce8ee7883e60cdafa9ec52a721157d22adc2d4919c4a9d798384524590dee02a"
@@ -34,7 +30,7 @@
     },
     "https://developer.apple.com/documentation/xcode/adding-identifiable-symbol-names-to-a-crash-report": {
       "file_path": "documentation/Xcode/adding-identifiable-symbol-names-to-a-crash-report.md",
-      "hash": "8bf4a0ca1f19043c821805684bdd6b80ad3f723351fcdcb24b973d4151451216"
+      "hash": "f987bb8370eb7349f5593fc121d46530dd4ffd35d13371af3522af3599564255"
     },
     "https://developer.apple.com/documentation/xcode/adding-images-to-your-xcode-project": {
       "file_path": "documentation/Xcode/adding-images-to-your-xcode-project.md",
@@ -66,7 +62,7 @@
     },
     "https://developer.apple.com/documentation/xcode/adding-tests-to-your-xcode-project": {
       "file_path": "documentation/Xcode/adding-tests-to-your-xcode-project.md",
-      "hash": "7b7a0647b92c231ae62b8ba8e27ea56ddfbe64ac250c4d73278d05193e7b614a"
+      "hash": "d1242a8a87084b9ccb7d595d3ed75fa046e4423e8248a5d52c4f5f03f8cf6647"
     },
     "https://developer.apple.com/documentation/xcode/addressing-cpu-bottlenecks": {
       "file_path": "documentation/Xcode/addressing-cpu-bottlenecks.md",
@@ -74,19 +70,19 @@
     },
     "https://developer.apple.com/documentation/xcode/addressing-crashes-from-swift-runtime-errors": {
       "file_path": "documentation/Xcode/addressing-crashes-from-swift-runtime-errors.md",
-      "hash": "3ff8c8102d4575dc23569bfcf80448a82e666d9447c8733d79baa2dbaa017e27"
+      "hash": "b6428ee0d37948a6b2a05a1ac0bf04716c11209222a49a762b2a1c0cd9e63b73"
     },
     "https://developer.apple.com/documentation/xcode/addressing-language-exception-crashes": {
       "file_path": "documentation/Xcode/addressing-language-exception-crashes.md",
-      "hash": "76238be4dce50a475b3294945864682450865fb598f7396860e834fbd015b38c"
+      "hash": "bcff6d2fda537e35781894932d963a0cb7508736d30dada324629bb335d48604"
     },
     "https://developer.apple.com/documentation/xcode/addressing-missing-framework-crashes": {
       "file_path": "documentation/Xcode/addressing-missing-framework-crashes.md",
-      "hash": "1f9a21e161b3b8d1f303ba27abe10c20fd869933029c112207df975db5d099b8"
+      "hash": "b755cf1d2efcf86b7e8961fba2d6df7bc4d3ca3abe344669a31d6dc4ee6fa258"
     },
     "https://developer.apple.com/documentation/xcode/addressing-watchdog-terminations": {
       "file_path": "documentation/Xcode/addressing-watchdog-terminations.md",
-      "hash": "42457f4ff710aa32f166fbf15e61f62f8b5e2ef6e5964b9473849bddc15a85ad"
+      "hash": "f9ea3ee568792ae2a17ef12d8ee03492934c32ecad34535edbb2cea3e4f9566a"
     },
     "https://developer.apple.com/documentation/xcode/adopting-type-aware-memory-allocation": {
       "file_path": "documentation/Xcode/adopting-type-aware-memory-allocation.md",
@@ -98,7 +94,7 @@
     },
     "https://developer.apple.com/documentation/xcode/analyzing-a-crash-report": {
       "file_path": "documentation/Xcode/analyzing-a-crash-report.md",
-      "hash": "781a1ce4f2b7f58ddbc988a4ffa873ed012141441ff3ed91ecb21134d9249b42"
+      "hash": "e68739ed50a3c3ce63fc20fc6e68093c722fe932fe0c4f59f3d20740331d07d3"
     },
     "https://developer.apple.com/documentation/xcode/analyzing-apple-gpu-performance-using-a-visual-timeline": {
       "file_path": "documentation/Xcode/analyzing-apple-gpu-performance-using-a-visual-timeline.md",
@@ -122,7 +118,7 @@
     },
     "https://developer.apple.com/documentation/xcode/analyzing-cpu-usage-with-processor-trace": {
       "file_path": "documentation/Xcode/analyzing-cpu-usage-with-processor-trace.md",
-      "hash": "5ec8512e200ddbf136011f6f3f396fe292ce0e292e20038bcdf4f418dc2a32bd"
+      "hash": "99a2e2cb5f067a2ab6d9aa6273441edebab7abbefa9706178bbbf10f18326649"
     },
     "https://developer.apple.com/documentation/xcode/analyzing-draw-command-and-compute-dispatch-performance-with-gpu-counters": {
       "file_path": "documentation/Xcode/analyzing-draw-command-and-compute-dispatch-performance-with-gpu-counters.md",
@@ -198,7 +194,7 @@
     },
     "https://developer.apple.com/documentation/xcode/building-your-app-to-include-debugging-information": {
       "file_path": "documentation/Xcode/building-your-app-to-include-debugging-information.md",
-      "hash": "ea377356de1e42ebaabd783c897e9a0581bc2b9792bf78768c9ee88d0d9e272c"
+      "hash": "bf4afdd8342b6308f286eabc19d4a6297b305873d51416e132d1e129985eb2da"
     },
     "https://developer.apple.com/documentation/xcode/building-your-project-with-embedded-shader-sources": {
       "file_path": "documentation/Xcode/building-your-project-with-embedded-shader-sources.md",
@@ -230,7 +226,7 @@
     },
     "https://developer.apple.com/documentation/xcode/capturing-screenshots-and-videos-from-devices": {
       "file_path": "documentation/Xcode/capturing-screenshots-and-videos-from-devices.md",
-      "hash": "cbb202fd516ebfe02545ae6dc9e5c6b4d9f2a64547499ea13bdfe37f7793bae0"
+      "hash": "936eb17d70241c1e699e39036945bad82a1f61d9cd7fe6611caa9902cc5ddd6a"
     },
     "https://developer.apple.com/documentation/xcode/changing-the-bundle-identifier": {
       "file_path": "documentation/Xcode/changing-the-bundle-identifier.md",
@@ -350,7 +346,7 @@
     },
     "https://developer.apple.com/documentation/xcode/configuring-the-environment-of-a-simulated-device": {
       "file_path": "documentation/Xcode/configuring-the-environment-of-a-simulated-device.md",
-      "hash": "921cdede3b952f0ea83d1c8e41c861b87406468f156351661a960352ef3cbb6a"
+      "hash": "1e73505c440db78a77991be630bc397154b004273ba37c6cce8e8873ac0d4f12"
     },
     "https://developer.apple.com/documentation/xcode/configuring-the-hardened-runtime": {
       "file_path": "documentation/Xcode/configuring-the-hardened-runtime.md",
@@ -386,7 +382,7 @@
     },
     "https://developer.apple.com/documentation/xcode/configuring-your-first-xcode-cloud-workflow": {
       "file_path": "documentation/Xcode/configuring-your-first-xcode-cloud-workflow.md",
-      "hash": "e720afec888d06854178b27097b5b14073e406721bf8b43e81e3a0552637ea3a"
+      "hash": "960b7800fe6ab35b3de0942cfdf2e6de465176d719a23287a08fb2999af30514"
     },
     "https://developer.apple.com/documentation/xcode/configuring-your-project-to-use-mergeable-libraries": {
       "file_path": "documentation/Xcode/configuring-your-project-to-use-mergeable-libraries.md",
@@ -518,7 +514,7 @@
     },
     "https://developer.apple.com/documentation/xcode/debugging": {
       "file_path": "documentation/Xcode/debugging.md",
-      "hash": "b4f6046f50ebc6ffd2314333652fc6241036420e0afb0d02d3df6ba2fd8a5a51"
+      "hash": "bb57bd0836dee33c76e0361f22d6a29f7d649e58fa633f6e06b1cfef010e8bfb"
     },
     "https://developer.apple.com/documentation/xcode/debugging-the-shaders-within-a-draw-command-or-compute-dispatch": {
       "file_path": "documentation/Xcode/debugging-the-shaders-within-a-draw-command-or-compute-dispatch.md",
@@ -562,7 +558,7 @@
     },
     "https://developer.apple.com/documentation/xcode/diagnosing-issues-using-crash-reports-and-device-logs": {
       "file_path": "documentation/Xcode/diagnosing-issues-using-crash-reports-and-device-logs.md",
-      "hash": "948fc6cdb9d8310da89f2b4a39401799acc60a678b31aa5237a46c2bd5532777"
+      "hash": "97b8211e7d07f863d72950751f41c4e1caa6fa98702b1989f4d5c791e52d3c51"
     },
     "https://developer.apple.com/documentation/xcode/diagnosing-memory-thread-and-crash-issues-early": {
       "file_path": "documentation/Xcode/diagnosing-memory-thread-and-crash-issues-early.md",
@@ -574,7 +570,7 @@
     },
     "https://developer.apple.com/documentation/xcode/distributing-apps-to-your-development-devices": {
       "file_path": "documentation/Xcode/distributing-apps-to-your-development-devices.md",
-      "hash": "61695ad95dbe8936437787ea71144da23a69ddaf9e0ae5e6e19e3edfbe99a938"
+      "hash": "336f1e7b5eae5b82aac4a8bc78aefee0bc1cc15290a05e6c85ac3ce37a7bab86"
     },
     "https://developer.apple.com/documentation/xcode/distributing-binary-frameworks-as-swift-packages": {
       "file_path": "documentation/Xcode/distributing-binary-frameworks-as-swift-packages.md",
@@ -586,7 +582,7 @@
     },
     "https://developer.apple.com/documentation/xcode/distributing-your-app-for-beta-testing-and-releases": {
       "file_path": "documentation/Xcode/distributing-your-app-for-beta-testing-and-releases.md",
-      "hash": "aa36538cf2cde75fa4d3520d82609018d2573fbc4c5319c48e39200d2c4572f1"
+      "hash": "2d6164b2f8c37e976c2b7e6156a2707bd38881897c322eaca3841d34a5352b7e"
     },
     "https://developer.apple.com/documentation/xcode/distributing-your-xcode-cloud-builds-through-testflight": {
       "file_path": "documentation/Xcode/distributing-your-xcode-cloud-builds-through-testflight.md",
@@ -646,7 +642,7 @@
     },
     "https://developer.apple.com/documentation/xcode/enabling-developer-mode-on-a-device": {
       "file_path": "documentation/Xcode/enabling-developer-mode-on-a-device.md",
-      "hash": "cebb3751e2f31376622cbc91de320bd3c68eb953aa1593e8d4483d764b920239"
+      "hash": "a1d304d26f849cc1362cdc5806cf8431ba0291631483a902156878d37d4d7b6d"
     },
     "https://developer.apple.com/documentation/xcode/enabling-enhanced-security-for-your-app": {
       "file_path": "documentation/Xcode/enabling-enhanced-security-for-your-app.md",
@@ -658,27 +654,27 @@
     },
     "https://developer.apple.com/documentation/xcode/examining-the-fields-in-a-crash-report": {
       "file_path": "documentation/Xcode/examining-the-fields-in-a-crash-report.md",
-      "hash": "cf9f2aac6f47e3125fd147153fa6daaa316b53b1e19a8aba0ab1b641a90426c6"
+      "hash": "0a8b2b464de78e7c48e8ee43a7ce32535152ddefc6eb30151a6de9676f782eb4"
     },
     "https://developer.apple.com/documentation/xcode/exc_arithmetic": {
       "file_path": "documentation/Xcode/exc_arithmetic.md",
-      "hash": "cd375761a4c6cb52f2bde4812fbd8bb4b0f5269308b6eeef2d494ac3d2d5a0ea"
+      "hash": "d55df1321e4d77a378dbeb3b181ff11a094068058b88232989787dd72300d00a"
     },
     "https://developer.apple.com/documentation/xcode/exc_bad_access": {
       "file_path": "documentation/Xcode/exc_bad_access.md",
-      "hash": "39764f733bfcfbea0e5cd45785c7f1e5527d740dd90bd8b5c7cc9b5a4fe9ad2e"
+      "hash": "62c54654429a8185a9090146a0aeb8d118aaea9cc01bc5c33fd59591240cd681"
     },
     "https://developer.apple.com/documentation/xcode/exc_crash": {
       "file_path": "documentation/Xcode/exc_crash.md",
-      "hash": "ea0efb4865ffb3f6f93f6dc9a3ef9d50416b50be09f2426afcd3e1ecab12a02c"
+      "hash": "d42c287750a0bd55fc19c0f871c5ae4e5f39c46447294933da52cf868475b0be"
     },
     "https://developer.apple.com/documentation/xcode/exc_guard": {
       "file_path": "documentation/Xcode/exc_guard.md",
-      "hash": "ced34c7dd3f71bdab6c9ed114610017444ad97d0c3bbed02a6ca5711ca84cd3a"
+      "hash": "3333a7ce9b7c40c4f553cd5a7e004ebc02cb871ce89e6c423a76a171abefe5ef"
     },
     "https://developer.apple.com/documentation/xcode/exc_resource": {
       "file_path": "documentation/Xcode/exc_resource.md",
-      "hash": "672fef72a752c8a007de22754da5370ec75fe9a47dc92debe3f4a6f6e512c70c"
+      "hash": "f937ab9d9436d8a1ad751337c2a8c4837734276155a8f57fad4cc52c43b5fd86"
     },
     "https://developer.apple.com/documentation/xcode/exporting-localizations": {
       "file_path": "documentation/Xcode/exporting-localizations.md",
@@ -686,7 +682,7 @@
     },
     "https://developer.apple.com/documentation/xcode/extending-and-customizing-agents": {
       "file_path": "documentation/Xcode/extending-and-customizing-agents.md",
-      "hash": "40ea1e569fc0d24cb5b7b667be37d5187c9cdc40292812dc9fcefad11c662b57"
+      "hash": "ec4667029f2ab7e5a258e47272cb9885c0d7d32a7971b5df1b295e51c6f9c586"
     },
     "https://developer.apple.com/documentation/xcode/finding-and-refactoring-code": {
       "file_path": "documentation/Xcode/finding-and-refactoring-code.md",
@@ -734,11 +730,11 @@
     },
     "https://developer.apple.com/documentation/xcode/identifying-high-memory-use-with-jetsam-event-reports": {
       "file_path": "documentation/Xcode/identifying-high-memory-use-with-jetsam-event-reports.md",
-      "hash": "0294ae90f36c7193b00e17a0a1527c0a487f9df5c1b46548343a525f393465b2"
+      "hash": "55b754fbf7c7479ca66aac8525e628743fdd0c89086d3c2ebfa0fa2905e68731"
     },
     "https://developer.apple.com/documentation/xcode/identifying-the-cause-of-common-crashes": {
       "file_path": "documentation/Xcode/identifying-the-cause-of-common-crashes.md",
-      "hash": "f321b311274cf2f6362c8ebd6224fa1aa58da51534a295f1e412f0ff752d967b"
+      "hash": "12cb86094373336b0cc9c0efb108e6b74b6ae97375e6f71d7ccdd13f7e66e0cf"
     },
     "https://developer.apple.com/documentation/xcode/importing-localizations": {
       "file_path": "documentation/Xcode/importing-localizations.md",
@@ -818,7 +814,7 @@
     },
     "https://developer.apple.com/documentation/xcode/interacting-with-devices-using-the-command-line": {
       "file_path": "documentation/Xcode/interacting-with-devices-using-the-command-line.md",
-      "hash": "734c08f49b7da51d77ed0b50e4499e03d656ecc0b6278114b61df92e0906333e"
+      "hash": "7c43acaa86dc8ac4a4a6fc80894ca7bf03753a1993e2549068843fe08f3a34c5"
     },
     "https://developer.apple.com/documentation/xcode/interacting-with-previews-in-the-canvas": {
       "file_path": "documentation/Xcode/interacting-with-previews-in-the-canvas.md",
@@ -826,7 +822,7 @@
     },
     "https://developer.apple.com/documentation/xcode/interacting-with-your-app-in-device-hub": {
       "file_path": "documentation/Xcode/interacting-with-your-app-in-device-hub.md",
-      "hash": "21ffbcb717f0c9138c59ec5db8984f3db80d3b71148221994807de4818f1f5e8"
+      "hash": "e014842c983b9dacf1b6753033af33d6b1fd15dff1d9593e24de4dbe431c084c"
     },
     "https://developer.apple.com/documentation/xcode/interacting-with-your-visionos-app-in-device-hub": {
       "file_path": "documentation/Xcode/interacting-with-your-visionos-app-in-device-hub.md",
@@ -834,7 +830,7 @@
     },
     "https://developer.apple.com/documentation/xcode/interpreting-the-json-format-of-a-crash-report": {
       "file_path": "documentation/Xcode/interpreting-the-json-format-of-a-crash-report.md",
-      "hash": "e3c3bc95ec637a691a4911d5c15bc2f09e56113434e90c6655c07f7e87ec131b"
+      "hash": "2023b45a65e62d79690b6dd468875c50ce2e4b8798aa8c5563950b1be5834528"
     },
     "https://developer.apple.com/documentation/xcode/invalid-boolean": {
       "file_path": "documentation/Xcode/invalid-boolean.md",
@@ -862,7 +858,7 @@
     },
     "https://developer.apple.com/documentation/xcode/investigating-crashes-for-zombie-objects": {
       "file_path": "documentation/Xcode/investigating-crashes-for-zombie-objects.md",
-      "hash": "5c5f2914e1b6bd2fe196e3573d8aa73472cd017c6cc9344646a3f64481ef5df7"
+      "hash": "01f9f03e8a6d7046024964983a6dfd7f838bf9388e4055ec1cc4c4ed022fab46"
     },
     "https://developer.apple.com/documentation/xcode/investigating-gpu-issues-with-ai-agents": {
       "file_path": "documentation/Xcode/investigating-gpu-issues-with-ai-agents.md",
@@ -870,7 +866,7 @@
     },
     "https://developer.apple.com/documentation/xcode/investigating-memory-access-crashes": {
       "file_path": "documentation/Xcode/investigating-memory-access-crashes.md",
-      "hash": "bdef409488530f966dfe28bd53f3702046fa91f618dbab907ddcd2e88f6aae12"
+      "hash": "efd3e6d291a858d4e5f011d54ed0f9ad9b464e1658003d646aad84a42f2bb455"
     },
     "https://developer.apple.com/documentation/xcode/investigating-visual-artifacts": {
       "file_path": "documentation/Xcode/investigating-visual-artifacts.md",
@@ -950,7 +946,7 @@
     },
     "https://developer.apple.com/documentation/xcode/managing-your-simulated-and-physical-devices-in-device-hub": {
       "file_path": "documentation/Xcode/managing-your-simulated-and-physical-devices-in-device-hub.md",
-      "hash": "4510e348f801b6d83ebe112121e77e4e8c93bb05d3b7b7801ccc39555d78bb99"
+      "hash": "51bef475bffbcf80f9e1e47724646aea17ffd332c1eaa8431e1037fc229b2ccc"
     },
     "https://developer.apple.com/documentation/xcode/measuring-the-gpus-use-of-memory-bandwidth": {
       "file_path": "documentation/Xcode/measuring-the-gpus-use-of-memory-bandwidth.md",
@@ -1086,7 +1082,7 @@
     },
     "https://developer.apple.com/documentation/xcode/reading-an-exception-message": {
       "file_path": "documentation/Xcode/reading-an-exception-message.md",
-      "hash": "43e71822c21eb6176e22ff25de4bb4f169819082da3d2b1c87777f47d112aa87"
+      "hash": "021f795bc7ed92dfcbdeb3aa7e8ed429b04d87061b350d06d4ed30a01693e774"
     },
     "https://developer.apple.com/documentation/xcode/reduce-terminations-in-your-app": {
       "file_path": "documentation/Xcode/reduce-terminations-in-your-app.md",
@@ -1154,7 +1150,7 @@
     },
     "https://developer.apple.com/documentation/xcode/responding-to-low-memory-warnings": {
       "file_path": "documentation/Xcode/responding-to-low-memory-warnings.md",
-      "hash": "255b8dad68ba16e77fae9dd612bf1564514e1a2418d50267d4c06d24a4a5670a"
+      "hash": "90f5ad991e621a3436aeb82cfafb66a80f5ec6cf83533129daa42168be73989b"
     },
     "https://developer.apple.com/documentation/xcode/responding-to-power-notifications": {
       "file_path": "documentation/Xcode/responding-to-power-notifications.md",
@@ -1222,15 +1218,15 @@
     },
     "https://developer.apple.com/documentation/xcode/sigabrt": {
       "file_path": "documentation/Xcode/sigabrt.md",
-      "hash": "65a37a70cd1cf7425c7c60626b54243486e874384d7dc75c18b32ffbacc995d6"
+      "hash": "1df12c51220914dc85b3c485d340a68eaa7d922ce4d3ccc6e4ca1963532b8875"
     },
     "https://developer.apple.com/documentation/xcode/sigbus": {
       "file_path": "documentation/Xcode/sigbus.md",
-      "hash": "307cc0e13532f1b1edd193376e3bd00f0e4362a3669d5175bb420c01755879b9"
+      "hash": "7206dff0d775fd03aed2bd96f267c2fc879b24c02ff45af23d881d13ed3a27bc"
     },
     "https://developer.apple.com/documentation/xcode/sigkill": {
       "file_path": "documentation/Xcode/sigkill.md",
-      "hash": "b202dd55ace21df67f583f9e7ffc6c43e54d44e11fe4ae7683daf5dc894faa40"
+      "hash": "07c4077354798cb88755d6024a2ebf28e7735dcaadc6c11e1578107b84ae12d8"
     },
     "https://developer.apple.com/documentation/xcode/signing-a-daemon-with-a-restricted-entitlement": {
       "file_path": "documentation/Xcode/signing-a-daemon-with-a-restricted-entitlement.md",
@@ -1238,27 +1234,27 @@
     },
     "https://developer.apple.com/documentation/xcode/sigquit": {
       "file_path": "documentation/Xcode/sigquit.md",
-      "hash": "1b36ec66bff00336393fac69e6da968833ecef1cd5b2bed0ef30650d4f0f2400"
+      "hash": "0f2bb48d9e894423416affa769b3a312fb78059cbe1e21802a51f53709c18257"
     },
     "https://developer.apple.com/documentation/xcode/sigsegv": {
       "file_path": "documentation/Xcode/sigsegv.md",
-      "hash": "c25f17d832a74b46e84d98f669b4ad79cc39ea7082f423e63059221fe726c694"
+      "hash": "099cc3742394f12ed453f33936b125e1e4f1e7b570d79edd02bc99c56d9daaf0"
     },
     "https://developer.apple.com/documentation/xcode/sigsys": {
       "file_path": "documentation/Xcode/sigsys.md",
-      "hash": "e47462b6a4459c158be09d415f067e5c00e4b9b7cc8351aa4d29a58e9508eecc"
+      "hash": "fb80c4e0c753fe9a48ec996a523e29dab29ec088e0e52ba54ec46ba8266f9cc5"
     },
     "https://developer.apple.com/documentation/xcode/sigterm": {
       "file_path": "documentation/Xcode/sigterm.md",
-      "hash": "012e10e560f01436639afd8e2470c30e5d2b310cfeff013351e9fe9d067d6292"
+      "hash": "aa3872ed1b4ba9eec403cdcda1efda4abdd40689f97ef6a853547593c6ded19e"
     },
     "https://developer.apple.com/documentation/xcode/sigtrap_sigill": {
       "file_path": "documentation/Xcode/sigtrap_sigill.md",
-      "hash": "db2a886a5d12db9358834cfa240962bab6752085d3c288b985f22ac5fec78d62"
+      "hash": "5ebb174e418a7b49c744db580ceb689323c643f43e5c1bc5c4840c2ef51e6db6"
     },
     "https://developer.apple.com/documentation/xcode/simulating-location-in-tests": {
       "file_path": "documentation/Xcode/simulating-location-in-tests.md",
-      "hash": "a00e64baf0243b0d7a7874e32d324ea0470a5731f517a28946326801bb4db8c2"
+      "hash": "7cf520ec30e7eaceee0f999663c79267a52cdfa39be0ad23fa811ff11f330713"
     },
     "https://developer.apple.com/documentation/xcode/slothcreator-building-docc-documentation-in-xcode": {
       "file_path": "documentation/Xcode/slothcreator-building-docc-documentation-in-xcode.md",
@@ -1310,7 +1306,7 @@
     },
     "https://developer.apple.com/documentation/xcode/testing": {
       "file_path": "documentation/Xcode/testing.md",
-      "hash": "0fbda47cb7f112405ea43ea5f2773282b6cb74b2933a30a7d6c54fcdf2d6cc36"
+      "hash": "e93366fa6c961681427e594096840bf2d0dd323a9a6cf6fa0907be31fac887b0"
     },
     "https://developer.apple.com/documentation/xcode/testing-a-beta-os": {
       "file_path": "documentation/Xcode/testing-a-beta-os.md",
@@ -1318,7 +1314,7 @@
     },
     "https://developer.apple.com/documentation/xcode/testing-a-release-build": {
       "file_path": "documentation/Xcode/testing-a-release-build.md",
-      "hash": "59749d0e6a9517164effbf2da3bcb936735a148a5cc7d3b63e4abf1affac1a73"
+      "hash": "4bf21fcf4f21d7becd3ab37297df8db25aa151dbd5fd82507f7e228c72d0eb8c"
     },
     "https://developer.apple.com/documentation/xcode/testing-in-app-purchases-with-storekit-transaction-manager-in-code": {
       "file_path": "documentation/Xcode/testing-in-app-purchases-with-storekit-transaction-manager-in-code.md",
@@ -1362,7 +1358,7 @@
     },
     "https://developer.apple.com/documentation/xcode/understanding-the-exception-types-in-a-crash-report": {
       "file_path": "documentation/Xcode/understanding-the-exception-types-in-a-crash-report.md",
-      "hash": "40ff22c11ae263fc46b7a549c7d8c4d086d8a9aa384a8dc9f52d56a5e8e899cb"
+      "hash": "00b1f4523b5d5d9ee7ede2ca795765859c6e16237cc896f855547037806dfb9f"
     },
     "https://developer.apple.com/documentation/xcode/understanding-user-interface-responsiveness": {
       "file_path": "documentation/Xcode/understanding-user-interface-responsiveness.md",
@@ -1488,10 +1484,6 @@
       "file_path": "documentation/Xcode/accessing-the-device-s-location-efficiently.md",
       "hash": "39a46afe6eced528c19dbe9be9cda3daf9d647bb7bdae0758eb245b4c4136e2b"
     },
-    "https://developer.apple.com/tutorials/data/documentation/xcode/acquiring-crash-reports-and-diagnostic-logs.json": {
-      "file_path": "documentation/Xcode/acquiring-crash-reports-and-diagnostic-logs.md",
-      "hash": "a79cfe093248a70d98ba948ba27d70aacb2f2c8190b844ead2141d2747b2b2dc"
-    },
     "https://developer.apple.com/tutorials/data/documentation/xcode/acquiring-operating-system-symbol-information.json": {
       "file_path": "documentation/Xcode/acquiring-operating-system-symbol-information.md",
       "hash": "ce8ee7883e60cdafa9ec52a721157d22adc2d4919c4a9d798384524590dee02a"
@@ -1506,7 +1498,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/adding-identifiable-symbol-names-to-a-crash-report.json": {
       "file_path": "documentation/Xcode/adding-identifiable-symbol-names-to-a-crash-report.md",
-      "hash": "8bf4a0ca1f19043c821805684bdd6b80ad3f723351fcdcb24b973d4151451216"
+      "hash": "f987bb8370eb7349f5593fc121d46530dd4ffd35d13371af3522af3599564255"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/adding-images-to-your-xcode-project.json": {
       "file_path": "documentation/Xcode/adding-images-to-your-xcode-project.md",
@@ -1538,7 +1530,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/adding-tests-to-your-xcode-project.json": {
       "file_path": "documentation/Xcode/adding-tests-to-your-xcode-project.md",
-      "hash": "7b7a0647b92c231ae62b8ba8e27ea56ddfbe64ac250c4d73278d05193e7b614a"
+      "hash": "d1242a8a87084b9ccb7d595d3ed75fa046e4423e8248a5d52c4f5f03f8cf6647"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/addressing-cpu-bottlenecks.json": {
       "file_path": "documentation/Xcode/addressing-cpu-bottlenecks.md",
@@ -1546,19 +1538,19 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/addressing-crashes-from-swift-runtime-errors.json": {
       "file_path": "documentation/Xcode/addressing-crashes-from-swift-runtime-errors.md",
-      "hash": "3ff8c8102d4575dc23569bfcf80448a82e666d9447c8733d79baa2dbaa017e27"
+      "hash": "b6428ee0d37948a6b2a05a1ac0bf04716c11209222a49a762b2a1c0cd9e63b73"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/addressing-language-exception-crashes.json": {
       "file_path": "documentation/Xcode/addressing-language-exception-crashes.md",
-      "hash": "76238be4dce50a475b3294945864682450865fb598f7396860e834fbd015b38c"
+      "hash": "bcff6d2fda537e35781894932d963a0cb7508736d30dada324629bb335d48604"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/addressing-missing-framework-crashes.json": {
       "file_path": "documentation/Xcode/addressing-missing-framework-crashes.md",
-      "hash": "1f9a21e161b3b8d1f303ba27abe10c20fd869933029c112207df975db5d099b8"
+      "hash": "b755cf1d2efcf86b7e8961fba2d6df7bc4d3ca3abe344669a31d6dc4ee6fa258"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/addressing-watchdog-terminations.json": {
       "file_path": "documentation/Xcode/addressing-watchdog-terminations.md",
-      "hash": "42457f4ff710aa32f166fbf15e61f62f8b5e2ef6e5964b9473849bddc15a85ad"
+      "hash": "f9ea3ee568792ae2a17ef12d8ee03492934c32ecad34535edbb2cea3e4f9566a"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/adopting-type-aware-memory-allocation.json": {
       "file_path": "documentation/Xcode/adopting-type-aware-memory-allocation.md",
@@ -1570,7 +1562,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/analyzing-a-crash-report.json": {
       "file_path": "documentation/Xcode/analyzing-a-crash-report.md",
-      "hash": "781a1ce4f2b7f58ddbc988a4ffa873ed012141441ff3ed91ecb21134d9249b42"
+      "hash": "e68739ed50a3c3ce63fc20fc6e68093c722fe932fe0c4f59f3d20740331d07d3"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/analyzing-apple-gpu-performance-using-a-visual-timeline.json": {
       "file_path": "documentation/Xcode/analyzing-apple-gpu-performance-using-a-visual-timeline.md",
@@ -1594,7 +1586,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/analyzing-cpu-usage-with-processor-trace.json": {
       "file_path": "documentation/Xcode/analyzing-cpu-usage-with-processor-trace.md",
-      "hash": "5ec8512e200ddbf136011f6f3f396fe292ce0e292e20038bcdf4f418dc2a32bd"
+      "hash": "99a2e2cb5f067a2ab6d9aa6273441edebab7abbefa9706178bbbf10f18326649"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/analyzing-draw-command-and-compute-dispatch-performance-with-gpu-counters.json": {
       "file_path": "documentation/Xcode/analyzing-draw-command-and-compute-dispatch-performance-with-gpu-counters.md",
@@ -1670,7 +1662,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/building-your-app-to-include-debugging-information.json": {
       "file_path": "documentation/Xcode/building-your-app-to-include-debugging-information.md",
-      "hash": "ea377356de1e42ebaabd783c897e9a0581bc2b9792bf78768c9ee88d0d9e272c"
+      "hash": "bf4afdd8342b6308f286eabc19d4a6297b305873d51416e132d1e129985eb2da"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/building-your-project-with-embedded-shader-sources.json": {
       "file_path": "documentation/Xcode/building-your-project-with-embedded-shader-sources.md",
@@ -1702,7 +1694,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/capturing-screenshots-and-videos-from-devices.json": {
       "file_path": "documentation/Xcode/capturing-screenshots-and-videos-from-devices.md",
-      "hash": "cbb202fd516ebfe02545ae6dc9e5c6b4d9f2a64547499ea13bdfe37f7793bae0"
+      "hash": "936eb17d70241c1e699e39036945bad82a1f61d9cd7fe6611caa9902cc5ddd6a"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/changing-the-bundle-identifier.json": {
       "file_path": "documentation/Xcode/changing-the-bundle-identifier.md",
@@ -1822,7 +1814,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/configuring-the-environment-of-a-simulated-device.json": {
       "file_path": "documentation/Xcode/configuring-the-environment-of-a-simulated-device.md",
-      "hash": "921cdede3b952f0ea83d1c8e41c861b87406468f156351661a960352ef3cbb6a"
+      "hash": "1e73505c440db78a77991be630bc397154b004273ba37c6cce8e8873ac0d4f12"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/configuring-the-hardened-runtime.json": {
       "file_path": "documentation/Xcode/configuring-the-hardened-runtime.md",
@@ -1858,7 +1850,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/configuring-your-first-xcode-cloud-workflow.json": {
       "file_path": "documentation/Xcode/configuring-your-first-xcode-cloud-workflow.md",
-      "hash": "e720afec888d06854178b27097b5b14073e406721bf8b43e81e3a0552637ea3a"
+      "hash": "960b7800fe6ab35b3de0942cfdf2e6de465176d719a23287a08fb2999af30514"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/configuring-your-project-to-use-mergeable-libraries.json": {
       "file_path": "documentation/Xcode/configuring-your-project-to-use-mergeable-libraries.md",
@@ -1998,7 +1990,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/debugging.json": {
       "file_path": "documentation/Xcode/debugging.md",
-      "hash": "b4f6046f50ebc6ffd2314333652fc6241036420e0afb0d02d3df6ba2fd8a5a51"
+      "hash": "bb57bd0836dee33c76e0361f22d6a29f7d649e58fa633f6e06b1cfef010e8bfb"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/defining-a-custom-url-scheme-for-your-app.json": {
       "file_path": "documentation/Xcode/defining-a-custom-url-scheme-for-your-app.md",
@@ -2034,7 +2026,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/diagnosing-issues-using-crash-reports-and-device-logs.json": {
       "file_path": "documentation/Xcode/diagnosing-issues-using-crash-reports-and-device-logs.md",
-      "hash": "948fc6cdb9d8310da89f2b4a39401799acc60a678b31aa5237a46c2bd5532777"
+      "hash": "97b8211e7d07f863d72950751f41c4e1caa6fa98702b1989f4d5c791e52d3c51"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/diagnosing-memory-thread-and-crash-issues-early.json": {
       "file_path": "documentation/Xcode/diagnosing-memory-thread-and-crash-issues-early.md",
@@ -2046,7 +2038,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/distributing-apps-to-your-development-devices.json": {
       "file_path": "documentation/Xcode/distributing-apps-to-your-development-devices.md",
-      "hash": "61695ad95dbe8936437787ea71144da23a69ddaf9e0ae5e6e19e3edfbe99a938"
+      "hash": "336f1e7b5eae5b82aac4a8bc78aefee0bc1cc15290a05e6c85ac3ce37a7bab86"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/distributing-binary-frameworks-as-swift-packages.json": {
       "file_path": "documentation/Xcode/distributing-binary-frameworks-as-swift-packages.md",
@@ -2058,7 +2050,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/distributing-your-app-for-beta-testing-and-releases.json": {
       "file_path": "documentation/Xcode/distributing-your-app-for-beta-testing-and-releases.md",
-      "hash": "aa36538cf2cde75fa4d3520d82609018d2573fbc4c5319c48e39200d2c4572f1"
+      "hash": "2d6164b2f8c37e976c2b7e6156a2707bd38881897c322eaca3841d34a5352b7e"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/distributing-your-xcode-cloud-builds-through-testflight.json": {
       "file_path": "documentation/Xcode/distributing-your-xcode-cloud-builds-through-testflight.md",
@@ -2118,7 +2110,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/enabling-developer-mode-on-a-device.json": {
       "file_path": "documentation/Xcode/enabling-developer-mode-on-a-device.md",
-      "hash": "cebb3751e2f31376622cbc91de320bd3c68eb953aa1593e8d4483d764b920239"
+      "hash": "a1d304d26f849cc1362cdc5806cf8431ba0291631483a902156878d37d4d7b6d"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/enabling-enhanced-security-for-your-app.json": {
       "file_path": "documentation/Xcode/enabling-enhanced-security-for-your-app.md",
@@ -2130,27 +2122,27 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/examining-the-fields-in-a-crash-report.json": {
       "file_path": "documentation/Xcode/examining-the-fields-in-a-crash-report.md",
-      "hash": "cf9f2aac6f47e3125fd147153fa6daaa316b53b1e19a8aba0ab1b641a90426c6"
+      "hash": "0a8b2b464de78e7c48e8ee43a7ce32535152ddefc6eb30151a6de9676f782eb4"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/exc_arithmetic.json": {
       "file_path": "documentation/Xcode/exc_arithmetic.md",
-      "hash": "cd375761a4c6cb52f2bde4812fbd8bb4b0f5269308b6eeef2d494ac3d2d5a0ea"
+      "hash": "d55df1321e4d77a378dbeb3b181ff11a094068058b88232989787dd72300d00a"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/exc_bad_access.json": {
       "file_path": "documentation/Xcode/exc_bad_access.md",
-      "hash": "39764f733bfcfbea0e5cd45785c7f1e5527d740dd90bd8b5c7cc9b5a4fe9ad2e"
+      "hash": "62c54654429a8185a9090146a0aeb8d118aaea9cc01bc5c33fd59591240cd681"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/exc_crash.json": {
       "file_path": "documentation/Xcode/exc_crash.md",
-      "hash": "ea0efb4865ffb3f6f93f6dc9a3ef9d50416b50be09f2426afcd3e1ecab12a02c"
+      "hash": "d42c287750a0bd55fc19c0f871c5ae4e5f39c46447294933da52cf868475b0be"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/exc_guard.json": {
       "file_path": "documentation/Xcode/exc_guard.md",
-      "hash": "ced34c7dd3f71bdab6c9ed114610017444ad97d0c3bbed02a6ca5711ca84cd3a"
+      "hash": "3333a7ce9b7c40c4f553cd5a7e004ebc02cb871ce89e6c423a76a171abefe5ef"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/exc_resource.json": {
       "file_path": "documentation/Xcode/exc_resource.md",
-      "hash": "672fef72a752c8a007de22754da5370ec75fe9a47dc92debe3f4a6f6e512c70c"
+      "hash": "f937ab9d9436d8a1ad751337c2a8c4837734276155a8f57fad4cc52c43b5fd86"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/exporting-localizations.json": {
       "file_path": "documentation/Xcode/exporting-localizations.md",
@@ -2158,7 +2150,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/extending-and-customizing-agents.json": {
       "file_path": "documentation/Xcode/extending-and-customizing-agents.md",
-      "hash": "40ea1e569fc0d24cb5b7b667be37d5187c9cdc40292812dc9fcefad11c662b57"
+      "hash": "ec4667029f2ab7e5a258e47272cb9885c0d7d32a7971b5df1b295e51c6f9c586"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/finding-and-refactoring-code.json": {
       "file_path": "documentation/Xcode/finding-and-refactoring-code.md",
@@ -2206,11 +2198,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/identifying-high-memory-use-with-jetsam-event-reports.json": {
       "file_path": "documentation/Xcode/identifying-high-memory-use-with-jetsam-event-reports.md",
-      "hash": "0294ae90f36c7193b00e17a0a1527c0a487f9df5c1b46548343a525f393465b2"
+      "hash": "55b754fbf7c7479ca66aac8525e628743fdd0c89086d3c2ebfa0fa2905e68731"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/identifying-the-cause-of-common-crashes.json": {
       "file_path": "documentation/Xcode/identifying-the-cause-of-common-crashes.md",
-      "hash": "f321b311274cf2f6362c8ebd6224fa1aa58da51534a295f1e412f0ff752d967b"
+      "hash": "12cb86094373336b0cc9c0efb108e6b74b6ae97375e6f71d7ccdd13f7e66e0cf"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/importing-localizations.json": {
       "file_path": "documentation/Xcode/importing-localizations.md",
@@ -2290,7 +2282,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/interacting-with-devices-using-the-command-line.json": {
       "file_path": "documentation/Xcode/interacting-with-devices-using-the-command-line.md",
-      "hash": "734c08f49b7da51d77ed0b50e4499e03d656ecc0b6278114b61df92e0906333e"
+      "hash": "7c43acaa86dc8ac4a4a6fc80894ca7bf03753a1993e2549068843fe08f3a34c5"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/interacting-with-previews-in-the-canvas.json": {
       "file_path": "documentation/Xcode/interacting-with-previews-in-the-canvas.md",
@@ -2298,7 +2290,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/interacting-with-your-app-in-device-hub.json": {
       "file_path": "documentation/Xcode/interacting-with-your-app-in-device-hub.md",
-      "hash": "21ffbcb717f0c9138c59ec5db8984f3db80d3b71148221994807de4818f1f5e8"
+      "hash": "e014842c983b9dacf1b6753033af33d6b1fd15dff1d9593e24de4dbe431c084c"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/interacting-with-your-visionos-app-in-device-hub.json": {
       "file_path": "documentation/Xcode/interacting-with-your-visionos-app-in-device-hub.md",
@@ -2306,7 +2298,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/interpreting-the-json-format-of-a-crash-report.json": {
       "file_path": "documentation/Xcode/interpreting-the-json-format-of-a-crash-report.md",
-      "hash": "e3c3bc95ec637a691a4911d5c15bc2f09e56113434e90c6655c07f7e87ec131b"
+      "hash": "2023b45a65e62d79690b6dd468875c50ce2e4b8798aa8c5563950b1be5834528"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/invalid-boolean.json": {
       "file_path": "documentation/Xcode/invalid-boolean.md",
@@ -2334,7 +2326,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/investigating-crashes-for-zombie-objects.json": {
       "file_path": "documentation/Xcode/investigating-crashes-for-zombie-objects.md",
-      "hash": "5c5f2914e1b6bd2fe196e3573d8aa73472cd017c6cc9344646a3f64481ef5df7"
+      "hash": "01f9f03e8a6d7046024964983a6dfd7f838bf9388e4055ec1cc4c4ed022fab46"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/investigating-gpu-issues-with-ai-agents.json": {
       "file_path": "documentation/Xcode/investigating-gpu-issues-with-ai-agents.md",
@@ -2342,7 +2334,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/investigating-memory-access-crashes.json": {
       "file_path": "documentation/Xcode/investigating-memory-access-crashes.md",
-      "hash": "bdef409488530f966dfe28bd53f3702046fa91f618dbab907ddcd2e88f6aae12"
+      "hash": "efd3e6d291a858d4e5f011d54ed0f9ad9b464e1658003d646aad84a42f2bb455"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/investigating-visual-artifacts.json": {
       "file_path": "documentation/Xcode/investigating-visual-artifacts.md",
@@ -2422,7 +2414,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/managing-your-simulated-and-physical-devices-in-device-hub.json": {
       "file_path": "documentation/Xcode/managing-your-simulated-and-physical-devices-in-device-hub.md",
-      "hash": "4510e348f801b6d83ebe112121e77e4e8c93bb05d3b7b7801ccc39555d78bb99"
+      "hash": "51bef475bffbcf80f9e1e47724646aea17ffd332c1eaa8431e1037fc229b2ccc"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/measuring-the-gpus-use-of-memory-bandwidth.json": {
       "file_path": "documentation/Xcode/measuring-the-gpus-use-of-memory-bandwidth.md",
@@ -2558,7 +2550,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/reading-an-exception-message.json": {
       "file_path": "documentation/Xcode/reading-an-exception-message.md",
-      "hash": "43e71822c21eb6176e22ff25de4bb4f169819082da3d2b1c87777f47d112aa87"
+      "hash": "021f795bc7ed92dfcbdeb3aa7e8ed429b04d87061b350d06d4ed30a01693e774"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/reduce-terminations-in-your-app.json": {
       "file_path": "documentation/Xcode/reduce-terminations-in-your-app.md",
@@ -2626,7 +2618,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/responding-to-low-memory-warnings.json": {
       "file_path": "documentation/Xcode/responding-to-low-memory-warnings.md",
-      "hash": "255b8dad68ba16e77fae9dd612bf1564514e1a2418d50267d4c06d24a4a5670a"
+      "hash": "90f5ad991e621a3436aeb82cfafb66a80f5ec6cf83533129daa42168be73989b"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/responding-to-power-notifications.json": {
       "file_path": "documentation/Xcode/responding-to-power-notifications.md",
@@ -2694,15 +2686,15 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/sigabrt.json": {
       "file_path": "documentation/Xcode/sigabrt.md",
-      "hash": "65a37a70cd1cf7425c7c60626b54243486e874384d7dc75c18b32ffbacc995d6"
+      "hash": "1df12c51220914dc85b3c485d340a68eaa7d922ce4d3ccc6e4ca1963532b8875"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/sigbus.json": {
       "file_path": "documentation/Xcode/sigbus.md",
-      "hash": "307cc0e13532f1b1edd193376e3bd00f0e4362a3669d5175bb420c01755879b9"
+      "hash": "7206dff0d775fd03aed2bd96f267c2fc879b24c02ff45af23d881d13ed3a27bc"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/sigkill.json": {
       "file_path": "documentation/Xcode/sigkill.md",
-      "hash": "b202dd55ace21df67f583f9e7ffc6c43e54d44e11fe4ae7683daf5dc894faa40"
+      "hash": "07c4077354798cb88755d6024a2ebf28e7735dcaadc6c11e1578107b84ae12d8"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/signing-a-daemon-with-a-restricted-entitlement.json": {
       "file_path": "documentation/Xcode/signing-a-daemon-with-a-restricted-entitlement.md",
@@ -2710,27 +2702,27 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/sigquit.json": {
       "file_path": "documentation/Xcode/sigquit.md",
-      "hash": "1b36ec66bff00336393fac69e6da968833ecef1cd5b2bed0ef30650d4f0f2400"
+      "hash": "0f2bb48d9e894423416affa769b3a312fb78059cbe1e21802a51f53709c18257"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/sigsegv.json": {
       "file_path": "documentation/Xcode/sigsegv.md",
-      "hash": "c25f17d832a74b46e84d98f669b4ad79cc39ea7082f423e63059221fe726c694"
+      "hash": "099cc3742394f12ed453f33936b125e1e4f1e7b570d79edd02bc99c56d9daaf0"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/sigsys.json": {
       "file_path": "documentation/Xcode/sigsys.md",
-      "hash": "e47462b6a4459c158be09d415f067e5c00e4b9b7cc8351aa4d29a58e9508eecc"
+      "hash": "fb80c4e0c753fe9a48ec996a523e29dab29ec088e0e52ba54ec46ba8266f9cc5"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/sigterm.json": {
       "file_path": "documentation/Xcode/sigterm.md",
-      "hash": "012e10e560f01436639afd8e2470c30e5d2b310cfeff013351e9fe9d067d6292"
+      "hash": "aa3872ed1b4ba9eec403cdcda1efda4abdd40689f97ef6a853547593c6ded19e"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/sigtrap_sigill.json": {
       "file_path": "documentation/Xcode/sigtrap_sigill.md",
-      "hash": "db2a886a5d12db9358834cfa240962bab6752085d3c288b985f22ac5fec78d62"
+      "hash": "5ebb174e418a7b49c744db580ceb689323c643f43e5c1bc5c4840c2ef51e6db6"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/simulating-location-in-tests.json": {
       "file_path": "documentation/Xcode/simulating-location-in-tests.md",
-      "hash": "a00e64baf0243b0d7a7874e32d324ea0470a5731f517a28946326801bb4db8c2"
+      "hash": "7cf520ec30e7eaceee0f999663c79267a52cdfa39be0ad23fa811ff11f330713"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/slothcreator-building-docc-documentation-in-xcode.json": {
       "file_path": "documentation/Xcode/slothcreator-building-docc-documentation-in-xcode.md",
@@ -2786,7 +2778,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/testing-a-release-build.json": {
       "file_path": "documentation/Xcode/testing-a-release-build.md",
-      "hash": "59749d0e6a9517164effbf2da3bcb936735a148a5cc7d3b63e4abf1affac1a73"
+      "hash": "4bf21fcf4f21d7becd3ab37297df8db25aa151dbd5fd82507f7e228c72d0eb8c"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/testing-in-app-purchases-with-storekit-transaction-manager-in-code.json": {
       "file_path": "documentation/Xcode/testing-in-app-purchases-with-storekit-transaction-manager-in-code.md",
@@ -2798,7 +2790,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/testing.json": {
       "file_path": "documentation/Xcode/testing.md",
-      "hash": "0fbda47cb7f112405ea43ea5f2773282b6cb74b2933a30a7d6c54fcdf2d6cc36"
+      "hash": "e93366fa6c961681427e594096840bf2d0dd323a9a6cf6fa0907be31fac887b0"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/thread-leaks.json": {
       "file_path": "documentation/Xcode/thread-leaks.md",
@@ -2834,7 +2826,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/understanding-the-exception-types-in-a-crash-report.json": {
       "file_path": "documentation/Xcode/understanding-the-exception-types-in-a-crash-report.md",
-      "hash": "40ff22c11ae263fc46b7a549c7d8c4d086d8a9aa384a8dc9f52d56a5e8e899cb"
+      "hash": "00b1f4523b5d5d9ee7ede2ca795765859c6e16237cc896f855547037806dfb9f"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/understanding-user-interface-responsiveness.json": {
       "file_path": "documentation/Xcode/understanding-user-interface-responsiveness.md",
@@ -2960,6 +2952,6 @@
         "https://developer.apple.com/documentation/xcode/Print-pipeline-UIDs"
       ]
     },
-    "total_pages": 736
+    "total_pages": 734
   }
 }

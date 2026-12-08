@@ -26,7 +26,7 @@ object ExtensibleSSOPlatformSSO_AuthorizationObject
 - `AdditionalGroups` ([string]): The list of created groups that don’t have administrator access.
 - `AdministratorGroups` ([string]): The list of groups to use for administrator access. The system requests membership during authentication.
 - `AuthorizationGroups` (ExtensibleSSOPlatformSSO_Authorization_AuthorizationGroupsObject): The pairing of Authorization Rights to group names. When using this, the system updates the Authorization Right to use the group.
-- `EnableIdentityProviderAccounts` (boolean): Enables using identity provider accounts at authorization prompts. Requires that `UseSharedDeviceKeys` is `true`. The system assigns groups using `AdministratorGroups`, `AdditionalGroups`, or `AuthorizationGroups`.
+- `EnableIdentityProviderAccounts` (boolean): Enables using identity provider accounts at authorization prompts. Requires `UseSharedDeviceKeys` to be `true`. The system assigns groups using `AdministratorGroups`, `AdditionalGroups`, or `AuthorizationGroups`.
 
   **Default**: `false`
 - `UserAuthorizationMode` (string): The permission to apply to an account each time the user authenticates. Allowed values:

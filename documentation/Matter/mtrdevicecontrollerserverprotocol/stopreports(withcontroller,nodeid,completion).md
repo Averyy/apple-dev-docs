@@ -5,6 +5,8 @@
 **Role**: Instance Method  
 **Required**: Yes
 
+Requests to stop reporting
+
 **Availability**:
 - iOS 16.0+
 - iPadOS 16.0+

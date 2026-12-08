@@ -53,6 +53,13 @@ struct Instant
 - [Sendable](../sendable.md)
 - [SendableMetatype](../sendablemetatype.md)
 
+## See Also
+
+### Accessing Points in Time
+- [static var now: ContinuousClock.Instant](./now-swift.type.property.md)
+  The current continuous instant.
+- [var systemEpoch: ContinuousClock.Instant](./systemepoch.md)
+
 
 ---
 

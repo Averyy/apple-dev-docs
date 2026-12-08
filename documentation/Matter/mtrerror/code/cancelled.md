@@ -4,6 +4,8 @@
 **Kind**: case  
 **Role**: Case
 
+The operation was cancelled.
+
 **Availability**:
 - iOS 17.6+
 - iPadOS 17.6+

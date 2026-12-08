@@ -29,15 +29,13 @@ This clock is suitable for high resolution measurements of execution.
 
 ## Topics
 
-### Structures
-- [SuspendingClock.Instant](./suspendingclock/instant.md)
-### Initializers
+### Creating a Suspending Clock
 - [init()](./suspendingclock/init%28%29.md)
-### Instance Properties
-- [var systemEpoch: SuspendingClock.Instant](./suspendingclock/systemepoch.md)
-### Type Properties
+### Accessing Points in Time
 - [static var now: SuspendingClock.Instant](./suspendingclock/now-swift.type.property.md)
   The current instant accounting for machine suspension.
+- [var systemEpoch: SuspendingClock.Instant](./suspendingclock/systemepoch.md)
+- [SuspendingClock.Instant](./suspendingclock/instant.md)
 ### Default Implementations
 - [Clock Implementations](./suspendingclock/clock-implementations.md)
 

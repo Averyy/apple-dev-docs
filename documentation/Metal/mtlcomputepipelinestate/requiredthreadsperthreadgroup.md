@@ -27,6 +27,16 @@ var requiredThreadsPerThreadgroup: MTLSize { get }
 
 The required size of every compute threadgroup.
 
+## See Also
+
+### Checking threadgroup attributes
+- [var maxTotalThreadsPerThreadgroup: Int](./maxtotalthreadsperthreadgroup.md)
+  The maximum number of threads in a threadgroup that you can dispatch to the pipeline.
+- [var threadExecutionWidth: Int](./threadexecutionwidth.md)
+  The number of threads that the GPU executes simultaneously.
+- [var staticThreadgroupMemoryLength: Int](./staticthreadgroupmemorylength.md)
+  The length, in bytes, of statically allocated threadgroup memory.
+
 
 ---
 

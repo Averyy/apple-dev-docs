@@ -31,7 +31,7 @@ interface SearchOptions
 - [language](./searchoptions/language.md)
   A language ID that determines the language for the search result text.
 - [limitToCountries](./searchoptions/limittocountries.md)
-  A string that constrains search results to within the provided countries.
+  A string that constrains search results to within the provided countries or regions.
 - [pointOfInterestFilter](./searchoptions/pointofinterestfilter.md)
   A filter for including or excluding point-of-interest categories in search results.
 - [region](./searchoptions/region.md)

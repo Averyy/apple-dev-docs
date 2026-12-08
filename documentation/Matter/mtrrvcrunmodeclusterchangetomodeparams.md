@@ -28,7 +28,9 @@ class MTRRVCRunModeClusterChangeToModeParams
 ### Instance Properties
 - [var newMode: NSNumber](./mtrrvcrunmodeclusterchangetomodeparams/newmode.md)
 - [var serverSideProcessingTimeout: NSNumber?](./mtrrvcrunmodeclusterchangetomodeparams/serversideprocessingtimeout.md)
+  Controls how much time, in seconds, we will allow for the server to process the command.
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrrvcrunmodeclusterchangetomodeparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 
 ## Relationships
 

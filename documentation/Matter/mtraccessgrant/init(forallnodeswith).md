@@ -4,6 +4,8 @@
 **Kind**: init  
 **Role**: Initializer
 
+Grant access to any node on the fabric, as long as it’s communicating with us over a unicast authenticated channel.
+
 **Availability**:
 - iOS 17.6+
 - iPadOS 17.6+

@@ -4,6 +4,8 @@
 **Kind**: init  
 **Role**: Initializer
 
+Initializes the object with a tag and string value. The tag must be in the range 0x80 - 0xFF.
+
 **Availability**:
 - iOS 17.6+
 - iPadOS 17.6+

@@ -9,8 +9,8 @@ The Live Activity is visible, but a person, the app, or the system ended it, and
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
-- Mac Catalyst 27.3+ (Beta)
-- macOS 27.3+ (Beta)
+- Mac Catalyst 27.3+
+- macOS 27.3+
 
 ## Declaration
 

@@ -41,6 +41,8 @@ The typographic width of the line. If the line is invalid, this function returns
 ### Measuring Lines
 - [func CTLineGetImageBounds(CTLine, CGContext?) -> CGRect](./ctlinegetimagebounds%28_,_%29.md)
   Calculates the image bounds for a line.
+- [func CTLineGetBoundsWithOptions(CTLine, CTLineBoundsOptions) -> CGRect](./ctlinegetboundswithoptions%28_,_%29.md)
+  Calculates the bounds for a line.
 - [func CTLineGetTrailingWhitespaceWidth(CTLine) -> Double](./ctlinegettrailingwhitespacewidth%28_%29.md)
   Returns the trailing whitespace width for a line.
 

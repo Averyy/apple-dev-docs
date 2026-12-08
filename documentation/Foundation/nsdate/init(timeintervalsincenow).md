@@ -38,6 +38,8 @@ An `NSDate` object initialized relative to the current date and time by `secs` s
 ### Initializing a Date
 - [init()](./init%28%29.md)
   Returns a date object initialized to the current date and time.
+- [convenience init(timeInterval: TimeInterval, since: Date)](./init%28timeinterval,since%29.md)
+  Returns a date object initialized relative to another given date by a given number of seconds.
 - [init(timeIntervalSinceReferenceDate: TimeInterval)](./init%28timeintervalsincereferencedate%29.md)
   Returns a date object initialized relative to 00:00:00 UTC on 1 January 2001 by a given number of seconds.
 - [convenience init(timeIntervalSince1970: TimeInterval)](./init%28timeintervalsince1970%29.md)

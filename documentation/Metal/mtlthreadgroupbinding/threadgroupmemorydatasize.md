@@ -5,6 +5,8 @@
 **Role**: Instance Property  
 **Required**: Yes
 
+The size, in bytes, of each element in threadgroup memory.
+
 **Availability**:
 - iOS 16.0+
 - iPadOS 16.0+
@@ -22,6 +24,16 @@ var threadgroupMemoryDataSize: Int { get }
 ```objc
 @property (readonly) NSUInteger threadgroupMemoryDataSize;
 ```
+
+## Discussion
+
+This value is `sizeof(T)` for a parameter such as `threadgroup T *argName`.
+
+## See Also
+
+### Inspecting the threadgroup memory layout
+- [var threadgroupMemoryAlignment: Int](./threadgroupmemoryalignment.md)
+  The alignment, in bytes, of each element in threadgroup memory.
 
 
 ---

@@ -32,6 +32,16 @@ Setting this property is optional, except in cases where the pipeline uses *Coop
 
 This property’s default value is `0`, which disables its effect.
 
+## See Also
+
+### Configuring the compute execution environment
+- [var computeFunctionDescriptor: MTL4FunctionDescriptor?](./computefunctiondescriptor.md)
+  A descriptor representing the compute pipeline’s function.
+- [var threadGroupSizeIsMultipleOfThreadExecutionWidth: Bool](./threadgroupsizeismultipleofthreadexecutionwidth.md)
+  A boolean value indicating whether each dimension of the threadgroup size is a multiple of its corresponding thread execution width.
+- [var maxTotalThreadsPerThreadgroup: Int](./maxtotalthreadsperthreadgroup.md)
+  The maximum total number of threads that Metal can execute in a single threadgroup for the compute function.
+
 
 ---
 

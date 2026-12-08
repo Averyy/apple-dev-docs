@@ -28,6 +28,7 @@ class MTRBaseClusterGroups
 ### Initializers
 - [init?(device: MTRBaseDevice, endpoint: UInt16, queue: dispatch_queue_t)](./mtrbaseclustergroups/init%28device,endpoint,queue%29.md)
 - [init?(device: MTRBaseDevice, endpointID: NSNumber, queue: dispatch_queue_t)](./mtrbaseclustergroups/init%28device,endpointid,queue%29.md)
+  For all instance methods (reads, writes, commands) that take a completion, the completion will be called on the provided queue.
 ### Instance Methods
 - [func addGroup(with: MTRGroupsClusterAddGroupParams, completion: (MTRGroupsClusterAddGroupResponseParams?, (any Error)?) -> Void)](./mtrbaseclustergroups/addgroup%28with,completion%29.md)
 - [func addGroup(with: MTRGroupsClusterAddGroupParams, completionHandler: (MTRGroupsClusterAddGroupResponseParams?, (any Error)?) -> Void)](./mtrbaseclustergroups/addgroup%28with,completionhandler%29.md)

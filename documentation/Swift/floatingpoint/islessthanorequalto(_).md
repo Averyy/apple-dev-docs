@@ -52,6 +52,24 @@ The `isLessThanOrEqualTo(_:)` method implements the less-than-or-equal predicate
 
 - `other`: The value to compare with this value.
 
+## See Also
+
+### Comparing values
+- [func isEqual(to: Self) -> Bool](./isequal%28to%29.md)
+  Returns a Boolean value indicating whether this instance is equal to the given value.
+- [func isLess(than: Self) -> Bool](./isless%28than%29.md)
+  Returns a Boolean value indicating whether this instance is less than the given value.
+- [func isTotallyOrdered(belowOrEqualTo: Self) -> Bool](./istotallyordered%28beloworequalto%29.md)
+  Returns a Boolean value indicating whether this instance should precede or tie positions with the given value in an ascending sort.
+- [static func maximum(Self, Self) -> Self](./maximum%28_,_%29.md)
+  Returns the greater of the two given values.
+- [static func maximumMagnitude(Self, Self) -> Self](./maximummagnitude%28_,_%29.md)
+  Returns the value with greater magnitude.
+- [static func minimum(Self, Self) -> Self](./minimum%28_,_%29.md)
+  Returns the lesser of the two given values.
+- [static func minimumMagnitude(Self, Self) -> Self](./minimummagnitude%28_,_%29.md)
+  Returns the value with lesser magnitude.
+
 
 ---
 

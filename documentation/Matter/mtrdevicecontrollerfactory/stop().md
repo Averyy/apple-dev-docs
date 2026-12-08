@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Stop the controller factory. This will shut down any outstanding controllers as part of the factory stopping.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -22,6 +24,10 @@ func stop()
 ```objc
 - (void) stopControllerFactory;
 ```
+
+## Discussion
+
+Repeated calls to stopControllerFactory without calls to startControllerFactory in between are NO-OPs.
 
 
 ---

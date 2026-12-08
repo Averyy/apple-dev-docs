@@ -43,8 +43,12 @@ AEAssessmentConfiguration *config = [[AEAssessmentConfiguration alloc] init];
 ## See Also
 
 ### Allowing access to other apps
+- [func setConfiguration(AEAssessmentParticipantConfiguration, for: AEAssessmentApplication)](./setconfiguration%28_,for%29-2tjgb.md)
+  Adds an app to the list of apps available during an assessment.
 - [var configurationsByApplication: [AEAssessmentApplication : AEAssessmentParticipantConfiguration]](./configurationsbyapplication.md)
   The collection of apps available during an assessment, along with their associated configurations.
+- [func remove(AEAssessmentApplication)](./remove%28_%29-313bq.md)
+  Removes the availability of a previously allowed app.
 - [class AEAssessmentApplication](../aeassessmentapplication.md)
   A representation of an app that users can access during an assessment.
 - [class AEAssessmentParticipantConfiguration](../aeassessmentparticipantconfiguration.md)

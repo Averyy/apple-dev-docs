@@ -4,6 +4,8 @@
 **Kind**: func  
 **Role**: Function
 
+Resolve Matter cluster IDs into a descriptive string.
+
 **Availability**:
 - iOS 17.6+
 - iPadOS 17.6+
@@ -22,6 +24,10 @@ func MTRClusterNameForID(_ clusterID: MTRClusterIDType) -> String!
 ```c
 extern NSString *MTRClusterNameForID(MTRClusterIDType clusterID);
 ```
+
+## Discussion
+
+For unknown IDs, a string ‘<Unknown clusterID %d>’ will be returned.
 
 
 ---

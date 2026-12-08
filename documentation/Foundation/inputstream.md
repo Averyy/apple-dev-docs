@@ -66,6 +66,8 @@ Return [`true`](../Swift/true.md) if there is more data to read in the stream, [
   Creates and returns an initialized `NSInputStream` object for reading from a given `NSData` object.
 - [+ inputStreamWithFileAtPath:](./nsinputstream/inputstreamwithfileatpath_.md)
   Creates and returns an initialized `NSInputStream` object that reads data from the file at a given path.
+- [+ inputStreamWithURL:](./nsinputstream/inputstreamwithurl_.md)
+  Creates and returns an initialized `NSInputStream` object that reads data from the file at a given URL.
 ### Using Streams
 - [func read(UnsafeMutablePointer<UInt8>, maxLength: Int) -> Int](./inputstream/read%28_,maxlength%29.md)
   Reads up to a given number of bytes into a given buffer.
@@ -77,9 +79,6 @@ Return [`true`](../Swift/true.md) if there is more data to read in the stream, [
 - [init?(URL: URL)](./inputstream/init%28url%29-3lbto.md)
 ### Default Implementations
 - [NSInputStream Implementations](./inputstream/nsinputstream-implementations.md)
-### Type Methods
-- [+ inputStreamWithURL:](./nsinputstream/inputstreamwithurl_.md)
-  Creates and returns an initialized `NSInputStream` object that reads data from the file at a given URL.
 
 ## Relationships
 

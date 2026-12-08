@@ -36,6 +36,12 @@ struct MyInstructions: DynamicInstructions {
 }
 ```
 
+## See Also
+
+### Responding to events
+- [func onActivate(perform: sending () async -> Void) -> some DynamicInstructions](./onactivate%28perform%29.md)
+  Runs an action when these dynamic instructions become active.
+
 
 ---
 

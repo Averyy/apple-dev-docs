@@ -49,6 +49,8 @@ You can use the equal-to operator (`==`) to compare any two arrays that store th
   Returns a Boolean value indicating whether the sequence precedes another sequence in a lexicographical (dictionary) ordering, using the less-than operator (`<`) to compare elements.
 - [func lexicographicallyPrecedes<OtherSequence>(OtherSequence, by: (Self.Element, Self.Element) throws -> Bool) rethrows -> Bool](./lexicographicallyprecedes%28_,by%29.md)
   Returns a Boolean value indicating whether the sequence precedes another sequence in a lexicographical (dictionary) ordering, using the given predicate to compare elements.
+- [func isTriviallyIdentical(to: Array<Element>) -> Bool](./istriviallyidentical%28to%29.md)
+  Returns a boolean value indicating whether this array is identical to `other`.
 
 
 ---

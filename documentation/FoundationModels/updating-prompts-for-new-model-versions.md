@@ -78,21 +78,15 @@ How you implement a server-based solution is up to you, but consider a common co
 
 ## See Also
 
-### Sessions and prompts
+### Prompts
 - [Prompting an on-device foundation model](./prompting-an-on-device-foundation-model.md)
   Tailor your prompts to get effective results from an on-device model.
-- [Managing the context window](./managing-the-context-window.md)
-  Optimize your app’s token usage when prompting a model with the Foundation Models framework.
-- [class LanguageModelSession](./languagemodelsession.md)
-  An object that represents a session that interacts with a language model.
-- [struct Instructions](./instructions.md)
-  Details you provide that define the model’s intended behavior on prompts.
+- [Improving the safety of generative model output](./improving-the-safety-of-generative-model-output.md)
+  Create generative experiences that appropriately handle sensitive inputs and respect people.
+- [Supporting languages and locales with Foundation Models](./supporting-languages-and-locales-with-foundation-models.md)
+  Generate content in the language people prefer when they interact with your app.
 - [struct Prompt](./prompt.md)
   A prompt from a person to the model.
-- [struct GenerationOptions](./generationoptions.md)
-  Options that control how the model generates its response to a prompt.
-- [struct ContextOptions](./contextoptions.md)
-  Options that configure details that should appear in the prompt.
 
 
 ---

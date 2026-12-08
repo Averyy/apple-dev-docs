@@ -41,6 +41,26 @@ This method is equivalent to the C `fma` function and implements the `fusedMulti
 - [func addingProduct(Self, Self) -> Self](./addingproduct%28_,_%29-81yl5.md)
   Returns the result of adding the product of the two given values to this value, computed without intermediate rounding.
 
+## See Also
+
+### Performing calculations
+- [func addProduct(Self, Self)](./addproduct%28_,_%29.md)
+  Adds the product of the two given values to this value in place, computed without intermediate rounding.
+- [func remainder(dividingBy: Self) -> Self](./remainder%28dividingby%29.md)
+  Returns the remainder of this value divided by the given value.
+- [func formRemainder(dividingBy: Self)](./formremainder%28dividingby%29.md)
+  Replaces this value with the remainder of itself divided by the given value.
+- [func squareRoot() -> Self](./squareroot%28%29.md)
+  Returns the square root of the value, rounded to a representable value.
+- [func formSquareRoot()](./formsquareroot%28%29.md)
+  Replaces this value with its square root, rounded to a representable value.
+- [func truncatingRemainder(dividingBy: Self) -> Self](./truncatingremainder%28dividingby%29.md)
+  Returns the remainder of this value divided by the given value using truncating division.
+- [func formTruncatingRemainder(dividingBy: Self)](./formtruncatingremainder%28dividingby%29.md)
+  Replaces this value with the remainder of itself divided by the given value using truncating division.
+- [func negate()](./negate%28%29.md)
+  Replaces this value with its additive inverse.
+
 
 ---
 

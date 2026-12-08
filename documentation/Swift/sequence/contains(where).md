@@ -65,6 +65,8 @@ let hasBigPurchase = expenses.contains { $0 > 100 }
 ### Finding Elements
 - [func contains(Self.Element) -> Bool](./contains%28_%29.md)
   Returns a Boolean value indicating whether the sequence contains the given element.
+- [func count<E>(where: (Self.Element) throws(E) -> Bool) throws(E) -> Int](./count%28where%29.md)
+  Returns the number of elements in the sequence that satisfy the given predicate.
 - [func allSatisfy((Self.Element) throws -> Bool) rethrows -> Bool](./allsatisfy%28_%29.md)
   Returns a Boolean value indicating whether every element of a sequence satisfies a given predicate.
 - [func first(where: (Self.Element) throws -> Bool) rethrows -> Self.Element?](./first%28where%29.md)

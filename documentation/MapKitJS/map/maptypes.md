@@ -9,7 +9,7 @@ A static property that allows you to access the map type enumeration.
 **Availability**:
 - MapKit JS 5.0+ - Deprecated in 6.0
 
-> **Deprecated**: Please use mapkit.MapType instead.
+> **Deprecated**: Use [`MapType`](../mapkit/maptype.md) instead.
 
 ## Declaration
 

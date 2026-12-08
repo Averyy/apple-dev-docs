@@ -31,7 +31,7 @@ func write(to url: URL, atomically: Bool) -> Bool
 
 ## Discussion
 
-If the array’s contents are all property list objects (`NSString`, `NSData`, `NSArray`, or `NSDictionary` objects), the location written by this method can be used to initialize a new array with the class method `NSArray/init(contentsOfURL:)-fk8x` or the instance method `NSArray/init(contentsOfURL:)-5lo2y`.
+If the array’s contents are all property list objects (`NSString`, `NSData`, `NSArray`, or `NSDictionary` objects), the location written by this method can be used to initialize a new array with the class method [`arrayWithContentsOfURL:`](./arraywithcontentsofurl_.md) or the instance method [`init(contentsOf:)`](./init%28contentsof%29.md).
 
 ## Parameters
 
@@ -40,6 +40,9 @@ If the array’s contents are all property list objects (`NSString`, `NSData`, `
 
 ## See Also
 
+### Related Documentation
+- [convenience init?(contentsOf: URL)](./init%28contentsof%29.md)
+  Initializes a newly allocated array with the contents of the location specified by a given URL.
 ### Storing Arrays
 - [func write(toFile: String, atomically: Bool) -> Bool](./write%28tofile,atomically%29.md)
   Writes the contents of the array to a file at a given path.

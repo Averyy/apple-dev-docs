@@ -30,9 +30,11 @@ class MTRDoorLockClusterSetWeekDayScheduleParams
 - [var endHour: NSNumber](./mtrdoorlockclustersetweekdayscheduleparams/endhour.md)
 - [var endMinute: NSNumber](./mtrdoorlockclustersetweekdayscheduleparams/endminute.md)
 - [var serverSideProcessingTimeout: NSNumber?](./mtrdoorlockclustersetweekdayscheduleparams/serversideprocessingtimeout.md)
+  Controls how much time, in seconds, we will allow for the server to process the command.
 - [var startHour: NSNumber](./mtrdoorlockclustersetweekdayscheduleparams/starthour.md)
 - [var startMinute: NSNumber](./mtrdoorlockclustersetweekdayscheduleparams/startminute.md)
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrdoorlockclustersetweekdayscheduleparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 - [var userIndex: NSNumber](./mtrdoorlockclustersetweekdayscheduleparams/userindex.md)
 - [var weekDayIndex: NSNumber](./mtrdoorlockclustersetweekdayscheduleparams/weekdayindex.md)
 

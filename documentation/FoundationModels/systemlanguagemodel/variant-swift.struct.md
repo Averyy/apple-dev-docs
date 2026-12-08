@@ -25,7 +25,7 @@ struct Variant
 
 ## Topics
 
-### Accessing the core and advanced model variants
+### Identifying the model variant
 - [static var core3: SystemLanguageModel.Variant](./variant-swift.struct/core3.md)
   AFM 3 Core.
 - [static var coreAdvanced3: SystemLanguageModel.Variant](./variant-swift.struct/coreadvanced3.md)
@@ -44,7 +44,7 @@ struct Variant
 
 ## See Also
 
-### Accessing the model variant
+### Detecting the model variant
 - [var variant: SystemLanguageModel.Variant](./variant-swift.property.md)
   The variant of the on-device model backing this instance.
 

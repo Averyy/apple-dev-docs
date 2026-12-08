@@ -24,6 +24,8 @@ case notification
   A classification for alarm notifications.
 - [AlertingContext.Kind.timer](./timer.md)
   A timer notification.
+- [AlertingContext.Kind.activeCall](./activecall.md)
+  An active call notification.
 
 
 ---

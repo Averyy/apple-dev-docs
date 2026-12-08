@@ -1,4 +1,4 @@
-# tvOS 27.3 Beta 3 Release Notes
+# tvOS 27.3 RC Release Notes
 
 **Framework**: tvOS Release Notes  
 **Role**: Article
@@ -7,7 +7,7 @@ Update your apps to use new features, and test your apps against API changes.
 
 ## Overview
 
-The tvOS 27.3 SDK provides support to develop tvOS apps for Apple TV devices running tvOS 27.3 beta 3. The SDK comes bundled with Xcode 27.3. For information on the compatibility requirements for Xcode 27.3, see [Xcode 27.3 Release Notes](../Xcode-Release-Notes/xcode-27_3-release-notes.md).
+The tvOS 27.3 SDK provides support to develop tvOS apps for Apple TV devices running tvOS 27.3 RC. The SDK comes bundled with Xcode 27.3. For information on the compatibility requirements for Xcode 27.3, see [Xcode 27.3 Release Notes](../Xcode-Release-Notes/xcode-27_3-release-notes.md).
 
 ### App Intents
 
@@ -15,17 +15,17 @@ The tvOS 27.3 SDK provides support to develop tvOS apps for Apple TV devices run
 
 - The Video schema domain is now available for apps to integrate with Siri AI on tvOS, iOS, macOS, and visionOS. (189805051)
 
-### Apple Video Podcasts in the TV App
+### Apple Video Podcasts in the Apple TV app
 
 #### New Features
 
 - Apple Video Podcasts are now available in the Apple TV app. Watch full episodes of your favorite video podcasts, and pick up where you left off from Apple Podcasts. (192370477)
 
-### CoreImage
+### Core Image
 
 #### New Features
 
-- CIRAWFilter now relies on resources that aren’t included with the operating system. To download them, use the `downloadresources` and `downloadallresources` methods of CIRAWFilter. (190766743)
+- `CIRAWFilter` now relies on resources that aren’t included with the operating system. To download them, use the `downloadresources` and `downloadallresources` methods of `CIRAWFilter`. (190766743)
 
 ### StoreKit Testing in Xcode
 

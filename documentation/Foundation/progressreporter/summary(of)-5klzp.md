@@ -33,6 +33,22 @@ This method aggregates the values of a custom string property from the underlyin
 
 - `property`: The type of the string property to summarize. Must be a property where both the value and summary types are `String`.
 
+## See Also
+
+### Summarizing progress
+- [func summary<P>(of: KeyPath<ProgressManager.Properties, P.Type>) -> Int](./summary%28of%29-7u7bg.md)
+  Returns a summary for the specified integer property across the progress subtree.
+- [func summary<P>(of: KeyPath<ProgressManager.Properties, P.Type>) -> Double](./summary%28of%29-4lsh2.md)
+  Returns a summary for the specified double property across the progress subtree.
+- [func summary<P>(of: KeyPath<ProgressManager.Properties, P.Type>) -> Duration](./summary%28of%29-vlsj.md)
+  Returns a summary for the specified duration property across the progress subtree.
+- [func summary<P>(of: KeyPath<ProgressManager.Properties, P.Type>) -> UInt64](./summary%28of%29-7xg8c.md)
+  Returns a summary for the specified unsigned integer property across the progress subtree.
+- [func summary<P>(of: KeyPath<ProgressManager.Properties, P.Type>) -> [UInt64]](./summary%28of%29-2qbq7.md)
+  Returns a summary for the specified unsigned integer array property across the progress subtree.
+- [func summary<P>(of: KeyPath<ProgressManager.Properties, P.Type>) -> [URL?]](./summary%28of%29-6x2a5.md)
+  Returns a summary for the specified URL property across the progress subtree.
+
 
 ---
 

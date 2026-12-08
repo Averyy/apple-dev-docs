@@ -32,6 +32,7 @@ class MTRGroupsClusterAddGroupResponseParams
 - [var groupId: NSNumber](./mtrgroupsclusteraddgroupresponseparams/groupid-9qo4i.md)
 - [var status: NSNumber](./mtrgroupsclusteraddgroupresponseparams/status.md)
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrgroupsclusteraddgroupresponseparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 
 ## Relationships
 

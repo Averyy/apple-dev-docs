@@ -4,6 +4,8 @@
 **Kind**: property  
 **Role**: Instance Property
 
+Fabric id for the controller.  Must be set to a nonzero value.  This is scoped by the root public key, which is determined as follows:
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -23,6 +25,11 @@ var fabricID: NSNumber { get }
 ```objc
 @property (nonatomic, copy, readonly) NSNumber * fabricID;
 ```
+
+## Discussion
+
+- If a root certificate is provided, it is the public key of the root certificate.
+- If a root certificate is not provided, the root public key is the public key of the nocSigner keypair, since in this case we are not using an intermediate certificate.
 
 
 ---

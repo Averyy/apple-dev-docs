@@ -52,6 +52,8 @@ struct Response
 ### Transcript entries
 - [Transcript.Entry](./entry.md)
   An entry in a transcript.
+- [Transcript.DataEntry](./dataentry.md)
+  A top-level transcript entry payload in a serialized, portable format.
 - [Transcript.Instructions](./instructions.md)
   Instructions you provide to the model that define its behavior.
 - [Transcript.Prompt](./prompt.md)

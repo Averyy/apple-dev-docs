@@ -24,6 +24,8 @@ var unicodeScalars: String.UnicodeScalarView { get set }
 ## See Also
 
 ### Working with String Views
+- [typealias UnicodeScalarIndex](./unicodescalarindex.md)
+  The index type for a string’s `unicodeScalars` view.
 - [init(String.UnicodeScalarView)](./init%28_%29-2t931.md)
   Creates a string corresponding to the given collection of Unicode scalars.
 - [init(Substring.UnicodeScalarView)](./init%28_%29-11jx3.md)

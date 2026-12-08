@@ -4,6 +4,8 @@
 **Kind**: init  
 **Role**: Initializer
 
+Creates an empty localization options instance.
+
 **Availability**:
 - iOS 16.0+
 - iPadOS 16.0+

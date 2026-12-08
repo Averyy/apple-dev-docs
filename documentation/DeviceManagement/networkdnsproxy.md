@@ -35,9 +35,11 @@ Specify `com.apple.configuration.network.dns-proxy` as the declaration type.
 | Allowed in user scope | N/A |
 | Apply | Only a single configuration is applied |
 
-### Configuration example
+### Configuration examples
 
-This configuration sets up a DNS proxy using a Network Extension app.
+**DNS proxy in iOS and visionOS**:
+
+This configuration sets up a DNS proxy using a Network Extension app, identifying the provider by its bundle ID.
 
 ```json
 {
@@ -48,6 +50,28 @@ This configuration sets up a DNS proxy using a Network Extension app.
         "VisibleName": "DNS Proxy",
         "AppBundleIdentifier": "com.example.mydnsproxyapp",
         "ProviderComposedIdentifier": "com.example.mydnsproxyapp.mydnsproxyprovider",
+        "ProviderConfiguration": {
+            "resolver": {
+                "ipaddress": "9.9.9.9"
+            }
+        }
+    }
+}
+```
+
+**DNS proxy in macOS**:
+
+This configuration sets up a DNS proxy using a Network Extension app, identifying the provider by its bundle ID and designated requirement.
+
+```json
+{
+    "Type": "com.apple.configuration.network.dns-proxy",
+    "Identifier": "6F2B8C1A-3D4E-4F5A-9B7C-8D9E0F1A2B3C",
+    "ServerToken": "2C3D4E5F-6A7B-4C8D-9E0F-1A2B3C4D5E6F",
+    "Payload": {
+        "VisibleName": "DNS Proxy",
+        "AppBundleIdentifier": "com.example.mydnsproxyapp",
+        "ProviderComposedIdentifier": "com.example.mydnsproxyapp.mydnsproxyprovider {identifier \"com.example.mydnsproxyapp.mydnsproxyprovider\" and anchor apple generic and certificate leaf[subject.OU] = \"ABCDE12345\"}",
         "ProviderConfiguration": {
             "resolver": {
                 "ipaddress": "9.9.9.9"
@@ -73,7 +97,7 @@ This configuration sets up a DNS proxy using a Network Extension app.
 
   In iOS and visionOS, the identifier is a bundle ID, for example, “com.example.app”.
 
-  In macOS, the identifier is a composed identifier. The format of the composed identifier is either “Bundle-ID” or “Bundle-ID {Designated-Requirement}”. “Bundle-ID” is the bundle identifier string of the provider. “Designated-Requirement” is the designated requirement string the device uses to match the code signature of the provider. For example, “com.example.app” for the bundle ID format, or “com.example.app {anchor apple generic}” for the designated requirement format.
+  In macOS, the identifier is a composed identifier. The format of the composed identifier is either “Bundle-ID” or “Bundle-ID {Designated-Requirement}”. “Bundle-ID” is the bundle identifier string of the provider. “Designated-Requirement” is the designated requirement string the device uses to match the code signature of the provider. For example, “com.example.app” for the bundle ID format, or “com.example.app {anchor apple generic}” for the designated requirement format. The format of the designated requirement is defined in [Inside Code Signing Requirements](../Technotes/tn3127-inside-code-signing-requirements.md).
 - `ProviderConfiguration` (NetworkDNSProxyProviderConfigurationObject): The dictionary of vendor-specific configuration items.
 - `VisibleName` (string) *(required)*: The name of the DNS proxy configuration that the system displays on the device.
 
@@ -104,12 +128,12 @@ This configuration sets up a DNS proxy using a Network Extension app.
   The declaration to configure app settings.
 - [object AudioAccessorySettings](./audioaccessorysettings.md)
   The declaration to configure audio accessory settings.
+- [object BatterySettings](./batterysettings.md)
+  The declaration to configure battery settings.
 - [object ContentCaching](./contentcaching.md)
   The declaration to configure the Content Caching service.
 - [object DiskManagementSettings](./diskmanagementsettings.md)
   The declaration to configure disk management settings on the device.
-- [object ExtensibleSSO](./extensiblesso.md)
-  The declaration to configure Extensible Single Sign-On.
 
 
 ---

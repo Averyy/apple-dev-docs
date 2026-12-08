@@ -4,6 +4,8 @@
 **Kind**: property  
 **Role**: Instance Property
 
+Sets the maximum simultaneous subscription establishments that can be happening at one time for devices on Thread. This defaults to a large number.
+
 **Availability**:
 - iOS 17.6+
 - iPadOS 17.6+
@@ -22,6 +24,10 @@ var concurrentSubscriptionEstablishmentsAllowedOnThread: Int { get set }
 ```objc
 @property (nonatomic, assign) NSUInteger concurrentSubscriptionEstablishmentsAllowedOnThread;
 ```
+
+## Discussion
+
+If this value is 0, the maximum subscription establishments allowed at a time will be set to 1.
 
 
 ---

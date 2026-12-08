@@ -41,8 +41,6 @@ Use whichever style reads best in your codebase, such as `get_weather`, `toggleD
   A schema for the parameters this tool accepts.
 - [var includesSchemaInInstructions: Bool](./includesschemaininstructions.md)
   A Boolean value that indicates whether the framework includes this tool’s definition in the session’s instructions.
-- [typealias SessionProperty](./sessionproperty.md)
-  A property wrapper that provides access to a session property from within a tool.
 
 
 ---

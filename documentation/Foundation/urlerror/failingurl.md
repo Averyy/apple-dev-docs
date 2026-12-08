@@ -24,6 +24,8 @@ var failingURL: URL? { get }
 ## See Also
 
 ### Error details
+- [var errorCode: Int](./errorcode.md)
+- [var errorUserInfo: [String : Any]](./erroruserinfo.md)
 - [var failureURLPeerTrust: SecTrust?](./failureurlpeertrust.md)
   The state of a failed SSL handshake.
 - [var failureURLString: String?](./failureurlstring.md)

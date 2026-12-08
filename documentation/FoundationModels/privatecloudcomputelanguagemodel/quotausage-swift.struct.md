@@ -49,7 +49,7 @@ A quota describes the model’s per-user request budget and where the caller cur
 
 ## See Also
 
-### Getting the quota
+### Getting quota usage
 - [var quotaUsage: PrivateCloudComputeLanguageModel.QuotaUsage](./quotausage-swift.property.md)
   The usage quota for this model.
 

@@ -28,7 +28,9 @@ class MTRDoorLockClusterUnlockWithTimeoutParams
 ### Instance Properties
 - [var pinCode: Data?](./mtrdoorlockclusterunlockwithtimeoutparams/pincode.md)
 - [var serverSideProcessingTimeout: NSNumber?](./mtrdoorlockclusterunlockwithtimeoutparams/serversideprocessingtimeout.md)
+  Controls how much time, in seconds, we will allow for the server to process the command.
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrdoorlockclusterunlockwithtimeoutparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 - [var timeout: NSNumber](./mtrdoorlockclusterunlockwithtimeoutparams/timeout.md)
 
 ## Relationships

@@ -28,8 +28,10 @@ class MTRTimeSynchronizationClusterSetUtcTimeParams
 ### Instance Properties
 - [var granularity: NSNumber](./mtrtimesynchronizationclustersetutctimeparams-2ms2i/granularity.md)
 - [var serverSideProcessingTimeout: NSNumber?](./mtrtimesynchronizationclustersetutctimeparams-2ms2i/serversideprocessingtimeout.md)
+  Controls how much time, in seconds, we will allow for the server to process the command.
 - [var timeSource: NSNumber?](./mtrtimesynchronizationclustersetutctimeparams-2ms2i/timesource.md)
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrtimesynchronizationclustersetutctimeparams-2ms2i/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 - [var utcTime: NSNumber](./mtrtimesynchronizationclustersetutctimeparams-2ms2i/utctime.md)
 
 ## Relationships

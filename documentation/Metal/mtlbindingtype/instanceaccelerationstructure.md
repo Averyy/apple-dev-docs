@@ -4,6 +4,8 @@
 **Kind**: case  
 **Role**: Case
 
+A binding point for an instance acceleration structure.
+
 **Availability**:
 - iOS 14.0+
 - iPadOS 14.0+
@@ -21,6 +23,12 @@ case instanceAccelerationStructure
 ```c
 MTLBindingTypeInstanceAccelerationStructure
 ```
+
+## See Also
+
+### Ray-tracing acceleration structures
+- [MTLBindingType.primitiveAccelerationStructure](./primitiveaccelerationstructure.md)
+  A binding point for a primitive acceleration structure.
 
 
 ---

@@ -25,8 +25,6 @@ Improve navigation in your app by using keyboard shortcuts and accessibility con
   Make your app accessible to everyone by applying accessibility modifiers to your SwiftUI views.
 - [Delivering an exceptional accessibility experience](./delivering_an_exceptional_accessibility_experience.md)
   Make improvements to your app’s interaction model to support assistive technologies such as VoiceOver.
-- [Integrating accessibility into your app](./integrating-accessibility-into-your-app.md)
-  Make your app more accessible to users with disabilities by adding accessibility features.
 
 
 ---

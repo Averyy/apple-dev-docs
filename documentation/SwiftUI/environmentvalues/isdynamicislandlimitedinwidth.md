@@ -9,8 +9,8 @@ A Boolean value that indicates whether the Dynamic Island appears with reduced w
 **Availability**:
 - iOS 27.0+
 - iPadOS 27.0+
-- Mac Catalyst 27.3+ (Beta)
-- macOS 27.3+ (Beta)
+- Mac Catalyst 27.3+
+- macOS 27.3+
 
 ## Declaration
 

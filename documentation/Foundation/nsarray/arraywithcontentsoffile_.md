@@ -43,6 +43,8 @@ The array representation in the file identified by `aPath` must contain only pro
   Creates and returns an empty array.
 - [+ arrayWithArray:](./arraywitharray_.md)
   Creates and returns an array containing the objects in another given array.
+- [+ arrayWithContentsOfURL:](./arraywithcontentsofurl_.md)
+  Creates and returns an array containing the contents specified by a given URL.
 - [convenience init(object: Any)](./init%28object%29.md)
   Creates and returns an array containing a given object.
 - [+ arrayWithObjects:](./arraywithobjects_.md)

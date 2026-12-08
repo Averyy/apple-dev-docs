@@ -2,7 +2,7 @@
   "hashes": {
     "https://developer.apple.com/documentation/AppIntentsTesting": {
       "file_path": "documentation/AppIntentsTesting/AppIntentsTesting.md",
-      "hash": "9d26e90642ddbe32bc327cbe7755d13ce9d419dd50bd5ea4b77d8146134b7a5f"
+      "hash": "e8e484c045a32e428b27e616c272513cd1a0ca234fc0dc7290b9c250ee579dd0"
     },
     "https://developer.apple.com/documentation/appintentstesting/anyappentity": {
       "file_path": "documentation/AppIntentsTesting/anyappentity.md",
@@ -38,7 +38,7 @@
     },
     "https://developer.apple.com/documentation/appintentstesting/anyappenum": {
       "file_path": "documentation/AppIntentsTesting/anyappenum.md",
-      "hash": "3467ec67ba76601618f8416662cf8376b298e8788adbf6cc1fe4e4c3d7e298f9"
+      "hash": "187f69ba63a2604bd9f486729162f9fc25d271459a7b536776d578b57c5a44ce"
     },
     "https://developer.apple.com/documentation/appintentstesting/anyappenum/as(_:)": {
       "file_path": "documentation/AppIntentsTesting/anyappenum/as(_).md",
@@ -142,7 +142,7 @@
     },
     "https://developer.apple.com/documentation/appintentstesting/appentitydefinition": {
       "file_path": "documentation/AppIntentsTesting/appentitydefinition.md",
-      "hash": "2e723dc5183ba91d6b59923ffba6a4365aa5c8455a337e740dcbc04a9e3a484f"
+      "hash": "baab6ea5411eb2b06ebaecf6081c5153a5f696f35c609064bb822d55375c7087"
     },
     "https://developer.apple.com/documentation/appintentstesting/appentitydefinition/allentities()": {
       "file_path": "documentation/AppIntentsTesting/appentitydefinition/allentities().md",
@@ -178,11 +178,11 @@
     },
     "https://developer.apple.com/documentation/appintentstesting/appentitydefinition/expect": {
       "file_path": "documentation/AppIntentsTesting/appentitydefinition/expect.md",
-      "hash": "8224767b1ca6056fc8153efcf32808e1ba12a9bb57a8414f3ada5d3bdecc5d7c"
+      "hash": "e5418d763f310f5fa78e382cfcb60604c2f6ce7311e1b9b9c48f8478b1009446"
     },
     "https://developer.apple.com/documentation/appintentstesting/appentitydefinition/expectidentifier(_:)": {
       "file_path": "documentation/AppIntentsTesting/appentitydefinition/expectidentifier(_).md",
-      "hash": "c8ed49fbc8db44fa7bbf351b3777c531f05bbc832a9fd94eebd89af006abdff9"
+      "hash": "4e7c986ad400f352f3338cc03c9ba2b73c1eb2dcc0b9b5a92ed6cdd9a95fc943"
     },
     "https://developer.apple.com/documentation/appintentstesting/appentitydefinition/isinstance(_:)": {
       "file_path": "documentation/AppIntentsTesting/appentitydefinition/isinstance(_).md",
@@ -226,23 +226,23 @@
     },
     "https://developer.apple.com/documentation/appintentstesting/appentityexpectation": {
       "file_path": "documentation/AppIntentsTesting/appentityexpectation.md",
-      "hash": "0858d7af60740922a78e89ab933817822d86052b73bb0d78a6936d3436e48476"
+      "hash": "d5b53ffa3a6981fbfaeb5c50c8dd9adca878450ee9a4052039374e4828cb1020"
     },
     "https://developer.apple.com/documentation/appintentstesting/appentityexpectationproviding": {
       "file_path": "documentation/AppIntentsTesting/appentityexpectationproviding.md",
-      "hash": "ccaa46b3ce4b062cd1c1fbe2272d376cc3fa405278b83948da0310b91f245e7f"
+      "hash": "8346fd5526ecec3d2d7470dc619a466856248fbea6a1ea6920067391a6e9c6fb"
     },
     "https://developer.apple.com/documentation/appintentstesting/appentityidentifierexpectation": {
       "file_path": "documentation/AppIntentsTesting/appentityidentifierexpectation.md",
-      "hash": "b5462cfb20e18cd67794c51c4e19e3765c4342e51759b42916a258e8c4270cdd"
+      "hash": "b89c8a93388454c0ae0c00f4ac9cd5f9e67d2799aa637030449c83ea7e808e34"
     },
     "https://developer.apple.com/documentation/appintentstesting/appentityidentifierexpectation/expect": {
       "file_path": "documentation/AppIntentsTesting/appentityidentifierexpectation/expect.md",
-      "hash": "d9b2cf8fe70b8b0a333ce6fdb21b33a8b16f450e3af6016011a0504abba6951c"
+      "hash": "0233e731e1d0bfee7d7a724b0e308293bb2f33ef438dbf55244631ee3706d24b"
     },
     "https://developer.apple.com/documentation/appintentstesting/appenumdefinition": {
       "file_path": "documentation/AppIntentsTesting/appenumdefinition.md",
-      "hash": "d01368d02be131ccc2f347505536a6217a2695dee0193ea1cc8ccfbb246fb93d"
+      "hash": "adc773ce590e82724d5e1fc645a93fa5b7529127d7d76d6c1225b4e49c3aa93b"
     },
     "https://developer.apple.com/documentation/appintentstesting/appenumdefinition/appintenttypedefinition-implementations": {
       "file_path": "documentation/AppIntentsTesting/appenumdefinition/appintenttypedefinition-implementations.md",
@@ -262,7 +262,7 @@
     },
     "https://developer.apple.com/documentation/appintentstesting/appintentdefinition": {
       "file_path": "documentation/AppIntentsTesting/appintentdefinition.md",
-      "hash": "211803e2e0439dee7ba79f5a5a8a6b814b831074db2d9b86579bd5d57ba4d4a9"
+      "hash": "22241831adf7b146618fde5b9b44ed700fdeb5c3bc29b65135af346acc29a4bc"
     },
     "https://developer.apple.com/documentation/appintentstesting/appintentdefinition/bundleidentifier": {
       "file_path": "documentation/AppIntentsTesting/appintentdefinition/bundleidentifier.md",
@@ -270,7 +270,7 @@
     },
     "https://developer.apple.com/documentation/appintentstesting/appintentdefinition/expect": {
       "file_path": "documentation/AppIntentsTesting/appintentdefinition/expect.md",
-      "hash": "a305f9aaa6427ed88f666fc59a99d8113446dfdf61481c78e294a544a7e1a888"
+      "hash": "4bd62e10d845d59f295d21807d60fdc594addbf94ea587a1686d7260fb449e6e"
     },
     "https://developer.apple.com/documentation/appintentstesting/appintentdefinition/identifier": {
       "file_path": "documentation/AppIntentsTesting/appintentdefinition/identifier.md",
@@ -282,23 +282,23 @@
     },
     "https://developer.apple.com/documentation/appintentstesting/appintentdefinition/result(_:)": {
       "file_path": "documentation/AppIntentsTesting/appintentdefinition/result(_).md",
-      "hash": "7bf656d5be62e8ef5b203bca5983d378ca3d28104288f08bcb1b5d5e5211f244"
+      "hash": "e6e130870bc3ec3ce98bfa633ca90e354719959242a1a7b7f4418c501564eed2"
     },
     "https://developer.apple.com/documentation/appintentstesting/appintentexpectation": {
       "file_path": "documentation/AppIntentsTesting/appintentexpectation.md",
-      "hash": "55c1697cc9d39319c0a634ad59d009857e675b89ad64cb5dfc094beaad1f4e9d"
+      "hash": "c1ce3d962987348daf9e2f124f22716b4940baf82985d9fdcd490aba5532d727"
     },
     "https://developer.apple.com/documentation/appintentstesting/appintentexpectation/result(_:)": {
       "file_path": "documentation/AppIntentsTesting/appintentexpectation/result(_).md",
-      "hash": "de900f6d516db9d351e736c55e2f6d43a0ea6cfe1f1cbd78d381df2fe79e6e0f"
+      "hash": "4f04743c27840a1e557f6a72630cd7a99b6d739c7e8bd780494fb657744fdf74"
     },
     "https://developer.apple.com/documentation/appintentstesting/appintentexpectationproviding": {
       "file_path": "documentation/AppIntentsTesting/appintentexpectationproviding.md",
-      "hash": "a0f4885a29da83052766702982a2149ebb82e072e8e6d380292889d618f3ee9b"
+      "hash": "be7d2652cf5af3d60447ca0fca2033a16d59779f1212b2f8a50bae3534731dbd"
     },
     "https://developer.apple.com/documentation/appintentstesting/appintentexpectationproviding/issatisfied(by:result:)": {
       "file_path": "documentation/AppIntentsTesting/appintentexpectationproviding/issatisfied(by,result).md",
-      "hash": "9f6a52f76dfd3e4ca5cdc5463fa06ba8436e12cfe8dfda50c9d14b73c78a3814"
+      "hash": "747758e77de508f139021c2066bd86a83c1ff64c4f731e0e21d4a9ed9521c49a"
     },
     "https://developer.apple.com/documentation/appintentstesting/appintenttypedefinition": {
       "file_path": "documentation/AppIntentsTesting/appintenttypedefinition.md",
@@ -378,7 +378,7 @@
     },
     "https://developer.apple.com/documentation/appintentstesting/intentdefinitions": {
       "file_path": "documentation/AppIntentsTesting/intentdefinitions.md",
-      "hash": "343d7161fdbad87d9a592eae29bec64904b9073979a0c8116b5313125dae132f"
+      "hash": "a1f9fb35214503d86ee30c7a76d60d9b448b0d0aac1379d229f79329753e08af"
     },
     "https://developer.apple.com/documentation/appintentstesting/intentdefinitions/bundleidentifier": {
       "file_path": "documentation/AppIntentsTesting/intentdefinitions/bundleidentifier.md",
@@ -410,7 +410,7 @@
     },
     "https://developer.apple.com/documentation/appintentstesting/intentdefinitions/skills": {
       "file_path": "documentation/AppIntentsTesting/intentdefinitions/skills.md",
-      "hash": "4d0c0b77457bfd0cb7653fcadeafe387b71534a82426af21a5f81002f365f44a"
+      "hash": "6ea02f9fe95bda0d0b5a0bc01e8f44aaea3a214c43908f33acb5b513eb7f9b98"
     },
     "https://developer.apple.com/documentation/appintentstesting/intentdefinitions/transiententities": {
       "file_path": "documentation/AppIntentsTesting/intentdefinitions/transiententities.md",
@@ -422,43 +422,43 @@
     },
     "https://developer.apple.com/documentation/appintentstesting/intentvalueexpectation": {
       "file_path": "documentation/AppIntentsTesting/intentvalueexpectation.md",
-      "hash": "b4fbd76351377c8867a7e8c7082f9b7f893c14de2628d496b4fa2c25b7e5c025"
+      "hash": "a4dcc61534a2f7f3a87e64aa8f5f3d05828e8740a4cc018d5f0f0b64077c32a1"
     },
     "https://developer.apple.com/documentation/appintentstesting/intentvalueexpectation/contains(_:)": {
       "file_path": "documentation/AppIntentsTesting/intentvalueexpectation/contains(_).md",
-      "hash": "3dd7dcee5dd51381a31a02e66e2ff44d4316a8c654ab0f388d42f1b98af743ee"
+      "hash": "81af030fd54d079e8eb609807b6aa48c422d5d35bf6545326b0c90dfe227c9a7"
     },
     "https://developer.apple.com/documentation/appintentstesting/intentvalueexpectation/contains(regex:)": {
       "file_path": "documentation/AppIntentsTesting/intentvalueexpectation/contains(regex).md",
-      "hash": "b282e620ee509bef75a0a1273d7eb884416ec33411b727bebdfdd2ae185f10e3"
+      "hash": "c15f50a52e38248fd3a9673be8c09f21b4dcf1773e3268b77535645ff0aa0e66"
     },
     "https://developer.apple.com/documentation/appintentstesting/intentvalueexpectation/equals(_:)": {
       "file_path": "documentation/AppIntentsTesting/intentvalueexpectation/equals(_).md",
-      "hash": "9314bf83d956e1460d70eee960aa1137358f23ba3d4cc4f24584a709c95cc914"
+      "hash": "18364a1f20e45246d09a087ac951b8b07b83b6cfc5a3398f2881c60eff921811"
     },
     "https://developer.apple.com/documentation/appintentstesting/intentvalueexpectation/isnil": {
       "file_path": "documentation/AppIntentsTesting/intentvalueexpectation/isnil.md",
-      "hash": "6d7eae84c1d5eeb014d39e4ce922856d64f58c4901d62302f93e7974c0e062ec"
+      "hash": "b1826791739d2c94d0c24d3f35a2c1c6c3bd826d71c5594a73c234b0f0e4c4c4"
     },
     "https://developer.apple.com/documentation/appintentstesting/intentvalueexpectation/issatisfied(by:)": {
       "file_path": "documentation/AppIntentsTesting/intentvalueexpectation/issatisfied(by).md",
-      "hash": "e95d5f4cf2e34de5b27e723b760113bb38dcb37930a53cde45579a566ab4559a"
+      "hash": "f3433b4df12a33e9c239f5b48ab306fb02ab08e28663b0fa25c4390723437c78"
     },
     "https://developer.apple.com/documentation/appintentstesting/intentvalueexpectation/matches(_:requirement:)": {
       "file_path": "documentation/AppIntentsTesting/intentvalueexpectation/matches(_,requirement).md",
-      "hash": "75496d1d7110539c00ce06c0d26c662e5ba01023ef40142aba7902ccd4338ac0"
+      "hash": "9d84b9e826a4fb8690800d77e5bb791f582624fa0bb8d047e65763f3f79aa6ba"
     },
     "https://developer.apple.com/documentation/appintentstesting/intentvalueexpectation/notnil": {
       "file_path": "documentation/AppIntentsTesting/intentvalueexpectation/notnil.md",
-      "hash": "39ff0ede074b58d3fb8b3718dbaac9628183751ef0abb25a0a133b39054859ad"
+      "hash": "feab159c4cf0f82a29d136dde08abaa44d6d0d19f3b9cb4f29517142a6f76b6f"
     },
     "https://developer.apple.com/documentation/appintentstesting/intentvalueexpectationcallable": {
       "file_path": "documentation/AppIntentsTesting/intentvalueexpectationcallable.md",
-      "hash": "8dbb702ff91a5d5d3b817936a6e46b59e92e72193a873f3faebd78c3100c8226"
+      "hash": "4b2230603c1bf3a00c054d192b01cb9a6f7ddbd9f0d0fdfe8d0ef52c98e3c07c"
     },
     "https://developer.apple.com/documentation/appintentstesting/intentvalueexpectationcallable/dynamicallycall(withkeywordarguments:)": {
       "file_path": "documentation/AppIntentsTesting/intentvalueexpectationcallable/dynamicallycall(withkeywordarguments).md",
-      "hash": "76bf1c2492d538bf8aef47aabd34755ddabfa990620226e6a97b645e282da274"
+      "hash": "14674b3bf4bab619c707ecb53a40a371b2b926ee7aaa123aa77e839120706455"
     },
     "https://developer.apple.com/documentation/appintentstesting/intentvaluepropertiescallable": {
       "file_path": "documentation/AppIntentsTesting/intentvaluepropertiescallable.md",
@@ -486,19 +486,23 @@
     },
     "https://developer.apple.com/documentation/appintentstesting/predicateexpectation": {
       "file_path": "documentation/AppIntentsTesting/predicateexpectation.md",
-      "hash": "2b571c664a90b7f12d2541f82f480ebd6b1aade817b18f7c4a5094ed238e4c11"
+      "hash": "58d1fbbda833f0e4cda5ae413f094954c2bb8ac0085a8777a9f682402ac91e75"
     },
     "https://developer.apple.com/documentation/appintentstesting/primitiveexpectation": {
       "file_path": "documentation/AppIntentsTesting/primitiveexpectation.md",
-      "hash": "8e9fd90d93b6a423db9c5b7d6a5bcad4a6a74219077342d54e79953ffee178bb"
+      "hash": "611aad1e1eb8daa96f1c4465e253efb5cee88576aad0592ceb4b462679871a02"
     },
     "https://developer.apple.com/documentation/appintentstesting/resolvableappentityexpectation": {
       "file_path": "documentation/AppIntentsTesting/resolvableappentityexpectation.md",
-      "hash": "d0e596d32728976ea50ac33d71345a2c0bcebc0ba83c524ce87a6c728253dee0"
+      "hash": "78544697f316add6db9e236e84c6f58205b77daa71957cc956915b386ec546c7"
     },
     "https://developer.apple.com/documentation/appintentstesting/resolvableintentvalueexpectation": {
       "file_path": "documentation/AppIntentsTesting/resolvableintentvalueexpectation.md",
-      "hash": "6f076c62970097f445e25627912379dcf9b5f33e819e66d310322b1a0e3f8156"
+      "hash": "3dce08c91b9c22f5b86f70950069ee18bfbcdabc8c27cabc521900dc977df584"
+    },
+    "https://developer.apple.com/documentation/appintentstesting/resolvabletransientappentityexpectation": {
+      "file_path": "documentation/AppIntentsTesting/resolvabletransientappentityexpectation.md",
+      "hash": "c256287a764eedb958cce8e5840bec12d5a45d3f0d09e10813a68574ee84c827"
     },
     "https://developer.apple.com/documentation/appintentstesting/resolvedintentresult": {
       "file_path": "documentation/AppIntentsTesting/resolvedintentresult.md",
@@ -534,15 +538,15 @@
     },
     "https://developer.apple.com/documentation/appintentstesting/skilldefinition": {
       "file_path": "documentation/AppIntentsTesting/skilldefinition.md",
-      "hash": "c6c94e0560f9f32e9811a4407dc7993e3d8de2ccf13c1600139768ff894ca516"
+      "hash": "3e2d7504c19c04ac831f456511661abfe0de8cbd29f2c2170e3c0f90377f2d78"
     },
     "https://developer.apple.com/documentation/appintentstesting/skilldefinition/bundleidentifier": {
       "file_path": "documentation/AppIntentsTesting/skilldefinition/bundleidentifier.md",
-      "hash": "dfae2bdd05b0115f44789ec629ed21667df5be6e28d4303600122ddd482e8e18"
+      "hash": "8921f458e094fe582eaa8337779b141b8d9e3232c5382d2450a33312154f4d1c"
     },
     "https://developer.apple.com/documentation/appintentstesting/skilldefinition/skillname": {
       "file_path": "documentation/AppIntentsTesting/skilldefinition/skillname.md",
-      "hash": "5fdca03bdf3c3dfaf2700635396a4dade514130c48e845f5ae7126d7c7fb7d67"
+      "hash": "6f697d0b6c1c7e325d918189ab40f77648e435c325be6672bb966fb89b0bf812"
     },
     "https://developer.apple.com/documentation/appintentstesting/testing-your-app-intents-code": {
       "file_path": "documentation/AppIntentsTesting/testing-your-app-intents-code.md",
@@ -550,7 +554,7 @@
     },
     "https://developer.apple.com/documentation/appintentstesting/transientappentitydefinition": {
       "file_path": "documentation/AppIntentsTesting/transientappentitydefinition.md",
-      "hash": "9a69bd87646144b8e6d77a7c928627bb9f7c9748a084a7c2dd53d2534d8eb531"
+      "hash": "1026113ce17082b743866d9c375cb0bced7f7a88a639112d45ba8eabc90f447d"
     },
     "https://developer.apple.com/documentation/appintentstesting/transientappentitydefinition/appintenttypedefinition-implementations": {
       "file_path": "documentation/AppIntentsTesting/transientappentitydefinition/appintenttypedefinition-implementations.md",
@@ -559,6 +563,10 @@
     "https://developer.apple.com/documentation/appintentstesting/transientappentitydefinition/bundleidentifier": {
       "file_path": "documentation/AppIntentsTesting/transientappentitydefinition/bundleidentifier.md",
       "hash": "0dfb9db760c15d5264f9c768567217ba4645d286fdb38a10af7b7d168b4ceff8"
+    },
+    "https://developer.apple.com/documentation/appintentstesting/transientappentitydefinition/expect": {
+      "file_path": "documentation/AppIntentsTesting/transientappentitydefinition/expect.md",
+      "hash": "01741d634714a50856d2e1d7de68927003272dd86bf835b0786b323c3b3bc904"
     },
     "https://developer.apple.com/documentation/appintentstesting/transientappentitydefinition/isinstance(_:)": {
       "file_path": "documentation/AppIntentsTesting/transientappentitydefinition/isinstance(_).md",
@@ -584,6 +592,26 @@
       "file_path": "documentation/AppIntentsTesting/transientappentitydefinition/typeidentifier.md",
       "hash": "ab468d9869729d873cfa12fa9a36a7016e4421f40b8f7c20453c75b3f8f0c2c0"
     },
+    "https://developer.apple.com/documentation/appintentstesting/transientappentityexpectation": {
+      "file_path": "documentation/AppIntentsTesting/transientappentityexpectation.md",
+      "hash": "17c71a071ce97f91dbd72b7de20d527798929477a2caa560f1dd3e34a524400c"
+    },
+    "https://developer.apple.com/documentation/appintentstesting/transientappentityexpectationcallable": {
+      "file_path": "documentation/AppIntentsTesting/transientappentityexpectationcallable.md",
+      "hash": "571b60db118d10a766dd490f48d88694913ea789112f9a4798311e8fc069550b"
+    },
+    "https://developer.apple.com/documentation/appintentstesting/transientappentityexpectationcallable/dynamicallycall(withkeywordarguments:)-76dd7": {
+      "file_path": "documentation/AppIntentsTesting/transientappentityexpectationcallable/dynamicallycall(withkeywordarguments)-76dd7.md",
+      "hash": "2f694b6835ad87da32527ce768dd3d857d323ecad0d3fdb4f62db5da20e43944"
+    },
+    "https://developer.apple.com/documentation/appintentstesting/transientappentityexpectationcallable/dynamicallycall(withkeywordarguments:)-78p7c": {
+      "file_path": "documentation/AppIntentsTesting/transientappentityexpectationcallable/dynamicallycall(withkeywordarguments)-78p7c.md",
+      "hash": "61147479bd4ba82d06274b527f381ba2b440d09885c80ad20d2ecce1167ea10a"
+    },
+    "https://developer.apple.com/documentation/appintentstesting/transientappentityexpectationproviding": {
+      "file_path": "documentation/AppIntentsTesting/transientappentityexpectationproviding.md",
+      "hash": "ff021671530731e52c9916b27ced115daa4cf5a4673871a41d04519e39f7bf16"
+    },
     "https://developer.apple.com/documentation/appintentstesting/viewannotation": {
       "file_path": "documentation/AppIntentsTesting/viewannotation.md",
       "hash": "9014a2b4c0745498a2f181444cc8c1bec1d8c2794a80db085afdada2dedd98e2"
@@ -598,7 +626,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/AppIntentsTesting.json": {
       "file_path": "documentation/AppIntentsTesting/AppIntentsTesting.md",
-      "hash": "9d26e90642ddbe32bc327cbe7755d13ce9d419dd50bd5ea4b77d8146134b7a5f"
+      "hash": "e8e484c045a32e428b27e616c272513cd1a0ca234fc0dc7290b9c250ee579dd0"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintentstesting/anyappentity.json": {
       "file_path": "documentation/AppIntentsTesting/anyappentity.md",
@@ -634,7 +662,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appintentstesting/anyappenum.json": {
       "file_path": "documentation/AppIntentsTesting/anyappenum.md",
-      "hash": "3467ec67ba76601618f8416662cf8376b298e8788adbf6cc1fe4e4c3d7e298f9"
+      "hash": "187f69ba63a2604bd9f486729162f9fc25d271459a7b536776d578b57c5a44ce"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintentstesting/anyappenum/as(_:).json": {
       "file_path": "documentation/AppIntentsTesting/anyappenum/as(_).md",
@@ -738,7 +766,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appintentstesting/appentitydefinition.json": {
       "file_path": "documentation/AppIntentsTesting/appentitydefinition.md",
-      "hash": "2e723dc5183ba91d6b59923ffba6a4365aa5c8455a337e740dcbc04a9e3a484f"
+      "hash": "baab6ea5411eb2b06ebaecf6081c5153a5f696f35c609064bb822d55375c7087"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintentstesting/appentitydefinition/allentities().json": {
       "file_path": "documentation/AppIntentsTesting/appentitydefinition/allentities().md",
@@ -774,11 +802,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appintentstesting/appentitydefinition/expect.json": {
       "file_path": "documentation/AppIntentsTesting/appentitydefinition/expect.md",
-      "hash": "8224767b1ca6056fc8153efcf32808e1ba12a9bb57a8414f3ada5d3bdecc5d7c"
+      "hash": "e5418d763f310f5fa78e382cfcb60604c2f6ce7311e1b9b9c48f8478b1009446"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintentstesting/appentitydefinition/expectidentifier(_:).json": {
       "file_path": "documentation/AppIntentsTesting/appentitydefinition/expectidentifier(_).md",
-      "hash": "c8ed49fbc8db44fa7bbf351b3777c531f05bbc832a9fd94eebd89af006abdff9"
+      "hash": "4e7c986ad400f352f3338cc03c9ba2b73c1eb2dcc0b9b5a92ed6cdd9a95fc943"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintentstesting/appentitydefinition/isinstance(_:).json": {
       "file_path": "documentation/AppIntentsTesting/appentitydefinition/isinstance(_).md",
@@ -822,23 +850,23 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appintentstesting/appentityexpectation.json": {
       "file_path": "documentation/AppIntentsTesting/appentityexpectation.md",
-      "hash": "0858d7af60740922a78e89ab933817822d86052b73bb0d78a6936d3436e48476"
+      "hash": "d5b53ffa3a6981fbfaeb5c50c8dd9adca878450ee9a4052039374e4828cb1020"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintentstesting/appentityexpectationproviding.json": {
       "file_path": "documentation/AppIntentsTesting/appentityexpectationproviding.md",
-      "hash": "ccaa46b3ce4b062cd1c1fbe2272d376cc3fa405278b83948da0310b91f245e7f"
+      "hash": "8346fd5526ecec3d2d7470dc619a466856248fbea6a1ea6920067391a6e9c6fb"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintentstesting/appentityidentifierexpectation.json": {
       "file_path": "documentation/AppIntentsTesting/appentityidentifierexpectation.md",
-      "hash": "b5462cfb20e18cd67794c51c4e19e3765c4342e51759b42916a258e8c4270cdd"
+      "hash": "b89c8a93388454c0ae0c00f4ac9cd5f9e67d2799aa637030449c83ea7e808e34"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintentstesting/appentityidentifierexpectation/expect.json": {
       "file_path": "documentation/AppIntentsTesting/appentityidentifierexpectation/expect.md",
-      "hash": "d9b2cf8fe70b8b0a333ce6fdb21b33a8b16f450e3af6016011a0504abba6951c"
+      "hash": "0233e731e1d0bfee7d7a724b0e308293bb2f33ef438dbf55244631ee3706d24b"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintentstesting/appenumdefinition.json": {
       "file_path": "documentation/AppIntentsTesting/appenumdefinition.md",
-      "hash": "d01368d02be131ccc2f347505536a6217a2695dee0193ea1cc8ccfbb246fb93d"
+      "hash": "adc773ce590e82724d5e1fc645a93fa5b7529127d7d76d6c1225b4e49c3aa93b"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintentstesting/appenumdefinition/appintenttypedefinition-implementations.json": {
       "file_path": "documentation/AppIntentsTesting/appenumdefinition/appintenttypedefinition-implementations.md",
@@ -858,7 +886,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appintentstesting/appintentdefinition.json": {
       "file_path": "documentation/AppIntentsTesting/appintentdefinition.md",
-      "hash": "211803e2e0439dee7ba79f5a5a8a6b814b831074db2d9b86579bd5d57ba4d4a9"
+      "hash": "22241831adf7b146618fde5b9b44ed700fdeb5c3bc29b65135af346acc29a4bc"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintentstesting/appintentdefinition/bundleidentifier.json": {
       "file_path": "documentation/AppIntentsTesting/appintentdefinition/bundleidentifier.md",
@@ -866,7 +894,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appintentstesting/appintentdefinition/expect.json": {
       "file_path": "documentation/AppIntentsTesting/appintentdefinition/expect.md",
-      "hash": "a305f9aaa6427ed88f666fc59a99d8113446dfdf61481c78e294a544a7e1a888"
+      "hash": "4bd62e10d845d59f295d21807d60fdc594addbf94ea587a1686d7260fb449e6e"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintentstesting/appintentdefinition/identifier.json": {
       "file_path": "documentation/AppIntentsTesting/appintentdefinition/identifier.md",
@@ -878,23 +906,23 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appintentstesting/appintentdefinition/result(_:).json": {
       "file_path": "documentation/AppIntentsTesting/appintentdefinition/result(_).md",
-      "hash": "7bf656d5be62e8ef5b203bca5983d378ca3d28104288f08bcb1b5d5e5211f244"
+      "hash": "e6e130870bc3ec3ce98bfa633ca90e354719959242a1a7b7f4418c501564eed2"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintentstesting/appintentexpectation.json": {
       "file_path": "documentation/AppIntentsTesting/appintentexpectation.md",
-      "hash": "55c1697cc9d39319c0a634ad59d009857e675b89ad64cb5dfc094beaad1f4e9d"
+      "hash": "c1ce3d962987348daf9e2f124f22716b4940baf82985d9fdcd490aba5532d727"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintentstesting/appintentexpectation/result(_:).json": {
       "file_path": "documentation/AppIntentsTesting/appintentexpectation/result(_).md",
-      "hash": "de900f6d516db9d351e736c55e2f6d43a0ea6cfe1f1cbd78d381df2fe79e6e0f"
+      "hash": "4f04743c27840a1e557f6a72630cd7a99b6d739c7e8bd780494fb657744fdf74"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintentstesting/appintentexpectationproviding.json": {
       "file_path": "documentation/AppIntentsTesting/appintentexpectationproviding.md",
-      "hash": "a0f4885a29da83052766702982a2149ebb82e072e8e6d380292889d618f3ee9b"
+      "hash": "be7d2652cf5af3d60447ca0fca2033a16d59779f1212b2f8a50bae3534731dbd"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintentstesting/appintentexpectationproviding/issatisfied(by:result:).json": {
       "file_path": "documentation/AppIntentsTesting/appintentexpectationproviding/issatisfied(by,result).md",
-      "hash": "9f6a52f76dfd3e4ca5cdc5463fa06ba8436e12cfe8dfda50c9d14b73c78a3814"
+      "hash": "747758e77de508f139021c2066bd86a83c1ff64c4f731e0e21d4a9ed9521c49a"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintentstesting/appintenttypedefinition.json": {
       "file_path": "documentation/AppIntentsTesting/appintenttypedefinition.md",
@@ -974,7 +1002,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appintentstesting/intentdefinitions.json": {
       "file_path": "documentation/AppIntentsTesting/intentdefinitions.md",
-      "hash": "343d7161fdbad87d9a592eae29bec64904b9073979a0c8116b5313125dae132f"
+      "hash": "a1f9fb35214503d86ee30c7a76d60d9b448b0d0aac1379d229f79329753e08af"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintentstesting/intentdefinitions/bundleidentifier.json": {
       "file_path": "documentation/AppIntentsTesting/intentdefinitions/bundleidentifier.md",
@@ -1006,7 +1034,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appintentstesting/intentdefinitions/skills.json": {
       "file_path": "documentation/AppIntentsTesting/intentdefinitions/skills.md",
-      "hash": "4d0c0b77457bfd0cb7653fcadeafe387b71534a82426af21a5f81002f365f44a"
+      "hash": "6ea02f9fe95bda0d0b5a0bc01e8f44aaea3a214c43908f33acb5b513eb7f9b98"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintentstesting/intentdefinitions/transiententities.json": {
       "file_path": "documentation/AppIntentsTesting/intentdefinitions/transiententities.md",
@@ -1018,43 +1046,43 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appintentstesting/intentvalueexpectation.json": {
       "file_path": "documentation/AppIntentsTesting/intentvalueexpectation.md",
-      "hash": "b4fbd76351377c8867a7e8c7082f9b7f893c14de2628d496b4fa2c25b7e5c025"
+      "hash": "a4dcc61534a2f7f3a87e64aa8f5f3d05828e8740a4cc018d5f0f0b64077c32a1"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintentstesting/intentvalueexpectation/contains(_:).json": {
       "file_path": "documentation/AppIntentsTesting/intentvalueexpectation/contains(_).md",
-      "hash": "3dd7dcee5dd51381a31a02e66e2ff44d4316a8c654ab0f388d42f1b98af743ee"
+      "hash": "81af030fd54d079e8eb609807b6aa48c422d5d35bf6545326b0c90dfe227c9a7"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintentstesting/intentvalueexpectation/contains(regex:).json": {
       "file_path": "documentation/AppIntentsTesting/intentvalueexpectation/contains(regex).md",
-      "hash": "b282e620ee509bef75a0a1273d7eb884416ec33411b727bebdfdd2ae185f10e3"
+      "hash": "c15f50a52e38248fd3a9673be8c09f21b4dcf1773e3268b77535645ff0aa0e66"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintentstesting/intentvalueexpectation/equals(_:).json": {
       "file_path": "documentation/AppIntentsTesting/intentvalueexpectation/equals(_).md",
-      "hash": "9314bf83d956e1460d70eee960aa1137358f23ba3d4cc4f24584a709c95cc914"
+      "hash": "18364a1f20e45246d09a087ac951b8b07b83b6cfc5a3398f2881c60eff921811"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintentstesting/intentvalueexpectation/isnil.json": {
       "file_path": "documentation/AppIntentsTesting/intentvalueexpectation/isnil.md",
-      "hash": "6d7eae84c1d5eeb014d39e4ce922856d64f58c4901d62302f93e7974c0e062ec"
+      "hash": "b1826791739d2c94d0c24d3f35a2c1c6c3bd826d71c5594a73c234b0f0e4c4c4"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintentstesting/intentvalueexpectation/issatisfied(by:).json": {
       "file_path": "documentation/AppIntentsTesting/intentvalueexpectation/issatisfied(by).md",
-      "hash": "e95d5f4cf2e34de5b27e723b760113bb38dcb37930a53cde45579a566ab4559a"
+      "hash": "f3433b4df12a33e9c239f5b48ab306fb02ab08e28663b0fa25c4390723437c78"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintentstesting/intentvalueexpectation/matches(_:requirement:).json": {
       "file_path": "documentation/AppIntentsTesting/intentvalueexpectation/matches(_,requirement).md",
-      "hash": "75496d1d7110539c00ce06c0d26c662e5ba01023ef40142aba7902ccd4338ac0"
+      "hash": "9d84b9e826a4fb8690800d77e5bb791f582624fa0bb8d047e65763f3f79aa6ba"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintentstesting/intentvalueexpectation/notnil.json": {
       "file_path": "documentation/AppIntentsTesting/intentvalueexpectation/notnil.md",
-      "hash": "39ff0ede074b58d3fb8b3718dbaac9628183751ef0abb25a0a133b39054859ad"
+      "hash": "feab159c4cf0f82a29d136dde08abaa44d6d0d19f3b9cb4f29517142a6f76b6f"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintentstesting/intentvalueexpectationcallable.json": {
       "file_path": "documentation/AppIntentsTesting/intentvalueexpectationcallable.md",
-      "hash": "8dbb702ff91a5d5d3b817936a6e46b59e92e72193a873f3faebd78c3100c8226"
+      "hash": "4b2230603c1bf3a00c054d192b01cb9a6f7ddbd9f0d0fdfe8d0ef52c98e3c07c"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintentstesting/intentvalueexpectationcallable/dynamicallycall(withkeywordarguments:).json": {
       "file_path": "documentation/AppIntentsTesting/intentvalueexpectationcallable/dynamicallycall(withkeywordarguments).md",
-      "hash": "76bf1c2492d538bf8aef47aabd34755ddabfa990620226e6a97b645e282da274"
+      "hash": "14674b3bf4bab619c707ecb53a40a371b2b926ee7aaa123aa77e839120706455"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintentstesting/intentvaluepropertiescallable.json": {
       "file_path": "documentation/AppIntentsTesting/intentvaluepropertiescallable.md",
@@ -1082,19 +1110,23 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appintentstesting/predicateexpectation.json": {
       "file_path": "documentation/AppIntentsTesting/predicateexpectation.md",
-      "hash": "2b571c664a90b7f12d2541f82f480ebd6b1aade817b18f7c4a5094ed238e4c11"
+      "hash": "58d1fbbda833f0e4cda5ae413f094954c2bb8ac0085a8777a9f682402ac91e75"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintentstesting/primitiveexpectation.json": {
       "file_path": "documentation/AppIntentsTesting/primitiveexpectation.md",
-      "hash": "8e9fd90d93b6a423db9c5b7d6a5bcad4a6a74219077342d54e79953ffee178bb"
+      "hash": "611aad1e1eb8daa96f1c4465e253efb5cee88576aad0592ceb4b462679871a02"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintentstesting/resolvableappentityexpectation.json": {
       "file_path": "documentation/AppIntentsTesting/resolvableappentityexpectation.md",
-      "hash": "d0e596d32728976ea50ac33d71345a2c0bcebc0ba83c524ce87a6c728253dee0"
+      "hash": "78544697f316add6db9e236e84c6f58205b77daa71957cc956915b386ec546c7"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintentstesting/resolvableintentvalueexpectation.json": {
       "file_path": "documentation/AppIntentsTesting/resolvableintentvalueexpectation.md",
-      "hash": "6f076c62970097f445e25627912379dcf9b5f33e819e66d310322b1a0e3f8156"
+      "hash": "3dce08c91b9c22f5b86f70950069ee18bfbcdabc8c27cabc521900dc977df584"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/appintentstesting/resolvabletransientappentityexpectation.json": {
+      "file_path": "documentation/AppIntentsTesting/resolvabletransientappentityexpectation.md",
+      "hash": "c256287a764eedb958cce8e5840bec12d5a45d3f0d09e10813a68574ee84c827"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintentstesting/resolvedintentresult.json": {
       "file_path": "documentation/AppIntentsTesting/resolvedintentresult.md",
@@ -1130,15 +1162,15 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appintentstesting/skilldefinition.json": {
       "file_path": "documentation/AppIntentsTesting/skilldefinition.md",
-      "hash": "c6c94e0560f9f32e9811a4407dc7993e3d8de2ccf13c1600139768ff894ca516"
+      "hash": "3e2d7504c19c04ac831f456511661abfe0de8cbd29f2c2170e3c0f90377f2d78"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintentstesting/skilldefinition/bundleidentifier.json": {
       "file_path": "documentation/AppIntentsTesting/skilldefinition/bundleidentifier.md",
-      "hash": "dfae2bdd05b0115f44789ec629ed21667df5be6e28d4303600122ddd482e8e18"
+      "hash": "8921f458e094fe582eaa8337779b141b8d9e3232c5382d2450a33312154f4d1c"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintentstesting/skilldefinition/skillname.json": {
       "file_path": "documentation/AppIntentsTesting/skilldefinition/skillname.md",
-      "hash": "5fdca03bdf3c3dfaf2700635396a4dade514130c48e845f5ae7126d7c7fb7d67"
+      "hash": "6f697d0b6c1c7e325d918189ab40f77648e435c325be6672bb966fb89b0bf812"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintentstesting/testing-your-app-intents-code.json": {
       "file_path": "documentation/AppIntentsTesting/testing-your-app-intents-code.md",
@@ -1146,7 +1178,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appintentstesting/transientappentitydefinition.json": {
       "file_path": "documentation/AppIntentsTesting/transientappentitydefinition.md",
-      "hash": "9a69bd87646144b8e6d77a7c928627bb9f7c9748a084a7c2dd53d2534d8eb531"
+      "hash": "1026113ce17082b743866d9c375cb0bced7f7a88a639112d45ba8eabc90f447d"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintentstesting/transientappentitydefinition/appintenttypedefinition-implementations.json": {
       "file_path": "documentation/AppIntentsTesting/transientappentitydefinition/appintenttypedefinition-implementations.md",
@@ -1155,6 +1187,10 @@
     "https://developer.apple.com/tutorials/data/documentation/appintentstesting/transientappentitydefinition/bundleidentifier.json": {
       "file_path": "documentation/AppIntentsTesting/transientappentitydefinition/bundleidentifier.md",
       "hash": "0dfb9db760c15d5264f9c768567217ba4645d286fdb38a10af7b7d168b4ceff8"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/appintentstesting/transientappentitydefinition/expect.json": {
+      "file_path": "documentation/AppIntentsTesting/transientappentitydefinition/expect.md",
+      "hash": "01741d634714a50856d2e1d7de68927003272dd86bf835b0786b323c3b3bc904"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintentstesting/transientappentitydefinition/isinstance(_:).json": {
       "file_path": "documentation/AppIntentsTesting/transientappentitydefinition/isinstance(_).md",
@@ -1180,6 +1216,26 @@
       "file_path": "documentation/AppIntentsTesting/transientappentitydefinition/typeidentifier.md",
       "hash": "ab468d9869729d873cfa12fa9a36a7016e4421f40b8f7c20453c75b3f8f0c2c0"
     },
+    "https://developer.apple.com/tutorials/data/documentation/appintentstesting/transientappentityexpectation.json": {
+      "file_path": "documentation/AppIntentsTesting/transientappentityexpectation.md",
+      "hash": "17c71a071ce97f91dbd72b7de20d527798929477a2caa560f1dd3e34a524400c"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/appintentstesting/transientappentityexpectationcallable.json": {
+      "file_path": "documentation/AppIntentsTesting/transientappentityexpectationcallable.md",
+      "hash": "571b60db118d10a766dd490f48d88694913ea789112f9a4798311e8fc069550b"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/appintentstesting/transientappentityexpectationcallable/dynamicallycall(withkeywordarguments:)-76dd7.json": {
+      "file_path": "documentation/AppIntentsTesting/transientappentityexpectationcallable/dynamicallycall(withkeywordarguments)-76dd7.md",
+      "hash": "2f694b6835ad87da32527ce768dd3d857d323ecad0d3fdb4f62db5da20e43944"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/appintentstesting/transientappentityexpectationcallable/dynamicallycall(withkeywordarguments:)-78p7c.json": {
+      "file_path": "documentation/AppIntentsTesting/transientappentityexpectationcallable/dynamicallycall(withkeywordarguments)-78p7c.md",
+      "hash": "61147479bd4ba82d06274b527f381ba2b440d09885c80ad20d2ecce1167ea10a"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/appintentstesting/transientappentityexpectationproviding.json": {
+      "file_path": "documentation/AppIntentsTesting/transientappentityexpectationproviding.md",
+      "hash": "ff021671530731e52c9916b27ced115daa4cf5a4673871a41d04519e39f7bf16"
+    },
     "https://developer.apple.com/tutorials/data/documentation/appintentstesting/viewannotation.json": {
       "file_path": "documentation/AppIntentsTesting/viewannotation.md",
       "hash": "9014a2b4c0745498a2f181444cc8c1bec1d8c2794a80db085afdada2dedd98e2"
@@ -1197,6 +1253,6 @@
     "render": {
       "version": 4
     },
-    "total_pages": 298
+    "total_pages": 312
   }
 }

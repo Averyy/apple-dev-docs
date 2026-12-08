@@ -4,6 +4,8 @@
 **Kind**: case  
 **Role**: Case
 
+The binding is expired.
+
 **Availability**:
 - iOS 2.0+
 - iPadOS 2.0+
@@ -22,6 +24,10 @@ case expired
 ```c
 kSecQWACTLSBindingErrorExpired
 ```
+
+## Discussion
+
+The binding is outside its validity window or exceeds the maximum accepted age.
 
 
 ---

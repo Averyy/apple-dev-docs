@@ -1,9 +1,9 @@
-# Group Property Names
+# Group property names
 
 **Framework**: Assets Library  
 **Role**: API Collection
 
-Constants for the names of group properties, used by `ALAssetsGroup/value(forProperty:)`.
+Constants for the names of group properties, used by [`valueForProperty:`](./alassetsgroup/valueforproperty_.md).
 
 ## Topics
 

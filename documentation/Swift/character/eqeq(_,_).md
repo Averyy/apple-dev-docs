@@ -35,6 +35,14 @@ Equality is the inverse of inequality. For any values `a` and `b`, `a == b` impl
 ### Comparing Characters
 - [static func != (borrowing Self, borrowing Self) -> Bool](./noteq%28_,_%29.md)
   Returns a Boolean value indicating whether two values are not equal.
+- [static func < (Character, Character) -> Bool](./op%28_,_%29.md)
+  Returns a Boolean value indicating whether the value of the first argument is less than that of the second argument.
+- [static func <= (borrowing Self, borrowing Self) -> Bool](./opeq%28_,_%29-5i1qb.md)
+  Returns a Boolean value indicating whether the value of the first argument is less than or equal to that of the second argument.
+- [static func > (borrowing Self, borrowing Self) -> Bool](./op%28_,_%29-3izqe.md)
+  Returns a Boolean value indicating whether the value of the first argument is greater than that of the second argument.
+- [static func >= (borrowing Self, borrowing Self) -> Bool](./opeq%28_,_%29-5nvyz.md)
+  Returns a Boolean value indicating whether the value of the first argument is greater than or equal to that of the second argument.
 
 
 ---

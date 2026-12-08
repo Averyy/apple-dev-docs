@@ -32,6 +32,7 @@ class MTROperationalCredentialsClusterNOCResponseParams
 - [var fabricIndex: NSNumber?](./mtroperationalcredentialsclusternocresponseparams/fabricindex.md)
 - [var statusCode: NSNumber](./mtroperationalcredentialsclusternocresponseparams/statuscode.md)
 - [var timedInvokeTimeoutMs: NSNumber?](./mtroperationalcredentialsclusternocresponseparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 
 ## Relationships
 

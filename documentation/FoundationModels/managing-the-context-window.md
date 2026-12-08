@@ -7,15 +7,13 @@ Optimize your app’s token usage when prompting a model with the Foundation Mod
 
 ## Overview
 
-When working with a model — like the default on-device foundation model — you have a fixed *context window* that limits the number of tokens the model can process in a single *session*. Apple’s on-device foundation model has a context window of 4096 tokens per session, with a token representing each word, or partial word.
-
-The size of the context window matters, because every session interaction with the model consumes input and output tokens from this window. This includes all prompts, instructions, tool definitions and their input and output, generable type schemas, and all of the model’s responses.
+When working with a model like [`SystemLanguageModel`](./systemlanguagemodel.md), you have a fixed *context window* that limits the number of tokens the model can process in a single *session*. The size of the context window matters, because every session interaction with the model consumes input and output tokens from this window. This includes all prompts, instructions, tool definitions and their input and output, generable type schemas, and all of the model’s responses.
 
 Understanding and managing the context window is essential for building reliable AI features in your app. This article covers several strategies for staying within a token budget, along with how to recover from exceeding the budget.
 
 ## Understand tokens and the context window
 
-In Latin alphabet languages such as English, a token typically represents three to four characters. For multibyte languages such as Chinese, Japanese, Korean, and Vietnamese a token typically represents one character.
+In Latin alphabet languages such as English, a token typically represents three to four characters. For multibyte languages such as Chinese, Japanese, Korean, and Vietnamese, a token typically represents one character.
 
 The context window defines the maximum number of tokens the model can process in a [`LanguageModelSession`](./languagemodelsession.md) instance. When you prompt the model using the same session, you consume more of the context window. Use [`tokenCount(for:)`](./systemlanguagemodel/tokencount%28for%29.md) to understand how many tokens your prompt, instruction, or tool uses. You can also call [`contextSize`](./systemlanguagemodel/contextsize.md) to retrieve the maximum size (in tokens) that the model supports.
 
@@ -29,7 +27,7 @@ After reaching the context size, the session can no longer process additional re
 
 ## Profile token usage in Xcode
 
-Before optimizing your token usage, it’s important to understand how your interaction with the model impacts token growth. The Foundation Models instrument in Xcode provides real-time visibility into token usage. To profile your app in Xcode:
+Before optimizing your token usage, understand how your interaction with the model impacts token growth. The Foundation Models instrument in Xcode provides real-time visibility into token usage. To profile your app in Xcode:
 
 1. Choose Product > Profile to launch Instruments.
 2. Select the Foundation Models template, then click Choose.
@@ -40,16 +38,16 @@ Before optimizing your token usage, it’s important to understand how your inte
 
 The instrument shows you exactly how many tokens each interaction uses for your app’s input and output tokens the model generates. It provides a detailed breakdown of your session requests, prompts, responses, and tool calls to help you identify opportunities for optimization, like:
 
-- Reducing the amount of tokens necessary for the prompts and instructions.
+- Reducing the number of tokens necessary for the prompts and instructions.
 - Limiting model responses to what your app needs.
-- Managing the amount of context your generable types and tools use.
+- Managing the context your generable types and tools use.
 - Identifying areas of opportunity to break a task into separate sessions with a fresh context window.
 
 For more information about profiling, see [Analyzing the runtime performance of your Foundation Models app](./analyzing-the-runtime-performance-of-your-foundation-models-app.md).
 
 ## Write concise prompts and instructions
 
-Prompts and instructions often consume the most tokens, especially in multiturn conversations. Shorter, clearer prompts not only save tokens but they often produce better results. Focus on clarity and brevity, along with:
+Prompts and instructions often consume the most tokens, especially in multiturn conversations. Shorter, clearer prompts not only save tokens, but they often produce better results. Focus on clarity and brevity, along with:
 
 - Use imperative verbs that clearly state what you want the model to do: “Generate a story about…,” or “List five reasons why…”.
 - Provide only the information the model needs for the specific task.
@@ -81,11 +79,11 @@ struct GameSettings {
 
 Generable types consume tokens in multiple ways. The framework converts each type’s structure into a JSON schema and sends that to the model.
 
-Any `@Guide` descriptions you add also consume tokens because they become part of the schema that’s sent to the model. Similar to the instructions you provide the model, these descriptions help the model understand more about your custom type but uses context to do so. To minimize token usage:
+Any `@Guide` descriptions you add also consume tokens because they become part of the schema that’s sent to the model. Similar to the instructions you provide the model, these descriptions help the model understand more about your custom type, but they use context to do so. To minimize token usage:
 
-- Keep your types simple and focused — complex type definitions consume more tokens.
+- Keep your types simple and focused; complex type definitions consume more tokens.
 - Use short, descriptive property names.
-- Use `@Guide` only where necessary. If your property names are clear, the model may not need additional guidance.
+- Use `@Guide` only where necessary. If your property names are clear, the model might not need additional guidance.
 
 The following example shows a custom type with only the properties necessary for the task and clear names that the model can infer:
 
@@ -108,7 +106,7 @@ Test Generable types without an `@Guide` macro first, then add guide annotations
 
 ## Use tool calling efficiently
 
-Like `@Generable` types, each tool call and its output consume tokens. The framework sends tool definitions — including names, descriptions, and parameters — to the model so it can decide when to call them. To use tools efficiently:
+Like `@Generable` types, each tool call and its output consume tokens. The framework sends tool definitions (including names, descriptions, and parameters) to the model so it can decide when to call them. To use tools efficiently:
 
 - Limit tool descriptions and `@Guide` annotations to short phrases.
 - Provide no more than three to five tools per request.
@@ -206,7 +204,7 @@ let finalSummary = try await finalSession.respond(to: prompt).content
 
 ## Handle context window errors
 
-Even with careful optimization, you may exceed the context window limit. This commonly occurs in open-ended conversations where people continue chatting until they reach the token limit. When your app exceeds the limit, the framework throws an [`LanguageModelError.contextSizeExceeded(_:)`](./languagemodelerror/contextsizeexceeded%28_%29.md) error and the session stops responding. When this occurs, create a new session and evaluate your user experience so people understand what happened. You can catch the error in your code, like the following example shows:
+Even with careful optimization, you might exceed the context window limit. This commonly occurs in open-ended conversations in which people continue chatting until they reach the token limit. When your app exceeds the limit, the framework throws an [`LanguageModelError.contextSizeExceeded(_:)`](./languagemodelerror/contextsizeexceeded%28_%29.md) error and the session stops responding. When this occurs, create a new session and evaluate your user experience so people understand what happened. You can catch the error in your code, like the following example shows:
 
 ```swift
 do {
@@ -232,21 +230,15 @@ func newContextualSession(with originalSession: LanguageModelSession) -> Languag
 }
 ```
 
-The first transcript entry often contains important instructions and the last entry contains the most recent context. By preserving the first and last entry, you maintain continuity while dramatically reducing token usage.
+The first transcript entry often contains important instructions and the last entry contains the most recent context. By preserving the first and last entries, you maintain continuity while dramatically reducing token usage.
 
 ## See Also
 
-### Sessions and prompts
-- [Prompting an on-device foundation model](./prompting-an-on-device-foundation-model.md)
-  Tailor your prompts to get effective results from an on-device model.
-- [Updating prompts for new model versions](./updating-prompts-for-new-model-versions.md)
-  Manage the prompts your app uses by versioning them to make the most out of model improvements.
+### Sessions
 - [class LanguageModelSession](./languagemodelsession.md)
   An object that represents a session that interacts with a language model.
 - [struct Instructions](./instructions.md)
   Details you provide that define the model’s intended behavior on prompts.
-- [struct Prompt](./prompt.md)
-  A prompt from a person to the model.
 - [struct GenerationOptions](./generationoptions.md)
   Options that control how the model generates its response to a prompt.
 - [struct ContextOptions](./contextoptions.md)

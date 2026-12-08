@@ -31,8 +31,11 @@ protocol MTRStorage : NSObjectProtocol
 
 ### Instance Methods
 - [func removeStorageData(forKey: String) -> Bool](./mtrstorage/removestoragedata%28forkey%29.md)
+  Delete the key and corresponding data.  Returns YES if the key was present, NO if the key was not present.
 - [func setStorageData(Data, forKey: String) -> Bool](./mtrstorage/setstoragedata%28_,forkey%29.md)
+  Set the data for the viven key to the given value.  Returns YES if the key was set successfully, NO otherwise.
 - [func storageData(forKey: String) -> Data?](./mtrstorage/storagedata%28forkey%29.md)
+  Get the data for the given key.  Returns nil if there is no data for the key.
 
 ## Relationships
 

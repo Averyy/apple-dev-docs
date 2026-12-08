@@ -33,7 +33,7 @@ enum MTLVisibilityResultMode : NSUInteger;
   The result records whether any samples passed depth and stencil tests.
 - [MTLVisibilityResultMode.counting](./mtlvisibilityresultmode/counting.md)
   The result records how many samples passed depth and stencil tests.
-### Initializers
+### Swift support
 - [init?(rawValue: UInt)](./mtlvisibilityresultmode/init%28rawvalue%29.md)
 
 ## Relationships

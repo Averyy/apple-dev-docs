@@ -29,7 +29,9 @@ class MTRDiagnosticLogsClusterRetrieveLogsRequestParams
 - [var intent: NSNumber](./mtrdiagnosticlogsclusterretrievelogsrequestparams/intent.md)
 - [var requestedProtocol: NSNumber](./mtrdiagnosticlogsclusterretrievelogsrequestparams/requestedprotocol.md)
 - [var serverSideProcessingTimeout: NSNumber?](./mtrdiagnosticlogsclusterretrievelogsrequestparams/serversideprocessingtimeout.md)
+  Controls how much time, in seconds, we will allow for the server to process the command.
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrdiagnosticlogsclusterretrievelogsrequestparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 - [var transferFileDesignator: String?](./mtrdiagnosticlogsclusterretrievelogsrequestparams/transferfiledesignator.md)
 
 ## Relationships

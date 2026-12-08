@@ -32,6 +32,9 @@ object DeviceInformationCommand.Command.Queries
 - `AppAnalyticsEnabled` (string): The key to determine whether the device is sharing app analytics. Requires the Device Information access right.
 
   Available: iOS 9.3+ | iPadOS 9.3+ | visionOS 1.1+ | watchOS 10+
+- `AuthenticatedTemporarySession` (string): If `true`, Authenticated Guest Mode is turned on.
+
+  Available: iOS 27.3+ | iPadOS 27.3+
 - `AutoSetupAdminAccounts` (string): The key to get the contents of [`DeviceInformationResponse.QueryResponses.AutoSetupAdminAccountsItem`](../../deviceinformationresponse/queryresponses-data.dictionary/autosetupadminaccountsitem.md), which Setup Assistant automatically creates during enrollment. Requires the Device Information access right.
 
   Available: macOS 10.11+
@@ -291,6 +294,9 @@ object DeviceInformationCommand.Command.Queries
 
   Available: iOS 14+ | iPadOS 14+ | macOS 26+ | tvOS 14+ | visionOS 2+ | watchOS 10+
 - `UDID` (string): The key to get the unique identifier of the device.
+- `UseManagedAccountPasswordAsDevicePasscode` (string): If `true`, the password of the Managed Apple Account is used as the device passcode.
+
+  Available: iOS 27.3+ | iPadOS 27.3+
 - `UserSessionTimeout` (string): The key to get the timeout interval for the user session.
 
   Available: iOS 14.5+ | iPadOS 14.5+

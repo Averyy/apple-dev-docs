@@ -26,6 +26,24 @@ var isSignalingNaN: Bool { get }
 
 Signaling NaNs typically raise the Invalid flag when used in general computing operations.
 
+## See Also
+
+### Querying a floating point value’s state
+- [var isCanonical: Bool](./iscanonical.md)
+  A Boolean value indicating whether the instance’s representation is in its canonical form.
+- [var isFinite: Bool](./isfinite.md)
+  A Boolean value indicating whether this instance is finite.
+- [var isInfinite: Bool](./isinfinite.md)
+  A Boolean value indicating whether the instance is infinite.
+- [var isNaN: Bool](./isnan.md)
+  A Boolean value indicating whether the instance is NaN (“not a number”).
+- [var isNormal: Bool](./isnormal.md)
+  A Boolean value indicating whether this instance is normal.
+- [var isSubnormal: Bool](./issubnormal.md)
+  A Boolean value indicating whether the instance is subnormal.
+- [var isZero: Bool](./iszero.md)
+  A Boolean value indicating whether the instance is equal to zero.
+
 
 ---
 

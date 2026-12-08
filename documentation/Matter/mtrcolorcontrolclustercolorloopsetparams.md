@@ -31,9 +31,11 @@ class MTRColorControlClusterColorLoopSetParams
 - [var optionsMask: NSNumber](./mtrcolorcontrolclustercolorloopsetparams/optionsmask.md)
 - [var optionsOverride: NSNumber](./mtrcolorcontrolclustercolorloopsetparams/optionsoverride.md)
 - [var serverSideProcessingTimeout: NSNumber?](./mtrcolorcontrolclustercolorloopsetparams/serversideprocessingtimeout.md)
+  Controls how much time, in seconds, we will allow for the server to process the command.
 - [var startHue: NSNumber](./mtrcolorcontrolclustercolorloopsetparams/starthue.md)
 - [var time: NSNumber](./mtrcolorcontrolclustercolorloopsetparams/time.md)
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrcolorcontrolclustercolorloopsetparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 - [var updateFlags: NSNumber](./mtrcolorcontrolclustercolorloopsetparams/updateflags.md)
 
 ## Relationships

@@ -5,6 +5,8 @@
 **Role**: Instance Method  
 **Required**: Yes
 
+Delete the key and corresponding data.  Returns YES if the key was present, NO if the key was not present.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+

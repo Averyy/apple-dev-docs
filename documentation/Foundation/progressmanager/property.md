@@ -59,6 +59,25 @@ The `Property` protocol defines custom properties that can be associated with pr
 - [ProgressManager.Properties.TotalByteCount](./properties/totalbytecount-swift.enum.md)
 - [ProgressManager.Properties.TotalFileCount](./properties/totalfilecount-swift.enum.md)
 
+## See Also
+
+### Working with progress properties
+- [subscript<P>(dynamicMember _: KeyPath<ProgressManager.Properties, P.Type>) -> Int](./subscript%28dynamicmember%29-1qb7p.md)
+  Gets or sets custom integer properties.
+- [subscript<P>(dynamicMember _: KeyPath<ProgressManager.Properties, P.Type>) -> P.Value](./subscript%28dynamicmember%29-62at9.md)
+  Gets or sets custom double properties.
+- [subscript<P>(dynamicMember _: KeyPath<ProgressManager.Properties, P.Type>) -> Duration](./subscript%28dynamicmember%29-5rw99.md)
+  Gets or sets custom duration properties.
+- [subscript<P>(dynamicMember _: KeyPath<ProgressManager.Properties, P.Type>) -> UInt64](./subscript%28dynamicmember%29-7h16n.md)
+  Gets or sets custom unsigned integer properties.
+- [subscript<P>(dynamicMember _: KeyPath<ProgressManager.Properties, P.Type>) -> UInt64](./subscript%28dynamicmember%29-8tb3b.md)
+  Gets or sets custom unsigned integer properties.
+- [subscript<P>(dynamicMember _: KeyPath<ProgressManager.Properties, P.Type>) -> String?](./subscript%28dynamicmember%29-5rh0j.md)
+  Gets or sets custom string properties.
+- [subscript<P>(dynamicMember _: KeyPath<ProgressManager.Properties, P.Type>) -> URL?](./subscript%28dynamicmember%29-7r4v2.md)
+  Gets or sets custom URL properties.
+- [ProgressManager.Properties](./properties.md)
+
 
 ---
 

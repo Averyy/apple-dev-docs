@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Requests downloading some logs
+
 **Availability**:
 - iOS 17.6+
 - iPadOS 17.6+

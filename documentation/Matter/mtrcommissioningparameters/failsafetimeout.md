@@ -4,6 +4,8 @@
 **Kind**: property  
 **Role**: Instance Property
 
+The timeout, in seconds, to set for the fail-safe when calling into the deviceAttestationDelegate and waiting for it to respond.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -23,6 +25,10 @@ var failSafeTimeout: NSNumber? { get set }
 ```objc
 @property (nonatomic, copy, nullable) NSNumber * failSafeTimeout;
 ```
+
+## Discussion
+
+If nil, the fail-safe will not be extended before calling into the deviceAttestationDelegate.
 
 
 ---

@@ -19,6 +19,15 @@
 func rounded() -> Self
 ```
 
+## See Also
+
+### Rounding
+- [func round()](./round%28%29.md)
+- [func round(FloatingPointRoundingRule)](./round%28_%29.md)
+  Rounds the value to an integral value using the specified rounding rule.
+- [func rounded(FloatingPointRoundingRule) -> Self](./rounded%28_%29.md)
+  Returns this value rounded to an integral value using the specified rounding rule.
+
 
 ---
 

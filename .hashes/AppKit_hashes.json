@@ -6,7 +6,7 @@
     },
     "https://developer.apple.com/documentation/appkit/accessibility-for-appkit": {
       "file_path": "documentation/AppKit/accessibility-for-appkit.md",
-      "hash": "c061492f13120905dab9c4c2813380758cc2f94f674be63badc467fb19b5fd9e"
+      "hash": "7e43cf36623b2b6280149612a5698bb8d47272a36c0f4d4800d4948368e41d60"
     },
     "https://developer.apple.com/documentation/appkit/accessibility-functions": {
       "file_path": "documentation/AppKit/accessibility-functions.md",
@@ -34,7 +34,7 @@
     },
     "https://developer.apple.com/documentation/appkit/adopting-gesture-recognizers-in-your-app": {
       "file_path": "documentation/AppKit/adopting-gesture-recognizers-in-your-app.md",
-      "hash": "6a9254656dfc6a18c4adf8adb2fac3513ad5d69cf67a0bafe5a21884ccead383"
+      "hash": "d3ca6aecb310a4a003fd4971f770320b75275529f36147685e1a37fc17cb3b00"
     },
     "https://developer.apple.com/documentation/appkit/adopting-the-system-text-cursor-in-custom-text-views": {
       "file_path": "documentation/AppKit/adopting-the-system-text-cursor-in-custom-text-views.md",
@@ -54,7 +54,7 @@
     },
     "https://developer.apple.com/documentation/appkit/app-and-environment": {
       "file_path": "documentation/AppKit/app-and-environment.md",
-      "hash": "84e5f73d2d89624ea3c7c5634ef417494e0fdd5ca45ae6cff6fbce957bd568c4"
+      "hash": "56023e2f55fec2f1f5cb4a10892c9cdadf776928c1ef0c688d00495d2c0ce82e"
     },
     "https://developer.apple.com/documentation/appkit/app-extensions": {
       "file_path": "documentation/AppKit/app-extensions.md",
@@ -494,7 +494,7 @@
     },
     "https://developer.apple.com/documentation/appkit/name-deprecated-symbols": {
       "file_path": "documentation/AppKit/name-deprecated-symbols.md",
-      "hash": "34446168790777e4cd9e2cd7ef9f1c2902866e3abfa105b44fab056b38b6e106"
+      "hash": "3a2d55227dcdebdebc129ed2146cff62bf98391ab0b76520b6cc714fb4b5aeac"
     },
     "https://developer.apple.com/documentation/appkit/navigating-hierarchical-data-using-outline-and-split-views": {
       "file_path": "documentation/AppKit/navigating-hierarchical-data-using-outline-and-split-views.md",
@@ -10826,23 +10826,23 @@
     },
     "https://developer.apple.com/documentation/appkit/nscloudsharingservicedelegate": {
       "file_path": "documentation/AppKit/nscloudsharingservicedelegate.md",
-      "hash": "8f57e28a3de619ce5fe3641e2177067fd7bbb4e5093c971bd871bbd0d17013c2"
+      "hash": "18ad847de3b394cf96921ed483149dd6f1310452daa2bc5228cfb10aa1f00485"
     },
     "https://developer.apple.com/documentation/appkit/nscloudsharingservicedelegate/options(for:share:)": {
       "file_path": "documentation/AppKit/nscloudsharingservicedelegate/options(for,share).md",
-      "hash": "6756db085d6ce56c5957f0287a6ed2c6dd1ba49c554b9a229a4b6a43d2119aa1"
+      "hash": "576dc214b8b5028d8ea89afb840d799d961446a82760bbdce8dc4233ebd7a1f1"
     },
     "https://developer.apple.com/documentation/appkit/nscloudsharingservicedelegate/sharingservice(_:didcompleteforitems:error:)": {
       "file_path": "documentation/AppKit/nscloudsharingservicedelegate/sharingservice(_,didcompleteforitems,error).md",
-      "hash": "fe39b4369e07a932cdaf44dc4dd9a9e20a31f4eedbf0688d7fc2c061c1455d93"
+      "hash": "882fad63f0b9ff8bc61d0276a6a61f8b4a42470ea3b39cc6d40b843e25fdc78b"
     },
     "https://developer.apple.com/documentation/appkit/nscloudsharingservicedelegate/sharingservice(_:didsave:)": {
       "file_path": "documentation/AppKit/nscloudsharingservicedelegate/sharingservice(_,didsave).md",
-      "hash": "ce109408a204a327dfaa8b09d71a1d32ebd2e06b96660c1db19a311f159abfc1"
+      "hash": "be08410ac23aa33d7a45969b15784a4acaffb07481a2b7e42b2f29a1b1568119"
     },
     "https://developer.apple.com/documentation/appkit/nscloudsharingservicedelegate/sharingservice(_:didstopsharing:)": {
       "file_path": "documentation/AppKit/nscloudsharingservicedelegate/sharingservice(_,didstopsharing).md",
-      "hash": "742e0c41d93e11b5162305d1a3ca0b24eae15a1ade6de316eb11d94994b08f11"
+      "hash": "fc1339f69fba7cfb38dc2df410c04d0297c9bf69e95a66a0bc0ddefa467cf589"
     },
     "https://developer.apple.com/documentation/appkit/nscloudsharingvalidation": {
       "file_path": "documentation/AppKit/nscloudsharingvalidation.md",
@@ -17094,7 +17094,7 @@
     },
     "https://developer.apple.com/documentation/appkit/nsdocument/share(with:completionhandler:)": {
       "file_path": "documentation/AppKit/nsdocument/share(with,completionhandler).md",
-      "hash": "48c53864815085035328475d1e2eba34fb57ec97539c2afc38f8700b45c0defb"
+      "hash": "6b57011d4d677b4ea97ec3408a814f7ffca75a7f933e4d4ed8721ff7c4dda222"
     },
     "https://developer.apple.com/documentation/appkit/nsdocument/shouldchangeprintinfo(_:)": {
       "file_path": "documentation/AppKit/nsdocument/shouldchangeprintinfo(_).md",
@@ -32038,7 +32038,7 @@
     },
     "https://developer.apple.com/documentation/appkit/nspreviewrepresentableactivityitem": {
       "file_path": "documentation/AppKit/nspreviewrepresentableactivityitem.md",
-      "hash": "eb3b79d462f7122c7ec96d955c5991500ac0a5450d499d4a9115edb9b9cd19f4"
+      "hash": "6a9b9a75ad2266cd20503ead834c025b99d9cb2b0c28b4e576c6ccb2d2b8aa12"
     },
     "https://developer.apple.com/documentation/appkit/nspreviewrepresentableactivityitem/iconprovider": {
       "file_path": "documentation/AppKit/nspreviewrepresentableactivityitem/iconprovider.md",
@@ -36362,7 +36362,7 @@
     },
     "https://developer.apple.com/documentation/appkit/nsservicesmenurequestor": {
       "file_path": "documentation/AppKit/nsservicesmenurequestor.md",
-      "hash": "6bfb4afc3d94dd9949b5a748f6ed79d779da50bc8670865c32e4b0a00bfcc174"
+      "hash": "0e4bc8c4cc1a893b9b42a21d461b9d0fb726de4f810e05f063e4ef14d23b2b0f"
     },
     "https://developer.apple.com/documentation/appkit/nsservicesmenurequestor/readselection(from:)": {
       "file_path": "documentation/AppKit/nsservicesmenurequestor/readselection(from).md",
@@ -36430,243 +36430,243 @@
     },
     "https://developer.apple.com/documentation/appkit/nssharingservice": {
       "file_path": "documentation/AppKit/nssharingservice.md",
-      "hash": "69af5b28a1bf5259cf8cfc987a4f78584b2c5df6116e268422548d699ed963c8"
+      "hash": "397e4e83bc7e2a21d46f457a0fdad7d3ecee14a771d8ccd5fe631705788062ca"
     },
     "https://developer.apple.com/documentation/appkit/nssharingservice/accountname": {
       "file_path": "documentation/AppKit/nssharingservice/accountname.md",
-      "hash": "043e08b48e549aab6697d4411ce08cc2fd27c6b94d977e6e0ba09dfbfa34ea15"
+      "hash": "641a1247d0ed0e2b72150ac3c78a3b53b0da73abc912a4f152c06246e1b14991"
     },
     "https://developer.apple.com/documentation/appkit/nssharingservice/alternateimage": {
       "file_path": "documentation/AppKit/nssharingservice/alternateimage.md",
-      "hash": "84e8113f7199d48e5668eb8854262cc4362a87755dd5ea1158acd89475f7a93a"
+      "hash": "49354a247f624b067fde9958c043773ad495d155f0b66d00d794907de9c740a3"
     },
     "https://developer.apple.com/documentation/appkit/nssharingservice/attachmentfileurls": {
       "file_path": "documentation/AppKit/nssharingservice/attachmentfileurls.md",
-      "hash": "e1421d07752430c294d5430b62f957efa926748858bfb2863057eba23149e29d"
+      "hash": "100d1c743e08f50ff5e8a16f85b683f5a5659e3a183483377989545bf2f0b004"
     },
     "https://developer.apple.com/documentation/appkit/nssharingservice/canperform(withitems:)": {
       "file_path": "documentation/AppKit/nssharingservice/canperform(withitems).md",
-      "hash": "7e9c088d66c213c8d1ec52121faa2f746781d79c2ffc0560711025a0ffdb33f5"
+      "hash": "4968d9032313c49e4f2c07682529d40cdf472c3dc6243bbe9d16edf33b5911d4"
     },
     "https://developer.apple.com/documentation/appkit/nssharingservice/cloudkitoptions": {
       "file_path": "documentation/AppKit/nssharingservice/cloudkitoptions.md",
-      "hash": "53c5a0b95e5e8a6debe8f18b7992e558be2f2a0ec53793b0251e5caf906b0025"
+      "hash": "522fb42b8ceb8338030ad13318ee31f6a3aedb7aa4f1f9fd64d94c8b40306c2b"
     },
     "https://developer.apple.com/documentation/appkit/nssharingservice/cloudkitoptions/allowprivate": {
       "file_path": "documentation/AppKit/nssharingservice/cloudkitoptions/allowprivate.md",
-      "hash": "b7540db141cac65089789b50bcc27258553122157a7a34ce87ad28b8bbd7fb22"
+      "hash": "2e428aeb2e81e1cd18962243abb1488603ed209a35990fe82e88cccad551eaaa"
     },
     "https://developer.apple.com/documentation/appkit/nssharingservice/cloudkitoptions/allowpublic": {
       "file_path": "documentation/AppKit/nssharingservice/cloudkitoptions/allowpublic.md",
-      "hash": "04bd8c00d4657347cd5c827bf163a4a20218d703f13cb5dac50e4866101a0858"
+      "hash": "da46369285bffa730f1c81b873e2616046b71d6207541dc5bff3ea330cb4eb71"
     },
     "https://developer.apple.com/documentation/appkit/nssharingservice/cloudkitoptions/allowreadonly": {
       "file_path": "documentation/AppKit/nssharingservice/cloudkitoptions/allowreadonly.md",
-      "hash": "f6a9b58faf136140960ad5a31be97dd97d5b414e70bd008319bcc8921471ccd2"
+      "hash": "e35a916907fb2b27b57331dba0b924c79609d986f47ea18b3aa408c0a7eca0ef"
     },
     "https://developer.apple.com/documentation/appkit/nssharingservice/cloudkitoptions/allowreadwrite": {
       "file_path": "documentation/AppKit/nssharingservice/cloudkitoptions/allowreadwrite.md",
-      "hash": "1430ea087894897e06ab92e8087e04804adc036865a109cd78647883c300097d"
+      "hash": "ba6da4c35b5cbe65081c9bf51f15330a3d2ad97d6b5c8bcc204f48006cd0daa5"
     },
     "https://developer.apple.com/documentation/appkit/nssharingservice/cloudkitoptions/init(rawvalue:)": {
       "file_path": "documentation/AppKit/nssharingservice/cloudkitoptions/init(rawvalue).md",
-      "hash": "9d8a26f42cfd7774cd6f96d23dd0ad28d78a472009afc999dcd62cd513b3a5bb"
+      "hash": "42fda933ad5681297de6c1dc227876593ee451c86a7128f4eaf007e6deb9ee54"
     },
     "https://developer.apple.com/documentation/appkit/nssharingservice/cloudkitoptions/standard": {
       "file_path": "documentation/AppKit/nssharingservice/cloudkitoptions/standard.md",
-      "hash": "cb8ca32b5793c269abeb89d25750def5518b39e160c44a20d6113f300b1b0763"
+      "hash": "f9d4e6f455b729ea0ded333abd54c1d6199343012ecc88fe266364d1af33deac"
     },
     "https://developer.apple.com/documentation/appkit/nssharingservice/delegate": {
       "file_path": "documentation/AppKit/nssharingservice/delegate.md",
-      "hash": "e5f836d232f01af7ec392fd0e4373ae9c3b4d5a77490b2744c3c2214be6a12fd"
+      "hash": "5dbc5cce1c8d6d9284f20a77bda1232e1d9c7f68cdc483ee394f49c5f130d1c6"
     },
     "https://developer.apple.com/documentation/appkit/nssharingservice/image": {
       "file_path": "documentation/AppKit/nssharingservice/image.md",
-      "hash": "6c3d9f82dbdf145681718b79b061f5f40dee8e1fac7b79a18752d293eafa127e"
+      "hash": "d1e10307fd410fa2035dde310d7aa3c4a9dbf45d35c6a68bbefa7fcd028c1576"
     },
     "https://developer.apple.com/documentation/appkit/nssharingservice/init(named:)": {
       "file_path": "documentation/AppKit/nssharingservice/init(named).md",
-      "hash": "658d46e9739f22716d468e59b5bf7e2080e7d10fb3d1bc5aca60ded056889858"
+      "hash": "74d19fbdf2004dc9a261a90125c51d0ebef76f63e3d4126ac3ddcbd628218ef8"
     },
     "https://developer.apple.com/documentation/appkit/nssharingservice/init(title:image:alternateimage:handler:)": {
       "file_path": "documentation/AppKit/nssharingservice/init(title,image,alternateimage,handler).md",
-      "hash": "188c793c236244615de0e3abe568f0384983e229c7a870997d614e77cad95bd7"
+      "hash": "672c59511b52b40bf81622bcea7376c7b140a0e617fb70a6194e88b2c1aff9d3"
     },
     "https://developer.apple.com/documentation/appkit/nssharingservice/menuitemtitle": {
       "file_path": "documentation/AppKit/nssharingservice/menuitemtitle.md",
-      "hash": "627491fb6b9838223d356f612ec51c4250666b8148893ffda5958a75d2e5fd12"
+      "hash": "b71e65b521f37fb733aadf3d7015ca17980285bf9fad384a49c1d0a728ff5c36"
     },
     "https://developer.apple.com/documentation/appkit/nssharingservice/messagebody": {
       "file_path": "documentation/AppKit/nssharingservice/messagebody.md",
-      "hash": "f5d7e940101698ff1fc562b19d6d7e36c5a52ab204a56f8b47c2fb8fc2188f9c"
+      "hash": "c0fa2d9eaac2ef0f093decb9e5573b7dec8cdcd1c825516f34e8ce11376f9b67"
     },
     "https://developer.apple.com/documentation/appkit/nssharingservice/name": {
       "file_path": "documentation/AppKit/nssharingservice/name.md",
-      "hash": "21a39a68bb1f4dba8338765236dba615d50360db206f4272249bf61957acb1e0"
+      "hash": "937fda7034fceab33f3638c95bdedd0ae5bbc10a4a9b3811081a6b8e5fda6ec2"
     },
     "https://developer.apple.com/documentation/appkit/nssharingservice/name/addtoaperture": {
       "file_path": "documentation/AppKit/nssharingservice/name/addtoaperture.md",
-      "hash": "874367f76f2061b149b1391b99c7d5de5baa352c125452e3f3b3b83203dfdae2"
+      "hash": "42fb6098ec235223ff006b0219735c54929b617dc5593acf1988a386826ef4fe"
     },
     "https://developer.apple.com/documentation/appkit/nssharingservice/name/addtoiphoto": {
       "file_path": "documentation/AppKit/nssharingservice/name/addtoiphoto.md",
-      "hash": "ba6825c4c0ff3f6475be0430340ce6d55996660fdf853cd37e69d230ce48d611"
+      "hash": "bdccdca4151d17bb3a55eefd27463f7d883417cbe0885cbfed0ea86590b2e86c"
     },
     "https://developer.apple.com/documentation/appkit/nssharingservice/name/addtosafarireadinglist": {
       "file_path": "documentation/AppKit/nssharingservice/name/addtosafarireadinglist.md",
-      "hash": "226d685e39d3c6272bee1a6075f81a6e500cf70853d63100385f2b8458b7eb88"
+      "hash": "2166c1c69db4930ca82782bf298e631e450ddcaec55f28f44e1178c22128f701"
     },
     "https://developer.apple.com/documentation/appkit/nssharingservice/name/cloudsharing": {
       "file_path": "documentation/AppKit/nssharingservice/name/cloudsharing.md",
-      "hash": "6437e06af9eaffec4dd6c969dffa8566c618d90bae050ae00feb6eb22802c5dd"
+      "hash": "d90cf05a7181ec4e560a5e3ffd50b9a4bf3137f0a90923e6e6367418a14afc6a"
     },
     "https://developer.apple.com/documentation/appkit/nssharingservice/name/composeemail": {
       "file_path": "documentation/AppKit/nssharingservice/name/composeemail.md",
-      "hash": "8591f9bbfc421f6901ae176e455712f6a1e4ece69b337bb7bd7a7195bfb8bdb9"
+      "hash": "0fb53ede3f7ab2a5ddc5727ac6dc83a7efdb7cfc818d7e5fbc6de0671ad53d36"
     },
     "https://developer.apple.com/documentation/appkit/nssharingservice/name/composemessage": {
       "file_path": "documentation/AppKit/nssharingservice/name/composemessage.md",
-      "hash": "d548afeaae50236a38b2674e040116c68cfd259c0f3b1b8fee3359b52f3e333c"
+      "hash": "fbf28dde365b4efea7e70d605d4470d7ddd8992087e6589fed99b1e1e6534b7e"
     },
     "https://developer.apple.com/documentation/appkit/nssharingservice/name/init(_:)": {
       "file_path": "documentation/AppKit/nssharingservice/name/init(_).md",
-      "hash": "dc6a2eb78b54f80fd4dfc03c44a1d7cbd867d4c33f49be430db2ade44c388051"
+      "hash": "7c13497557e25b7a3d236a5eb7f49ed79b56cedb8d275aeb076b0c87950db7dc"
     },
     "https://developer.apple.com/documentation/appkit/nssharingservice/name/init(rawvalue:)": {
       "file_path": "documentation/AppKit/nssharingservice/name/init(rawvalue).md",
-      "hash": "3c328237f1411b84368f5f91cac2630b84f6a1d7103f471cf4284d6e52558903"
+      "hash": "7093da332669e19d991d54e4db22397d179e3cb76d356a30479deb96729badeb"
     },
     "https://developer.apple.com/documentation/appkit/nssharingservice/name/postimageonflickr": {
       "file_path": "documentation/AppKit/nssharingservice/name/postimageonflickr.md",
-      "hash": "6f5164b20d0b1ce84ff4ec6dae80c5390c7ffd07dbb6e9db5d0d5097aafd9df7"
+      "hash": "a04630be4264f644c0f714b3bc8dc92211508ab02e721c30371bcbbafa0fdee7"
     },
     "https://developer.apple.com/documentation/appkit/nssharingservice/name/postonfacebook": {
       "file_path": "documentation/AppKit/nssharingservice/name/postonfacebook.md",
-      "hash": "fa8c7c6ef0089909faabf7009a28dbc8308ab908b281028b8a34873244be24e2"
+      "hash": "25e697ec178989381448d1206ec1e8d566ec4c5fea6d3e639a5c5575a8264f30"
     },
     "https://developer.apple.com/documentation/appkit/nssharingservice/name/postonlinkedin": {
       "file_path": "documentation/AppKit/nssharingservice/name/postonlinkedin.md",
-      "hash": "dfba2dd16f1be2312fe8490f67852346af6fc6ae70390311016d24389660ea70"
+      "hash": "126631a75235280c6d6f2d7cd77ca90d952ba93ee9d1fba107eea4ec324ab3e8"
     },
     "https://developer.apple.com/documentation/appkit/nssharingservice/name/postonsinaweibo": {
       "file_path": "documentation/AppKit/nssharingservice/name/postonsinaweibo.md",
-      "hash": "2e5e282b055c868017b45463359969c30f19d8f8e9205afcf48a16e10c4ea5ef"
+      "hash": "ee46aab55213ef86bec1b9ed8c4369cd45d568faa1aea800a7f2dcd75762c43f"
     },
     "https://developer.apple.com/documentation/appkit/nssharingservice/name/postontencentweibo": {
       "file_path": "documentation/AppKit/nssharingservice/name/postontencentweibo.md",
-      "hash": "2dc05951cfac0e764a307fd0d36f8131fc8ca8ae2bbcfe75e794c12aa5fdcd6c"
+      "hash": "2997c8506e2ba76cd73f06f124762a4d54a968705037ba863046dafbec0b19f4"
     },
     "https://developer.apple.com/documentation/appkit/nssharingservice/name/postontwitter": {
       "file_path": "documentation/AppKit/nssharingservice/name/postontwitter.md",
-      "hash": "20be182d35852e65068a546661843275bc90110c2525354fd51a25eafa1b99f2"
+      "hash": "48793d6c2ce7a25e134491c05bd0e29453c625f86ffa8b46ba436a05a4ba8b98"
     },
     "https://developer.apple.com/documentation/appkit/nssharingservice/name/postvideoontudou": {
       "file_path": "documentation/AppKit/nssharingservice/name/postvideoontudou.md",
-      "hash": "e1935bb1950be6cb623e96c36f646bb311ac7dc10e005fc45af92839d70db8c3"
+      "hash": "5b10111ad24816de59e63629ec0b4c31075d5d30fb2b27a43b71b79597e9dcb8"
     },
     "https://developer.apple.com/documentation/appkit/nssharingservice/name/postvideoonvimeo": {
       "file_path": "documentation/AppKit/nssharingservice/name/postvideoonvimeo.md",
-      "hash": "7d09eb336a60f7ddfe4419548d25ea2233329911d596b0bc317ed60248965364"
+      "hash": "b77fe843c269da2901c752e7afcb97f494d5969edf17e36bdeca34d32af37241"
     },
     "https://developer.apple.com/documentation/appkit/nssharingservice/name/postvideoonyouku": {
       "file_path": "documentation/AppKit/nssharingservice/name/postvideoonyouku.md",
-      "hash": "cc9dd289afd0ebfd4b186996bf444ab0edb32f7047b68dc1fc63e973e5a0f331"
+      "hash": "f7d81d850930af01cc3e1c3bc54cb47b0ca4f4a802c262542c2d4d2064b35490"
     },
     "https://developer.apple.com/documentation/appkit/nssharingservice/name/sendviaairdrop": {
       "file_path": "documentation/AppKit/nssharingservice/name/sendviaairdrop.md",
-      "hash": "6d6594054659b387e9b0c9d804807e646c9ece57691a57e03685ebe545ad033a"
+      "hash": "aa2037e1a5cf1883604a7d12e90574c70149d3c68e0359a3390786bfe244cec5"
     },
     "https://developer.apple.com/documentation/appkit/nssharingservice/name/useasdesktoppicture": {
       "file_path": "documentation/AppKit/nssharingservice/name/useasdesktoppicture.md",
-      "hash": "904b486bb472d38e6841521e90ef11bead6a5ed0c8ecd6c156e44f8b7ca7ca78"
+      "hash": "9d150820978ab83f86dba02cdebb90c42352709808c492dde03dce459539d873"
     },
     "https://developer.apple.com/documentation/appkit/nssharingservice/name/useasfacebookprofileimage": {
       "file_path": "documentation/AppKit/nssharingservice/name/useasfacebookprofileimage.md",
-      "hash": "3bbe2984bed27cc91b3530c588bd4e95bcb7dbee822e5bc82156034957a5b34a"
+      "hash": "fa71394e55ec9ea3556d3ece33f4e5d9c10bbe2ca55a9b137ff37ae3bfbec394"
     },
     "https://developer.apple.com/documentation/appkit/nssharingservice/name/useaslinkedinprofileimage": {
       "file_path": "documentation/AppKit/nssharingservice/name/useaslinkedinprofileimage.md",
-      "hash": "bf1125db735ced65fcec27ecb75749b5a10eba30cce105734890818056cd82d6"
+      "hash": "74d9dfe752db056e19c51dce3c0f9724db3060c4c03500a6138b8529b27d37b3"
     },
     "https://developer.apple.com/documentation/appkit/nssharingservice/name/useastwitterprofileimage": {
       "file_path": "documentation/AppKit/nssharingservice/name/useastwitterprofileimage.md",
-      "hash": "cc69affd81347f2ee1e296f4d747414b2fb66a9a49764cc7dff8939c4540be4d"
+      "hash": "bbc8c011f14bd1b4b97bfd692968a27bf0bb782cc5fd30441c1051d399be4185"
     },
     "https://developer.apple.com/documentation/appkit/nssharingservice/perform(withitems:)": {
       "file_path": "documentation/AppKit/nssharingservice/perform(withitems).md",
-      "hash": "7010e0aa308ca1d88c6bfae307364354156a78b2577392bbc88c5e4a036f1663"
+      "hash": "ddb1da714f272376ef234bfa365fce4d470f61f3ce4e89986a6640e84857b4aa"
     },
     "https://developer.apple.com/documentation/appkit/nssharingservice/permanentlink": {
       "file_path": "documentation/AppKit/nssharingservice/permanentlink.md",
-      "hash": "fc9384148ea58744b3eaf29f0c1b583945c558d03c9db3e21f9ee13f449a3e8c"
+      "hash": "f5dc620a41da27c2c65c4b8683e1ab2e9f7d699a1a002b27af5785e7789135cc"
     },
     "https://developer.apple.com/documentation/appkit/nssharingservice/recipients": {
       "file_path": "documentation/AppKit/nssharingservice/recipients.md",
-      "hash": "e58324da4899c83f4bf870e87b953e76fd406ee9aefab93379389c026edf72de"
+      "hash": "bb145eccb2870a1991dd9c8940397770b7c415534334ef08b15f49d7859ae5a2"
     },
     "https://developer.apple.com/documentation/appkit/nssharingservice/sharingcontentscope": {
       "file_path": "documentation/AppKit/nssharingservice/sharingcontentscope.md",
-      "hash": "18d56ac0d44c6320ab44511ebd316a3f2720c2bb640087d91a44ef6d06c08164"
+      "hash": "114096ff2295bae80bc07c61491ecaf101a9ec856b8a10a59bf5470f885a096b"
     },
     "https://developer.apple.com/documentation/appkit/nssharingservice/sharingcontentscope/full": {
       "file_path": "documentation/AppKit/nssharingservice/sharingcontentscope/full.md",
-      "hash": "c7e2a5cd37c781fde772608a09ddb43782fdd79bc7ae761c42dd9127cdcec20b"
+      "hash": "37caabc040e1a8582ea16e0fc9086614e066e356397ba88a9329d1695eaad979"
     },
     "https://developer.apple.com/documentation/appkit/nssharingservice/sharingcontentscope/init(rawvalue:)": {
       "file_path": "documentation/AppKit/nssharingservice/sharingcontentscope/init(rawvalue).md",
-      "hash": "47e3c6914105502acb5b707f0a3c2ad1ebcebab565aaa81cddff714eed73e3b7"
+      "hash": "d369ec21e655c9d016789e6685a5f380deeb7fd96b5eb962ef6154d897f221cd"
     },
     "https://developer.apple.com/documentation/appkit/nssharingservice/sharingcontentscope/item": {
       "file_path": "documentation/AppKit/nssharingservice/sharingcontentscope/item.md",
-      "hash": "b6ccde2180c17888167ed46b878d878f45694d42c433e5cfbbbf968fc0c168ae"
+      "hash": "ecb2de005ce343c81263122be79603b758a5265357615e3d520e377c11e971e0"
     },
     "https://developer.apple.com/documentation/appkit/nssharingservice/sharingcontentscope/partial": {
       "file_path": "documentation/AppKit/nssharingservice/sharingcontentscope/partial.md",
-      "hash": "ac188d2a524c63d57fcb202aa637be161a764407f1b6f0e3d720d9a6403b1d34"
+      "hash": "ba56ddd0e54b4c432e0546519670ecc1bdad047a1a933108fea2229fabb1ebbd"
     },
     "https://developer.apple.com/documentation/appkit/nssharingservice/sharingservices(foritems:)": {
       "file_path": "documentation/AppKit/nssharingservice/sharingservices(foritems).md",
-      "hash": "f2d653e7d65262633f16f1d78a7782426419d7c9b156abbcde8e9e066801026f"
+      "hash": "cb8923525bcc7161f5de2978ccdbf18fbdcc68454e2085c6d4abb2f950bbfd06"
     },
     "https://developer.apple.com/documentation/appkit/nssharingservice/subject": {
       "file_path": "documentation/AppKit/nssharingservice/subject.md",
-      "hash": "302476af6a51e26ef97b58e139b30e36e263b2bd3430acaefda7f5e6be69f2c3"
+      "hash": "ecbcb20b1cee317bdbfca82c3de08a9600b8b4842517cedb6832d8a617ae08a7"
     },
     "https://developer.apple.com/documentation/appkit/nssharingservice/title": {
       "file_path": "documentation/AppKit/nssharingservice/title.md",
-      "hash": "efc4049c1914fc7a38e64309a14a4ad69fa2ae54a1d2e149837bbc63a9a28176"
+      "hash": "104c50c2dd20eb2807a2004b39efac99ac01e88e15f49532054e7ea3de7c487b"
     },
     "https://developer.apple.com/documentation/appkit/nssharingservicedelegate": {
       "file_path": "documentation/AppKit/nssharingservicedelegate.md",
-      "hash": "58bea9aa008153dc128b110a5a4704c371ab43d69b6f1bb85d93eea6e16eca8e"
+      "hash": "4dec5467726646de75a9aacc9ced73cf59d48461f596b7f46ff1c791f57dffc6"
     },
     "https://developer.apple.com/documentation/appkit/nssharingservicedelegate/anchoringview(for:showrelativeto:preferrededge:)": {
       "file_path": "documentation/AppKit/nssharingservicedelegate/anchoringview(for,showrelativeto,preferrededge).md",
-      "hash": "7451048b554d193c55f83abcb75f53f2bfc0f0e0a2f7f033671a722495bb44b9"
+      "hash": "043964681cae383516e125926d8a6aa781f33160169cba603b65d001da0125b5"
     },
     "https://developer.apple.com/documentation/appkit/nssharingservicedelegate/sharingservice(_:didfailtoshareitems:error:)": {
       "file_path": "documentation/AppKit/nssharingservicedelegate/sharingservice(_,didfailtoshareitems,error).md",
-      "hash": "70d990c5ec85776b18be0ebbfeea086c416110435dde2c1d3acb841da6071add"
+      "hash": "81349568b508f7c4482a86117f8e7ecce1db85ef2a6ba349a95b1eb25647c666"
     },
     "https://developer.apple.com/documentation/appkit/nssharingservicedelegate/sharingservice(_:didshareitems:)": {
       "file_path": "documentation/AppKit/nssharingservicedelegate/sharingservice(_,didshareitems).md",
-      "hash": "f1bdee614e8926d56f6b5eb4302eda489b555a0bd3867abe8a52af92b45dd37f"
+      "hash": "b2602f9b38ae813bd7f92fd9206ae8e0d746d264d96796e3804a66de90baff5d"
     },
     "https://developer.apple.com/documentation/appkit/nssharingservicedelegate/sharingservice(_:sourceframeonscreenforshareitem:)": {
       "file_path": "documentation/AppKit/nssharingservicedelegate/sharingservice(_,sourceframeonscreenforshareitem).md",
-      "hash": "836cf44e5eed6e5857548ece1981ae8f13cb560ec920543947b674ee80a7a727"
+      "hash": "ead78e0a3da1e5eb2ed9c47a2d5c2cc973036f2c061bcc329c91a810ad51eb42"
     },
     "https://developer.apple.com/documentation/appkit/nssharingservicedelegate/sharingservice(_:sourcewindowforshareitems:sharingcontentscope:)": {
       "file_path": "documentation/AppKit/nssharingservicedelegate/sharingservice(_,sourcewindowforshareitems,sharingcontentscope).md",
-      "hash": "2f787ed793e6a6cf54e59b65b11760ac58244d41d6ffe3b94e25ac3848224da2"
+      "hash": "64127dfe11ddfe85ea0122be7d8ecd75033f201617c88bdb3f8e465871601f20"
     },
     "https://developer.apple.com/documentation/appkit/nssharingservicedelegate/sharingservice(_:transitionimageforshareitem:contentrect:)": {
       "file_path": "documentation/AppKit/nssharingservicedelegate/sharingservice(_,transitionimageforshareitem,contentrect).md",
-      "hash": "063f974255d1bf98d4d16a914891d784d5aea0e881da8626882b00b8388c6669"
+      "hash": "5e59f8be226f27ac591858f92498b545fabf08b312bd6cc44b09a13b343e0d77"
     },
     "https://developer.apple.com/documentation/appkit/nssharingservicedelegate/sharingservice(_:willshareitems:)": {
       "file_path": "documentation/AppKit/nssharingservicedelegate/sharingservice(_,willshareitems).md",
-      "hash": "218d856175e39a0262d0eb75c621720990d1e2fb9838f6e9ae71ce11a42db21f"
+      "hash": "fabf0ecb06f7dd3d667c6997794342a2cac143f7db8e96283b70ee45e304cef4"
     },
     "https://developer.apple.com/documentation/appkit/nssharingserviceerrormaximum": {
       "file_path": "documentation/AppKit/nssharingserviceerrormaximum.md",
@@ -36682,7 +36682,7 @@
     },
     "https://developer.apple.com/documentation/appkit/nssharingservicepicker": {
       "file_path": "documentation/AppKit/nssharingservicepicker.md",
-      "hash": "e999845eaf627ee0a9d8e876a5f497e22f594e56399aebe69f4cd92c3277e7f8"
+      "hash": "75903dbf60ca473b9d140aead2d457ae9c6ce48023b0dc2c1a709941389790db"
     },
     "https://developer.apple.com/documentation/appkit/nssharingservicepicker/close()": {
       "file_path": "documentation/AppKit/nssharingservicepicker/close().md",
@@ -36762,15 +36762,15 @@
     },
     "https://developer.apple.com/documentation/appkit/nssharingservicepickerdelegate/sharingservicepicker(_:delegatefor:)": {
       "file_path": "documentation/AppKit/nssharingservicepickerdelegate/sharingservicepicker(_,delegatefor).md",
-      "hash": "ee6f9c480f70a013bebd385f46fdc7b405f929d92358602d5114a5631feee3a7"
+      "hash": "f25e96631ec6436a6303fde26491bb2057ee228913ea3dece6065c5145e871aa"
     },
     "https://developer.apple.com/documentation/appkit/nssharingservicepickerdelegate/sharingservicepicker(_:didchoose:)": {
       "file_path": "documentation/AppKit/nssharingservicepickerdelegate/sharingservicepicker(_,didchoose).md",
-      "hash": "d6dc7803a1370263583f3d9ed8b52c95ee82270fc2c5e710744eff71d47f3e5b"
+      "hash": "3c163ba8d7cf9d53a709340bdaae5aaaa29f9ae430fcccf76f96c7f955062983"
     },
     "https://developer.apple.com/documentation/appkit/nssharingservicepickerdelegate/sharingservicepicker(_:sharingservicesforitems:proposedsharingservices:)": {
       "file_path": "documentation/AppKit/nssharingservicepickerdelegate/sharingservicepicker(_,sharingservicesforitems,proposedsharingservices).md",
-      "hash": "876f4d70febc63030f3b8f7e069bd74b3a20bc56a90fac06996b203f36b33825"
+      "hash": "6729f77254f958eb7d5aba2b522a3d04dbb02c9cf05c485158ae19dd7129db1a"
     },
     "https://developer.apple.com/documentation/appkit/nssharingservicepickerdelegate/sharingservicepickercollaborationmoderestrictions(_:)": {
       "file_path": "documentation/AppKit/nssharingservicepickerdelegate/sharingservicepickercollaborationmoderestrictions(_).md",
@@ -36778,7 +36778,7 @@
     },
     "https://developer.apple.com/documentation/appkit/nssharingservicepickertoolbaritem": {
       "file_path": "documentation/AppKit/nssharingservicepickertoolbaritem.md",
-      "hash": "c99cabfbff08d9ae4eb1fb90de6515514b4aca2e7440d9b8a65adeecef581448"
+      "hash": "89552a54d4adef3610f23be178d630cc2e3015bfd94dad8fd8a5a2c850cf133a"
     },
     "https://developer.apple.com/documentation/appkit/nssharingservicepickertoolbaritem/activityitemsconfiguration": {
       "file_path": "documentation/AppKit/nssharingservicepickertoolbaritem/activityitemsconfiguration.md",
@@ -43610,7 +43610,7 @@
     },
     "https://developer.apple.com/documentation/appkit/nstextfieldcell": {
       "file_path": "documentation/AppKit/nstextfieldcell.md",
-      "hash": "f2ed2b7c504877db45799ae622f1b31160bfcca9607acb0509e4b683285fde58"
+      "hash": "821b5402f5182c2ecbc1f051dd8038e60d6f08c81c4973ef74a96ce23a09dfb3"
     },
     "https://developer.apple.com/documentation/appkit/nstextfieldcell/allowedinputsourcelocales": {
       "file_path": "documentation/AppKit/nstextfieldcell/allowedinputsourcelocales.md",
@@ -51602,7 +51602,7 @@
     },
     "https://developer.apple.com/documentation/appkit/nswindow": {
       "file_path": "documentation/AppKit/nswindow.md",
-      "hash": "389d4b7cc289f3f337ce43f3f2c0316bbb2f55a2fd98ec2bf693c1d4142625ac"
+      "hash": "6f2b92c1e3f38cdad7d0a0183ae68760478dc7900cf32953319c0d5b00af756c"
     },
     "https://developer.apple.com/documentation/appkit/nswindow-deprecated-symbols": {
       "file_path": "documentation/AppKit/nswindow-deprecated-symbols.md",
@@ -52038,7 +52038,7 @@
     },
     "https://developer.apple.com/documentation/appkit/nswindow/currentevent": {
       "file_path": "documentation/AppKit/nswindow/currentevent.md",
-      "hash": "0edfb767b10eff4c5e07c91df0f4c4a023c5a27fc4222f7d7f7ef705200268ba"
+      "hash": "3400e01feda71a52526b78cd36b5804845dfcb7395566afafd83344c8a80d0e8"
     },
     "https://developer.apple.com/documentation/appkit/nswindow/datawitheps(inside:)": {
       "file_path": "documentation/AppKit/nswindow/datawitheps(inside).md",
@@ -52470,7 +52470,7 @@
     },
     "https://developer.apple.com/documentation/appkit/nswindow/disablesdirecttouchsystemgestures": {
       "file_path": "documentation/AppKit/nswindow/disablesdirecttouchsystemgestures.md",
-      "hash": "124f33b907177f207194d00ec6d0b09ff6c3f5512f55d904ca45ecca1626c6e7"
+      "hash": "da577a7b8889514211b4cca72843435acbd57e59ca5b971878e7e3a90c9f9f14"
     },
     "https://developer.apple.com/documentation/appkit/nswindow/disablesnapshotrestoration()": {
       "file_path": "documentation/AppKit/nswindow/disablesnapshotrestoration().md",
@@ -52486,7 +52486,7 @@
     },
     "https://developer.apple.com/documentation/appkit/nswindow/discardevents(matching:before:)": {
       "file_path": "documentation/AppKit/nswindow/discardevents(matching,before).md",
-      "hash": "4f2896834cd77e6045e63db06725a82e2bfb133efe8f72f7bb82db123e89abad"
+      "hash": "580f6bddd2853802aa7d704c85c841f9bbdcd3599acbc45631e7821f76272d87"
     },
     "https://developer.apple.com/documentation/appkit/nswindow/display()": {
       "file_path": "documentation/AppKit/nswindow/display().md",
@@ -52898,11 +52898,11 @@
     },
     "https://developer.apple.com/documentation/appkit/nswindow/nextevent(matching:)": {
       "file_path": "documentation/AppKit/nswindow/nextevent(matching).md",
-      "hash": "99ab6f250399360809da97063fecca7182b687f31012852d4165aa4a8b8ea323"
+      "hash": "b1de6849083913faefe0603df54fca159e1754e087db580baa00a3cd7d05f0af"
     },
     "https://developer.apple.com/documentation/appkit/nswindow/nextevent(matching:until:inmode:dequeue:)": {
       "file_path": "documentation/AppKit/nswindow/nextevent(matching,until,inmode,dequeue).md",
-      "hash": "11729c43bab18ec4cb91212ddb743cf43e55bd0ca67c90202f149890c7a36dd9"
+      "hash": "3ea2003c43044edd1f4e5f5f257a5d0100146ff0b6b0ed8c152798fc9fbfc30c"
     },
     "https://developer.apple.com/documentation/appkit/nswindow/numberlistoptions": {
       "file_path": "documentation/AppKit/nswindow/numberlistoptions.md",
@@ -53014,7 +53014,7 @@
     },
     "https://developer.apple.com/documentation/appkit/nswindow/postevent(_:atstart:)": {
       "file_path": "documentation/AppKit/nswindow/postevent(_,atstart).md",
-      "hash": "7a1317e879b163d95b0d04a0ca36c81d41bb094b770c06a7d2d666ea35e119b3"
+      "hash": "bf9e7406276b51171c82b6f29372824cb9ceaec87f53c4e0043ac29b559c08dc"
     },
     "https://developer.apple.com/documentation/appkit/nswindow/preferredbackinglocation": {
       "file_path": "documentation/AppKit/nswindow/preferredbackinglocation.md",
@@ -53154,7 +53154,7 @@
     },
     "https://developer.apple.com/documentation/appkit/nswindow/sendevent(_:)": {
       "file_path": "documentation/AppKit/nswindow/sendevent(_).md",
-      "hash": "ebfdadc66d71f348d832dad03a318a49bfa880abbe5efe1fdc13b199d686b565"
+      "hash": "249bd121541e891bd31f703dcd3fe42768683b7bee9971f6f16c051057103ee3"
     },
     "https://developer.apple.com/documentation/appkit/nswindow/setanchorattribute(_:for:)": {
       "file_path": "documentation/AppKit/nswindow/setanchorattribute(_,for).md",
@@ -53482,7 +53482,7 @@
     },
     "https://developer.apple.com/documentation/appkit/nswindow/trytoperform(_:with:)": {
       "file_path": "documentation/AppKit/nswindow/trytoperform(_,with).md",
-      "hash": "721e7b320820cd6cabc644be27abab46c6298ed9d0a0768785abc8d6a686fe0f"
+      "hash": "b73637bf6f919906a222fd3dcde50eeb837f15b728a166ea634a63c7e8a7be97"
     },
     "https://developer.apple.com/documentation/appkit/nswindow/unregisterdraggedtypes()": {
       "file_path": "documentation/AppKit/nswindow/unregisterdraggedtypes().md",
@@ -55662,7 +55662,7 @@
     },
     "https://developer.apple.com/documentation/appkit/services-functions": {
       "file_path": "documentation/AppKit/services-functions.md",
-      "hash": "74208c6358c7cb197df1df9e6916eb0ba574174420c349cf398de05e6fab2bdc"
+      "hash": "41ee0798cda6da50cb3a2d72c887cc7b753c03cc0b4850fb9507582219a8d466"
     },
     "https://developer.apple.com/documentation/appkit/slider": {
       "file_path": "documentation/AppKit/slider.md",
@@ -55838,7 +55838,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/accessibility-for-appkit.json": {
       "file_path": "documentation/AppKit/accessibility-for-appkit.md",
-      "hash": "c061492f13120905dab9c4c2813380758cc2f94f674be63badc467fb19b5fd9e"
+      "hash": "7e43cf36623b2b6280149612a5698bb8d47272a36c0f4d4800d4948368e41d60"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/accessibility-functions.json": {
       "file_path": "documentation/AppKit/accessibility-functions.md",
@@ -55866,7 +55866,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/adopting-gesture-recognizers-in-your-app.json": {
       "file_path": "documentation/AppKit/adopting-gesture-recognizers-in-your-app.md",
-      "hash": "6a9254656dfc6a18c4adf8adb2fac3513ad5d69cf67a0bafe5a21884ccead383"
+      "hash": "d3ca6aecb310a4a003fd4971f770320b75275529f36147685e1a37fc17cb3b00"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/adopting-the-system-text-cursor-in-custom-text-views.json": {
       "file_path": "documentation/AppKit/adopting-the-system-text-cursor-in-custom-text-views.md",
@@ -55886,7 +55886,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/app-and-environment.json": {
       "file_path": "documentation/AppKit/app-and-environment.md",
-      "hash": "84e5f73d2d89624ea3c7c5634ef417494e0fdd5ca45ae6cff6fbce957bd568c4"
+      "hash": "56023e2f55fec2f1f5cb4a10892c9cdadf776928c1ef0c688d00495d2c0ce82e"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/app-extensions.json": {
       "file_path": "documentation/AppKit/app-extensions.md",
@@ -56326,7 +56326,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/name-deprecated-symbols.json": {
       "file_path": "documentation/AppKit/name-deprecated-symbols.md",
-      "hash": "34446168790777e4cd9e2cd7ef9f1c2902866e3abfa105b44fab056b38b6e106"
+      "hash": "3a2d55227dcdebdebc129ed2146cff62bf98391ab0b76520b6cc714fb4b5aeac"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/navigating-hierarchical-data-using-outline-and-split-views.json": {
       "file_path": "documentation/AppKit/navigating-hierarchical-data-using-outline-and-split-views.md",
@@ -66658,23 +66658,23 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nscloudsharingservicedelegate.json": {
       "file_path": "documentation/AppKit/nscloudsharingservicedelegate.md",
-      "hash": "8f57e28a3de619ce5fe3641e2177067fd7bbb4e5093c971bd871bbd0d17013c2"
+      "hash": "18ad847de3b394cf96921ed483149dd6f1310452daa2bc5228cfb10aa1f00485"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nscloudsharingservicedelegate/options(for:share:).json": {
       "file_path": "documentation/AppKit/nscloudsharingservicedelegate/options(for,share).md",
-      "hash": "6756db085d6ce56c5957f0287a6ed2c6dd1ba49c554b9a229a4b6a43d2119aa1"
+      "hash": "576dc214b8b5028d8ea89afb840d799d961446a82760bbdce8dc4233ebd7a1f1"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nscloudsharingservicedelegate/sharingservice(_:didcompleteforitems:error:).json": {
       "file_path": "documentation/AppKit/nscloudsharingservicedelegate/sharingservice(_,didcompleteforitems,error).md",
-      "hash": "fe39b4369e07a932cdaf44dc4dd9a9e20a31f4eedbf0688d7fc2c061c1455d93"
+      "hash": "882fad63f0b9ff8bc61d0276a6a61f8b4a42470ea3b39cc6d40b843e25fdc78b"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nscloudsharingservicedelegate/sharingservice(_:didsave:).json": {
       "file_path": "documentation/AppKit/nscloudsharingservicedelegate/sharingservice(_,didsave).md",
-      "hash": "ce109408a204a327dfaa8b09d71a1d32ebd2e06b96660c1db19a311f159abfc1"
+      "hash": "be08410ac23aa33d7a45969b15784a4acaffb07481a2b7e42b2f29a1b1568119"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nscloudsharingservicedelegate/sharingservice(_:didstopsharing:).json": {
       "file_path": "documentation/AppKit/nscloudsharingservicedelegate/sharingservice(_,didstopsharing).md",
-      "hash": "742e0c41d93e11b5162305d1a3ca0b24eae15a1ade6de316eb11d94994b08f11"
+      "hash": "fc1339f69fba7cfb38dc2df410c04d0297c9bf69e95a66a0bc0ddefa467cf589"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nscloudsharingvalidation.json": {
       "file_path": "documentation/AppKit/nscloudsharingvalidation.md",
@@ -72926,7 +72926,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nsdocument/share(with:completionhandler:).json": {
       "file_path": "documentation/AppKit/nsdocument/share(with,completionhandler).md",
-      "hash": "48c53864815085035328475d1e2eba34fb57ec97539c2afc38f8700b45c0defb"
+      "hash": "6b57011d4d677b4ea97ec3408a814f7ffca75a7f933e4d4ed8721ff7c4dda222"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nsdocument/shouldchangeprintinfo(_:).json": {
       "file_path": "documentation/AppKit/nsdocument/shouldchangeprintinfo(_).md",
@@ -87870,7 +87870,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nspreviewrepresentableactivityitem.json": {
       "file_path": "documentation/AppKit/nspreviewrepresentableactivityitem.md",
-      "hash": "eb3b79d462f7122c7ec96d955c5991500ac0a5450d499d4a9115edb9b9cd19f4"
+      "hash": "6a9b9a75ad2266cd20503ead834c025b99d9cb2b0c28b4e576c6ccb2d2b8aa12"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nspreviewrepresentableactivityitem/iconprovider.json": {
       "file_path": "documentation/AppKit/nspreviewrepresentableactivityitem/iconprovider.md",
@@ -92194,7 +92194,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nsservicesmenurequestor.json": {
       "file_path": "documentation/AppKit/nsservicesmenurequestor.md",
-      "hash": "6bfb4afc3d94dd9949b5a748f6ed79d779da50bc8670865c32e4b0a00bfcc174"
+      "hash": "0e4bc8c4cc1a893b9b42a21d461b9d0fb726de4f810e05f063e4ef14d23b2b0f"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nsservicesmenurequestor/readselection(from:).json": {
       "file_path": "documentation/AppKit/nsservicesmenurequestor/readselection(from).md",
@@ -92262,243 +92262,243 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nssharingservice.json": {
       "file_path": "documentation/AppKit/nssharingservice.md",
-      "hash": "69af5b28a1bf5259cf8cfc987a4f78584b2c5df6116e268422548d699ed963c8"
+      "hash": "397e4e83bc7e2a21d46f457a0fdad7d3ecee14a771d8ccd5fe631705788062ca"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nssharingservice/accountname.json": {
       "file_path": "documentation/AppKit/nssharingservice/accountname.md",
-      "hash": "043e08b48e549aab6697d4411ce08cc2fd27c6b94d977e6e0ba09dfbfa34ea15"
+      "hash": "641a1247d0ed0e2b72150ac3c78a3b53b0da73abc912a4f152c06246e1b14991"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nssharingservice/alternateimage.json": {
       "file_path": "documentation/AppKit/nssharingservice/alternateimage.md",
-      "hash": "84e8113f7199d48e5668eb8854262cc4362a87755dd5ea1158acd89475f7a93a"
+      "hash": "49354a247f624b067fde9958c043773ad495d155f0b66d00d794907de9c740a3"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nssharingservice/attachmentfileurls.json": {
       "file_path": "documentation/AppKit/nssharingservice/attachmentfileurls.md",
-      "hash": "e1421d07752430c294d5430b62f957efa926748858bfb2863057eba23149e29d"
+      "hash": "100d1c743e08f50ff5e8a16f85b683f5a5659e3a183483377989545bf2f0b004"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nssharingservice/canperform(withitems:).json": {
       "file_path": "documentation/AppKit/nssharingservice/canperform(withitems).md",
-      "hash": "7e9c088d66c213c8d1ec52121faa2f746781d79c2ffc0560711025a0ffdb33f5"
+      "hash": "4968d9032313c49e4f2c07682529d40cdf472c3dc6243bbe9d16edf33b5911d4"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nssharingservice/cloudkitoptions.json": {
       "file_path": "documentation/AppKit/nssharingservice/cloudkitoptions.md",
-      "hash": "53c5a0b95e5e8a6debe8f18b7992e558be2f2a0ec53793b0251e5caf906b0025"
+      "hash": "522fb42b8ceb8338030ad13318ee31f6a3aedb7aa4f1f9fd64d94c8b40306c2b"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nssharingservice/cloudkitoptions/allowprivate.json": {
       "file_path": "documentation/AppKit/nssharingservice/cloudkitoptions/allowprivate.md",
-      "hash": "b7540db141cac65089789b50bcc27258553122157a7a34ce87ad28b8bbd7fb22"
+      "hash": "2e428aeb2e81e1cd18962243abb1488603ed209a35990fe82e88cccad551eaaa"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nssharingservice/cloudkitoptions/allowpublic.json": {
       "file_path": "documentation/AppKit/nssharingservice/cloudkitoptions/allowpublic.md",
-      "hash": "04bd8c00d4657347cd5c827bf163a4a20218d703f13cb5dac50e4866101a0858"
+      "hash": "da46369285bffa730f1c81b873e2616046b71d6207541dc5bff3ea330cb4eb71"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nssharingservice/cloudkitoptions/allowreadonly.json": {
       "file_path": "documentation/AppKit/nssharingservice/cloudkitoptions/allowreadonly.md",
-      "hash": "f6a9b58faf136140960ad5a31be97dd97d5b414e70bd008319bcc8921471ccd2"
+      "hash": "e35a916907fb2b27b57331dba0b924c79609d986f47ea18b3aa408c0a7eca0ef"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nssharingservice/cloudkitoptions/allowreadwrite.json": {
       "file_path": "documentation/AppKit/nssharingservice/cloudkitoptions/allowreadwrite.md",
-      "hash": "1430ea087894897e06ab92e8087e04804adc036865a109cd78647883c300097d"
+      "hash": "ba6da4c35b5cbe65081c9bf51f15330a3d2ad97d6b5c8bcc204f48006cd0daa5"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nssharingservice/cloudkitoptions/init(rawvalue:).json": {
       "file_path": "documentation/AppKit/nssharingservice/cloudkitoptions/init(rawvalue).md",
-      "hash": "9d8a26f42cfd7774cd6f96d23dd0ad28d78a472009afc999dcd62cd513b3a5bb"
+      "hash": "42fda933ad5681297de6c1dc227876593ee451c86a7128f4eaf007e6deb9ee54"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nssharingservice/cloudkitoptions/standard.json": {
       "file_path": "documentation/AppKit/nssharingservice/cloudkitoptions/standard.md",
-      "hash": "cb8ca32b5793c269abeb89d25750def5518b39e160c44a20d6113f300b1b0763"
+      "hash": "f9d4e6f455b729ea0ded333abd54c1d6199343012ecc88fe266364d1af33deac"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nssharingservice/delegate.json": {
       "file_path": "documentation/AppKit/nssharingservice/delegate.md",
-      "hash": "e5f836d232f01af7ec392fd0e4373ae9c3b4d5a77490b2744c3c2214be6a12fd"
+      "hash": "5dbc5cce1c8d6d9284f20a77bda1232e1d9c7f68cdc483ee394f49c5f130d1c6"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nssharingservice/image.json": {
       "file_path": "documentation/AppKit/nssharingservice/image.md",
-      "hash": "6c3d9f82dbdf145681718b79b061f5f40dee8e1fac7b79a18752d293eafa127e"
+      "hash": "d1e10307fd410fa2035dde310d7aa3c4a9dbf45d35c6a68bbefa7fcd028c1576"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nssharingservice/init(named:).json": {
       "file_path": "documentation/AppKit/nssharingservice/init(named).md",
-      "hash": "658d46e9739f22716d468e59b5bf7e2080e7d10fb3d1bc5aca60ded056889858"
+      "hash": "74d19fbdf2004dc9a261a90125c51d0ebef76f63e3d4126ac3ddcbd628218ef8"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nssharingservice/init(title:image:alternateimage:handler:).json": {
       "file_path": "documentation/AppKit/nssharingservice/init(title,image,alternateimage,handler).md",
-      "hash": "188c793c236244615de0e3abe568f0384983e229c7a870997d614e77cad95bd7"
+      "hash": "672c59511b52b40bf81622bcea7376c7b140a0e617fb70a6194e88b2c1aff9d3"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nssharingservice/menuitemtitle.json": {
       "file_path": "documentation/AppKit/nssharingservice/menuitemtitle.md",
-      "hash": "627491fb6b9838223d356f612ec51c4250666b8148893ffda5958a75d2e5fd12"
+      "hash": "b71e65b521f37fb733aadf3d7015ca17980285bf9fad384a49c1d0a728ff5c36"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nssharingservice/messagebody.json": {
       "file_path": "documentation/AppKit/nssharingservice/messagebody.md",
-      "hash": "f5d7e940101698ff1fc562b19d6d7e36c5a52ab204a56f8b47c2fb8fc2188f9c"
+      "hash": "c0fa2d9eaac2ef0f093decb9e5573b7dec8cdcd1c825516f34e8ce11376f9b67"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nssharingservice/name.json": {
       "file_path": "documentation/AppKit/nssharingservice/name.md",
-      "hash": "21a39a68bb1f4dba8338765236dba615d50360db206f4272249bf61957acb1e0"
+      "hash": "937fda7034fceab33f3638c95bdedd0ae5bbc10a4a9b3811081a6b8e5fda6ec2"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nssharingservice/name/addtoaperture.json": {
       "file_path": "documentation/AppKit/nssharingservice/name/addtoaperture.md",
-      "hash": "874367f76f2061b149b1391b99c7d5de5baa352c125452e3f3b3b83203dfdae2"
+      "hash": "42fb6098ec235223ff006b0219735c54929b617dc5593acf1988a386826ef4fe"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nssharingservice/name/addtoiphoto.json": {
       "file_path": "documentation/AppKit/nssharingservice/name/addtoiphoto.md",
-      "hash": "ba6825c4c0ff3f6475be0430340ce6d55996660fdf853cd37e69d230ce48d611"
+      "hash": "bdccdca4151d17bb3a55eefd27463f7d883417cbe0885cbfed0ea86590b2e86c"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nssharingservice/name/addtosafarireadinglist.json": {
       "file_path": "documentation/AppKit/nssharingservice/name/addtosafarireadinglist.md",
-      "hash": "226d685e39d3c6272bee1a6075f81a6e500cf70853d63100385f2b8458b7eb88"
+      "hash": "2166c1c69db4930ca82782bf298e631e450ddcaec55f28f44e1178c22128f701"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nssharingservice/name/cloudsharing.json": {
       "file_path": "documentation/AppKit/nssharingservice/name/cloudsharing.md",
-      "hash": "6437e06af9eaffec4dd6c969dffa8566c618d90bae050ae00feb6eb22802c5dd"
+      "hash": "d90cf05a7181ec4e560a5e3ffd50b9a4bf3137f0a90923e6e6367418a14afc6a"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nssharingservice/name/composeemail.json": {
       "file_path": "documentation/AppKit/nssharingservice/name/composeemail.md",
-      "hash": "8591f9bbfc421f6901ae176e455712f6a1e4ece69b337bb7bd7a7195bfb8bdb9"
+      "hash": "0fb53ede3f7ab2a5ddc5727ac6dc83a7efdb7cfc818d7e5fbc6de0671ad53d36"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nssharingservice/name/composemessage.json": {
       "file_path": "documentation/AppKit/nssharingservice/name/composemessage.md",
-      "hash": "d548afeaae50236a38b2674e040116c68cfd259c0f3b1b8fee3359b52f3e333c"
+      "hash": "fbf28dde365b4efea7e70d605d4470d7ddd8992087e6589fed99b1e1e6534b7e"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nssharingservice/name/init(_:).json": {
       "file_path": "documentation/AppKit/nssharingservice/name/init(_).md",
-      "hash": "dc6a2eb78b54f80fd4dfc03c44a1d7cbd867d4c33f49be430db2ade44c388051"
+      "hash": "7c13497557e25b7a3d236a5eb7f49ed79b56cedb8d275aeb076b0c87950db7dc"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nssharingservice/name/init(rawvalue:).json": {
       "file_path": "documentation/AppKit/nssharingservice/name/init(rawvalue).md",
-      "hash": "3c328237f1411b84368f5f91cac2630b84f6a1d7103f471cf4284d6e52558903"
+      "hash": "7093da332669e19d991d54e4db22397d179e3cb76d356a30479deb96729badeb"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nssharingservice/name/postimageonflickr.json": {
       "file_path": "documentation/AppKit/nssharingservice/name/postimageonflickr.md",
-      "hash": "6f5164b20d0b1ce84ff4ec6dae80c5390c7ffd07dbb6e9db5d0d5097aafd9df7"
+      "hash": "a04630be4264f644c0f714b3bc8dc92211508ab02e721c30371bcbbafa0fdee7"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nssharingservice/name/postonfacebook.json": {
       "file_path": "documentation/AppKit/nssharingservice/name/postonfacebook.md",
-      "hash": "fa8c7c6ef0089909faabf7009a28dbc8308ab908b281028b8a34873244be24e2"
+      "hash": "25e697ec178989381448d1206ec1e8d566ec4c5fea6d3e639a5c5575a8264f30"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nssharingservice/name/postonlinkedin.json": {
       "file_path": "documentation/AppKit/nssharingservice/name/postonlinkedin.md",
-      "hash": "dfba2dd16f1be2312fe8490f67852346af6fc6ae70390311016d24389660ea70"
+      "hash": "126631a75235280c6d6f2d7cd77ca90d952ba93ee9d1fba107eea4ec324ab3e8"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nssharingservice/name/postonsinaweibo.json": {
       "file_path": "documentation/AppKit/nssharingservice/name/postonsinaweibo.md",
-      "hash": "2e5e282b055c868017b45463359969c30f19d8f8e9205afcf48a16e10c4ea5ef"
+      "hash": "ee46aab55213ef86bec1b9ed8c4369cd45d568faa1aea800a7f2dcd75762c43f"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nssharingservice/name/postontencentweibo.json": {
       "file_path": "documentation/AppKit/nssharingservice/name/postontencentweibo.md",
-      "hash": "2dc05951cfac0e764a307fd0d36f8131fc8ca8ae2bbcfe75e794c12aa5fdcd6c"
+      "hash": "2997c8506e2ba76cd73f06f124762a4d54a968705037ba863046dafbec0b19f4"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nssharingservice/name/postontwitter.json": {
       "file_path": "documentation/AppKit/nssharingservice/name/postontwitter.md",
-      "hash": "20be182d35852e65068a546661843275bc90110c2525354fd51a25eafa1b99f2"
+      "hash": "48793d6c2ce7a25e134491c05bd0e29453c625f86ffa8b46ba436a05a4ba8b98"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nssharingservice/name/postvideoontudou.json": {
       "file_path": "documentation/AppKit/nssharingservice/name/postvideoontudou.md",
-      "hash": "e1935bb1950be6cb623e96c36f646bb311ac7dc10e005fc45af92839d70db8c3"
+      "hash": "5b10111ad24816de59e63629ec0b4c31075d5d30fb2b27a43b71b79597e9dcb8"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nssharingservice/name/postvideoonvimeo.json": {
       "file_path": "documentation/AppKit/nssharingservice/name/postvideoonvimeo.md",
-      "hash": "7d09eb336a60f7ddfe4419548d25ea2233329911d596b0bc317ed60248965364"
+      "hash": "b77fe843c269da2901c752e7afcb97f494d5969edf17e36bdeca34d32af37241"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nssharingservice/name/postvideoonyouku.json": {
       "file_path": "documentation/AppKit/nssharingservice/name/postvideoonyouku.md",
-      "hash": "cc9dd289afd0ebfd4b186996bf444ab0edb32f7047b68dc1fc63e973e5a0f331"
+      "hash": "f7d81d850930af01cc3e1c3bc54cb47b0ca4f4a802c262542c2d4d2064b35490"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nssharingservice/name/sendviaairdrop.json": {
       "file_path": "documentation/AppKit/nssharingservice/name/sendviaairdrop.md",
-      "hash": "6d6594054659b387e9b0c9d804807e646c9ece57691a57e03685ebe545ad033a"
+      "hash": "aa2037e1a5cf1883604a7d12e90574c70149d3c68e0359a3390786bfe244cec5"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nssharingservice/name/useasdesktoppicture.json": {
       "file_path": "documentation/AppKit/nssharingservice/name/useasdesktoppicture.md",
-      "hash": "904b486bb472d38e6841521e90ef11bead6a5ed0c8ecd6c156e44f8b7ca7ca78"
+      "hash": "9d150820978ab83f86dba02cdebb90c42352709808c492dde03dce459539d873"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nssharingservice/name/useasfacebookprofileimage.json": {
       "file_path": "documentation/AppKit/nssharingservice/name/useasfacebookprofileimage.md",
-      "hash": "3bbe2984bed27cc91b3530c588bd4e95bcb7dbee822e5bc82156034957a5b34a"
+      "hash": "fa71394e55ec9ea3556d3ece33f4e5d9c10bbe2ca55a9b137ff37ae3bfbec394"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nssharingservice/name/useaslinkedinprofileimage.json": {
       "file_path": "documentation/AppKit/nssharingservice/name/useaslinkedinprofileimage.md",
-      "hash": "bf1125db735ced65fcec27ecb75749b5a10eba30cce105734890818056cd82d6"
+      "hash": "74d9dfe752db056e19c51dce3c0f9724db3060c4c03500a6138b8529b27d37b3"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nssharingservice/name/useastwitterprofileimage.json": {
       "file_path": "documentation/AppKit/nssharingservice/name/useastwitterprofileimage.md",
-      "hash": "cc69affd81347f2ee1e296f4d747414b2fb66a9a49764cc7dff8939c4540be4d"
+      "hash": "bbc8c011f14bd1b4b97bfd692968a27bf0bb782cc5fd30441c1051d399be4185"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nssharingservice/perform(withitems:).json": {
       "file_path": "documentation/AppKit/nssharingservice/perform(withitems).md",
-      "hash": "7010e0aa308ca1d88c6bfae307364354156a78b2577392bbc88c5e4a036f1663"
+      "hash": "ddb1da714f272376ef234bfa365fce4d470f61f3ce4e89986a6640e84857b4aa"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nssharingservice/permanentlink.json": {
       "file_path": "documentation/AppKit/nssharingservice/permanentlink.md",
-      "hash": "fc9384148ea58744b3eaf29f0c1b583945c558d03c9db3e21f9ee13f449a3e8c"
+      "hash": "f5dc620a41da27c2c65c4b8683e1ab2e9f7d699a1a002b27af5785e7789135cc"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nssharingservice/recipients.json": {
       "file_path": "documentation/AppKit/nssharingservice/recipients.md",
-      "hash": "e58324da4899c83f4bf870e87b953e76fd406ee9aefab93379389c026edf72de"
+      "hash": "bb145eccb2870a1991dd9c8940397770b7c415534334ef08b15f49d7859ae5a2"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nssharingservice/sharingcontentscope.json": {
       "file_path": "documentation/AppKit/nssharingservice/sharingcontentscope.md",
-      "hash": "18d56ac0d44c6320ab44511ebd316a3f2720c2bb640087d91a44ef6d06c08164"
+      "hash": "114096ff2295bae80bc07c61491ecaf101a9ec856b8a10a59bf5470f885a096b"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nssharingservice/sharingcontentscope/full.json": {
       "file_path": "documentation/AppKit/nssharingservice/sharingcontentscope/full.md",
-      "hash": "c7e2a5cd37c781fde772608a09ddb43782fdd79bc7ae761c42dd9127cdcec20b"
+      "hash": "37caabc040e1a8582ea16e0fc9086614e066e356397ba88a9329d1695eaad979"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nssharingservice/sharingcontentscope/init(rawvalue:).json": {
       "file_path": "documentation/AppKit/nssharingservice/sharingcontentscope/init(rawvalue).md",
-      "hash": "47e3c6914105502acb5b707f0a3c2ad1ebcebab565aaa81cddff714eed73e3b7"
+      "hash": "d369ec21e655c9d016789e6685a5f380deeb7fd96b5eb962ef6154d897f221cd"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nssharingservice/sharingcontentscope/item.json": {
       "file_path": "documentation/AppKit/nssharingservice/sharingcontentscope/item.md",
-      "hash": "b6ccde2180c17888167ed46b878d878f45694d42c433e5cfbbbf968fc0c168ae"
+      "hash": "ecb2de005ce343c81263122be79603b758a5265357615e3d520e377c11e971e0"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nssharingservice/sharingcontentscope/partial.json": {
       "file_path": "documentation/AppKit/nssharingservice/sharingcontentscope/partial.md",
-      "hash": "ac188d2a524c63d57fcb202aa637be161a764407f1b6f0e3d720d9a6403b1d34"
+      "hash": "ba56ddd0e54b4c432e0546519670ecc1bdad047a1a933108fea2229fabb1ebbd"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nssharingservice/sharingservices(foritems:).json": {
       "file_path": "documentation/AppKit/nssharingservice/sharingservices(foritems).md",
-      "hash": "f2d653e7d65262633f16f1d78a7782426419d7c9b156abbcde8e9e066801026f"
+      "hash": "cb8923525bcc7161f5de2978ccdbf18fbdcc68454e2085c6d4abb2f950bbfd06"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nssharingservice/subject.json": {
       "file_path": "documentation/AppKit/nssharingservice/subject.md",
-      "hash": "302476af6a51e26ef97b58e139b30e36e263b2bd3430acaefda7f5e6be69f2c3"
+      "hash": "ecbcb20b1cee317bdbfca82c3de08a9600b8b4842517cedb6832d8a617ae08a7"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nssharingservice/title.json": {
       "file_path": "documentation/AppKit/nssharingservice/title.md",
-      "hash": "efc4049c1914fc7a38e64309a14a4ad69fa2ae54a1d2e149837bbc63a9a28176"
+      "hash": "104c50c2dd20eb2807a2004b39efac99ac01e88e15f49532054e7ea3de7c487b"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nssharingservicedelegate.json": {
       "file_path": "documentation/AppKit/nssharingservicedelegate.md",
-      "hash": "58bea9aa008153dc128b110a5a4704c371ab43d69b6f1bb85d93eea6e16eca8e"
+      "hash": "4dec5467726646de75a9aacc9ced73cf59d48461f596b7f46ff1c791f57dffc6"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nssharingservicedelegate/anchoringview(for:showrelativeto:preferrededge:).json": {
       "file_path": "documentation/AppKit/nssharingservicedelegate/anchoringview(for,showrelativeto,preferrededge).md",
-      "hash": "7451048b554d193c55f83abcb75f53f2bfc0f0e0a2f7f033671a722495bb44b9"
+      "hash": "043964681cae383516e125926d8a6aa781f33160169cba603b65d001da0125b5"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nssharingservicedelegate/sharingservice(_:didfailtoshareitems:error:).json": {
       "file_path": "documentation/AppKit/nssharingservicedelegate/sharingservice(_,didfailtoshareitems,error).md",
-      "hash": "70d990c5ec85776b18be0ebbfeea086c416110435dde2c1d3acb841da6071add"
+      "hash": "81349568b508f7c4482a86117f8e7ecce1db85ef2a6ba349a95b1eb25647c666"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nssharingservicedelegate/sharingservice(_:didshareitems:).json": {
       "file_path": "documentation/AppKit/nssharingservicedelegate/sharingservice(_,didshareitems).md",
-      "hash": "f1bdee614e8926d56f6b5eb4302eda489b555a0bd3867abe8a52af92b45dd37f"
+      "hash": "b2602f9b38ae813bd7f92fd9206ae8e0d746d264d96796e3804a66de90baff5d"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nssharingservicedelegate/sharingservice(_:sourceframeonscreenforshareitem:).json": {
       "file_path": "documentation/AppKit/nssharingservicedelegate/sharingservice(_,sourceframeonscreenforshareitem).md",
-      "hash": "836cf44e5eed6e5857548ece1981ae8f13cb560ec920543947b674ee80a7a727"
+      "hash": "ead78e0a3da1e5eb2ed9c47a2d5c2cc973036f2c061bcc329c91a810ad51eb42"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nssharingservicedelegate/sharingservice(_:sourcewindowforshareitems:sharingcontentscope:).json": {
       "file_path": "documentation/AppKit/nssharingservicedelegate/sharingservice(_,sourcewindowforshareitems,sharingcontentscope).md",
-      "hash": "2f787ed793e6a6cf54e59b65b11760ac58244d41d6ffe3b94e25ac3848224da2"
+      "hash": "64127dfe11ddfe85ea0122be7d8ecd75033f201617c88bdb3f8e465871601f20"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nssharingservicedelegate/sharingservice(_:transitionimageforshareitem:contentrect:).json": {
       "file_path": "documentation/AppKit/nssharingservicedelegate/sharingservice(_,transitionimageforshareitem,contentrect).md",
-      "hash": "063f974255d1bf98d4d16a914891d784d5aea0e881da8626882b00b8388c6669"
+      "hash": "5e59f8be226f27ac591858f92498b545fabf08b312bd6cc44b09a13b343e0d77"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nssharingservicedelegate/sharingservice(_:willshareitems:).json": {
       "file_path": "documentation/AppKit/nssharingservicedelegate/sharingservice(_,willshareitems).md",
-      "hash": "218d856175e39a0262d0eb75c621720990d1e2fb9838f6e9ae71ce11a42db21f"
+      "hash": "fabf0ecb06f7dd3d667c6997794342a2cac143f7db8e96283b70ee45e304cef4"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nssharingserviceerrormaximum.json": {
       "file_path": "documentation/AppKit/nssharingserviceerrormaximum.md",
@@ -92514,7 +92514,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nssharingservicepicker.json": {
       "file_path": "documentation/AppKit/nssharingservicepicker.md",
-      "hash": "e999845eaf627ee0a9d8e876a5f497e22f594e56399aebe69f4cd92c3277e7f8"
+      "hash": "75903dbf60ca473b9d140aead2d457ae9c6ce48023b0dc2c1a709941389790db"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nssharingservicepicker/close().json": {
       "file_path": "documentation/AppKit/nssharingservicepicker/close().md",
@@ -92594,15 +92594,15 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nssharingservicepickerdelegate/sharingservicepicker(_:delegatefor:).json": {
       "file_path": "documentation/AppKit/nssharingservicepickerdelegate/sharingservicepicker(_,delegatefor).md",
-      "hash": "ee6f9c480f70a013bebd385f46fdc7b405f929d92358602d5114a5631feee3a7"
+      "hash": "f25e96631ec6436a6303fde26491bb2057ee228913ea3dece6065c5145e871aa"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nssharingservicepickerdelegate/sharingservicepicker(_:didchoose:).json": {
       "file_path": "documentation/AppKit/nssharingservicepickerdelegate/sharingservicepicker(_,didchoose).md",
-      "hash": "d6dc7803a1370263583f3d9ed8b52c95ee82270fc2c5e710744eff71d47f3e5b"
+      "hash": "3c163ba8d7cf9d53a709340bdaae5aaaa29f9ae430fcccf76f96c7f955062983"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nssharingservicepickerdelegate/sharingservicepicker(_:sharingservicesforitems:proposedsharingservices:).json": {
       "file_path": "documentation/AppKit/nssharingservicepickerdelegate/sharingservicepicker(_,sharingservicesforitems,proposedsharingservices).md",
-      "hash": "876f4d70febc63030f3b8f7e069bd74b3a20bc56a90fac06996b203f36b33825"
+      "hash": "6729f77254f958eb7d5aba2b522a3d04dbb02c9cf05c485158ae19dd7129db1a"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nssharingservicepickerdelegate/sharingservicepickercollaborationmoderestrictions(_:).json": {
       "file_path": "documentation/AppKit/nssharingservicepickerdelegate/sharingservicepickercollaborationmoderestrictions(_).md",
@@ -92610,7 +92610,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nssharingservicepickertoolbaritem.json": {
       "file_path": "documentation/AppKit/nssharingservicepickertoolbaritem.md",
-      "hash": "c99cabfbff08d9ae4eb1fb90de6515514b4aca2e7440d9b8a65adeecef581448"
+      "hash": "89552a54d4adef3610f23be178d630cc2e3015bfd94dad8fd8a5a2c850cf133a"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nssharingservicepickertoolbaritem/activityitemsconfiguration.json": {
       "file_path": "documentation/AppKit/nssharingservicepickertoolbaritem/activityitemsconfiguration.md",
@@ -99442,7 +99442,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nstextfieldcell.json": {
       "file_path": "documentation/AppKit/nstextfieldcell.md",
-      "hash": "f2ed2b7c504877db45799ae622f1b31160bfcca9607acb0509e4b683285fde58"
+      "hash": "821b5402f5182c2ecbc1f051dd8038e60d6f08c81c4973ef74a96ce23a09dfb3"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nstextfieldcell/allowedinputsourcelocales.json": {
       "file_path": "documentation/AppKit/nstextfieldcell/allowedinputsourcelocales.md",
@@ -107438,7 +107438,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nswindow.json": {
       "file_path": "documentation/AppKit/nswindow.md",
-      "hash": "389d4b7cc289f3f337ce43f3f2c0316bbb2f55a2fd98ec2bf693c1d4142625ac"
+      "hash": "6f2b92c1e3f38cdad7d0a0183ae68760478dc7900cf32953319c0d5b00af756c"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nswindow/acceptsmousemovedevents.json": {
       "file_path": "documentation/AppKit/nswindow/acceptsmousemovedevents.md",
@@ -107870,7 +107870,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nswindow/currentevent.json": {
       "file_path": "documentation/AppKit/nswindow/currentevent.md",
-      "hash": "0edfb767b10eff4c5e07c91df0f4c4a023c5a27fc4222f7d7f7ef705200268ba"
+      "hash": "3400e01feda71a52526b78cd36b5804845dfcb7395566afafd83344c8a80d0e8"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nswindow/datawitheps(inside:).json": {
       "file_path": "documentation/AppKit/nswindow/datawitheps(inside).md",
@@ -108302,7 +108302,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nswindow/disablesdirecttouchsystemgestures.json": {
       "file_path": "documentation/AppKit/nswindow/disablesdirecttouchsystemgestures.md",
-      "hash": "124f33b907177f207194d00ec6d0b09ff6c3f5512f55d904ca45ecca1626c6e7"
+      "hash": "da577a7b8889514211b4cca72843435acbd57e59ca5b971878e7e3a90c9f9f14"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nswindow/disablesnapshotrestoration().json": {
       "file_path": "documentation/AppKit/nswindow/disablesnapshotrestoration().md",
@@ -108318,7 +108318,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nswindow/discardevents(matching:before:).json": {
       "file_path": "documentation/AppKit/nswindow/discardevents(matching,before).md",
-      "hash": "4f2896834cd77e6045e63db06725a82e2bfb133efe8f72f7bb82db123e89abad"
+      "hash": "580f6bddd2853802aa7d704c85c841f9bbdcd3599acbc45631e7821f76272d87"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nswindow/display().json": {
       "file_path": "documentation/AppKit/nswindow/display().md",
@@ -108730,11 +108730,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nswindow/nextevent(matching:).json": {
       "file_path": "documentation/AppKit/nswindow/nextevent(matching).md",
-      "hash": "99ab6f250399360809da97063fecca7182b687f31012852d4165aa4a8b8ea323"
+      "hash": "b1de6849083913faefe0603df54fca159e1754e087db580baa00a3cd7d05f0af"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nswindow/nextevent(matching:until:inmode:dequeue:).json": {
       "file_path": "documentation/AppKit/nswindow/nextevent(matching,until,inmode,dequeue).md",
-      "hash": "11729c43bab18ec4cb91212ddb743cf43e55bd0ca67c90202f149890c7a36dd9"
+      "hash": "3ea2003c43044edd1f4e5f5f257a5d0100146ff0b6b0ed8c152798fc9fbfc30c"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nswindow/numberlistoptions.json": {
       "file_path": "documentation/AppKit/nswindow/numberlistoptions.md",
@@ -108846,7 +108846,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nswindow/postevent(_:atstart:).json": {
       "file_path": "documentation/AppKit/nswindow/postevent(_,atstart).md",
-      "hash": "7a1317e879b163d95b0d04a0ca36c81d41bb094b770c06a7d2d666ea35e119b3"
+      "hash": "bf9e7406276b51171c82b6f29372824cb9ceaec87f53c4e0043ac29b559c08dc"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nswindow/preferredbackinglocation.json": {
       "file_path": "documentation/AppKit/nswindow/preferredbackinglocation.md",
@@ -108986,7 +108986,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nswindow/sendevent(_:).json": {
       "file_path": "documentation/AppKit/nswindow/sendevent(_).md",
-      "hash": "ebfdadc66d71f348d832dad03a318a49bfa880abbe5efe1fdc13b199d686b565"
+      "hash": "249bd121541e891bd31f703dcd3fe42768683b7bee9971f6f16c051057103ee3"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nswindow/setanchorattribute(_:for:).json": {
       "file_path": "documentation/AppKit/nswindow/setanchorattribute(_,for).md",
@@ -109314,7 +109314,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nswindow/trytoperform(_:with:).json": {
       "file_path": "documentation/AppKit/nswindow/trytoperform(_,with).md",
-      "hash": "721e7b320820cd6cabc644be27abab46c6298ed9d0a0768785abc8d6a686fe0f"
+      "hash": "b73637bf6f919906a222fd3dcde50eeb837f15b728a166ea634a63c7e8a7be97"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/nswindow/unregisterdraggedtypes().json": {
       "file_path": "documentation/AppKit/nswindow/unregisterdraggedtypes().md",
@@ -111494,7 +111494,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/services-functions.json": {
       "file_path": "documentation/AppKit/services-functions.md",
-      "hash": "74208c6358c7cb197df1df9e6916eb0ba574174420c349cf398de05e6fab2bdc"
+      "hash": "41ee0798cda6da50cb3a2d72c887cc7b753c03cc0b4850fb9507582219a8d466"
     },
     "https://developer.apple.com/tutorials/data/documentation/appkit/slider-attributes.json": {
       "file_path": "documentation/AppKit/slider-attributes.md",

@@ -28,6 +28,8 @@ MTLVisibilityResultModeBoolean
 
 The GPU writes a 64-bit integer to the visibility result buffer that is nonzero if at least one fragment passed depth and stencil tests, and zero if no fragments passed the tests.
 
+> ❗ **Important**: Test the result for a nonzero value instead of comparing it to `1`, because the GPU may write another nonzero integer to indicate when a fragment passes.
+
 ## See Also
 
 ### Result modes

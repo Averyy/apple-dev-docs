@@ -57,8 +57,12 @@ While you provide a configuration instance when creating a session on iOS, iPadO
 ## Topics
 
 ### Allowing access to other apps
+- [func setConfiguration(AEAssessmentParticipantConfiguration, for: AEAssessmentApplication)](./aeassessmentconfiguration/setconfiguration%28_,for%29-2tjgb.md)
+  Adds an app to the list of apps available during an assessment.
 - [var configurationsByApplication: [AEAssessmentApplication : AEAssessmentParticipantConfiguration]](./aeassessmentconfiguration/configurationsbyapplication.md)
   The collection of apps available during an assessment, along with their associated configurations.
+- [func remove(AEAssessmentApplication)](./aeassessmentconfiguration/remove%28_%29-313bq.md)
+  Removes the availability of a previously allowed app.
 - [var mainParticipantConfiguration: AEAssessmentParticipantConfiguration](./aeassessmentconfiguration/mainparticipantconfiguration.md)
   The app-specific configuration for the app that invokes the assessment.
 - [class AEAssessmentApplication](./aeassessmentapplication.md)
@@ -161,14 +165,10 @@ While you provide a configuration instance when creating a session on iOS, iPadO
 - [var requiresUserAccountType: AEUserAccountType](./aeassessmentconfiguration/requiresuseraccounttype.md)
   Specifies the type of user account required to start an assessment.
 ### Instance Methods
-- [func remove(AEAssessmentApplication)](./aeassessmentconfiguration/remove%28_%29-313bq.md)
-  Removes the availability of a previously allowed app.
 - [func remove(AEAssessmentBinaryExecutable)](./aeassessmentconfiguration/remove%28_%29-9pylg.md)
   Removes the availability of a previously added executable participant.
 - [func setConfiguration(AEAssessmentBinaryExecutableConfiguration, for: AEAssessmentBinaryExecutable)](./aeassessmentconfiguration/setconfiguration%28_,for%29-16sed.md)
   Adds an executable participant to the list of participants available during an assessment.
-- [func setConfiguration(AEAssessmentParticipantConfiguration, for: AEAssessmentApplication)](./aeassessmentconfiguration/setconfiguration%28_,for%29-2tjgb.md)
-  Adds an app to the list of apps available during an assessment.
 
 ## Relationships
 

@@ -91,7 +91,7 @@ print(headers.get("RateLimit-Remaining"))
 print(headers.get("RateLimit-Reset"))
 ```
 
-Apply the same header-aware backoff strategy for every endpoint that returns a `429`, regardless of which HTTP client or SDK you use.
+Apply the same header-aware backoff strategy for every endpoint that returns a `429`, regardless of which HTTP client or SDK you use. This includes the Change History endpoints, which return a [`ErrorMessage`](./errormessage.md) body on `429`. See [Change History Endpoints](./change-history-endpoints.md).
 
 For the full request and response structure reference, see [Calling the Apple Ads Platform API](./calling-apple-ads-platform-api.md).
 

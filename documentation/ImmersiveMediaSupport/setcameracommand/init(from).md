@@ -17,6 +17,12 @@
 init(from decoder: any Decoder) throws
 ```
 
+## See Also
+
+### Initializers
+- [init(id: Int, time: CMTime, cameraID: String)](./init%28id,time,cameraid%29.md)
+  Creates a command with a specific ID, cameraID and start time.
+
 
 ---
 

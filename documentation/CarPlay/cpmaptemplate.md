@@ -25,6 +25,7 @@ class CPMapTemplate
 ## Mentions
 
 - [Building your app’s initial CarPlay interface](./building-your-apps-initial-carplay-interface.md)
+- [Configuring your app’s navigation bar content](./configuring-your-apps-navigation-bar-content.md)
 
 ## Overview
 

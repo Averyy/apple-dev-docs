@@ -189,27 +189,6 @@ if z > x {
   A collection containing the words of this value’s binary representation, in order from the least significant to most significant.
 - [associatedtype Words : RandomAccessCollection](./binaryinteger/words-swift.associatedtype.md)
   A type that represents the words of a binary integer.
-### Operators
-- [static func % (Self, Self) -> Self](./binaryinteger/op%28_,_%29-30ngi.md)
-  Returns the remainder of dividing the first value by the second.
-- [static func ^ (Self, Self) -> Self](./binaryinteger/op%28_,_%29-3qw5d.md)
-  Returns the result of performing a bitwise XOR operation on the two given values.
-- [static func | (Self, Self) -> Self](./binaryinteger/op%28_,_%29-6qhsw.md)
-  Returns the result of performing a bitwise OR operation on the two given values.
-- [static func ^= (inout Self, Self)](./binaryinteger/opeq%28_,_%29-1fatv.md)
-  Stores the result of performing a bitwise XOR operation on the two given values in the left-hand-side variable.
-- [static func |= (inout Self, Self)](./binaryinteger/opeq%28_,_%29-4vfmj.md)
-  Stores the result of performing a bitwise OR operation on the two given values in the left-hand-side variable.
-- [static func %= (inout Self, Self)](./binaryinteger/opeq%28_,_%29-79wgi.md)
-  Divides the first value by the second and stores the remainder in the left-hand-side variable.
-- [static func << <RHS>(Self, RHS) -> Self](./binaryinteger/opop%28_,_%29-28lmu.md)
-  Returns the result of shifting a value’s binary representation the specified number of digits to the left.
-- [static func >> <RHS>(Self, RHS) -> Self](./binaryinteger/opop%28_,_%29-4vnij.md)
-  Returns the result of shifting a value’s binary representation the specified number of digits to the right.
-- [static func >>= <RHS>(inout Self, RHS)](./binaryinteger/opopeq%28_,_%29-5lhky.md)
-  Stores the result of shifting a value’s binary representation the specified number of digits to the right in the left-hand-side variable.
-- [static func <<= <RHS>(inout Self, RHS)](./binaryinteger/opopeq%28_,_%29-9pzpp.md)
-  Stores the result of shifting a value’s binary representation the specified number of digits to the left in the left-hand-side variable.
 ### Initializers
 - [init(String, format: IntegerFormatStyle<Self>, lenient: Bool) throws](./binaryinteger/init%28_,format,lenient%29-2qv61.md)
 - [init(String, format: IntegerFormatStyle<Self>.Currency, lenient: Bool) throws](./binaryinteger/init%28_,format,lenient%29-50z9r.md)

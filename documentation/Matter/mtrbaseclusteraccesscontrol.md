@@ -28,6 +28,7 @@ class MTRBaseClusterAccessControl
 ### Initializers
 - [init?(device: MTRBaseDevice, endpoint: UInt16, queue: dispatch_queue_t)](./mtrbaseclusteraccesscontrol/init%28device,endpoint,queue%29.md)
 - [init?(device: MTRBaseDevice, endpointID: NSNumber, queue: dispatch_queue_t)](./mtrbaseclusteraccesscontrol/init%28device,endpointid,queue%29.md)
+  For all instance methods (reads, writes, commands) that take a completion, the completion will be called on the provided queue.
 ### Instance Methods
 - [func readAttributeACL(with: MTRReadParams?, completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusteraccesscontrol/readattributeacl%28with,completion%29.md)
 - [func readAttributeAcceptedCommandList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusteraccesscontrol/readattributeacceptedcommandlist%28completion%29.md)

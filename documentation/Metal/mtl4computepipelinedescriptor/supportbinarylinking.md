@@ -24,6 +24,12 @@ var supportBinaryLinking: Bool { get set }
 @property (nonatomic, readwrite) BOOL supportBinaryLinking;
 ```
 
+## See Also
+
+### Linking functions to the pipeline
+- [var staticLinkingDescriptor: MTL4StaticLinkingDescriptor?](./staticlinkingdescriptor.md)
+  An object that contains information about functions to link to the compute pipeline.
+
 
 ---
 

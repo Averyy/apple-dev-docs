@@ -28,8 +28,10 @@ class MTRNetworkCommissioningClusterScanNetworksParams
 ### Instance Properties
 - [var breadcrumb: NSNumber?](./mtrnetworkcommissioningclusterscannetworksparams/breadcrumb.md)
 - [var serverSideProcessingTimeout: NSNumber?](./mtrnetworkcommissioningclusterscannetworksparams/serversideprocessingtimeout.md)
+  Controls how much time, in seconds, we will allow for the server to process the command.
 - [var ssid: Data?](./mtrnetworkcommissioningclusterscannetworksparams/ssid.md)
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrnetworkcommissioningclusterscannetworksparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 
 ## Relationships
 

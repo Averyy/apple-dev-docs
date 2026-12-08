@@ -245,9 +245,7 @@ struct MyHistoryView: View {
 
 ## See Also
 
-### Tools
-- [Generate dynamic game content with guided generation and tools](./generate-dynamic-game-content-with-guided-generation-and-tools.md)
-  Make gameplay more lively with AI generated dialog and encounters personalized to the player.
+### Tool calling
 - [protocol Tool](./tool.md)
   A tool that a model can call to gather information at runtime or perform side effects.
 

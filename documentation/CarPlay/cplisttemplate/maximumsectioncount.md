@@ -21,6 +21,10 @@ class var maximumSectionCount: Int { get }
 @property (class, nonatomic, readonly) NSUInteger maximumSectionCount;
 ```
 
+## Mentions
+
+- [Creating a list-based interface for your CarPlay app](../creating-a-list-based-interface-for-your-carplay-app.md)
+
 ## Discussion
 
 When building your content, use this value to determine the maximum number of sections to create. A vehicle can provide a specific value for this property to accommodate any user interface limits. Determine if vehicle-specific limits are in place using the [`limitedUserInterfaces`](../cpsessionconfiguration/limiteduserinterfaces.md) property of [`CPSessionConfiguration`](../cpsessionconfiguration.md).

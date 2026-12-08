@@ -7,7 +7,7 @@
 A class that represents the session’s transport extension.
 
 **Availability**:
-- iOS 27.3+ (Beta)
+- iOS 27.3+
 
 ## Declaration
 

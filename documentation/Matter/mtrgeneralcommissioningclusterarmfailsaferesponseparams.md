@@ -31,6 +31,7 @@ class MTRGeneralCommissioningClusterArmFailSafeResponseParams
 - [var debugText: String](./mtrgeneralcommissioningclusterarmfailsaferesponseparams/debugtext.md)
 - [var errorCode: NSNumber](./mtrgeneralcommissioningclusterarmfailsaferesponseparams/errorcode.md)
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrgeneralcommissioningclusterarmfailsaferesponseparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 
 ## Relationships
 

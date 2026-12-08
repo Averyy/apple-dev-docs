@@ -41,6 +41,8 @@ This is a convenience method for initializing a linguistic tagger, setting the [
 - `charIndex`: The linguistic unit. See [`NSLinguisticTaggerUnit`](../nslinguistictaggerunit.md) for possible values.
 - `unit`: The tag scheme. See [`NSLinguisticTagScheme`](../nslinguistictagscheme.md) for possible values.
 - `scheme`: A pointer to the token range.
+- `orthography`: The orthography of the string. If unspecified, the orthography is automatically detected.
+- `tokenRange`: A pointer to the token range.
 
 ## See Also
 

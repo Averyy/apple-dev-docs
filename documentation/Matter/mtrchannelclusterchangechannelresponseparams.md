@@ -31,6 +31,7 @@ class MTRChannelClusterChangeChannelResponseParams
 - [var data: String?](./mtrchannelclusterchangechannelresponseparams/data.md)
 - [var status: NSNumber](./mtrchannelclusterchangechannelresponseparams/status.md)
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrchannelclusterchangechannelresponseparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 
 ## Relationships
 

@@ -4,6 +4,8 @@
 **Kind**: case  
 **Role**: Case
 
+QWAC validation is unavailable.
+
 **Availability**:
 - iOS 2.0+
 - iPadOS 2.0+
@@ -22,6 +24,10 @@ case unavailable
 ```c
 kSecQWACTLSBindingErrorUnavailable
 ```
+
+## Discussion
+
+This error indicates the device doesn’t enable qualified web authentication certificate validation. The system doesn’t attempt validation.
 
 
 ---

@@ -31,6 +31,7 @@ class MTRGeneralCommissioningClusterSetRegulatoryConfigResponseParams
 - [var debugText: String](./mtrgeneralcommissioningclustersetregulatoryconfigresponseparams/debugtext.md)
 - [var errorCode: NSNumber](./mtrgeneralcommissioningclustersetregulatoryconfigresponseparams/errorcode.md)
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrgeneralcommissioningclustersetregulatoryconfigresponseparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 
 ## Relationships
 

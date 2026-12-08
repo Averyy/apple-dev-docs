@@ -43,8 +43,6 @@ This method returns the same result as the two step process of first invoking [`
 ### Evaluating a Predicate
 - [func evaluate(with: Any?) -> Bool](./evaluate%28with%29.md)
   Returns a Boolean value that indicates whether the specified object matches the conditions that the predicate specifies.
-- [func allowEvaluation()](./allowevaluation%28%29.md)
-  Forces a securely decoded predicate to allow evaluation.
 
 
 ---

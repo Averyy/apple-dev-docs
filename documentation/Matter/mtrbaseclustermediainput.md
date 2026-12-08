@@ -28,6 +28,7 @@ class MTRBaseClusterMediaInput
 ### Initializers
 - [init?(device: MTRBaseDevice, endpoint: UInt16, queue: dispatch_queue_t)](./mtrbaseclustermediainput/init%28device,endpoint,queue%29.md)
 - [init?(device: MTRBaseDevice, endpointID: NSNumber, queue: dispatch_queue_t)](./mtrbaseclustermediainput/init%28device,endpointid,queue%29.md)
+  For all instance methods (reads, writes, commands) that take a completion, the completion will be called on the provided queue.
 ### Instance Methods
 - [func hideStatus(completion: ((any Error)?) -> Void)](./mtrbaseclustermediainput/hidestatus%28completion%29.md)
 - [func hideStatus(completionHandler: ((any Error)?) -> Void)](./mtrbaseclustermediainput/hidestatus%28completionhandler%29.md)

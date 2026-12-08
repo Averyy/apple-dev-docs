@@ -478,7 +478,7 @@
     },
     "https://developer.apple.com/documentation/wifiaware/wapublisherlistener/action/addingconnections(from:)": {
       "file_path": "documentation/WiFiAware/wapublisherlistener/action/addingconnections(from).md",
-      "hash": "0104df402ed8f27f8104bc65761fcc6aed930549a75ce069e2017e4f6f191d1d"
+      "hash": "3349f9fe8df6e2ce4df93bc8b25ec3f8dfd47f98f2aa2f2f3045d6e4ce36073e"
     },
     "https://developer.apple.com/documentation/wifiaware/wapublisherlistener/action/connecting(to:from:datapath:)": {
       "file_path": "documentation/WiFiAware/wapublisherlistener/action/connecting(to,from,datapath).md",
@@ -1154,7 +1154,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/wifiaware/wapublisherlistener/action/addingconnections(from:).json": {
       "file_path": "documentation/WiFiAware/wapublisherlistener/action/addingconnections(from).md",
-      "hash": "0104df402ed8f27f8104bc65761fcc6aed930549a75ce069e2017e4f6f191d1d"
+      "hash": "3349f9fe8df6e2ce4df93bc8b25ec3f8dfd47f98f2aa2f2f3045d6e4ce36073e"
     },
     "https://developer.apple.com/tutorials/data/documentation/wifiaware/wapublisherlistener/action/connecting(to:from:datapath:).json": {
       "file_path": "documentation/WiFiAware/wapublisherlistener/action/connecting(to,from,datapath).md",

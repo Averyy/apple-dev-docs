@@ -7,10 +7,10 @@
 A prefix for a relying party that receives a request and identifies themselves with authentication from a trusted party.
 
 **Availability**:
-- iOS 27.3+ (Beta)
-- iPadOS 27.3+ (Beta)
+- iOS 27.3+
+- iPadOS 27.3+
 - Mac Catalyst
-- macOS 27.3+ (Beta)
+- macOS 27.3+
 
 ## Declaration
 

@@ -2,7 +2,7 @@
   "hashes": {
     "https://developer.apple.com/documentation/AudioToolbox": {
       "file_path": "documentation/AudioToolbox/AudioToolbox.md",
-      "hash": "81f99f52ab6408152941a8d78ab0fb49a45ab3c865085b296103d1087544ce86"
+      "hash": "43f210d336cfcf97891a14d85a827714b016449ae43eccebe8d4e6e8a09d4149"
     },
     "https://developer.apple.com/documentation/audiotoolbox/1387633-aueventsampletime": {
       "file_path": "documentation/AudioToolbox/api-1387633-aueventsampletime.md",
@@ -7930,7 +7930,7 @@
     },
     "https://developer.apple.com/documentation/audiotoolbox/incorporating-audio-effects-and-instruments": {
       "file_path": "documentation/AudioToolbox/incorporating-audio-effects-and-instruments.md",
-      "hash": "9d3a522014334e0da76b9b760ecd0aa1a157bdfc5b476ed86621cca0691a5ce9"
+      "hash": "04a5d54a7ba8b3f0591e3f12643b1ed20191de9e3c2acb0b4fca6efe54bb65df"
     },
     "https://developer.apple.com/documentation/audiotoolbox/info-string-keys": {
       "file_path": "documentation/AudioToolbox/info-string-keys.md",
@@ -8198,11 +8198,11 @@
     },
     "https://developer.apple.com/documentation/audiotoolbox/kaudiocodeccontentsource_alarm_spatial": {
       "file_path": "documentation/AudioToolbox/kaudiocodeccontentsource_alarm_spatial.md",
-      "hash": "70260b07ce37ce335b5d2e2ed4ed052bdfc38a1031b67c225e58e0e221a4bec3"
+      "hash": "6d8c149c9195262fee1a8cf5127013a73437c390cd97fa1538beb961980f841c"
     },
     "https://developer.apple.com/documentation/audiotoolbox/kaudiocodeccontentsource_alarm_traditional": {
       "file_path": "documentation/AudioToolbox/kaudiocodeccontentsource_alarm_traditional.md",
-      "hash": "691c002b531c60f081cb5d6a4c8eb5bfc080b97fd62c53429b3e368e1c17ca9e"
+      "hash": "d85f0103cfa642a80cdf420324bd525b14e96fb7832a76ddca4f5c3e067399ad"
     },
     "https://developer.apple.com/documentation/audiotoolbox/kaudiocodeccontentsource_appleav_spatial_live": {
       "file_path": "documentation/AudioToolbox/kaudiocodeccontentsource_appleav_spatial_live.md",
@@ -8274,11 +8274,11 @@
     },
     "https://developer.apple.com/documentation/audiotoolbox/kaudiocodeccontentsource_feedbacksound_spatial": {
       "file_path": "documentation/AudioToolbox/kaudiocodeccontentsource_feedbacksound_spatial.md",
-      "hash": "082f094b72c57bb32ef6aed766db1ab5d75364a500ec7f15db49027a5bbe3630"
+      "hash": "625e025f0f46e8f36301b44d402c01902630639fbca4ddea7e6881a02dc8eceb"
     },
     "https://developer.apple.com/documentation/audiotoolbox/kaudiocodeccontentsource_feedbacksound_traditional": {
       "file_path": "documentation/AudioToolbox/kaudiocodeccontentsource_feedbacksound_traditional.md",
-      "hash": "6264d4b36eb501cebf23ad9a435d4139558f4449699a32c9ed53bbce76887499"
+      "hash": "5f0464e8dd1d61bcd05533839d7f504253fc5af6bca310732dc5cd96bca657f8"
     },
     "https://developer.apple.com/documentation/audiotoolbox/kaudiocodeccontentsource_music_spatial": {
       "file_path": "documentation/AudioToolbox/kaudiocodeccontentsource_music_spatial.md",
@@ -8290,11 +8290,11 @@
     },
     "https://developer.apple.com/documentation/audiotoolbox/kaudiocodeccontentsource_othersystemsound_spatial": {
       "file_path": "documentation/AudioToolbox/kaudiocodeccontentsource_othersystemsound_spatial.md",
-      "hash": "8cd6f87f5b37e6949fa61681e1f8ff5074483a035843a7b68449c814e1d0969c"
+      "hash": "05b318e040c202c2e1594f47d302e3b794a7417e4c2dbe384b44e3d543b2f02f"
     },
     "https://developer.apple.com/documentation/audiotoolbox/kaudiocodeccontentsource_othersystemsound_traditional": {
       "file_path": "documentation/AudioToolbox/kaudiocodeccontentsource_othersystemsound_traditional.md",
-      "hash": "6aa9252d45f086de9453cb07caef51dfe3b0a70724ecf8b3599aee3c3d1adf0c"
+      "hash": "00a262000cbc779d38bbe1af487cbb9ab08796bc795a1272c5f69f010da6ebb3"
     },
     "https://developer.apple.com/documentation/audiotoolbox/kaudiocodeccontentsource_passthrough": {
       "file_path": "documentation/AudioToolbox/kaudiocodeccontentsource_passthrough.md",
@@ -8302,11 +8302,11 @@
     },
     "https://developer.apple.com/documentation/audiotoolbox/kaudiocodeccontentsource_podcast_audiobook_spatial": {
       "file_path": "documentation/AudioToolbox/kaudiocodeccontentsource_podcast_audiobook_spatial.md",
-      "hash": "87b0bd1989c3315fc2d2f79eb070dcecc33387527f781039e3d172f83a896f22"
+      "hash": "c8693b0caadd26b65a6c7eed90f33ee39823847cc3d20786b8e9bc48d4391325"
     },
     "https://developer.apple.com/documentation/audiotoolbox/kaudiocodeccontentsource_podcast_audiobook_traditional": {
       "file_path": "documentation/AudioToolbox/kaudiocodeccontentsource_podcast_audiobook_traditional.md",
-      "hash": "f13b777cabd14880e24ecf6d813ebb664cd3b632a78d39b9fb7f462ee31bfad3"
+      "hash": "c39433bfa960c64b38a4956f8c6047e7363e04632c94c22444131cecb87a91aa"
     },
     "https://developer.apple.com/documentation/audiotoolbox/kaudiocodeccontentsource_reserved": {
       "file_path": "documentation/AudioToolbox/kaudiocodeccontentsource_reserved.md",
@@ -8314,19 +8314,19 @@
     },
     "https://developer.apple.com/documentation/audiotoolbox/kaudiocodeccontentsource_ringtone_spatial": {
       "file_path": "documentation/AudioToolbox/kaudiocodeccontentsource_ringtone_spatial.md",
-      "hash": "33195f2a3fc627036b4a1f4f399cd71a6df4e6b902c3e78ccde5039990073ee7"
+      "hash": "ad663281175f02c4e0bfe4422ecd2d8db26329d340781306df8de771ad8bf56b"
     },
     "https://developer.apple.com/documentation/audiotoolbox/kaudiocodeccontentsource_ringtone_traditional": {
       "file_path": "documentation/AudioToolbox/kaudiocodeccontentsource_ringtone_traditional.md",
-      "hash": "1b42974e1c32e7dadd36a3dc287d770454ef641cbcd4929d1ddaad693cd972be"
+      "hash": "ce2f1eaac19fd018859b8a1e7f908efc1b3ab44793458f44facd848f3f9c12f8"
     },
     "https://developer.apple.com/documentation/audiotoolbox/kaudiocodeccontentsource_spokenresponse_spatial": {
       "file_path": "documentation/AudioToolbox/kaudiocodeccontentsource_spokenresponse_spatial.md",
-      "hash": "c3e34e8879f3eb1ecffedd261db1bb4e450baf8cff25031404232f0c068ed60c"
+      "hash": "9f33d186e50aa68e4ef57cfa0c9b95a7d29c18d898518689b0e1435ff622e343"
     },
     "https://developer.apple.com/documentation/audiotoolbox/kaudiocodeccontentsource_spokenresponse_traditional": {
       "file_path": "documentation/AudioToolbox/kaudiocodeccontentsource_spokenresponse_traditional.md",
-      "hash": "96fe8309e6508adfefa62e076790451eb04175921027df76da8de0333fef52be"
+      "hash": "dcdc5281852569ec6d589b77b8e5f8bee60c14006dcaa28f934bcde5e6de1ffa"
     },
     "https://developer.apple.com/documentation/audiotoolbox/kaudiocodeccontentsource_unspecified": {
       "file_path": "documentation/AudioToolbox/kaudiocodeccontentsource_unspecified.md",
@@ -14978,7 +14978,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/AudioToolbox.json": {
       "file_path": "documentation/AudioToolbox/AudioToolbox.md",
-      "hash": "81f99f52ab6408152941a8d78ab0fb49a45ab3c865085b296103d1087544ce86"
+      "hash": "43f210d336cfcf97891a14d85a827714b016449ae43eccebe8d4e6e8a09d4149"
     },
     "https://developer.apple.com/tutorials/data/documentation/audiotoolbox/1387633-aueventsampletime.json": {
       "file_path": "documentation/AudioToolbox/api-1387633-aueventsampletime.md",
@@ -22906,7 +22906,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/audiotoolbox/incorporating-audio-effects-and-instruments.json": {
       "file_path": "documentation/AudioToolbox/incorporating-audio-effects-and-instruments.md",
-      "hash": "9d3a522014334e0da76b9b760ecd0aa1a157bdfc5b476ed86621cca0691a5ce9"
+      "hash": "04a5d54a7ba8b3f0591e3f12643b1ed20191de9e3c2acb0b4fca6efe54bb65df"
     },
     "https://developer.apple.com/tutorials/data/documentation/audiotoolbox/info-string-keys.json": {
       "file_path": "documentation/AudioToolbox/info-string-keys.md",
@@ -23174,11 +23174,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/audiotoolbox/kaudiocodeccontentsource_alarm_spatial.json": {
       "file_path": "documentation/AudioToolbox/kaudiocodeccontentsource_alarm_spatial.md",
-      "hash": "70260b07ce37ce335b5d2e2ed4ed052bdfc38a1031b67c225e58e0e221a4bec3"
+      "hash": "6d8c149c9195262fee1a8cf5127013a73437c390cd97fa1538beb961980f841c"
     },
     "https://developer.apple.com/tutorials/data/documentation/audiotoolbox/kaudiocodeccontentsource_alarm_traditional.json": {
       "file_path": "documentation/AudioToolbox/kaudiocodeccontentsource_alarm_traditional.md",
-      "hash": "691c002b531c60f081cb5d6a4c8eb5bfc080b97fd62c53429b3e368e1c17ca9e"
+      "hash": "d85f0103cfa642a80cdf420324bd525b14e96fb7832a76ddca4f5c3e067399ad"
     },
     "https://developer.apple.com/tutorials/data/documentation/audiotoolbox/kaudiocodeccontentsource_appleav_spatial_live.json": {
       "file_path": "documentation/AudioToolbox/kaudiocodeccontentsource_appleav_spatial_live.md",
@@ -23250,11 +23250,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/audiotoolbox/kaudiocodeccontentsource_feedbacksound_spatial.json": {
       "file_path": "documentation/AudioToolbox/kaudiocodeccontentsource_feedbacksound_spatial.md",
-      "hash": "082f094b72c57bb32ef6aed766db1ab5d75364a500ec7f15db49027a5bbe3630"
+      "hash": "625e025f0f46e8f36301b44d402c01902630639fbca4ddea7e6881a02dc8eceb"
     },
     "https://developer.apple.com/tutorials/data/documentation/audiotoolbox/kaudiocodeccontentsource_feedbacksound_traditional.json": {
       "file_path": "documentation/AudioToolbox/kaudiocodeccontentsource_feedbacksound_traditional.md",
-      "hash": "6264d4b36eb501cebf23ad9a435d4139558f4449699a32c9ed53bbce76887499"
+      "hash": "5f0464e8dd1d61bcd05533839d7f504253fc5af6bca310732dc5cd96bca657f8"
     },
     "https://developer.apple.com/tutorials/data/documentation/audiotoolbox/kaudiocodeccontentsource_music_spatial.json": {
       "file_path": "documentation/AudioToolbox/kaudiocodeccontentsource_music_spatial.md",
@@ -23266,11 +23266,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/audiotoolbox/kaudiocodeccontentsource_othersystemsound_spatial.json": {
       "file_path": "documentation/AudioToolbox/kaudiocodeccontentsource_othersystemsound_spatial.md",
-      "hash": "8cd6f87f5b37e6949fa61681e1f8ff5074483a035843a7b68449c814e1d0969c"
+      "hash": "05b318e040c202c2e1594f47d302e3b794a7417e4c2dbe384b44e3d543b2f02f"
     },
     "https://developer.apple.com/tutorials/data/documentation/audiotoolbox/kaudiocodeccontentsource_othersystemsound_traditional.json": {
       "file_path": "documentation/AudioToolbox/kaudiocodeccontentsource_othersystemsound_traditional.md",
-      "hash": "6aa9252d45f086de9453cb07caef51dfe3b0a70724ecf8b3599aee3c3d1adf0c"
+      "hash": "00a262000cbc779d38bbe1af487cbb9ab08796bc795a1272c5f69f010da6ebb3"
     },
     "https://developer.apple.com/tutorials/data/documentation/audiotoolbox/kaudiocodeccontentsource_passthrough.json": {
       "file_path": "documentation/AudioToolbox/kaudiocodeccontentsource_passthrough.md",
@@ -23278,11 +23278,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/audiotoolbox/kaudiocodeccontentsource_podcast_audiobook_spatial.json": {
       "file_path": "documentation/AudioToolbox/kaudiocodeccontentsource_podcast_audiobook_spatial.md",
-      "hash": "87b0bd1989c3315fc2d2f79eb070dcecc33387527f781039e3d172f83a896f22"
+      "hash": "c8693b0caadd26b65a6c7eed90f33ee39823847cc3d20786b8e9bc48d4391325"
     },
     "https://developer.apple.com/tutorials/data/documentation/audiotoolbox/kaudiocodeccontentsource_podcast_audiobook_traditional.json": {
       "file_path": "documentation/AudioToolbox/kaudiocodeccontentsource_podcast_audiobook_traditional.md",
-      "hash": "f13b777cabd14880e24ecf6d813ebb664cd3b632a78d39b9fb7f462ee31bfad3"
+      "hash": "c39433bfa960c64b38a4956f8c6047e7363e04632c94c22444131cecb87a91aa"
     },
     "https://developer.apple.com/tutorials/data/documentation/audiotoolbox/kaudiocodeccontentsource_reserved.json": {
       "file_path": "documentation/AudioToolbox/kaudiocodeccontentsource_reserved.md",
@@ -23290,19 +23290,19 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/audiotoolbox/kaudiocodeccontentsource_ringtone_spatial.json": {
       "file_path": "documentation/AudioToolbox/kaudiocodeccontentsource_ringtone_spatial.md",
-      "hash": "33195f2a3fc627036b4a1f4f399cd71a6df4e6b902c3e78ccde5039990073ee7"
+      "hash": "ad663281175f02c4e0bfe4422ecd2d8db26329d340781306df8de771ad8bf56b"
     },
     "https://developer.apple.com/tutorials/data/documentation/audiotoolbox/kaudiocodeccontentsource_ringtone_traditional.json": {
       "file_path": "documentation/AudioToolbox/kaudiocodeccontentsource_ringtone_traditional.md",
-      "hash": "1b42974e1c32e7dadd36a3dc287d770454ef641cbcd4929d1ddaad693cd972be"
+      "hash": "ce2f1eaac19fd018859b8a1e7f908efc1b3ab44793458f44facd848f3f9c12f8"
     },
     "https://developer.apple.com/tutorials/data/documentation/audiotoolbox/kaudiocodeccontentsource_spokenresponse_spatial.json": {
       "file_path": "documentation/AudioToolbox/kaudiocodeccontentsource_spokenresponse_spatial.md",
-      "hash": "c3e34e8879f3eb1ecffedd261db1bb4e450baf8cff25031404232f0c068ed60c"
+      "hash": "9f33d186e50aa68e4ef57cfa0c9b95a7d29c18d898518689b0e1435ff622e343"
     },
     "https://developer.apple.com/tutorials/data/documentation/audiotoolbox/kaudiocodeccontentsource_spokenresponse_traditional.json": {
       "file_path": "documentation/AudioToolbox/kaudiocodeccontentsource_spokenresponse_traditional.md",
-      "hash": "96fe8309e6508adfefa62e076790451eb04175921027df76da8de0333fef52be"
+      "hash": "dcdc5281852569ec6d589b77b8e5f8bee60c14006dcaa28f934bcde5e6de1ffa"
     },
     "https://developer.apple.com/tutorials/data/documentation/audiotoolbox/kaudiocodeccontentsource_unspecified.json": {
       "file_path": "documentation/AudioToolbox/kaudiocodeccontentsource_unspecified.md",

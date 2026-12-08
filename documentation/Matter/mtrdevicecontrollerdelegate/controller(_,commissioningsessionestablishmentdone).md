@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Notify the delegate when a commissioning session is established or the establishment has errored out.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+

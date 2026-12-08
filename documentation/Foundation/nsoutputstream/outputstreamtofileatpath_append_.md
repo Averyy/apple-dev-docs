@@ -41,6 +41,8 @@ The stream must be opened before it can be used.
   Creates and returns an initialized output stream that will write stream data to memory.
 - [+ outputStreamToBuffer:capacity:](./outputstreamtobuffer_capacity_.md)
   Creates and returns an initialized output stream that can write to a provided buffer.
+- [+ outputStreamWithURL:append:](./outputstreamwithurl_append_.md)
+  Creates and returns an initialized output stream for writing to a specified URL.
 - [init(toMemory: ())](../outputstream/init%28tomemory%29.md)
   Returns an initialized output stream that will write to memory.
 - [init(toBuffer: UnsafeMutablePointer<UInt8>, capacity: Int)](../outputstream/init%28tobuffer,capacity%29.md)

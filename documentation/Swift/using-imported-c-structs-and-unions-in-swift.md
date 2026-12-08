@@ -125,6 +125,8 @@ Because the first field of the `Cake` structure is unnamed, its initializer’s 
 ## See Also
 
 ### C APIs
+- [Customizing Your C Code for Swift](./customizing-your-c-code-for-swift.md)
+  Use the `CF_SWIFT_NAME` macro to group functions that have related behavior.
 - [Using Imported C Functions in Swift](./using-imported-c-functions-in-swift.md)
   Learn how to call imported functions that are declared in a C header.
 - [Using Imported C Macros in Swift](./using-imported-c-macros-in-swift.md)

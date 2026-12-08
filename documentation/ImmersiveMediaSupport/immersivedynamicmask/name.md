@@ -32,6 +32,8 @@ var name: String
   The left eye control points.
 - [var rightControlPoints: [Point3DFloat]](./rightcontrolpoints.md)
   The right eye control points.
+- [var stereoRelation: ImmersiveDynamicMask.StereoRelation](./stereorelation-swift.property.md)
+  Represents how the left eye mask relates to the right eye mask.
 
 
 ---

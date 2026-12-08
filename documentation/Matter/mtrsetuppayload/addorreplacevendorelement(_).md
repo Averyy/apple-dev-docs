@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Adds or replaces a Manufacturer-specific extension element.
+
 **Availability**:
 - iOS 17.6+
 - iPadOS 17.6+

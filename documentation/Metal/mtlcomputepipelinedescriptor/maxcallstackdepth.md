@@ -41,6 +41,7 @@ The maximum call stack depth applies only to indirect function calls in your sha
   A Boolean value that indicates whether the threadgroup size is always a multiple of the thread execution width.
 - [var maxTotalThreadsPerThreadgroup: Int](./maxtotalthreadsperthreadgroup.md)
   A property that limits the number of threads you can dispatch in a threadgroup for the compute function.
+- [var requiredThreadsPerThreadgroup: MTLSize](./requiredthreadsperthreadgroup.md)
 
 
 ---

@@ -21,6 +21,14 @@ Metadata pertinent to this entry.
 var metadata: GeneratedContent
 ```
 
+## See Also
+
+### Inspecting a data entry
+- [var content: Data](./content.md)
+  A raw binary representation of the entry.
+- [var contentType: UTType](./contenttype.md)
+  A `UTType` identifying how to interpret [`content`](./content.md).
+
 
 ---
 

@@ -14,7 +14,7 @@ Creates a new string using a given C-string.
 - visionOS 1.0+ - Deprecated in 1.0
 - watchOS 2.0+ - Deprecated in 2.0
 
-> **Deprecated**: Use `NSString/init(CString:encoding:)-7auq8` instead.
+> **Deprecated**: Use [`stringWithCString:encoding:`](./stringwithcstring_encoding_.md) instead.
 
 ## Declaration
 
@@ -71,6 +71,9 @@ class func string(withCString bytes: UnsafePointer<CChar>) -> Any?
   Returns a representation of the receiver using a given encoding to determine the percent escapes necessary to convert the receiver into a legal URL string.
 - [- stringByReplacingPercentEscapesUsingEncoding:](./replacingpercentescapes%28using%29.md)
   Returns a new string made by replacing in the receiver all percent escapes with the matching characters as determined by a given encoding.
+### Related Documentation
+- [+ stringWithCString:encoding:](./stringwithcstring_encoding_.md)
+  Returns a string containing the bytes in a given C array, interpreted according to a given encoding.
 
 
 ---

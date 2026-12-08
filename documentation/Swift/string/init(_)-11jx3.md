@@ -30,6 +30,8 @@ init(_ content: Substring.UnicodeScalarView)
 ### Working with String Views
 - [var unicodeScalars: String.UnicodeScalarView](./unicodescalars.md)
   The string’s value represented as a collection of Unicode scalar values.
+- [typealias UnicodeScalarIndex](./unicodescalarindex.md)
+  The index type for a string’s `unicodeScalars` view.
 - [init(String.UnicodeScalarView)](./init%28_%29-2t931.md)
   Creates a string corresponding to the given collection of Unicode scalars.
 - [var utf16: String.UTF16View](./utf16.md)

@@ -52,6 +52,16 @@ emptyRange.contains(5..<5)   // true
 
 - `other`: A range to check for containment within this range.
 
+## See Also
+
+### Checking for Containment
+- [func contains(Bound) -> Bool](./contains%28_%29-76nb4.md)
+  Returns a Boolean value indicating whether the given element is contained within the range.
+- [func contains(ClosedRange<Bound>) -> Bool](./contains%28_%29-680jp.md)
+  Returns a Boolean value indicating whether the given closed range is contained within this range.
+- [static func ~= (Self, Self.Bound) -> Bool](./tildeeq%28_,_%29.md)
+  Returns a Boolean value indicating whether a value is included in a range.
+
 
 ---
 

@@ -27,11 +27,16 @@ protocol MTRDeviceControllerDelegate : NSObjectProtocol
 
 ### Instance Methods
 - [func controller(MTRDeviceController, commissioningComplete: (any Error)?)](./mtrdevicecontrollerdelegate/controller%28_,commissioningcomplete%29.md)
+  Notify the delegate when commissioning is completed.
 - [func controller(MTRDeviceController, commissioningComplete: (any Error)?, nodeID: NSNumber?)](./mtrdevicecontrollerdelegate/controller%28_,commissioningcomplete,nodeid%29.md)
+  Notify the delegate when commissioning is completed.
 - [func controller(MTRDeviceController, commissioningComplete: (any Error)?, nodeID: NSNumber?, metrics: MTRMetrics)](./mtrdevicecontrollerdelegate/controller%28_,commissioningcomplete,nodeid,metrics%29.md)
+  Notify the delegate when commissioning is completed.
 - [func controller(MTRDeviceController, commissioningSessionEstablishmentDone: (any Error)?)](./mtrdevicecontrollerdelegate/controller%28_,commissioningsessionestablishmentdone%29.md)
+  Notify the delegate when a commissioning session is established or the establishment has errored out.
 - [func controller(MTRDeviceController, readCommissioningInfo: MTRProductIdentity)](./mtrdevicecontrollerdelegate/controller%28_,readcommissioninginfo%29.md)
 - [func controller(MTRDeviceController, statusUpdate: MTRCommissioningStatus)](./mtrdevicecontrollerdelegate/controller%28_,statusupdate%29.md)
+  Notify the delegate when commissioning status gets updated.
 - [func controller(MTRDeviceController, commissioneeHasReceivedNetworkCredentials: NSNumber)](./mtrdevicecontrollerdelegate/controller%28_,commissioneehasreceivednetworkcredentials%29.md)
   Notify the delegate that we have successfully communicated the network credentials to the device being commissioned and are about to tell it to join that network.  Note that for devices that are already on-network this notification will not happen.
 - [func controller(MTRDeviceController, commissioningComplete: (any Error)?, nodeID: NSNumber?, metrics: MTRMetrics, context: [String : Any])](./mtrdevicecontrollerdelegate/controller%28_,commissioningcomplete,nodeid,metrics,context%29.md)

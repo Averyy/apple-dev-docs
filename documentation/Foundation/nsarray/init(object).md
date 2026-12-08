@@ -58,6 +58,8 @@ NSArray *array = @[@"Hello, world!"];
   Creates and returns an array containing the objects in another given array.
 - [+ arrayWithContentsOfFile:](./arraywithcontentsoffile_.md)
   Creates and returns an array containing the contents of the file specified by a given path.
+- [+ arrayWithContentsOfURL:](./arraywithcontentsofurl_.md)
+  Creates and returns an array containing the contents specified by a given URL.
 ### Related Documentation
 - [+ array](./array.md)
   Creates and returns an empty array.

@@ -38,6 +38,16 @@ static func >= (lhs: borrowing Self, rhs: borrowing Self) -> Bool
 - [static func >= (borrowing Self, borrowing Self) -> Bool](./opeq%28_,_%29-954e4.md)
   Returns a Boolean value indicating whether the value of the first argument is greater than or equal to that of the second argument.
 
+## See Also
+
+### Comparable Requirements
+- [static func < (borrowing Self, borrowing Self) -> Bool](./op%28_,_%29-9jp4d.md)
+  Returns a Boolean value indicating whether the value of the first argument is less than that of the second argument.
+- [static func <= (borrowing Self, borrowing Self) -> Bool](./opeq%28_,_%29-buc5.md)
+  Returns a Boolean value indicating whether the value of the first argument is less than or equal to that of the second argument.
+- [static func > (borrowing Self, borrowing Self) -> Bool](./op%28_,_%29-8j02g.md)
+  Returns a Boolean value indicating whether the value of the first argument is greater than that of the second argument.
+
 
 ---
 

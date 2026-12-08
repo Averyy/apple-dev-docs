@@ -73,6 +73,13 @@ The [App Intents](../AppIntents/AppIntents.md) framework uses [`LocalizedStringR
 
 ## Topics
 
+### Creating a localized string resource
+- [init(String.LocalizationValue, table: String?, locale: Locale, bundle: LocalizedStringResource.BundleDescription, comment: StaticString?)](./localizedstringresource/init%28_,table,locale,bundle,comment%29-69k32.md)
+  Creates a localized string resource from a localization key and its bundle properties.
+- [init(String.LocalizationValue, table: String?, locale: Locale, bundle: Bundle, comment: StaticString?)](./localizedstringresource/init%28_,table,locale,bundle,comment%29-8o153.md)
+- [init(StaticString, defaultValue: String.LocalizationValue, table: String?, locale: Locale, bundle: LocalizedStringResource.BundleDescription, comment: StaticString?)](./localizedstringresource/init%28_,defaultvalue,table,locale,bundle,comment%29-1apqa.md)
+  Creates a localized string resource from a static string and its bundle properties.
+- [init(StaticString, defaultValue: String.LocalizationValue, table: String?, locale: Locale, bundle: Bundle, comment: StaticString?)](./localizedstringresource/init%28_,defaultvalue,table,locale,bundle,comment%29-8jyvr.md)
 ### Creating a localized string resource from literal values
 - [init(stringLiteral: String)](./localizedstringresource/init%28stringliteral%29.md)
   Creates a localized string resource from the specified string literal.
@@ -94,13 +101,6 @@ The [App Intents](../AppIntents/AppIntents.md) framework uses [`LocalizedStringR
 ### Describing a resource
 - [var localizedStringResource: LocalizedStringResource](./localizedstringresource/localizedstringresource.md)
   A resource that helps provide a description of the instance.
-### Initializers
-- [init(StaticString, defaultValue: String.LocalizationValue, table: String?, locale: Locale, bundle: LocalizedStringResource.BundleDescription, comment: StaticString?)](./localizedstringresource/init%28_,defaultvalue,table,locale,bundle,comment%29-1apqa.md)
-  Creates a localized string resource from a static string and its bundle properties.
-- [init(StaticString, defaultValue: String.LocalizationValue, table: String?, locale: Locale, bundle: Bundle, comment: StaticString?)](./localizedstringresource/init%28_,defaultvalue,table,locale,bundle,comment%29-8jyvr.md)
-- [init(String.LocalizationValue, table: String?, locale: Locale, bundle: LocalizedStringResource.BundleDescription, comment: StaticString?)](./localizedstringresource/init%28_,table,locale,bundle,comment%29-69k32.md)
-  Creates a localized string resource from a localization key and its bundle properties.
-- [init(String.LocalizationValue, table: String?, locale: Locale, bundle: Bundle, comment: StaticString?)](./localizedstringresource/init%28_,table,locale,bundle,comment%29-8o153.md)
 
 ## Relationships
 

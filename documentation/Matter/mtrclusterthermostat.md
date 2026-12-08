@@ -28,6 +28,7 @@ class MTRClusterThermostat
 ### Initializers
 - [init?(device: MTRDevice, endpoint: UInt16, queue: dispatch_queue_t)](./mtrclusterthermostat/init%28device,endpoint,queue%29.md)
 - [init?(device: MTRDevice, endpointID: NSNumber, queue: dispatch_queue_t)](./mtrclusterthermostat/init%28device,endpointid,queue%29.md)
+  For all instance methods that take a completion (i.e. command invocations), the completion will be called on the provided queue.
 ### Instance Methods
 - [func clearWeeklySchedule(with: MTRThermostatClusterClearWeeklyScheduleParams?, expectedValues: [[String : Any]]?, expectedValueInterval: NSNumber?, completion: ((any Error)?) -> Void)](./mtrclusterthermostat/clearweeklyschedule%28with,expectedvalues,expectedvalueinterval,completion%29.md)
 - [func clearWeeklySchedule(with: MTRThermostatClusterClearWeeklyScheduleParams?, expectedValues: [[String : Any]]?, expectedValueInterval: NSNumber?, completionHandler: ((any Error)?) -> Void)](./mtrclusterthermostat/clearweeklyschedule%28with,expectedvalues,expectedvalueinterval,completionhandler%29.md)

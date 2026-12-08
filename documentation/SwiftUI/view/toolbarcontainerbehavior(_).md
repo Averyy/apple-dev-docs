@@ -7,13 +7,13 @@
 Whether the container this modifier is applied to acts as a toolbar container, reading the toolbar content of its child views and placing that content into its own bar.
 
 **Availability**:
-- iOS 27.3+ (Beta)
-- iPadOS 27.3+ (Beta)
-- Mac Catalyst 27.3+ (Beta)
-- macOS 27.3+ (Beta)
-- tvOS 27.3+ (Beta)
-- visionOS 27.3+ (Beta)
-- watchOS 27.3+ (Beta)
+- iOS 27.3+
+- iPadOS 27.3+
+- Mac Catalyst 27.3+
+- macOS 27.3+
+- tvOS 27.3+
+- visionOS 27.3+
+- watchOS 27.3+
 
 ## Declaration
 
@@ -65,6 +65,12 @@ When applied to a navigation split view, the behavior applies to each column’s
 ## Parameters
 
 - `behavior`: The toolbar container behavior.
+
+## See Also
+
+### Configuring toolbar container behavior
+- [struct ToolbarContainerBehavior](../toolbarcontainerbehavior.md)
+  Whether a container acts as a toolbar container, reading the toolbar content of its child views and placing that content into its own bar.
 
 
 ---

@@ -5,6 +5,8 @@
 **Role**: Instance Method  
 **Required**: Yes
 
+Gets any available device controller ID
+
 **Availability**:
 - iOS 16.0+
 - iPadOS 16.0+

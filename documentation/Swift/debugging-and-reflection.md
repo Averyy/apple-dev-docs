@@ -41,6 +41,10 @@ Fortify your code with runtime checks, and examine your values’ runtime repres
   A unique identifier for a class instance, actor instance, or metatype.
 - [func type<T, Metatype>(of: borrowing T) -> Metatype](./type%28of%29.md)
   Returns the dynamic type of a value.
+- [func == ((), ()) -> Bool](./eqeq%28_,_%29-958in.md)
+  Returns a Boolean value indicating whether the corresponding components of two tuples are equal.
+- [func != ((), ()) -> Bool](./noteq%28_,_%29-18co7.md)
+  Returns a Boolean value indicating whether any corresponding components of the two tuples are not equal.
 ### Customizing Your Type’s Reflection
 - [protocol CustomReflectable](./customreflectable.md)
   A type that explicitly supplies its own mirror.
@@ -55,7 +59,7 @@ Fortify your code with runtime checks, and examine your values’ runtime repres
 
 ## See Also
 
-### Programming Tasks
+### Programming tasks
 - [Input and Output](./input-and-output.md)
   Print values to the console, read from and write to text streams, and use command line arguments.
 - [Macros](./macros.md)

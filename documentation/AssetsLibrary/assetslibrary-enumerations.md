@@ -1,4 +1,4 @@
-# AssetsLibrary Enumerations
+# AssetsLibrary enumerations
 
 **Framework**: Assets Library  
 **Role**: API Collection
@@ -6,20 +6,20 @@
 ## Topics
 
 ### Enumerations
-- [Error Codes](./error-codes.md)
-  AssetsLibrary-related error codes
-- [Types of Asset](./types-of-asset.md)
-  Constants to identify types of asset.
 - [ALAssetOrientation](./alassetorientation.md)
   Constants to indicate the orientation of an asset.
 - [ALAuthorizationStatus](./alauthorizationstatus.md)
   Constants to indicate authorization status.
+- [Error codes](./error-codes.md)
+  AssetsLibrary-related error codes
+- [Types of asset](./types-of-asset.md)
+  Constants to identify types of asset.
 
 ## See Also
 
 ### Reference
-- [AssetsLibrary Constants](./assetslibrary-constants.md)
-- [AssetsLibrary Data Types](./assetslibrary-data-types.md)
+- [AssetsLibrary constants](./assetslibrary-constants.md)
+- [AssetsLibrary data types](./assetslibrary-data-types.md)
 
 
 ---

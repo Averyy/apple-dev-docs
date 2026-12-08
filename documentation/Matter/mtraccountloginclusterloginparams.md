@@ -27,9 +27,11 @@ class MTRAccountLoginClusterLoginParams
 
 ### Instance Properties
 - [var serverSideProcessingTimeout: NSNumber?](./mtraccountloginclusterloginparams/serversideprocessingtimeout.md)
+  Controls how much time, in seconds, we will allow for the server to process the command.
 - [var setupPIN: String](./mtraccountloginclusterloginparams/setuppin.md)
 - [var tempAccountIdentifier: String](./mtraccountloginclusterloginparams/tempaccountidentifier.md)
 - [var timedInvokeTimeoutMs: NSNumber?](./mtraccountloginclusterloginparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 - [var node: NSNumber?](./mtraccountloginclusterloginparams/node.md)
 
 ## Relationships

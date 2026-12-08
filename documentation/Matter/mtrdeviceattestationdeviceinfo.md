@@ -32,7 +32,9 @@ class MTRDeviceAttestationDeviceInfo
 - [var dacCertificate: Data](./mtrdeviceattestationdeviceinfo/daccertificate.md)
 - [var dacPAICertificate: Data](./mtrdeviceattestationdeviceinfo/dacpaicertificate.md)
 - [var productID: NSNumber?](./mtrdeviceattestationdeviceinfo/productid.md)
+  The product ID from the Device Attestation Certificate. May be nil only if attestation verification failed.
 - [var vendorID: NSNumber?](./mtrdeviceattestationdeviceinfo/vendorid.md)
+  The vendor ID from the Device Attestation Certificate. May be nil only if attestation verification failed.
 - [var attestationChallenge: Data](./mtrdeviceattestationdeviceinfo/attestationchallenge.md)
   The attestation challenge from the secure session.
 - [var attestationNonce: Data](./mtrdeviceattestationdeviceinfo/attestationnonce.md)

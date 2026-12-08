@@ -4,6 +4,8 @@
 **Kind**: property  
 **Role**: Instance Property
 
+A 16-bit unsigned value identifying the product.
+
 **Availability**:
 - iOS 17.0+
 - iPadOS 17.0+

@@ -4,7 +4,7 @@
 **Kind**: case  
 **Role**: Enumeration Case
 
-Insufficient space available to download the requested On Demand Resources.
+Insufficient space available to download the requested on-demand resources.
 
 **Availability**:
 - iOS 9.0+

@@ -159,7 +159,7 @@ As noted in the previous section, two instances that are considered equal must h
 
 ## See Also
 
-### Data Modeling
+### Data modeling
 - [Choosing Between Structures and Classes](./choosing-between-structures-and-classes.md)
   Decide how to store data and model behavior.
 

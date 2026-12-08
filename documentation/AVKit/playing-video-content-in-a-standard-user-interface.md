@@ -2,15 +2,15 @@
 
 **Framework**: AVKit  
 **Role**: Sample Code  
-**Download**: [PlayingVideoContentInAStandardUserInterface.zip](https://docs-assets.developer.apple.com/published/43f2e96e5b3e/PlayingVideoContentInAStandardUserInterface.zip)
+**Download**: [PlayingVideoContentInAStandardUserInterface.zip](https://docs-assets.developer.apple.com/published/d0496fe08abf/PlayingVideoContentInAStandardUserInterface.zip)
 
 Play media full screen, embedded inline, or in a floating Picture in Picture (PiP) window using a player view controller.
 
 **Availability**:
-- iOS 13.0+
-- iPadOS 13.0+
-- Mac Catalyst 13.0+
-- Xcode 13.4+
+- iOS 17.0+
+- iPadOS 17.0+
+- Mac Catalyst 17.0+
+- Xcode 27.0+
 
 ## Overview
 

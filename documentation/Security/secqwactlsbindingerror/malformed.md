@@ -4,6 +4,8 @@
 **Kind**: case  
 **Role**: Case
 
+The binding is malformed.
+
 **Availability**:
 - iOS 2.0+
 - iPadOS 2.0+
@@ -22,6 +24,10 @@ case malformed
 ```c
 kSecQWACTLSBindingErrorMalformed
 ```
+
+## Discussion
+
+The binding fails to parse as the JWS Compact Serialization that ETSI TS 119 411-5 Annex B requires.
 
 
 ---

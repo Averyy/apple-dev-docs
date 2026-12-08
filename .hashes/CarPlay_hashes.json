@@ -6,7 +6,7 @@
     },
     "https://developer.apple.com/documentation/carplay/all-templates-and-supporting-types": {
       "file_path": "documentation/CarPlay/all-templates-and-supporting-types.md",
-      "hash": "2cd86b63dcb4d0862d3dab03ec0ae1f33ae2b04fb2152e87ca182c3ea3087d57"
+      "hash": "935dee38238952ab39f234a6fde683baa3e2bc416caf1804c26b4c5c39bb8a5b"
     },
     "https://developer.apple.com/documentation/carplay/audio": {
       "file_path": "documentation/CarPlay/audio.md",
@@ -27,6 +27,14 @@
     "https://developer.apple.com/documentation/carplay/communication-apps": {
       "file_path": "documentation/CarPlay/communication-apps.md",
       "hash": "e8ac03623376be0c5d93380d475d06c8c5d0c43f7c61e295c43e8397069b4f6f"
+    },
+    "https://developer.apple.com/documentation/carplay/configuring-the-now-playing-interface-for-your-app": {
+      "file_path": "documentation/CarPlay/configuring-the-now-playing-interface-for-your-app.md",
+      "hash": "8bc50e59148823feff646c77eb942409e58535f1d6fd886870bf1a9e40a40ba0"
+    },
+    "https://developer.apple.com/documentation/carplay/configuring-your-apps-navigation-bar-content": {
+      "file_path": "documentation/CarPlay/configuring-your-apps-navigation-bar-content.md",
+      "hash": "6323b53513576ef1a9bd2a24ee1ac1bc45790426321214eb27d3b7d906bdee4b"
     },
     "https://developer.apple.com/documentation/carplay/cpactionsheettemplate": {
       "file_path": "documentation/CarPlay/cpactionsheettemplate.md",
@@ -162,7 +170,7 @@
     },
     "https://developer.apple.com/documentation/carplay/cpassistantcellconfiguration": {
       "file_path": "documentation/CarPlay/cpassistantcellconfiguration.md",
-      "hash": "d8ce150ee5e7ef0ef12711ef4e8c66cfa70ba45fdf2892a199270c9e78163903"
+      "hash": "eba717f92c9459dae4b5761b0b86744f59f8c273fa844877f2b002edc18622fa"
     },
     "https://developer.apple.com/documentation/carplay/cpassistantcellconfiguration/assistantaction": {
       "file_path": "documentation/CarPlay/cpassistantcellconfiguration/assistantaction.md",
@@ -186,7 +194,7 @@
     },
     "https://developer.apple.com/documentation/carplay/cpbarbutton": {
       "file_path": "documentation/CarPlay/cpbarbutton.md",
-      "hash": "b459495ea7bd8b02ea2b36251edc76e5da2defb7eb468a1a89f18d815db2e923"
+      "hash": "c2d75682a94dcd811084747ca2d85614dd1ef15d6f6253f1dad64fb5b7d50ecf"
     },
     "https://developer.apple.com/documentation/carplay/cpbarbutton/buttonstyle": {
       "file_path": "documentation/CarPlay/cpbarbutton/buttonstyle.md",
@@ -246,19 +254,19 @@
     },
     "https://developer.apple.com/documentation/carplay/cpbarbuttonproviding": {
       "file_path": "documentation/CarPlay/cpbarbuttonproviding.md",
-      "hash": "46c90c33b6c0e56a701d50cba5b2d870c5d7a8aef3dfcb87f4f2d1ef3db64640"
+      "hash": "ef87df739e864ba1f254019808b01dd74c2c10b22e4f1e27514b661f331925da"
     },
     "https://developer.apple.com/documentation/carplay/cpbarbuttonproviding/backbutton": {
       "file_path": "documentation/CarPlay/cpbarbuttonproviding/backbutton.md",
-      "hash": "a9284cf18fe6a285010d83c2d2ff7b6cdc0e5a6c28add2b768315683b0ed5aa9"
+      "hash": "22d9f93eda64fd6618604eeaa38e22600035572261da0a2516b016868a0d7e5e"
     },
     "https://developer.apple.com/documentation/carplay/cpbarbuttonproviding/leadingnavigationbarbuttons": {
       "file_path": "documentation/CarPlay/cpbarbuttonproviding/leadingnavigationbarbuttons.md",
-      "hash": "6de31cbca8f3e3162c7d1a9236bb8139f9c65e2bb9c1ae158dc72dd37ac9ee1f"
+      "hash": "b85a22d4c6708feb67900fb8698dd29988245803dd32e00fa414940d82c4e1c5"
     },
     "https://developer.apple.com/documentation/carplay/cpbarbuttonproviding/trailingnavigationbarbuttons": {
       "file_path": "documentation/CarPlay/cpbarbuttonproviding/trailingnavigationbarbuttons.md",
-      "hash": "f95d6bfc84c8df16f5d92bd81321e05c57012ff45bf6492b8cc8234e7945d254"
+      "hash": "141f6f79f5a7a9bee332071d06e2c7122381936478118fcb3bc314561fb183bc"
     },
     "https://developer.apple.com/documentation/carplay/cpbarbuttonstyle": {
       "file_path": "documentation/CarPlay/cpbarbuttonstyle.md",
@@ -430,7 +438,7 @@
     },
     "https://developer.apple.com/documentation/carplay/cpcontacttemplate": {
       "file_path": "documentation/CarPlay/cpcontacttemplate.md",
-      "hash": "f14a840933b3fba38f14268c7d8b165773642aea7994bdd614f169737f5b1fdf"
+      "hash": "1cc70fea7d3d4247d8afdbace98160c622db917183e08dcbdd0a3814fea7e75b"
     },
     "https://developer.apple.com/documentation/carplay/cpcontacttemplate/contact": {
       "file_path": "documentation/CarPlay/cpcontacttemplate/contact.md",
@@ -530,7 +538,7 @@
     },
     "https://developer.apple.com/documentation/carplay/cpgridtemplate": {
       "file_path": "documentation/CarPlay/cpgridtemplate.md",
-      "hash": "04437df803611d10c48c6fb545af18ea5b74ffc330f7af196590d5650d03567b"
+      "hash": "a1b63131d32c1afbf37d07483098ca4de70023992d58ef2aebaabcb117f513f7"
     },
     "https://developer.apple.com/documentation/carplay/cpgridtemplate/gridbuttons": {
       "file_path": "documentation/CarPlay/cpgridtemplate/gridbuttons.md",
@@ -674,7 +682,7 @@
     },
     "https://developer.apple.com/documentation/carplay/cpinformationtemplate": {
       "file_path": "documentation/CarPlay/cpinformationtemplate.md",
-      "hash": "e068c5390b5e844acea31814f4b08b4b542432b056c30a5b70ffa31c80846199"
+      "hash": "06d6f24c15c581e08bf90626e60fcced60d5e0074a8f635ed18be84018232da6"
     },
     "https://developer.apple.com/documentation/carplay/cpinformationtemplate/actions": {
       "file_path": "documentation/CarPlay/cpinformationtemplate/actions.md",
@@ -1018,7 +1026,7 @@
     },
     "https://developer.apple.com/documentation/carplay/cplistimagerowitem": {
       "file_path": "documentation/CarPlay/cplistimagerowitem.md",
-      "hash": "37700db9c463b14a13ad628e8d1065fd96f93a88287d0c60c373219538dfa1c6"
+      "hash": "d7de17d666c99fd4f753ab865339513a14ad883b4d76d0852f32c56908956d1e"
     },
     "https://developer.apple.com/documentation/carplay/cplistimagerowitem/allowsmultiplelines": {
       "file_path": "documentation/CarPlay/cplistimagerowitem/allowsmultiplelines.md",
@@ -1074,7 +1082,7 @@
     },
     "https://developer.apple.com/documentation/carplay/cplistimagerowitem/listimagerowhandler": {
       "file_path": "documentation/CarPlay/cplistimagerowitem/listimagerowhandler.md",
-      "hash": "91e4bfbff6b07794bf6be4b2e2b7670314cb80f455030d5a7875f88caa6dd817"
+      "hash": "9012f2cd319868d17b738f3f4451d60f8167576b8ef406b2102c72f54ffd78b0"
     },
     "https://developer.apple.com/documentation/carplay/cplistimagerowitem/maximumimagesize": {
       "file_path": "documentation/CarPlay/cplistimagerowitem/maximumimagesize.md",
@@ -1242,7 +1250,7 @@
     },
     "https://developer.apple.com/documentation/carplay/cplistimagerowitemrowelement": {
       "file_path": "documentation/CarPlay/cplistimagerowitemrowelement.md",
-      "hash": "f09ffb1b42723a1c1b428fa678521aa76d6444d96848e4fcf820ba9e63037d8b"
+      "hash": "5dd66d80c58086496b4f933046b644a712f7df1189b65e1f688da942c0ea4cea"
     },
     "https://developer.apple.com/documentation/carplay/cplistimagerowitemrowelement/init(image:title:subtitle:)": {
       "file_path": "documentation/CarPlay/cplistimagerowitemrowelement/init(image,title,subtitle).md",
@@ -1258,7 +1266,7 @@
     },
     "https://developer.apple.com/documentation/carplay/cplistitem": {
       "file_path": "documentation/CarPlay/cplistitem.md",
-      "hash": "c35bdd1bfa69e9867a9b7fa53111697d805ffbbdadf86bac8163478d2d4fe1c6"
+      "hash": "7eeb774d89c1cbfab801ca502f898598d7dca8e8ebf75b02001f8993472317e2"
     },
     "https://developer.apple.com/documentation/carplay/cplistitem/accessoryimage": {
       "file_path": "documentation/CarPlay/cplistitem/accessoryimage.md",
@@ -1426,7 +1434,7 @@
     },
     "https://developer.apple.com/documentation/carplay/cplistsection": {
       "file_path": "documentation/CarPlay/cplistsection.md",
-      "hash": "312e79aac1be621654475838243e8c0ebcccac352020c4c0374b0c3eb5e7e7d4"
+      "hash": "4d67f9da5f32691b1338f101244c7a700c6f15d24404387d393833511473198c"
     },
     "https://developer.apple.com/documentation/carplay/cplistsection/header": {
       "file_path": "documentation/CarPlay/cplistsection/header.md",
@@ -1494,7 +1502,7 @@
     },
     "https://developer.apple.com/documentation/carplay/cplisttemplate": {
       "file_path": "documentation/CarPlay/cplisttemplate.md",
-      "hash": "53378a0585cef2c8617412cf133cf7157a6a662734e32af3390d625ae9856efb"
+      "hash": "d7ba352faf82f8132cd3b1cc0274b94d243737719f86915815e82a7870b26cce"
     },
     "https://developer.apple.com/documentation/carplay/cplisttemplate/assistantcellconfiguration": {
       "file_path": "documentation/CarPlay/cplisttemplate/assistantcellconfiguration.md",
@@ -1542,7 +1550,7 @@
     },
     "https://developer.apple.com/documentation/carplay/cplisttemplate/listheader": {
       "file_path": "documentation/CarPlay/cplisttemplate/listheader.md",
-      "hash": "f3b6b815c79cf6c08566d3d122857c5c63089ded646646088becf5a1e0727aa5"
+      "hash": "e9d29ab6025051f199358f99f73a92e10fe8f6a1c3c499fb680706a2ef7cd69e"
     },
     "https://developer.apple.com/documentation/carplay/cplisttemplate/maximumgridbuttonimagesize": {
       "file_path": "documentation/CarPlay/cplisttemplate/maximumgridbuttonimagesize.md",
@@ -1554,11 +1562,11 @@
     },
     "https://developer.apple.com/documentation/carplay/cplisttemplate/maximumitemcount": {
       "file_path": "documentation/CarPlay/cplisttemplate/maximumitemcount.md",
-      "hash": "035505e945633f2f8c636c74d70bf57610a359f1366a987ab64625c1ccee6129"
+      "hash": "4d929f4b99fe69903e476bcc0ee28489cca33766e21f5b8e94e463b39e614697"
     },
     "https://developer.apple.com/documentation/carplay/cplisttemplate/maximumsectioncount": {
       "file_path": "documentation/CarPlay/cplisttemplate/maximumsectioncount.md",
-      "hash": "1a8eda787947286be8556b251b960c381bdf7fddc8a4df4219bc7c0b2f78f453"
+      "hash": "d2b4a727327ef199d4c9ee00f26c0a0d87ca110f6048b3eb2e016008914425b8"
     },
     "https://developer.apple.com/documentation/carplay/cplisttemplate/sectioncount": {
       "file_path": "documentation/CarPlay/cplisttemplate/sectioncount.md",
@@ -1590,7 +1598,7 @@
     },
     "https://developer.apple.com/documentation/carplay/cplisttemplatedetailsheader": {
       "file_path": "documentation/CarPlay/cplisttemplatedetailsheader.md",
-      "hash": "44888127bf5e1a64c76a742f773c311725783ea402c9036722c6df30cd3c8787"
+      "hash": "24c0a2dd491de2767be92197cd02553db773e15f92f0ec16fdde3253fab535e0"
     },
     "https://developer.apple.com/documentation/carplay/cplisttemplatedetailsheader/actionbuttons": {
       "file_path": "documentation/CarPlay/cplisttemplatedetailsheader/actionbuttons.md",
@@ -2182,7 +2190,7 @@
     },
     "https://developer.apple.com/documentation/carplay/cpmaptemplate": {
       "file_path": "documentation/CarPlay/cpmaptemplate.md",
-      "hash": "c6521553c75e311fd8d08d6ed0dcd6d303a830c0aee1091b1ab8bf9d1e20687f"
+      "hash": "b096adcde3eb9e99a2d72b94c1bc45f25cf62508612512171d1247692f7ffdfd"
     },
     "https://developer.apple.com/documentation/carplay/cpmaptemplate/automaticallyhidesnavigationbar": {
       "file_path": "documentation/CarPlay/cpmaptemplate/automaticallyhidesnavigationbar.md",
@@ -2514,7 +2522,7 @@
     },
     "https://developer.apple.com/documentation/carplay/cpmessagecomposebarbutton": {
       "file_path": "documentation/CarPlay/cpmessagecomposebarbutton.md",
-      "hash": "d62c8fa5c1e193993374444616eb44e1f7a63cb6a0e6cdbed5c94932a6e25216"
+      "hash": "ba138ccf1bc129e853283c13075c6dd037597af85360c965c6e6d3f3dbfee1b8"
     },
     "https://developer.apple.com/documentation/carplay/cpmessagecomposebarbutton/init()": {
       "file_path": "documentation/CarPlay/cpmessagecomposebarbutton/init().md",
@@ -2566,7 +2574,7 @@
     },
     "https://developer.apple.com/documentation/carplay/cpmessagelistitem": {
       "file_path": "documentation/CarPlay/cpmessagelistitem.md",
-      "hash": "c559fb1ea3b3f18be15bd8a0d8a39b1f0c1fb63416e9269f2930c9622bc6299f"
+      "hash": "4ed7f0ea1f813a55ceee8fece7b0d70ee8a7915170e811d2a5e9d77817b66d87"
     },
     "https://developer.apple.com/documentation/carplay/cpmessagelistitem/conversationidentifier": {
       "file_path": "documentation/CarPlay/cpmessagelistitem/conversationidentifier.md",
@@ -3050,7 +3058,7 @@
     },
     "https://developer.apple.com/documentation/carplay/cpnowplayingmodesports": {
       "file_path": "documentation/CarPlay/cpnowplayingmodesports.md",
-      "hash": "b753d3ae46a37db2781468203326dd619d443ac5dd2c5723c3cb218ff7a2c274"
+      "hash": "df61f8d85344b8a0381c79048bff1ba3195326eb2c2564551110eb1136363dd3"
     },
     "https://developer.apple.com/documentation/carplay/cpnowplayingmodesports/backgroundartwork": {
       "file_path": "documentation/CarPlay/cpnowplayingmodesports/backgroundartwork.md",
@@ -3090,7 +3098,7 @@
     },
     "https://developer.apple.com/documentation/carplay/cpnowplayingsportsclock": {
       "file_path": "documentation/CarPlay/cpnowplayingsportsclock.md",
-      "hash": "9118f024bf6fc9657f5ac6ebd331721d2bbdb4686097789487029b65fdf24ce6"
+      "hash": "37a02b9be7747c2b55aca8194e731f604f409821b3937755aa1b2e238c144dfd"
     },
     "https://developer.apple.com/documentation/carplay/cpnowplayingsportsclock/countsup": {
       "file_path": "documentation/CarPlay/cpnowplayingsportsclock/countsup.md",
@@ -3202,7 +3210,7 @@
     },
     "https://developer.apple.com/documentation/carplay/cpnowplayingtemplate": {
       "file_path": "documentation/CarPlay/cpnowplayingtemplate.md",
-      "hash": "3dc9ed1b13b8072a49821bee353d93fdf9a55d5d918a49dd458ce2708d6e76db"
+      "hash": "7f5549ddd3160d856bd98c9b093595cee5961d2e7c457c81dd93587b2b7f5a64"
     },
     "https://developer.apple.com/documentation/carplay/cpnowplayingtemplate/add(_:)": {
       "file_path": "documentation/CarPlay/cpnowplayingtemplate/add(_).md",
@@ -3226,7 +3234,7 @@
     },
     "https://developer.apple.com/documentation/carplay/cpnowplayingtemplate/nowplayingmode": {
       "file_path": "documentation/CarPlay/cpnowplayingtemplate/nowplayingmode.md",
-      "hash": "53f4c52c0ce824ee9a133ea5376f8a42043180e9485b9717510749dbad7f0429"
+      "hash": "177e9a4301665e854a3fdb88527225d336892dd10351c76ab611ff943e2e053b"
     },
     "https://developer.apple.com/documentation/carplay/cpnowplayingtemplate/remove(_:)": {
       "file_path": "documentation/CarPlay/cpnowplayingtemplate/remove(_).md",
@@ -3246,7 +3254,7 @@
     },
     "https://developer.apple.com/documentation/carplay/cpnowplayingtemplateobserver": {
       "file_path": "documentation/CarPlay/cpnowplayingtemplateobserver.md",
-      "hash": "f86bd001616eff55e0e59572d3e8232ed815b1170695add35de6023f9c024314"
+      "hash": "a6cc6a2b62919898a99932edad82af14128993c37419ea296e72de08bf4cb1d1"
     },
     "https://developer.apple.com/documentation/carplay/cpnowplayingtemplateobserver/nowplayingtemplatealbumartistbuttontapped(_:)": {
       "file_path": "documentation/CarPlay/cpnowplayingtemplateobserver/nowplayingtemplatealbumartistbuttontapped(_).md",
@@ -3478,7 +3486,7 @@
     },
     "https://developer.apple.com/documentation/carplay/cppointofinteresttemplate": {
       "file_path": "documentation/CarPlay/cppointofinteresttemplate.md",
-      "hash": "ba444db396a2c272b0704c74e02742bf66ee576af7e93fa70810fc86fbc37a53"
+      "hash": "43c9b5c6744458c65ad9edcf84d6eda4fe17f04a18d372e556d7ba87f92919e6"
     },
     "https://developer.apple.com/documentation/carplay/cppointofinteresttemplate/init(title:pointsofinterest:selectedindex:)": {
       "file_path": "documentation/CarPlay/cppointofinteresttemplate/init(title,pointsofinterest,selectedindex).md",
@@ -3822,7 +3830,7 @@
     },
     "https://developer.apple.com/documentation/carplay/cpselectablelistitem/handler": {
       "file_path": "documentation/CarPlay/cpselectablelistitem/handler.md",
-      "hash": "0391851199f10c7047c7e2019fce1d20275651604ecc4c76f3c027eb0d8ceea3"
+      "hash": "6d3a4b9dc3ae0ecbaee78f282d4368991797b3026201869b15c9e1e648e69639"
     },
     "https://developer.apple.com/documentation/carplay/cpsessionconfiguration": {
       "file_path": "documentation/CarPlay/cpsessionconfiguration.md",
@@ -4118,7 +4126,7 @@
     },
     "https://developer.apple.com/documentation/carplay/cpthumbnailimage": {
       "file_path": "documentation/CarPlay/cpthumbnailimage.md",
-      "hash": "8b14bc129921a87148a45835718ba773e94e3af0d0fbdddac422808f0e9c3e7c"
+      "hash": "6b87c82c6fbdbcdb58aa3e7ea2d43e56b0a284bae011ea9f76587a52cac164b6"
     },
     "https://developer.apple.com/documentation/carplay/cpthumbnailimage/image": {
       "file_path": "documentation/CarPlay/cpthumbnailimage/image.md",
@@ -4362,7 +4370,7 @@
     },
     "https://developer.apple.com/documentation/carplay/cpvoicecontroltemplate": {
       "file_path": "documentation/CarPlay/cpvoicecontroltemplate.md",
-      "hash": "39dc494a5ef3c41b208f049787ed505fa8e5eb6e21477468848cfa0262be4734"
+      "hash": "45db366b5d0f2a3ac14f66565164e2ed0f2f33b7007ab9bdb11e91b7d532d440"
     },
     "https://developer.apple.com/documentation/carplay/cpvoicecontroltemplate/activatevoicecontrolstate(withidentifier:)": {
       "file_path": "documentation/CarPlay/cpvoicecontroltemplate/activatevoicecontrolstate(withidentifier).md",
@@ -4404,6 +4412,10 @@
       "file_path": "documentation/CarPlay/cpwindow/templateapplicationscene.md",
       "hash": "8ad6058ead49a2e4f4ed27919a4d17eb6f8a5a8bddab9fc522df127a045a44b1"
     },
+    "https://developer.apple.com/documentation/carplay/creating-a-list-based-interface-for-your-carplay-app": {
+      "file_path": "documentation/CarPlay/creating-a-list-based-interface-for-your-carplay-app.md",
+      "hash": "57f284368c28c764e7fda25efbacfb6fbd71c93e22432dac03d16c86b7d23a0e"
+    },
     "https://developer.apple.com/documentation/carplay/deprecated-symbols": {
       "file_path": "documentation/CarPlay/deprecated-symbols.md",
       "hash": "5b88dcc259a8b03733856dde09732b30d24db299384a9090e5dfedbb81e82862"
@@ -4434,7 +4446,7 @@
     },
     "https://developer.apple.com/documentation/carplay/list-content": {
       "file_path": "documentation/CarPlay/list-content.md",
-      "hash": "340ba30538d4d6b1075c6e7f52c1080d71cd9a9877ec7b84b19f0a88dee5e19f"
+      "hash": "99d2d5a351df95de35e33a89ebacd96f23c1f708e5b0602466ebfc698b7dbab9"
     },
     "https://developer.apple.com/documentation/carplay/navigation-apps": {
       "file_path": "documentation/CarPlay/navigation-apps.md",
@@ -4442,7 +4454,7 @@
     },
     "https://developer.apple.com/documentation/carplay/now-playing-support": {
       "file_path": "documentation/CarPlay/now-playing-support.md",
-      "hash": "36a7285f08b797eaf2b7bb5cb6b7b9c653dc16f85ecefe1869ef0b416eeaee60"
+      "hash": "a4793795f82f415d5a6cf2032d659c6e5c6d3a7b15352bbccda1268c634b47a3"
     },
     "https://developer.apple.com/documentation/carplay/nsstringfromcpjunctiontype(_:)": {
       "file_path": "documentation/CarPlay/nsstringfromcpjunctiontype(_).md",
@@ -4498,7 +4510,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/all-templates-and-supporting-types.json": {
       "file_path": "documentation/CarPlay/all-templates-and-supporting-types.md",
-      "hash": "2cd86b63dcb4d0862d3dab03ec0ae1f33ae2b04fb2152e87ca182c3ea3087d57"
+      "hash": "935dee38238952ab39f234a6fde683baa3e2bc416caf1804c26b4c5c39bb8a5b"
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/audio.json": {
       "file_path": "documentation/CarPlay/audio.md",
@@ -4519,6 +4531,14 @@
     "https://developer.apple.com/tutorials/data/documentation/carplay/communication-apps.json": {
       "file_path": "documentation/CarPlay/communication-apps.md",
       "hash": "e8ac03623376be0c5d93380d475d06c8c5d0c43f7c61e295c43e8397069b4f6f"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/carplay/configuring-the-now-playing-interface-for-your-app.json": {
+      "file_path": "documentation/CarPlay/configuring-the-now-playing-interface-for-your-app.md",
+      "hash": "8bc50e59148823feff646c77eb942409e58535f1d6fd886870bf1a9e40a40ba0"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/carplay/configuring-your-apps-navigation-bar-content.json": {
+      "file_path": "documentation/CarPlay/configuring-your-apps-navigation-bar-content.md",
+      "hash": "6323b53513576ef1a9bd2a24ee1ac1bc45790426321214eb27d3b7d906bdee4b"
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/cpactionsheettemplate.json": {
       "file_path": "documentation/CarPlay/cpactionsheettemplate.md",
@@ -4654,7 +4674,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/cpassistantcellconfiguration.json": {
       "file_path": "documentation/CarPlay/cpassistantcellconfiguration.md",
-      "hash": "d8ce150ee5e7ef0ef12711ef4e8c66cfa70ba45fdf2892a199270c9e78163903"
+      "hash": "eba717f92c9459dae4b5761b0b86744f59f8c273fa844877f2b002edc18622fa"
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/cpassistantcellconfiguration/assistantaction.json": {
       "file_path": "documentation/CarPlay/cpassistantcellconfiguration/assistantaction.md",
@@ -4678,7 +4698,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/cpbarbutton.json": {
       "file_path": "documentation/CarPlay/cpbarbutton.md",
-      "hash": "b459495ea7bd8b02ea2b36251edc76e5da2defb7eb468a1a89f18d815db2e923"
+      "hash": "c2d75682a94dcd811084747ca2d85614dd1ef15d6f6253f1dad64fb5b7d50ecf"
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/cpbarbutton/buttonstyle.json": {
       "file_path": "documentation/CarPlay/cpbarbutton/buttonstyle.md",
@@ -4738,19 +4758,19 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/cpbarbuttonproviding.json": {
       "file_path": "documentation/CarPlay/cpbarbuttonproviding.md",
-      "hash": "46c90c33b6c0e56a701d50cba5b2d870c5d7a8aef3dfcb87f4f2d1ef3db64640"
+      "hash": "ef87df739e864ba1f254019808b01dd74c2c10b22e4f1e27514b661f331925da"
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/cpbarbuttonproviding/backbutton.json": {
       "file_path": "documentation/CarPlay/cpbarbuttonproviding/backbutton.md",
-      "hash": "a9284cf18fe6a285010d83c2d2ff7b6cdc0e5a6c28add2b768315683b0ed5aa9"
+      "hash": "22d9f93eda64fd6618604eeaa38e22600035572261da0a2516b016868a0d7e5e"
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/cpbarbuttonproviding/leadingnavigationbarbuttons.json": {
       "file_path": "documentation/CarPlay/cpbarbuttonproviding/leadingnavigationbarbuttons.md",
-      "hash": "6de31cbca8f3e3162c7d1a9236bb8139f9c65e2bb9c1ae158dc72dd37ac9ee1f"
+      "hash": "b85a22d4c6708feb67900fb8698dd29988245803dd32e00fa414940d82c4e1c5"
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/cpbarbuttonproviding/trailingnavigationbarbuttons.json": {
       "file_path": "documentation/CarPlay/cpbarbuttonproviding/trailingnavigationbarbuttons.md",
-      "hash": "f95d6bfc84c8df16f5d92bd81321e05c57012ff45bf6492b8cc8234e7945d254"
+      "hash": "141f6f79f5a7a9bee332071d06e2c7122381936478118fcb3bc314561fb183bc"
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/cpbarbuttonstyle.json": {
       "file_path": "documentation/CarPlay/cpbarbuttonstyle.md",
@@ -4922,7 +4942,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/cpcontacttemplate.json": {
       "file_path": "documentation/CarPlay/cpcontacttemplate.md",
-      "hash": "f14a840933b3fba38f14268c7d8b165773642aea7994bdd614f169737f5b1fdf"
+      "hash": "1cc70fea7d3d4247d8afdbace98160c622db917183e08dcbdd0a3814fea7e75b"
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/cpcontacttemplate/contact.json": {
       "file_path": "documentation/CarPlay/cpcontacttemplate/contact.md",
@@ -5022,7 +5042,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/cpgridtemplate.json": {
       "file_path": "documentation/CarPlay/cpgridtemplate.md",
-      "hash": "04437df803611d10c48c6fb545af18ea5b74ffc330f7af196590d5650d03567b"
+      "hash": "a1b63131d32c1afbf37d07483098ca4de70023992d58ef2aebaabcb117f513f7"
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/cpgridtemplate/gridbuttons.json": {
       "file_path": "documentation/CarPlay/cpgridtemplate/gridbuttons.md",
@@ -5166,7 +5186,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/cpinformationtemplate.json": {
       "file_path": "documentation/CarPlay/cpinformationtemplate.md",
-      "hash": "e068c5390b5e844acea31814f4b08b4b542432b056c30a5b70ffa31c80846199"
+      "hash": "06d6f24c15c581e08bf90626e60fcced60d5e0074a8f635ed18be84018232da6"
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/cpinformationtemplate/actions.json": {
       "file_path": "documentation/CarPlay/cpinformationtemplate/actions.md",
@@ -5510,7 +5530,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/cplistimagerowitem.json": {
       "file_path": "documentation/CarPlay/cplistimagerowitem.md",
-      "hash": "37700db9c463b14a13ad628e8d1065fd96f93a88287d0c60c373219538dfa1c6"
+      "hash": "d7de17d666c99fd4f753ab865339513a14ad883b4d76d0852f32c56908956d1e"
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/cplistimagerowitem/allowsmultiplelines.json": {
       "file_path": "documentation/CarPlay/cplistimagerowitem/allowsmultiplelines.md",
@@ -5566,7 +5586,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/cplistimagerowitem/listimagerowhandler.json": {
       "file_path": "documentation/CarPlay/cplistimagerowitem/listimagerowhandler.md",
-      "hash": "91e4bfbff6b07794bf6be4b2e2b7670314cb80f455030d5a7875f88caa6dd817"
+      "hash": "9012f2cd319868d17b738f3f4451d60f8167576b8ef406b2102c72f54ffd78b0"
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/cplistimagerowitem/maximumimagesize.json": {
       "file_path": "documentation/CarPlay/cplistimagerowitem/maximumimagesize.md",
@@ -5734,7 +5754,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/cplistimagerowitemrowelement.json": {
       "file_path": "documentation/CarPlay/cplistimagerowitemrowelement.md",
-      "hash": "f09ffb1b42723a1c1b428fa678521aa76d6444d96848e4fcf820ba9e63037d8b"
+      "hash": "5dd66d80c58086496b4f933046b644a712f7df1189b65e1f688da942c0ea4cea"
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/cplistimagerowitemrowelement/init(image:title:subtitle:).json": {
       "file_path": "documentation/CarPlay/cplistimagerowitemrowelement/init(image,title,subtitle).md",
@@ -5750,7 +5770,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/cplistitem.json": {
       "file_path": "documentation/CarPlay/cplistitem.md",
-      "hash": "c35bdd1bfa69e9867a9b7fa53111697d805ffbbdadf86bac8163478d2d4fe1c6"
+      "hash": "7eeb774d89c1cbfab801ca502f898598d7dca8e8ebf75b02001f8993472317e2"
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/cplistitem/accessoryimage.json": {
       "file_path": "documentation/CarPlay/cplistitem/accessoryimage.md",
@@ -5918,7 +5938,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/cplistsection.json": {
       "file_path": "documentation/CarPlay/cplistsection.md",
-      "hash": "312e79aac1be621654475838243e8c0ebcccac352020c4c0374b0c3eb5e7e7d4"
+      "hash": "4d67f9da5f32691b1338f101244c7a700c6f15d24404387d393833511473198c"
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/cplistsection/header.json": {
       "file_path": "documentation/CarPlay/cplistsection/header.md",
@@ -5986,7 +6006,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/cplisttemplate.json": {
       "file_path": "documentation/CarPlay/cplisttemplate.md",
-      "hash": "53378a0585cef2c8617412cf133cf7157a6a662734e32af3390d625ae9856efb"
+      "hash": "d7ba352faf82f8132cd3b1cc0274b94d243737719f86915815e82a7870b26cce"
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/cplisttemplate/assistantcellconfiguration.json": {
       "file_path": "documentation/CarPlay/cplisttemplate/assistantcellconfiguration.md",
@@ -6034,7 +6054,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/cplisttemplate/listheader.json": {
       "file_path": "documentation/CarPlay/cplisttemplate/listheader.md",
-      "hash": "f3b6b815c79cf6c08566d3d122857c5c63089ded646646088becf5a1e0727aa5"
+      "hash": "e9d29ab6025051f199358f99f73a92e10fe8f6a1c3c499fb680706a2ef7cd69e"
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/cplisttemplate/maximumgridbuttonimagesize.json": {
       "file_path": "documentation/CarPlay/cplisttemplate/maximumgridbuttonimagesize.md",
@@ -6046,11 +6066,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/cplisttemplate/maximumitemcount.json": {
       "file_path": "documentation/CarPlay/cplisttemplate/maximumitemcount.md",
-      "hash": "035505e945633f2f8c636c74d70bf57610a359f1366a987ab64625c1ccee6129"
+      "hash": "4d929f4b99fe69903e476bcc0ee28489cca33766e21f5b8e94e463b39e614697"
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/cplisttemplate/maximumsectioncount.json": {
       "file_path": "documentation/CarPlay/cplisttemplate/maximumsectioncount.md",
-      "hash": "1a8eda787947286be8556b251b960c381bdf7fddc8a4df4219bc7c0b2f78f453"
+      "hash": "d2b4a727327ef199d4c9ee00f26c0a0d87ca110f6048b3eb2e016008914425b8"
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/cplisttemplate/sectioncount.json": {
       "file_path": "documentation/CarPlay/cplisttemplate/sectioncount.md",
@@ -6082,7 +6102,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/cplisttemplatedetailsheader.json": {
       "file_path": "documentation/CarPlay/cplisttemplatedetailsheader.md",
-      "hash": "44888127bf5e1a64c76a742f773c311725783ea402c9036722c6df30cd3c8787"
+      "hash": "24c0a2dd491de2767be92197cd02553db773e15f92f0ec16fdde3253fab535e0"
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/cplisttemplatedetailsheader/actionbuttons.json": {
       "file_path": "documentation/CarPlay/cplisttemplatedetailsheader/actionbuttons.md",
@@ -6674,7 +6694,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/cpmaptemplate.json": {
       "file_path": "documentation/CarPlay/cpmaptemplate.md",
-      "hash": "c6521553c75e311fd8d08d6ed0dcd6d303a830c0aee1091b1ab8bf9d1e20687f"
+      "hash": "b096adcde3eb9e99a2d72b94c1bc45f25cf62508612512171d1247692f7ffdfd"
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/cpmaptemplate/automaticallyhidesnavigationbar.json": {
       "file_path": "documentation/CarPlay/cpmaptemplate/automaticallyhidesnavigationbar.md",
@@ -7006,7 +7026,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/cpmessagecomposebarbutton.json": {
       "file_path": "documentation/CarPlay/cpmessagecomposebarbutton.md",
-      "hash": "d62c8fa5c1e193993374444616eb44e1f7a63cb6a0e6cdbed5c94932a6e25216"
+      "hash": "ba138ccf1bc129e853283c13075c6dd037597af85360c965c6e6d3f3dbfee1b8"
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/cpmessagecomposebarbutton/init().json": {
       "file_path": "documentation/CarPlay/cpmessagecomposebarbutton/init().md",
@@ -7058,7 +7078,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/cpmessagelistitem.json": {
       "file_path": "documentation/CarPlay/cpmessagelistitem.md",
-      "hash": "c559fb1ea3b3f18be15bd8a0d8a39b1f0c1fb63416e9269f2930c9622bc6299f"
+      "hash": "4ed7f0ea1f813a55ceee8fece7b0d70ee8a7915170e811d2a5e9d77817b66d87"
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/cpmessagelistitem/conversationidentifier.json": {
       "file_path": "documentation/CarPlay/cpmessagelistitem/conversationidentifier.md",
@@ -7542,7 +7562,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/cpnowplayingmodesports.json": {
       "file_path": "documentation/CarPlay/cpnowplayingmodesports.md",
-      "hash": "b753d3ae46a37db2781468203326dd619d443ac5dd2c5723c3cb218ff7a2c274"
+      "hash": "df61f8d85344b8a0381c79048bff1ba3195326eb2c2564551110eb1136363dd3"
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/cpnowplayingmodesports/backgroundartwork.json": {
       "file_path": "documentation/CarPlay/cpnowplayingmodesports/backgroundartwork.md",
@@ -7582,7 +7602,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/cpnowplayingsportsclock.json": {
       "file_path": "documentation/CarPlay/cpnowplayingsportsclock.md",
-      "hash": "9118f024bf6fc9657f5ac6ebd331721d2bbdb4686097789487029b65fdf24ce6"
+      "hash": "37a02b9be7747c2b55aca8194e731f604f409821b3937755aa1b2e238c144dfd"
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/cpnowplayingsportsclock/countsup.json": {
       "file_path": "documentation/CarPlay/cpnowplayingsportsclock/countsup.md",
@@ -7694,7 +7714,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/cpnowplayingtemplate.json": {
       "file_path": "documentation/CarPlay/cpnowplayingtemplate.md",
-      "hash": "3dc9ed1b13b8072a49821bee353d93fdf9a55d5d918a49dd458ce2708d6e76db"
+      "hash": "7f5549ddd3160d856bd98c9b093595cee5961d2e7c457c81dd93587b2b7f5a64"
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/cpnowplayingtemplate/add(_:).json": {
       "file_path": "documentation/CarPlay/cpnowplayingtemplate/add(_).md",
@@ -7718,7 +7738,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/cpnowplayingtemplate/nowplayingmode.json": {
       "file_path": "documentation/CarPlay/cpnowplayingtemplate/nowplayingmode.md",
-      "hash": "53f4c52c0ce824ee9a133ea5376f8a42043180e9485b9717510749dbad7f0429"
+      "hash": "177e9a4301665e854a3fdb88527225d336892dd10351c76ab611ff943e2e053b"
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/cpnowplayingtemplate/remove(_:).json": {
       "file_path": "documentation/CarPlay/cpnowplayingtemplate/remove(_).md",
@@ -7738,7 +7758,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/cpnowplayingtemplateobserver.json": {
       "file_path": "documentation/CarPlay/cpnowplayingtemplateobserver.md",
-      "hash": "f86bd001616eff55e0e59572d3e8232ed815b1170695add35de6023f9c024314"
+      "hash": "a6cc6a2b62919898a99932edad82af14128993c37419ea296e72de08bf4cb1d1"
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/cpnowplayingtemplateobserver/nowplayingtemplatealbumartistbuttontapped(_:).json": {
       "file_path": "documentation/CarPlay/cpnowplayingtemplateobserver/nowplayingtemplatealbumartistbuttontapped(_).md",
@@ -7970,7 +7990,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/cppointofinteresttemplate.json": {
       "file_path": "documentation/CarPlay/cppointofinteresttemplate.md",
-      "hash": "ba444db396a2c272b0704c74e02742bf66ee576af7e93fa70810fc86fbc37a53"
+      "hash": "43c9b5c6744458c65ad9edcf84d6eda4fe17f04a18d372e556d7ba87f92919e6"
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/cppointofinteresttemplate/init(title:pointsofinterest:selectedindex:).json": {
       "file_path": "documentation/CarPlay/cppointofinteresttemplate/init(title,pointsofinterest,selectedindex).md",
@@ -8314,7 +8334,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/cpselectablelistitem/handler.json": {
       "file_path": "documentation/CarPlay/cpselectablelistitem/handler.md",
-      "hash": "0391851199f10c7047c7e2019fce1d20275651604ecc4c76f3c027eb0d8ceea3"
+      "hash": "6d3a4b9dc3ae0ecbaee78f282d4368991797b3026201869b15c9e1e648e69639"
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/cpsessionconfiguration.json": {
       "file_path": "documentation/CarPlay/cpsessionconfiguration.md",
@@ -8610,7 +8630,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/cpthumbnailimage.json": {
       "file_path": "documentation/CarPlay/cpthumbnailimage.md",
-      "hash": "8b14bc129921a87148a45835718ba773e94e3af0d0fbdddac422808f0e9c3e7c"
+      "hash": "6b87c82c6fbdbcdb58aa3e7ea2d43e56b0a284bae011ea9f76587a52cac164b6"
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/cpthumbnailimage/image.json": {
       "file_path": "documentation/CarPlay/cpthumbnailimage/image.md",
@@ -8854,7 +8874,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/cpvoicecontroltemplate.json": {
       "file_path": "documentation/CarPlay/cpvoicecontroltemplate.md",
-      "hash": "39dc494a5ef3c41b208f049787ed505fa8e5eb6e21477468848cfa0262be4734"
+      "hash": "45db366b5d0f2a3ac14f66565164e2ed0f2f33b7007ab9bdb11e91b7d532d440"
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/cpvoicecontroltemplate/activatevoicecontrolstate(withidentifier:).json": {
       "file_path": "documentation/CarPlay/cpvoicecontroltemplate/activatevoicecontrolstate(withidentifier).md",
@@ -8896,6 +8916,10 @@
       "file_path": "documentation/CarPlay/cpwindow/templateapplicationscene.md",
       "hash": "8ad6058ead49a2e4f4ed27919a4d17eb6f8a5a8bddab9fc522df127a045a44b1"
     },
+    "https://developer.apple.com/tutorials/data/documentation/carplay/creating-a-list-based-interface-for-your-carplay-app.json": {
+      "file_path": "documentation/CarPlay/creating-a-list-based-interface-for-your-carplay-app.md",
+      "hash": "57f284368c28c764e7fda25efbacfb6fbd71c93e22432dac03d16c86b7d23a0e"
+    },
     "https://developer.apple.com/tutorials/data/documentation/carplay/deprecated-symbols.json": {
       "file_path": "documentation/CarPlay/deprecated-symbols.md",
       "hash": "5b88dcc259a8b03733856dde09732b30d24db299384a9090e5dfedbb81e82862"
@@ -8926,7 +8950,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/list-content.json": {
       "file_path": "documentation/CarPlay/list-content.md",
-      "hash": "340ba30538d4d6b1075c6e7f52c1080d71cd9a9877ec7b84b19f0a88dee5e19f"
+      "hash": "99d2d5a351df95de35e33a89ebacd96f23c1f708e5b0602466ebfc698b7dbab9"
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/navigation-apps.json": {
       "file_path": "documentation/CarPlay/navigation-apps.md",
@@ -8934,7 +8958,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/now-playing-support.json": {
       "file_path": "documentation/CarPlay/now-playing-support.md",
-      "hash": "36a7285f08b797eaf2b7bb5cb6b7b9c653dc16f85ecefe1869ef0b416eeaee60"
+      "hash": "a4793795f82f415d5a6cf2032d659c6e5c6d3a7b15352bbccda1268c634b47a3"
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/nsstringfromcpjunctiontype(_:).json": {
       "file_path": "documentation/CarPlay/nsstringfromcpjunctiontype(_).md",
@@ -8989,6 +9013,6 @@
     "render": {
       "version": 4
     },
-    "total_pages": 2246
+    "total_pages": 2252
   }
 }

@@ -28,6 +28,14 @@ This value compares less than or equal to all positive normal numbers. There may
 
 This value corresponds to type-specific C macros such as `FLT_MIN` and `DBL_MIN`. The naming of those macros is slightly misleading, because subnormals, zeros, and negative numbers are smaller than this value.
 
+## See Also
+
+### Accessing magnitude limits
+- [static var greatestFiniteMagnitude: Self](./greatestfinitemagnitude.md)
+  The greatest finite number representable by this type.
+- [static var leastNonzeroMagnitude: Self](./leastnonzeromagnitude.md)
+  The least positive number.
+
 
 ---
 

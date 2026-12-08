@@ -45,6 +45,8 @@ print(fiveZs)
   Creates a new instance of a collection containing the elements of a sequence.
 - [init<S>(S)](./init%28_%29-236cl.md)
   Creates an array containing the elements of a sequence.
+- [init<E>(capacity: Int, initializingWith: (inout OutputSpan<Element>) throws(E) -> Void) throws(E)](./init%28capacity,initializingwith%29.md)
+  Creates an array with the specified capacity, and then calls the given closure with an output span covering the array’s uninitialized memory.
 - [init<E>(unsafeUninitializedCapacity: Int, initializingWith: (inout UnsafeMutableBufferPointer<Element>, inout Int) throws(E) -> Void) throws(E)](./init%28unsafeuninitializedcapacity,initializingwith%29.md)
   Creates an array with the specified capacity, and then calls the given closure with a buffer covering the array’s uninitialized memory.
 

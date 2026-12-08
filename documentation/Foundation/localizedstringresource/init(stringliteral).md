@@ -23,7 +23,7 @@ init(stringLiteral value: String)
 
 ## Discussion
 
-This initializer uses the default values from `LocalizedStringResource/init(_:table:locale:bundle:comment:)` for the `table`, `locale`, `bundle`, and `comment`.
+This initializer uses the default values from [`init(_:table:locale:bundle:comment:)`](./init%28_,table,locale,bundle,comment%29-69k32.md) for the `table`, `locale`, `bundle`, and `comment`.
 
 ## Parameters
 

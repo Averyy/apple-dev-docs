@@ -26,6 +26,8 @@ case prompt(Transcript.Prompt)
 ### Entry cases
 - [case instructions(Transcript.Instructions)](./instructions%28_%29.md)
   Instructions, typically provided by you, the developer.
+- [case data(Transcript.DataEntry)](./data%28_%29.md)
+  An entry representing a custom type encoded as data.
 - [case response(Transcript.Response)](./response%28_%29.md)
   A response from the model.
 - [case reasoning(Transcript.Reasoning)](./reasoning%28_%29.md)

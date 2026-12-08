@@ -23,6 +23,14 @@ static func pattern<Output>(_ regex: Regex<Output>) -> GenerationGuide<String>
 
 Available when `Value` is `String`.
 
+## See Also
+
+### Constraining string generation
+- [static func constant(String) -> GenerationGuide<String>](./constant%28_%29.md)
+  Enforces that the string be precisely the given value.
+- [static func anyOf([String]) -> GenerationGuide<String>](./anyof%28_%29.md)
+  Enforces that the string be one of the provided values.
+
 
 ---
 

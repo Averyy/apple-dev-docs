@@ -22,7 +22,7 @@ final var isAvailable: Bool { get }
 
 ## See Also
 
-### Inspecting the availability
+### Checking model availability
 - [var availability: PrivateCloudComputeLanguageModel.Availability](./availability-swift.property.md)
   The availability of the language model.
 - [PrivateCloudComputeLanguageModel.Availability](./availability-swift.enum.md)

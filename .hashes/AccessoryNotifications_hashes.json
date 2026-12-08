@@ -38,7 +38,7 @@
     },
     "https://developer.apple.com/documentation/accessorynotifications/accessorynotification/action": {
       "file_path": "documentation/AccessoryNotifications/accessorynotification/action.md",
-      "hash": "a56882d04c8eb333ea10df0ee6919bc92ff1db49eaf8a138d8c4f25818e5695b"
+      "hash": "af363c91b7b18fd794f3726cfcb29424ecca5850b4cacb5139bfb7519cc3180b"
     },
     "https://developer.apple.com/documentation/accessorynotifications/accessorynotification/action/actiontype": {
       "file_path": "documentation/AccessoryNotifications/accessorynotification/action/actiontype.md",
@@ -62,15 +62,15 @@
     },
     "https://developer.apple.com/documentation/accessorynotifications/accessorynotification/action/init(identifier:title:type:)": {
       "file_path": "documentation/AccessoryNotifications/accessorynotification/action/init(identifier,title,type).md",
-      "hash": "649d8270d6dc75147c621d0e3d9cc4421ec67ce726e1bdb07150da5ef5b5c26f"
+      "hash": "7765910191d4661f654e0e1d65a2e0ec83c06076b8e954a9509b04f943ab9046"
     },
     "https://developer.apple.com/documentation/accessorynotifications/accessorynotification/action/init(identifier:title:type:isdestructive:)": {
       "file_path": "documentation/AccessoryNotifications/accessorynotification/action/init(identifier,title,type,isdestructive).md",
-      "hash": "df0b848274ac75ae22066b057ed322cb2b2cb265c45c668171d5a5e7bc53ec0a"
+      "hash": "57580d114839375180817d31db04032c669dc911404b0b55d459f14b02fa7352"
     },
     "https://developer.apple.com/documentation/accessorynotifications/accessorynotification/action/isdestructive": {
       "file_path": "documentation/AccessoryNotifications/accessorynotification/action/isdestructive.md",
-      "hash": "2043af5b331bcd2f620a50bac44038656fff05a0abb565ac20b696005765adef"
+      "hash": "17fb78ff40090c2c037b607c8a74ca1ca555c5ecbf2b0fef9cc22400bc2bdeba"
     },
     "https://developer.apple.com/documentation/accessorynotifications/accessorynotification/action/title": {
       "file_path": "documentation/AccessoryNotifications/accessorynotification/action/title.md",
@@ -238,27 +238,27 @@
     },
     "https://developer.apple.com/documentation/accessorynotifications/alertingcontext/kind-swift.enum": {
       "file_path": "documentation/AccessoryNotifications/alertingcontext/kind-swift.enum.md",
-      "hash": "1e99d9630208460abd57ee032fb6c9dfd32ea81c68766ef8a6c210eb9b797c5a"
+      "hash": "4084f410a5b6a7e11eabfae3e39ce6cba7b86addf4fe78d65b9a17aee07a555e"
     },
     "https://developer.apple.com/documentation/accessorynotifications/alertingcontext/kind-swift.enum/activecall": {
       "file_path": "documentation/AccessoryNotifications/alertingcontext/kind-swift.enum/activecall.md",
-      "hash": "309019ddb4659d2e9a6c3e76061084dd5ee910665c3cc2d4ff6275394741f58b"
+      "hash": "d975328b30be62ccff1df06210b57d4edefcbd216a7340acd97b8c34a9a60447"
     },
     "https://developer.apple.com/documentation/accessorynotifications/alertingcontext/kind-swift.enum/alarm": {
       "file_path": "documentation/AccessoryNotifications/alertingcontext/kind-swift.enum/alarm.md",
-      "hash": "afb65ce88dc39400bad44b51f096f0e0b680c63faba82840af6f57b49fc2de05"
+      "hash": "d07c45e60e1da121fad61b6ed3b2c8ccf3acbb8d8b33b7cdf352fc3e3c415874"
     },
     "https://developer.apple.com/documentation/accessorynotifications/alertingcontext/kind-swift.enum/incomingcall": {
       "file_path": "documentation/AccessoryNotifications/alertingcontext/kind-swift.enum/incomingcall.md",
-      "hash": "522ef77e6639e73bd899348e7481a210f0d36e1fc045e9d4045fbde3b5334906"
+      "hash": "9c1a7fde531ed600e3c19f9482605a626afcad242bdc462f17e868a82db2af7c"
     },
     "https://developer.apple.com/documentation/accessorynotifications/alertingcontext/kind-swift.enum/notification": {
       "file_path": "documentation/AccessoryNotifications/alertingcontext/kind-swift.enum/notification.md",
-      "hash": "96de1d64316e59c00dfce2c622662314914c347cc28d5fde496316ac915a7434"
+      "hash": "e45b6e91781c39349c8834fe75e5d0ff928940210048027fb741b2c4af9f07d2"
     },
     "https://developer.apple.com/documentation/accessorynotifications/alertingcontext/kind-swift.enum/timer": {
       "file_path": "documentation/AccessoryNotifications/alertingcontext/kind-swift.enum/timer.md",
-      "hash": "99a5dd6c57aaab9d7a4af43168717f3fbccd04c939a86f19588ada4c633648ec"
+      "hash": "01187982aac9b7e8491df9f111039555171f70c944741a710f923839e12f8aed"
     },
     "https://developer.apple.com/documentation/accessorynotifications/alertingcontext/kind-swift.property": {
       "file_path": "documentation/AccessoryNotifications/alertingcontext/kind-swift.property.md",
@@ -438,7 +438,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/accessorynotifications/accessorynotification/action.json": {
       "file_path": "documentation/AccessoryNotifications/accessorynotification/action.md",
-      "hash": "a56882d04c8eb333ea10df0ee6919bc92ff1db49eaf8a138d8c4f25818e5695b"
+      "hash": "af363c91b7b18fd794f3726cfcb29424ecca5850b4cacb5139bfb7519cc3180b"
     },
     "https://developer.apple.com/tutorials/data/documentation/accessorynotifications/accessorynotification/action/actiontype.json": {
       "file_path": "documentation/AccessoryNotifications/accessorynotification/action/actiontype.md",
@@ -462,15 +462,15 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/accessorynotifications/accessorynotification/action/init(identifier:title:type:).json": {
       "file_path": "documentation/AccessoryNotifications/accessorynotification/action/init(identifier,title,type).md",
-      "hash": "649d8270d6dc75147c621d0e3d9cc4421ec67ce726e1bdb07150da5ef5b5c26f"
+      "hash": "7765910191d4661f654e0e1d65a2e0ec83c06076b8e954a9509b04f943ab9046"
     },
     "https://developer.apple.com/tutorials/data/documentation/accessorynotifications/accessorynotification/action/init(identifier:title:type:isdestructive:).json": {
       "file_path": "documentation/AccessoryNotifications/accessorynotification/action/init(identifier,title,type,isdestructive).md",
-      "hash": "df0b848274ac75ae22066b057ed322cb2b2cb265c45c668171d5a5e7bc53ec0a"
+      "hash": "57580d114839375180817d31db04032c669dc911404b0b55d459f14b02fa7352"
     },
     "https://developer.apple.com/tutorials/data/documentation/accessorynotifications/accessorynotification/action/isdestructive.json": {
       "file_path": "documentation/AccessoryNotifications/accessorynotification/action/isdestructive.md",
-      "hash": "2043af5b331bcd2f620a50bac44038656fff05a0abb565ac20b696005765adef"
+      "hash": "17fb78ff40090c2c037b607c8a74ca1ca555c5ecbf2b0fef9cc22400bc2bdeba"
     },
     "https://developer.apple.com/tutorials/data/documentation/accessorynotifications/accessorynotification/action/title.json": {
       "file_path": "documentation/AccessoryNotifications/accessorynotification/action/title.md",
@@ -638,27 +638,27 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/accessorynotifications/alertingcontext/kind-swift.enum.json": {
       "file_path": "documentation/AccessoryNotifications/alertingcontext/kind-swift.enum.md",
-      "hash": "1e99d9630208460abd57ee032fb6c9dfd32ea81c68766ef8a6c210eb9b797c5a"
+      "hash": "4084f410a5b6a7e11eabfae3e39ce6cba7b86addf4fe78d65b9a17aee07a555e"
     },
     "https://developer.apple.com/tutorials/data/documentation/accessorynotifications/alertingcontext/kind-swift.enum/activecall.json": {
       "file_path": "documentation/AccessoryNotifications/alertingcontext/kind-swift.enum/activecall.md",
-      "hash": "309019ddb4659d2e9a6c3e76061084dd5ee910665c3cc2d4ff6275394741f58b"
+      "hash": "d975328b30be62ccff1df06210b57d4edefcbd216a7340acd97b8c34a9a60447"
     },
     "https://developer.apple.com/tutorials/data/documentation/accessorynotifications/alertingcontext/kind-swift.enum/alarm.json": {
       "file_path": "documentation/AccessoryNotifications/alertingcontext/kind-swift.enum/alarm.md",
-      "hash": "afb65ce88dc39400bad44b51f096f0e0b680c63faba82840af6f57b49fc2de05"
+      "hash": "d07c45e60e1da121fad61b6ed3b2c8ccf3acbb8d8b33b7cdf352fc3e3c415874"
     },
     "https://developer.apple.com/tutorials/data/documentation/accessorynotifications/alertingcontext/kind-swift.enum/incomingcall.json": {
       "file_path": "documentation/AccessoryNotifications/alertingcontext/kind-swift.enum/incomingcall.md",
-      "hash": "522ef77e6639e73bd899348e7481a210f0d36e1fc045e9d4045fbde3b5334906"
+      "hash": "9c1a7fde531ed600e3c19f9482605a626afcad242bdc462f17e868a82db2af7c"
     },
     "https://developer.apple.com/tutorials/data/documentation/accessorynotifications/alertingcontext/kind-swift.enum/notification.json": {
       "file_path": "documentation/AccessoryNotifications/alertingcontext/kind-swift.enum/notification.md",
-      "hash": "96de1d64316e59c00dfce2c622662314914c347cc28d5fde496316ac915a7434"
+      "hash": "e45b6e91781c39349c8834fe75e5d0ff928940210048027fb741b2c4af9f07d2"
     },
     "https://developer.apple.com/tutorials/data/documentation/accessorynotifications/alertingcontext/kind-swift.enum/timer.json": {
       "file_path": "documentation/AccessoryNotifications/alertingcontext/kind-swift.enum/timer.md",
-      "hash": "99a5dd6c57aaab9d7a4af43168717f3fbccd04c939a86f19588ada4c633648ec"
+      "hash": "01187982aac9b7e8491df9f111039555171f70c944741a710f923839e12f8aed"
     },
     "https://developer.apple.com/tutorials/data/documentation/accessorynotifications/alertingcontext/kind-swift.property.json": {
       "file_path": "documentation/AccessoryNotifications/alertingcontext/kind-swift.property.md",

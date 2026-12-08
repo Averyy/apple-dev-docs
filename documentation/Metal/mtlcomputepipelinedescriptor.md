@@ -43,8 +43,16 @@ A pipeline descriptor provides information necessary for creating an [`MTLComput
   A Boolean value that indicates whether the threadgroup size is always a multiple of the thread execution width.
 - [var maxTotalThreadsPerThreadgroup: Int](./mtlcomputepipelinedescriptor/maxtotalthreadsperthreadgroup.md)
   A property that limits the number of threads you can dispatch in a threadgroup for the compute function.
+- [var requiredThreadsPerThreadgroup: MTLSize](./mtlcomputepipelinedescriptor/requiredthreadsperthreadgroup.md)
 - [var maxCallStackDepth: Int](./mtlcomputepipelinedescriptor/maxcallstackdepth.md)
   The maximum call stack depth for indirect function calls in compute shaders.
+### Configuring compute pass progress settings
+- [var forwardProgressUsage: MTLForwardProgressUsage](./mtlcomputepipelinedescriptor/forwardprogressusage.md)
+  A scheduling strategy for code that blocks across SIMD groups.
+- [var contentionRelief: MTLContentionRelief](./mtlcomputepipelinedescriptor/contentionrelief.md)
+  A contention relief strategy the compiler applies to the pipeline.
+- [var optimizeForPersistentKernel: Bool](./mtlcomputepipelinedescriptor/optimizeforpersistentkernel.md)
+  A Boolean value that indicates whether Metal tunes the pipeline for persistent threads.
 ### Configuring compute pass inputs
 - [var stageInputDescriptor: MTLStageInputOutputDescriptor?](./mtlcomputepipelinedescriptor/stageinputdescriptor.md)
   The organization of input and output data for the next kernel call.
@@ -68,7 +76,7 @@ A pipeline descriptor provides information necessary for creating an [`MTLComput
 ### Configuring shader validation
 - [var shaderValidation: MTLShaderValidation](./mtlcomputepipelinedescriptor/shadervalidation.md)
   A value that enables or disables shader validation for the pipeline.
-### Reset to defaults
+### Resetting to defaults
 - [func reset()](./mtlcomputepipelinedescriptor/reset%28%29.md)
   Resets all compute pipeline descriptor properties to their default values.
 ### Loading dynamic libraries to link at runtime
@@ -84,14 +92,6 @@ A pipeline descriptor provides information necessary for creating an [`MTLComput
   A Boolean value that indicates whether you can use the pipeline to create new pipelines by adding binary functions to its callable functions list.
 - [var binaryArchives: [any MTLBinaryArchive]?](./mtlcomputepipelinedescriptor/binaryarchives.md)
   The binary archives that contain any precompiled shader functions to link.
-### Instance Properties
-- [var contentionRelief: MTLContentionRelief](./mtlcomputepipelinedescriptor/contentionrelief.md)
-  A contention relief strategy the compiler applies to the pipeline.
-- [var forwardProgressUsage: MTLForwardProgressUsage](./mtlcomputepipelinedescriptor/forwardprogressusage.md)
-  A scheduling strategy for code that blocks across SIMD groups.
-- [var optimizeForPersistentKernel: Bool](./mtlcomputepipelinedescriptor/optimizeforpersistentkernel.md)
-  A Boolean value that indicates whether Metal tunes the pipeline for persistent threads.
-- [var requiredThreadsPerThreadgroup: MTLSize](./mtlcomputepipelinedescriptor/requiredthreadsperthreadgroup.md)
 
 ## Relationships
 
@@ -113,6 +113,10 @@ A pipeline descriptor provides information necessary for creating an [`MTLComput
   Describes a compute pipeline state.
 - [protocol MTLComputePipelineState](./mtlcomputepipelinestate.md)
   An interface that represents a GPU pipeline configuration for running kernels in a compute pass.
+- [enum MTLForwardProgressUsage](./mtlforwardprogressusage.md)
+  Options for how a pipeline depends on blocking synchronization across SIMD groups.
+- [enum MTLContentionRelief](./mtlcontentionrelief.md)
+  Options that control whether the compiler inserts contention relief.
 - [class MTLStageInputOutputDescriptor](./mtlstageinputoutputdescriptor.md)
   A description of the input and output data of a function.
 - [class MTLPipelineBufferDescriptor](./mtlpipelinebufferdescriptor.md)

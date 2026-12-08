@@ -29,9 +29,11 @@ class MTRColorControlClusterStepColorParams
 - [var optionsMask: NSNumber](./mtrcolorcontrolclusterstepcolorparams/optionsmask.md)
 - [var optionsOverride: NSNumber](./mtrcolorcontrolclusterstepcolorparams/optionsoverride.md)
 - [var serverSideProcessingTimeout: NSNumber?](./mtrcolorcontrolclusterstepcolorparams/serversideprocessingtimeout.md)
+  Controls how much time, in seconds, we will allow for the server to process the command.
 - [var stepX: NSNumber](./mtrcolorcontrolclusterstepcolorparams/stepx.md)
 - [var stepY: NSNumber](./mtrcolorcontrolclusterstepcolorparams/stepy.md)
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrcolorcontrolclusterstepcolorparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 - [var transitionTime: NSNumber](./mtrcolorcontrolclusterstepcolorparams/transitiontime.md)
 
 ## Relationships

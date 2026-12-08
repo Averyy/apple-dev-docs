@@ -43,7 +43,7 @@ For information about how to migrate, including techniques for interoperating wi
 
 ## See Also
 
-### Essentials
+### Swift language
 - [Swift updates](../Updates/swift.md)
   Learn about important changes to Swift.
 

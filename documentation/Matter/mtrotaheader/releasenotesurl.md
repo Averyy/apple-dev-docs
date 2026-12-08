@@ -4,6 +4,8 @@
 **Kind**: property  
 **Role**: Instance Property
 
+If not nil a URL pointing to release notes for the software update represented by the image.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

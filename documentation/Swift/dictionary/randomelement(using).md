@@ -62,6 +62,8 @@ let randomName = names.randomElement(using: &myGenerator)!
   The first element of the collection.
 - [func randomElement() -> Self.Element?](./randomelement%28%29.md)
   Returns a random element of the collection.
+- [var indices: DefaultIndices<Self>](./indices-swift.property.md)
+  The indices that are valid for subscripting the collection, in ascending order.
 
 
 ---

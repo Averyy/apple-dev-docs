@@ -30,6 +30,16 @@ The entry’s `contentType` (from [`update(contentType:content:metadata:)`](../d
 - `entryID`: The identifier for the data entry to upsert. Pass `nil` to have the framework assign a fresh id.
 - `action`: The operation to perform on the data entry.
 
+## See Also
+
+### Handling the channel events
+- [static func response(entryID: String?, action: LanguageModelExecutorGenerationChannel.Response.Action) -> LanguageModelExecutorGenerationChannel.Event](./response%28entryid,action%29.md)
+  A response event addressed to a transcript entry.
+- [static func toolCalls(entryID: String?, action: LanguageModelExecutorGenerationChannel.ToolCalls.Action) -> LanguageModelExecutorGenerationChannel.Event](./toolcalls%28entryid,action%29.md)
+  A tool-calls event addressed to a transcript entry.
+- [static func reasoning(entryID: String?, action: LanguageModelExecutorGenerationChannel.Reasoning.Action) -> LanguageModelExecutorGenerationChannel.Event](./reasoning%28entryid,action%29.md)
+  A reasoning event addressed to a transcript entry.
+
 
 ---
 

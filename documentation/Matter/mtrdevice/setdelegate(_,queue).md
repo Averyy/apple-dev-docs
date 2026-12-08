@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Set the delegate to receive asynchronous callbacks about the device.
+
 **Availability**:
 - iOS 16.1+ - Deprecated in 18.0
 - iPadOS 16.1+ - Deprecated in 18.0
@@ -24,6 +26,10 @@ func setDelegate(_ delegate: any MTRDeviceDelegate, queue: dispatch_queue_t)
 ```objc
 - (void) setDelegate:(id<MTRDeviceDelegate>) delegate queue:(dispatch_queue_t) queue;
 ```
+
+## Discussion
+
+The delegate will be called on the provided queue, for attribute reports, event reports, and device state changes.
 
 
 ---

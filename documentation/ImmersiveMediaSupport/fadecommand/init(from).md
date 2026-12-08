@@ -17,6 +17,12 @@
 init(from decoder: any Decoder) throws
 ```
 
+## See Also
+
+### Initializers
+- [init(id: Int, time: CMTime, duration: CMTime, direction: FadeCommand.FadeDirection, color: simd_float3, offset: CMTime?)](./init%28id,time,duration,direction,color,offset%29.md)
+  Initializes a color fade command.
+
 
 ---
 

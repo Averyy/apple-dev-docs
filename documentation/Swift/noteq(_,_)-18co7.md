@@ -32,33 +32,15 @@ All arity zero tuples are equal.
 
 ## See Also
 
-### Tuple Comparison
+### Querying Runtime Values
+- [struct Mirror](./mirror.md)
+  A representation of the substructure and display style of an instance of any type.
+- [struct ObjectIdentifier](./objectidentifier.md)
+  A unique identifier for a class instance, actor instance, or metatype.
+- [func type<T, Metatype>(of: borrowing T) -> Metatype](./type%28of%29.md)
+  Returns the dynamic type of a value.
 - [func == ((), ()) -> Bool](./eqeq%28_,_%29-958in.md)
   Returns a Boolean value indicating whether the corresponding components of two tuples are equal.
-- [func == <A, B>((A, B), (A, B)) -> Bool](./eqeq%28_,_%29-2htbb.md)
-  Returns a Boolean value indicating whether the corresponding components of two tuples are equal.
-- [func == <A, B, C>((A, B, C), (A, B, C)) -> Bool](./eqeq%28_,_%29-h88g.md)
-  Returns a Boolean value indicating whether the corresponding components of two tuples are equal.
-- [func == <A, B, C, D>((A, B, C, D), (A, B, C, D)) -> Bool](./eqeq%28_,_%29-7lhq7.md)
-  Returns a Boolean value indicating whether the corresponding components of two tuples are equal.
-- [func == <A, B, C, D, E>((A, B, C, D, E), (A, B, C, D, E)) -> Bool](./eqeq%28_,_%29-1hbor.md)
-  Returns a Boolean value indicating whether the corresponding components of two tuples are equal.
-- [func == <A, B, C, D, E, F>((A, B, C, D, E, F), (A, B, C, D, E, F)) -> Bool](./eqeq%28_,_%29-1ud2a.md)
-  Returns a Boolean value indicating whether the corresponding components of two tuples are equal.
-- [func == ((any (~Copyable & ~Escapable).Type)?, (any (~Copyable & ~Escapable).Type)?) -> Bool](./eqeq%28_,_%29-9kf9y.md)
-  Returns a Boolean value indicating whether two types are identical.
-- [func != <A, B>((A, B), (A, B)) -> Bool](./noteq%28_,_%29-7er1l.md)
-  Returns a Boolean value indicating whether any corresponding components of the two tuples are not equal.
-- [func != <A, B, C>((A, B, C), (A, B, C)) -> Bool](./noteq%28_,_%29-754t2.md)
-  Returns a Boolean value indicating whether any corresponding components of the two tuples are not equal.
-- [func != <A, B, C, D>((A, B, C, D), (A, B, C, D)) -> Bool](./noteq%28_,_%29-7ao4l.md)
-  Returns a Boolean value indicating whether any corresponding components of the two tuples are not equal.
-- [func != <A, B, C, D, E>((A, B, C, D, E), (A, B, C, D, E)) -> Bool](./noteq%28_,_%29-4fzl6.md)
-  Returns a Boolean value indicating whether any corresponding components of the two tuples are not equal.
-- [func != <A, B, C, D, E, F>((A, B, C, D, E, F), (A, B, C, D, E, F)) -> Bool](./noteq%28_,_%29-3nrcc.md)
-  Returns a Boolean value indicating whether any corresponding components of the two tuples are not equal.
-- [func != ((any (~Copyable & ~Escapable).Type)?, (any (~Copyable & ~Escapable).Type)?) -> Bool](./noteq%28_,_%29-1mxms.md)
-  Returns a Boolean value indicating whether two types are not identical.
 
 
 ---

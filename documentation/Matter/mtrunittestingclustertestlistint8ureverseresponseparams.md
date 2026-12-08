@@ -30,6 +30,7 @@ class MTRUnitTestingClusterTestListInt8UReverseResponseParams
 ### Instance Properties
 - [var arg1: [Any]](./mtrunittestingclustertestlistint8ureverseresponseparams/arg1.md)
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrunittestingclustertestlistint8ureverseresponseparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 
 ## Relationships
 

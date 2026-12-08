@@ -34,6 +34,7 @@ class MTRDiagnosticLogsClusterRetrieveLogsResponseParams
 - [var timeSinceBoot: NSNumber?](./mtrdiagnosticlogsclusterretrievelogsresponseparams/timesinceboot.md)
 - [var timeStamp: NSNumber?](./mtrdiagnosticlogsclusterretrievelogsresponseparams/timestamp.md)
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrdiagnosticlogsclusterretrievelogsresponseparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 - [var utcTimeStamp: NSNumber?](./mtrdiagnosticlogsclusterretrievelogsresponseparams/utctimestamp.md)
 
 ## Relationships

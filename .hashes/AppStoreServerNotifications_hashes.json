@@ -274,7 +274,7 @@
     },
     "https://developer.apple.com/documentation/appstoreservernotifications/consumptionrequestreason": {
       "file_path": "documentation/AppStoreServerNotifications/consumptionrequestreason.md",
-      "hash": "2ee115f7a877b2dc4682fef9e4d0e3630901b9f2077d0c5b91662fdff8411856"
+      "hash": "518d66c69ec5c1343f980de538cced48b022a788cc7c3d1b7db92080c82ef67f"
     },
     "https://developer.apple.com/documentation/appstoreservernotifications/currency": {
       "file_path": "documentation/AppStoreServerNotifications/currency.md",
@@ -282,7 +282,7 @@
     },
     "https://developer.apple.com/documentation/appstoreservernotifications/data": {
       "file_path": "documentation/AppStoreServerNotifications/data.md",
-      "hash": "81dbee2da80d6ab471d3e684d3035645fe02d4ee54d5fcb9fa7779f6cc9dc192"
+      "hash": "b311b067371aaae590d239061f6b48e0d82d25f55d74d17704c8a35dce03f008"
     },
     "https://developer.apple.com/documentation/appstoreservernotifications/eligiblewinbackofferids": {
       "file_path": "documentation/AppStoreServerNotifications/eligiblewinbackofferids.md",
@@ -366,11 +366,11 @@
     },
     "https://developer.apple.com/documentation/appstoreservernotifications/notification_type": {
       "file_path": "documentation/AppStoreServerNotifications/notification_type.md",
-      "hash": "aa34315741551b629b976d1de2aba24900f8bd8a548d5b09ebf4556206b35363"
+      "hash": "9e4350dd9caa4f68872ff11889cf64cbe5faff1bc91c81a3920f9c3bda6a46cf"
     },
     "https://developer.apple.com/documentation/appstoreservernotifications/notificationtype": {
       "file_path": "documentation/AppStoreServerNotifications/notificationtype.md",
-      "hash": "e14b3b63c8c612d679b1c70b9dcae0f36c00673548b454995118d91ac4df1089"
+      "hash": "004c7257ebd0447d90ab5267d85d4616e62d083ee9ad2d45533aa3a516368c60"
     },
     "https://developer.apple.com/documentation/appstoreservernotifications/notificationuuid": {
       "file_path": "documentation/AppStoreServerNotifications/notificationuuid.md",
@@ -894,7 +894,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appstoreservernotifications/consumptionrequestreason.json": {
       "file_path": "documentation/AppStoreServerNotifications/consumptionrequestreason.md",
-      "hash": "2ee115f7a877b2dc4682fef9e4d0e3630901b9f2077d0c5b91662fdff8411856"
+      "hash": "518d66c69ec5c1343f980de538cced48b022a788cc7c3d1b7db92080c82ef67f"
     },
     "https://developer.apple.com/tutorials/data/documentation/appstoreservernotifications/currency.json": {
       "file_path": "documentation/AppStoreServerNotifications/currency.md",
@@ -902,7 +902,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appstoreservernotifications/data.json": {
       "file_path": "documentation/AppStoreServerNotifications/data.md",
-      "hash": "81dbee2da80d6ab471d3e684d3035645fe02d4ee54d5fcb9fa7779f6cc9dc192"
+      "hash": "b311b067371aaae590d239061f6b48e0d82d25f55d74d17704c8a35dce03f008"
     },
     "https://developer.apple.com/tutorials/data/documentation/appstoreservernotifications/eligiblewinbackofferids.json": {
       "file_path": "documentation/AppStoreServerNotifications/eligiblewinbackofferids.md",
@@ -990,11 +990,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appstoreservernotifications/notification_type.json": {
       "file_path": "documentation/AppStoreServerNotifications/notification_type.md",
-      "hash": "aa34315741551b629b976d1de2aba24900f8bd8a548d5b09ebf4556206b35363"
+      "hash": "9e4350dd9caa4f68872ff11889cf64cbe5faff1bc91c81a3920f9c3bda6a46cf"
     },
     "https://developer.apple.com/tutorials/data/documentation/appstoreservernotifications/notificationtype.json": {
       "file_path": "documentation/AppStoreServerNotifications/notificationtype.md",
-      "hash": "e14b3b63c8c612d679b1c70b9dcae0f36c00673548b454995118d91ac4df1089"
+      "hash": "004c7257ebd0447d90ab5267d85d4616e62d083ee9ad2d45533aa3a516368c60"
     },
     "https://developer.apple.com/tutorials/data/documentation/appstoreservernotifications/notificationuuid.json": {
       "file_path": "documentation/AppStoreServerNotifications/notificationuuid.md",

@@ -7,8 +7,8 @@
 An identifier that uniquely refers to the credential that is registered.
 
 **Availability**:
-- iOS 27.3+ (Beta)
-- iPadOS 27.3+ (Beta)
+- iOS 27.3+
+- iPadOS 27.3+
 - Mac Catalyst
 
 ## Declaration

@@ -29,7 +29,9 @@ class MTRChannelClusterChangeChannelByNumberParams
 - [var majorNumber: NSNumber](./mtrchannelclusterchangechannelbynumberparams/majornumber.md)
 - [var minorNumber: NSNumber](./mtrchannelclusterchangechannelbynumberparams/minornumber.md)
 - [var serverSideProcessingTimeout: NSNumber?](./mtrchannelclusterchangechannelbynumberparams/serversideprocessingtimeout.md)
+  Controls how much time, in seconds, we will allow for the server to process the command.
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrchannelclusterchangechannelbynumberparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 
 ## Relationships
 

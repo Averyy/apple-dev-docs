@@ -29,7 +29,9 @@ class MTROperationalCredentialsClusterUpdateNOCParams
 - [var icacValue: Data?](./mtroperationalcredentialsclusterupdatenocparams/icacvalue.md)
 - [var nocValue: Data](./mtroperationalcredentialsclusterupdatenocparams/nocvalue.md)
 - [var serverSideProcessingTimeout: NSNumber?](./mtroperationalcredentialsclusterupdatenocparams/serversideprocessingtimeout.md)
+  Controls how much time, in seconds, we will allow for the server to process the command.
 - [var timedInvokeTimeoutMs: NSNumber?](./mtroperationalcredentialsclusterupdatenocparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 
 ## Relationships
 

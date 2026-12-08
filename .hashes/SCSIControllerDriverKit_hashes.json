@@ -34,7 +34,7 @@
     },
     "https://developer.apple.com/documentation/scsicontrollerdriverkit/iouserscsiparallelinterfacecontroller": {
       "file_path": "documentation/SCSIControllerDriverKit/iouserscsiparallelinterfacecontroller.md",
-      "hash": "8812139040fa9a2d291daa1369780fcb17c4b1d94380f4dd91c90f7ec5454239"
+      "hash": "b01a3e623b7bb6554ccaf37f1ac30ec7507e953627b0717915291c93f656c193"
     },
     "https://developer.apple.com/documentation/scsicontrollerdriverkit/iouserscsiparallelinterfacecontroller/bundledparalleltaskcompletion": {
       "file_path": "documentation/SCSIControllerDriverKit/iouserscsiparallelinterfacecontroller/bundledparalleltaskcompletion.md",
@@ -66,7 +66,7 @@
     },
     "https://developer.apple.com/documentation/scsicontrollerdriverkit/iouserscsiparallelinterfacecontroller/usercopydatabuffer": {
       "file_path": "documentation/SCSIControllerDriverKit/iouserscsiparallelinterfacecontroller/usercopydatabuffer.md",
-      "hash": "de507839cad7d40febc3d4bdef0263fa487b22381e45820f6ecd2200fdb4173b"
+      "hash": "8b1365c759990696a1444c5e5e1045528ec1a0ebf9d60c2804943ea585051c1e"
     },
     "https://developer.apple.com/documentation/scsicontrollerdriverkit/iouserscsiparallelinterfacecontroller/usercreatetargetforid": {
       "file_path": "documentation/SCSIControllerDriverKit/iouserscsiparallelinterfacecontroller/usercreatetargetforid.md",
@@ -94,7 +94,7 @@
     },
     "https://developer.apple.com/documentation/scsicontrollerdriverkit/iouserscsiparallelinterfacecontroller/usergetdatabuffer": {
       "file_path": "documentation/SCSIControllerDriverKit/iouserscsiparallelinterfacecontroller/usergetdatabuffer.md",
-      "hash": "384b34773e84e202d444a39e09b6781f9303385062809bef2c792d066c57eb4a"
+      "hash": "53d123f33e2ad7995c6d396106406ec189070a444dd297b6186dc04fa7f2e98e"
     },
     "https://developer.apple.com/documentation/scsicontrollerdriverkit/iouserscsiparallelinterfacecontroller/usergetdmaspecification": {
       "file_path": "documentation/SCSIControllerDriverKit/iouserscsiparallelinterfacecontroller/usergetdmaspecification.md",
@@ -422,7 +422,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/scsicontrollerdriverkit/iouserscsiparallelinterfacecontroller.json": {
       "file_path": "documentation/SCSIControllerDriverKit/iouserscsiparallelinterfacecontroller.md",
-      "hash": "8812139040fa9a2d291daa1369780fcb17c4b1d94380f4dd91c90f7ec5454239"
+      "hash": "b01a3e623b7bb6554ccaf37f1ac30ec7507e953627b0717915291c93f656c193"
     },
     "https://developer.apple.com/tutorials/data/documentation/scsicontrollerdriverkit/iouserscsiparallelinterfacecontroller/bundledparalleltaskcompletion.json": {
       "file_path": "documentation/SCSIControllerDriverKit/iouserscsiparallelinterfacecontroller/bundledparalleltaskcompletion.md",
@@ -454,7 +454,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/scsicontrollerdriverkit/iouserscsiparallelinterfacecontroller/usercopydatabuffer.json": {
       "file_path": "documentation/SCSIControllerDriverKit/iouserscsiparallelinterfacecontroller/usercopydatabuffer.md",
-      "hash": "de507839cad7d40febc3d4bdef0263fa487b22381e45820f6ecd2200fdb4173b"
+      "hash": "8b1365c759990696a1444c5e5e1045528ec1a0ebf9d60c2804943ea585051c1e"
     },
     "https://developer.apple.com/tutorials/data/documentation/scsicontrollerdriverkit/iouserscsiparallelinterfacecontroller/usercreatetargetforid.json": {
       "file_path": "documentation/SCSIControllerDriverKit/iouserscsiparallelinterfacecontroller/usercreatetargetforid.md",
@@ -482,7 +482,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/scsicontrollerdriverkit/iouserscsiparallelinterfacecontroller/usergetdatabuffer.json": {
       "file_path": "documentation/SCSIControllerDriverKit/iouserscsiparallelinterfacecontroller/usergetdatabuffer.md",
-      "hash": "384b34773e84e202d444a39e09b6781f9303385062809bef2c792d066c57eb4a"
+      "hash": "53d123f33e2ad7995c6d396106406ec189070a444dd297b6186dc04fa7f2e98e"
     },
     "https://developer.apple.com/tutorials/data/documentation/scsicontrollerdriverkit/iouserscsiparallelinterfacecontroller/usergetdmaspecification.json": {
       "file_path": "documentation/SCSIControllerDriverKit/iouserscsiparallelinterfacecontroller/usergetdmaspecification.md",

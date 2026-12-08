@@ -90,6 +90,8 @@ TabView {
   Configures the overflow menu of a toolbar.
 - [func toolbarRole(ToolbarRole) -> some View](./toolbarrole%28_%29.md)
   Configures the semantic role for the content populating the toolbar.
+- [func toolbarContainerBehavior(ToolbarContainerBehavior) -> some View](./toolbarcontainerbehavior%28_%29.md)
+  Whether the container this modifier is applied to acts as a toolbar container, reading the toolbar content of its child views and placing that content into its own bar.
 - [func toolbarMinimizationBehavior(ToolbarMinimizationBehavior, for: ToolbarPlacement...) -> some View](./toolbarminimizationbehavior%28_,for%29.md)
   Sets the minimize behavior for the specified bars.
 - [func toolbarMinimizationRestoration(ToolbarMinimizationRestoration, for: ToolbarPlacement...) -> some View](./toolbarminimizationrestoration%28_,for%29.md)
@@ -98,8 +100,6 @@ TabView {
   Sets the safe area adjustment for the specified bars during minimization.
 - [func toolbarTitleAlignment(ToolbarTitleAlignment) -> some View](./toolbartitlealignment%28_%29.md)
   Sets the preferred alignment of the navigation bar’s title.
-- [func toolbarTitleDisplayMode(ToolbarTitleDisplayMode) -> some View](./toolbartitledisplaymode%28_%29.md)
-  Configures the toolbar title display mode for this view.
 
 
 ---

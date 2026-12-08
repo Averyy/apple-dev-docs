@@ -19,6 +19,16 @@ static var didResignKey: NotificationCenter.BaseMessageIdentifier<UIWindow.DidRe
 
 Available when `Self` is `NotificationCenter.BaseMessageIdentifier<UIWindow.DidResignKeyMessage>`.
 
+## See Also
+
+### Identifying UIKit view controller messages
+- [static var didBecomeVisible: NotificationCenter.BaseMessageIdentifier<UIWindow.DidBecomeVisibleMessage>](./didbecomevisible.md)
+- [static var didBecomeHidden: NotificationCenter.BaseMessageIdentifier<UIWindow.DidBecomeHiddenMessage>](./didbecomehidden.md)
+- [static var didBecomeKey: NotificationCenter.BaseMessageIdentifier<UIWindow.DidBecomeKeyMessage>](./didbecomekey-6kgub.md)
+- [static var didBecomeKey: NotificationCenter.BaseMessageIdentifier<NSWindow.DidBecomeKeyMessage>](./didbecomekey-3qijm.md)
+- [static var didResignKey: NotificationCenter.BaseMessageIdentifier<NSWindow.DidResignKeyMessage>](./didresignkey-2dgp0.md)
+- [static var showDetailTargetDidChange: NotificationCenter.BaseMessageIdentifier<UIViewController.ShowDetailTargetDidChangeMessage>](./showdetailtargetdidchange.md)
+
 
 ---
 

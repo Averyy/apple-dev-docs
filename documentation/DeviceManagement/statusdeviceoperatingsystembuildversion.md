@@ -59,6 +59,8 @@ object StatusDeviceOperatingSystemBuildVersion
 ### Device property items
 - [object StatusDeviceBatteryHealth](./statusdevicebatteryhealth.md)
   The status item that reports the device’s battery health.
+- [object StatusDeviceBatteryShipMode](./statusdevicebatteryshipmode.md)
+  The status item that reports the device’s battery ship mode.
 - [object StatusDeviceModelFamily](./statusdevicemodelfamily.md)
   The status item that reports the device’s hardware model family.
 - [object StatusDeviceModelIdentifier](./statusdevicemodelidentifier.md)

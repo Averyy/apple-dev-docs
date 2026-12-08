@@ -160,8 +160,6 @@ When you test apps that use the framework, use Xcode Instruments to understand m
 ### Essentials
 - [Foundation Models updates](../Updates/foundationmodels.md)
   Learn about important changes to Foundation Models.
-- [Adding intelligent app features with generative models](./adding-intelligent-app-features-with-generative-models.md)
-  Build robust apps with guided generation and tool calling by adopting the Foundation Models framework.
 
 
 ---

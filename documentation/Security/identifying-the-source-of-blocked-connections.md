@@ -91,7 +91,7 @@ If the ATS default test fails but the arbitrary loads test passes, you might nee
 }
 ```
 
-If simply disabling forward secrecy results in a passing test, you need to reconfigure your server to support perfect forward secrecy (PFS) through Elliptic Curve Diffie-Hellman Ephemeral (ECDHE) key exchange. If you can’t do that, you might need to add the [`NSExceptionRequiresForwardSecrecy`](../BundleResources/information-property-list/nsexceptionrequiresforwardsecrecy.md) exception to your app instead, as described in doc:preventing-insecure-network-connections#Configure-Exceptions-Only-When-Needed;-Prefer-Server-Fixes.
+If simply disabling forward secrecy results in a passing test, you need to reconfigure your server to support perfect forward secrecy (PFS) through Elliptic Curve Diffie-Hellman Ephemeral (ECDHE) key exchange. If you can’t do that, you might need to add the [`NSExceptionRequiresForwardSecrecy`](../BundleResources/information-property-list/nsexceptionrequiresforwardsecrecy.md) exception to your app instead, as described in [Configure Exceptions Only When Needed and Prefer Server Fixes](./preventing-insecure-network-connections.md#Configure-Exceptions-Only-When-Needed-and-Prefer-Server-Fixes).
 
 
 ---

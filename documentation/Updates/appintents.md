@@ -9,11 +9,29 @@ Learn about important changes in App Intents.
 
 Browse notable changes in [App Intents](../AppIntents/AppIntents.md).
 
+## December 2026
+
+### General
+
+- Provide a custom visual representation for app entities that conform to an app schema with [`SnippetRepresentableEntity`](../AppIntents/snippetrepresentableentity.md) and [`CardSnippet`](../AppIntents/cardsnippet.md). Siri displays your custom card snippets in response to a person’s request to show your app’s content alongside your app’s branding and personality.
+- Integrate your app’s video functionality with Apple Intelligence by conforming app intents, app entities, and app enumerations to app schemas in the [Video](../AppIntents/app-schema-domain-video.md) domain.
+
+### Siri AI Developer Preview
+
+With the Siri AI Developer Preview, Siri can understand context, find content, and perform actions not only for functionality and data that fit system-defined app schema domains, but also for custom actions and information:
+
+- Bring your app’s custom actions and content to Siri AI by adding the `@AppIntent(.tool)` Swift macro, which adds conformance to the [`ToolIntent`](../AppIntents/toolintent.md) protocol and turns your custom app intent into a tool that Siri can call.
+- Let Siri create an app entity and fill it with information people include in their request by adding the `@AppEntity(.generable)` Swift macro, which ensures conformance to the [`GenerableEntity`](../AppIntents/generableentity.md) protocol.
+- Require Siri to request authentication before it includes content in a response by defining authentication policies for app entities and their properties with [`IntentAuthenticationPolicy`](../AppIntents/intentauthenticationpolicy.md).
+- Orchestrate complex actions by creating an app skill that guides Siri AI through a task that involves several tool intents.
+
+For more information about the Developer Preview, see [Siri AI Developer Preview](../AppIntents/siri-ai-developer-preview.md).
+
 ## June 2026
 
 ### Apple Intelligence
 
-- Integrate your app with Apple intelligence by conforming your app intents, app entities, and app enums to an app schema in one of the [App schema domains](../AppIntents/app-schema-domains.md).
+- Integrate your app with Apple Intelligence by conforming your app intents, app entities, and app enumerations to an app schema in one of the [App schema domains](../AppIntents/app-schema-domains.md).
 - Indicate that your app entities have identifiers that remain stable across devices by adopting [`SyncableEntity`](../AppIntents/syncableentity.md), so people can continue a task on another device.
 - Prompt for confirmation before destructive or sensitive actions on shared or publicly accessible entities by adopting [`OwnershipProvidingEntity`](../AppIntents/ownershipprovidingentity.md) and returning an [`EntityOwnership`](../AppIntents/entityownership.md) value.
 - Enable Apple Intelligence to suggest media-related entities like songs or albums during workouts and similar contexts with [`RelevantEntities`](../AppIntents/relevantentities.md).

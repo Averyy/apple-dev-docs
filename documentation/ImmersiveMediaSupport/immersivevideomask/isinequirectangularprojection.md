@@ -19,6 +19,14 @@ A Boolean value that indicates whether the generated mask texture is in equirect
 var isInEquirectangularProjection: Bool { get }
 ```
 
+## See Also
+
+### Instance Properties
+- [var layout: ImmersiveVideoMask.Layout](./layout-swift.property.md)
+  The layout of this mask, see [`ImmersiveVideoMask.Layout`](./layout-swift.enum.md) for more details.
+- [var texture: any MTLTexture](./texture.md)
+  The mask texture ready for rendering.
+
 
 ---
 

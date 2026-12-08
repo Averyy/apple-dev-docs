@@ -16,7 +16,8 @@ const RegionPriority: Readonly<{
     readonly Default: "default";
     readonly Required: "required";
 }>
-type RegionPriority = (typeof RegionPriority)[keyof typeof RegionPriority];
+type RegionPriority =
+    (typeof RegionPriority)[keyof typeof RegionPriority];
 ```
 
 ## Topics

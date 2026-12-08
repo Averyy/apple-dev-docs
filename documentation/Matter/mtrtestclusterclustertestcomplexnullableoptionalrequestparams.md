@@ -41,7 +41,9 @@ class MTRTestClusterClusterTestComplexNullableOptionalRequestParams
 - [var optionalString: String?](./mtrtestclusterclustertestcomplexnullableoptionalrequestparams/optionalstring.md)
 - [var optionalStruct: MTRUnitTestingClusterSimpleStruct?](./mtrtestclusterclustertestcomplexnullableoptionalrequestparams/optionalstruct.md)
 - [var serverSideProcessingTimeout: NSNumber?](./mtrtestclusterclustertestcomplexnullableoptionalrequestparams/serversideprocessingtimeout.md)
+  Controls how much time, in seconds, we will allow for the server to process the command.
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrtestclusterclustertestcomplexnullableoptionalrequestparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 
 ## Relationships
 

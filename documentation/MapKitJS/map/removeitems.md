@@ -12,7 +12,7 @@ Removes a collection of annotations, overlays, or other item collections from th
 ## Declaration
 
 ```
-removeItems(items: (Overlay | Annotation)[]): (Annotation | Overlay)[];
+removeItems(items: Item | Item[]): Item | Item[];
 ```
 
 ## Return Value

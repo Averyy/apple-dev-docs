@@ -30,7 +30,9 @@ class MTRContentLauncherClusterLaunchContentParams
 - [var data: String?](./mtrcontentlauncherclusterlaunchcontentparams/data.md)
 - [var search: MTRContentLauncherClusterContentSearchStruct](./mtrcontentlauncherclusterlaunchcontentparams/search.md)
 - [var serverSideProcessingTimeout: NSNumber?](./mtrcontentlauncherclusterlaunchcontentparams/serversideprocessingtimeout.md)
+  Controls how much time, in seconds, we will allow for the server to process the command.
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrcontentlauncherclusterlaunchcontentparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 - [var useCurrentContext: NSNumber?](./mtrcontentlauncherclusterlaunchcontentparams/usecurrentcontext.md)
 
 ## Relationships

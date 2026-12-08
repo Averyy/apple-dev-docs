@@ -24,7 +24,9 @@ class CPListTemplate
 
 ## Mentions
 
+- [Creating a list-based interface for your CarPlay app](./creating-a-list-based-interface-for-your-carplay-app.md)
 - [Building your app’s initial CarPlay interface](./building-your-apps-initial-carplay-interface.md)
+- [Configuring your app’s navigation bar content](./configuring-your-apps-navigation-bar-content.md)
 
 ## Overview
 

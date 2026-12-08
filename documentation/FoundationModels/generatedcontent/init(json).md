@@ -38,7 +38,7 @@ print(idea.title) // A story of
 
 ## See Also
 
-### Creating generated content
+### Converting between type representations
 - [init(_:)](./init%28_%29.md)
   Creates generated content from another value.
 - [init(some ConvertibleToGeneratedContent, id: GenerationID)](./init%28_,id%29.md)
@@ -51,8 +51,10 @@ print(idea.title) // A story of
   Creates generated content from key-value pairs, resolving duplicate keys with a combining closure.
 - [init(kind: GeneratedContent.Kind, id: GenerationID?)](./init%28kind,id%29.md)
   Creates content with the specified kind and generation identifier.
-- [GeneratedContent.ParsingError](./parsingerror.md)
-  A failure that occurs when a string cannot be parsed into generated content.
+- [protocol ConvertibleToGeneratedContent](../convertibletogeneratedcontent.md)
+  A type that can be converted to generated content.
+- [protocol ConvertibleFromGeneratedContent](../convertiblefromgeneratedcontent.md)
+  A type that can be initialized from generated content.
 
 
 ---

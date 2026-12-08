@@ -81,6 +81,8 @@ if let match = text.firstMatch(of: emailPattern) {
 - [struct Reference](./reference.md)
   A reference to a captured portion of a regular expression.
 ### Builders
+- [protocol RegexComponent](../Swift/regexcomponent.md)
+  A type that represents a regular expression.
 - [enum RegexComponentBuilder](./regexcomponentbuilder.md)
   A custom parameter attribute that constructs regular expressions from closures.
 - [struct AlternationBuilder](./alternationbuilder.md)

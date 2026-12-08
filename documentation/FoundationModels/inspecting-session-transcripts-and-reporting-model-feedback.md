@@ -139,9 +139,9 @@ Your app context now travels inside the attachment you submit, so whoever review
 
 ## See Also
 
-### Essentials
-- [struct Transcript](./transcript.md)
-  A linear history of entries that reflect an interaction with a session.
+### Session transcript
+- [Transcripts](./transcripts.md)
+  Inspect a session’s history and work with the entries, segments, and attachments it contains.
 
 
 ---

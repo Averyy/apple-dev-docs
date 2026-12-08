@@ -95,14 +95,14 @@ This configuration enables temporary pairing and sets an unpairing time of 6 pm.
   The declaration to configure a managed app.
 - [object AppSettings](./appsettings.md)
   The declaration to configure app settings.
+- [object BatterySettings](./batterysettings.md)
+  The declaration to configure battery settings.
 - [object ContentCaching](./contentcaching.md)
   The declaration to configure the Content Caching service.
 - [object DiskManagementSettings](./diskmanagementsettings.md)
   The declaration to configure disk management settings on the device.
 - [object ExtensibleSSO](./extensiblesso.md)
   The declaration to configure Extensible Single Sign-On.
-- [object ExternalIntelligenceSettings](./externalintelligencesettings.md)
-  The declaration to configure External Intelligence Integrations settings.
 
 
 ---

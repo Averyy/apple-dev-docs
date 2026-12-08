@@ -40,12 +40,26 @@ configuration.setConfiguration(calculatorConfig, for: calculator)
 session.update(to: configuration)
 ```
 
-You can get a list of the currently allowed apps by accessing the [`configurationsByApplication`](./configurationsbyapplication.md) property. You can disallow a previously allowed app by using the `AEAssessmentConfiguration/remove(_:)` method.
+You can get a list of the currently allowed apps by accessing the [`configurationsByApplication`](./configurationsbyapplication.md) property. You can disallow a previously allowed app by using the [`remove(_:)`](./remove%28_%29-313bq.md) method.
 
 ## Parameters
 
 - `configuration`: The configuration of the secondary app.
 - `application`: The app that you want to configure.
+
+## See Also
+
+### Allowing access to other apps
+- [var configurationsByApplication: [AEAssessmentApplication : AEAssessmentParticipantConfiguration]](./configurationsbyapplication.md)
+  The collection of apps available during an assessment, along with their associated configurations.
+- [func remove(AEAssessmentApplication)](./remove%28_%29-313bq.md)
+  Removes the availability of a previously allowed app.
+- [var mainParticipantConfiguration: AEAssessmentParticipantConfiguration](./mainparticipantconfiguration.md)
+  The app-specific configuration for the app that invokes the assessment.
+- [class AEAssessmentApplication](../aeassessmentapplication.md)
+  A representation of an app that users can access during an assessment.
+- [class AEAssessmentParticipantConfiguration](../aeassessmentparticipantconfiguration.md)
+  Configuration information for an app that’s available during an assessment.
 
 
 ---

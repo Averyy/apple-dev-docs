@@ -18,10 +18,12 @@ type SearchDelegate<
         | SearchAutocompleteResponse,
 > =
     | {
-          searchDidError: (error: Error) => void;
-          searchDidComplete: (result: SearchResponse) => void;
-          autocompleteDidError: (error: Error) => void;
-          autocompleteDidComplete: (result: SearchAutocompleteResponse) => void;
+          searchDidError?: (error: Error) => void;
+          searchDidComplete?: (result: SearchResponse) => void;
+          autocompleteDidError?: (error: Error) => void;
+          autocompleteDidComplete?: (
+              result: SearchAutocompleteResponse,
+          ) => void;
       }
     | ((error: Error | null, result: T | null) => void);
 ```

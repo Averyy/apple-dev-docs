@@ -32,8 +32,6 @@ var generatedContent: GeneratedContent { get }
   Reads a top level, concrete partially generable type from a named property.
 - [func value(_:forProperty:)](./value%28_,forproperty%29.md)
   Reads a concrete generable type from a named property.
-- [var isComplete: Bool](./iscomplete.md)
-  A Boolean value that indicates whether the generated content is complete.
 - [var jsonString: String](./jsonstring.md)
   A JSON string representation of the generated content.
 - [var debugDescription: String](./debugdescription.md)

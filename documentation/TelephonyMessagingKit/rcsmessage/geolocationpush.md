@@ -17,6 +17,9 @@ struct GeolocationPush
 
 ## Topics
 
+### Creating a geolocation push instance
+- [init(latitude: Double, longitude: Double, description: String?)](./geolocationpush/init%28latitude,longitude,description%29.md)
+  Creates a geolocation push content instance with the given latitude and longitude.
 ### Accessing geolocation properties
 - [var latitude: Double](./geolocationpush/latitude.md)
   The latitude of the location.
@@ -25,9 +28,6 @@ struct GeolocationPush
 ### Supporting RCS encryption
 - [var isEndToEndEncrypted: Bool](./geolocationpush/isendtoendencrypted.md)
   A Boolean value indicating whether this message is end-to-end encrypted.
-### Initializers
-- [init(latitude: Double, longitude: Double, description: String?)](./geolocationpush/init%28latitude,longitude,description%29.md)
-  Creates a geolocation push content instance with the given latitude and longitude.
 ### Instance Properties
 - [var description: String?](./geolocationpush/description.md)
   A textual description of the location.

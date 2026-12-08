@@ -28,7 +28,9 @@ class MTROperationalCredentialsClusterRemoveFabricParams
 ### Instance Properties
 - [var fabricIndex: NSNumber](./mtroperationalcredentialsclusterremovefabricparams/fabricindex.md)
 - [var serverSideProcessingTimeout: NSNumber?](./mtroperationalcredentialsclusterremovefabricparams/serversideprocessingtimeout.md)
+  Controls how much time, in seconds, we will allow for the server to process the command.
 - [var timedInvokeTimeoutMs: NSNumber?](./mtroperationalcredentialsclusterremovefabricparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 
 ## Relationships
 

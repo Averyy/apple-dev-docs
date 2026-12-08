@@ -23,6 +23,13 @@ var isDepthTexture: Bool { get }
 @property (readonly, getter=isDepthTexture) BOOL depthTexture;
 ```
 
+## See Also
+
+### Inspecting the texture
+- [var textureType: MTLTextureType](./texturetype.md)
+- [var textureDataType: MTLDataType](./texturedatatype.md)
+- [var arrayLength: Int](./arraylength.md)
+
 
 ---
 

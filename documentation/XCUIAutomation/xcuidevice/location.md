@@ -40,7 +40,7 @@ let location = XCUILocation(location: CLLocation(
 XCUIDevice.shared.location = location
 ```
 
-Set the property once in your test fixture’s setup or intialization code to set a proxy location for all the test methods in that fixture.
+Set the property in your test suite’s initializer, or in [`setUp()`](../../XCTest/xctest-page/setup%28%29.md) if you use XCTest, to set a proxy location for all the tests in that suite.
 
 ## See Also
 

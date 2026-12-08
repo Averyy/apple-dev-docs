@@ -4,6 +4,8 @@
 **Kind**: property  
 **Role**: Instance Property
 
+The TLV-encoded attestation_elements_message that was used to find the certificationDeclaration and firmwareInfo.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+

@@ -15,55 +15,13 @@ Request body for the Query Change History endpoint.
 object AuditQuery
 ```
 
-## Overview
-
-The `AuditQuery` object is the request payload for `POST /v1/change-history/query` ([`Query Change History`](./query-audit-summary-_-grouped-by-transaction.md)). Every valid request must include at least one `filters` entry targeting `eventTime` using `BETWEEN`, `GREATER_THAN`, or `LESS_THAN`. All other fields are optional and default to reasonable values when omitted.
-
-### Example
-
-A minimal valid request looks like this:
-
-```json
-{
-  "filters": [
-    {
-      "field": "eventTime",
-      "operator": "BETWEEN",
-      "value": [
-        "2025-03-01",
-        "2025-03-31"
-      ]
-    }
-  ],
-  "pagination": {
-    "offset": 0,
-    "pageSize": 50
-  }
-}
-```
-
-| Filterable Field | Supported Operators | Accepted Values |
-| --- | --- | --- |
-| `eventTime` | `BETWEEN`, `GREATER_THAN`, `LESS_THAN` | ISO 8601 date strings, for example, `"2025-03-01"`. Maximum lookback is 6 months. `BETWEEN` requires two values. `GREATER_THAN` and `LESS_THAN` take one. |
-| `entityType` | `IN` | Not a closed enum. A string matching the name of the API entity that changed, such as `Campaign`, `AdGroup`, `Keyword`, `NegativeKeyword`, `Ad`, `Creative`, `AdAccount`, `Org`, or `LocationGroup`. See [Change History Endpoints](./change-history-endpoints.md) for the entity types this endpoint reports on. |
-| `eventType` | `IN` | `CREATE`, `UPDATE`, `DELETE` |
-| `userType` | `IN` | `CUSTOMER`, `CUSTOMER_API`, `APPLE_SUPPORT` |
-| `campaignId` | `EQUALS`, `IN` | Campaign ID string(s). Available when `entityType` is `AdGroup`, `Keyword`, or `NegativeKeyword`. |
-| `adGroupId` | `EQUALS`, `IN` | Ad group ID string(s). Available when `entityType` is `Keyword` or `NegativeKeyword`. |
-| `userId` | `EQUALS`, `IN` | User ID string(s) |
-| `txnId` | `EQUALS`, `IN` | Transaction ID string(s) |
-| `entityId` | `EQUALS`, `IN` | The specific entity that changed. |
-| `adAccountId` | `EQUALS`, `IN` | Ad account ID string(s). Available when entityType is Campaign or AdGroup. |
-
-| Option Key | Accepted Values | Default | Description |
-| --- | --- | --- | --- |
-| `needTotals` | `"true"`, `"false"` | `"true"` | When `"true"`, the response `pagination.totalCount` reflects the full result set size. Set to `"false"` to skip the COUNT query for faster responses on large datasets. `pagination.totalCount` will then be `0`. |
-| `timeZone` | `"UTC"`, `"ORTZ"` | `"UTC"` | Controls how the API interprets `eventTime` filter values. `"UTC"` treats values as UTC. `"ORTZ"` interprets values in the org’s configured timezone and converts them to UTC server-side before filtering. |
-| `metadata` | `"none"`, `"latest"`, `"snapshot"` | `"none"` | Controls entity metadata in change detail responses. `"none"` returns no metadata. `"latest"` joins current entity metadata. `"snapshot"` uses metadata captured at the time of the event. |
-
 ## Discussion
 
-### Required Filter
+The `AuditQuery` object is the request payload for `POST /v1/change-history/query` ([`Query Change History`](./query-audit-summary-grouped-by-transaction.md)). Every valid request must include `eventTime` and `entityType` filters. All other fields are optional and default to reasonable values when omitted.
+
+### Required Filters
+
+Every request requires an `eventTime` filter:
 
 ```json
 {
@@ -72,6 +30,18 @@ A minimal valid request looks like this:
   "value": [
     "2025-01-01",
     "2025-01-31"
+  ]
+}
+```
+
+And an `entityType` filter:
+
+```json
+{
+  "field": "entityType",
+  "operator": "IN",
+  "value": [
+    "Campaign"
   ]
 }
 ```
@@ -109,7 +79,7 @@ The API combines multiple `filters` entries with logical AND. For example, to re
 }
 ```
 
-To retrieve all changes within a specific campaign across any entity type (ad groups, keywords, ads):
+To retrieve changes to the ad groups, keywords, and negative keywords within a specific campaign:
 
 ```json
 {
@@ -123,6 +93,15 @@ To retrieve all changes within a specific campaign across any entity type (ad gr
       ]
     },
     {
+      "field": "entityType",
+      "operator": "IN",
+      "value": [
+        "AdGroup",
+        "Keyword",
+        "NegativeKeyword"
+      ]
+    },
+    {
       "field": "campaignId",
       "operator": "EQUALS",
       "value": "789012"
@@ -131,7 +110,7 @@ To retrieve all changes within a specific campaign across any entity type (ad gr
 }
 ```
 
-To retrieve changes made by a specific user across multiple ad groups:
+To retrieve keyword changes made by a specific user across multiple ad groups:
 
 ```json
 {
@@ -142,6 +121,13 @@ To retrieve changes made by a specific user across multiple ad groups:
       "value": [
         "2025-03-01",
         "2025-03-31"
+      ]
+    },
+    {
+      "field": "entityType",
+      "operator": "IN",
+      "value": [
+        "Keyword"
       ]
     },
     {
@@ -163,12 +149,42 @@ To retrieve changes made by a specific user across multiple ad groups:
 
 ### Handle time zones
 
-When `timeZone` is `"ORTZ"`, the server converts the `eventTime` filter values from the org’s configured timezone to UTC before executing the query. The `eventTime` values returned in the response are always in UTC regardless of this setting.
+When `timeZone` is `"ORTZ"`, the server converts the `eventTime` filter values from the org’s configured timezone (the `timezone` field on [`Org`](./org.md)) to UTC before executing the query. The `eventTime` values returned in the response are always in UTC regardless of this setting.
 
 ### Performance Tips
 
 - Set `needTotals` to `"false"` on high-volume queries where you don’t need an accurate total count. Skipping the COUNT query can substantially reduce response latency.
 - Apply `entityType` and `eventType` filters to limit result set size before paginating.
+
+### Example
+
+A minimal valid request looks like this:
+
+```json
+{
+  "filters": [
+    {
+      "field": "eventTime",
+      "operator": "BETWEEN",
+      "value": [
+        "2025-03-01",
+        "2025-03-31"
+      ]
+    },
+    {
+      "field": "entityType",
+      "operator": "IN",
+      "value": [
+        "Campaign"
+      ]
+    }
+  ],
+  "pagination": {
+    "offset": 0,
+    "pageSize": 50
+  }
+}
+```
 
 ## Topics
 
@@ -178,17 +194,17 @@ When `timeZone` is `"ORTZ"`, the server converts the `eventTime` filter values f
 
 ## Properties
 
-- `filters` ([AuditFilter]): An array of filter conditions applied to the audit log. Every request requires a filter on `eventTime`. Use `BETWEEN` for a bounded range or `GREATER_THAN` or `LESS_THAN` for an open-ended range. Requests that omit this filter return a `400 Bad Request` error. Additional filters on `entityType`, `eventType`, and `userType` narrow results further and can be combined in a single request. Each entry is an [`AuditFilter`](./auditfilter.md) object with `field`, `operator`, and `value` keys. See the Filterable Field table below.
+- `filters` ([AuditFilter]): An array of [`AuditFilter`](./auditfilter.md) conditions applied to the audit log. Every request requires `eventTime` and `entityType` filters, and requests that omit either return a `400 Bad Request` error. See [`Query Change History`](./query-audit-summary-grouped-by-transaction.md) for the filterable fields.
 - `sorting` ([AuditSorting]): An array of sort directives. Each entry is an [`AuditSorting`](./auditsorting.md) object specifying a `field` name and an `order` of `ASC` or `DESC`. When you omit this array, the API sorts results by `eventTime` descending.
-- `pagination` (Pagination): Controls the page offset and page size for the response. See [`Pagination`](./pagination.md). Uses `offset` (zero-based row index) and `pageSize` (maximum rows per page, must be ≥ 1).
-- `options` (AuditQuery.Options): A flat key-value map of additional query controls. See [`AuditQuery.Options`](./auditquery/options-data.dictionary.md). All keys and values are strings. See the Option Key table below.
+- `pagination` (Pagination): Controls the page offset and page size for the response. See [`Pagination`](./pagination.md). Uses `offset` (zero-based row index) and `pageSize` (maximum rows per page, must be ≥ 1, defaults to `1000` when you omit `pagination`).
+- `options` (AuditQuery.Options): A flat key-value map of additional query controls. See [`AuditQuery.Options`](./auditquery/options-data.dictionary.md).
 
 ## See Also
 
 - [object AuditFilter](./auditfilter.md)
-  A single filter condition in an audit query request, specifying the field to filter on, the comparison operator, and one or more values to match against.
+  A single filter condition in an audit query request.
 - [object AuditSorting](./auditsorting.md)
-  A sort directive in an audit query request, specifying a field to sort by and the direction.
+  A sort directive in an audit query request.
 - [object Pagination](./pagination.md)
   Pagination state in change history list responses.
 

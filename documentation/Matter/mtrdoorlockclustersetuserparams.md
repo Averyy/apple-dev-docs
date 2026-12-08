@@ -29,7 +29,9 @@ class MTRDoorLockClusterSetUserParams
 - [var credentialRule: NSNumber?](./mtrdoorlockclustersetuserparams/credentialrule.md)
 - [var operationType: NSNumber](./mtrdoorlockclustersetuserparams/operationtype.md)
 - [var serverSideProcessingTimeout: NSNumber?](./mtrdoorlockclustersetuserparams/serversideprocessingtimeout.md)
+  Controls how much time, in seconds, we will allow for the server to process the command.
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrdoorlockclustersetuserparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 - [var userIndex: NSNumber](./mtrdoorlockclustersetuserparams/userindex.md)
 - [var userName: String?](./mtrdoorlockclustersetuserparams/username.md)
 - [var userStatus: NSNumber?](./mtrdoorlockclustersetuserparams/userstatus.md)

@@ -7,7 +7,7 @@
 Gets the data buffer associated with a particular I/O request.
 
 **Availability**:
-- DriverKit 27.3+ (Beta)
+- DriverKit 27.3+
 
 ## Declaration
 

@@ -34,6 +34,8 @@ init<S>(_ elements: S) where S : Sequence, Self.Element == S.Element
   Creates an array containing the elements of a sequence.
 - [init(repeating: Element, count: Int)](./init%28repeating,count%29.md)
   Creates a new array containing the specified number of a single, repeated value.
+- [init<E>(capacity: Int, initializingWith: (inout OutputSpan<Element>) throws(E) -> Void) throws(E)](./init%28capacity,initializingwith%29.md)
+  Creates an array with the specified capacity, and then calls the given closure with an output span covering the array’s uninitialized memory.
 - [init<E>(unsafeUninitializedCapacity: Int, initializingWith: (inout UnsafeMutableBufferPointer<Element>, inout Int) throws(E) -> Void) throws(E)](./init%28unsafeuninitializedcapacity,initializingwith%29.md)
   Creates an array with the specified capacity, and then calls the given closure with a buffer covering the array’s uninitialized memory.
 

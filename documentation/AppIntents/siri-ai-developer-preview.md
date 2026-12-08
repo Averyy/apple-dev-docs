@@ -17,22 +17,34 @@ For example, a person might request a ride with a ride share app, follow updates
 
 Siri understands that the person liked a pair of sneakers in the mentioned app and provides the information.
 
-**Requests can include actions across apps.** Siri can find custom content from one app, transfer it to another app, and perform an action. For example, somebody might request:
+**Requests can include actions across apps.** Siri can find custom content from one app, transfer it to another app, and perform an action. For example, somebody might view sneakers in a shopping app and request:
 
-Siri finds sneakers that the person added to their favorites, understands who the partner is, finds them in Contacts, then sends the sneaker information to them using the messaging app.
+Siri finds sneakers that the person added to their favorites, understands who the partner is, finds them in Contacts, then sends the sneaker information to them using the specified messaging app.
 
-## Developer Preview availability
+## Testing during the Developer Preview
 
-The Siri AI Developer Preview is available in iOS, iPadOS, macOS, and visionOS, on devices that support Apple Intelligence, and in regions where Apple Intelligence and Siri AI are available.
+Testing the Siri AI Developer Preview requires iOS, iPadOS, macOS, or visionOS 27.3 or later, on a device that supports Apple Intelligence, in a region where Apple Intelligence and Siri AI are available. On a device that meets these requirements, the Developer Preview is available for your app when you do either of the following:
+
+- Build your app with Xcode, sign it with a development profile, and run it on the device.
+- Distribute your app to internal testers in TestFlight.
+
+If you distribute your app to external testers in TestFlight or publish it on the App Store, the Developer Preview functionality is unavailable for your app. In those cases, Siri AI understands only actions and content that fit system-defined app schema domains.
 
 > ❗ **Important**: During the Siri AI Developer Preview, the App Intents API and Siri functionality may change.
 
-Test your integration with the new Siri AI capabilities using the following methods:
+For more information about distributing apps to internal testers, see [App Store Connect Help](https://developer.apple.com/help/app-store-connect/test-a-beta-version/add-internal-testers). For more information about adopting app schemas to support Apple Intelligence and Siri AI, see [Apple Intelligence and Siri AI](./apple-intelligence-and-siri-ai.md).
 
-- Build your app with Xcode, sign it with a development profile, and run it on a device that supports the Siri AI Developer Preview.
-- Make versions of your app available to internal testers in TestFlight.
+## API availability and App Store submissions
 
-The Siri AI Developer Preview isn’t available to external testers in TestFlight or to versions of your app that you publish on the App Store. If you distribute a version of your app that uses App Intents API to integrate custom actions and content with Siri, Siri AI Developer Preview functionality isn’t available to external testers or people who get your app from the App Store. For more information about distributing apps to internal testers, see [App Store Connect Help](https://developer.apple.com/help/app-store-connect/test-a-beta-version/add-internal-testers).
+The App Intents API and Siri functionality may change during the Developer Preview. Even so, starting with Xcode 27.3, the App Intents API you use to bring custom actions and content to Siri AI doesn’t have a Beta label in Xcode, autocomplete suggestions, or developer documentation.
+
+App Intents API to bring your app to the Siri AI Developer Preview is additive: it provides its functionality only when the Developer Preview is available during testing. As a result, you can include code that supports the Developer Preview in builds you distribute to external testers in TestFlight or publish on the App Store. For example, you can use the following API in those builds:
+
+- [`ToolIntent`](./toolintent.md), the [`tool`](./appintenttraits/tool.md) app intent trait, and the `@AppIntent(.tool)` Swift macro
+- [`GenerableEntity`](./generableentity.md), the [`generable`](./appentitytraits/generable.md) app entity trait, and the `@AppEntity(.generable)` Swift macro
+- [`IntentAuthenticationPolicy`](./intentauthenticationpolicy.md) you declare for app entity properties
+
+If someone installs your app as an external tester in TestFlight or from the App Store, the system ignores this API and any other API you use to bring custom actions and content to Siri AI. In that case, Siri AI works with your app as it does outside the Developer Preview.
 
 ## Custom actions, content, and snippets in Siri
 

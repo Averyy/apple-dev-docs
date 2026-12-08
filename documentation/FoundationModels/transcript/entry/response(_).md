@@ -28,6 +28,8 @@ case response(Transcript.Response)
   Instructions, typically provided by you, the developer.
 - [case prompt(Transcript.Prompt)](./prompt%28_%29.md)
   A prompt, typically sourced from an end user.
+- [case data(Transcript.DataEntry)](./data%28_%29.md)
+  An entry representing a custom type encoded as data.
 - [case reasoning(Transcript.Reasoning)](./reasoning%28_%29.md)
   Reasoning from the model.
 - [Transcript.Response](../response.md)

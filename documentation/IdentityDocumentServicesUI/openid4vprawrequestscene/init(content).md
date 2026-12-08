@@ -7,8 +7,8 @@
 Creates a request scene for handling a full OpenID4VP mobile document raw request.
 
 **Availability**:
-- iOS 27.3+ (Beta)
-- iPadOS 27.3+ (Beta)
+- iOS 27.3+
+- iPadOS 27.3+
 - Mac Catalyst
 
 ## Declaration

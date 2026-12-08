@@ -2,16 +2,16 @@
 
 **Framework**: PencilKit  
 **Role**: Sample Code  
-**Download**: [ConfiguringThePencilKitToolPicker.zip](https://docs-assets.developer.apple.com/published/dbe2c8c170cd/ConfiguringThePencilKitToolPicker.zip)
+**Download**: [ConfiguringThePencilKitToolPicker.zip](https://docs-assets.developer.apple.com/published/636bd4ab69c4/ConfiguringThePencilKitToolPicker.zip)
 
 Incorporate a custom PencilKit tool picker with a variety of system and custom tools into a drawing app.
 
 **Availability**:
-- iOS 18.0+
-- iPadOS 18.0+
-- Mac Catalyst 18.0+
-- visionOS 2.0+
-- Xcode 16.0+
+- iOS 27.0+
+- iPadOS 27.0+
+- Mac Catalyst 27.0+
+- visionOS 27.0+
+- Xcode 27.0+
 
 ## Overview
 
@@ -127,21 +127,6 @@ default:
   A tool for selecting stroked lines and shapes in a canvas view.
 - [protocol PKTool](./pktool-swift.protocol.md)
   An interface adopted by drawing and writing tools used by a canvas view.
-- [PKInkingTool](./pkinkingtoolreference.md)
-  An object that defines the drawing characteristics (width, color, pen style) to use when drawing lines on a canvas view.
-- [PKEraserTool](./pkerasertoolreference.md)
-  A tool for erasing previously drawn content in a canvas view.
-- [PKLassoTool](./pklassotoolreference.md)
-  A tool for selecting stroked lines and shapes in a canvas view.
-- [PKTool](./pktool-c.class.md)
-  An abstract base class for tools used by a canvas view.
-- [PKResponderState](./pkresponderstate.md)
-  An object that controls PencilKit behavior associated with a responder.
-- [PKToolPickerVisibility](./pktoolpickervisibility.md)
-  Constants that describe the visibility state of a tool picker.
-- [PKToolPickerDelegate](./pktoolpicker/delegate-swift.protocol.md)
-- [PKToolPickerCustomItemControlOptions](./pktoolpickercustomitem/controloptions.md)
-  Options for which controls to present.
 
 
 ---

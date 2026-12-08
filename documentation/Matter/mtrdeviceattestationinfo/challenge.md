@@ -4,6 +4,8 @@
 **Kind**: property  
 **Role**: Instance Property
 
+The attestation challenge from the secure session.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+

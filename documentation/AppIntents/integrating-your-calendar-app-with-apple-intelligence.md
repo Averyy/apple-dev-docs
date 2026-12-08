@@ -2,15 +2,15 @@
 
 **Framework**: App Intents  
 **Role**: Sample Code  
-**Download**: [IntegratingYourCalendarAppWithAppleIntelligence.zip](https://docs-assets.developer.apple.com/published/fa871d993337/IntegratingYourCalendarAppWithAppleIntelligence.zip)
+**Download**: [IntegratingYourCalendarAppWithAppleIntelligence.zip](https://docs-assets.developer.apple.com/published/486556d45647/IntegratingYourCalendarAppWithAppleIntelligence.zip)
 
 Adopt calendar schemas so people can create, find, and manage events with Siri.
 
 **Availability**:
-- iOS 27.0+
-- iPadOS 27.0+
-- Mac Catalyst 27.0+
-- Xcode 27.0+
+- iOS 27.3+
+- iPadOS 27.3+
+- Mac Catalyst 27.3+
+- Xcode 27.3+
 
 ## Overview
 

@@ -21,7 +21,7 @@ static var core3: SystemLanguageModel.Variant { get }
 
 ## See Also
 
-### Accessing the core and advanced model variants
+### Identifying the model variant
 - [static var coreAdvanced3: SystemLanguageModel.Variant](./coreadvanced3.md)
   AFM 3 Core Advanced.
 

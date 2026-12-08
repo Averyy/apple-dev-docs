@@ -53,6 +53,10 @@ Restart a simulated device to simulate turning off and turning back on a device.
 
 To reset a simulated device (erase all contents and settings), shut down the device and then choose Device > Reset Content and Settings.
 
+## Drag apps and files to Device Hub
+
+Dragging items onto a device in Device Hub adds them to the simulator environment. Drop an app (.app or .ipa) to install it on the simulator. On iOS simulators, drop any other file to save it in the Files app.
+
 ## See Also
 
 ### Device interactions

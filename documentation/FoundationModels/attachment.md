@@ -51,6 +51,8 @@ Prompt {
 ## Topics
 
 ### Creating an attachment instance
+- [init(Content)](./attachment/init%28_%29.md)
+  Creates an attachment from data content.
 - [init(_:orientation:)](./attachment/init%28_,orientation%29.md)
   Creates an attachment from a Core Graphics image.
 - [init(imageURL: URL, orientation: CGImagePropertyOrientation?)](./attachment/init%28imageurl,orientation%29.md)
@@ -58,9 +60,6 @@ Prompt {
 ### Assigning a label
 - [func label(String) -> Attachment<Content>](./attachment/label%28_%29.md)
   Assigns a label to an attachment.
-### Initializers
-- [init(Content)](./attachment/init%28_%29.md)
-  Creates an attachment from data content.
 
 ## Relationships
 
@@ -72,7 +71,7 @@ Prompt {
 
 ## See Also
 
-### Prompt attachments
+### Multimodal input
 - [Analyzing images with multimodal prompting](./analyzing-images-with-multimodal-prompting.md)
   Analyze and extract information from images by combining them with descriptive text prompts.
 - [struct ImageAttachmentContent](./imageattachmentcontent.md)

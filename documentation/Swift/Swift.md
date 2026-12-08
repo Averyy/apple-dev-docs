@@ -34,6 +34,13 @@ print(interestingNumbers["primes"]!)
 // Prints "[17, 13, 11, 7, 5, 3, 2]"
 ```
 
+The Swift standard library defines a base layer of functionality for writing Swift programs, including:
+
+- Fundamental data types such as [`Int`](./int.md), [`Double`](./double.md), and [`String`](./string.md)
+- Common data structures such as [`Array`](./array.md), [`Dictionary`](./dictionary.md), and [`Set`](./set.md)
+- Global functions such as [`print(_:separator:terminator:)`](./print%28_,separator,terminator%29.md) and [`abs(_:)`](./abs%28_%29.md)
+- Protocols, such as [`Collection`](./collection.md) and [`Equatable`](./equatable.md), that describe common abstractions, customize operations, or replace boilerplate code
+
 ### Learn Swift
 
 If you’re new to Swift, read [The Swift Programming Language](https://docs.swift.org/swift-book/) for a quick tour, a comprehensive language guide, and a full reference manual. If you’re new to programming, check out [Swift Playgrounds](https://www.apple.com/swift/playgrounds/) on iPad.
@@ -42,66 +49,86 @@ Swift is developed in the open. To learn more about the open source Swift projec
 
 ## Topics
 
-### Essentials
+### Swift language
 - [Swift updates](../Updates/swift.md)
   Learn about important changes to Swift.
 - [Adopting strict concurrency in Swift 6 apps](./adoptingswift6.md)
   Enable strict concurrency checking to find data races at compile time.
-### Standard Library
-- [struct Int](./int.md)
-  A signed integer value type.
-- [struct Double](./double.md)
-  A double-precision (64-bit), floating-point value type.
-- [struct String](./string.md)
-  A Unicode string value that is a collection of characters.
-- [struct Array](./array.md)
-  An ordered, random-access collection.
-- [struct Dictionary](./dictionary.md)
-  A collection whose elements are key-value pairs.
-- [Swift Standard Library](./swift-standard-library.md)
-  Solve complex problems and write high-performance, readable code.
-### Observation
+### Values and collections
+- [Numbers and Basic Values](./numbers-and-basic-values.md)
+  Model data with numbers, Boolean values, and other fundamental types.
+- [Strings and Text](./strings-and-text.md)
+  Work with text using Unicode-safe strings.
+- [Collections](./collections.md)
+  Store and organize data using arrays, dictionaries, sets, and other data structures.
+- [Time](./time-and-duration.md)
+  Measure how long an operation takes and determine schedules in the future.
+### Tools for your types
+- [Basic Behaviors](./basic-behaviors.md)
+  Use your custom types in operations that depend on testing for equality or order and as members of sets and dictionaries.
+- [Encoding, Decoding, and Serialization](./encoding-decoding-and-serialization.md)
+  Serialize and deserialize instances of your types with implicit or customized encoding.
+- [Initialization with Literals](./initialization-with-literals.md)
+  Allow values of your type to be expressed using different kinds of literals.
+### Programming tasks
+- [Input and Output](./input-and-output.md)
+  Print values to the console, read from and write to text streams, and use command line arguments.
+- [Debugging and Reflection](./debugging-and-reflection.md)
+  Fortify your code with runtime checks, and examine your values’ runtime representation.
+- [Macros](./macros.md)
+  Generate boilerplate code and perform other compile-time operations.
+- [Concurrency](./concurrency.md)
+  Perform asynchronous and parallel operations.
+- [Key-Path Expressions](./key-path-expressions.md)
+  Use key-path expressions to access properties dynamically.
+- [Manual Memory Management](./manual-memory-management.md)
+  Allocate and manage memory manually.
+- [Type Casting and Existential Types](./type-casting-and-existential-types.md)
+  Perform casts between types or represent values of any type.
+- [C Interoperability](./c-interoperability.md)
+  Use imported C types or call C variadic functions.
+- [Operator Declarations](./operator-declarations.md)
+  Work with prefix, postfix, and infix operators.
+### Language interoperability
+- [C Interoperability](./c-interoperability.md)
+  Use imported C types or call C variadic functions.
+### Related frameworks
 - [Observation](../Observation/Observation.md)
   Make responsive apps that update the presentation when underlying data changes.
-### Distributed Actors
 - [Distributed](../Distributed/Distributed.md)
   Build systems that run distributed code across multiple processes and devices.
-### Regular Expression DSL
 - [RegexBuilder](../RegexBuilder/RegexBuilder.md)
   Use an expressive domain-specific language to build regular expressions, for operations like searching and replacing in text.
-### Low-Level Atomic Operations
 - [Synchronization](../Synchronization/Synchronization.md)
   Build synchronization constructs using low-level, primitive operations.
-### Data Modeling
+### Data modeling
 - [Choosing Between Structures and Classes](./choosing-between-structures-and-classes.md)
   Decide how to store data and model behavior.
 - [Adopting Common Protocols](./adopting-common-protocols.md)
   Make your custom types easier to use by ensuring that they conform to Swift protocols.
-### Data Flow and Control Flow
+### Data flow and control flow
 - [Maintaining State in Your Apps](./maintaining-state-in-your-apps.md)
   Use enumerations to capture and track the state of your app.
 - [Preventing Timing Problems When Using Closures](./preventing-timing-problems-when-using-closures.md)
   Understand how different API calls to your closures can affect your app.
-### Language Interoperability with Objective-C and C
-- [Objective-C and C Code Customization](./objective-c-and-c-code-customization.md)
-  Apply macros to your Objective-C APIs to customize how they’re imported into Swift.
+### Language interoperability with Objective-C and C
 - [Migrating Your Objective-C Code to Swift](./migrating-your-objective-c-code-to-swift.md)
   Learn the recommended steps to migrate your code.
+- [Objective-C interoperability](./objective-c-interoperability.md)
+  Apply distinct Objective-C features in your Swift code.
+- [Objective-C and C Code Customization](./objective-c-and-c-code-customization.md)
+  Apply macros to your Objective-C APIs to customize how they’re imported into Swift.
 - [Cocoa Design Patterns](./cocoa-design-patterns.md)
   Adopt and interoperate with Cocoa design patterns in your Swift apps.
-- [Handling Dynamically Typed Methods and Objects in Swift](./handling-dynamically-typed-methods-and-objects-in-swift.md)
-  Cast instances of the Objective-C `id` type to a specific Swift type.
-- [Using Objective-C Runtime Features in Swift](./using-objective-c-runtime-features-in-swift.md)
-  Use selectors and key paths to interact with dynamic Objective-C APIs.
 - [Imported C and Objective-C APIs](./imported-c-and-objective-c-apis.md)
   Use native Swift syntax to interoperate with types and functions in C and Objective-C.
-- [Calling Objective-C APIs Asynchronously](./calling-objective-c-apis-asynchronously.md)
-  Learn how functions and methods that take a completion handler are converted to Swift asynchronous functions.
-### Language Interoperability with C++
+### Language interoperability with C++
 - [Mixing Languages in an Xcode project](./mixinglanguagesinanxcodeproject.md)
   Use C++ APIs in Swift – and Swift APIs in C++ – in a single framework target, and consume the framework’s APIs in a separate app target.
 - [Calling APIs Across Language Boundaries](./callingapisacrosslanguageboundaries.md)
   Use a variety of C++ APIs in Swift – and vice-versa – across multiple targets and frameworks in an Xcode project.
+### Deprecated
+- [Deprecated](./deprecated.md)
 
 
 ---

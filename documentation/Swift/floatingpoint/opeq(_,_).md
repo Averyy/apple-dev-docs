@@ -27,6 +27,16 @@ static func /= (lhs: inout Self, rhs: Self)
 - `lhs`: The value to divide.
 - `rhs`: The value to divide `lhs` by.
 
+## See Also
+
+### Performing arithmetic with assignment
+- [static func += (inout Self, Self)](./pluseq%28_,_%29.md)
+  Adds two values and stores the result in the left-hand-side variable, rounded to a representable value.
+- [static func -= (inout Self, Self)](./minuseq%28_,_%29.md)
+  Subtracts the second value from the first and stores the difference in the left-hand-side variable, rounding to a representable value.
+- [static func *= (inout Self, Self)](./stareq%28_,_%29.md)
+  Multiplies two values and stores the result in the left-hand-side variable, rounding to a representable value.
+
 
 ---
 

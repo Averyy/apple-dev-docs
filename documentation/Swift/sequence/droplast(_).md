@@ -50,6 +50,9 @@ print(numbers.dropLast(10))
   Returns a sequence containing all but the given number of initial elements.
 - [func drop(while: (Self.Element) throws -> Bool) rethrows -> DropWhileSequence<Self>](./drop%28while%29.md)
   Returns a sequence by skipping the initial, consecutive elements that satisfy the given predicate.
+- [func filter(Predicate<Self.Element>) throws -> [Self.Element]](./filter%28_%29-8li9y.md)
+- [func filter<E>((Self.Element) throws(E) -> Bool) throws(E) -> [Self.Element]](./filter%28_%29-3gbw.md)
+  Returns an array containing, in order, the elements of the sequence that satisfy the given predicate.
 
 
 ---

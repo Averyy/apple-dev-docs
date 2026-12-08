@@ -7,13 +7,13 @@
 A type that describes the value you expect for an intent parameter, an app entity property, or an intent result.
 
 **Availability**:
-- iOS 27.3+ (Beta)
-- iPadOS 27.3+ (Beta)
-- Mac Catalyst 27.3+ (Beta)
-- macOS 27.3+ (Beta)
-- tvOS 27.3+ (Beta)
-- visionOS 27.3+ (Beta)
-- watchOS 27.3+ (Beta)
+- iOS 27.3+
+- iPadOS 27.3+
+- Mac Catalyst 27.3+
+- macOS 27.3+
+- tvOS 27.3+
+- visionOS 27.3+
+- watchOS 27.3+
 
 ## Declaration
 
@@ -64,12 +64,18 @@ let isSatisfied = try await expectation.isSatisfied(by: event)
 - [AppEntityExpectationProviding](./appentityexpectationproviding.md)
 - [ResolvableAppEntityExpectation](./resolvableappentityexpectation.md)
 - [ResolvableIntentValueExpectation](./resolvableintentvalueexpectation.md)
+- [TransientAppEntityExpectationProviding](./transientappentityexpectationproviding.md)
 ### Conforming Types
+- [AnyAppEnum](./anyappenum.md)
 - [AppEntityDefinition](./appentitydefinition.md)
 - [AppEntityExpectation](./appentityexpectation.md)
 - [AppEntityIdentifierExpectation](./appentityidentifierexpectation.md)
+- [AppEnumDefinition](./appenumdefinition.md)
 - [PredicateExpectation](./predicateexpectation.md)
 - [PrimitiveExpectation](./primitiveexpectation.md)
+- [ResolvableTransientAppEntityExpectation](./resolvabletransientappentityexpectation.md)
+- [TransientAppEntityDefinition](./transientappentitydefinition.md)
+- [TransientAppEntityExpectation](./transientappentityexpectation.md)
 
 
 ---

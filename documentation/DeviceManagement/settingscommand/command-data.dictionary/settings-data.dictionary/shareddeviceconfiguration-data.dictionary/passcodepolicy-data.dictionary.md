@@ -33,6 +33,8 @@ object SettingsCommand.Command.Settings.SharedDeviceConfiguration.PasscodePolicy
 ## See Also
 
 ### Objects
+- [object SettingsCommand.Command.Settings.SharedDeviceConfiguration.AuthenticatedTemporarySession](./authenticatedtemporarysession-data.dictionary.md)
+  A dictionary that contains settings for the Authenticated Guest Mode. When turned on, a user can log in with their Managed Apple Account during a temporary session. The system removes the session data when the user logs out.
 - [object SettingsCommand.Command.Settings.SharedDeviceConfiguration.AwaitUserConfiguration](./awaituserconfiguration-data.dictionary.md)
   Enables the user configuration Setup Assistant workflow.
 

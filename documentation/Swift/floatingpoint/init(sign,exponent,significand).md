@@ -60,6 +60,18 @@ This initializer implements the `scaleB` operation defined by the [IEEE 754 spec
 - `exponent`: The new value’s exponent.
 - `significand`: The new value’s significand.
 
+## See Also
+
+### Creating a floating point value
+- [init<Source>(Source)](./init%28_%29-2f8bx.md)
+  Creates a new value, rounded to the closest possible representation.
+- [init(Int)](./init%28_%29-2xwlo.md)
+  Creates a new value, rounded to the closest possible representation.
+- [init?<Source>(exactly: Source)](./init%28exactly%29.md)
+  Creates a new value, if the given integer can be represented exactly.
+- [init(signOf: Self, magnitudeOf: Self)](./init%28signof,magnitudeof%29.md)
+  Creates a new floating-point value using the sign of one value and the magnitude of another.
+
 
 ---
 

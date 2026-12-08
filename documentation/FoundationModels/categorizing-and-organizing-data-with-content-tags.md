@@ -109,13 +109,9 @@ For some queries, lists may produce the same tag. For example, some topic and em
 
 ## See Also
 
-### System language model
-- [Supporting languages and locales with Foundation Models](./supporting-languages-and-locales-with-foundation-models.md)
-  Generate content in the language people prefer when they interact with your app.
-- [class SystemLanguageModel](./systemlanguagemodel.md)
-  An on-device Apple Foundation Model capable of text generation tasks.
-- [enum LanguageModelError](./languagemodelerror.md)
-  A failure that may occur while generating a response when using any language model.
+### Specializing the model for tagging
+- [static let contentTagging: SystemLanguageModel.UseCase](./systemlanguagemodel/usecase/contenttagging.md)
+  A use case for content tagging.
 
 
 ---

@@ -2,7 +2,7 @@
   "hashes": {
     "https://developer.apple.com/documentation/Observation": {
       "file_path": "documentation/Observation/Observation.md",
-      "hash": "74f6a7e985299e1608adaebe60ec639692fc760698d023fce0f74dcfedf92744"
+      "hash": "6ca57b0cc8bc676b55dce3bce972f77705de18c0dfbeb5d55c5eb6913a0d525f"
     },
     "https://developer.apple.com/documentation/observation/observable": {
       "file_path": "documentation/Observation/observable.md",
@@ -14,7 +14,7 @@
     },
     "https://developer.apple.com/documentation/observation/observationignored()": {
       "file_path": "documentation/Observation/observationignored().md",
-      "hash": "a5fd049ef99c1973826602d8bd5cacd0772382014d61eab635726416d1a4c77b"
+      "hash": "42fddca259f2c26dffe101ea499ca1112f28b8e9899715b7e3962309c499e967"
     },
     "https://developer.apple.com/documentation/observation/observationregistrar": {
       "file_path": "documentation/Observation/observationregistrar.md",
@@ -38,7 +38,7 @@
     },
     "https://developer.apple.com/documentation/observation/observationregistrar/withmutation(of:keypath:_:)": {
       "file_path": "documentation/Observation/observationregistrar/withmutation(of,keypath,_).md",
-      "hash": "6312a91254bae54b41257980833c2739af51d173a8b187cd4dcb7e7b5af4ca8b"
+      "hash": "daff8bcf7b770107fc7dc5572619e0c9d96d8b0e429b9981d7768d6a70edc43a"
     },
     "https://developer.apple.com/documentation/observation/observations": {
       "file_path": "documentation/Observation/observations.md",
@@ -70,7 +70,7 @@
     },
     "https://developer.apple.com/documentation/observation/observationtracked()": {
       "file_path": "documentation/Observation/observationtracked().md",
-      "hash": "36baf57c0f31007133ad1acd3b99aba7eb67429a8e9a5544ae79b0c26fc72f6a"
+      "hash": "8d5e849cdb1b8648f4a28236973641bc4e3b141f0787b29b6f6822d0dc007abf"
     },
     "https://developer.apple.com/documentation/observation/observationtracking": {
       "file_path": "documentation/Observation/observationtracking.md",
@@ -150,7 +150,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/Observation.json": {
       "file_path": "documentation/Observation/Observation.md",
-      "hash": "74f6a7e985299e1608adaebe60ec639692fc760698d023fce0f74dcfedf92744"
+      "hash": "6ca57b0cc8bc676b55dce3bce972f77705de18c0dfbeb5d55c5eb6913a0d525f"
     },
     "https://developer.apple.com/tutorials/data/documentation/observation/observable().json": {
       "file_path": "documentation/Observation/observable().md",
@@ -162,7 +162,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/observation/observationignored().json": {
       "file_path": "documentation/Observation/observationignored().md",
-      "hash": "a5fd049ef99c1973826602d8bd5cacd0772382014d61eab635726416d1a4c77b"
+      "hash": "42fddca259f2c26dffe101ea499ca1112f28b8e9899715b7e3962309c499e967"
     },
     "https://developer.apple.com/tutorials/data/documentation/observation/observationregistrar.json": {
       "file_path": "documentation/Observation/observationregistrar.md",
@@ -186,7 +186,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/observation/observationregistrar/withmutation(of:keypath:_:).json": {
       "file_path": "documentation/Observation/observationregistrar/withmutation(of,keypath,_).md",
-      "hash": "6312a91254bae54b41257980833c2739af51d173a8b187cd4dcb7e7b5af4ca8b"
+      "hash": "daff8bcf7b770107fc7dc5572619e0c9d96d8b0e429b9981d7768d6a70edc43a"
     },
     "https://developer.apple.com/tutorials/data/documentation/observation/observations.json": {
       "file_path": "documentation/Observation/observations.md",
@@ -218,7 +218,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/observation/observationtracked().json": {
       "file_path": "documentation/Observation/observationtracked().md",
-      "hash": "36baf57c0f31007133ad1acd3b99aba7eb67429a8e9a5544ae79b0c26fc72f6a"
+      "hash": "8d5e849cdb1b8648f4a28236973641bc4e3b141f0787b29b6f6822d0dc007abf"
     },
     "https://developer.apple.com/tutorials/data/documentation/observation/observationtracking.json": {
       "file_path": "documentation/Observation/observationtracking.md",

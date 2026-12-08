@@ -86,10 +86,9 @@ Take advantage of built-in accessibility features like Multi-Touch, VoiceOver, S
 
 Use a physical device to test the behavior and user experience for your game’s menus on every supported device. Otherwise, use Simulator or an approximated environment on Mac, with proper display resolution, scale, and interaction methods. For more guidance on testing your game in Simulator, see the resources below:
 
-- [Running your app on simulated or physical devices](../Xcode/running-your-app-on-simulated-or-physical-devices.md)
-- https://developer.apple.com/documentation/xcode/testing-in-simulator-versus-testing-on-hardware-devices
-- https://developer.apple.com/documentation/xcode/testing-complex-hardware-device-scenarios-in-simulator
 - [Device Hub](../Xcode/device-hub.md)
+- [Running your app on simulated or physical devices](../Xcode/running-your-app-on-simulated-or-physical-devices.md)
+- [Configuring the environment of a simulated device](../Xcode/configuring-the-environment-of-a-simulated-device.md)
 
 If you use middleware in your games, follow their guidelines on testing multiple form factors.
 

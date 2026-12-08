@@ -21,6 +21,10 @@ Creates and returns an initialized output stream for writing to a specified URL.
 + (instancetype) outputStreamWithURL:(NSURL *) url append:(BOOL) shouldAppend;
 ```
 
+## Return Value
+
+An initialized output stream that can write to `url`.
+
 ## Discussion
 
 The stream must be opened before it can be used.
@@ -28,7 +32,25 @@ The stream must be opened before it can be used.
 ## Parameters
 
 - `url`: The URL to the file the output stream will write to.
-- `shouldAppend`: `YES` if newly written data should be appended to any existing file contents, otherwise `NO`.
+- `shouldAppend`: [`true`](../../Swift/true.md) if newly written data should be appended to any existing file contents, otherwise [`false`](../../Swift/false.md).
+
+## See Also
+
+### Creating Streams
+- [class func toMemory() -> Self](../outputstream/tomemory%28%29.md)
+  Creates and returns an initialized output stream that will write stream data to memory.
+- [+ outputStreamToBuffer:capacity:](./outputstreamtobuffer_capacity_.md)
+  Creates and returns an initialized output stream that can write to a provided buffer.
+- [+ outputStreamToFileAtPath:append:](./outputstreamtofileatpath_append_.md)
+  Creates and returns an initialized output stream for writing to a specified file.
+- [init(toMemory: ())](../outputstream/init%28tomemory%29.md)
+  Returns an initialized output stream that will write to memory.
+- [init(toBuffer: UnsafeMutablePointer<UInt8>, capacity: Int)](../outputstream/init%28tobuffer,capacity%29.md)
+  Returns an initialized output stream that can write to a provided buffer.
+- [convenience init?(toFileAtPath: String, append: Bool)](../outputstream/init%28tofileatpath,append%29.md)
+  Returns an initialized output stream for writing to a specified file.
+- [init?(url: URL, append: Bool)](../outputstream/init%28url,append%29-5soau.md)
+  Returns an initialized output stream for writing to a specified URL.
 
 
 ---

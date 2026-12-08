@@ -4,6 +4,8 @@
 **Kind**: case  
 **Role**: Case
 
+MTRErrorCodeSchemaMismatch means that provided data did not match the expected schema.
+
 **Availability**:
 - iOS 17.0+
 - iPadOS 17.0+

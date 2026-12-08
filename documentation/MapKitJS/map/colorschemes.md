@@ -9,7 +9,7 @@ A static property that lets you access the color scheme enumeration.
 **Availability**:
 - MapKit JS 5.13+ - Deprecated in 6.0
 
-> **Deprecated**: Please use mapkit.ColorScheme instead.
+> **Deprecated**: Use [`ColorScheme`](../mapkit/colorscheme.md) instead.
 
 ## Declaration
 

@@ -38,7 +38,7 @@ The event’s `status` property indicates the configuration error status.
 - [class MapKitConfigurationChangeEvent](./mapkitconfigurationchangeevent.md)
   An event that represents a configuration change.
 - [class MapKitLibraryLoadEvent](./mapkitlibraryloadevent.md)
-  An event that occurs when the MapKit JS library is loaded or fails loading.
+  An event that occurs when the requested libraries finish loading or fail to load.
 
 
 ---

@@ -25,6 +25,16 @@ init(criteria: AudioSearch.Criteria)
 
 - `criteria`: The search criteria for the audio request.
 
+## See Also
+
+### Describing audio search results
+- [var criteria: AudioSearch.Criteria](./criteria-swift.property.md)
+  The search criteria for the audio request.
+- [AudioSearch.Criteria](./criteria-swift.enum.md)
+  The metadata and classification of a person’s audio search that the system provides.
+- [static let defaultResolverSpecification: EmptyResolverSpecification<AudioSearch>](./defaultresolverspecification.md)
+- [init(criteria: AudioSearch.Criteria, spotlightSearchResults: [Never])](./init%28criteria,spotlightsearchresults%29.md)
+
 
 ---
 

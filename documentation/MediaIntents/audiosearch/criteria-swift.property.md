@@ -21,15 +21,15 @@ The search criteria for the audio request.
 var criteria: AudioSearch.Criteria
 ```
 
-## Mentions
-
-- [Responding to audio search and playback requests](../responding-to-audio-search-and-playback-requests.md)
-
 ## See Also
 
-### Describing result criteria
+### Describing audio search results
+- [init(criteria: AudioSearch.Criteria)](./init%28criteria%29.md)
+  Creates an audio search with a person’s search criteria.
 - [AudioSearch.Criteria](./criteria-swift.enum.md)
   The metadata and classification of a person’s audio search that the system provides.
+- [static let defaultResolverSpecification: EmptyResolverSpecification<AudioSearch>](./defaultresolverspecification.md)
+- [init(criteria: AudioSearch.Criteria, spotlightSearchResults: [Never])](./init%28criteria,spotlightsearchresults%29.md)
 
 
 ---

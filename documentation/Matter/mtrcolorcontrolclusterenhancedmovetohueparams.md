@@ -31,7 +31,9 @@ class MTRColorControlClusterEnhancedMoveToHueParams
 - [var optionsMask: NSNumber](./mtrcolorcontrolclusterenhancedmovetohueparams/optionsmask.md)
 - [var optionsOverride: NSNumber](./mtrcolorcontrolclusterenhancedmovetohueparams/optionsoverride.md)
 - [var serverSideProcessingTimeout: NSNumber?](./mtrcolorcontrolclusterenhancedmovetohueparams/serversideprocessingtimeout.md)
+  Controls how much time, in seconds, we will allow for the server to process the command.
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrcolorcontrolclusterenhancedmovetohueparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 - [var transitionTime: NSNumber](./mtrcolorcontrolclusterenhancedmovetohueparams/transitiontime.md)
 
 ## Relationships

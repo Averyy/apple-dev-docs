@@ -30,6 +30,7 @@ class MTRUnitTestingClusterTestSimpleArgumentResponseParams
 ### Instance Properties
 - [var returnValue: NSNumber](./mtrunittestingclustertestsimpleargumentresponseparams/returnvalue.md)
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrunittestingclustertestsimpleargumentresponseparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 
 ## Relationships
 

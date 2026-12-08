@@ -2,7 +2,7 @@
   "hashes": {
     "https://developer.apple.com/documentation/CoreMedia": {
       "file_path": "documentation/CoreMedia/CoreMedia.md",
-      "hash": "a2442f37ed82a389a121b541884c16489753da9a8204070940d99ae0497f752e"
+      "hash": "2a8d6c8232a92a3f2943c83eb9bb43ff09ca2f2f32d41b62ec8f8a1482676faf"
     },
     "https://developer.apple.com/documentation/coremedia/audio-codec-types": {
       "file_path": "documentation/CoreMedia/audio-codec-types.md",
@@ -9122,7 +9122,7 @@
     },
     "https://developer.apple.com/documentation/coremedia/kcmsampleattachmentkey_smpte_st_2094_50data": {
       "file_path": "documentation/CoreMedia/kcmsampleattachmentkey_smpte_st_2094_50data.md",
-      "hash": "8aa217b9cf04a5ee65ec07d051d8ec072bf79e0198e071c598b53b6790265862"
+      "hash": "052ba28d44159c00ad636334d533e7f1348216a2f33cd1693639fe42859c3927"
     },
     "https://developer.apple.com/documentation/coremedia/kcmsamplebufferattachmentkey_cameraintrinsicmatrix": {
       "file_path": "documentation/CoreMedia/kcmsamplebufferattachmentkey_cameraintrinsicmatrix.md",
@@ -10250,7 +10250,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/CoreMedia.json": {
       "file_path": "documentation/CoreMedia/CoreMedia.md",
-      "hash": "a2442f37ed82a389a121b541884c16489753da9a8204070940d99ae0497f752e"
+      "hash": "2a8d6c8232a92a3f2943c83eb9bb43ff09ca2f2f32d41b62ec8f8a1482676faf"
     },
     "https://developer.apple.com/tutorials/data/documentation/coremedia/audio-codec-types.json": {
       "file_path": "documentation/CoreMedia/audio-codec-types.md",
@@ -19370,7 +19370,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/coremedia/kcmsampleattachmentkey_smpte_st_2094_50data.json": {
       "file_path": "documentation/CoreMedia/kcmsampleattachmentkey_smpte_st_2094_50data.md",
-      "hash": "8aa217b9cf04a5ee65ec07d051d8ec072bf79e0198e071c598b53b6790265862"
+      "hash": "052ba28d44159c00ad636334d533e7f1348216a2f33cd1693639fe42859c3927"
     },
     "https://developer.apple.com/tutorials/data/documentation/coremedia/kcmsamplebufferattachmentkey_cameraintrinsicmatrix.json": {
       "file_path": "documentation/CoreMedia/kcmsamplebufferattachmentkey_cameraintrinsicmatrix.md",

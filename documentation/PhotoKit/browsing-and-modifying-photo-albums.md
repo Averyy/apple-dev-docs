@@ -2,16 +2,16 @@
 
 **Framework**: PhotoKit  
 **Role**: Sample Code  
-**Download**: [BrowsingAndModifyingPhotoAlbums.zip](https://docs-assets.developer.apple.com/published/f3bb304e42b4/BrowsingAndModifyingPhotoAlbums.zip)
+**Download**: [BrowsingAndModifyingPhotoAlbums.zip](https://docs-assets.developer.apple.com/published/91b4ffeac7f3/BrowsingAndModifyingPhotoAlbums.zip)
 
 Help people organize their photos into albums and browse photo collections in a grid-based layout using PhotoKit.
 
 **Availability**:
-- iOS 11.0+
-- iPadOS 11.0+
-- Mac Catalyst 11.0+
-- tvOS 13.2+
-- Xcode 11.3+
+- iOS 17.0+
+- iPadOS 17.0+
+- Mac Catalyst 17.0+
+- tvOS 17.0+
+- Xcode 27.0+
 
 ## Overview
 
@@ -23,8 +23,8 @@ The sample app, PhotoBrowse, also demonstrates how to organize the user’s phot
 
 The sample app, PhotoBrowse, runs on iOS and tvOS and requires the following:
 
-- iOS 12 or later.
-- tvOS 12 or later.
+- iOS 17 or later.
+- tvOS 17 or later.
 
 If you build and run the project in Xcode, you may also add photos to the app in Simulator.
 

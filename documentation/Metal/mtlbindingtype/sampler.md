@@ -4,6 +4,8 @@
 **Kind**: case  
 **Role**: Case
 
+A binding point for a sampler.
+
 **Availability**:
 - iOS 14.0+
 - iPadOS 14.0+
@@ -21,6 +23,20 @@ case sampler
 ```c
 MTLBindingTypeSampler
 ```
+
+## See Also
+
+### Resource bindings
+- [MTLBindingType.buffer](./buffer.md)
+  A binding point for a buffer.
+- [MTLBindingType.threadgroupMemory](./threadgroupmemory.md)
+  A binding point for threadgroup memory.
+- [MTLBindingType.texture](./texture.md)
+  A binding point for a texture.
+- [MTLBindingType.imageblock](./imageblock.md)
+  A binding point for an imageblock.
+- [MTLBindingType.imageblockData](./imageblockdata.md)
+  A binding point for imageblock data.
 
 
 ---

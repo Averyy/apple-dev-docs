@@ -37,7 +37,7 @@ Generate boilerplate code and perform other compile-time operations.
 
 ## See Also
 
-### Programming Tasks
+### Programming tasks
 - [Input and Output](./input-and-output.md)
   Print values to the console, read from and write to text streams, and use command line arguments.
 - [Debugging and Reflection](./debugging-and-reflection.md)

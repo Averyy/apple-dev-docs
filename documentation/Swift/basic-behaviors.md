@@ -45,7 +45,7 @@ Use your custom types in operations that depend on testing for equality or order
 
 ## See Also
 
-### Tools for Your Types
+### Tools for your types
 - [Encoding, Decoding, and Serialization](./encoding-decoding-and-serialization.md)
   Serialize and deserialize instances of your types with implicit or customized encoding.
 - [Initialization with Literals](./initialization-with-literals.md)

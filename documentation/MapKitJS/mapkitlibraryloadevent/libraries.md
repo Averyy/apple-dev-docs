@@ -4,7 +4,7 @@
 **Kind**: property  
 **Role**: Instance Property
 
-The libraries that the framework loaded or failed to load.
+The list of libraries requested in the load that triggered this event.
 
 **Availability**:
 - MapKit JS 5.75+

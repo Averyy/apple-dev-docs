@@ -29,7 +29,7 @@ string consumptionRequestReason
 
 ## Discussion
 
-When a customer initiates a refund request for a consumable in-app purchase or auto-renewable subscription, the App Store sends a `CONSUMPTION_REQUEST` [`notificationType`](./notificationtype.md) to your server. The notification includes the `consumptionRequestReason` in the [`data`](./data.md) object.
+When a customer initiates a refund request for any product type (consumable, non-consumable, non-renewing subscription, or auto-renewable subscription), the App Store sends a `CONSUMPTION_REQUEST` [`notificationType`](./notificationtype.md) to your server. The notification includes the `consumptionRequestReason` in the [`data`](./data.md) object.
 
 
 ---

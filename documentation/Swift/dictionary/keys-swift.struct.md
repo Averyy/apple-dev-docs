@@ -88,6 +88,8 @@ Available when `Key` conforms to `Hashable`.
   A type that represents the indices that are valid for subscripting the collection, in ascending order.
 - [Dictionary.Iterator](./iterator.md)
   An iterator over the members of a `Dictionary<Key, Value>`.
+- [Dictionary.Element](./element.md)
+  The element type of a dictionary: a tuple containing an individual key-value pair.
 
 
 ---

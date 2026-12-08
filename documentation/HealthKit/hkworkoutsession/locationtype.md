@@ -14,8 +14,6 @@ A value that indicates whether the workout session occurred indoors or outdoors.
 - visionOS 1.0+
 - watchOS 2.0+ - Deprecated in 3.0
 
-> **Deprecated**: Use [`workoutConfiguration`](./workoutconfiguration.md) instead.
-
 ## Declaration
 
 ```swift
@@ -28,15 +26,23 @@ var locationType: HKWorkoutSessionLocationType { get }
 
 ## Discussion
 
+> **Note**: In watchOS 3 and later, use [`workoutConfiguration`](./workoutconfiguration.md) instead.
+
 For a list of possible location values, see [`HKWorkoutSessionLocationType`](../hkworkoutsessionlocationtype.md).
 
 ## See Also
 
-### Deprecated methods
-- [init(activityType: HKWorkoutActivityType, locationType: HKWorkoutSessionLocationType)](./init%28activitytype,locationtype%29.md)
-  Returns a newly instantiated workout session.
-- [init(configuration: HKWorkoutConfiguration) throws](./init%28configuration%29.md)
-  Returns a newly instantiated workout session.
+### Accessing session data
+- [var workoutConfiguration: HKWorkoutConfiguration](./workoutconfiguration.md)
+  The configuration object that describes this workout.
+- [var endDate: Date?](./enddate.md)
+  The ending time and date for this workout session.
+- [var startDate: Date?](./startdate.md)
+  The starting time and date for this workout session.
+- [var state: HKWorkoutSessionState](./state.md)
+  The workout session’s current state.
+- [var type: HKWorkoutSessionType](./type.md)
+  A value that indicates whether the session is a primary session or a mirrored session.
 - [var activityType: HKWorkoutActivityType](./activitytype.md)
   The workout activity performed during this session.
 

@@ -1,8 +1,15 @@
 # AuthorizationPluginInterface Version
 
-**Framework**: Security
+**Framework**: Security  
+**Role**: API Collection
 
 The version of the interface implemented by the plug-in.
+
+## Topics
+
+### Constants
+- [kAuthorizationPluginInterfaceVersion](./kauthorizationplugininterfaceversion.md)
+  The version of the interface implemented by the plug-in.
 
 
 ---

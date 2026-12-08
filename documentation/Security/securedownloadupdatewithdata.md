@@ -17,7 +17,7 @@ OSStatus SecureDownloadUpdateWithData(SecureDownloadRef downloadRef, CFDataRef d
 
 ## Return Value
 
-A result code. See [Secure Download Result Codes](./secure-download-result-codes.md). If the data is invalid, the result code is `enum (unnamed)-3yczz/errSecureDownloadInvalidDownload`.
+A result code. See [Secure Download Result Codes](./secure-download-result-codes.md). If the data is invalid, the result code is [`errSecureDownloadInvalidDownload`](./errsecuredownloadinvaliddownload.md).
 
 ## Discussion
 

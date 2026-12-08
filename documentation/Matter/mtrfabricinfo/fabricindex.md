@@ -4,6 +4,8 @@
 **Kind**: property  
 **Role**: Instance Property
 
+The fabric index which identifies the fabric on the node.
+
 **Availability**:
 - iOS 16.5+
 - iPadOS 16.5+

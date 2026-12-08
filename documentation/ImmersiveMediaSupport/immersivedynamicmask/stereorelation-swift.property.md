@@ -19,6 +19,22 @@ Represents how the left eye mask relates to the right eye mask.
 var stereoRelation: ImmersiveDynamicMask.StereoRelation
 ```
 
+## See Also
+
+### Instance Properties
+- [var controlPointInterpolation: ImmersiveDynamicMask.ControlPointInterpolation](./controlpointinterpolation-swift.property.md)
+  Type of the interpolation method used while processing control points.
+- [var edgeTreatment: ImmersiveDynamicMask.EdgeTreatment](./edgetreatment-swift.property.md)
+  The edge treatment type used for the immersive media mask.
+- [var edgeWidthInDegrees: Float](./edgewidthindegrees.md)
+  The edge width in degrees used for the dynamic mask generation.
+- [var leftControlPoints: [Point3DFloat]](./leftcontrolpoints.md)
+  The left eye control points.
+- [var name: String](./name.md)
+  A unique name string of the dynamic mask.
+- [var rightControlPoints: [Point3DFloat]](./rightcontrolpoints.md)
+  The right eye control points.
+
 
 ---
 

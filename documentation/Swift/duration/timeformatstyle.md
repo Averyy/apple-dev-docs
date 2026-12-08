@@ -27,7 +27,7 @@ This style produces formatted strings that uses separators between components, l
 
 Create a `TimeFormatStyle` by providing a [`Duration.TimeFormatStyle.Pattern`](./timeformatstyle/pattern-swift.struct.md) and an optional locale. The pattern specifies which units (hours, minutes, and seconds) to include in the formatted string, with optional configuration of the units. Then create a formatted string by calling [`formatted(_:)`](./formatted%28_%29.md) on a duration, passing the style, or [`format(_:)`](./timeformatstyle/format%28_%29.md) on the style, passing a duration. You can also use the style’s [`attributed`](./timeformatstyle/attributed-swift.property.md) property to create a style that produces [`AttributedString`](../../Foundation/attributedstring.md) instances, which contains attributes that indicate the unit value of formatted runs of the string.
 
-In situations that expect a [`Duration.TimeFormatStyle`](./timeformatstyle.md), such as [`formatted(_:)`](./formatted%28_%29.md), you can use the convenience function `Swift/Duration/TimeFormatStyle/time(pattern:)` to create a [`Duration.TimeFormatStyle`](./timeformatstyle.md), rather than using the full initializer.
+In situations that expect a [`Duration.TimeFormatStyle`](./timeformatstyle.md), such as [`formatted(_:)`](./formatted%28_%29.md), you can use the convenience function [`time(pattern:)`](../../Foundation/formatstyle/time%28pattern%29.md) to create a [`Duration.TimeFormatStyle`](./timeformatstyle.md), rather than using the full initializer.
 
 If you want to reuse a style to format many durations, call [`format(_:)`](./timeformatstyle/format%28_%29.md) on the style, passing in a new duration each time.
 
@@ -46,6 +46,8 @@ let format = duration.formatted(
 ### Creating a time format style
 - [init(pattern: Duration.TimeFormatStyle.Pattern, locale: Locale)](./timeformatstyle/init%28pattern,locale%29.md)
   Creates a time format style using the provided pattern and optional locale.
+- [static func time(pattern: Duration.TimeFormatStyle.Pattern) -> Self](../../Foundation/formatstyle/time%28pattern%29.md)
+  Returns a style for formatting a duration using a provided pattern.
 - [Duration.TimeFormatStyle.Pattern](./timeformatstyle/pattern-swift.struct.md)
   The units — including hours, minutes, or seconds — and the configuration of those units, used to format a duration.
 ### Formatting a duration

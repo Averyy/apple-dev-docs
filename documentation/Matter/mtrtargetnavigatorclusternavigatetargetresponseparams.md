@@ -31,6 +31,7 @@ class MTRTargetNavigatorClusterNavigateTargetResponseParams
 - [var data: String?](./mtrtargetnavigatorclusternavigatetargetresponseparams/data.md)
 - [var status: NSNumber](./mtrtargetnavigatorclusternavigatetargetresponseparams/status.md)
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrtargetnavigatorclusternavigatetargetresponseparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 
 ## Relationships
 

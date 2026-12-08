@@ -31,6 +31,7 @@ class MTRApplicationLauncherClusterLauncherResponseParams
 - [var data: Data?](./mtrapplicationlauncherclusterlauncherresponseparams/data.md)
 - [var status: NSNumber](./mtrapplicationlauncherclusterlauncherresponseparams/status.md)
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrapplicationlauncherclusterlauncherresponseparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 
 ## Relationships
 

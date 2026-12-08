@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Remove an access grant from the cluster.
+
 **Availability**:
 - iOS 17.6+
 - iPadOS 17.6+

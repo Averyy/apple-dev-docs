@@ -50,14 +50,14 @@ Immersive commands are packed as an array of [`PresentationCommand`](./presentat
 - [var isShotFlipped: Bool](./presentationdescriptorreader/isshotflipped.md)
   A Boolean value that indicates whether to vertically flip the video frame for the PTS specified in the last call to the update method.
 ### Instance Methods
-- [func metadataItem(frameTimeRange: CMTimeRange) throws -> AVMetadataItem?](./presentationdescriptorreader/metadataitem%28frametimerange%29.md)
-  Builds a metadata item containing the presentation commands active at the start of the specified frame’s time range.
-- [func metadataTrack(timeRange: CMTimeRange?) throws -> [AVMetadataItem]](./presentationdescriptorreader/metadatatrack%28timerange%29.md)
-  Retrieves all metadata items to write to an output metadata track, optionally clipped to a segment time range. Pass a `timeRange` to produce one item per segment (e.g. per IDR group or per fixed-length interval).
 - [func outputPresentationCommands(for: CMTime) -> [PresentationCommand]?](./presentationdescriptorreader/outputpresentationcommands%28for%29.md)
   This function returns all presentation commands to be muxed into an MOV during an `AVAssetWriter` session. Don’t use this function for playback rendering.
 - [func processPresentationCommands(for: CMTime)](./presentationdescriptorreader/processpresentationcommands%28for%29.md)
   Processes the commands and updates the publishers exported by this reader when called by the application (e.g. render/playback loop)
+- [func metadataItem(frameTimeRange: CMTimeRange) throws -> AVMetadataItem?](./presentationdescriptorreader/metadataitem%28frametimerange%29.md)
+  Builds a metadata item containing the presentation commands active at the start of the specified frame’s time range.
+- [func metadataTrack(timeRange: CMTimeRange?) throws -> [AVMetadataItem]](./presentationdescriptorreader/metadatatrack%28timerange%29.md)
+  Retrieves all metadata items to write to an output metadata track, optionally clipped to a segment time range. Pass a `timeRange` to produce one item per segment (e.g. per IDR group or per fixed-length interval).
 
 ## Relationships
 

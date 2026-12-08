@@ -21,13 +21,17 @@ nonisolated(nonsending)
 final var contextSize: Int { get async throws }
 ```
 
-## Mentions
-
-- [Detecting available Apple Foundation Models](../detecting-available-apple-foundation-models.md)
-
 ## Discussion
 
 The context size represents the total number of tokens that can be used in a single session, including both input prompts and generated responses.
+
+## See Also
+
+### Inspecting model capabilities
+- [var supportedLanguages: Set<Locale.Language>](./supportedlanguages.md)
+  Languages that the model supports.
+- [func supportsLocale(Locale) async throws -> Bool](./supportslocale%28_%29.md)
+  Returns a Boolean value that indicates whether the given locale is supported by the model.
 
 
 ---

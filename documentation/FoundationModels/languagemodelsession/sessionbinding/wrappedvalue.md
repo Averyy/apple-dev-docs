@@ -19,6 +19,11 @@
 var wrappedValue: Value { get nonmutating set }
 ```
 
+## See Also
+
+### Getting the value
+- [var projectedValue: LanguageModelSession.SessionBinding<Value>](./projectedvalue.md)
+
 
 ---
 

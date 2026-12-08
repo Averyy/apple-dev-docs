@@ -1,6 +1,30 @@
 # CMIOSampleBuffer discontinuity flags
 
-**Framework**: Core Media I/O
+**Framework**: Core Media I/O  
+**Role**: API Collection
+
+## Topics
+
+### Constants
+- [kCMIOSampleBufferNoDiscontinuities](./kcmiosamplebuffernodiscontinuities.md)
+- [kCMIOSampleBufferDiscontinuityFlag_UnknownDiscontinuity](./kcmiosamplebufferdiscontinuityflag_unknowndiscontinuity.md)
+- [kCMIOSampleBufferDiscontinuityFlag_TimecodeDiscontinuity](./kcmiosamplebufferdiscontinuityflag_timecodediscontinuity.md)
+- [kCMIOSampleBufferDiscontinuityFlag_PacketError](./kcmiosamplebufferdiscontinuityflag_packeterror.md)
+- [kCMIOSampleBufferDiscontinuityFlag_StreamDiscontinuity](./kcmiosamplebufferdiscontinuityflag_streamdiscontinuity.md)
+- [kCMIOSampleBufferDiscontinuityFlag_MalformedData](./kcmiosamplebufferdiscontinuityflag_malformeddata.md)
+- [kCMIOSampleBufferDiscontinuityFlag_DataWasFlushed](./kcmiosamplebufferdiscontinuityflag_datawasflushed.md)
+- [kCMIOSampleBufferDiscontinuityFlag_DataWasDropped](./kcmiosamplebufferdiscontinuityflag_datawasdropped.md)
+- [kCMIOSampleBufferDiscontinuityFlag_BufferOverrun](./kcmiosamplebufferdiscontinuityflag_bufferoverrun.md)
+- [kCMIOSampleBufferDiscontinuityFlag_DiscontinuityInDTS](./kcmiosamplebufferdiscontinuityflag_discontinuityindts.md)
+- [kCMIOSampleBufferDiscontinuityFlag_RelatedToDiscontinuity](./kcmiosamplebufferdiscontinuityflag_relatedtodiscontinuity.md)
+- [kCMIOSampleBufferDiscontinuityFlag_ClientSyncDiscontinuity](./kcmiosamplebufferdiscontinuityflag_clientsyncdiscontinuity.md)
+- [kCMIOSampleBufferDiscontinuityFlag_TrickPlay](./kcmiosamplebufferdiscontinuityflag_trickplay.md)
+- [kCMIOSampleBufferDiscontinuityFlag_NoDataMarker](./kcmiosamplebufferdiscontinuityflag_nodatamarker.md)
+- [kCMIOSampleBufferDiscontinuityFlag_DataFormatChanged](./kcmiosamplebufferdiscontinuityflag_dataformatchanged.md)
+- [kCMIOSampleBufferDiscontinuityFlag_TimingReferenceJumped](./kcmiosamplebufferdiscontinuityflag_timingreferencejumped.md)
+- [kCMIOSampleBufferDiscontinuityFlag_DurationWasExtended](./kcmiosamplebufferdiscontinuityflag_durationwasextended.md)
+- [kCMIOSampleBufferDiscontinuityFlag_SleepWakeCycle](./kcmiosamplebufferdiscontinuityflag_sleepwakecycle.md)
+- [kCMIOSampleBufferDiscontinuityFlag_CodecSettingsChanged](./kcmiosamplebufferdiscontinuityflag_codecsettingschanged.md)
 
 ## See Also
 

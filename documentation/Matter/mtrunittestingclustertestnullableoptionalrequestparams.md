@@ -28,7 +28,9 @@ class MTRUnitTestingClusterTestNullableOptionalRequestParams
 ### Instance Properties
 - [var arg1: NSNumber?](./mtrunittestingclustertestnullableoptionalrequestparams/arg1.md)
 - [var serverSideProcessingTimeout: NSNumber?](./mtrunittestingclustertestnullableoptionalrequestparams/serversideprocessingtimeout.md)
+  Controls how much time, in seconds, we will allow for the server to process the command.
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrunittestingclustertestnullableoptionalrequestparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 
 ## Relationships
 

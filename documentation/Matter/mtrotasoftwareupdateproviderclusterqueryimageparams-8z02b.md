@@ -34,8 +34,10 @@ class MTROTASoftwareUpdateProviderClusterQueryImageParams
 - [var protocolsSupported: [Any]](./mtrotasoftwareupdateproviderclusterqueryimageparams-8z02b/protocolssupported.md)
 - [var requestorCanConsent: NSNumber?](./mtrotasoftwareupdateproviderclusterqueryimageparams-8z02b/requestorcanconsent.md)
 - [var serverSideProcessingTimeout: NSNumber?](./mtrotasoftwareupdateproviderclusterqueryimageparams-8z02b/serversideprocessingtimeout.md)
+  Controls how much time, in seconds, we will allow for the server to process the command.
 - [var softwareVersion: NSNumber](./mtrotasoftwareupdateproviderclusterqueryimageparams-8z02b/softwareversion.md)
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrotasoftwareupdateproviderclusterqueryimageparams-8z02b/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 - [var vendorID: NSNumber](./mtrotasoftwareupdateproviderclusterqueryimageparams-8z02b/vendorid-6cv55.md)
 - [var vendorId: NSNumber](./mtrotasoftwareupdateproviderclusterqueryimageparams-8z02b/vendorid-6cv49.md)
 - [var hardwareVersion: NSNumber?](./mtrotasoftwareupdateproviderclusterqueryimageparams-zidv/hardwareversion.md)
@@ -44,6 +46,7 @@ class MTROTASoftwareUpdateProviderClusterQueryImageParams
 - [var protocolsSupported: [Any]](./mtrotasoftwareupdateproviderclusterqueryimageparams-zidv/protocolssupported.md)
 - [var requestorCanConsent: NSNumber?](./mtrotasoftwareupdateproviderclusterqueryimageparams-zidv/requestorcanconsent.md)
 - [var serverSideProcessingTimeout: NSNumber?](./mtrotasoftwareupdateproviderclusterqueryimageparams-zidv/serversideprocessingtimeout.md)
+  Controls how much time, in seconds, we will allow for the server to process the command.
 - [var softwareVersion: NSNumber](./mtrotasoftwareupdateproviderclusterqueryimageparams-zidv/softwareversion.md)
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrotasoftwareupdateproviderclusterqueryimageparams-zidv/timedinvoketimeoutms.md)
   Controls whether the command is a timed command (using Timed Invoke).

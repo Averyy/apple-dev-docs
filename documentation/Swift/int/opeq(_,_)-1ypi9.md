@@ -36,6 +36,22 @@ x ^= y                    // 0b00001011
 - `lhs`: An integer value.
 - `rhs`: Another integer value.
 
+## See Also
+
+### Bitwise Operations
+- [static func & (Int, Int) -> Int](./amp%28_,_%29.md)
+  Returns the result of performing a bitwise AND operation on the two given values.
+- [static func &= (inout Int, Int)](./ampeq%28_,_%29.md)
+  Stores the result of performing a bitwise AND operation on the two given values in the left-hand-side variable.
+- [static func | (Int, Int) -> Int](./op%28_,_%29-26x3w.md)
+  Returns the result of performing a bitwise OR operation on the two given values.
+- [static func |= (inout Int, Int)](./opeq%28_,_%29-4b29i.md)
+  Stores the result of performing a bitwise OR operation on the two given values in the left-hand-side variable.
+- [static func ^ (Int, Int) -> Int](./op%28_,_%29-591r5.md)
+  Returns the result of performing a bitwise XOR operation on the two given values.
+- [static func ~ (Self) -> Self](./tilde%28_%29.md)
+  Returns the inverse of the bits set in the argument.
+
 
 ---
 

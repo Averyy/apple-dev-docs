@@ -30,8 +30,8 @@ If the application is not given access to the data, `result` is `nil`, `index` i
 ## See Also
 
 ### Constants
-- [Group Property Names](./group-property-names.md)
-  Constants for the names of group properties, used by `ALAssetsGroup/value(forProperty:)`.
+- [Group property names](./group-property-names.md)
+  Constants for the names of group properties, used by [`valueForProperty:`](./alassetsgroup/valueforproperty_.md).
 
 
 ---

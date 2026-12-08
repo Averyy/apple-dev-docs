@@ -4,14 +4,16 @@
 **Kind**: var  
 **Role**: Global Variable
 
+The `CFError` domain for errors that `SecTrustCreateAndVerifyQWACTLSBinding(_:_:_:)` returns.
+
 **Availability**:
-- iOS 27.3+ (Beta)
-- iPadOS 27.3+ (Beta)
-- Mac Catalyst 27.3+ (Beta)
-- macOS 27.3+ (Beta)
-- tvOS 27.3+ (Beta)
-- visionOS 27.3+ (Beta)
-- watchOS 27.3+ (Beta)
+- iOS 27.3+
+- iPadOS 27.3+
+- Mac Catalyst 27.3+
+- macOS 27.3+
+- tvOS 27.3+
+- visionOS 27.3+
+- watchOS 27.3+
 
 ## Declaration
 
@@ -25,9 +27,7 @@ extern CFStringRef const kSecQWACTLSBindingErrorDomain;
 
 ## Discussion
 
-The CFError domain for errors returned by SecTrustCreateAndVerifyQWACTLSBinding.
-
-Errors in this domain carry a code from SecQWACTLSBindingError. Where a failure originates below this layer, the underlying error is available in the user info dictionary under kCFErrorUnderlyingErrorKey: in particular a kSecQWACTLSBindingErrorCertificate carries the trust evaluation’s own error, which identifies the certificate at fault.
+Errors in this domain carry a code from [`SecQWACTLSBindingError`](./secqwactlsbindingerror.md). When a failure originates below this layer, the underlying error is available in the user info dictionary under [`kCFErrorUnderlyingErrorKey`](../CoreFoundation/kcferrorunderlyingerrorkey.md). A [`SecQWACTLSBindingError.certificate`](./secqwactlsbindingerror/certificate.md) error carries the trust evaluation’s own error, which identifies the certificate at fault.
 
 
 ---

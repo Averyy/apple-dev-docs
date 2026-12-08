@@ -35,7 +35,7 @@ Work with text using Unicode-safe strings.
 
 ## See Also
 
-### Values and Collections
+### Values and collections
 - [Numbers and Basic Values](./numbers-and-basic-values.md)
   Model data with numbers, Boolean values, and other fundamental types.
 - [Collections](./collections.md)

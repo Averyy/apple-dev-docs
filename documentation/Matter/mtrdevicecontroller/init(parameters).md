@@ -4,6 +4,8 @@
 **Kind**: init  
 **Role**: Initializer
 
+Initialize a device controller with the provided parameters.  This will:
+
 **Availability**:
 - iOS 17.6+
 - iPadOS 17.6+
@@ -22,6 +24,13 @@ init(parameters: MTRDeviceControllerAbstractParameters) throws
 ```objc
 - (MTRDeviceController *) initWithParameters:(MTRDeviceControllerAbstractParameters *) parameters error:(NSError **) error;
 ```
+
+## Discussion
+
+1. Auto-start the MTRDeviceControllerFactory in storage-per-controller mode if it has not already been started.
+2. Return nil or a running controller.
+
+Once this returns non-nil, it’s the caller’s responsibility to call shutdown on the controller to avoid leaking it.
 
 
 ---

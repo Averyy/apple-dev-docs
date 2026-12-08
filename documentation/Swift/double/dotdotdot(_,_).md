@@ -38,6 +38,12 @@ print(lowercase.contains("z"))
 - `minimum`: The lower bound for the range.
 - `maximum`: The upper bound for the range.
 
+## See Also
+
+### Creating a Range
+- [static func ..< (Self, Self) -> Range<Self>](./dotdotop%28_,_%29.md)
+  Returns a half-open range that contains its lower bound but not its upper bound.
+
 
 ---
 

@@ -44,6 +44,8 @@ This method is typically used by frameworks and plug-ins to locate their own bun
   Returns an `NSBundle` object that corresponds to the specified file URL.
 - [init(for: AnyClass)](./init%28for%29.md)
   Returns the `NSBundle` object with which the specified class is associated.
+- [convenience init?(url: URL)](./init%28url%29-3n9rf.md)
+  Returns an `NSBundle` object initialized to correspond to the specified file URL.
 - [init?(path: String)](./init%28path%29.md)
   Returns an `NSBundle` object initialized to correspond to the specified directory.
 - [+ bundleWithPath:](../nsbundle/bundlewithpath_.md)

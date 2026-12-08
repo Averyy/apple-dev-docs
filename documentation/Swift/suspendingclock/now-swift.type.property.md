@@ -21,6 +21,12 @@ The current instant accounting for machine suspension.
 static var now: SuspendingClock.Instant { get }
 ```
 
+## See Also
+
+### Accessing Points in Time
+- [var systemEpoch: SuspendingClock.Instant](./systemepoch.md)
+- [SuspendingClock.Instant](./instant.md)
+
 
 ---
 

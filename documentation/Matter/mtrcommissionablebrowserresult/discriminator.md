@@ -4,6 +4,8 @@
 **Kind**: property  
 **Role**: Instance Property
 
+A 12-bit value matching the field of the same name in MTRSetupPayload.
+
 **Availability**:
 - iOS 17.0+
 - iPadOS 17.0+

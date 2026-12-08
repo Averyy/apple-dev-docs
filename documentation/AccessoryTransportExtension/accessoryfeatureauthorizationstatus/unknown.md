@@ -7,7 +7,7 @@
 A value that indicates the system doesn’t have an authorization record for the accessory feature.
 
 **Availability**:
-- iOS 27.3+ (Beta)
+- iOS 27.3+
 
 ## Declaration
 

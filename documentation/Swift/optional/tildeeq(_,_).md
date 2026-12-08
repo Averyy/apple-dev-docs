@@ -45,6 +45,22 @@ case let x?:
 - `lhs`: A `nil` literal.
 - `rhs`: A value to match against `nil`.
 
+## See Also
+
+### Comparing Optional Values
+- [static func == (Wrapped?, Wrapped?) -> Bool](./eqeq%28_,_%29-m6x.md)
+  Returns a Boolean value indicating whether two optional instances are equal.
+- [static func == (_OptionalNilComparisonType, borrowing Wrapped?) -> Bool](./eqeq%28_,_%29-1j2c8.md)
+  Returns a Boolean value indicating whether the right-hand-side argument is `nil`.
+- [static func == (borrowing Wrapped?, _OptionalNilComparisonType) -> Bool](./eqeq%28_,_%29-2tyup.md)
+  Returns a Boolean value indicating whether the left-hand-side argument is `nil`.
+- [static func != (borrowing Self, borrowing Self) -> Bool](./noteq%28_,_%29-9vqn3.md)
+  Returns a Boolean value indicating whether two values are not equal.
+- [static func != (_OptionalNilComparisonType, borrowing Wrapped?) -> Bool](./noteq%28_,_%29-6y4t6.md)
+  Returns a Boolean value indicating whether the right-hand-side argument is not `nil`.
+- [static func != (borrowing Wrapped?, _OptionalNilComparisonType) -> Bool](./noteq%28_,_%29-9e46a.md)
+  Returns a Boolean value indicating whether the left-hand-side argument is not `nil`.
+
 
 ---
 

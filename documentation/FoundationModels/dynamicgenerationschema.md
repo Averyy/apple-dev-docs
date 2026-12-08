@@ -58,9 +58,13 @@ An individual schema may reference other schemas by name, and references are res
 
 ## See Also
 
-### Structured output
+### Guided generation
 - [Generating Swift data structures with guided generation](./generating-swift-data-structures-with-guided-generation.md)
   Create robust apps by describing output you want programmatically.
+- [Adding intelligent app features with generative models](./adding-intelligent-app-features-with-generative-models.md)
+  Build robust apps with guided generation and tool calling by adopting the Foundation Models framework.
+- [Generate dynamic game content with guided generation and tools](./generate-dynamic-game-content-with-guided-generation-and-tools.md)
+  Make gameplay more lively with AI generated dialog and encounters personalized to the player.
 - [macro Generable(description: String?)](./generable%28description%29.md)
 - [macro Guide(description: String)](./guide%28description%29.md)
 - [protocol Generable](./generable.md)
@@ -69,10 +73,6 @@ An individual schema may reference other schemas by name, and references are res
   A type that describes the properties of an object and any guides on their values.
 - [struct GeneratedContent](./generatedcontent.md)
   A type that represents structured, generated content.
-- [protocol ConvertibleToGeneratedContent](./convertibletogeneratedcontent.md)
-  A type that can be converted to generated content.
-- [protocol ConvertibleFromGeneratedContent](./convertiblefromgeneratedcontent.md)
-  A type that can be initialized from generated content.
 
 
 ---

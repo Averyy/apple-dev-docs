@@ -33,9 +33,9 @@ The `changes` field is the array field on the parent [`ActivityDetail`](../activ
 
 ## Properties
 
-- `field` (string): The API field name that changed. Read-only.
+- `field` (string): The API field name that changed. See the data object for the parent record’s `entityType` (for example, [`Campaign`](../campaign.md) or [`AdGroup`](../adgroup.md)) for field definitions. Read-only.
 - `oldValues` ([string]): Values before the change, as strings. Empty for `CREATE` events. Read-only.
-- `newValues` ([string]): Values after the change, as strings. Empty for `DELETE` events. Read-only.
+- `newValues` ([string]): Values after the change, as strings. Read-only.
 
 
 ---

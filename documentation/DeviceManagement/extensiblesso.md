@@ -28,6 +28,8 @@ object ExtensibleSSO
 
 Specify `com.apple.configuration.extensible-sso` as the declaration type.
 
+The device installs only one configuration with a `PlatformSSO` key present. The device rejects any additional configurations with a `PlatformSSO` key.
+
 ### Configuration availability
 
 |  |  |
@@ -162,12 +164,12 @@ This configuration sets up a Redirect-type SSO extension that intercepts authent
   The declaration to configure app settings.
 - [object AudioAccessorySettings](./audioaccessorysettings.md)
   The declaration to configure audio accessory settings.
+- [object BatterySettings](./batterysettings.md)
+  The declaration to configure battery settings.
 - [object ContentCaching](./contentcaching.md)
   The declaration to configure the Content Caching service.
 - [object DiskManagementSettings](./diskmanagementsettings.md)
   The declaration to configure disk management settings on the device.
-- [object ExternalIntelligenceSettings](./externalintelligencesettings.md)
-  The declaration to configure External Intelligence Integrations settings.
 
 
 ---

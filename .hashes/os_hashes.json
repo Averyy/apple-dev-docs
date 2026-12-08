@@ -2,7 +2,7 @@
   "hashes": {
     "https://developer.apple.com/documentation/os": {
       "file_path": "documentation/os/os.md",
-      "hash": "b9238c68a7ac52153737a05db562aadc9481dcba376f3a11db355ad22e19b7dd"
+      "hash": "c0a6ac100c0a448fe8a76756628fee6d2bbdcea4d4dd3c30fdf7981e9141c68a"
     },
     "https://developer.apple.com/documentation/os/animationformatstring": {
       "file_path": "documentation/os/animationformatstring.md",
@@ -1378,23 +1378,23 @@
     },
     "https://developer.apple.com/documentation/os/os_unfair_recursive_lock_assert_not_owned_by_self": {
       "file_path": "documentation/os/os_unfair_recursive_lock_assert_not_owned_by_self.md",
-      "hash": "2a3a8d51c5c20c49d9a71eaebcf36da2521f3a076d9904e3d4ad0c094dc15bf7"
+      "hash": "d5cefd84cdeb7dad2bba438df0c7a8aead1b95302464ebeeb0e0b0bd78280b0e"
     },
     "https://developer.apple.com/documentation/os/os_unfair_recursive_lock_assert_owned_by_self": {
       "file_path": "documentation/os/os_unfair_recursive_lock_assert_owned_by_self.md",
-      "hash": "6e232cf6845b20b568f7fe8f3caeb8bf532ddf15bdf482ac22fb983048bf1b51"
+      "hash": "45dddffff62190bc1cf481e56c49e20ea448964fcb9dc1682f5db621d91204c8"
     },
     "https://developer.apple.com/documentation/os/os_unfair_recursive_lock_flags_t": {
       "file_path": "documentation/os/os_unfair_recursive_lock_flags_t.md",
-      "hash": "24145dac4174f5d1d7db93456b8d18662f653dd335add7ab3b964a04fed115f9"
+      "hash": "09354ef2856f5b04d625e3a3e2bbcdf5a392798fed00a7a89f7a7b686a415cea"
     },
     "https://developer.apple.com/documentation/os/os_unfair_recursive_lock_flags_t/os_unfair_recursive_lock_flag_adaptive_spin": {
       "file_path": "documentation/os/os_unfair_recursive_lock_flags_t/os_unfair_recursive_lock_flag_adaptive_spin.md",
-      "hash": "0d7220ec92fbf5c4e8448067e57d94d5d284b16a159d2668b2f3a261caa690da"
+      "hash": "cbc6a072b4721518b6607aecd1a62d2167f508baf87c1879e91326125b10c0e7"
     },
     "https://developer.apple.com/documentation/os/os_unfair_recursive_lock_flags_t/os_unfair_recursive_lock_flag_none": {
       "file_path": "documentation/os/os_unfair_recursive_lock_flags_t/os_unfair_recursive_lock_flag_none.md",
-      "hash": "bb86bd13d4b94a1bbe7d2e10ac9d99d34bd82cdf7dc408915ad978c8b8f285eb"
+      "hash": "955edf11e7f4650a0601dfb8e63da0f673bf3dc175067fa96d0e46cfa75245a7"
     },
     "https://developer.apple.com/documentation/os/os_unfair_recursive_lock_init": {
       "file_path": "documentation/os/os_unfair_recursive_lock_init.md",
@@ -1406,7 +1406,7 @@
     },
     "https://developer.apple.com/documentation/os/os_unfair_recursive_lock_lock_with_flags": {
       "file_path": "documentation/os/os_unfair_recursive_lock_lock_with_flags.md",
-      "hash": "1eb6e1230d1fbfeb28e549e0b991533afd097cfc95b5bfa436826d7ef1881eda"
+      "hash": "046c8104d55616d8a189d139e5a3baef7fe5b990d03bdea95fb3b40acedab2fe"
     },
     "https://developer.apple.com/documentation/os/os_unfair_recursive_lock_no_backdeploy": {
       "file_path": "documentation/os/os_unfair_recursive_lock_no_backdeploy.md",
@@ -2458,7 +2458,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/os.json": {
       "file_path": "documentation/os/os.md",
-      "hash": "b9238c68a7ac52153737a05db562aadc9481dcba376f3a11db355ad22e19b7dd"
+      "hash": "c0a6ac100c0a448fe8a76756628fee6d2bbdcea4d4dd3c30fdf7981e9141c68a"
     },
     "https://developer.apple.com/tutorials/data/documentation/os/animationformatstring.json": {
       "file_path": "documentation/os/animationformatstring.md",
@@ -3834,23 +3834,23 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/os/os_unfair_recursive_lock_assert_not_owned_by_self.json": {
       "file_path": "documentation/os/os_unfair_recursive_lock_assert_not_owned_by_self.md",
-      "hash": "2a3a8d51c5c20c49d9a71eaebcf36da2521f3a076d9904e3d4ad0c094dc15bf7"
+      "hash": "d5cefd84cdeb7dad2bba438df0c7a8aead1b95302464ebeeb0e0b0bd78280b0e"
     },
     "https://developer.apple.com/tutorials/data/documentation/os/os_unfair_recursive_lock_assert_owned_by_self.json": {
       "file_path": "documentation/os/os_unfair_recursive_lock_assert_owned_by_self.md",
-      "hash": "6e232cf6845b20b568f7fe8f3caeb8bf532ddf15bdf482ac22fb983048bf1b51"
+      "hash": "45dddffff62190bc1cf481e56c49e20ea448964fcb9dc1682f5db621d91204c8"
     },
     "https://developer.apple.com/tutorials/data/documentation/os/os_unfair_recursive_lock_flags_t.json": {
       "file_path": "documentation/os/os_unfair_recursive_lock_flags_t.md",
-      "hash": "24145dac4174f5d1d7db93456b8d18662f653dd335add7ab3b964a04fed115f9"
+      "hash": "09354ef2856f5b04d625e3a3e2bbcdf5a392798fed00a7a89f7a7b686a415cea"
     },
     "https://developer.apple.com/tutorials/data/documentation/os/os_unfair_recursive_lock_flags_t/os_unfair_recursive_lock_flag_adaptive_spin.json": {
       "file_path": "documentation/os/os_unfair_recursive_lock_flags_t/os_unfair_recursive_lock_flag_adaptive_spin.md",
-      "hash": "0d7220ec92fbf5c4e8448067e57d94d5d284b16a159d2668b2f3a261caa690da"
+      "hash": "cbc6a072b4721518b6607aecd1a62d2167f508baf87c1879e91326125b10c0e7"
     },
     "https://developer.apple.com/tutorials/data/documentation/os/os_unfair_recursive_lock_flags_t/os_unfair_recursive_lock_flag_none.json": {
       "file_path": "documentation/os/os_unfair_recursive_lock_flags_t/os_unfair_recursive_lock_flag_none.md",
-      "hash": "bb86bd13d4b94a1bbe7d2e10ac9d99d34bd82cdf7dc408915ad978c8b8f285eb"
+      "hash": "955edf11e7f4650a0601dfb8e63da0f673bf3dc175067fa96d0e46cfa75245a7"
     },
     "https://developer.apple.com/tutorials/data/documentation/os/os_unfair_recursive_lock_init.json": {
       "file_path": "documentation/os/os_unfair_recursive_lock_init.md",
@@ -3862,7 +3862,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/os/os_unfair_recursive_lock_lock_with_flags.json": {
       "file_path": "documentation/os/os_unfair_recursive_lock_lock_with_flags.md",
-      "hash": "1eb6e1230d1fbfeb28e549e0b991533afd097cfc95b5bfa436826d7ef1881eda"
+      "hash": "046c8104d55616d8a189d139e5a3baef7fe5b990d03bdea95fb3b40acedab2fe"
     },
     "https://developer.apple.com/tutorials/data/documentation/os/os_unfair_recursive_lock_no_backdeploy.json": {
       "file_path": "documentation/os/os_unfair_recursive_lock_no_backdeploy.md",

@@ -60,6 +60,8 @@ Events for a specific tool call route through [`toolCall(id:name:action:)`](./to
   A model-generated response event: text, segment replacements, citations, advisories, custom segments, metadata, or usage.
 - [LanguageModelExecutorGenerationChannel.Usage](./usage.md)
   Snapshot of an entry’s token totals.
+- [LanguageModelExecutorGenerationChannel.DataEntry](./dataentry.md)
+  A top-level data-entry event addressed to a transcript entry.
 
 
 ---

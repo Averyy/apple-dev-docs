@@ -113,6 +113,9 @@ The C `bool` and `Boolean` types and the Objective-C `BOOL` type are all bridged
   Creates a new instance by decoding from the given decoder.
 - [func encode(to: any Encoder) throws](./bool/encode%28to%29.md)
   Encodes this value into the given encoder.
+### Using a Boolean as a Data Value
+- [init(from: any Decoder) throws](./bool/init%28from%29.md)
+  Creates a new instance by decoding from the given decoder.
 ### Infrequently Used Intializers
 - [init()](./bool/init%28%29.md)
   Creates an instance initialized to `false`.

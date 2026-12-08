@@ -31,6 +31,7 @@ class MTRTestClusterClusterTestEnumsResponseParams
 - [var arg1: NSNumber](./mtrtestclusterclustertestenumsresponseparams/arg1.md)
 - [var arg2: NSNumber](./mtrtestclusterclustertestenumsresponseparams/arg2.md)
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrtestclusterclustertestenumsresponseparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 
 ## Relationships
 

@@ -37,6 +37,8 @@ Equality is the inverse of inequality. For any values `a` and `b`, `a == b` impl
 ### Comparing Dictionaries
 - [static func != (borrowing Self, borrowing Self) -> Bool](./noteq%28_,_%29.md)
   Returns a Boolean value indicating whether two values are not equal.
+- [func isTriviallyIdentical(to: Dictionary<Key, Value>) -> Bool](./istriviallyidentical%28to%29.md)
+  Returns a boolean value indicating whether this dictionary is identical to `other`.
 
 
 ---

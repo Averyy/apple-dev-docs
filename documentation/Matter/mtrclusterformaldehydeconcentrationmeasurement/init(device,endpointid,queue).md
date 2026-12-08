@@ -4,6 +4,8 @@
 **Kind**: init  
 **Role**: Initializer
 
+The queue is currently unused, but may be used in the future for calling completions for command invocations if commands are added to this cluster.
+
 **Availability**:
 - iOS 17.6+
 - iPadOS 17.6+

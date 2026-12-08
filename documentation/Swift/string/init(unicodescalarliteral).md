@@ -36,6 +36,15 @@ Available when `ExtendedGraphemeClusterLiteralType` is `Self.UnicodeScalarLitera
   A custom playground Quick Look for the `String` instance.
 - [func withContiguousStorageIfAvailable<R>((UnsafeBufferPointer<Self.Element>) throws -> R) rethrows -> R?](./withcontiguousstorageifavailable%28_%29.md)
   Executes a closure on the sequence’s contiguous storage.
+- [init(cString: inout CChar)](./init%28cstring%29-1gatt.md)
+- [init(cString: inout UInt8)](./init%28cstring%29-295hy.md)
+- [init(cString: String)](./init%28cstring%29-cgw2.md)
+- [init<Encoding>(decodingCString: String, as: Encoding.Type)](./init%28decodingcstring,as%29-2zmjc.md)
+- [init<Encoding>(decodingCString: inout Encoding.CodeUnit, as: Encoding.Type)](./init%28decodingcstring,as%29-534rp.md)
+- [init?(validatingCString: inout CChar)](./init%28validatingcstring%29-1x5p0.md)
+- [init?(validatingCString: String)](./init%28validatingcstring%29-7gjlg.md)
+- [typealias IndexDistance](./indexdistance.md)
+  A type that represents the number of steps between two `String.Index` values, where one value is reachable from the other.
 
 
 ---

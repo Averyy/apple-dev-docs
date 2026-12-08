@@ -2,15 +2,15 @@
 
 **Framework**: Core Haptics  
 **Role**: Sample Code  
-**Download**: [PlayingACustomHapticPatternFromAFile.zip](https://docs-assets.developer.apple.com/published/21755acf0d86/PlayingACustomHapticPatternFromAFile.zip)
+**Download**: [PlayingACustomHapticPatternFromAFile.zip](https://docs-assets.developer.apple.com/published/9b7eefa072e8/PlayingACustomHapticPatternFromAFile.zip)
 
 Sample predesigned Apple Haptic Audio Pattern files, and learn how to play your own.
 
 **Availability**:
-- iOS 13.0+
-- iPadOS 13.0+
-- Mac Catalyst 13.0+
-- Xcode 13.3+
+- iOS 17.0+
+- iPadOS 17.0+
+- Mac Catalyst 17.0+
+- Xcode 27.0+
 
 ## Overview
 
@@ -22,7 +22,7 @@ The user interface, defined in `Main.storyboard`, consists of eight buttons, eac
 
 You can examine and modify the AHAP file parameters in Xcode or a text editor.
 
-> **Note**: HapticSampler requires Xcode 11 or later. Simulator doesn’t support a haptic interface, so build and run this sample on an iPhone 8, 8 Plus, X, XR, XS, or XS Max running iOS 13 or later.
+> **Note**: HapticSampler requires Xcode 27 or later. Simulator doesn’t support a haptic interface, so build and run this sample on an iPhone running iOS 17 or later.
 
 ### Configure the App to Play Haptics
 

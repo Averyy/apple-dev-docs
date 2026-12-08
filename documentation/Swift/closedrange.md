@@ -82,6 +82,12 @@ Because floating-point types such as `Float` and `Double` are their own `Stride`
 - [let upperBound: Bound](./closedrange/upperbound.md)
   The range’s upper bound.
 ### Checking for Containment
+- [func contains(Bound) -> Bool](./closedrange/contains%28_%29-9hh5n.md)
+  Returns a Boolean value indicating whether the given element is contained within the range.
+- [func contains(ClosedRange<Bound>) -> Bool](./closedrange/contains%28_%29-822cl.md)
+  Returns a Boolean value indicating whether the given closed range is contained within this closed range.
+- [func contains(Range<Bound>) -> Bool](./closedrange/contains%28_%29-29358.md)
+  Returns a Boolean value indicating whether the given range is contained within this closed range.
 - [static func ~= (Self, Self.Bound) -> Bool](./closedrange/tildeeq%28_,_%29.md)
   Returns a Boolean value indicating whether a value is included in a range.
 ### Clamping a Range
@@ -121,11 +127,6 @@ Because floating-point types such as `Float` and `Double` are their own `Stride`
   Creates an instance equivalent to the given `Range`.
 - [init(ClosedRange<Bound>)](./closedrange/init%28_%29-rhzn.md)
   Now that Range is conditionally a collection when Bound: Strideable, CountableRange is no longer needed. This is a deprecated initializer for any remaining uses of Range(countableRange).
-### Instance Methods
-- [func contains(Range<Bound>) -> Bool](./closedrange/contains%28_%29-29358.md)
-  Returns a Boolean value indicating whether the given range is contained within this closed range.
-- [func contains(ClosedRange<Bound>) -> Bool](./closedrange/contains%28_%29-822cl.md)
-  Returns a Boolean value indicating whether the given closed range is contained within this closed range.
 ### Default Implementations
 - [BidirectionalCollection Implementations](./closedrange/bidirectionalcollection-implementations.md)
 - [Collection Implementations](./closedrange/collection-implementations.md)

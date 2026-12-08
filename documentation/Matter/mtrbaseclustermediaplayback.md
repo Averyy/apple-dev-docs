@@ -28,6 +28,7 @@ class MTRBaseClusterMediaPlayback
 ### Initializers
 - [init?(device: MTRBaseDevice, endpoint: UInt16, queue: dispatch_queue_t)](./mtrbaseclustermediaplayback/init%28device,endpoint,queue%29.md)
 - [init?(device: MTRBaseDevice, endpointID: NSNumber, queue: dispatch_queue_t)](./mtrbaseclustermediaplayback/init%28device,endpointid,queue%29.md)
+  For all instance methods (reads, writes, commands) that take a completion, the completion will be called on the provided queue.
 ### Instance Methods
 - [func fastForward(completion: (MTRMediaPlaybackClusterPlaybackResponseParams?, (any Error)?) -> Void)](./mtrbaseclustermediaplayback/fastforward%28completion%29.md)
 - [func fastForward(completionHandler: (MTRMediaPlaybackClusterPlaybackResponseParams?, (any Error)?) -> Void)](./mtrbaseclustermediaplayback/fastforward%28completionhandler%29.md)

@@ -3098,7 +3098,7 @@
     },
     "https://developer.apple.com/documentation/homekit/hmerror/accessdenied": {
       "file_path": "documentation/HomeKit/hmerror/accessdenied.md",
-      "hash": "8ca3d77191efea24b72eb2b37e6bc3a0c78e68b3201b76bc1c830b5f9966cf7e"
+      "hash": "d1d4c58d892192f93a12dc44eea311c988bc4e493a44fcb9463b1bc8e4df7149"
     },
     "https://developer.apple.com/documentation/homekit/hmerror/accessorycommunicationfailure": {
       "file_path": "documentation/HomeKit/hmerror/accessorycommunicationfailure.md",
@@ -3206,7 +3206,7 @@
     },
     "https://developer.apple.com/documentation/homekit/hmerror/code/accessdenied": {
       "file_path": "documentation/HomeKit/hmerror/code/accessdenied.md",
-      "hash": "6ed9d78f7af12b5916b816b204b74a2d276f76fe95da6f16df01f7780bae3833"
+      "hash": "8c3cc6785487936b5216d39976546f62f0c793495466d0814f68ef1bdedf715a"
     },
     "https://developer.apple.com/documentation/homekit/hmerror/code/accessorycommunicationfailure": {
       "file_path": "documentation/HomeKit/hmerror/code/accessorycommunicationfailure.md",
@@ -4150,11 +4150,11 @@
     },
     "https://developer.apple.com/documentation/homekit/hmhome/addandsetupaccessories(completionhandler:)": {
       "file_path": "documentation/HomeKit/hmhome/addandsetupaccessories(completionhandler).md",
-      "hash": "d68b03586834bf7a1b256ecc231992e088cf0808da9be0fcb0a75f42b0835543"
+      "hash": "5ba203a0af0246fdce3c38d24e3cac1ade7c0d2fe1aad3248d5210b29cdfb0ad"
     },
     "https://developer.apple.com/documentation/homekit/hmhome/addandsetupaccessories(with:completionhandler:)": {
       "file_path": "documentation/HomeKit/hmhome/addandsetupaccessories(with,completionhandler).md",
-      "hash": "c1100a1c30e987009598a152c32b45684a7f4d9350592ee68d7e608d7947184b"
+      "hash": "27307c469bc034d390a0428ffb5a996f026b22fdfe12e9abcf33ff1253fda0ec"
     },
     "https://developer.apple.com/documentation/homekit/hmhome/addroom(withname:completionhandler:)": {
       "file_path": "documentation/HomeKit/hmhome/addroom(withname,completionhandler).md",
@@ -8514,7 +8514,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/homekit/hmerror/accessdenied.json": {
       "file_path": "documentation/HomeKit/hmerror/accessdenied.md",
-      "hash": "8ca3d77191efea24b72eb2b37e6bc3a0c78e68b3201b76bc1c830b5f9966cf7e"
+      "hash": "d1d4c58d892192f93a12dc44eea311c988bc4e493a44fcb9463b1bc8e4df7149"
     },
     "https://developer.apple.com/tutorials/data/documentation/homekit/hmerror/accessorycommunicationfailure.json": {
       "file_path": "documentation/HomeKit/hmerror/accessorycommunicationfailure.md",
@@ -8622,7 +8622,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/homekit/hmerror/code/accessdenied.json": {
       "file_path": "documentation/HomeKit/hmerror/code/accessdenied.md",
-      "hash": "6ed9d78f7af12b5916b816b204b74a2d276f76fe95da6f16df01f7780bae3833"
+      "hash": "8c3cc6785487936b5216d39976546f62f0c793495466d0814f68ef1bdedf715a"
     },
     "https://developer.apple.com/tutorials/data/documentation/homekit/hmerror/code/accessorycommunicationfailure.json": {
       "file_path": "documentation/HomeKit/hmerror/code/accessorycommunicationfailure.md",
@@ -9566,11 +9566,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/homekit/hmhome/addandsetupaccessories(completionhandler:).json": {
       "file_path": "documentation/HomeKit/hmhome/addandsetupaccessories(completionhandler).md",
-      "hash": "d68b03586834bf7a1b256ecc231992e088cf0808da9be0fcb0a75f42b0835543"
+      "hash": "5ba203a0af0246fdce3c38d24e3cac1ade7c0d2fe1aad3248d5210b29cdfb0ad"
     },
     "https://developer.apple.com/tutorials/data/documentation/homekit/hmhome/addandsetupaccessories(with:completionhandler:).json": {
       "file_path": "documentation/HomeKit/hmhome/addandsetupaccessories(with,completionhandler).md",
-      "hash": "c1100a1c30e987009598a152c32b45684a7f4d9350592ee68d7e608d7947184b"
+      "hash": "27307c469bc034d390a0428ffb5a996f026b22fdfe12e9abcf33ff1253fda0ec"
     },
     "https://developer.apple.com/tutorials/data/documentation/homekit/hmhome/addroom(withname:completionhandler:).json": {
       "file_path": "documentation/HomeKit/hmhome/addroom(withname,completionhandler).md",

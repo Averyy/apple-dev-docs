@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Set an MTROperationalCertificateIssuer to call (on the provided queue) when operational certificates need to be provided during commissioning.
+
 **Availability**:
 - iOS 17.6+
 - iPadOS 17.6+

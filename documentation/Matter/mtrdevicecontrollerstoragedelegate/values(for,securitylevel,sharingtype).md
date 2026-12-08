@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Return all keys and values stored, if any, for the provided controller, in a dictionary. Returns nil if there are no stored values.
+
 **Availability**:
 - iOS 17.6+
 - iPadOS 17.6+
@@ -22,6 +24,12 @@ optional func values(for controller: MTRDeviceController, securityLevel: MTRStor
 ```objc
 - (NSDictionary<NSString *,id<NSSecureCoding>> *) valuesForController:(MTRDeviceController *) controller securityLevel:(MTRStorageSecurityLevel) securityLevel sharingType:(MTRStorageSharingType) sharingType;
 ```
+
+## Discussion
+
+securityLevel and sharingType are provided as a hint for the storage delegate to load from the right security level and sharing type, if the implementation stores them separately. If the implementation includes key/value pairs from other security levels or sharing types, they will be ignored by the caller.
+
+The set of classes that might be decoded by this function is available by calling MTRDeviceControllerStorageClasses().
 
 
 ---

@@ -48,6 +48,8 @@ x += 120
   Multiplies two values and stores the result in the left-hand-side variable.
 - [static func /= (inout Self, Self)](./opeq%28_,_%29-20xv1.md)
   Divides the first value by the second and stores the quotient in the left-hand-side variable.
+- [static func %= (inout Self, Self)](./opeq%28_,_%29-79wgi.md)
+  Divides the first value by the second and stores the remainder in the left-hand-side variable.
 
 
 ---

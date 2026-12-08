@@ -4,11 +4,31 @@
 **Kind**: case  
 **Role**: Enumeration Case
 
+Indicates that the picture is in its default orientation.
+
 ## Declaration
 
 ```c
 ALAssetOrientationUp
 ```
+
+## See Also
+
+### Constants
+- [ALAssetOrientationDown](./alassetorientationdown.md)
+  Indicates that the picture has been rotated through 180 degrees with respect to the up orientation.
+- [ALAssetOrientationLeft](./alassetorientationleft.md)
+  Indicates that the picture has been rotated through 90 degrees counter-clockwise with respect to the up orientation.
+- [ALAssetOrientationRight](./alassetorientationright.md)
+  Indicates that the picture has been rotated through 90 degrees clockwise with respect to the up orientation.
+- [ALAssetOrientationUpMirrored](./alassetorientationupmirrored.md)
+  Indicates that the picture has been flipped horizontally with respect to the up orientation.
+- [ALAssetOrientationDownMirrored](./alassetorientationdownmirrored.md)
+  Indicates that the picture has been rotated through 180 degrees with respect to up orientation, and then flipped horizontally.
+- [ALAssetOrientationLeftMirrored](./alassetorientationleftmirrored.md)
+  Indicates that the picture has been rotated through 90 degrees counter-clockwise with respect to the up orientation, and then flipped vertically.
+- [ALAssetOrientationRightMirrored](./alassetorientationrightmirrored.md)
+  Indicates that the picture has been rotated through 90 degrees clockwise with respect to the up orientation and then flipped vertically.
 
 
 ---

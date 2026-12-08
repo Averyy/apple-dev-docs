@@ -32,6 +32,7 @@ class MTRThermostatClusterGetWeeklyScheduleResponseParams
 - [var modeForSequence: NSNumber](./mtrthermostatclustergetweeklyscheduleresponseparams/modeforsequence.md)
 - [var numberOfTransitionsForSequence: NSNumber](./mtrthermostatclustergetweeklyscheduleresponseparams/numberoftransitionsforsequence.md)
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrthermostatclustergetweeklyscheduleresponseparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 - [var transitions: [Any]](./mtrthermostatclustergetweeklyscheduleresponseparams/transitions.md)
 
 ## Relationships

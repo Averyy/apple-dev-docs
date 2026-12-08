@@ -82,6 +82,8 @@ If you need more control over the capacity of your array, implement your own geo
   Replaces a range of elements with the elements in the specified collection.
 - [func replaceSubrange<C, R>(R, with: C)](./replacesubrange%28_,with%29-7293p.md)
   Replaces the specified subrange of elements with the given collection.
+- [func append<E>(addingCapacity: Int, initializingWith: (inout OutputSpan<Element>) throws(E) -> Void) throws(E)](./append%28addingcapacity,initializingwith%29.md)
+  Grows the array to have enough capacity for the specified number of elements, then calls the closure with an output span covering the array’s uninitialized memory.
 
 
 ---

@@ -7,7 +7,7 @@
 A two-component vector of single-precision values.
 
 **Availability**:
-- visionOS 27.3+ (Beta)
+- visionOS 27.3+
 
 ## Declaration
 

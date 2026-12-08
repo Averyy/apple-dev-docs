@@ -4,7 +4,7 @@
 **Kind**: enum  
 **Role**: Enumeration
 
-The type declared for the constants listed in doc:stream/stream_status_constants.
+The type declared for the constants listed in [Stream Status Constants](../stream_status_constants.md).
 
 **Availability**:
 - iOS 2.0+

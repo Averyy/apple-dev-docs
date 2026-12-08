@@ -7,7 +7,7 @@
 Present system UI that shows the user email accounts they may wish to set up in Mail to receive one-time codes.
 
 **Availability**:
-- macOS 27.3+ (Beta)
+- macOS 27.3+
 
 ## Declaration
 

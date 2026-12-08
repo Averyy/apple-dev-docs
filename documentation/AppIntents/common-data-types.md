@@ -20,6 +20,8 @@ When creating your app intents or app entities, use existing types for parameter
 ### Media
 - [struct AudioSearch](../MediaIntents/audiosearch.md)
   Results and metadata for a person’s audio search and playback request with Siri.
+- [struct VideoSearch](../MediaIntents/videosearch.md)
+  Results and metadata for a person’s video search and playback request with Siri.
 - [Media Intents](../MediaIntents/MediaIntents.md)
   Enable people to use Siri to find and play media from your app.
 ### Monetary types

@@ -31,8 +31,10 @@ class MTRElectricalMeasurementClusterGetMeasurementProfileCommandParams
 - [var attributeId: NSNumber](./mtrelectricalmeasurementclustergetmeasurementprofilecommandparams/attributeid.md)
 - [var numberOfIntervals: NSNumber](./mtrelectricalmeasurementclustergetmeasurementprofilecommandparams/numberofintervals.md)
 - [var serverSideProcessingTimeout: NSNumber?](./mtrelectricalmeasurementclustergetmeasurementprofilecommandparams/serversideprocessingtimeout.md)
+  Controls how much time, in seconds, we will allow for the server to process the command.
 - [var startTime: NSNumber](./mtrelectricalmeasurementclustergetmeasurementprofilecommandparams/starttime.md)
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrelectricalmeasurementclustergetmeasurementprofilecommandparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 
 ## Relationships
 

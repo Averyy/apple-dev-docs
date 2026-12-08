@@ -22,6 +22,10 @@ class CPListImageRowItem
 @interface CPListImageRowItem : NSObject
 ```
 
+## Mentions
+
+- [Creating a list-based interface for your CarPlay app](./creating-a-list-based-interface-for-your-carplay-app.md)
+
 ## Overview
 
 Create a `CPListImageRowItem` to display image-based content in the rows of your list interface. Each `CPListImageRowItem` represents a single row of content and displays one or more images side-by-side, giving the row a more grid-like appearance. You specify the images in each row using row elements, which are subclasses of `CPListImageRowItemElement`. Each row element subclass defines a unique visual style to apply to the image. You use elements to represent part of your app’s content. For example, a music app might display a row for each playlist and fill the row with elements that represent albums in the playlist.
@@ -104,6 +108,8 @@ To create a simpler layout with only one item per row, use the [`CPListItem`](./
 ## See Also
 
 ### Lists
+- [Creating a list-based interface for your CarPlay app](./creating-a-list-based-interface-for-your-carplay-app.md)
+  Display content as a scrollable list of rows, and configure each row with a single item or multiple items.
 - [class CPListTemplate](./cplisttemplate.md)
   A template that displays a single-column list of items in one of several visual styles.
 - [class CPListSection](./cplistsection.md)

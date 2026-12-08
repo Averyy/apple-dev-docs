@@ -7,10 +7,10 @@
 Present system UI that shows the user email accounts they may wish to set up in Mail to receive one-time codes.
 
 **Availability**:
-- iOS 27.3+ (Beta)
-- iPadOS 27.3+ (Beta)
-- Mac Catalyst 27.3+ (Beta)
-- visionOS 27.3+ (Beta)
+- iOS 27.3+
+- iPadOS 27.3+
+- Mac Catalyst 27.3+
+- visionOS 27.3+
 
 ## Declaration
 

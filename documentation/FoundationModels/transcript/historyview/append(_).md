@@ -25,6 +25,14 @@ mutating func append(_ newElement: Transcript.Entry)
 
 - `newElement`: The entry to append to the view.
 
+## See Also
+
+### Modifying history
+- [func append(contentsOf: some Sequence<Transcript.Entry>)](./append%28contentsof%29.md)
+  Adds the entries of a sequence to the end of the history view.
+- [Transcript.HistoryView.Element](./element.md)
+  The type of entry the view contains.
+
 
 ---
 

@@ -22,9 +22,11 @@ associatedtype Configuration : Hashable, Sendable
 
 ## See Also
 
-### Creating an executor
+### Pairing a model with an executor
 - [init(configuration: Self.Configuration) throws](./init%28configuration%29.md)
   Creates an executor from a configuration.
+- [protocol LanguageModel](../languagemodel.md)
+  A protocol that you use to interface with a model.
 
 
 ---

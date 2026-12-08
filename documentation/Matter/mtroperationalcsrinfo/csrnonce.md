@@ -4,6 +4,8 @@
 **Kind**: property  
 **Role**: Instance Property
 
+The nonce associated with this CSR.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+

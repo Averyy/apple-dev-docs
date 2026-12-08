@@ -2,15 +2,15 @@
 
 **Framework**: Core Haptics  
 **Role**: Sample Code  
-**Download**: [DeliveringRichAppExperiencesWithHaptics.zip](https://docs-assets.developer.apple.com/published/334e89162949/DeliveringRichAppExperiencesWithHaptics.zip)
+**Download**: [DeliveringRichAppExperiencesWithHaptics.zip](https://docs-assets.developer.apple.com/published/fb8f67e08238/DeliveringRichAppExperiencesWithHaptics.zip)
 
 Enhance your app’s experience by incorporating haptic and sound feedback into key interactive moments.
 
 **Availability**:
-- iOS 13.0+
-- iPadOS 13.0+
-- Mac Catalyst 13.0+
-- Xcode 12.5+
+- iOS 17.0+
+- iPadOS 17.0+
+- Mac Catalyst 17.0+
+- Xcode 27.0+
 
 ## Overview
 

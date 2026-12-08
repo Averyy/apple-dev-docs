@@ -4,7 +4,7 @@
 **Kind**: class  
 **Role**: Class
 
-The `IMKServer` class manages client connections to your input method.  When you write the main function for your input method, you create an `IMKServer` object.  You should never need to override this class.
+A class that manages client connections to your input method.
 
 **Availability**:
 - macOS 10.5+
@@ -18,6 +18,10 @@ class IMKServer
 ```objc
 @interface IMKServer : NSObject
 ```
+
+## Discussion
+
+When you write the main function for your input method, you create an `IMKServer` object. You never need to override this class.
 
 ## Topics
 

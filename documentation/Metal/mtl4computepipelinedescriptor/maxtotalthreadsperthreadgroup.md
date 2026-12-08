@@ -24,6 +24,16 @@ var maxTotalThreadsPerThreadgroup: Int { get set }
 @property (nonatomic, readwrite) NSUInteger maxTotalThreadsPerThreadgroup;
 ```
 
+## See Also
+
+### Configuring the compute execution environment
+- [var computeFunctionDescriptor: MTL4FunctionDescriptor?](./computefunctiondescriptor.md)
+  A descriptor representing the compute pipeline’s function.
+- [var threadGroupSizeIsMultipleOfThreadExecutionWidth: Bool](./threadgroupsizeismultipleofthreadexecutionwidth.md)
+  A boolean value indicating whether each dimension of the threadgroup size is a multiple of its corresponding thread execution width.
+- [var requiredThreadsPerThreadgroup: MTLSize](./requiredthreadsperthreadgroup.md)
+  The required number of threads per threadgroup for compute dispatches.
+
 
 ---
 

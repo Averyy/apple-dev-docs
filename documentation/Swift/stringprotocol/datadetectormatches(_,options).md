@@ -23,7 +23,7 @@ func dataDetectorMatches(_ types: DataDetector.MatchType = .all, options: DataDe
 
 ## Return Value
 
-An [`AsyncSequence`](../asyncsequence.md) of `DataDetector/Match` objects that match the provided string.
+An [`AsyncSequence`](../asyncsequence.md) of [`DataDetector.Match`](../../DataDetection/datadetector/match.md) objects that match the provided string.
 
 ## Discussion
 
@@ -73,7 +73,8 @@ func underline(text: String) async -> AttributedString {
 
 ## Parameters
 
-- `options`: The `DataDetector.Options` to customize the search.
+- `types`: The kinds of [`DataDetector.MatchType`](../../DataDetection/datadetector/matchtype.md) to scan for.
+- `options`: The [`DataDetector.Options`](../../DataDetection/datadetector/options.md) to customize the search.
 
 
 ---

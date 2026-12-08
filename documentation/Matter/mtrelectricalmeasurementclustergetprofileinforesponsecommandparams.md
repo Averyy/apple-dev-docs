@@ -35,6 +35,7 @@ class MTRElectricalMeasurementClusterGetProfileInfoResponseCommandParams
 - [var profileCount: NSNumber](./mtrelectricalmeasurementclustergetprofileinforesponsecommandparams/profilecount.md)
 - [var profileIntervalPeriod: NSNumber](./mtrelectricalmeasurementclustergetprofileinforesponsecommandparams/profileintervalperiod.md)
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrelectricalmeasurementclustergetprofileinforesponsecommandparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 
 ## Relationships
 

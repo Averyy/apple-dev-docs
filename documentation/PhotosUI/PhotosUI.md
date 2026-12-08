@@ -119,10 +119,10 @@ The framework also provides a view you can use to display Live Photos.
 ### Enumerations
 - [enum PHPickerPrimaryButtonType](./phpickerprimarybuttontype.md)
   An enum that determines the primary button type for the picker.
-- [enum PHPickerResultThumbnailSize](./phpickerresultthumbnailsize.md)
-  An enum that determines the minimum length for the thumbnail.
 - [enum PHPickerSecondaryButtonType](./phpickersecondarybuttontype.md)
   An enum that determines the secondary button type for the picker.
+- [enum PHPickerThumbnailSize](./phpickerthumbnailsize.md)
+  An enum that determines the minimum length for the thumbnail.
 - [enum PHSharedAlbumCreationSharingPolicy](./phsharedalbumcreationsharingpolicy.md)
   The sharing policy for creating shared albums.
 - [PHPhotosUIError](./phphotosuierror-swift.struct/code.md)

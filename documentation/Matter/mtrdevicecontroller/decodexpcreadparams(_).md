@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Type Method
 
+Returns a deserialized read parameter object from an object received over XPC
+
 **Availability**:
 - iOS 16.0+
 - iPadOS 16.0+

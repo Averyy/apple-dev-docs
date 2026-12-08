@@ -42,6 +42,17 @@ print(shortNames)
 
 - `isIncluded`: A closure that takes an element of the sequence as its argument and returns a Boolean value indicating whether the element should be included in the returned array.
 
+## See Also
+
+### Excluding Elements
+- [func dropFirst(Int) -> DropFirstSequence<Self>](./dropfirst%28_%29.md)
+  Returns a sequence containing all but the given number of initial elements.
+- [func dropLast(Int) -> [Self.Element]](./droplast%28_%29.md)
+  Returns a sequence containing all but the given number of final elements.
+- [func drop(while: (Self.Element) throws -> Bool) rethrows -> DropWhileSequence<Self>](./drop%28while%29.md)
+  Returns a sequence by skipping the initial, consecutive elements that satisfy the given predicate.
+- [func filter(Predicate<Self.Element>) throws -> [Self.Element]](./filter%28_%29-8li9y.md)
+
 
 ---
 

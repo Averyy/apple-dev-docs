@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Add a server cluster to the endpoint.  This can only be done before the endpoint has been added to a controller.
+
 **Availability**:
 - iOS 17.6+
 - iPadOS 17.6+
@@ -22,6 +24,12 @@ func addServerCluster(_ serverCluster: MTRServerCluster) -> Bool
 ```objc
 - (BOOL) addServerCluster:(MTRServerCluster *) serverCluster;
 ```
+
+## Discussion
+
+The cluster must not have the same cluster ID as another cluster on this endpoint.
+
+The cluster must not already be added to another endpoint.
 
 
 ---

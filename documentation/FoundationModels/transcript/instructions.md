@@ -52,6 +52,8 @@ Instructions are typically provided to define the role and behavior of the model
 ### Transcript entries
 - [Transcript.Entry](./entry.md)
   An entry in a transcript.
+- [Transcript.DataEntry](./dataentry.md)
+  A top-level transcript entry payload in a serialized, portable format.
 - [Transcript.Prompt](./prompt.md)
   A prompt from the user to the model.
 - [Transcript.Response](./response.md)

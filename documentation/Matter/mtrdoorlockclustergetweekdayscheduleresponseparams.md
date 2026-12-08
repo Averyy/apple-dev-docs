@@ -35,6 +35,7 @@ class MTRDoorLockClusterGetWeekDayScheduleResponseParams
 - [var startMinute: NSNumber?](./mtrdoorlockclustergetweekdayscheduleresponseparams/startminute.md)
 - [var status: NSNumber](./mtrdoorlockclustergetweekdayscheduleresponseparams/status.md)
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrdoorlockclustergetweekdayscheduleresponseparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 - [var userIndex: NSNumber](./mtrdoorlockclustergetweekdayscheduleresponseparams/userindex.md)
 - [var weekDayIndex: NSNumber](./mtrdoorlockclustergetweekdayscheduleresponseparams/weekdayindex.md)
 

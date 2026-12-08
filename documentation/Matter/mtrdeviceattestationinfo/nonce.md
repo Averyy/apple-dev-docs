@@ -4,6 +4,8 @@
 **Kind**: property  
 **Role**: Instance Property
 
+The attestation nonce from the AttestationRequest command.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+

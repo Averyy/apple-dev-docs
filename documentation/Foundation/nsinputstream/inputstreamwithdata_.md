@@ -40,6 +40,8 @@ The stream must be opened before it can be used.
 ### Creating Streams
 - [+ inputStreamWithFileAtPath:](./inputstreamwithfileatpath_.md)
   Creates and returns an initialized `NSInputStream` object that reads data from the file at a given path.
+- [+ inputStreamWithURL:](./inputstreamwithurl_.md)
+  Creates and returns an initialized `NSInputStream` object that reads data from the file at a given URL.
 - [init(data: Data)](../inputstream/init%28data%29.md)
   Initializes and returns an `NSInputStream` object for reading from a given `NSData` object.
 - [convenience init?(fileAtPath: String)](../inputstream/init%28fileatpath%29.md)

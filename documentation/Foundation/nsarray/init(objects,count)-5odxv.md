@@ -53,6 +53,8 @@ This method is a designated initializer.
   Initializes a newly allocated array using `anArray` as the source of data objects for the array.
 - [convenience init?(contentsOfFile: String)](./init%28contentsoffile%29.md)
   Initializes a newly allocated array with the contents of the file specified by a given path.
+- [convenience init?(contentsOf: URL)](./init%28contentsof%29.md)
+  Initializes a newly allocated array with the contents of the location specified by a given URL.
 ### Related Documentation
 - [+ arrayWithObjects:](./arraywithobjects_.md)
   Creates and returns an array containing the objects in the argument list.

@@ -45,6 +45,8 @@ let x = 21 / 5
   Subtracts one value from another and produces their difference.
 - [static func * (Self, Self) -> Self](./star%28_,_%29.md)
   Multiplies two values and produces their product.
+- [static func % (Self, Self) -> Self](./op%28_,_%29-30ngi.md)
+  Returns the remainder of dividing the first value by the second.
 
 
 ---

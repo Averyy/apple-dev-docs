@@ -4,6 +4,8 @@
 **Kind**: enum  
 **Role**: Enumeration
 
+Error codes specific to 2-QWAC (qualified website authentication certificate) binding verification.
+
 **Availability**:
 - iOS 2.0+
 - iPadOS 2.0+
@@ -23,34 +25,27 @@ enum SecQWACTLSBindingError
 enum SecQWACTLSBindingError : CFIndex;
 ```
 
-## Overview
+## Discussion
 
-Codes in kSecQWACTLSBindingErrorDomain, describing why a 2-QWAC TLS certificate binding was rejected.
-
-certificate validation is not enabled on this device. No validation was attempted.
-
-the JWS Compact Serialization that ETSI TS 119 411-5 Annex B requires.
-
-conform to the Annex B profile, for example a wrong content type, a signed detached-content descriptor that is absent or not marked critical, or an unsupported digest algorithm.
-
-did not verify against the public key of the 2-QWAC.
-
-carried by the binding did not validate. The underlying error describes the trust failure.
-
-correctly signed by a valid 2-QWAC, but does not commit to the TLS certificate of the connection that was passed in. The binding belongs to some other connection.
-
-window, or is older than the maximum age accepted for a binding.
+Codes in [`kSecQWACTLSBindingErrorDomain`](./ksecqwactlsbindingerrordomain.md) that describe why the system can’t validate or rejects a 2-QWAC TLS certificate binding.
 
 ## Topics
 
-### Enumeration Cases
+### Error codes
 - [SecQWACTLSBindingError.certificate](./secqwactlsbindingerror/certificate.md)
+  The certificate chain fails to validate.
 - [SecQWACTLSBindingError.expired](./secqwactlsbindingerror/expired.md)
+  The binding is expired.
 - [SecQWACTLSBindingError.malformed](./secqwactlsbindingerror/malformed.md)
+  The binding is malformed.
 - [SecQWACTLSBindingError.notBound](./secqwactlsbindingerror/notbound.md)
+  The binding isn’t bound to the connection’s TLS certificate.
 - [SecQWACTLSBindingError.profile](./secqwactlsbindingerror/profile.md)
+  A certificate binding profile error.
 - [SecQWACTLSBindingError.signature](./secqwactlsbindingerror/signature.md)
+  The binding’s signature doesn’t verify.
 - [SecQWACTLSBindingError.unavailable](./secqwactlsbindingerror/unavailable.md)
+  QWAC validation is unavailable.
 ### Initializers
 - [init?(rawValue: CFIndex)](./secqwactlsbindingerror/init%28rawvalue%29.md)
 

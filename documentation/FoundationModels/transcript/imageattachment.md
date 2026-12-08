@@ -53,6 +53,8 @@ struct ImageAttachment
 ### Attachments
 - [Transcript.Attachment](./attachment.md)
   The types of attached content.
+- [Transcript.DataAttachment](./dataattachment.md)
+  A data attachment payload in a serialized, portable format.
 
 
 ---

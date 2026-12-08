@@ -33,7 +33,7 @@ This is used to satisfy `Generable.init(_:)`.
 
 ## See Also
 
-### Creating generated content
+### Converting between type representations
 - [init(some ConvertibleToGeneratedContent, id: GenerationID)](./init%28_,id%29.md)
   Creates content that contains a single value with a custom generation identifier.
 - [init<S>(elements: S, id: GenerationID?)](./init%28elements,id%29.md)
@@ -46,8 +46,10 @@ This is used to satisfy `Generable.init(_:)`.
   Creates equivalent content from a JSON string.
 - [init(kind: GeneratedContent.Kind, id: GenerationID?)](./init%28kind,id%29.md)
   Creates content with the specified kind and generation identifier.
-- [GeneratedContent.ParsingError](./parsingerror.md)
-  A failure that occurs when a string cannot be parsed into generated content.
+- [protocol ConvertibleToGeneratedContent](../convertibletogeneratedcontent.md)
+  A type that can be converted to generated content.
+- [protocol ConvertibleFromGeneratedContent](../convertiblefromgeneratedcontent.md)
+  A type that can be initialized from generated content.
 
 
 ---

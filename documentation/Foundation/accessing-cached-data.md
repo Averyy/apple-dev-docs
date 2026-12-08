@@ -17,7 +17,7 @@ Each [`URLRequest`](./urlrequest.md) instance contains a [`URLRequest.CachePolic
 
 For convenience, [`URLSessionConfiguration`](./urlsessionconfiguration.md) has a property called [`requestCachePolicy`](./urlsessionconfiguration/requestcachepolicy.md); all requests created from sessions that use this configuration inherit their cache policy from the configuration.
 
-The behaviors of the various policies are described in doc:accessing-cached-data#Table-1. This table shows the policies’ respective preferences for loading from cache or from the originating source, like a server or the local file system. Currently, only HTTP and HTTPS responses are cached. For FTP and file URLs, the only effect of a policy is to determine whether the request is allowed to access the originating source.
+The behaviors of the various policies are described in the following table. This table shows the policies’ respective preferences for loading from cache or from the originating source, like a server or the local file system. Currently, only HTTP and HTTPS responses are cached. For FTP and file URLs, the only effect of a policy is to determine whether the request is allowed to access the originating source.
 
 | Cache policy | Local cache | Originating source |
 | --- | --- | --- |

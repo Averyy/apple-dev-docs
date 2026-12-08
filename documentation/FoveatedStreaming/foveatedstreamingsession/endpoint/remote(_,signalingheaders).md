@@ -7,7 +7,7 @@
 Connects to a remote endpoint at a specific URL.
 
 **Availability**:
-- visionOS 27.3+ (Beta)
+- visionOS 27.3+
 
 ## Declaration
 

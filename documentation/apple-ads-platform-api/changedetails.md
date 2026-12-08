@@ -58,7 +58,11 @@ Each `ChangeDetails` record represents one entity’s complete change history fo
 
 ### Relationship to AuditSummary
 
-The `ChangeDetails` object is the field-level expansion of an [`AuditSummary`](./auditsummary.md) row. The `count` field on a summary row tells you how many field change entries to expect across all `ActivityDetail` objects in `details`.
+The `ChangeDetails` object is the field-level expansion of an [`AuditSummary`](./auditsummary.md) row. The `count` field on a summary row tells you how many entity changes the row covers. Each one has its own `ChangeDetails` record.
+
+### Look up changed fields
+
+The `field` values in `changes` are API field names on the entity named by `entityType`. To look up a field’s meaning and accepted values, see the data object for that entity, such as [`Campaign`](./campaign.md), [`AdGroup`](./adgroup.md), [`Keyword`](./keyword.md), or [`Ad`](./ad.md). See [`AuditFilter`](./auditfilter.md) for the full list of entity types.
 
 ### `entityMetaData` vs `metas`
 
@@ -72,7 +76,7 @@ Both fields are string arrays. For scalar fields, each array contains a single e
 | --- | --- | --- |
 | `CREATE` | Empty `[]` | Values at creation |
 | `UPDATE` | Previous value(s) | Updated value(s) |
-| `DELETE` | Last known value(s) | Typically empty `[]`, but may contain system-managed values (for example, deletion flag, status, transaction ID) set at delete time |
+| `DELETE` | Previous value(s) | Updated value(s), such as `deleted` set to `true` |
 
 ## Topics
 
@@ -85,7 +89,7 @@ Both fields are string arrays. For scalar fields, each array contains a single e
 - `transactionId` (string): The unique identifier for the transaction that produced this change record.
 - `detailId` (string): A unique identifier for this specific entity change within the transaction.
 - `eventType` (AuditEventType): The type of change operation performed. See [`AuditEventType`](./auditeventtype.md).
-- `entityType` (string): The API entity type that changed, matching the name of the API entity in the Apple Ads Platform API (for example, `Campaign`, `AdGroup`, `Keyword`). Not a closed enum. See [Change History Endpoints](./change-history-endpoints.md) for the entity types this endpoint reports on.
+- `entityType` (string): The API entity type that changed, matching the name of the API entity in the Apple Ads Platform API (for example, `Campaign`, `AdGroup`, `Keyword`). See [`AuditFilter`](./auditfilter.md) for the entity types this endpoint reports on.
 - `entityId` (string): The platform ID of the entity that changed (for example, a campaign ID or ad group ID).
 - `eventTime` (date-time): The UTC timestamp of when the change occurred, in ISO 8601 format.
 - `userType` (AuditUserType): The category of actor that performed the change. See [`AuditUserType`](./auditusertype.md) for possible values. Read-only.
@@ -96,7 +100,7 @@ Both fields are string arrays. For scalar fields, each array contains a single e
 ## See Also
 
 - [object ActivityDetail](./activitydetail.md)
-  A group of field-level changes that occurred within a single activity context in a change details record.
+  A group of field-level changes that occurred within a single activity context.
 - [object AuditSummary](./auditsummary.md)
   One row in the query change history response, grouping a single actor’s entity changes in one transaction by entity type and event type.
 - [object AuditSummaryResponse](./auditsummaryresponse.md)

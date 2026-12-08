@@ -30,12 +30,19 @@ Perform arithmetic and bitwise operations or compare values.
   Returns a Boolean value indicating whether two values are equal.
 - [static func != (borrowing Self, borrowing Self) -> Bool](./double/noteq%28_,_%29.md)
   Returns a Boolean value indicating whether two values are not equal.
+- [static func < (Self, Self) -> Bool](./double/op%28_,_%29-7lwp5.md)
+  Returns a Boolean value indicating whether the value of the first argument is less than that of the second argument.
+- [static func <= (Self, Self) -> Bool](./double/opeq%28_,_%29-5yoz7.md)
+- [static func > (Self, Self) -> Bool](./double/op%28_,_%29-552jp.md)
+- [static func >= (Self, Self) -> Bool](./double/opeq%28_,_%29-9o6h8.md)
 ### Negation
 - [static func - (Double) -> Double](./double/minus%28_%29.md)
   Calculates the additive inverse of a value.
 - [static func + (Self) -> Self](./double/plus%28_%29.md)
   Returns the given number unchanged.
 ### Range Expressions
+- [static func ..< (Self) -> PartialRangeUpTo<Self>](./double/dotdotop%28_%29.md)
+  Returns a partial range up to, but not including, its upper bound.
 - [static func ... (Self) -> PartialRangeThrough<Self>](./double/dotdotdot%28_%29-4mm67.md)
   Returns a partial range up to, and including, its upper bound.
 - [static func ... (Self) -> PartialRangeFrom<Self>](./double/dotdotdot%28_%29-6ct5v.md)

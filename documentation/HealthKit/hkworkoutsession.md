@@ -76,6 +76,8 @@ Apple Watch runs one workout session at a time. If a second workout starts while
 - [func sendToRemoteWorkoutSession(data: Data, completion: (Bool, (any Error)?) -> Void)](./hkworkoutsession/sendtoremoteworkoutsession%28data,completion%29.md)
   Sends the provided data to the remote workout session.
 ### Accessing session data
+- [var workoutConfiguration: HKWorkoutConfiguration](./hkworkoutsession/workoutconfiguration.md)
+  The configuration object that describes this workout.
 - [var endDate: Date?](./hkworkoutsession/enddate.md)
   The ending time and date for this workout session.
 - [var startDate: Date?](./hkworkoutsession/startdate.md)
@@ -84,8 +86,10 @@ Apple Watch runs one workout session at a time. If a second workout starts while
   The workout session’s current state.
 - [var type: HKWorkoutSessionType](./hkworkoutsession/type.md)
   A value that indicates whether the session is a primary session or a mirrored session.
-- [var workoutConfiguration: HKWorkoutConfiguration](./hkworkoutsession/workoutconfiguration.md)
-  The configuration object that describes this workout.
+- [var activityType: HKWorkoutActivityType](./hkworkoutsession/activitytype.md)
+  The workout activity performed during this session.
+- [var locationType: HKWorkoutSessionLocationType](./hkworkoutsession/locationtype.md)
+  A value that indicates whether the workout session occurred indoors or outdoors.
 ### Managing workout activities
 - [var currentActivity: HKWorkoutActivity](./hkworkoutsession/currentactivity.md)
   The current workout activity.
@@ -98,10 +102,6 @@ Apple Watch runs one workout session at a time. If a second workout starts while
   Returns a newly instantiated workout session.
 - [init(configuration: HKWorkoutConfiguration) throws](./hkworkoutsession/init%28configuration%29.md)
   Returns a newly instantiated workout session.
-- [var activityType: HKWorkoutActivityType](./hkworkoutsession/activitytype.md)
-  The workout activity performed during this session.
-- [var locationType: HKWorkoutSessionLocationType](./hkworkoutsession/locationtype.md)
-  A value that indicates whether the workout session occurred indoors or outdoors.
 ### Initializers
 - [init?(coder: NSCoder)](./hkworkoutsession/init%28coder%29.md)
 

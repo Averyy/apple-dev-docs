@@ -4,6 +4,8 @@
 **Kind**: property  
 **Role**: Instance Property
 
+Operational certificate, in X.509 DER form, to use.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -22,6 +24,12 @@ var operationalCertificate: Data? { get }
 ```objc
 @property (nonatomic, copy, readonly, nullable) MTRCertificateDERBytes operationalCertificate;
 ```
+
+## Discussion
+
+If not nil, will be used as the operational certificate.  In this case operationalKeypair must not be nil.
+
+If nil, an operational certificate will be determined as described in the documentation for nodeID.
 
 
 ---

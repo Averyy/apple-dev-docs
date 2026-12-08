@@ -25,9 +25,11 @@ Available when `Value` is `String`.
 
 ## See Also
 
-### Getting the constant
+### Constraining string generation
 - [static func anyOf([String]) -> GenerationGuide<String>](./anyof%28_%29.md)
   Enforces that the string be one of the provided values.
+- [static func pattern<Output>(Regex<Output>) -> GenerationGuide<String>](./pattern%28_%29.md)
+  Enforces that the string follows the pattern.
 
 
 ---

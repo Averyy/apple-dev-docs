@@ -14,7 +14,7 @@
     },
     "https://developer.apple.com/documentation/walletpasses/creating-a-coupon-pass": {
       "file_path": "documentation/WalletPasses/creating-a-coupon-pass.md",
-      "hash": "a627a2976eded51837cbd9026d8d46e5a8f1342aa3eab36c32d3a47271a82ea8"
+      "hash": "eb76a70f604542e418d4d2c6fdb8b02a4b40048fcf4a179d2791da64d66f2f1d"
     },
     "https://developer.apple.com/documentation/walletpasses/creating-a-pass-with-pass-designer": {
       "file_path": "documentation/WalletPasses/creating-a-pass-with-pass-designer.md",
@@ -22,11 +22,11 @@
     },
     "https://developer.apple.com/documentation/walletpasses/creating-a-poster-generic-pass": {
       "file_path": "documentation/WalletPasses/creating-a-poster-generic-pass.md",
-      "hash": "f6e90d578963328da1ffdc45f2d1f1153b9e4f1042d938d18a5c32c69f79a956"
+      "hash": "bed40eefc61edc59cdf7ec3653265a8058f14079d20a0749af364c3f712c5fb6"
     },
     "https://developer.apple.com/documentation/walletpasses/creating-a-store-card-pass": {
       "file_path": "documentation/WalletPasses/creating-a-store-card-pass.md",
-      "hash": "21ab6cc747ea2181b96668876f1df7efb95dc3faebc0a7f386a5641a64e428a7"
+      "hash": "27f61f246691b97e17b824b868b0ce3af5c3cae698bb0ca55a249671b93404b4"
     },
     "https://developer.apple.com/documentation/walletpasses/creating-an-airline-boarding-pass-using-semantic-tags": {
       "file_path": "documentation/WalletPasses/creating-an-airline-boarding-pass-using-semantic-tags.md",
@@ -34,7 +34,7 @@
     },
     "https://developer.apple.com/documentation/walletpasses/creating-an-event-pass-using-semantic-tags": {
       "file_path": "documentation/WalletPasses/creating-an-event-pass-using-semantic-tags.md",
-      "hash": "5386a86c3c428f6bb3bf5fdcd0629d4885283cd7687705a04b8b8d5ba556c08c"
+      "hash": "3cd7b42d49cc4cdfcf2d5b31b5f6ec5a26ffc003eed5a2e4d9a03eb7ef57ca61"
     },
     "https://developer.apple.com/documentation/walletpasses/creating-the-source-for-a-pass": {
       "file_path": "documentation/WalletPasses/creating-the-source-for-a-pass.md",
@@ -266,7 +266,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/walletpasses/creating-a-coupon-pass.json": {
       "file_path": "documentation/WalletPasses/creating-a-coupon-pass.md",
-      "hash": "a627a2976eded51837cbd9026d8d46e5a8f1342aa3eab36c32d3a47271a82ea8"
+      "hash": "eb76a70f604542e418d4d2c6fdb8b02a4b40048fcf4a179d2791da64d66f2f1d"
     },
     "https://developer.apple.com/tutorials/data/documentation/walletpasses/creating-a-pass-with-pass-designer.json": {
       "file_path": "documentation/WalletPasses/creating-a-pass-with-pass-designer.md",
@@ -274,11 +274,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/walletpasses/creating-a-poster-generic-pass.json": {
       "file_path": "documentation/WalletPasses/creating-a-poster-generic-pass.md",
-      "hash": "f6e90d578963328da1ffdc45f2d1f1153b9e4f1042d938d18a5c32c69f79a956"
+      "hash": "bed40eefc61edc59cdf7ec3653265a8058f14079d20a0749af364c3f712c5fb6"
     },
     "https://developer.apple.com/tutorials/data/documentation/walletpasses/creating-a-store-card-pass.json": {
       "file_path": "documentation/WalletPasses/creating-a-store-card-pass.md",
-      "hash": "21ab6cc747ea2181b96668876f1df7efb95dc3faebc0a7f386a5641a64e428a7"
+      "hash": "27f61f246691b97e17b824b868b0ce3af5c3cae698bb0ca55a249671b93404b4"
     },
     "https://developer.apple.com/tutorials/data/documentation/walletpasses/creating-an-airline-boarding-pass-using-semantic-tags.json": {
       "file_path": "documentation/WalletPasses/creating-an-airline-boarding-pass-using-semantic-tags.md",
@@ -286,7 +286,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/walletpasses/creating-an-event-pass-using-semantic-tags.json": {
       "file_path": "documentation/WalletPasses/creating-an-event-pass-using-semantic-tags.md",
-      "hash": "5386a86c3c428f6bb3bf5fdcd0629d4885283cd7687705a04b8b8d5ba556c08c"
+      "hash": "3cd7b42d49cc4cdfcf2d5b31b5f6ec5a26ffc003eed5a2e4d9a03eb7ef57ca61"
     },
     "https://developer.apple.com/tutorials/data/documentation/walletpasses/creating-the-source-for-a-pass.json": {
       "file_path": "documentation/WalletPasses/creating-the-source-for-a-pass.md",

@@ -2,43 +2,43 @@
   "hashes": {
     "https://developer.apple.com/documentation/MediaIntents": {
       "file_path": "documentation/MediaIntents/MediaIntents.md",
-      "hash": "1b8fc4430d558b94ce4b39647989fd456749769076dedd811cb5cc32ba458b5c"
+      "hash": "f98f061c9e3acf022c299f0bdff1e703f188bbf7cdaddd7416c53264eb20a9bc"
     },
     "https://developer.apple.com/documentation/mediaintents/audiosearch": {
       "file_path": "documentation/MediaIntents/audiosearch.md",
-      "hash": "882afc7746b1e3c77f83a22cc11841d5d1a0eb165685605c8285949bf853e20d"
+      "hash": "e9b1817b8880b18c4df82ced6234156abb85890223e0ed3a936a18cf1e63152a"
     },
     "https://developer.apple.com/documentation/mediaintents/audiosearch/criteria-swift.enum": {
       "file_path": "documentation/MediaIntents/audiosearch/criteria-swift.enum.md",
-      "hash": "4ded5cbeb6633e8eb94fa93ccfac30fb4ec86b53214257a2a23ea7a0d8c5d591"
+      "hash": "d55ca06bd7b7a18a167eb3caa2d6091943a86a22098d3b5777132f11fc2a1944"
     },
     "https://developer.apple.com/documentation/mediaintents/audiosearch/criteria-swift.enum/searchquery(_:)": {
       "file_path": "documentation/MediaIntents/audiosearch/criteria-swift.enum/searchquery(_).md",
-      "hash": "265341604d9bc623de2dfc1404ec8f172c725a1bec235501722754cb5f46e6e4"
+      "hash": "bf469a9cc5d381205cb2ced408d86b86c860dbbd5c02744349736aebc0683f50"
     },
     "https://developer.apple.com/documentation/mediaintents/audiosearch/criteria-swift.enum/unspecified": {
       "file_path": "documentation/MediaIntents/audiosearch/criteria-swift.enum/unspecified.md",
-      "hash": "59eddeb8d9c4bd46a1ca0e0534437639353d647ac861866a461b0521e5b9baf4"
+      "hash": "fbdf788d25d5bf5f6aef401fd4caf7e52b0fb9edd63ec426722974b14473ba8d"
     },
     "https://developer.apple.com/documentation/mediaintents/audiosearch/criteria-swift.enum/url(_:)": {
       "file_path": "documentation/MediaIntents/audiosearch/criteria-swift.enum/url(_).md",
-      "hash": "d1d11ccb2dbee558dc13140387fed7f899ec9d081f15bc44f494b59771f5a7bd"
+      "hash": "dfce04c95b23c3d28d6a7b8410def4c458df86689cc6589f787655b0d0400494"
     },
     "https://developer.apple.com/documentation/mediaintents/audiosearch/criteria-swift.property": {
       "file_path": "documentation/MediaIntents/audiosearch/criteria-swift.property.md",
-      "hash": "e4cbe94b4c01a399bf6b3fac6c5d438b481cb0a9848adf2a638c0134ecab9ea0"
+      "hash": "8b1e48b8c97caf881f3acb76616ad047dfcd9c69363c242048ffdce9ee2d0ad3"
     },
     "https://developer.apple.com/documentation/mediaintents/audiosearch/defaultresolverspecification": {
       "file_path": "documentation/MediaIntents/audiosearch/defaultresolverspecification.md",
-      "hash": "7f259e00a0e76529650187e4860bc71c09022e88420a7b9c4e020afb411751e5"
+      "hash": "1d353b0c92dea75136855c6acb4b709a73bb9ac86556279dc535930877a3e2ee"
     },
     "https://developer.apple.com/documentation/mediaintents/audiosearch/init(criteria:)": {
       "file_path": "documentation/MediaIntents/audiosearch/init(criteria).md",
-      "hash": "6551fb7f38afc7a923a9c30193585b88450aa0533cd0140c35d9749c27f116a7"
+      "hash": "48505adb38b2be56894953ad8a21f5ca527277056c93c2b37cb2762587eab723"
     },
     "https://developer.apple.com/documentation/mediaintents/audiosearch/init(criteria:spotlightsearchresults:)": {
       "file_path": "documentation/MediaIntents/audiosearch/init(criteria,spotlightsearchresults).md",
-      "hash": "524a1ea5f9df77441d7c181ada7cf43d1852b1a95ed6fe0c7f0a582fcac06d40"
+      "hash": "57e1cf172796df1462d68863ecadd27e64a0c1f5ce323200aab254e7f18ca556"
     },
     "https://developer.apple.com/documentation/mediaintents/audiosearch/specification": {
       "file_path": "documentation/MediaIntents/audiosearch/specification.md",
@@ -52,77 +52,93 @@
       "file_path": "documentation/MediaIntents/audiosearch/valuetype.md",
       "hash": "6d65b4fd02ae73479d63707d010f1fe35b84848fa515ee65144527f60c78c311"
     },
-    "https://developer.apple.com/documentation/mediaintents/responding-to-audio-search-and-playback-requests": {
-      "file_path": "documentation/MediaIntents/responding-to-audio-search-and-playback-requests.md",
-      "hash": "9534916fc96890a9fca41a5db39e7b367816257305d9e79f6e73384a8cc6a853"
+    "https://developer.apple.com/documentation/mediaintents/responding-to-media-search-and-playback-requests": {
+      "file_path": "documentation/MediaIntents/responding-to-media-search-and-playback-requests.md",
+      "hash": "1091af7534bccce5d259d1b3c0a52e563893895ef6c407784b9e121711415416"
     },
     "https://developer.apple.com/documentation/mediaintents/videosearch": {
       "file_path": "documentation/MediaIntents/videosearch.md",
-      "hash": "6be30557a9ecc84e9f5eed04966879b13a539c35656ee726c98846178d99a7bb"
+      "hash": "2483c914ff5275080f507e729b28c5f6c84fd986d6153e6b83ee33c5c4762590"
     },
     "https://developer.apple.com/documentation/mediaintents/videosearch/criteria-swift.enum": {
       "file_path": "documentation/MediaIntents/videosearch/criteria-swift.enum.md",
-      "hash": "bd5bd54758e03e420452e1a27ec2edd156aa869fda0992452262c53ec8ffd6ae"
+      "hash": "7600fd1c29de1d5dfddd13118bc6023307890ee546780e7b3b3022ffb413a17e"
     },
     "https://developer.apple.com/documentation/mediaintents/videosearch/criteria-swift.enum/searchquery(_:)": {
       "file_path": "documentation/MediaIntents/videosearch/criteria-swift.enum/searchquery(_).md",
-      "hash": "28cd2bfa3003c32a1dc94e80e7781cb9ee5b85eeba9ecc98b82c37c21e8d0fad"
+      "hash": "5911a06833bd9f597d95a3ab328b4306d8f600a7183c639af6294c160db1fb8d"
     },
     "https://developer.apple.com/documentation/mediaintents/videosearch/criteria-swift.enum/unspecified": {
       "file_path": "documentation/MediaIntents/videosearch/criteria-swift.enum/unspecified.md",
-      "hash": "c04a208d324a909f9c0b7d999f6b6b3e063aa99b989f3321a36d7e53164252c3"
+      "hash": "c67cc5be27157fd81b0a71ba4c4424a048475577abd00208759e11d1495e9a33"
     },
     "https://developer.apple.com/documentation/mediaintents/videosearch/criteria-swift.enum/urls(_:)": {
       "file_path": "documentation/MediaIntents/videosearch/criteria-swift.enum/urls(_).md",
-      "hash": "ffc3837fbc874926b82f7c24bc02bf70f0cc1fa9e7867ac7be6425b5d0351158"
+      "hash": "c73b195af96831f33f36b813964ff0f0d048de9cbc83e1801919f10f623e8f99"
     },
     "https://developer.apple.com/documentation/mediaintents/videosearch/criteria-swift.property": {
       "file_path": "documentation/MediaIntents/videosearch/criteria-swift.property.md",
-      "hash": "a89ae838ac10313de5f7778cfb2074689d86f5e693625d5a2ef82e53a794f4e2"
+      "hash": "ccbf2a612ed1911b2175774d174d37d42188e09d8054386a562e52aa8d488098"
+    },
+    "https://developer.apple.com/documentation/mediaintents/videosearch/defaultresolverspecification": {
+      "file_path": "documentation/MediaIntents/videosearch/defaultresolverspecification.md",
+      "hash": "93cae1733dd84bfe2991e833a2bbb1377e9be1352ac1b391169065e08045d505"
     },
     "https://developer.apple.com/documentation/mediaintents/videosearch/init(criteria:)": {
       "file_path": "documentation/MediaIntents/videosearch/init(criteria).md",
-      "hash": "bcab54007db9d48a380fff51fb7dd43ea20cc0c8ccba43517391f20bd6238c64"
+      "hash": "3d1027acc078377a2098a800572a53ccedb905e31be2e0448e5697e0820bfce4"
+    },
+    "https://developer.apple.com/documentation/mediaintents/videosearch/specification": {
+      "file_path": "documentation/MediaIntents/videosearch/specification.md",
+      "hash": "5dc5a1a0e1ce477354d0b38ce21f29ea267bd65c8089840004c63bdd2f0fda00"
+    },
+    "https://developer.apple.com/documentation/mediaintents/videosearch/unwrappedtype": {
+      "file_path": "documentation/MediaIntents/videosearch/unwrappedtype.md",
+      "hash": "5f4a7f0794ce032ee7be5902b2549b0af2d9ccb152ba5e63c0452099aecb9f5e"
+    },
+    "https://developer.apple.com/documentation/mediaintents/videosearch/valuetype": {
+      "file_path": "documentation/MediaIntents/videosearch/valuetype.md",
+      "hash": "82fcb43276161c144696a8698886ebaf10d0c71b5c6feb51c7126989314fd7ac"
     },
     "https://developer.apple.com/tutorials/data/documentation/MediaIntents.json": {
       "file_path": "documentation/MediaIntents/MediaIntents.md",
-      "hash": "1b8fc4430d558b94ce4b39647989fd456749769076dedd811cb5cc32ba458b5c"
+      "hash": "f98f061c9e3acf022c299f0bdff1e703f188bbf7cdaddd7416c53264eb20a9bc"
     },
     "https://developer.apple.com/tutorials/data/documentation/mediaintents/audiosearch.json": {
       "file_path": "documentation/MediaIntents/audiosearch.md",
-      "hash": "882afc7746b1e3c77f83a22cc11841d5d1a0eb165685605c8285949bf853e20d"
+      "hash": "e9b1817b8880b18c4df82ced6234156abb85890223e0ed3a936a18cf1e63152a"
     },
     "https://developer.apple.com/tutorials/data/documentation/mediaintents/audiosearch/criteria-swift.enum.json": {
       "file_path": "documentation/MediaIntents/audiosearch/criteria-swift.enum.md",
-      "hash": "4ded5cbeb6633e8eb94fa93ccfac30fb4ec86b53214257a2a23ea7a0d8c5d591"
+      "hash": "d55ca06bd7b7a18a167eb3caa2d6091943a86a22098d3b5777132f11fc2a1944"
     },
     "https://developer.apple.com/tutorials/data/documentation/mediaintents/audiosearch/criteria-swift.enum/searchquery(_:).json": {
       "file_path": "documentation/MediaIntents/audiosearch/criteria-swift.enum/searchquery(_).md",
-      "hash": "265341604d9bc623de2dfc1404ec8f172c725a1bec235501722754cb5f46e6e4"
+      "hash": "bf469a9cc5d381205cb2ced408d86b86c860dbbd5c02744349736aebc0683f50"
     },
     "https://developer.apple.com/tutorials/data/documentation/mediaintents/audiosearch/criteria-swift.enum/unspecified.json": {
       "file_path": "documentation/MediaIntents/audiosearch/criteria-swift.enum/unspecified.md",
-      "hash": "59eddeb8d9c4bd46a1ca0e0534437639353d647ac861866a461b0521e5b9baf4"
+      "hash": "fbdf788d25d5bf5f6aef401fd4caf7e52b0fb9edd63ec426722974b14473ba8d"
     },
     "https://developer.apple.com/tutorials/data/documentation/mediaintents/audiosearch/criteria-swift.enum/url(_:).json": {
       "file_path": "documentation/MediaIntents/audiosearch/criteria-swift.enum/url(_).md",
-      "hash": "d1d11ccb2dbee558dc13140387fed7f899ec9d081f15bc44f494b59771f5a7bd"
+      "hash": "dfce04c95b23c3d28d6a7b8410def4c458df86689cc6589f787655b0d0400494"
     },
     "https://developer.apple.com/tutorials/data/documentation/mediaintents/audiosearch/criteria-swift.property.json": {
       "file_path": "documentation/MediaIntents/audiosearch/criteria-swift.property.md",
-      "hash": "e4cbe94b4c01a399bf6b3fac6c5d438b481cb0a9848adf2a638c0134ecab9ea0"
+      "hash": "8b1e48b8c97caf881f3acb76616ad047dfcd9c69363c242048ffdce9ee2d0ad3"
     },
     "https://developer.apple.com/tutorials/data/documentation/mediaintents/audiosearch/defaultresolverspecification.json": {
       "file_path": "documentation/MediaIntents/audiosearch/defaultresolverspecification.md",
-      "hash": "7f259e00a0e76529650187e4860bc71c09022e88420a7b9c4e020afb411751e5"
+      "hash": "1d353b0c92dea75136855c6acb4b709a73bb9ac86556279dc535930877a3e2ee"
     },
     "https://developer.apple.com/tutorials/data/documentation/mediaintents/audiosearch/init(criteria:).json": {
       "file_path": "documentation/MediaIntents/audiosearch/init(criteria).md",
-      "hash": "6551fb7f38afc7a923a9c30193585b88450aa0533cd0140c35d9749c27f116a7"
+      "hash": "48505adb38b2be56894953ad8a21f5ca527277056c93c2b37cb2762587eab723"
     },
     "https://developer.apple.com/tutorials/data/documentation/mediaintents/audiosearch/init(criteria:spotlightsearchresults:).json": {
       "file_path": "documentation/MediaIntents/audiosearch/init(criteria,spotlightsearchresults).md",
-      "hash": "524a1ea5f9df77441d7c181ada7cf43d1852b1a95ed6fe0c7f0a582fcac06d40"
+      "hash": "57e1cf172796df1462d68863ecadd27e64a0c1f5ce323200aab254e7f18ca556"
     },
     "https://developer.apple.com/tutorials/data/documentation/mediaintents/audiosearch/specification.json": {
       "file_path": "documentation/MediaIntents/audiosearch/specification.md",
@@ -136,43 +152,59 @@
       "file_path": "documentation/MediaIntents/audiosearch/valuetype.md",
       "hash": "6d65b4fd02ae73479d63707d010f1fe35b84848fa515ee65144527f60c78c311"
     },
-    "https://developer.apple.com/tutorials/data/documentation/mediaintents/responding-to-audio-search-and-playback-requests.json": {
-      "file_path": "documentation/MediaIntents/responding-to-audio-search-and-playback-requests.md",
-      "hash": "9534916fc96890a9fca41a5db39e7b367816257305d9e79f6e73384a8cc6a853"
+    "https://developer.apple.com/tutorials/data/documentation/mediaintents/responding-to-media-search-and-playback-requests.json": {
+      "file_path": "documentation/MediaIntents/responding-to-media-search-and-playback-requests.md",
+      "hash": "1091af7534bccce5d259d1b3c0a52e563893895ef6c407784b9e121711415416"
     },
     "https://developer.apple.com/tutorials/data/documentation/mediaintents/videosearch.json": {
       "file_path": "documentation/MediaIntents/videosearch.md",
-      "hash": "6be30557a9ecc84e9f5eed04966879b13a539c35656ee726c98846178d99a7bb"
+      "hash": "2483c914ff5275080f507e729b28c5f6c84fd986d6153e6b83ee33c5c4762590"
     },
     "https://developer.apple.com/tutorials/data/documentation/mediaintents/videosearch/criteria-swift.enum.json": {
       "file_path": "documentation/MediaIntents/videosearch/criteria-swift.enum.md",
-      "hash": "bd5bd54758e03e420452e1a27ec2edd156aa869fda0992452262c53ec8ffd6ae"
+      "hash": "7600fd1c29de1d5dfddd13118bc6023307890ee546780e7b3b3022ffb413a17e"
     },
     "https://developer.apple.com/tutorials/data/documentation/mediaintents/videosearch/criteria-swift.enum/searchquery(_:).json": {
       "file_path": "documentation/MediaIntents/videosearch/criteria-swift.enum/searchquery(_).md",
-      "hash": "28cd2bfa3003c32a1dc94e80e7781cb9ee5b85eeba9ecc98b82c37c21e8d0fad"
+      "hash": "5911a06833bd9f597d95a3ab328b4306d8f600a7183c639af6294c160db1fb8d"
     },
     "https://developer.apple.com/tutorials/data/documentation/mediaintents/videosearch/criteria-swift.enum/unspecified.json": {
       "file_path": "documentation/MediaIntents/videosearch/criteria-swift.enum/unspecified.md",
-      "hash": "c04a208d324a909f9c0b7d999f6b6b3e063aa99b989f3321a36d7e53164252c3"
+      "hash": "c67cc5be27157fd81b0a71ba4c4424a048475577abd00208759e11d1495e9a33"
     },
     "https://developer.apple.com/tutorials/data/documentation/mediaintents/videosearch/criteria-swift.enum/urls(_:).json": {
       "file_path": "documentation/MediaIntents/videosearch/criteria-swift.enum/urls(_).md",
-      "hash": "ffc3837fbc874926b82f7c24bc02bf70f0cc1fa9e7867ac7be6425b5d0351158"
+      "hash": "c73b195af96831f33f36b813964ff0f0d048de9cbc83e1801919f10f623e8f99"
     },
     "https://developer.apple.com/tutorials/data/documentation/mediaintents/videosearch/criteria-swift.property.json": {
       "file_path": "documentation/MediaIntents/videosearch/criteria-swift.property.md",
-      "hash": "a89ae838ac10313de5f7778cfb2074689d86f5e693625d5a2ef82e53a794f4e2"
+      "hash": "ccbf2a612ed1911b2175774d174d37d42188e09d8054386a562e52aa8d488098"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/mediaintents/videosearch/defaultresolverspecification.json": {
+      "file_path": "documentation/MediaIntents/videosearch/defaultresolverspecification.md",
+      "hash": "93cae1733dd84bfe2991e833a2bbb1377e9be1352ac1b391169065e08045d505"
     },
     "https://developer.apple.com/tutorials/data/documentation/mediaintents/videosearch/init(criteria:).json": {
       "file_path": "documentation/MediaIntents/videosearch/init(criteria).md",
-      "hash": "bcab54007db9d48a380fff51fb7dd43ea20cc0c8ccba43517391f20bd6238c64"
+      "hash": "3d1027acc078377a2098a800572a53ccedb905e31be2e0448e5697e0820bfce4"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/mediaintents/videosearch/specification.json": {
+      "file_path": "documentation/MediaIntents/videosearch/specification.md",
+      "hash": "5dc5a1a0e1ce477354d0b38ce21f29ea267bd65c8089840004c63bdd2f0fda00"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/mediaintents/videosearch/unwrappedtype.json": {
+      "file_path": "documentation/MediaIntents/videosearch/unwrappedtype.md",
+      "hash": "5f4a7f0794ce032ee7be5902b2549b0af2d9ccb152ba5e63c0452099aecb9f5e"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/mediaintents/videosearch/valuetype.json": {
+      "file_path": "documentation/MediaIntents/videosearch/valuetype.md",
+      "hash": "82fcb43276161c144696a8698886ebaf10d0c71b5c6feb51c7126989314fd7ac"
     }
   },
   "metadata": {
     "render": {
       "version": 4
     },
-    "total_pages": 42
+    "total_pages": 50
   }
 }

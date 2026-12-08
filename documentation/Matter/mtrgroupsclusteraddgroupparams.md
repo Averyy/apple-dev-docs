@@ -30,7 +30,9 @@ class MTRGroupsClusterAddGroupParams
 - [var groupId: NSNumber](./mtrgroupsclusteraddgroupparams/groupid-9do8w.md)
 - [var groupName: String](./mtrgroupsclusteraddgroupparams/groupname.md)
 - [var serverSideProcessingTimeout: NSNumber?](./mtrgroupsclusteraddgroupparams/serversideprocessingtimeout.md)
+  Controls how much time, in seconds, we will allow for the server to process the command.
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrgroupsclusteraddgroupparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 
 ## Relationships
 

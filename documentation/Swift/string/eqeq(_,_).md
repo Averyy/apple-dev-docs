@@ -34,7 +34,21 @@ Equality is the inverse of inequality. For any values `a` and `b`, `a == b` impl
 
 ### Comparing Strings Using Operators
 - [static func == <RHS>(Self, RHS) -> Bool](./eqeq%28_,_%29-8kzxf.md)
+- [static func != (borrowing Self, borrowing Self) -> Bool](./noteq%28_,_%29-9vqnx.md)
+  Returns a Boolean value indicating whether two values are not equal.
 - [static func != <RHS>(Self, RHS) -> Bool](./noteq%28_,_%29-frzf.md)
+- [static func < (String, String) -> Bool](./op%28_,_%29.md)
+  Returns a Boolean value indicating whether the value of the first argument is less than that of the second argument.
+- [static func < <RHS>(Self, RHS) -> Bool](./op%28_,_%29-8d1wy.md)
+- [static func <= (borrowing Self, borrowing Self) -> Bool](./opeq%28_,_%29-5i1qy.md)
+  Returns a Boolean value indicating whether the value of the first argument is less than or equal to that of the second argument.
+- [static func <= <RHS>(Self, RHS) -> Bool](./opeq%28_,_%29-5y22v.md)
+- [static func > (borrowing Self, borrowing Self) -> Bool](./op%28_,_%29-3izr3.md)
+  Returns a Boolean value indicating whether the value of the first argument is greater than that of the second argument.
+- [static func > <RHS>(Self, RHS) -> Bool](./op%28_,_%29-6o7qv.md)
+- [static func >= (borrowing Self, borrowing Self) -> Bool](./opeq%28_,_%29-5nvya.md)
+  Returns a Boolean value indicating whether the value of the first argument is greater than or equal to that of the second argument.
+- [static func >= <RHS>(Self, RHS) -> Bool](./opeq%28_,_%29-nd86.md)
 - [static func ~= (String, Substring) -> Bool](./tildeeq%28_,_%29.md)
 
 

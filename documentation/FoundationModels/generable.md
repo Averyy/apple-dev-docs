@@ -64,19 +64,17 @@ If the [`Generable`](./generable.md) type includes properties with clear names t
 - [macro Generable(description: String?)](./generable%28description%29.md)
 - [macro Generable(description: String?, representNilExplicitlyInGeneratedContent: Bool)](./generable%28description,representnilexplicitlyingeneratedcontent%29.md)
 - [macro Generable(name: String, description: String?, representNilExplicitlyInGeneratedContent: Bool)](./generable%28name,description,representnilexplicitlyingeneratedcontent%29.md)
-### Creating a guide
-- [macro Guide(description: String)](./guide%28description%29.md)
-- [macro Guide(description:_:)](./guide%28description,_%29.md)
+### Constraining properties
 - [struct GenerationGuide](./generationguide.md)
   Guides that control how values are generated.
-### Getting the schema
-- [static var generationSchema: GenerationSchema](./generable/generationschema.md)
-  An instance of the generation schema.
-### Converting to partially generated
-- [func asPartiallyGenerated() -> Self.PartiallyGenerated](./generable/aspartiallygenerated%28%29.md)
-  Returns the partially generated representation of the current instance.
+### Streaming partial results
 - [associatedtype PartiallyGenerated : ConvertibleFromGeneratedContent = Self](./generable/partiallygenerated.md)
   A representation of partially generated content
+- [func asPartiallyGenerated() -> Self.PartiallyGenerated](./generable/aspartiallygenerated%28%29.md)
+  Returns the partially generated representation of the current instance.
+### Inspecting the schema
+- [static var generationSchema: GenerationSchema](./generable/generationschema.md)
+  An instance of the generation schema.
 
 ## Relationships
 
@@ -92,9 +90,13 @@ If the [`Generable`](./generable.md) type includes properties with clear names t
 
 ## See Also
 
-### Structured output
+### Guided generation
 - [Generating Swift data structures with guided generation](./generating-swift-data-structures-with-guided-generation.md)
   Create robust apps by describing output you want programmatically.
+- [Adding intelligent app features with generative models](./adding-intelligent-app-features-with-generative-models.md)
+  Build robust apps with guided generation and tool calling by adopting the Foundation Models framework.
+- [Generate dynamic game content with guided generation and tools](./generate-dynamic-game-content-with-guided-generation-and-tools.md)
+  Make gameplay more lively with AI generated dialog and encounters personalized to the player.
 - [macro Generable(description: String?)](./generable%28description%29.md)
 - [macro Guide(description: String)](./guide%28description%29.md)
 - [struct GenerationSchema](./generationschema.md)
@@ -103,10 +105,6 @@ If the [`Generable`](./generable.md) type includes properties with clear names t
   The dynamic counterpart to the generation schema type that you use to construct schemas at runtime.
 - [struct GeneratedContent](./generatedcontent.md)
   A type that represents structured, generated content.
-- [protocol ConvertibleToGeneratedContent](./convertibletogeneratedcontent.md)
-  A type that can be converted to generated content.
-- [protocol ConvertibleFromGeneratedContent](./convertiblefromgeneratedcontent.md)
-  A type that can be initialized from generated content.
 
 
 ---

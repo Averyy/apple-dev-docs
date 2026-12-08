@@ -47,8 +47,6 @@ When a property is `nil`, the framework defers to the underlying [`LanguageModel
 ### Configuring options
 - [var temperature: Double?](./generationoptions/temperature.md)
   A value that influences the confidence of the model’s response.
-- [var sampling: GenerationOptions.SamplingMode?](./generationoptions/sampling.md)
-  A sampling strategy for how the model picks tokens when generating a response.
 - [var samplingMode: GenerationOptions.SamplingMode?](./generationoptions/samplingmode-swift.property.md)
   A sampling strategy for how the model picks tokens when generating a response.
 - [GenerationOptions.SamplingMode](./generationoptions/samplingmode-swift.struct.md)
@@ -59,6 +57,8 @@ When a property is `nil`, the framework defers to the underlying [`LanguageModel
   A value that describes how the model uses tools.
 - [var maximumResponseTokens: Int?](./generationoptions/maximumresponsetokens.md)
   The maximum number of tokens the model is allowed to produce in its response.
+- [var sampling: GenerationOptions.SamplingMode?](./generationoptions/sampling.md)
+  A sampling strategy for how the model picks tokens when generating a response.
 
 ## Relationships
 
@@ -69,19 +69,13 @@ When a property is `nil`, the framework defers to the underlying [`LanguageModel
 
 ## See Also
 
-### Sessions and prompts
-- [Prompting an on-device foundation model](./prompting-an-on-device-foundation-model.md)
-  Tailor your prompts to get effective results from an on-device model.
+### Sessions
 - [Managing the context window](./managing-the-context-window.md)
   Optimize your app’s token usage when prompting a model with the Foundation Models framework.
-- [Updating prompts for new model versions](./updating-prompts-for-new-model-versions.md)
-  Manage the prompts your app uses by versioning them to make the most out of model improvements.
 - [class LanguageModelSession](./languagemodelsession.md)
   An object that represents a session that interacts with a language model.
 - [struct Instructions](./instructions.md)
   Details you provide that define the model’s intended behavior on prompts.
-- [struct Prompt](./prompt.md)
-  A prompt from a person to the model.
 - [struct ContextOptions](./contextoptions.md)
   Options that configure details that should appear in the prompt.
 

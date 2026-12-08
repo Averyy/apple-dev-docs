@@ -27,10 +27,10 @@ A [`Transcript.DataAttachment`](./dataattachment.md) records the bytes and ident
 
 ## Topics
 
-### Initializers
+### Creating a data attachment
 - [init(contentType: UTType, content: Data, metadata: GeneratedContent)](./dataattachment/init%28contenttype,content,metadata%29.md)
   Creates a data attachment with the content type, content, and metadata you provide.
-### Instance Properties
+### Inspecting a data attachment
 - [var content: Data](./dataattachment/content.md)
   A raw binary representation of the attachment.
 - [var contentType: UTType](./dataattachment/contenttype.md)
@@ -44,6 +44,14 @@ A [`Transcript.DataAttachment`](./dataattachment.md) records the bytes and ident
 - [Equatable](../../Swift/equatable.md)
 - [Sendable](../../Swift/sendable.md)
 - [SendableMetatype](../../Swift/sendablemetatype.md)
+
+## See Also
+
+### Attachments
+- [Transcript.Attachment](./attachment.md)
+  The types of attached content.
+- [Transcript.ImageAttachment](./imageattachment.md)
+  An image attachment in a transcript entry.
 
 
 ---

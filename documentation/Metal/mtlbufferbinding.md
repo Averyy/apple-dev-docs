@@ -4,6 +4,8 @@
 **Kind**: protocol  
 **Role**: Protocol
 
+A description of a buffer that a shader function uses.
+
 **Availability**:
 - iOS 16.0+
 - iPadOS 16.0+
@@ -22,14 +24,23 @@ protocol MTLBufferBinding : MTLBinding
 @protocol MTLBufferBinding <MTLBinding>
 ```
 
+## Overview
+
+Metal returns an object of this type when the [`type`](./mtlbinding/type.md) property is [`MTLBindingType.buffer`](./mtlbindingtype/buffer.md).
+
 ## Topics
 
-### Instance Properties
+### Inspecting the buffer layout
 - [var bufferAlignment: Int](./mtlbufferbinding/bufferalignment.md)
+  The minimum alignment, in bytes, of the start offset in the buffer.
 - [var bufferDataSize: Int](./mtlbufferbinding/bufferdatasize.md)
+  The size, in bytes, of each element in the buffer.
 - [var bufferDataType: MTLDataType](./mtlbufferbinding/bufferdatatype.md)
-- [var bufferPointerType: MTLPointerType?](./mtlbufferbinding/bufferpointertype.md)
+  The data type of each element in the buffer.
 - [var bufferStructType: MTLStructType?](./mtlbufferbinding/bufferstructtype.md)
+  The struct layout of each element in the buffer.
+- [var bufferPointerType: MTLPointerType?](./mtlbufferbinding/bufferpointertype.md)
+  An object that describes the properties of the buffer’s pointer type.
 
 ## Relationships
 
@@ -51,11 +62,16 @@ protocol MTLBufferBinding : MTLBinding
 - [typealias MTLAutoreleasedRenderPipelineReflection](./mtlautoreleasedrenderpipelinereflection.md)
   A convenience type alias for an autoreleased pipeline reflection instance.
 - [enum MTLBindingType](./mtlbindingtype.md)
+  The kinds of resources that you bind to a shader function or pipeline.
 - [protocol MTLBinding](./mtlbinding.md)
+  Properties that all bindings share.
 - [enum MTLBindingAccess](./mtlbindingaccess.md)
 - [protocol MTLTextureBinding](./mtltexturebinding.md)
+  A description of a texture that a shader function uses.
 - [protocol MTLThreadgroupBinding](./mtlthreadgroupbinding.md)
+  A description of threadgroup memory that a shader function uses.
 - [protocol MTLObjectPayloadBinding](./mtlobjectpayloadbinding.md)
+  A description of the payload that an object function passes to a mesh function.
 
 
 ---

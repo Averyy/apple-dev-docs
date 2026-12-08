@@ -7,7 +7,7 @@
 Renames an item, honoring the flags of `renamex_np(2)`.
 
 **Availability**:
-- macOS 27.3+ (Beta)
+- macOS 27.3+
 
 ## Declaration
 

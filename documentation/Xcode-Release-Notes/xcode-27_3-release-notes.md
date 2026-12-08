@@ -1,4 +1,4 @@
-# Xcode 27.3 Beta 2 Release Notes
+# Xcode 27.3 RC Release Notes
 
 **Framework**: Xcode Release Notes  
 **Role**: Article
@@ -7,11 +7,31 @@ Update your apps to use new features, and test your apps against API changes.
 
 ## Overview
 
-Xcode 27.3 beta 2 includes Swift 6.4 and SDKs for iOS 27.3, iPadOS 27.3, tvOS 27.3, watchOS 27.3, macOS 27.3, and visionOS 27.3. Xcode 27.3 beta 2 supports on-device debugging in iOS 17 and later, tvOS 17 and later, watchOS 10 and later, and visionOS. Xcode 27.3 beta 2 requires a Mac running macOS Tahoe 26.6 or later.
+Xcode 27.3 RC includes Swift 6.4 and SDKs for iOS 27.3, iPadOS 27.3, tvOS 27.3, watchOS 27.3, macOS 27.3, and visionOS 27.3. Xcode 27.3 RC supports on-device debugging in iOS 17 and later, tvOS 17 and later, watchOS 10 and later, and visionOS. Xcode 27.3 RC requires a Mac running macOS Tahoe 26.6 or later.
 
 See [Xcode Support](https://developer.apple.com/support/xcode/) to learn more about compatible platforms and deployment targets.
 
+### Coding Intelligence
+
+#### New Features
+
+- GitHub Copilot is now available in the coding assistant. (185837709)
+
+#### Known Issues
+
+- Plugins installed in directory paths that contain spaces might trigger hook errors. (193328250)
+
+  **Workaround:** Install plugins in a directory whose path doesn’t contain spaces.
+
 ### Device Hub
+
+#### New Features
+
+- You can now drag items onto a device in Device Hub. Drop an app (`.app` or `.ipa`) to install it, or drop a link to open it on the device. On iOS simulators, drop any other file to save it with the Files app. (179246120) (FB23037189)
+
+#### Resolved Issues
+
+- Device Hub now supports using option-drag to simulate two-finger touch gestures for iPhones and iPads. (169537162)
 
 #### Known Issues
 
@@ -26,11 +46,12 @@ See [Xcode Support](https://developer.apple.com/support/xcode/) to learn more ab
 
 - A new Standard Input File option in Launch Options lets a process launched on your Mac read its standard input from a file, matching `xctrace record --target-stdin`. (73743507)
 - The Source Viewer now has copy buttons for copying the current function or the entire file along with its cost annotations. (166028723)
-- The Time Profiler and Display instruments now include summary views that show the average CPU usage and average frame time for the selected time range. (FB23507969) (181104725) (FB23507969)
-- `xctrace record --recording-options` and `--show-recording-options` now support the Allocations, Leaks, and VM Tracker instruments, so their recording options can be configured from the command line. (FB23554683) (181351150) (FB23554683)
+- The Time Profiler and Display instruments now include summary views that show the average CPU usage and average frame time for the selected time range. (181104725) (FB23507969)
+- `xctrace record --recording-options` and `--show-recording-options` now support the Allocations, Leaks, and VM Tracker instruments, so their recording options can be configured from the command line. (181351150) (FB23554683)
 - The new `xctrace triage` subcommand generates a report of the hangs in your trace. It combines data from multiple instruments into a concise overview of each hang, along with the context you need to investigate it. (182217728)
 - A new ‘Always import as this template’ checkbox in File → Import to Template… makes Instruments use the chosen template every time you open that type of file. You can change the template later under Templates for Import in Settings → General. (184136239)
 - The `xctrace` command-line tool can now export call trees, summaries, lists, and cost-annotated source code from traces, in plain text or Markdown. Use the new filtering, sorting, and data mining options to narrow the output to what you need. (184951123)
+- `xctrace show` can now print object graphs, such as the SwiftUI Cause & Effect Graph or the Swift Tasks Task Forest, using `--object-graph <name>`. Choose nodes with `--seed <id>` and `--depth <count>`. Use `--format markdown` for a document that draws the graph as a Mermaid diagram and lists details such as backtraces, or `--format json` for scripts. (185731918)
 - `xctrace list templates` and `xctrace list instruments` now print a description of each template or instrument when you add the `--verbose` (`-v`) flag. (188404842)
 - The Recording Information panel now includes a Target CPU Cores row showing the CPU core layout of the target device, and `xctrace export --toc` includes the same data in a new `cpu-cores` element. (188637563)
 
@@ -38,25 +59,27 @@ See [Xcode Support](https://developer.apple.com/support/xcode/) to learn more ab
 
 - Fixed an issue where the Allocations instrument would show 0 bytes in the Self Bytes column for allocation functions like `malloc` when Invert Call Tree was enabled. (125683004)
 - Fixed an issue where the Processor Trace instrument would occasionally show “-0.0000” in the Instructions Per Cycle column. (149570087)
-- Fixed an issue where `xctrace symbolicate` would leave some symbols unresolved, even when other symbols from the same library were resolved successfully. (FB17511755) (150743344) (FB17511755)
+- Fixed an issue where `xctrace symbolicate` would leave some symbols unresolved, even when other symbols from the same library were resolved successfully. (150743344) (FB17511755)
 - Fixed an issue where an app bundle couldn’t be chosen as a launch target, and dragging one from Finder could select a different copy of the app with the same bundle identifier. (161272736)
 - Fixed: The Power Profiler instrument no longer reports a 0% battery drain rate while the device is connected to power, and shows the rate as unavailable instead. To measure battery drain, record a ‘Performance Trace’ on the iOS device and open the resulting .atrc file in Instruments. (163944448)
 - Fixed an issue where `xctrace record --launch` would also start a second, suspended copy of the app, leaving an extra Dock icon and a lingering process after recording. (174176781)
 - Fixed an issue where call trees could intermittently be missing a small number of samples. (184136318)
-- Fixed: Improved the performance of processing SwiftUI instrument data, which could previously take a very long time or appear stuck after recording or importing a trace. (184293877)
+- Improved the performance of processing SwiftUI instrument data, which could previously take a very long time or appear stuck after recording or importing a trace. (184293877)
 - Fixed an issue where reopening a file that was still being imported would start a second import instead of bringing the existing import progress to the front. (185058492)
 - Fixed an issue where pressing the arrow keys in the Call Tree could leave the selection and scroll position of the weight columns out of sync with the symbol names. (186292599)
 - Fixed an issue where windowed mode was unavailable for the RealityKit Trace template. (186506854)
 - Fixed an issue where Instruments would hang when resizing the inspector while viewing a call tree. (187518651)
 - Fixed a crash that occurred when stopping a recording that included the Network Connections instrument. (188127762)
 - Fixed a crash that occurred when recording with the CPU Counters instrument in the Discarded guided mode. (188841714)
+- Fixed an issue where tapping events and intervals in the timeline and flame graph would not select them when using a touch-enabled display, such as a MacBook with PROLED display or Sidecar. (190050770)
+- Fixed an issue where `xctrace record --attach` would fail with “Cannot find process for provided pid” when the target device was specified by its UDID. (191118993) (FB25339861)
 - Fixed an issue where stopping a recording in immediate mode could discard the recorded data, causing the saved trace to open without any data. (FB25375680) (191979844)
 - Fixed an issue where Instruments would hang when opening traces of processes that created a very large number of threads. (191997867)
 - Fixed an issue where `xctrace import` could hang instead of reporting an error when the input file could not be accessed. (192011544)
 
 #### Deprecations
 
-- The View Body and View Properties instruments have been removed. To profile SwiftUI apps, use the SwiftUI instrument, which supports iOS 26, iPadOS 26, macOS 26, tvOS 26, watchOS 26, visionOS 26, and later. (188227249)
+- Xcode no longer includes the View Body and View Properties instruments. To profile SwiftUI apps, use the SwiftUI instrument, which supports iOS 26, iPadOS 26, macOS 26, tvOS 26, watchOS 26, visionOS 26, and later. (188227249)
 
 ### Localization
 
@@ -74,89 +97,59 @@ See [Xcode Support](https://developer.apple.com/support/xcode/) to learn more ab
 
 ### Previews
 
+#### New Features
+
+- RenderPreview MCP tool snapshot filenames and metadata now include the applied overrides. (176531615)
+- RenderPreview MCP tool now supports interactive delayed snapshots for macOS previews. (181244878)
+- The canvas device picker now includes an iPhone Duo category. (192300926)
+
 #### Resolved Issues
 
+- A clearer error is now shown when the sandbox blocks a library from loading in a preview. (147269145)
+- macOS widget previews now fail with a clear error. (178635433)
+- Fixed a crash that could occur when building a preview after the workspace closes. (183679367)
+- Fixed excessive processing time for source files that contain long operator chains. (184132564)
 - Previews now render correctly on iPhone Duo. (185995983)
 - Fixed: Xcode could crash when a preview updated after its scheme was reloaded from disk. (187067572)
+- Fixed an issue where previews refreshed unnecessarily when an Xcode project or workspace had not changed. (187278576) (FB24753484)
+- Previews now refresh when asset catalog contents change on disk. (187456273) (FB24785391)
+- Fixed an issue where the RenderPreview MCP tool could report no previews before they finished loading. (188424749)
+- Fixed an issue where the RenderPreview MCP tool could render a different preview than the one requested. (188817121)
+- Fixed a crash that could occur when changing code while in the Resizable Canvas mode. (189463909)
 - Fixed: Previewing on a device could erase the app’s existing data. (190012895) (FB25185762)
 - Fixed: Snapshots from the RenderPreview MCP tool could have the wrong resolution when the image was downscaled. (190043246)
 - Fixed: The software keyboard did not work in previews running on an iOS device. (190043382)
+- Fixed: Previews could fail for newly added files in file system synchronized folders with a “Could not find target description” error. (191245654)
+- The RenderPreview MCP tool can now select child and multi-select preview variants like iPhone Duo’s Inner Display Partially Open option or Widget’s Small’s different rendering options. (191843675)
+- The RenderPreview MCP tool now writes files with simple, URL-style names that are easier for LLMs to interact with. (192494743)
 
 ### Simulator
 
 #### Resolved Issues
 
 - Simulator runtime authenticity validation has been improved. As part of this effort, Xcode now includes checks that protect simulator runtimes from modification. Users who have relaxed their filesystem permissions on `/Library`, `/Library/Developer`, or `/Library/Developer/CoreSimulator` might find that simulators are not discovered. To fix this, restore permissions and ownership back to shipping defaults (`root:wheel 755`). (187122954)
+- Fixed: Simulator runtimes might be inaccessible to users who are in the `daemon` group. User accounts should not be added to the `daemon` group. (190649396)
 - Fixed: Standby mode might render fully blank. (192294186)
 
 #### Known Issues
 
 - A simulator device might be shut down without warning if its runtime was mounted as a disk image and subsequently remounted as a cryptex. (191574717) (FB25398296)
 
-### Xcode
-
-#### New Features
-
-- Xcode now includes two Apple specialists for coding agents. The `xctrace` specialists helps agents use the tool’s new export and filtering options to navigate trace data. The hangs specialist helps agents find hangs in your traces and fix them. (187385971)
-
-## Updates in Xcode 27.3 Beta
-
-### Coding Intelligence
-
-#### New Features in Xcode 27.3 Beta
-
-- GitHub Copilot is now available in the coding assistant. (185837709)
-
-### Device Hub
-
-#### New Features in Xcode 27.3 Beta
-
-- You can now drag items onto a device in Device Hub. Drop an app (`.app` or `.ipa`) to install it, or drop a link to open it on the device. On iOS simulators, drop any other file to save it with the Files app. (179246120) (FB23037189)
-
-#### Resolved Issues in Xcode 27.3 Beta
-
-- Device Hub now supports using option-drag to simulate two-finger touch gestures for iPhones and iPads. (169537162)
-
-### Previews
-
-#### New Features in Xcode 27.3 Beta
-
-- RenderPreview MCP tool snapshot filenames and metadata now include the applied overrides. (176531615)
-- RenderPreview MCP tool now supports interactive delayed snapshots for macOS previews. (181244878)
-
-#### Resolved Issues in Xcode 27.3 Beta
-
-- A clearer error is now shown when the sandbox blocks a library from loading in a preview. (147269145)
-- macOS widget previews now fail with a clear error. (178635433)
-- Fixed a crash that could occur when building a preview after the workspace closes. (183679367)
-- Fixed excessive processing time for source files that contain long operator chains. (184132564)
-- Fixed an issue where previews refreshed unnecessarily when an Xcode project or workspace had not changed. (187278576) (FB24753484)
-- Previews now refresh when asset catalog contents change on disk. (187456273) (FB24785391)
-- Fixed an issue where the RenderPreview MCP tool could report no previews before they finished loading. (188424749)
-- Fixed an issue where the RenderPreview MCP tool could render a different preview than the one requested. (188817121)
-- Fixed a crash that could occur when changing code while in the Resizable Canvas mode. (189463909)
-
-### Simulator
-
-#### Resolved Issues in Xcode 27.3 Beta
-
-- Fixed: Simulator runtimes might be inaccessible to users who are in the `daemon` group. (User accounts should not be added to the `daemon` group.) (190649396)
-
 ### Swift Testing
 
-#### New Features in Xcode 27.3 Beta
+#### New Features
 
 - Xcode now supports writing UI tests with Swift Testing and `XCUIAutomation`. (95593221)
 
 ### UI Automation
 
-#### New Features in Xcode 27.3 Beta
+#### New Features
 
 - `XCUIAutomation` supports setting the hinge angle on iPhone Duo with a new `XCUIHinge` class. (187479559)
 
 ### Xcode AEA
 
-#### New Features in Xcode 27.3 Beta
+#### New Features
 
 - Xcode is now available as an Apple Encrypted Archive (`.aea`). If you’re installing Xcode from the command line, use `archiveutil extractXcodeAEA` to extract the Xcode archive.
 

@@ -26,6 +26,11 @@ init(id: Int, time: CMTime, duration: CMTime, offset: CMTime? = nil)
 - `duration`: The duration of this command during playback.
 - `offset`: The offset from the start time of this command.
 
+## See Also
+
+### Initializers
+- [init(from: any Decoder) throws](./init%28from%29.md)
+
 
 ---
 

@@ -2,11 +2,11 @@
   "hashes": {
     "https://developer.apple.com/documentation/XCUIAutomation": {
       "file_path": "documentation/XCUIAutomation/XCUIAutomation.md",
-      "hash": "1fd12fde73e26946f5d1363d833fd64d5411f908a5d0be23702235e0532412b9"
+      "hash": "041efac75f4eaa8ee5fa07ddb8d20a4894b35c3b1b1f3e50898272bd31897ab7"
     },
     "https://developer.apple.com/documentation/xcuiautomation/recording-ui-automation-for-testing": {
       "file_path": "documentation/XCUIAutomation/recording-ui-automation-for-testing.md",
-      "hash": "d8d530fd4ecf4fdc5c5c4139f1ee88714fe9a022d970d7b79dcc51a020a5e351"
+      "hash": "9dc02e080a52c4f380c0ada11ae3b4ff2815105bfa4be0f17296ee82c54e1c77"
     },
     "https://developer.apple.com/documentation/xcuiautomation/xcui_deprecated_with_direct_replacement": {
       "file_path": "documentation/XCUIAutomation/xcui_deprecated_with_direct_replacement.md",
@@ -318,7 +318,7 @@
     },
     "https://developer.apple.com/documentation/xcuiautomation/xcuidevice": {
       "file_path": "documentation/XCUIAutomation/xcuidevice.md",
-      "hash": "a8921950355c4d4274f79e1bac0365d31eef245949a1ef3ec9a7581805741cef"
+      "hash": "e730f9150d3f21754222086193925e7e844d654ad8d5cfb783d3dbe4ae1a2656"
     },
     "https://developer.apple.com/documentation/xcuiautomation/xcuidevice/appearance-swift.enum": {
       "file_path": "documentation/XCUIAutomation/xcuidevice/appearance-swift.enum.md",
@@ -342,7 +342,7 @@
     },
     "https://developer.apple.com/documentation/xcuiautomation/xcuidevice/appearance-swift.property": {
       "file_path": "documentation/XCUIAutomation/xcuidevice/appearance-swift.property.md",
-      "hash": "68bb97e6d7e9e58f881b0dda1270d463254c52f2a4fbbfdd0c9c49aeee25b17e"
+      "hash": "9108f35f52cb54e650683bd734028212903f9a6df2d1179b308155bb1b1a4cc5"
     },
     "https://developer.apple.com/documentation/xcuiautomation/xcuidevice/button": {
       "file_path": "documentation/XCUIAutomation/xcuidevice/button.md",
@@ -386,11 +386,11 @@
     },
     "https://developer.apple.com/documentation/xcuiautomation/xcuidevice/location": {
       "file_path": "documentation/XCUIAutomation/xcuidevice/location.md",
-      "hash": "27afa1b54e08283b544b69c1ec522b4777ea36eae951246ff04aaa5c2aec7cf5"
+      "hash": "33198af60d383f1132de9d513e4d833c54f1b641d82b8d6c8023cccc08d4d4cd"
     },
     "https://developer.apple.com/documentation/xcuiautomation/xcuidevice/orientation": {
       "file_path": "documentation/XCUIAutomation/xcuidevice/orientation.md",
-      "hash": "0ba0c66fd7324482866d5bd22109adf0671ebf5e9e2f306e8e522fc672e20bef"
+      "hash": "1f538f19450d98fab7ca6daef32fc28574e37ee793b9e6d7acd81d6550917729"
     },
     "https://developer.apple.com/documentation/xcuiautomation/xcuidevice/perform(handgesture:)": {
       "file_path": "documentation/XCUIAutomation/xcuidevice/perform(handgesture).md",
@@ -1142,7 +1142,7 @@
     },
     "https://developer.apple.com/documentation/xcuiautomation/xcuielementquery": {
       "file_path": "documentation/XCUIAutomation/xcuielementquery.md",
-      "hash": "312ddf04baccfa3cb5608095bed31a3c91e1c8067f7c5497d8db2d6ace84a5e3"
+      "hash": "00853be1f951b708632aa7ef1a71a84a9bc0219f70d2d77af5d579f6acf2479d"
     },
     "https://developer.apple.com/documentation/xcuiautomation/xcuielementquery/allelementsboundbyaccessibilityelement": {
       "file_path": "documentation/XCUIAutomation/xcuielementquery/allelementsboundbyaccessibilityelement.md",
@@ -2022,7 +2022,7 @@
     },
     "https://developer.apple.com/documentation/xcuiautomation/xcuiscreenshot": {
       "file_path": "documentation/XCUIAutomation/xcuiscreenshot.md",
-      "hash": "16cbb2daaf152845a13822ae1438382ab7fb83c0c789d22f6d3f5b5835f7e0b3"
+      "hash": "bc2d2c3f33a87200c37455b275ca31af0aa0faf81d939d64e0c93ca44cb884aa"
     },
     "https://developer.apple.com/documentation/xcuiautomation/xcuiscreenshot/image": {
       "file_path": "documentation/XCUIAutomation/xcuiscreenshot/image.md",
@@ -2162,11 +2162,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/XCUIAutomation.json": {
       "file_path": "documentation/XCUIAutomation/XCUIAutomation.md",
-      "hash": "1fd12fde73e26946f5d1363d833fd64d5411f908a5d0be23702235e0532412b9"
+      "hash": "041efac75f4eaa8ee5fa07ddb8d20a4894b35c3b1b1f3e50898272bd31897ab7"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcuiautomation/recording-ui-automation-for-testing.json": {
       "file_path": "documentation/XCUIAutomation/recording-ui-automation-for-testing.md",
-      "hash": "d8d530fd4ecf4fdc5c5c4139f1ee88714fe9a022d970d7b79dcc51a020a5e351"
+      "hash": "9dc02e080a52c4f380c0ada11ae3b4ff2815105bfa4be0f17296ee82c54e1c77"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcuiautomation/xcui_deprecated_with_direct_replacement.json": {
       "file_path": "documentation/XCUIAutomation/xcui_deprecated_with_direct_replacement.md",
@@ -2478,7 +2478,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/xcuiautomation/xcuidevice.json": {
       "file_path": "documentation/XCUIAutomation/xcuidevice.md",
-      "hash": "a8921950355c4d4274f79e1bac0365d31eef245949a1ef3ec9a7581805741cef"
+      "hash": "e730f9150d3f21754222086193925e7e844d654ad8d5cfb783d3dbe4ae1a2656"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcuiautomation/xcuidevice/appearance-swift.enum.json": {
       "file_path": "documentation/XCUIAutomation/xcuidevice/appearance-swift.enum.md",
@@ -2502,7 +2502,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/xcuiautomation/xcuidevice/appearance-swift.property.json": {
       "file_path": "documentation/XCUIAutomation/xcuidevice/appearance-swift.property.md",
-      "hash": "68bb97e6d7e9e58f881b0dda1270d463254c52f2a4fbbfdd0c9c49aeee25b17e"
+      "hash": "9108f35f52cb54e650683bd734028212903f9a6df2d1179b308155bb1b1a4cc5"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcuiautomation/xcuidevice/button.json": {
       "file_path": "documentation/XCUIAutomation/xcuidevice/button.md",
@@ -2546,11 +2546,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/xcuiautomation/xcuidevice/location.json": {
       "file_path": "documentation/XCUIAutomation/xcuidevice/location.md",
-      "hash": "27afa1b54e08283b544b69c1ec522b4777ea36eae951246ff04aaa5c2aec7cf5"
+      "hash": "33198af60d383f1132de9d513e4d833c54f1b641d82b8d6c8023cccc08d4d4cd"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcuiautomation/xcuidevice/orientation.json": {
       "file_path": "documentation/XCUIAutomation/xcuidevice/orientation.md",
-      "hash": "0ba0c66fd7324482866d5bd22109adf0671ebf5e9e2f306e8e522fc672e20bef"
+      "hash": "1f538f19450d98fab7ca6daef32fc28574e37ee793b9e6d7acd81d6550917729"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcuiautomation/xcuidevice/perform(handgesture:).json": {
       "file_path": "documentation/XCUIAutomation/xcuidevice/perform(handgesture).md",
@@ -3302,7 +3302,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/xcuiautomation/xcuielementquery.json": {
       "file_path": "documentation/XCUIAutomation/xcuielementquery.md",
-      "hash": "312ddf04baccfa3cb5608095bed31a3c91e1c8067f7c5497d8db2d6ace84a5e3"
+      "hash": "00853be1f951b708632aa7ef1a71a84a9bc0219f70d2d77af5d579f6acf2479d"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcuiautomation/xcuielementquery/allelementsboundbyaccessibilityelement.json": {
       "file_path": "documentation/XCUIAutomation/xcuielementquery/allelementsboundbyaccessibilityelement.md",
@@ -4182,7 +4182,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/xcuiautomation/xcuiscreenshot.json": {
       "file_path": "documentation/XCUIAutomation/xcuiscreenshot.md",
-      "hash": "16cbb2daaf152845a13822ae1438382ab7fb83c0c789d22f6d3f5b5835f7e0b3"
+      "hash": "bc2d2c3f33a87200c37455b275ca31af0aa0faf81d939d64e0c93ca44cb884aa"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcuiautomation/xcuiscreenshot/image.json": {
       "file_path": "documentation/XCUIAutomation/xcuiscreenshot/image.md",

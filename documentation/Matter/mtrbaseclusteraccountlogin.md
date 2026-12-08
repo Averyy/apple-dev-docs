@@ -28,6 +28,7 @@ class MTRBaseClusterAccountLogin
 ### Initializers
 - [init?(device: MTRBaseDevice, endpoint: UInt16, queue: dispatch_queue_t)](./mtrbaseclusteraccountlogin/init%28device,endpoint,queue%29.md)
 - [init?(device: MTRBaseDevice, endpointID: NSNumber, queue: dispatch_queue_t)](./mtrbaseclusteraccountlogin/init%28device,endpointid,queue%29.md)
+  For all instance methods (reads, writes, commands) that take a completion, the completion will be called on the provided queue.
 ### Instance Methods
 - [func getSetupPIN(with: MTRAccountLoginClusterGetSetupPINParams, completion: (MTRAccountLoginClusterGetSetupPINResponseParams?, (any Error)?) -> Void)](./mtrbaseclusteraccountlogin/getsetuppin%28with,completion%29.md)
 - [func getSetupPIN(with: MTRAccountLoginClusterGetSetupPINParams, completionHandler: (MTRAccountLoginClusterGetSetupPINResponseParams?, (any Error)?) -> Void)](./mtrbaseclusteraccountlogin/getsetuppin%28with,completionhandler%29.md)

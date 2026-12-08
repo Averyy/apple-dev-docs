@@ -83,6 +83,12 @@ Because floating-point types such as `Float` and `Double` are their own `Stride`
 - [let upperBound: Bound](./range/upperbound.md)
   The range’s upper bound.
 ### Checking for Containment
+- [func contains(Bound) -> Bool](./range/contains%28_%29-76nb4.md)
+  Returns a Boolean value indicating whether the given element is contained within the range.
+- [func contains(ClosedRange<Bound>) -> Bool](./range/contains%28_%29-680jp.md)
+  Returns a Boolean value indicating whether the given closed range is contained within this range.
+- [func contains(Range<Bound>) -> Bool](./range/contains%28_%29-4xxju.md)
+  Returns a Boolean value indicating whether the given range is contained within this range.
 - [static func ~= (Self, Self.Bound) -> Bool](./range/tildeeq%28_,_%29.md)
   Returns a Boolean value indicating whether a value is included in a range.
 ### Clamping a Range
@@ -130,12 +136,6 @@ Because floating-point types such as `Float` and `Double` are their own `Stride`
 - [init?<R, S>(R, in: S)](./range/init%28_,in%29-75xo3.md)
 - [init?<S>(AttributedString.MarkdownSourcePosition, in: S)](./range/init%28_,in%29-9vre5.md)
 ### Instance Methods
-- [func contains(Range<Bound>) -> Bool](./range/contains%28_%29-4xxju.md)
-  Returns a Boolean value indicating whether the given range is contained within this range.
-- [func contains(ClosedRange<Bound>) -> Bool](./range/contains%28_%29-680jp.md)
-  Returns a Boolean value indicating whether the given closed range is contained within this range.
-- [func contains(Bound) -> Bool](./range/contains%28_%29-76nb4.md)
-  Returns a Boolean value indicating whether the given element is contained within the range.
 - [func formatted() -> String](./range/formatted%28%29.md)
   Formats the date range as an interval.
 - [func formatted<S>(S) -> S.FormatOutput](./range/formatted%28_%29.md)

@@ -29,6 +29,7 @@ class MTRMetricData
 - [var duration: NSNumber?](./mtrmetricdata/duration.md)
 - [var errorCode: NSNumber?](./mtrmetricdata/errorcode.md)
 - [var value: NSNumber?](./mtrmetricdata/value.md)
+  Value for the metric data. The value may be nil depending on the event emitted.
 
 ## Relationships
 

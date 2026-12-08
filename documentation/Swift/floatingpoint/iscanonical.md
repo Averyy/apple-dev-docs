@@ -30,6 +30,24 @@ The [IEEE 754 specification](http://ieeexplore.ieee.org/servlet/opac?punumber=46
 - On i386 and x86_64, `Float80` has a number of non-canonical encodings. “Pseudo-NaNs”, “pseudo-infinities”, and “unnormals” are interpreted as non-canonical NaN encodings. “Pseudo-denormals” are interpreted as non-canonical encodings of subnormal values.
 - Decimal floating-point types admit a large number of non-canonical encodings. Consult the IEEE 754 standard for additional details.
 
+## See Also
+
+### Querying a floating point value’s state
+- [var isFinite: Bool](./isfinite.md)
+  A Boolean value indicating whether this instance is finite.
+- [var isInfinite: Bool](./isinfinite.md)
+  A Boolean value indicating whether the instance is infinite.
+- [var isNaN: Bool](./isnan.md)
+  A Boolean value indicating whether the instance is NaN (“not a number”).
+- [var isNormal: Bool](./isnormal.md)
+  A Boolean value indicating whether this instance is normal.
+- [var isSignalingNaN: Bool](./issignalingnan.md)
+  A Boolean value indicating whether the instance is a signaling NaN.
+- [var isSubnormal: Bool](./issubnormal.md)
+  A Boolean value indicating whether the instance is subnormal.
+- [var isZero: Bool](./iszero.md)
+  A Boolean value indicating whether the instance is equal to zero.
+
 
 ---
 

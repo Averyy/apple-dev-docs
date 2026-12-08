@@ -4,6 +4,8 @@
 **Kind**: case  
 **Role**: Enumeration Case
 
+Encountered invalid ticket during secure download creation.
+
 **Availability**:
 - Mac Catalyst 13.0+
 - macOS 10.0+

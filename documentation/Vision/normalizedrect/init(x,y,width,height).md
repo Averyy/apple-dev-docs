@@ -26,7 +26,7 @@ init(x: CGFloat, y: CGFloat, width: CGFloat, height: CGFloat)
 - `x`: The x-coordinate of the rectangle’s lower-left corner.
 - `y`: The y-coordinate of the rectangle’s lower-left corner.
 - `width`: The width of the rectangle.
-- `height`: The hight of the rectangle.
+- `height`: The height of the rectangle.
 
 ## See Also
 

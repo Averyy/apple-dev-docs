@@ -27,6 +27,7 @@ protocol MTRDeviceControllerClientProtocol : NSObjectProtocol
 
 ### Instance Methods
 - [func handleReport(withController: Any?, nodeId: UInt64, values: Any?, error: (any Error)?)](./mtrdevicecontrollerclientprotocol/handlereport%28withcontroller,nodeid,values,error%29.md)
+  Handles a report received by a device controller
 
 ## Relationships
 

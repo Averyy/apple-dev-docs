@@ -2742,7 +2742,7 @@
     },
     "https://developer.apple.com/documentation/vision/normalizedrect/init(x:y:width:height:)": {
       "file_path": "documentation/Vision/normalizedrect/init(x,y,width,height).md",
-      "hash": "9e0e78e07973210b550f83057aefde36ceec507a689383edd07df1855394f131"
+      "hash": "621e8ad662aae36eafdefa162dae4ac6ddcdd9268e183cf61fad40661b7bc8c2"
     },
     "https://developer.apple.com/documentation/vision/normalizedrect/origin": {
       "file_path": "documentation/Vision/normalizedrect/origin.md",
@@ -10386,7 +10386,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/vision/normalizedrect/init(x:y:width:height:).json": {
       "file_path": "documentation/Vision/normalizedrect/init(x,y,width,height).md",
-      "hash": "9e0e78e07973210b550f83057aefde36ceec507a689383edd07df1855394f131"
+      "hash": "621e8ad662aae36eafdefa162dae4ac6ddcdd9268e183cf61fad40661b7bc8c2"
     },
     "https://developer.apple.com/tutorials/data/documentation/vision/normalizedrect/origin.json": {
       "file_path": "documentation/Vision/normalizedrect/origin.md",

@@ -150,7 +150,7 @@ if amountOwed > 0 {
 
 ## See Also
 
-### Data Flow and Control Flow
+### Data flow and control flow
 - [Maintaining State in Your Apps](./maintaining-state-in-your-apps.md)
   Use enumerations to capture and track the state of your app.
 

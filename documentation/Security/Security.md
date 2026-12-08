@@ -128,7 +128,6 @@ As shown in the image below, you can also use lower level cryptographic resource
 - [let kSecPolicyAppleIPSecServer: CFString](./ksecpolicyappleipsecserver.md)
 - [let kSecPolicyAppleSSLClient: CFString](./ksecpolicyapplesslclient.md)
 - [let kSecPolicyAppleSSLServer: CFString](./ksecpolicyapplesslserver.md)
-- [let kSecQWACTLSBindingErrorDomain: CFString](./ksecqwactlsbindingerrordomain.md)
 - [let kSecTrustQCStatements: CFString](./ksectrustqcstatements.md)
 - [let kSecTrustQWACValidation: CFString](./ksectrustqwacvalidation.md)
 - [CSSMOID_HYBRID_COMPOSITE_MLDSA87_RSA3072_WithSHA512](./cssmoid_hybrid_composite_mldsa87_rsa3072_withsha512.md)
@@ -136,20 +135,9 @@ As shown in the image below, you can also use lower level cryptographic resource
 - [kSecPolicyAppleQWACTLSBinding](./ksecpolicyappleqwactlsbinding.md)
 ### Functions
 - [func SecIdentityCreate(CFAllocator?, SecCertificate, SecKey) -> SecIdentity?](./secidentitycreate%28_,_,_%29.md)
-- [func SecTrustCreateAndVerifyQWACTLSBinding(CFData, SecTrust, UnsafeMutablePointer<CFError?>?) -> SecTrust?](./sectrustcreateandverifyqwactlsbinding%28_,_,_%29.md)
 - [func sec_protocol_metadata_copy_negotiated_protocol(sec_protocol_metadata_t) -> UnsafePointer<CChar>?](./sec_protocol_metadata_copy_negotiated_protocol%28_%29.md)
 - [func sec_protocol_metadata_copy_server_name(sec_protocol_metadata_t) -> UnsafePointer<CChar>?](./sec_protocol_metadata_copy_server_name%28_%29.md)
 - [SecPolicyCreateQWACTLSBinding](./secpolicycreateqwactlsbinding.md)
-### Type Aliases
-- [typealias CE_DataType](./ce_datatype-swift.typealias.md)
-- [typealias CE_ExtendedKeyUsage](./ce_extendedkeyusage-swift.typealias.md)
-- [typealias CE_GeneralNameType](./ce_generalnametype-swift.typealias.md)
-### Enumerations
-- [enum SecQWACTLSBindingError](./secqwactlsbindingerror.md)
-- [CE_DataType](./ce_datatype-c.enum.md)
-- [CE_GeneralNameType](./ce_generalnametype-c.enum.md)
-### Structures
-- [CE_ExtendedKeyUsage](./ce_extendedkeyusage-c.struct.md)
 ### Macros
 - [CSSMACI](./cssmaci.md)
 - [CSSMAPI](./cssmapi.md)
@@ -160,11 +148,6 @@ As shown in the image below, you can also use lower level cryptographic resource
 - [CSSMSPI](./cssmspi.md)
 - [CSSMTPI](./cssmtpi.md)
 - [SEC_SWIFT_SENDABLE](./sec_swift_sendable.md)
-### Enumeration Cases
-- [errSecureDownloadInvalidDownload](./errsecuredownloadinvaliddownload.md)
-- [errSecureDownloadInvalidTicket](./errsecuredownloadinvalidticket.md)
-- [kAuthorizationCallbacksVersion](./kauthorizationcallbacksversion.md)
-- [kAuthorizationPluginInterfaceVersion](./kauthorizationplugininterfaceversion.md)
 
 
 ---

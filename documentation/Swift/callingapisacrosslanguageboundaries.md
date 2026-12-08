@@ -20,7 +20,7 @@ Before you run the sample code project in Xcode, ensure you’re using macOS 14.
 
 ## See Also
 
-### Language Interoperability with C++
+### Language interoperability with C++
 - [Mixing Languages in an Xcode project](./mixinglanguagesinanxcodeproject.md)
   Use C++ APIs in Swift – and Swift APIs in C++ – in a single framework target, and consume the framework’s APIs in a separate app target.
 

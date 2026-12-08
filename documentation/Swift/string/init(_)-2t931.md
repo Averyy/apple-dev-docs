@@ -45,6 +45,8 @@ The `adjective` constant is created by calling this initializer with a slice of 
 ### Working with String Views
 - [var unicodeScalars: String.UnicodeScalarView](./unicodescalars.md)
   The string’s value represented as a collection of Unicode scalar values.
+- [typealias UnicodeScalarIndex](./unicodescalarindex.md)
+  The index type for a string’s `unicodeScalars` view.
 - [init(Substring.UnicodeScalarView)](./init%28_%29-11jx3.md)
   Creates a String having the given content.
 - [var utf16: String.UTF16View](./utf16.md)

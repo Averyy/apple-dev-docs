@@ -146,10 +146,16 @@ let token = center.addObserver(of: exampleSubject, for: .eventDidOccur) { ... }
 - [static var didEnterBackground: NotificationCenter.BaseMessageIdentifier<UIApplication.DidEnterBackgroundMessage>](./messageidentifier/didenterbackground-1u5sm.md)
 - [static var willEnterForeground: NotificationCenter.BaseMessageIdentifier<UIApplication.WillEnterForegroundMessage>](./messageidentifier/willenterforeground-95zi8.md)
 - [static var willResignActive: NotificationCenter.BaseMessageIdentifier<UIApplication.WillResignActiveMessage>](./messageidentifier/willresignactive-4rf2p.md)
+- [static var willTerminate: NotificationCenter.BaseMessageIdentifier<UIApplication.WillTerminateMessage>](./messageidentifier/willterminate-1u238.md)
+- [static var willTerminate: NotificationCenter.BaseMessageIdentifier<NSApplication.WillTerminateMessage>](./messageidentifier/willterminate-7lu3s.md)
 - [static var didReceiveMemoryWarning: NotificationCenter.BaseMessageIdentifier<UIApplication.DidReceiveMemoryWarningMessage>](./messageidentifier/didreceivememorywarning.md)
 - [static var significantTimeChange: NotificationCenter.BaseMessageIdentifier<UIApplication.SignificantTimeChangeMessage>](./messageidentifier/significanttimechange.md)
 - [static var backgroundRefreshStatusDidChange: NotificationCenter.BaseMessageIdentifier<UIApplication.BackgroundRefreshStatusDidChangeMessage>](./messageidentifier/backgroundrefreshstatusdidchange.md)
 - [static var userDidTakeScreenshot: NotificationCenter.BaseMessageIdentifier<UIApplication.UserDidTakeScreenshotMessage>](./messageidentifier/userdidtakescreenshot.md)
+- [static var protectedDataDidBecomeAvailable: NotificationCenter.BaseMessageIdentifier<UIApplication.ProtectedDataDidBecomeAvailableMessage>](./messageidentifier/protecteddatadidbecomeavailable-6h44m.md)
+- [static var protectedDataDidBecomeAvailable: NotificationCenter.BaseMessageIdentifier<NSApplication.ProtectedDataDidBecomeAvailableMessage>](./messageidentifier/protecteddatadidbecomeavailable-3di2c.md)
+- [static var protectedDataWillBecomeUnavailable: NotificationCenter.BaseMessageIdentifier<UIApplication.ProtectedDataWillBecomeUnavailableMessage>](./messageidentifier/protecteddatawillbecomeunavailable-3n08h.md)
+- [static var protectedDataWillBecomeUnavailable: NotificationCenter.BaseMessageIdentifier<NSApplication.ProtectedDataWillBecomeUnavailableMessage>](./messageidentifier/protecteddatawillbecomeunavailable-1izcs.md)
 ### Identifying UIKit content size messages
 - [static var contentSizeCategoryDidChange: NotificationCenter.BaseMessageIdentifier<UIContentSizeCategory.DidChangeMessage>](./messageidentifier/contentsizecategorydidchange.md)
 ### Identifying UIKIt device messages
@@ -174,6 +180,11 @@ let token = center.addObserver(of: exampleSubject, for: .eventDidOccur) { ... }
 - [static var modeDidChange: NotificationCenter.BaseMessageIdentifier<UIScreen.ModeDidChangeMessage>](./messageidentifier/modedidchange.md)
 - [static var capturedDidChange: NotificationCenter.BaseMessageIdentifier<UIScreen.CapturedDidChangeMessage>](./messageidentifier/captureddidchange.md)
 - [static var referenceDisplayModeStatusDidChange: NotificationCenter.BaseMessageIdentifier<UIScreen.ReferenceDisplayModeStatusDidChangeMessage>](./messageidentifier/referencedisplaymodestatusdidchange.md)
+### Identifying UIKit table messages
+- [static var selectionDidChange: NotificationCenter.BaseMessageIdentifier<UITableView.SelectionDidChangeMessage>](./messageidentifier/selectiondidchange-2akj4.md)
+- [static var selectionDidChange: NotificationCenter.BaseMessageIdentifier<NSComboBox.SelectionDidChangeMessage>](./messageidentifier/selectiondidchange-72x2p.md)
+- [static var selectionDidChange: NotificationCenter.BaseMessageIdentifier<NSTableView.SelectionDidChangeMessage>](./messageidentifier/selectiondidchange-676mh.md)
+- [static var selectionDidChange: NotificationCenter.BaseMessageIdentifier<NSOutlineView.SelectionDidChangeMessage>](./messageidentifier/selectiondidchange-7qmnc.md)
 ### Identifying UIKit text field messages
 - [static var textDidBeginEditing: NotificationCenter.BaseMessageIdentifier<UITextField.TextDidBeginEditingMessage>](./messageidentifier/textdidbeginediting-7lt1k.md)
 - [static var textDidChange: NotificationCenter.BaseMessageIdentifier<UITextField.TextDidChangeMessage>](./messageidentifier/textdidchange-9363k.md)
@@ -187,8 +198,14 @@ let token = center.addObserver(of: exampleSubject, for: .eventDidOccur) { ... }
 ### Identifying UIKit view controller messages
 - [static var didBecomeVisible: NotificationCenter.BaseMessageIdentifier<UIWindow.DidBecomeVisibleMessage>](./messageidentifier/didbecomevisible.md)
 - [static var didBecomeHidden: NotificationCenter.BaseMessageIdentifier<UIWindow.DidBecomeHiddenMessage>](./messageidentifier/didbecomehidden.md)
+- [static var didBecomeKey: NotificationCenter.BaseMessageIdentifier<UIWindow.DidBecomeKeyMessage>](./messageidentifier/didbecomekey-6kgub.md)
+- [static var didBecomeKey: NotificationCenter.BaseMessageIdentifier<NSWindow.DidBecomeKeyMessage>](./messageidentifier/didbecomekey-3qijm.md)
+- [static var didResignKey: NotificationCenter.BaseMessageIdentifier<UIWindow.DidResignKeyMessage>](./messageidentifier/didresignkey-11hzh.md)
+- [static var didResignKey: NotificationCenter.BaseMessageIdentifier<NSWindow.DidResignKeyMessage>](./messageidentifier/didresignkey-2dgp0.md)
 - [static var showDetailTargetDidChange: NotificationCenter.BaseMessageIdentifier<UIViewController.ShowDetailTargetDidChangeMessage>](./messageidentifier/showdetailtargetdidchange.md)
 ### Identifying UIKit focus messages
+- [static var didUpdate: NotificationCenter.BaseMessageIdentifier<UIFocusSystem.DidUpdateMessage>](./messageidentifier/didupdate-p3fm.md)
+- [static var didUpdate: NotificationCenter.BaseMessageIdentifier<NSWindow.DidUpdateMessage>](./messageidentifier/didupdate-vu3m.md)
 - [static var movementDidFail: NotificationCenter.BaseMessageIdentifier<UIFocusSystem.MovementDidFailMessage>](./messageidentifier/movementdidfail.md)
 ### Identifying UIKit pointer lock state messages
 - [static var didChange: NotificationCenter.BaseMessageIdentifier<UIPointerLockState.DidChangeMessage>](./messageidentifier/didchange-7wty5.md)
@@ -251,8 +268,6 @@ let token = center.addObserver(of: exampleSubject, for: .eventDidOccur) { ... }
 - [static var didBecomeCurrent: NotificationCenter.BaseMessageIdentifier<GCMouse.DidBecomeCurrentMessage>](./messageidentifier/didbecomecurrent-9zfc.md)
   The identifier of the message that posts after a mouse becomes the most recently used mouse.
 - [static var didBecomeInactive: NotificationCenter.BaseMessageIdentifier<AVAudioSession.DidBecomeInactiveMessage>](./messageidentifier/didbecomeinactive.md)
-- [static var didBecomeKey: NotificationCenter.BaseMessageIdentifier<NSWindow.DidBecomeKeyMessage>](./messageidentifier/didbecomekey-3qijm.md)
-- [static var didBecomeKey: NotificationCenter.BaseMessageIdentifier<UIWindow.DidBecomeKeyMessage>](./messageidentifier/didbecomekey-6kgub.md)
 - [static var didBecomeMain: NotificationCenter.BaseMessageIdentifier<NSWindow.DidBecomeMainMessage>](./messageidentifier/didbecomemain.md)
 - [static var didBeginEditing: NotificationCenter.BaseMessageIdentifier<NSTextView.DidBeginEditingMessage>](./messageidentifier/didbeginediting.md)
 - [static var didBeginTracking: NotificationCenter.BaseMessageIdentifier<NSMenu.DidBeginTrackingMessage>](./messageidentifier/didbegintracking.md)
@@ -324,8 +339,6 @@ let token = center.addObserver(of: exampleSubject, for: .eventDidOccur) { ... }
 - [static var didRemoveItem: NotificationCenter.BaseMessageIdentifier<NSToolbar.DidRemoveItemMessage>](./messageidentifier/didremoveitem-4hapv.md)
 - [static var didRemoveItem: NotificationCenter.BaseMessageIdentifier<NSMenu.DidRemoveItemMessage>](./messageidentifier/didremoveitem-bimz.md)
 - [static var didResignActive: NotificationCenter.BaseMessageIdentifier<NSApplication.DidResignActiveMessage>](./messageidentifier/didresignactive.md)
-- [static var didResignKey: NotificationCenter.BaseMessageIdentifier<UIWindow.DidResignKeyMessage>](./messageidentifier/didresignkey-11hzh.md)
-- [static var didResignKey: NotificationCenter.BaseMessageIdentifier<NSWindow.DidResignKeyMessage>](./messageidentifier/didresignkey-2dgp0.md)
 - [static var didResignMain: NotificationCenter.BaseMessageIdentifier<NSWindow.DidResignMainMessage>](./messageidentifier/didresignmain.md)
 - [static var didResize: NotificationCenter.BaseMessageIdentifier<NSWindow.DidResizeMessage>](./messageidentifier/didresize.md)
 - [static var didResizeSubviews: NotificationCenter.BaseMessageIdentifier<NSSplitView.DidResizeSubviewsMessage>](./messageidentifier/didresizesubviews.md)
@@ -339,8 +352,6 @@ let token = center.addObserver(of: exampleSubject, for: .eventDidOccur) { ... }
 - [static var didStopBeingCurrent: NotificationCenter.BaseMessageIdentifier<GCController.DidStopBeingCurrentMessage>](./messageidentifier/didstopbeingcurrent-9pdq9.md)
   The identifier of the message that posts after a game controller stops being longer the most recently used controller.
 - [static var didUnhide: NotificationCenter.BaseMessageIdentifier<NSApplication.DidUnhideMessage>](./messageidentifier/didunhide.md)
-- [static var didUpdate: NotificationCenter.BaseMessageIdentifier<UIFocusSystem.DidUpdateMessage>](./messageidentifier/didupdate-p3fm.md)
-- [static var didUpdate: NotificationCenter.BaseMessageIdentifier<NSWindow.DidUpdateMessage>](./messageidentifier/didupdate-vu3m.md)
 - [static var didUpdateWindows: NotificationCenter.BaseMessageIdentifier<NSApplication.DidUpdateWindowsMessage>](./messageidentifier/didupdatewindows.md)
 - [static var displayGenlockModeChanged: NotificationCenter.BaseMessageIdentifier<CMClock.DisplayGenlockModeChangedMessage>](./messageidentifier/displaygenlockmodechanged.md)
   Identifies `CMClock/DisplayGenlockModeChangedMessage`.
@@ -355,10 +366,6 @@ let token = center.addObserver(of: exampleSubject, for: .eventDidOccur) { ... }
 - [static var keyboardSelectionDidChange: NotificationCenter.BaseMessageIdentifier<NSTextInputContext.KeyboardSelectionDidChangeMessage>](./messageidentifier/keyboardselectiondidchange.md)
 - [static var objectsDidChange: NotificationCenter.BaseMessageIdentifier<NSManagedObjectContext.ObjectsDidChangeMessage>](./messageidentifier/objectsdidchange.md)
 - [static var preferredScrollerStyleDidChange: NotificationCenter.BaseMessageIdentifier<NSScroller.PreferredScrollerStyleDidChangeMessage>](./messageidentifier/preferredscrollerstyledidchange.md)
-- [static var protectedDataDidBecomeAvailable: NotificationCenter.BaseMessageIdentifier<NSApplication.ProtectedDataDidBecomeAvailableMessage>](./messageidentifier/protecteddatadidbecomeavailable-3di2c.md)
-- [static var protectedDataDidBecomeAvailable: NotificationCenter.BaseMessageIdentifier<UIApplication.ProtectedDataDidBecomeAvailableMessage>](./messageidentifier/protecteddatadidbecomeavailable-6h44m.md)
-- [static var protectedDataWillBecomeUnavailable: NotificationCenter.BaseMessageIdentifier<NSApplication.ProtectedDataWillBecomeUnavailableMessage>](./messageidentifier/protecteddatawillbecomeunavailable-1izcs.md)
-- [static var protectedDataWillBecomeUnavailable: NotificationCenter.BaseMessageIdentifier<UIApplication.ProtectedDataWillBecomeUnavailableMessage>](./messageidentifier/protecteddatawillbecomeunavailable-3n08h.md)
 - [static var radioAccessTechnologyDidChange: NotificationCenter.BaseMessageIdentifier<CTTelephonyNetworkInfo.RadioAccessTechnologyDidChangeMessage>](./messageidentifier/radioaccesstechnologydidchange.md)
 - [static var registrationsChanged: NotificationCenter.BaseMessageIdentifier<AVAudioUnitComponentManager.RegistrationsChangedMessage>](./messageidentifier/registrationschanged.md)
 - [static var registryDidChange: NotificationCenter.BaseMessageIdentifier<NSImageRep.RegistryDidChangeMessage>](./messageidentifier/registrydidchange.md)
@@ -366,10 +373,6 @@ let token = center.addObserver(of: exampleSubject, for: .eventDidOccur) { ... }
 - [static var resumptionRecommendation: NotificationCenter.BaseMessageIdentifier<AVAudioSession.ResumptionRecommendationMessage>](./messageidentifier/resumptionrecommendation.md)
 - [static var rowsDidChange: NotificationCenter.BaseMessageIdentifier<NSRuleEditor.RowsDidChangeMessage>](./messageidentifier/rowsdidchange.md)
 - [static var selectedAlternativeString: NotificationCenter.BaseMessageIdentifier<NSTextAlternatives.SelectedAlternativeStringMessage>](./messageidentifier/selectedalternativestring.md)
-- [static var selectionDidChange: NotificationCenter.BaseMessageIdentifier<UITableView.SelectionDidChangeMessage>](./messageidentifier/selectiondidchange-2akj4.md)
-- [static var selectionDidChange: NotificationCenter.BaseMessageIdentifier<NSTableView.SelectionDidChangeMessage>](./messageidentifier/selectiondidchange-676mh.md)
-- [static var selectionDidChange: NotificationCenter.BaseMessageIdentifier<NSComboBox.SelectionDidChangeMessage>](./messageidentifier/selectiondidchange-72x2p.md)
-- [static var selectionDidChange: NotificationCenter.BaseMessageIdentifier<NSOutlineView.SelectionDidChangeMessage>](./messageidentifier/selectiondidchange-7qmnc.md)
 - [static var selectionIsChanging: NotificationCenter.BaseMessageIdentifier<NSComboBox.SelectionIsChangingMessage>](./messageidentifier/selectionischanging-2i647.md)
 - [static var selectionIsChanging: NotificationCenter.BaseMessageIdentifier<NSTableView.SelectionIsChangingMessage>](./messageidentifier/selectionischanging-5u4tc.md)
 - [static var selectionIsChanging: NotificationCenter.BaseMessageIdentifier<NSOutlineView.SelectionIsChangingMessage>](./messageidentifier/selectionischanging-abh0.md)
@@ -411,8 +414,6 @@ let token = center.addObserver(of: exampleSubject, for: .eventDidOccur) { ... }
 - [static var willStartLiveMagnify: NotificationCenter.BaseMessageIdentifier<NSScrollView.WillStartLiveMagnifyMessage>](./messageidentifier/willstartlivemagnify.md)
 - [static var willStartLiveResize: NotificationCenter.BaseMessageIdentifier<NSWindow.WillStartLiveResizeMessage>](./messageidentifier/willstartliveresize.md)
 - [static var willStartLiveScroll: NotificationCenter.BaseMessageIdentifier<NSScrollView.WillStartLiveScrollMessage>](./messageidentifier/willstartlivescroll.md)
-- [static var willTerminate: NotificationCenter.BaseMessageIdentifier<UIApplication.WillTerminateMessage>](./messageidentifier/willterminate-1u238.md)
-- [static var willTerminate: NotificationCenter.BaseMessageIdentifier<NSApplication.WillTerminateMessage>](./messageidentifier/willterminate-7lu3s.md)
 - [static var willUnhide: NotificationCenter.BaseMessageIdentifier<NSApplication.WillUnhideMessage>](./messageidentifier/willunhide.md)
 - [static var willUpdateWindows: NotificationCenter.BaseMessageIdentifier<NSApplication.WillUpdateWindowsMessage>](./messageidentifier/willupdatewindows.md)
 

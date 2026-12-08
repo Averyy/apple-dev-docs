@@ -5,6 +5,8 @@
 **Role**: Instance Method  
 **Required**: Yes
 
+Get the data for the given key.  Returns nil if there is no data for the key.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+

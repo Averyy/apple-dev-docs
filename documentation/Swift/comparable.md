@@ -123,13 +123,26 @@ Note that the `>` operator provided by the standard library is used in this exam
 
 ## Topics
 
+### Comparable Requirements
+- [static func < (borrowing Self, borrowing Self) -> Bool](./comparable/op%28_,_%29-9jp4d.md)
+  Returns a Boolean value indicating whether the value of the first argument is less than that of the second argument.
+- [static func <= (borrowing Self, borrowing Self) -> Bool](./comparable/opeq%28_,_%29-buc5.md)
+  Returns a Boolean value indicating whether the value of the first argument is less than or equal to that of the second argument.
+- [static func > (borrowing Self, borrowing Self) -> Bool](./comparable/op%28_,_%29-8j02g.md)
+  Returns a Boolean value indicating whether the value of the first argument is greater than that of the second argument.
+- [static func >= (borrowing Self, borrowing Self) -> Bool](./comparable/opeq%28_,_%29-4hu01.md)
+  Returns a Boolean value indicating whether the value of the first argument is greater than or equal to that of the second argument.
 ### Range Expressions
+- [static func ..< (Self, Self) -> Range<Self>](./comparable/dotdotop%28_,_%29.md)
+  Returns a half-open range that contains its lower bound but not its upper bound.
 - [static func ... (Self, Self) -> ClosedRange<Self>](./comparable/dotdotdot%28_,_%29.md)
   Returns a closed range that contains both of its bounds.
 - [static func ... (Self) -> PartialRangeFrom<Self>](./comparable/dotdotdot%28_%29-6mvrh.md)
   Returns a partial range extending upward from a lower bound.
 - [static func ... (Self) -> PartialRangeThrough<Self>](./comparable/dotdotdot%28_%29-1quco.md)
   Returns a partial range up to, and including, its upper bound.
+- [static func ..< (Self) -> PartialRangeUpTo<Self>](./comparable/dotdotop%28_%29.md)
+  Returns a partial range up to, but not including, its upper bound.
 ### Tuple Comparison
 - [func < ((), ()) -> Bool](./op%28_,_%29-1b1cu.md)
   Returns a Boolean value indicating whether the first tuple is ordered before the second in a lexicographical ordering.
@@ -179,19 +192,6 @@ Note that the `>` operator provided by the standard library is used in this exam
   Returns a Boolean value indicating whether the first tuple is ordered after or the same as the second in a lexicographical ordering.
 - [func >= <A, B, C, D, E, F>((A, B, C, D, E, F), (A, B, C, D, E, F)) -> Bool](./opeq%28_,_%29-1n7oc.md)
   Returns a Boolean value indicating whether the first tuple is ordered after or the same as the second in a lexicographical ordering.
-### Operators
-- [static func ..< (Self) -> PartialRangeUpTo<Self>](./comparable/dotdotop%28_%29.md)
-  Returns a partial range up to, but not including, its upper bound.
-- [static func ..< (Self, Self) -> Range<Self>](./comparable/dotdotop%28_,_%29.md)
-  Returns a half-open range that contains its lower bound but not its upper bound.
-- [static func > (borrowing Self, borrowing Self) -> Bool](./comparable/op%28_,_%29-8j02g.md)
-  Returns a Boolean value indicating whether the value of the first argument is greater than that of the second argument.
-- [static func < (borrowing Self, borrowing Self) -> Bool](./comparable/op%28_,_%29-9jp4d.md)
-  Returns a Boolean value indicating whether the value of the first argument is less than that of the second argument.
-- [static func >= (borrowing Self, borrowing Self) -> Bool](./comparable/opeq%28_,_%29-4hu01.md)
-  Returns a Boolean value indicating whether the value of the first argument is greater than or equal to that of the second argument.
-- [static func <= (borrowing Self, borrowing Self) -> Bool](./comparable/opeq%28_,_%29-buc5.md)
-  Returns a Boolean value indicating whether the value of the first argument is less than or equal to that of the second argument.
 
 ## Relationships
 

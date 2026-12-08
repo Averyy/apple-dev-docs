@@ -2,7 +2,7 @@
   "hashes": {
     "https://developer.apple.com/documentation/PencilKit": {
       "file_path": "documentation/PencilKit/PencilKit.md",
-      "hash": "f584f95badfd737522092d052364c3042c10f1689a58d7e998cf906606b02ddd"
+      "hash": "bc87241aa1a58b03b09ed8fe18a0f014dc5e9ec7dfd8888d7f4db25754ba5301"
     },
     "https://developer.apple.com/documentation/pencilkit/building-a-handwriting-recognition-experience-with-pencilkit": {
       "file_path": "documentation/PencilKit/building-a-handwriting-recognition-experience-with-pencilkit.md",
@@ -10,7 +10,7 @@
     },
     "https://developer.apple.com/documentation/pencilkit/configuring-the-pencilkit-tool-picker": {
       "file_path": "documentation/PencilKit/configuring-the-pencilkit-tool-picker.md",
-      "hash": "029e96dbfe141318321c94ea15f3d5c0f2e760fda40d25b95a4da94b9665e745"
+      "hash": "8b78b1f5d941fd82e48152f4ef7b43e88c787160659ec5dd632ce58f8cdc6657"
     },
     "https://developer.apple.com/documentation/pencilkit/controlling-stroke-rendering-for-animation-and-editing": {
       "file_path": "documentation/PencilKit/controlling-stroke-rendering-for-animation-and-editing.md",
@@ -362,7 +362,7 @@
     },
     "https://developer.apple.com/documentation/pencilkit/pkerasertoolreference": {
       "file_path": "documentation/PencilKit/pkerasertoolreference.md",
-      "hash": "bae6bcc60641787976fab8f0bcd94da5c4f7d26e27417321db82be41c89b984d"
+      "hash": "c36c78c81948ff9c4e152e9219fe86fb93c163d090a4b472cd6b0fb394842be1"
     },
     "https://developer.apple.com/documentation/pencilkit/pkerasertoolreference/defaultwidth(for:)": {
       "file_path": "documentation/PencilKit/pkerasertoolreference/defaultwidth(for).md",
@@ -562,7 +562,7 @@
     },
     "https://developer.apple.com/documentation/pencilkit/pkinkingtoolreference": {
       "file_path": "documentation/PencilKit/pkinkingtoolreference.md",
-      "hash": "7c577c980dabd7e1ca1a5a3c8212164a69ec89f868789ef1ae2ebab7a018139e"
+      "hash": "e64312958ec84326f8c9928abd6edf8636b9eba2e00dd0f1129fab7a80ad5aca"
     },
     "https://developer.apple.com/documentation/pencilkit/pkinkingtoolreference/azimuth": {
       "file_path": "documentation/PencilKit/pkinkingtoolreference/azimuth.md",
@@ -690,7 +690,7 @@
     },
     "https://developer.apple.com/documentation/pencilkit/pklassotoolreference": {
       "file_path": "documentation/PencilKit/pklassotoolreference.md",
-      "hash": "2b353c23ca7ca5d3d9f03a9f8b5f054bb8aa2c7ead01cfd3db45647135828df2"
+      "hash": "bf14a54671c7c370e2a4651613d8a228bd77816c56f2562213175ed29cab7802"
     },
     "https://developer.apple.com/documentation/pencilkit/pklassotoolreference/init()": {
       "file_path": "documentation/PencilKit/pklassotoolreference/init().md",
@@ -698,7 +698,7 @@
     },
     "https://developer.apple.com/documentation/pencilkit/pkresponderstate": {
       "file_path": "documentation/PencilKit/pkresponderstate.md",
-      "hash": "40ef3c4a4b6074359ea79aa7a2e186641e74860ac68bd34b63769d660c5ec39f"
+      "hash": "d2d6a03230d6e6f9409efb291c85e4a7b1766eabc048fc31ce87cd3d6830e20b"
     },
     "https://developer.apple.com/documentation/pencilkit/pkresponderstate/activetoolpicker": {
       "file_path": "documentation/PencilKit/pkresponderstate/activetoolpicker.md",
@@ -1238,7 +1238,7 @@
     },
     "https://developer.apple.com/documentation/pencilkit/pktool-c.class": {
       "file_path": "documentation/PencilKit/pktool-c.class.md",
-      "hash": "ff956fffafa4eebf62a243334766e1b8affc1ea154ca2621fb5f2f1a5caffe2d"
+      "hash": "eabe6b1af6db0e351d58022c92e5c67f270e14193afa7f4c8ed03749dc3ecba6"
     },
     "https://developer.apple.com/documentation/pencilkit/pktool-swift.protocol": {
       "file_path": "documentation/PencilKit/pktool-swift.protocol.md",
@@ -1246,7 +1246,7 @@
     },
     "https://developer.apple.com/documentation/pencilkit/pktoolpicker": {
       "file_path": "documentation/PencilKit/pktoolpicker.md",
-      "hash": "ec8c348584e43ec289f0b183e48180486d3a22a1e099cb1e1f5a3e00f11302be"
+      "hash": "e6412a62bdc78ac38131d5b92557db4cae2f6cb3872e95b1ac41348f2fd87ffa"
     },
     "https://developer.apple.com/documentation/pencilkit/pktoolpicker/accessoryitem": {
       "file_path": "documentation/PencilKit/pktoolpicker/accessoryitem.md",
@@ -1274,7 +1274,7 @@
     },
     "https://developer.apple.com/documentation/pencilkit/pktoolpicker/delegate-swift.protocol": {
       "file_path": "documentation/PencilKit/pktoolpicker/delegate-swift.protocol.md",
-      "hash": "c143ea2ec347b56d361214c8cfa49442771eab1ec33d353432af08125ec83eb8"
+      "hash": "36d042fdd65b841070098ed88a627f83378e3a32997ba0c92ad46b41eae275f8"
     },
     "https://developer.apple.com/documentation/pencilkit/pktoolpicker/delegate-swift.protocol/toolpickerwilldismiss(_:)": {
       "file_path": "documentation/PencilKit/pktoolpicker/delegate-swift.protocol/toolpickerwilldismiss(_).md",
@@ -1418,7 +1418,7 @@
     },
     "https://developer.apple.com/documentation/pencilkit/pktoolpickercustomitem/controloptions": {
       "file_path": "documentation/PencilKit/pktoolpickercustomitem/controloptions.md",
-      "hash": "e9de3b4b47516df35995ba54ab6f6538768e2b4538353bae45b7a8203b84ea2b"
+      "hash": "3881b3819df276500ec16ae21a0fb3cd711dbdb1b63d146c61b08563f51306bc"
     },
     "https://developer.apple.com/documentation/pencilkit/pktoolpickercustomitem/controloptions/init(rawvalue:)": {
       "file_path": "documentation/PencilKit/pktoolpickercustomitem/controloptions/init(rawvalue).md",
@@ -1654,7 +1654,7 @@
     },
     "https://developer.apple.com/documentation/pencilkit/pktoolpickervisibility": {
       "file_path": "documentation/PencilKit/pktoolpickervisibility.md",
-      "hash": "faa97d35800bc985ee9b09348cbe760de61398f25c6504d52506d4571faab68c"
+      "hash": "b904b9340639d8618d15eb9e4596b963dac83e7f8868cc3fa4f3a2cec355daab"
     },
     "https://developer.apple.com/documentation/pencilkit/pktoolpickervisibility/hidden": {
       "file_path": "documentation/PencilKit/pktoolpickervisibility/hidden.md",
@@ -1690,7 +1690,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/PencilKit.json": {
       "file_path": "documentation/PencilKit/PencilKit.md",
-      "hash": "f584f95badfd737522092d052364c3042c10f1689a58d7e998cf906606b02ddd"
+      "hash": "bc87241aa1a58b03b09ed8fe18a0f014dc5e9ec7dfd8888d7f4db25754ba5301"
     },
     "https://developer.apple.com/tutorials/data/documentation/pencilkit/building-a-handwriting-recognition-experience-with-pencilkit.json": {
       "file_path": "documentation/PencilKit/building-a-handwriting-recognition-experience-with-pencilkit.md",
@@ -1698,7 +1698,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/pencilkit/configuring-the-pencilkit-tool-picker.json": {
       "file_path": "documentation/PencilKit/configuring-the-pencilkit-tool-picker.md",
-      "hash": "029e96dbfe141318321c94ea15f3d5c0f2e760fda40d25b95a4da94b9665e745"
+      "hash": "8b78b1f5d941fd82e48152f4ef7b43e88c787160659ec5dd632ce58f8cdc6657"
     },
     "https://developer.apple.com/tutorials/data/documentation/pencilkit/controlling-stroke-rendering-for-animation-and-editing.json": {
       "file_path": "documentation/PencilKit/controlling-stroke-rendering-for-animation-and-editing.md",
@@ -2050,7 +2050,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/pencilkit/pkerasertoolreference.json": {
       "file_path": "documentation/PencilKit/pkerasertoolreference.md",
-      "hash": "bae6bcc60641787976fab8f0bcd94da5c4f7d26e27417321db82be41c89b984d"
+      "hash": "c36c78c81948ff9c4e152e9219fe86fb93c163d090a4b472cd6b0fb394842be1"
     },
     "https://developer.apple.com/tutorials/data/documentation/pencilkit/pkerasertoolreference/defaultwidth(for:).json": {
       "file_path": "documentation/PencilKit/pkerasertoolreference/defaultwidth(for).md",
@@ -2250,7 +2250,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/pencilkit/pkinkingtoolreference.json": {
       "file_path": "documentation/PencilKit/pkinkingtoolreference.md",
-      "hash": "7c577c980dabd7e1ca1a5a3c8212164a69ec89f868789ef1ae2ebab7a018139e"
+      "hash": "e64312958ec84326f8c9928abd6edf8636b9eba2e00dd0f1129fab7a80ad5aca"
     },
     "https://developer.apple.com/tutorials/data/documentation/pencilkit/pkinkingtoolreference/azimuth.json": {
       "file_path": "documentation/PencilKit/pkinkingtoolreference/azimuth.md",
@@ -2378,7 +2378,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/pencilkit/pklassotoolreference.json": {
       "file_path": "documentation/PencilKit/pklassotoolreference.md",
-      "hash": "2b353c23ca7ca5d3d9f03a9f8b5f054bb8aa2c7ead01cfd3db45647135828df2"
+      "hash": "bf14a54671c7c370e2a4651613d8a228bd77816c56f2562213175ed29cab7802"
     },
     "https://developer.apple.com/tutorials/data/documentation/pencilkit/pklassotoolreference/init().json": {
       "file_path": "documentation/PencilKit/pklassotoolreference/init().md",
@@ -2386,7 +2386,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/pencilkit/pkresponderstate.json": {
       "file_path": "documentation/PencilKit/pkresponderstate.md",
-      "hash": "40ef3c4a4b6074359ea79aa7a2e186641e74860ac68bd34b63769d660c5ec39f"
+      "hash": "d2d6a03230d6e6f9409efb291c85e4a7b1766eabc048fc31ce87cd3d6830e20b"
     },
     "https://developer.apple.com/tutorials/data/documentation/pencilkit/pkresponderstate/activetoolpicker.json": {
       "file_path": "documentation/PencilKit/pkresponderstate/activetoolpicker.md",
@@ -2926,7 +2926,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/pencilkit/pktool-c.class.json": {
       "file_path": "documentation/PencilKit/pktool-c.class.md",
-      "hash": "ff956fffafa4eebf62a243334766e1b8affc1ea154ca2621fb5f2f1a5caffe2d"
+      "hash": "eabe6b1af6db0e351d58022c92e5c67f270e14193afa7f4c8ed03749dc3ecba6"
     },
     "https://developer.apple.com/tutorials/data/documentation/pencilkit/pktool-swift.protocol.json": {
       "file_path": "documentation/PencilKit/pktool-swift.protocol.md",
@@ -2934,7 +2934,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/pencilkit/pktoolpicker.json": {
       "file_path": "documentation/PencilKit/pktoolpicker.md",
-      "hash": "ec8c348584e43ec289f0b183e48180486d3a22a1e099cb1e1f5a3e00f11302be"
+      "hash": "e6412a62bdc78ac38131d5b92557db4cae2f6cb3872e95b1ac41348f2fd87ffa"
     },
     "https://developer.apple.com/tutorials/data/documentation/pencilkit/pktoolpicker/accessoryitem.json": {
       "file_path": "documentation/PencilKit/pktoolpicker/accessoryitem.md",
@@ -2962,7 +2962,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/pencilkit/pktoolpicker/delegate-swift.protocol.json": {
       "file_path": "documentation/PencilKit/pktoolpicker/delegate-swift.protocol.md",
-      "hash": "c143ea2ec347b56d361214c8cfa49442771eab1ec33d353432af08125ec83eb8"
+      "hash": "36d042fdd65b841070098ed88a627f83378e3a32997ba0c92ad46b41eae275f8"
     },
     "https://developer.apple.com/tutorials/data/documentation/pencilkit/pktoolpicker/delegate-swift.protocol/toolpickerwilldismiss(_:).json": {
       "file_path": "documentation/PencilKit/pktoolpicker/delegate-swift.protocol/toolpickerwilldismiss(_).md",
@@ -3106,7 +3106,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/pencilkit/pktoolpickercustomitem/controloptions.json": {
       "file_path": "documentation/PencilKit/pktoolpickercustomitem/controloptions.md",
-      "hash": "e9de3b4b47516df35995ba54ab6f6538768e2b4538353bae45b7a8203b84ea2b"
+      "hash": "3881b3819df276500ec16ae21a0fb3cd711dbdb1b63d146c61b08563f51306bc"
     },
     "https://developer.apple.com/tutorials/data/documentation/pencilkit/pktoolpickercustomitem/controloptions/init(rawvalue:).json": {
       "file_path": "documentation/PencilKit/pktoolpickercustomitem/controloptions/init(rawvalue).md",
@@ -3342,7 +3342,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/pencilkit/pktoolpickervisibility.json": {
       "file_path": "documentation/PencilKit/pktoolpickervisibility.md",
-      "hash": "faa97d35800bc985ee9b09348cbe760de61398f25c6504d52506d4571faab68c"
+      "hash": "b904b9340639d8618d15eb9e4596b963dac83e7f8868cc3fa4f3a2cec355daab"
     },
     "https://developer.apple.com/tutorials/data/documentation/pencilkit/pktoolpickervisibility/hidden.json": {
       "file_path": "documentation/PencilKit/pktoolpickervisibility/hidden.md",

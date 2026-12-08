@@ -25,6 +25,11 @@ init(id: Int, time: CMTime, cameraID: String)
 - `time`: The time for this command to start during playback.
 - `cameraID`: The `cameraID` associated with this command.
 
+## See Also
+
+### Initializers
+- [init(from: any Decoder) throws](./init%28from%29.md)
+
 
 ---
 

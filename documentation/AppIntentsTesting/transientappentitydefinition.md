@@ -48,6 +48,9 @@ let entity = sessionEntity.makeEntity(
   The bundle identifier of the app that contains this entity.
 - [let typeIdentifier: String](./transientappentitydefinition/typeidentifier.md)
   The entity type’s identifier.
+### Instance Properties
+- [var expect: TransientAppEntityExpectationCallable](./transientappentitydefinition/expect.md)
+  A callable that creates a transient app entity expectation from labeled property expectations.
 ### Instance Methods
 - [func resolved<T>(from: T) async throws -> AnyTransientAppEntity](./transientappentitydefinition/resolved%28from%29-1lap2.md)
   Resolves a transient entity from a transferable intent value type through the entity type’s `Transferable` conformance.
@@ -65,8 +68,11 @@ let entity = sessionEntity.makeEntity(
 - [Copyable](../Swift/copyable.md)
 - [Equatable](../Swift/equatable.md)
 - [Escapable](../Swift/escapable.md)
+- [IntentValueExpectation](./intentvalueexpectation.md)
+- [ResolvableIntentValueExpectation](./resolvableintentvalueexpectation.md)
 - [Sendable](../Swift/sendable.md)
 - [SendableMetatype](../Swift/sendablemetatype.md)
+- [TransientAppEntityExpectationProviding](./transientappentityexpectationproviding.md)
 
 ## See Also
 

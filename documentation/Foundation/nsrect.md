@@ -90,6 +90,15 @@ When building for 64 bit systems, or building 32 bit like 64 bit, `NSRect` is ty
   Type indicating a parameter is array of `NSRect` structures.
 - [typealias NSRectPointer](./nsrectpointer.md)
   Type indicating a parameter is a pointer to an `NSRect` structure.
+### Constants
+- [NSMinXEdge](./nsrectedge/nsminxedge.md)
+  The minimum X edge.
+- [NSMinYEdge](./nsrectedge/nsminyedge.md)
+  The minimum Y edge.
+- [NSMaxXEdge](./nsrectedge/nsmaxxedge.md)
+  The maximum X edge.
+- [NSMaxYEdge](./nsrectedge/nsmaxyedge.md)
+  The maximum Y edge.
 
 ## See Also
 

@@ -81,10 +81,9 @@ Notes when creating location groups:
 - A group with a fixed, manually curated list of location IDs reaches `systemStatus: VALID` immediately.
 - `DYNAMIC` groups use rule-based criteria to automatically include matching locations and start with `systemStatus: PENDING` while Apple Ads evaluates the rules against the brand’s locations. `groupTotal` is `null` until the group becomes `VALID`. Wait for `systemStatus: VALID` before referencing a `DYNAMIC` group in ad group targeting.
 - To find valid location IDs, query [`Query for Locations`](./query-locations.md), which returns Apple Ads locations for a brand and filters by country, name, or status.
+- To list existing groups, use [`Query Location Groups`](./query-location-groups.md). To add or remove locations over time, use [`Update Location Group`](./update-location-group.md).
 
 For more information, see [Managing Location Groups](./location-groups-overview.md).
-
-- To list existing groups, use [`Query Location Groups`](./query-location-groups.md). To add or remove locations over time, use [`Update Location Group`](./update-location-group.md).
 
 ## Choose Placements and Markets
 
@@ -254,7 +253,7 @@ With Apple Maps campaigns running, you can:
 
 - Audit your asset library over time with [`Query Assets`](./query-assets.md) and replace underperforming creatives.
 - Add keywords to ad groups with [`Create a Keyword`](./post-keywords.md) for the Search results placement within Maps.
-- Audit any changes made to campaigns or creatives using [`Query Change History`](./query-audit-summary-_-grouped-by-transaction.md), which requires an `entityType` filter.
+- Audit any changes made to campaigns, creatives, or location groups using [`Query Change History`](./query-audit-summary-grouped-by-transaction.md). Then use [`Get Change History Detail`](./get-change-details-by-detailid.md) for the before and after values. See [Change History Endpoints](./change-history-endpoints.md).
 
 ## See Also
 

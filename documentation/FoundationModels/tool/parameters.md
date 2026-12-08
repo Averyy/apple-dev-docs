@@ -37,8 +37,6 @@ var parameters: GenerationSchema { get }
   A natural language description of when and how to use the tool.
 - [var includesSchemaInInstructions: Bool](./includesschemaininstructions.md)
   A Boolean value that indicates whether the framework includes this tool’s definition in the session’s instructions.
-- [typealias SessionProperty](./sessionproperty.md)
-  A property wrapper that provides access to a session property from within a tool.
 
 
 ---

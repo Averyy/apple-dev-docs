@@ -5,6 +5,8 @@
 **Role**: Instance Method  
 **Required**: Yes
 
+Return the stored value for the given key, if any, for the provided controller.  Returns nil if there is no stored value.
+
 **Availability**:
 - iOS 17.6+
 - iPadOS 17.6+
@@ -23,6 +25,10 @@ func controller(_ controller: MTRDeviceController, valueForKey key: String, secu
 ```objc
 - (id<NSSecureCoding>) controller:(MTRDeviceController *) controller valueForKey:(NSString *) key securityLevel:(MTRStorageSecurityLevel) securityLevel sharingType:(MTRStorageSharingType) sharingType;
 ```
+
+## Discussion
+
+The set of classes that might be decoded by this function is available by calling MTRDeviceControllerStorageClasses().
 
 
 ---

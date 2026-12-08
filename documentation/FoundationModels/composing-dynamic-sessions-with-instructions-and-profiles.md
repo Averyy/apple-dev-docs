@@ -317,19 +317,13 @@ When a [`LanguageModelSession.DynamicProfile`](./languagemodelsession/dynamicpro
 
 ## See Also
 
-### Dynamic profiles
+### Dynamic sessions
 - [Origami: Crafting a dynamic tutorial for Apple Intelligence](./origami-crafting-a-dynamic-tutorial-for-apple-intelligence.md)
   Build interactive experiences with Foundation Models and Private Cloud Compute using multimodal prompts.
-- [protocol DynamicInstructions](./dynamicinstructions.md)
-  A type that represents dynamic instructions.
-- [struct DynamicInstructionsForEach](./dynamicinstructionsforeach.md)
-  Dynamic instructions that produce content for each element of a collection.
 - [LanguageModelSession.DynamicProfile](./languagemodelsession/dynamicprofile.md)
   A dynamic profile that contains one or more profiles.
-- [LanguageModelSession.DynamicProfileModifier](./languagemodelsession/dynamicprofilemodifier.md)
-  A protocol for creating reusable wrappers around dynamic profile content.
-- [LanguageModelSession.Profile](./languagemodelsession/profile.md)
-  A profile that contains dynamic instructions.
+- [protocol DynamicInstructions](./dynamicinstructions.md)
+  A type that represents dynamic instructions.
 
 
 ---

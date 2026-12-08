@@ -62,6 +62,14 @@ struct AsyncThrowingFlatMapSequence<Base, SegmentOfResult> where Base : AsyncSeq
   An asynchronous sequence that maps an error-throwing closure over the base sequence’s elements, omitting results that don’t return a value.
 - [struct AsyncFlatMapSequence](./asyncflatmapsequence.md)
   An asynchronous sequence that concatenates the results of calling a given transformation with each element of this sequence.
+- [func flatMap<SegmentOfResult>((Self.Element) async -> SegmentOfResult) -> AsyncFlatMapSequence<Self, SegmentOfResult>](./asyncsequence/flatmap%28_%29-5rn1j.md)
+  Creates an asynchronous sequence that concatenates the results of calling the given transformation with each element of this sequence.
+- [func flatMap<SegmentOfResult>((Self.Element) async -> SegmentOfResult) -> AsyncFlatMapSequence<Self, SegmentOfResult>](./asyncsequence/flatmap%28_%29-54rrt.md)
+  Creates an asynchronous sequence that concatenates the results of calling the given transformation with each element of this sequence.
+- [func flatMap<SegmentOfResult>((Self.Element) async -> SegmentOfResult) -> AsyncFlatMapSequence<Self, SegmentOfResult>](./asyncsequence/flatmap%28_%29-4bl9a.md)
+  Creates an asynchronous sequence that concatenates the results of calling the given transformation with each element of this sequence.
+- [func flatMap<SegmentOfResult>((Self.Element) async throws -> SegmentOfResult) -> AsyncThrowingFlatMapSequence<Self, SegmentOfResult>](./asyncsequence/flatmap%28_%29-5j8ra.md)
+  Creates an asynchronous sequence that concatenates the results of calling the given error-throwing transformation with each element of this sequence.
 - [func reduce<Result>(Result, (Result, Self.Element) async throws -> Result) async rethrows -> Result](./asyncsequence/reduce%28_,_%29.md)
   Returns the result of combining the elements of the asynchronous sequence using the given closure.
 - [func reduce<Result>(into: Result, (inout Result, Self.Element) async throws -> Void) async rethrows -> Result](./asyncsequence/reduce%28into,_%29.md)

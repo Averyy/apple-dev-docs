@@ -27,8 +27,10 @@ class MTRWindowCoveringClusterGoToTiltPercentageParams
 
 ### Instance Properties
 - [var serverSideProcessingTimeout: NSNumber?](./mtrwindowcoveringclustergototiltpercentageparams/serversideprocessingtimeout.md)
+  Controls how much time, in seconds, we will allow for the server to process the command.
 - [var tiltPercent100thsValue: NSNumber](./mtrwindowcoveringclustergototiltpercentageparams/tiltpercent100thsvalue.md)
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrwindowcoveringclustergototiltpercentageparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 
 ## Relationships
 

@@ -35,7 +35,28 @@ The array representation at the location identified by `aURL` must contain only 
 
 ## Parameters
 
-- `url`: The location of a file containing a string representation of an array produced by the `writeToURL:atomically:` method.
+- `url`: The location of a file containing a string representation of an array produced by the [`write(to:atomically:)`](./write%28to,atomically%29.md) method.
+
+## See Also
+
+### Related Documentation
+- [func write(to: URL, atomically: Bool) -> Bool](./write%28to,atomically%29.md)
+  Writes the contents of the array to the location specified by a given URL.
+- [+ arrayWithContentsOfURL:](./arraywithcontentsofurl_.md)
+  Creates and returns an array containing the contents specified by a given URL.
+### Initializing an Array
+- [init()](./init%28%29.md)
+  Initializes a newly allocated array.
+- [convenience init(array: [Any])](./init%28array%29-o72h.md)
+  Initializes a newly allocated array by placing in it the objects contained in a given array.
+- [convenience init(array: [Any], copyItems: Bool)](./init%28array,copyitems%29.md)
+  Initializes a newly allocated array using `anArray` as the source of data objects for the array.
+- [convenience init?(contentsOfFile: String)](./init%28contentsoffile%29.md)
+  Initializes a newly allocated array with the contents of the file specified by a given path.
+- [init(objects: UnsafePointer<AnyObject>?, count: Int)](./init%28objects,count%29-5odxv.md)
+  Initializes a newly allocated array to include a given number of objects from a given C array.
+- [- initWithObjects:](./initwithobjects_.md)
+  Initializes a newly allocated array by placing in it the objects in the argument list.
 
 
 ---

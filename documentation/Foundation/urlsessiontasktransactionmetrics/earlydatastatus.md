@@ -7,13 +7,13 @@
 Whether the request was sent in TLS early data, and whether the server accepted it.
 
 **Availability**:
-- iOS 27.3+ (Beta)
-- iPadOS 27.3+ (Beta)
+- iOS 27.3+
+- iPadOS 27.3+
 - Mac Catalyst 13.1+
-- macOS 27.3+ (Beta)
-- tvOS 27.3+ (Beta)
-- visionOS 27.3+ (Beta)
-- watchOS 27.3+ (Beta)
+- macOS 27.3+
+- tvOS 27.3+
+- visionOS 27.3+
+- watchOS 27.3+
 
 ## Declaration
 

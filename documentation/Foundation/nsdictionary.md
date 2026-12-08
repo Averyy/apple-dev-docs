@@ -178,9 +178,13 @@ If the behavior you want to add supplements that of the existing class, you coul
 ### Creating a Dictionary from an External Source
 - [convenience init(contentsOfURL: URL, error: ()) throws](./nsdictionary/init%28contentsofurl,error%29.md)
   Initializes a newly allocated dictionary using the keys and values found at a given URL.
+- [convenience init?(contentsOf: URL)](./nsdictionary/init%28contentsof%29.md)
+  Initializes a newly allocated dictionary using the keys and values found at a given URL.
 - [convenience init?(contentsOfFile: String)](./nsdictionary/init%28contentsoffile%29.md)
   Initializes a newly allocated dictionary using the keys and values found in a file at a given path.
 - [+ dictionaryWithContentsOfURL:error:](./nsdictionary/dictionarywithcontentsofurl_error_.md)
+  Creates a dictionary using the keys and values found in a resource specified by a given URL.
+- [+ dictionaryWithContentsOfURL:](./nsdictionary/dictionarywithcontentsofurl_.md)
   Creates a dictionary using the keys and values found in a resource specified by a given URL.
 - [+ dictionaryWithContentsOfFile:](./nsdictionary/dictionarywithcontentsoffile_.md)
   Creates a dictionary using the keys and values found in a file specified by a given path.
@@ -295,8 +299,6 @@ If the behavior you want to add supplements that of the existing class, you coul
 - [NSDictionary.Iterator](./nsdictionary/iterator.md)
   A class that you use to provide members of a dictionary, one-by-one.
 ### Initializers
-- [convenience init?(contentsOf: URL)](./nsdictionary/init%28contentsof%29.md)
-  Initializes a newly allocated dictionary using the keys and values found at a given URL.
 - [convenience init(contentsOf: URL, error: ()) throws](./nsdictionary/init%28contentsof,error%29.md)
   Initializes a newly allocated dictionary using the keys and values found at a given URL.
 - [convenience init(dictionary: NSDictionary)](./nsdictionary/init%28dictionary%29-4gc13.md)
@@ -305,9 +307,6 @@ If the behavior you want to add supplements that of the existing class, you coul
 - [ExpressibleByDictionaryLiteral Implementations](./nsdictionary/expressiblebydictionaryliteral-implementations.md)
 - [NSDictionary Implementations](./nsdictionary/nsdictionary-implementations.md)
 - [Sequence Implementations](./nsdictionary/sequence-implementations.md)
-### Type Methods
-- [+ dictionaryWithContentsOfURL:](./nsdictionary/dictionarywithcontentsofurl_.md)
-  Creates a dictionary using the keys and values found in a resource specified by a given URL.
 
 ## Relationships
 

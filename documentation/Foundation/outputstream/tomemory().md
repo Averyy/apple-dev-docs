@@ -52,6 +52,8 @@ You retrieve the contents of the memory stream by sending the message [`property
   Returns an initialized output stream for writing to a specified file.
 - [init?(url: URL, append: Bool)](./init%28url,append%29-5soau.md)
   Returns an initialized output stream for writing to a specified URL.
+- [+ outputStreamWithURL:append:](../nsoutputstream/outputstreamwithurl_append_.md)
+  Creates and returns an initialized output stream for writing to a specified URL.
 
 
 ---

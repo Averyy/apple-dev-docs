@@ -26,6 +26,24 @@ var isNormal: Bool { get }
 
 A *normal* value is a finite number that uses the full precision available to values of a type. Zero is neither a normal nor a subnormal number.
 
+## See Also
+
+### Querying a floating point value’s state
+- [var isCanonical: Bool](./iscanonical.md)
+  A Boolean value indicating whether the instance’s representation is in its canonical form.
+- [var isFinite: Bool](./isfinite.md)
+  A Boolean value indicating whether this instance is finite.
+- [var isInfinite: Bool](./isinfinite.md)
+  A Boolean value indicating whether the instance is infinite.
+- [var isNaN: Bool](./isnan.md)
+  A Boolean value indicating whether the instance is NaN (“not a number”).
+- [var isSignalingNaN: Bool](./issignalingnan.md)
+  A Boolean value indicating whether the instance is a signaling NaN.
+- [var isSubnormal: Bool](./issubnormal.md)
+  A Boolean value indicating whether the instance is subnormal.
+- [var isZero: Bool](./iszero.md)
+  A Boolean value indicating whether the instance is equal to zero.
+
 
 ---
 

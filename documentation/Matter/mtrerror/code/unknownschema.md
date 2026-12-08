@@ -4,6 +4,8 @@
 **Kind**: case  
 **Role**: Case
 
+MTRErrorCodeUnknownSchema means the schema for the given cluster/attribute, cluster/event, or cluster/command combination is not known.
+
 **Availability**:
 - iOS 17.0+
 - iPadOS 17.0+

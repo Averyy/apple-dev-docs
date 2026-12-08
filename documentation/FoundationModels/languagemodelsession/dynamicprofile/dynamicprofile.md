@@ -23,15 +23,11 @@ typealias DynamicProfile = LanguageModelSession.DynamicProfile
 
 ## See Also
 
-### Implementing a dynamic profile
-- [var body: Self.Body](./body-swift.property.md)
-  The content of the dynamic profile.
-- [associatedtype Body : LanguageModelSession.DynamicProfile](./body-swift.associatedtype.md)
-  The type of dynamic profile that represent this profile.
+### Building a profile
+- [LanguageModelSession.DynamicProfileBuilder](../dynamicprofilebuilder.md)
+  A type that represents a dynamic profile builder.
 - [LanguageModelSession.DynamicProfile.Profile](./profile.md)
   The profile type that a dynamic profile activates.
-- [LanguageModelSession.DynamicProfile.SessionProperty](./sessionproperty.md)
-  A property wrapper that provides access to a session property from within a dynamic profile.
 
 
 ---

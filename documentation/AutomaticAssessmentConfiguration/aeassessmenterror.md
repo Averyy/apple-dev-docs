@@ -28,6 +28,7 @@ struct AEAssessmentError
 - [AEAssessmentError.Code](./aeassessmenterror/code.md)
   Error codes that the framework returns if a session fails.
 ### Error characteristics
+- [static var errorDomain: String](./aeassessmenterror/errordomain.md)
 - [let AEAssessmentErrorDomain: String](./aeassessmenterrordomain.md)
   A constant representing the error domain that the framework uses when issuing errors.
 ### Instance Properties
@@ -35,7 +36,6 @@ struct AEAssessmentError
 - [var restrictedSystemParticipants: [String]?](./aeassessmenterror/restrictedsystemparticipants.md)
 ### Type Properties
 - [static var configurationUpdatesNotSupported: AEAssessmentError.Code](./aeassessmenterror/configurationupdatesnotsupported.md)
-- [static var errorDomain: String](./aeassessmenterror/errordomain.md)
 - [static var multipleParticipantsNotSupported: AEAssessmentError.Code](./aeassessmenterror/multipleparticipantsnotsupported.md)
 - [static var requiredParticipantsNotAvailable: AEAssessmentError.Code](./aeassessmenterror/requiredparticipantsnotavailable.md)
 

@@ -2,16 +2,16 @@
 
 **Framework**: Audio Toolbox  
 **Role**: Sample Code  
-**Download**: [IncorporatingAudioEffectsAndInstruments.zip](https://docs-assets.developer.apple.com/published/21130483bd32/IncorporatingAudioEffectsAndInstruments.zip)
+**Download**: [IncorporatingAudioEffectsAndInstruments.zip](https://docs-assets.developer.apple.com/published/c8e6a40c8165/IncorporatingAudioEffectsAndInstruments.zip)
 
 Add custom audio processing and MIDI instruments to your app by hosting Audio Unit (AU) plug-ins.
 
 **Availability**:
-- iOS 13.0+
-- iPadOS 13.0+
-- Mac Catalyst 13.0+
-- macOS 10.15+
-- Xcode 16.0+
+- iOS 17.0+
+- iPadOS 17.0+
+- Mac Catalyst 17.0+
+- macOS 14.0+
+- Xcode 27.0+
 
 ## Overview
 

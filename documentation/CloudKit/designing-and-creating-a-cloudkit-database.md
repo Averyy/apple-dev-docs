@@ -21,7 +21,7 @@ For example, a “to-do item” might have the following record type:
 | --- | --- | --- |
 | title | [`String`](../Swift/string.md) | “Get apples” |
 | dueDate | [`Date`](../Foundation/date.md) | October 28, 2019 |
-| isCompleted | [`Bool`](../Swift/bool.md) | false |
+| isCompleted | [`Bool`](../Swift/bool.md) | `false` |
 
 For information on additional supported value types, see [`CKRecord`](./ckrecord.md).
 

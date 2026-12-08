@@ -66,6 +66,8 @@ Producers report the current cumulative totals on every update, and consumers re
   A model-generated response event: text, segment replacements, citations, advisories, custom segments, metadata, or usage.
 - [LanguageModelExecutorGenerationChannel.ToolCalls](./toolcalls.md)
   A tool-call lifecycle event, including per-call argument streaming, reasoning, metadata, usage, or retraction.
+- [LanguageModelExecutorGenerationChannel.DataEntry](./dataentry.md)
+  A top-level data-entry event addressed to a transcript entry.
 
 
 ---

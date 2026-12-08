@@ -6,7 +6,7 @@
     },
     "https://developer.apple.com/documentation/geotoolbox/placedescriptor": {
       "file_path": "documentation/GeoToolbox/placedescriptor.md",
-      "hash": "ca5afa4c0d3600e36d0e9b4f2f1f2fffe545927ced44ab440bd4d555a300b51f"
+      "hash": "9fa061bb5d6e6893d3024f22b761e15f005aa1f05540168a3883a3c527f37f49"
     },
     "https://developer.apple.com/documentation/geotoolbox/placedescriptor/address": {
       "file_path": "documentation/GeoToolbox/placedescriptor/address.md",
@@ -30,7 +30,7 @@
     },
     "https://developer.apple.com/documentation/geotoolbox/placedescriptor/init(representations:commonname:supportingrepresentations:)": {
       "file_path": "documentation/GeoToolbox/placedescriptor/init(representations,commonname,supportingrepresentations).md",
-      "hash": "e2218c3c814976827312412b217256e6a3f012fa5ed51154840402e435ea2020"
+      "hash": "5a53e6e8a13281e5c659dede1171f0630e8aa3c5cf7fefeb81aa8afdfb732969"
     },
     "https://developer.apple.com/documentation/geotoolbox/placedescriptor/placerepresentation": {
       "file_path": "documentation/GeoToolbox/placedescriptor/placerepresentation.md",
@@ -86,7 +86,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/geotoolbox/placedescriptor.json": {
       "file_path": "documentation/GeoToolbox/placedescriptor.md",
-      "hash": "ca5afa4c0d3600e36d0e9b4f2f1f2fffe545927ced44ab440bd4d555a300b51f"
+      "hash": "9fa061bb5d6e6893d3024f22b761e15f005aa1f05540168a3883a3c527f37f49"
     },
     "https://developer.apple.com/tutorials/data/documentation/geotoolbox/placedescriptor/address.json": {
       "file_path": "documentation/GeoToolbox/placedescriptor/address.md",
@@ -110,7 +110,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/geotoolbox/placedescriptor/init(representations:commonname:supportingrepresentations:).json": {
       "file_path": "documentation/GeoToolbox/placedescriptor/init(representations,commonname,supportingrepresentations).md",
-      "hash": "e2218c3c814976827312412b217256e6a3f012fa5ed51154840402e435ea2020"
+      "hash": "5a53e6e8a13281e5c659dede1171f0630e8aa3c5cf7fefeb81aa8afdfb732969"
     },
     "https://developer.apple.com/tutorials/data/documentation/geotoolbox/placedescriptor/placerepresentation.json": {
       "file_path": "documentation/GeoToolbox/placedescriptor/placerepresentation.md",

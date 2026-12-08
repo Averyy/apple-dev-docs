@@ -38,7 +38,7 @@
     },
     "https://developer.apple.com/documentation/devicemanagement/accessibilitysettings": {
       "file_path": "documentation/DeviceManagement/accessibilitysettings.md",
-      "hash": "04b235af200a19b456d0b56e2c5c507b30abea0ba440e76ce40b7b4786b95e32"
+      "hash": "2288eb59d5419539899304a3866227378d100252d3273ccc442185188b497b47"
     },
     "https://developer.apple.com/documentation/devicemanagement/accessibilitysettingsvisionobject": {
       "file_path": "documentation/DeviceManagement/accessibilitysettingsvisionobject.md",
@@ -54,11 +54,11 @@
     },
     "https://developer.apple.com/documentation/devicemanagement/accountcaldav": {
       "file_path": "documentation/DeviceManagement/accountcaldav.md",
-      "hash": "620bad3817dbe4661465bb95cae399aacff600baf9adfc21605ec0bfb913249b"
+      "hash": "01dcce68274301740c6d282583472e2bbb4066ca5cd6b32755fdf078f7405080"
     },
     "https://developer.apple.com/documentation/devicemanagement/accountcarddav": {
       "file_path": "documentation/DeviceManagement/accountcarddav.md",
-      "hash": "4a722244992a11b1f7241cdf35ac5282274d7978c52441e1f636cbf968ab26d0"
+      "hash": "6a7aa7fa448af7217b803d967a9e82a03159f99ed48e536fa86de3cc2284bb94"
     },
     "https://developer.apple.com/documentation/devicemanagement/accountconfigurationcommand": {
       "file_path": "documentation/DeviceManagement/accountconfigurationcommand.md",
@@ -90,7 +90,7 @@
     },
     "https://developer.apple.com/documentation/devicemanagement/accountexchange": {
       "file_path": "documentation/DeviceManagement/accountexchange.md",
-      "hash": "06016403f5b9c502a7ec6f633fc0dbc298396ad969349100e2ba6b7cbe79c0ce"
+      "hash": "2e23c43576e2ce6208a763fe0b1fd54927209c1aaf8240478b187d54e0035ab2"
     },
     "https://developer.apple.com/documentation/devicemanagement/accountexchangeoauthobject": {
       "file_path": "documentation/DeviceManagement/accountexchangeoauthobject.md",
@@ -110,11 +110,11 @@
     },
     "https://developer.apple.com/documentation/devicemanagement/accountgoogle": {
       "file_path": "documentation/DeviceManagement/accountgoogle.md",
-      "hash": "94124fd52e9367c01ab50095bc2b1090743493b74f431919f20adddae7f241b3"
+      "hash": "c230868525afd01caf583178cf5b545541335bf9132b0a35390bba63b2c771db"
     },
     "https://developer.apple.com/documentation/devicemanagement/accountldap": {
       "file_path": "documentation/DeviceManagement/accountldap.md",
-      "hash": "8d98ab3898a528bee150e0dc556a80d71095700a7483d85f907102c36a8b5075"
+      "hash": "bea3deeece9129ae672e733c0d77266b5ab44b18d1dc8c76df2228d3e03b2406"
     },
     "https://developer.apple.com/documentation/devicemanagement/accountldapsearchsettingsitemobject": {
       "file_path": "documentation/DeviceManagement/accountldapsearchsettingsitemobject.md",
@@ -122,7 +122,7 @@
     },
     "https://developer.apple.com/documentation/devicemanagement/accountmail": {
       "file_path": "documentation/DeviceManagement/accountmail.md",
-      "hash": "667e8852743b4e1fdc4f4d63ca8b4af244bb910b61732a408894636586996e00"
+      "hash": "a80860294cfff1d056605cbd08ba755b11f199f708bb0b02f8493dabc2c009b0"
     },
     "https://developer.apple.com/documentation/devicemanagement/accountmailincomingserverobject": {
       "file_path": "documentation/DeviceManagement/accountmailincomingserverobject.md",
@@ -150,7 +150,7 @@
     },
     "https://developer.apple.com/documentation/devicemanagement/accountsettings": {
       "file_path": "documentation/DeviceManagement/accountsettings.md",
-      "hash": "7f64188ddc6d75a977e19a27b3a58aadbf27272a8813499a44546eeecfaddb71"
+      "hash": "fc889260ba3e99f7f2adf4d1c6156d938e80172d4a036bd2648cf6eecc073789"
     },
     "https://developer.apple.com/documentation/devicemanagement/accountsettingsexchangeobject": {
       "file_path": "documentation/DeviceManagement/accountsettingsexchangeobject.md",
@@ -158,7 +158,7 @@
     },
     "https://developer.apple.com/documentation/devicemanagement/accountsubscribedcalendar": {
       "file_path": "documentation/DeviceManagement/accountsubscribedcalendar.md",
-      "hash": "05911a8cb8fa6cccc5b018b22985e0e53a9b792d8a1c085e16d0d2c9eb7d5011"
+      "hash": "4db0064428c849d008ac583d8aa30ed44ab17d1d6279706beb9ac365569d479c"
     },
     "https://developer.apple.com/documentation/devicemanagement/acmecertificate": {
       "file_path": "documentation/DeviceManagement/acmecertificate.md",
@@ -334,7 +334,7 @@
     },
     "https://developer.apple.com/documentation/devicemanagement/appmanaged": {
       "file_path": "documentation/DeviceManagement/appmanaged.md",
-      "hash": "436ccf2ea51c1df2dd11679acb9fcd0f408e76a768c009b51474de1f68342fa5"
+      "hash": "14b7fd9607e917512af01b53474f858bbb4b21d4b46c894c039bf235839746f2"
     },
     "https://developer.apple.com/documentation/devicemanagement/appmanagedappconfigdictionaryobject": {
       "file_path": "documentation/DeviceManagement/appmanagedappconfigdictionaryobject.md",
@@ -434,7 +434,7 @@
     },
     "https://developer.apple.com/documentation/devicemanagement/appsettings": {
       "file_path": "documentation/DeviceManagement/appsettings.md",
-      "hash": "791f68e39d9650af6f3cf0d2e574e1670c33f6803e2f3a2ac723dfa172ad9ca1"
+      "hash": "2e69000bc7625d56502c9c0ab812d663aecdbe138012764842c01560661eea6e"
     },
     "https://developer.apple.com/documentation/devicemanagement/appsettingsallowed_binaryidentifierobject": {
       "file_path": "documentation/DeviceManagement/appsettingsallowed_binaryidentifierobject.md",
@@ -450,11 +450,11 @@
     },
     "https://developer.apple.com/documentation/devicemanagement/appsettingsprivacy_permissiondefaultsobject": {
       "file_path": "documentation/DeviceManagement/appsettingsprivacy_permissiondefaultsobject.md",
-      "hash": "fe14ef67a4219a836801177ecd09bc06d669fcfd6837d4af244dd6152e926404"
+      "hash": "217d07481c6ee2fdc28f06407fa2955eb8d0a34757fcb91bcc9f87629c024b19"
     },
     "https://developer.apple.com/documentation/devicemanagement/appsettingsprivacyobject": {
       "file_path": "documentation/DeviceManagement/appsettingsprivacyobject.md",
-      "hash": "c874ae55daf9b996759f70972d763ac065c28022fbe2545e6f0be4981c84c1fa"
+      "hash": "bd30e9e6e0aeef83362ede179a2d257f9dbcc3bd7ea9c7da5c0824b951c159a5"
     },
     "https://developer.apple.com/documentation/devicemanagement/appsresponse": {
       "file_path": "documentation/DeviceManagement/appsresponse.md",
@@ -602,7 +602,7 @@
     },
     "https://developer.apple.com/documentation/devicemanagement/audioaccessorysettings": {
       "file_path": "documentation/DeviceManagement/audioaccessorysettings.md",
-      "hash": "eae5987c0115873b31e12fd2a74852380fd5ba8596e248945915f68470898959"
+      "hash": "a4b119290a6d48cdd68a1c989bf9f1b9106ff2f50df71c017afdf87c4e4bed25"
     },
     "https://developer.apple.com/documentation/devicemanagement/audioaccessorysettingstemporarypairing_configuration_unpairingtimeobject": {
       "file_path": "documentation/DeviceManagement/audioaccessorysettingstemporarypairing_configuration_unpairingtimeobject.md",
@@ -671,6 +671,10 @@
     "https://developer.apple.com/documentation/devicemanagement/baserosterlocation": {
       "file_path": "documentation/DeviceManagement/baserosterlocation.md",
       "hash": "a5d20f85fcb8eac4c1f258f942789b433a7602a0c2570ac2f378fe61d3a7408d"
+    },
+    "https://developer.apple.com/documentation/devicemanagement/batterysettings": {
+      "file_path": "documentation/DeviceManagement/batterysettings.md",
+      "hash": "3dcb8184a9b340576a0bf05b734c26c9db139211c481b70d91dd87d440a0f36b"
     },
     "https://developer.apple.com/documentation/devicemanagement/books": {
       "file_path": "documentation/DeviceManagement/books.md",
@@ -982,7 +986,7 @@
     },
     "https://developer.apple.com/documentation/devicemanagement/contentcaching": {
       "file_path": "documentation/DeviceManagement/contentcaching.md",
-      "hash": "8c8998f04652c48191e586fd037d5477408fbbc30ea3ba48675222d38b24eecb"
+      "hash": "14573ff3dc119d786497dd4ebf8b04143c97bd581112f50deff856e109911b20"
     },
     "https://developer.apple.com/documentation/devicemanagement/contentcachinginformationcommand": {
       "file_path": "documentation/DeviceManagement/contentcachinginformationcommand.md",
@@ -1286,7 +1290,7 @@
     },
     "https://developer.apple.com/documentation/devicemanagement/deviceinformationcommand/command-data.dictionary/queries-data.dictionary": {
       "file_path": "documentation/DeviceManagement/deviceinformationcommand/command-data.dictionary/queries-data.dictionary.md",
-      "hash": "6de4d92b5b5c47f2aa63cc799b87457e7bdea2d2c7036a8d3c04ed00996122ea"
+      "hash": "19b20d2f152fdd6d8652ac023d0b42f959578a870f26d799d93d2885ac352b27"
     },
     "https://developer.apple.com/documentation/devicemanagement/deviceinformationresponse": {
       "file_path": "documentation/DeviceManagement/deviceinformationresponse.md",
@@ -1298,7 +1302,7 @@
     },
     "https://developer.apple.com/documentation/devicemanagement/deviceinformationresponse/queryresponses-data.dictionary": {
       "file_path": "documentation/DeviceManagement/deviceinformationresponse/queryresponses-data.dictionary.md",
-      "hash": "bed463efdefef2bc3058afd9a8e0195d270cd319a3e16a535ea129d9a8bccbc8"
+      "hash": "31bf3d9ff6c0f206471ed9774dfea630371aad89780baed2fb791abf6484bff2"
     },
     "https://developer.apple.com/documentation/devicemanagement/deviceinformationresponse/queryresponses-data.dictionary/accessibilitysettings-data.dictionary": {
       "file_path": "documentation/DeviceManagement/deviceinformationresponse/queryresponses-data.dictionary/accessibilitysettings-data.dictionary.md",
@@ -1374,7 +1378,7 @@
     },
     "https://developer.apple.com/documentation/devicemanagement/devicemanagement-declarations": {
       "file_path": "documentation/DeviceManagement/devicemanagement-declarations.md",
-      "hash": "90c46bd6b15843778bbbcfb857edb21481aa515d44a5105ac72c286171ff895c"
+      "hash": "66b6e929d8a544de0e3688d1fe44b752197a716149d9df945975940f4601e506"
     },
     "https://developer.apple.com/documentation/devicemanagement/devicestatusresponse": {
       "file_path": "documentation/DeviceManagement/devicestatusresponse.md",
@@ -1442,7 +1446,7 @@
     },
     "https://developer.apple.com/documentation/devicemanagement/diskmanagementsettings": {
       "file_path": "documentation/DeviceManagement/diskmanagementsettings.md",
-      "hash": "4c29a2c3dae262bbd85f3e99cc6a8d7fa9be12982482e310f63c24a81906612d"
+      "hash": "e84185f25f5e5773bff5e84de5ed74c5a70eac5b02e6af5621079e8e6bc6b0fd"
     },
     "https://developer.apple.com/documentation/devicemanagement/diskmanagementsettingsrestrictionsobject": {
       "file_path": "documentation/DeviceManagement/diskmanagementsettingsrestrictionsobject.md",
@@ -1730,7 +1734,7 @@
     },
     "https://developer.apple.com/documentation/devicemanagement/extensiblesinglesignon": {
       "file_path": "documentation/DeviceManagement/extensiblesinglesignon.md",
-      "hash": "95c92ed055dc1f363a05c4814a16498bc0fa05920dcc4a7f25a974e413a986e6"
+      "hash": "3c3b8b603f3c1964d08be5d63a9d993fca4dfc17b422d4613eb57aa68036bb3d"
     },
     "https://developer.apple.com/documentation/devicemanagement/extensiblesinglesignon/extensiondata-data.dictionary": {
       "file_path": "documentation/DeviceManagement/extensiblesinglesignon/extensiondata-data.dictionary.md",
@@ -1738,7 +1742,7 @@
     },
     "https://developer.apple.com/documentation/devicemanagement/extensiblesinglesignon/platformsso-data.dictionary": {
       "file_path": "documentation/DeviceManagement/extensiblesinglesignon/platformsso-data.dictionary.md",
-      "hash": "ec8280519e5896793ca11800f42fa02f8434228d8bee2ee7a3f82190f1ed67f2"
+      "hash": "8b921945739569bdf27a099de84850f515d45ab3c295487e7b14f5e8bc2ab4f2"
     },
     "https://developer.apple.com/documentation/devicemanagement/extensiblesinglesignon/platformsso-data.dictionary/additionalhttpheaders-data.dictionary": {
       "file_path": "documentation/DeviceManagement/extensiblesinglesignon/platformsso-data.dictionary/additionalhttpheaders-data.dictionary.md",
@@ -1766,7 +1770,7 @@
     },
     "https://developer.apple.com/documentation/devicemanagement/extensiblesso": {
       "file_path": "documentation/DeviceManagement/extensiblesso.md",
-      "hash": "bb379553dac60d88e949d5c0d6e2585ff1e3a8ddaca1c94039701e9ba341eb02"
+      "hash": "093ee06e5629f12882e4fbb830753396731e406042ca3b9f13237a38ed98a479"
     },
     "https://developer.apple.com/documentation/devicemanagement/extensiblessoextensiondataobject": {
       "file_path": "documentation/DeviceManagement/extensiblessoextensiondataobject.md",
@@ -1774,7 +1778,7 @@
     },
     "https://developer.apple.com/documentation/devicemanagement/extensiblessoplatformsso_accesskeyobject": {
       "file_path": "documentation/DeviceManagement/extensiblessoplatformsso_accesskeyobject.md",
-      "hash": "ef9cf9141e1d08d8fd0f3c5872b98932a691c4f253e5c615c9ce5e72b396c1bf"
+      "hash": "a20354b9ca5399ca14f0f41093d46446042dc33917b42db0baeceb1b4924aaad"
     },
     "https://developer.apple.com/documentation/devicemanagement/extensiblessoplatformsso_accountobject": {
       "file_path": "documentation/DeviceManagement/extensiblessoplatformsso_accountobject.md",
@@ -1790,11 +1794,11 @@
     },
     "https://developer.apple.com/documentation/devicemanagement/extensiblessoplatformsso_authorizationobject": {
       "file_path": "documentation/DeviceManagement/extensiblessoplatformsso_authorizationobject.md",
-      "hash": "56329109ab8a763c9782892da0fb718f5ac0f98e33e3d493646280b08aa3b2e8"
+      "hash": "09eac34a6df84fd179e8532185df4d18b97780ee7019e388bbd728610ae4cbf5"
     },
     "https://developer.apple.com/documentation/devicemanagement/extensiblessoplatformsso_policiesobject": {
       "file_path": "documentation/DeviceManagement/extensiblessoplatformsso_policiesobject.md",
-      "hash": "0e8db86e982794b44bef37026f72831372d454de3d40e2fe9476b9cdd4a73fc2"
+      "hash": "12f978baeb4f92ca8d8b5e12d80d2648f45fa115ac97378e670f3e151e62f9df"
     },
     "https://developer.apple.com/documentation/devicemanagement/extensiblessoplatformsso_usercreation_tokentousermappingobject": {
       "file_path": "documentation/DeviceManagement/extensiblessoplatformsso_usercreation_tokentousermappingobject.md",
@@ -1802,19 +1806,19 @@
     },
     "https://developer.apple.com/documentation/devicemanagement/extensiblessoplatformsso_usercreationobject": {
       "file_path": "documentation/DeviceManagement/extensiblessoplatformsso_usercreationobject.md",
-      "hash": "34eb54e677e32bfe2c692c325e37e1cc63b79cc4388b449979a805ad5b311565"
+      "hash": "fe668aa735b5d01c592291fe4816d396d11f08b5dd5d0343da5eaf5e323fed93"
     },
     "https://developer.apple.com/documentation/devicemanagement/extensiblessoplatformsso_webauthenticationobject": {
       "file_path": "documentation/DeviceManagement/extensiblessoplatformsso_webauthenticationobject.md",
-      "hash": "f4b035e86553525223197e8bf25d070629ddeff39b9f0bf4b6a8e78963c72490"
+      "hash": "f45072d6f59fe479d97e7adb1748357dc54595191e2909d37487c8ef878d699c"
     },
     "https://developer.apple.com/documentation/devicemanagement/extensiblessoplatformssoobject": {
       "file_path": "documentation/DeviceManagement/extensiblessoplatformssoobject.md",
-      "hash": "f8458b2367d1abf88ec21ea175959f0d61fb67fb6bc58778c6729f856eca669b"
+      "hash": "369d4231d4539c31b56a0f462e6b1def85ada56952f8bd6f20d4c07d8a940e42"
     },
     "https://developer.apple.com/documentation/devicemanagement/externalintelligencesettings": {
       "file_path": "documentation/DeviceManagement/externalintelligencesettings.md",
-      "hash": "d728a10cccc4bdf7dad8b06fd4a3a1b3292d2cab6af2df8494a0d3c92c92e5c6"
+      "hash": "fbe8f30cb9861430b05397c3df68e65ce095007e964cc7a2b489e26fcd44fb46"
     },
     "https://developer.apple.com/documentation/devicemanagement/fdefilevault": {
       "file_path": "documentation/DeviceManagement/fdefilevault.md",
@@ -2370,7 +2374,7 @@
     },
     "https://developer.apple.com/documentation/devicemanagement/installapplicationcommand/command-data.dictionary/options-data.dictionary": {
       "file_path": "documentation/DeviceManagement/installapplicationcommand/command-data.dictionary/options-data.dictionary.md",
-      "hash": "37e6ce4416662df10ffd341f254c46b6e4bda21e87dcf5ad83644bd6f9d34370"
+      "hash": "3d251b60318558f01c0ac7cfddc9d4411344395151c499c8ea411a7da35f8688"
     },
     "https://developer.apple.com/documentation/devicemanagement/installapplicationresponse": {
       "file_path": "documentation/DeviceManagement/installapplicationresponse.md",
@@ -2494,7 +2498,7 @@
     },
     "https://developer.apple.com/documentation/devicemanagement/intelligencesettings": {
       "file_path": "documentation/DeviceManagement/intelligencesettings.md",
-      "hash": "bb2ad200e99e5444cd715a7b024e6915cde6c4bac17ae0045700264f1e71f21e"
+      "hash": "902830c4649d51074f86bbdcf58ed58bacd457ce61a2d7d406f38523c8611315"
     },
     "https://developer.apple.com/documentation/devicemanagement/intelligencesettingsapps_calendarobject": {
       "file_path": "documentation/DeviceManagement/intelligencesettingsapps_calendarobject.md",
@@ -2542,7 +2546,7 @@
     },
     "https://developer.apple.com/documentation/devicemanagement/keyboardsettings": {
       "file_path": "documentation/DeviceManagement/keyboardsettings.md",
-      "hash": "2e6640575c425e758adae2a389faeb4a80c22687de92753ff2c5b7fd705ccd34"
+      "hash": "01950f2591aecacb858451aceccde253bb9c5d4dc261fd8cbfa7ff29653492fb"
     },
     "https://developer.apple.com/documentation/devicemanagement/ldap": {
       "file_path": "documentation/DeviceManagement/ldap.md",
@@ -2554,11 +2558,11 @@
     },
     "https://developer.apple.com/documentation/devicemanagement/legacyinteractiveprofile": {
       "file_path": "documentation/DeviceManagement/legacyinteractiveprofile.md",
-      "hash": "193e3d6e9871096e984b1b3b19e83669579b3aa7d0cc68ff5c91f3dbc9c9208f"
+      "hash": "9f9f0c092d7e07fdcce495ae2b4adc56869bba43e35f1fb63fce10662e6cb73c"
     },
     "https://developer.apple.com/documentation/devicemanagement/legacyprofile": {
       "file_path": "documentation/DeviceManagement/legacyprofile.md",
-      "hash": "c1a90cbc051650cb6db95d0d0fac3849fe26b43f7a963240444d3f579a95c678"
+      "hash": "aeaf4e53e7cf93b9f96cb4fdfbc6497336097f57fedb80ba4eeeb4e0df1fa5a6"
     },
     "https://developer.apple.com/documentation/devicemanagement/leveraging-the-declarative-management-data-model-to-scale-devices": {
       "file_path": "documentation/DeviceManagement/leveraging-the-declarative-management-data-model-to-scale-devices.md",
@@ -2866,7 +2870,7 @@
     },
     "https://developer.apple.com/documentation/devicemanagement/managementstatussubscriptions": {
       "file_path": "documentation/DeviceManagement/managementstatussubscriptions.md",
-      "hash": "72deebc9adad76aae8ddff33f85d1718f12b76f56193d1be7caa7583ca8125fd"
+      "hash": "9d0b7da771772ac2e77ab7cec32c4ca475672123d4150bf0cb750bc7a4ffb401"
     },
     "https://developer.apple.com/documentation/devicemanagement/managementstatussubscriptionsstatusitemobject": {
       "file_path": "documentation/DeviceManagement/managementstatussubscriptionsstatusitemobject.md",
@@ -2874,7 +2878,7 @@
     },
     "https://developer.apple.com/documentation/devicemanagement/managementtest": {
       "file_path": "documentation/DeviceManagement/managementtest.md",
-      "hash": "dbf4338df4ab275ef5e35787d3af85fab6b083940e96812de169f23e926106ba"
+      "hash": "35950eb89a77e1baf59c2be18af7839a6d3fa20bf2ebff42a6c1840c4168fa2c"
     },
     "https://developer.apple.com/documentation/devicemanagement/managesubscriptionadminsrequest": {
       "file_path": "documentation/DeviceManagement/managesubscriptionadminsrequest.md",
@@ -2954,7 +2958,7 @@
     },
     "https://developer.apple.com/documentation/devicemanagement/mathsettings": {
       "file_path": "documentation/DeviceManagement/mathsettings.md",
-      "hash": "420be98eb9fdf93395e4f342e90a6f35d123d1ab761d4ccabdea68de5394ee0d"
+      "hash": "4bff24b747bc16e38c5aed7b7cee3e353f9b0e964af979d93d2fefdee52f1a4c"
     },
     "https://developer.apple.com/documentation/devicemanagement/mathsettingscalculator_basicmodeobject": {
       "file_path": "documentation/DeviceManagement/mathsettingscalculator_basicmodeobject.md",
@@ -3018,7 +3022,7 @@
     },
     "https://developer.apple.com/documentation/devicemanagement/migrationassistantsettings": {
       "file_path": "documentation/DeviceManagement/migrationassistantsettings.md",
-      "hash": "09bcab68410cc4778c11d743375bbfe6fbf866cb1d5ff954f5c27b1e97c14550"
+      "hash": "09b630f56b2e8916ab66fc6bf9387d2fbfb85101151d01c72e387402907776c3"
     },
     "https://developer.apple.com/documentation/devicemanagement/mobileaccounts": {
       "file_path": "documentation/DeviceManagement/mobileaccounts.md",
@@ -3026,7 +3030,7 @@
     },
     "https://developer.apple.com/documentation/devicemanagement/networkdnsproxy": {
       "file_path": "documentation/DeviceManagement/networkdnsproxy.md",
-      "hash": "1558a638a6968268fe916dce77146eb966666e25c06c23885fb392bbe4232bdb"
+      "hash": "271ad665f505b6d3f45a363ec180f1024b0b85a8407e7de6538a09038b3354f6"
     },
     "https://developer.apple.com/documentation/devicemanagement/networkdnsproxyproviderconfigurationobject": {
       "file_path": "documentation/DeviceManagement/networkdnsproxyproviderconfigurationobject.md",
@@ -3034,7 +3038,7 @@
     },
     "https://developer.apple.com/documentation/devicemanagement/networkdnssettings": {
       "file_path": "documentation/DeviceManagement/networkdnssettings.md",
-      "hash": "b5c1e4c93263f28290da2742f77e364593a1f5a92bcf046ff3c506b5092167dc"
+      "hash": "6a0a3fbe23834808a1d3d02a7af5deb555838128c039397655365ac8e10dbce7"
     },
     "https://developer.apple.com/documentation/devicemanagement/networkdnssettingsdnssettingsobject": {
       "file_path": "documentation/DeviceManagement/networkdnssettingsdnssettingsobject.md",
@@ -3058,7 +3062,7 @@
     },
     "https://developer.apple.com/documentation/devicemanagement/networkrelay": {
       "file_path": "documentation/DeviceManagement/networkrelay.md",
-      "hash": "bbb84784450ae64cfab1f85837996b689f38b2eacdd83532c7e49ab16ad10857"
+      "hash": "f912834695f53f477686c1b5415c39732035dcfd39f2c6e1ed9d4be5e5bc9a65"
     },
     "https://developer.apple.com/documentation/devicemanagement/networkrelayrelay_additionalhttpheaderfieldsobject": {
       "file_path": "documentation/DeviceManagement/networkrelayrelay_additionalhttpheaderfieldsobject.md",
@@ -3082,7 +3086,7 @@
     },
     "https://developer.apple.com/documentation/devicemanagement/networkvpnalwayson": {
       "file_path": "documentation/DeviceManagement/networkvpnalwayson.md",
-      "hash": "dd2bcd7a8824c5cd7f07b672e67f6ae5ab4eb72f568dc94710aa6edf70ca386d"
+      "hash": "4d1080d807d7cff50e33e30b13615bda2c5989615d57f96bddf4e2a32fa84f3a"
     },
     "https://developer.apple.com/documentation/devicemanagement/networkvpnalwaysonallowedcaptivenetworkpluginelementobject": {
       "file_path": "documentation/DeviceManagement/networkvpnalwaysonallowedcaptivenetworkpluginelementobject.md",
@@ -3126,7 +3130,7 @@
     },
     "https://developer.apple.com/documentation/devicemanagement/networkvpnikev2": {
       "file_path": "documentation/DeviceManagement/networkvpnikev2.md",
-      "hash": "b0d837b8ce39ce3203c3813ece9f0c2200549c6dd3e67ff4a6c4c292d8d256b3"
+      "hash": "61ea4b81707f4324bd90220825f97c82549119d02775fa34e690baa8daf237ad"
     },
     "https://developer.apple.com/documentation/devicemanagement/networkvpnikev2authentication_extendedauthobject": {
       "file_path": "documentation/DeviceManagement/networkvpnikev2authentication_extendedauthobject.md",
@@ -3186,7 +3190,7 @@
     },
     "https://developer.apple.com/documentation/devicemanagement/networkvpnipsec": {
       "file_path": "documentation/DeviceManagement/networkvpnipsec.md",
-      "hash": "1b694c77194ad0443c83fe3c9796b31d1c2d25b0b118fb5e9e14aa71fb5ca4ec"
+      "hash": "2f6d7c57a67d567b48ac69b491d18b57d7773fc4451e2f2cc11d17b6c709197c"
     },
     "https://developer.apple.com/documentation/devicemanagement/networkvpnipsecauthentication_xauthobject": {
       "file_path": "documentation/DeviceManagement/networkvpnipsecauthentication_xauthobject.md",
@@ -3234,7 +3238,7 @@
     },
     "https://developer.apple.com/documentation/devicemanagement/networkvpnvpnplugin": {
       "file_path": "documentation/DeviceManagement/networkvpnvpnplugin.md",
-      "hash": "c48cd04bd4c946bf6f86aa60be54c57eaf06f553fb467236412205a4772139a4"
+      "hash": "f8911c3b8ae953cad9a3215fd8089ec330e9d32a99d1701e55850b073dd2461c"
     },
     "https://developer.apple.com/documentation/devicemanagement/networkvpnvpnpluginauthenticationobject": {
       "file_path": "documentation/DeviceManagement/networkvpnvpnpluginauthenticationobject.md",
@@ -3258,7 +3262,7 @@
     },
     "https://developer.apple.com/documentation/devicemanagement/networkvpnvpnpluginproviderobject": {
       "file_path": "documentation/DeviceManagement/networkvpnvpnpluginproviderobject.md",
-      "hash": "9bda0f08a0e24f5bf0ffa804c0f05340ff338b636ce7073d2e4210d6fc886131"
+      "hash": "8c4dc50021b8b77c30f5b8b7b0b2ba03463baa27712ceb2e6dc3a0d08d6f2829"
     },
     "https://developer.apple.com/documentation/devicemanagement/networkvpnvpnpluginproxies_protocol_httpobject": {
       "file_path": "documentation/DeviceManagement/networkvpnvpnpluginproxies_protocol_httpobject.md",
@@ -3290,7 +3294,7 @@
     },
     "https://developer.apple.com/documentation/devicemanagement/notifications": {
       "file_path": "documentation/DeviceManagement/notifications.md",
-      "hash": "e99d522d897e13e216dc18d222bf796a43ee3ce144ef4829fd44e5c0ba7d076d"
+      "hash": "7212c1fe4eb83b87193a9a5495a65cd65e508d8a998baed76b8befd122ea0de9"
     },
     "https://developer.apple.com/documentation/devicemanagement/notifications/notificationsettingsitem": {
       "file_path": "documentation/DeviceManagement/notifications/notificationsettingsitem.md",
@@ -3354,7 +3358,7 @@
     },
     "https://developer.apple.com/documentation/devicemanagement/package": {
       "file_path": "documentation/DeviceManagement/package.md",
-      "hash": "a4b501493fa7ad8af1815e900af5ff4d03707e635189f51a63ef6a58fe87d426"
+      "hash": "891a12b39ef41f1bd8c42b472144286337d344e1747aa76727956347c714e6d2"
     },
     "https://developer.apple.com/documentation/devicemanagement/packageinstallbehaviorobject": {
       "file_path": "documentation/DeviceManagement/packageinstallbehaviorobject.md",
@@ -3434,7 +3438,7 @@
     },
     "https://developer.apple.com/documentation/devicemanagement/passcodesettings": {
       "file_path": "documentation/DeviceManagement/passcodesettings.md",
-      "hash": "555fa9cdbf6b33164d88c447176cf4773f1ba59d0f034596d915fad1e74c097c"
+      "hash": "729bf684b295b5b14ec28626c17f708364d5228675e0b62983cfe5b13919f2b7"
     },
     "https://developer.apple.com/documentation/devicemanagement/passcodesettingscustomregex_descriptionobject": {
       "file_path": "documentation/DeviceManagement/passcodesettingscustomregex_descriptionobject.md",
@@ -3498,11 +3502,11 @@
     },
     "https://developer.apple.com/documentation/devicemanagement/privacypreferencespolicycontrol/services-data.dictionary": {
       "file_path": "documentation/DeviceManagement/privacypreferencespolicycontrol/services-data.dictionary.md",
-      "hash": "84e9aac29219eb36e466f3990734357eebbb26b76689a55bccb27eeec32fad0d"
+      "hash": "c9db5b7147ea6a5d58bd8b722eb0cd30e90a8a3e01f742ac0f0a1cf30abed8c8"
     },
     "https://developer.apple.com/documentation/devicemanagement/privacypreferencespolicycontrol/services-data.dictionary/identity": {
       "file_path": "documentation/DeviceManagement/privacypreferencespolicycontrol/services-data.dictionary/identity.md",
-      "hash": "9dd5b593005c34df339dbd35fa761377c09da8e3c973fadf72ba9e3b2379027e"
+      "hash": "edeb19989b9f18956043218d8a49edadd699efca001bf91f33cb437e70772997"
     },
     "https://developer.apple.com/documentation/devicemanagement/processing-status-for-managed-apps": {
       "file_path": "documentation/DeviceManagement/processing-status-for-managed-apps.md",
@@ -3830,7 +3834,7 @@
     },
     "https://developer.apple.com/documentation/devicemanagement/restrictions": {
       "file_path": "documentation/DeviceManagement/restrictions.md",
-      "hash": "2241e2e9aea813beda1c2359706212fbec8ac13d2e400d672bf5c8832a02e4b6"
+      "hash": "d4281335869e64316c844ce60cabefe26241dc198b616796145ed8a49c5d3daa"
     },
     "https://developer.apple.com/documentation/devicemanagement/restrictions-command": {
       "file_path": "documentation/DeviceManagement/restrictions-command.md",
@@ -4054,7 +4058,7 @@
     },
     "https://developer.apple.com/documentation/devicemanagement/safaribookmarks": {
       "file_path": "documentation/DeviceManagement/safaribookmarks.md",
-      "hash": "a765e467362635020efcc093ae46fedb5217832b868863b4629c7f0c5b895a90"
+      "hash": "ddc5fdb543123227d9a131234de0c55e111d0176270c8a1e5b8abc0332db34ba"
     },
     "https://developer.apple.com/documentation/devicemanagement/safaribookmarksbookmarkgroupobject": {
       "file_path": "documentation/DeviceManagement/safaribookmarksbookmarkgroupobject.md",
@@ -4066,7 +4070,7 @@
     },
     "https://developer.apple.com/documentation/devicemanagement/safariextensionsettings": {
       "file_path": "documentation/DeviceManagement/safariextensionsettings.md",
-      "hash": "ffceb602be13cf454c30e5e2b3e4997eb25ba60a0f34d4ee2b45ca1cd13f5121"
+      "hash": "d2c20d5c8b193ceda800ccfb616e258097a7a42e6417b82a932a5f7fc1f648d3"
     },
     "https://developer.apple.com/documentation/devicemanagement/safariextensionsettingsextensiondictionaryobject": {
       "file_path": "documentation/DeviceManagement/safariextensionsettingsextensiondictionaryobject.md",
@@ -4078,7 +4082,7 @@
     },
     "https://developer.apple.com/documentation/devicemanagement/safarisettings": {
       "file_path": "documentation/DeviceManagement/safarisettings.md",
-      "hash": "e72dad4f52cc1a16101d7e5bb7f6fe24791958079caad68b8b9299ecfc976113"
+      "hash": "a225828845162147dd3998a218eab6f75f2e8ec1b562ab318e915e03c2ad9eca"
     },
     "https://developer.apple.com/documentation/devicemanagement/safarisettingsnewtabstartpageobject": {
       "file_path": "documentation/DeviceManagement/safarisettingsnewtabstartpageobject.md",
@@ -4178,7 +4182,7 @@
     },
     "https://developer.apple.com/documentation/devicemanagement/screensharingconnection": {
       "file_path": "documentation/DeviceManagement/screensharingconnection.md",
-      "hash": "76f9d55fe239796b7c871d0adbed65a97823213525d88db7ea160ada9b11d1f9"
+      "hash": "af9657ac0f1fe535df392dbb6a0c1478c35517ac2b719b246b5f7f19e34a52ff"
     },
     "https://developer.apple.com/documentation/devicemanagement/screensharingconnectiondisplayconfigurationobject": {
       "file_path": "documentation/DeviceManagement/screensharingconnectiondisplayconfigurationobject.md",
@@ -4186,11 +4190,11 @@
     },
     "https://developer.apple.com/documentation/devicemanagement/screensharingconnectiongroup": {
       "file_path": "documentation/DeviceManagement/screensharingconnectiongroup.md",
-      "hash": "a80f84430ac66495990aad041da396d462e22bbbdbabb3639ba18e5e0c6c2d12"
+      "hash": "bb464f98713539a49b9de327682a49df668e76d52c0be9aaf5f8f2e58f2d02d7"
     },
     "https://developer.apple.com/documentation/devicemanagement/screensharinghostsettings": {
       "file_path": "documentation/DeviceManagement/screensharinghostsettings.md",
-      "hash": "7db4846653bcc7b907cc419e94bc0b0a9c19cf600827a4fb18ae1a660ca193ba"
+      "hash": "25a5ce4aff0fef22bf009d85840f5cfc2439e7249f127f6a022ca834ad5d6a16"
     },
     "https://developer.apple.com/documentation/devicemanagement/security-info-command": {
       "file_path": "documentation/DeviceManagement/security-info-command.md",
@@ -4198,11 +4202,11 @@
     },
     "https://developer.apple.com/documentation/devicemanagement/securitycertificate": {
       "file_path": "documentation/DeviceManagement/securitycertificate.md",
-      "hash": "dac9c156dafb1e8fc5119354b3249fb6381716fdbe11758be1d6f833ff4ae661"
+      "hash": "5df8b1be72a3032567283cac0f759d3b2b342acc7b03c773931ec8cd7415bf91"
     },
     "https://developer.apple.com/documentation/devicemanagement/securityidentity": {
       "file_path": "documentation/DeviceManagement/securityidentity.md",
-      "hash": "1c1c0f940c20fc46e2e8b398fee5a02991b7090a01cd13bf8beb42e38b0f725d"
+      "hash": "5f16cec67b261edc7fd1d563ff457f2f4ebfd7eb83174ed6358a659f6eecbfb5"
     },
     "https://developer.apple.com/documentation/devicemanagement/securityinfocommand": {
       "file_path": "documentation/DeviceManagement/securityinfocommand.md",
@@ -4250,7 +4254,7 @@
     },
     "https://developer.apple.com/documentation/devicemanagement/securitypasskeyattestation": {
       "file_path": "documentation/DeviceManagement/securitypasskeyattestation.md",
-      "hash": "ae42c4aba7d018770b0a9584da7c87cf02b3bf8e0a31c3f35eb6ca8dc863f860"
+      "hash": "7f2a56f8f119d8c867c258c28222746903b7448d13fdbe9c52e6a6e475d2e22b"
     },
     "https://developer.apple.com/documentation/devicemanagement/securitypreferences": {
       "file_path": "documentation/DeviceManagement/securitypreferences.md",
@@ -4294,7 +4298,7 @@
     },
     "https://developer.apple.com/documentation/devicemanagement/servicesbackgroundtasks": {
       "file_path": "documentation/DeviceManagement/servicesbackgroundtasks.md",
-      "hash": "3421f7850fd777766109fa306567531dfdad934cc2f4ee5538f0bdd677e18b50"
+      "hash": "897c4dc2814f6c73cebdd6e2117ce229d4003c5d86864457aa00039ce0316693"
     },
     "https://developer.apple.com/documentation/devicemanagement/servicesbackgroundtaskslaunchditemobject": {
       "file_path": "documentation/DeviceManagement/servicesbackgroundtaskslaunchditemobject.md",
@@ -4302,7 +4306,7 @@
     },
     "https://developer.apple.com/documentation/devicemanagement/servicesconfigurationfiles": {
       "file_path": "documentation/DeviceManagement/servicesconfigurationfiles.md",
-      "hash": "52fc09697faec107b1f5b212d0ecb1078ec83eeb7cfbc3b264fa30be33938ff4"
+      "hash": "fca34a5183dab4c80c3a01290392a1f2d21123fe66f6906ee489f3f2a058b906"
     },
     "https://developer.apple.com/documentation/devicemanagement/set-auto-admin-password-command": {
       "file_path": "documentation/DeviceManagement/set-auto-admin-password-command.md",
@@ -4478,15 +4482,19 @@
     },
     "https://developer.apple.com/documentation/devicemanagement/settingscommand/command-data.dictionary/settings-data.dictionary/shareddeviceconfiguration-data.dictionary": {
       "file_path": "documentation/DeviceManagement/settingscommand/command-data.dictionary/settings-data.dictionary/shareddeviceconfiguration-data.dictionary.md",
-      "hash": "7546257a98efe6e1d668aa49af1115f3093a2675fdc230abafb969f4d1da9a51"
+      "hash": "3af477ce64480ac323ff00959e09dfbb857ce758be4d7f2bd4848a5bd705ef27"
+    },
+    "https://developer.apple.com/documentation/devicemanagement/settingscommand/command-data.dictionary/settings-data.dictionary/shareddeviceconfiguration-data.dictionary/authenticatedtemporarysession-data.dictionary": {
+      "file_path": "documentation/DeviceManagement/settingscommand/command-data.dictionary/settings-data.dictionary/shareddeviceconfiguration-data.dictionary/authenticatedtemporarysession-data.dictionary.md",
+      "hash": "6b4e4cf85564577ec17ea525c5bd66f6e8b151004382aa987232e29642ef0264"
     },
     "https://developer.apple.com/documentation/devicemanagement/settingscommand/command-data.dictionary/settings-data.dictionary/shareddeviceconfiguration-data.dictionary/awaituserconfiguration-data.dictionary": {
       "file_path": "documentation/DeviceManagement/settingscommand/command-data.dictionary/settings-data.dictionary/shareddeviceconfiguration-data.dictionary/awaituserconfiguration-data.dictionary.md",
-      "hash": "fa1f6627a9f75b189cb931878b8bd351527fedaf0fdd4491b24902cc587a7b61"
+      "hash": "9346883548a994c8472162e9d3065d8ec5adf221020abbebef0b37fa673aa858"
     },
     "https://developer.apple.com/documentation/devicemanagement/settingscommand/command-data.dictionary/settings-data.dictionary/shareddeviceconfiguration-data.dictionary/passcodepolicy-data.dictionary": {
       "file_path": "documentation/DeviceManagement/settingscommand/command-data.dictionary/settings-data.dictionary/shareddeviceconfiguration-data.dictionary/passcodepolicy-data.dictionary.md",
-      "hash": "48a2d8e8465eb0fc9da5ac7e230904fc167d1fc41c7a5718fc7a782007fd1d97"
+      "hash": "1edfd5f4713f89f5450cf875f39eed4714a891a1e0baf5a6844032b98fcca919"
     },
     "https://developer.apple.com/documentation/devicemanagement/settingscommand/command-data.dictionary/settings-data.dictionary/softwareupdatesettings-data.dictionary": {
       "file_path": "documentation/DeviceManagement/settingscommand/command-data.dictionary/settings-data.dictionary/softwareupdatesettings-data.dictionary.md",
@@ -4558,11 +4566,11 @@
     },
     "https://developer.apple.com/documentation/devicemanagement/sirisettings": {
       "file_path": "documentation/DeviceManagement/sirisettings.md",
-      "hash": "25584eb668bc3bbeab257992ad07e7d07f2febc2a0ba88ded1c2f2ea36281055"
+      "hash": "7a79da74dd43078d129d46de8f5dfa0366ebeb631fc156ed6578e9b508a0e13e"
     },
     "https://developer.apple.com/documentation/devicemanagement/skipkeys": {
       "file_path": "documentation/DeviceManagement/skipkeys.md",
-      "hash": "91fc923b24c77930f5d5305134192ee9610618a4a96421788b2f18fab6234309"
+      "hash": "da00513831144e6cc826504162e5582edacf35de988138f436fa11df36f60346"
     },
     "https://developer.apple.com/documentation/devicemanagement/smartcard": {
       "file_path": "documentation/DeviceManagement/smartcard.md",
@@ -4574,11 +4582,11 @@
     },
     "https://developer.apple.com/documentation/devicemanagement/softwareupdateenforcementspecific": {
       "file_path": "documentation/DeviceManagement/softwareupdateenforcementspecific.md",
-      "hash": "3e7cac48a13b6e9270f46984c4de03018146bf0b48cab4015c164ec84f53e4ca"
+      "hash": "6a231353f24a8f8600367c1e74cf01009b23d77b924811131559c7ddc8a142a5"
     },
     "https://developer.apple.com/documentation/devicemanagement/softwareupdatesettings": {
       "file_path": "documentation/DeviceManagement/softwareupdatesettings.md",
-      "hash": "2f72a5872ca293f3c4cfc0a5d11b65c56efae12eeec89506d34a935b0d771947"
+      "hash": "f80d1a3f0e456505cd1b7703fc73ff852d7f65ab5277e5318d0398033d85ba3a"
     },
     "https://developer.apple.com/documentation/devicemanagement/softwareupdatesettingsautomaticactionsobject": {
       "file_path": "documentation/DeviceManagement/softwareupdatesettingsautomaticactionsobject.md",
@@ -4610,7 +4618,7 @@
     },
     "https://developer.apple.com/documentation/devicemanagement/status-items": {
       "file_path": "documentation/DeviceManagement/status-items.md",
-      "hash": "e7654804757545f1ebc9690f7da4b95bd5440b44b5ce20d30cec8e3f9428cb3d"
+      "hash": "08b99e204ee6c8b62327dc2181b05fa207dd9d74ef12b6c3e86f64c494662dc5"
     },
     "https://developer.apple.com/documentation/devicemanagement/statusaccountlistcaldav": {
       "file_path": "documentation/DeviceManagement/statusaccountlistcaldav.md",
@@ -4634,7 +4642,11 @@
     },
     "https://developer.apple.com/documentation/devicemanagement/statusaccountlistexchangeaccountobject": {
       "file_path": "documentation/DeviceManagement/statusaccountlistexchangeaccountobject.md",
-      "hash": "148d10bb4bc03c6c48f28fbb6b282711e25ae3de6994cf13f8da4d7e99d86b62"
+      "hash": "0adeea99aa78ac682119ddf7f7d62851399342743b0135665fa592a205b82e94"
+    },
+    "https://developer.apple.com/documentation/devicemanagement/statusaccountlistexchangegraphmigrationstateobject": {
+      "file_path": "documentation/DeviceManagement/statusaccountlistexchangegraphmigrationstateobject.md",
+      "hash": "998aa380adaaec20467ceb6010015ffcdb5864a6676861be25f948be33bfaa65"
     },
     "https://developer.apple.com/documentation/devicemanagement/statusaccountlistgoogle": {
       "file_path": "documentation/DeviceManagement/statusaccountlistgoogle.md",
@@ -4738,55 +4750,59 @@
     },
     "https://developer.apple.com/documentation/devicemanagement/statusdevicebatteryhealth": {
       "file_path": "documentation/DeviceManagement/statusdevicebatteryhealth.md",
-      "hash": "0d6f229f841d993333bd0e56f6808635510b9be258221161a903b47a6ce428eb"
+      "hash": "42215ad90c645dfd546dfaf6f03ed87fb228f4ce065f44241d7d99c73e522a9c"
+    },
+    "https://developer.apple.com/documentation/devicemanagement/statusdevicebatteryshipmode": {
+      "file_path": "documentation/DeviceManagement/statusdevicebatteryshipmode.md",
+      "hash": "6e8a740fa55d2916636009e332310dc4b496746a8ba1c9b6a89d367141e0e5c1"
     },
     "https://developer.apple.com/documentation/devicemanagement/statusdevicemodelfamily": {
       "file_path": "documentation/DeviceManagement/statusdevicemodelfamily.md",
-      "hash": "12a412a63eda43874b7233b296c3f6975a7fca746cda7df0a44821e4781bee60"
+      "hash": "1722449c648f03ad0f6a5274b705c802be9eae5a5b62dfa5b61d3e5b2a01be27"
     },
     "https://developer.apple.com/documentation/devicemanagement/statusdevicemodelidentifier": {
       "file_path": "documentation/DeviceManagement/statusdevicemodelidentifier.md",
-      "hash": "7d203ca524478c9db5fa0af2e40143a27e1ef3642fbe450669e556bffe3e1ecc"
+      "hash": "8b5699c3590295374ef6f929876c61d42427859c4f3d166477cf95f340943f38"
     },
     "https://developer.apple.com/documentation/devicemanagement/statusdevicemodelmarketingname": {
       "file_path": "documentation/DeviceManagement/statusdevicemodelmarketingname.md",
-      "hash": "49050b7d801991f7e7b4368e9297f83131505fe8a683402e91a2d98c3e2513a0"
+      "hash": "05bc998d558a502c9790fd17a153eac0f101ca77c1dfd22159ec13c061857338"
     },
     "https://developer.apple.com/documentation/devicemanagement/statusdevicemodelnumber": {
       "file_path": "documentation/DeviceManagement/statusdevicemodelnumber.md",
-      "hash": "8be8cfdeb1b1dd9fe614c3a9e0650f5a1e85edff2379d527a3914134c0efb094"
+      "hash": "863e45b8af5bcabfe68a276e841f940712a0ac6e5a7e9510c5de99fa20c87f5c"
     },
     "https://developer.apple.com/documentation/devicemanagement/statusdeviceoperatingsystembuildversion": {
       "file_path": "documentation/DeviceManagement/statusdeviceoperatingsystembuildversion.md",
-      "hash": "26caa6856cfcdf8fa12179a33ff01dab0843e97a0cc55d6ae5c2eabfdcb1da1b"
+      "hash": "daa2dfb96ff7217b09785a627c8f3ba12e05e7db4cc9c1e4ae69084ab4f8797c"
     },
     "https://developer.apple.com/documentation/devicemanagement/statusdeviceoperatingsystemfamily": {
       "file_path": "documentation/DeviceManagement/statusdeviceoperatingsystemfamily.md",
-      "hash": "6b7284b419eede62755c38125c5d8c84524d74284275ff27a22b5b9cdb3af2f9"
+      "hash": "caa87ef84318b6e0547a2914810a8bfcc278b99b4775aa4446e45053b0542e5c"
     },
     "https://developer.apple.com/documentation/devicemanagement/statusdeviceoperatingsystemmarketingname": {
       "file_path": "documentation/DeviceManagement/statusdeviceoperatingsystemmarketingname.md",
-      "hash": "16314edf7ce372da0f74960cc92a129f60b5cb8ae971222186d0267ec211333d"
+      "hash": "17c4e044acc23acf4c006632af15e4a4ff6a02fae59da1586eeb940266d0f407"
     },
     "https://developer.apple.com/documentation/devicemanagement/statusdeviceoperatingsystemsupplementalbuildversion": {
       "file_path": "documentation/DeviceManagement/statusdeviceoperatingsystemsupplementalbuildversion.md",
-      "hash": "e9669b5c4fb40575b01232b5a878da933e1ef5f230df60906ea8b7d708c32640"
+      "hash": "52a0ea995a855f2da11a22d79f72a21bf95d48c9031e9ae39ace6d8629f43712"
     },
     "https://developer.apple.com/documentation/devicemanagement/statusdeviceoperatingsystemsupplementalextraversion": {
       "file_path": "documentation/DeviceManagement/statusdeviceoperatingsystemsupplementalextraversion.md",
-      "hash": "855a4b548c537641d36a796898e415638c261506f77a8b333ce4ded89331e5bd"
+      "hash": "b52c4b847e79fb77e0dec3d921916f192f4bec92596b29fe02a6abc60f59ca26"
     },
     "https://developer.apple.com/documentation/devicemanagement/statusdeviceoperatingsystemversion": {
       "file_path": "documentation/DeviceManagement/statusdeviceoperatingsystemversion.md",
-      "hash": "f0eb94f9de61de4b2f81eeaecbaa1fd4f1846504b06182efaa8b775f3409d275"
+      "hash": "1280ecb46c7bd8ece5a15560b6993a4ff8ab5dd900a5d986f7b47cd2e13fc8ca"
     },
     "https://developer.apple.com/documentation/devicemanagement/statusdeviceserialnumber": {
       "file_path": "documentation/DeviceManagement/statusdeviceserialnumber.md",
-      "hash": "d8d560a195d0ba8a8d481f324ba1d21bbb446c17a22ce9f342565b56cd1d3c2e"
+      "hash": "8d1908385e220918b8e4c963382033f01e10ad7343edd177e152577bf9feb0a9"
     },
     "https://developer.apple.com/documentation/devicemanagement/statusdevicesystemhealth": {
       "file_path": "documentation/DeviceManagement/statusdevicesystemhealth.md",
-      "hash": "4d318d1697fad563db737a7cca46ecb9eaea6204837de3121b173b0bd9c97c45"
+      "hash": "c813d29b793b729a045eced7548bef85945cc8873f2ef2a917daf06033f4c8d5"
     },
     "https://developer.apple.com/documentation/devicemanagement/statusdevicesystemhealthdevicesystemhealthobject": {
       "file_path": "documentation/DeviceManagement/statusdevicesystemhealthdevicesystemhealthobject.md",
@@ -4794,7 +4810,7 @@
     },
     "https://developer.apple.com/documentation/devicemanagement/statusdeviceudid": {
       "file_path": "documentation/DeviceManagement/statusdeviceudid.md",
-      "hash": "75d42b5b27848445acd15e7fe6e6a8d699cd37f15f9824a75b813c41c392054e"
+      "hash": "c5bd8c880db545ac4905eb33efcad3fbe52c91b6fa36ee05cec94415c56985a7"
     },
     "https://developer.apple.com/documentation/devicemanagement/statusdiskmanagementfilevaultenabled": {
       "file_path": "documentation/DeviceManagement/statusdiskmanagementfilevaultenabled.md",
@@ -5582,7 +5598,7 @@
     },
     "https://developer.apple.com/documentation/devicemanagement/watchenrollment": {
       "file_path": "documentation/DeviceManagement/watchenrollment.md",
-      "hash": "fa6b48dc08885e27409fafdf7f793db364edc28a4713bf4ba491b286b867b4fd"
+      "hash": "779dfd2f1eaab9cd742ac092348de98b092e44513a14c0a3790d716b116e6799"
     },
     "https://developer.apple.com/documentation/devicemanagement/webclip": {
       "file_path": "documentation/DeviceManagement/webclip.md",
@@ -5610,7 +5626,7 @@
     },
     "https://developer.apple.com/documentation/devicemanagement/webcontentfilterplugin": {
       "file_path": "documentation/DeviceManagement/webcontentfilterplugin.md",
-      "hash": "9922472560f21cb8ed31a53edcd23d679a5c3d9bdcabbe52a2b0954b57b520c6"
+      "hash": "122383e6c34045189f077e52d460465fad07e4b0327e71649fee39af72bd43ee"
     },
     "https://developer.apple.com/documentation/devicemanagement/webcontentfilterpluginauthenticationobject": {
       "file_path": "documentation/DeviceManagement/webcontentfilterpluginauthenticationobject.md",
@@ -5622,11 +5638,11 @@
     },
     "https://developer.apple.com/documentation/devicemanagement/webcontentfilterpluginfilter_packetsobject": {
       "file_path": "documentation/DeviceManagement/webcontentfilterpluginfilter_packetsobject.md",
-      "hash": "887495aa824821cfd06e6cffdabd490890d2723d144c99980208100b02ae03c3"
+      "hash": "cb106ce337a68c9d0f88c79234c3646d202395e0255830a118c6f5fcf1568b10"
     },
     "https://developer.apple.com/documentation/devicemanagement/webcontentfilterpluginfilter_socketsobject": {
       "file_path": "documentation/DeviceManagement/webcontentfilterpluginfilter_socketsobject.md",
-      "hash": "a2f31c3fea989419dc4a5a87402737704946e2836561fea7ff3b6ad1304a575d"
+      "hash": "1df7bc1c6c6ff392e9e840f226c617689d280f56a38d473a89c27d799f1b2eae"
     },
     "https://developer.apple.com/documentation/devicemanagement/webcontentfilterpluginfilter_urls_parameters_pirobject": {
       "file_path": "documentation/DeviceManagement/webcontentfilterpluginfilter_urls_parameters_pirobject.md",
@@ -5634,7 +5650,7 @@
     },
     "https://developer.apple.com/documentation/devicemanagement/webcontentfilterpluginfilter_urls_parametersobject": {
       "file_path": "documentation/DeviceManagement/webcontentfilterpluginfilter_urls_parametersobject.md",
-      "hash": "31e66da9a15c7b0f61cce7a6d58c96907fa8c3be13a680ffb2ef353e49095190"
+      "hash": "8dc94c320fd14b9697cc73e920a47c1a63142e4ee359305a5e184044191b7000"
     },
     "https://developer.apple.com/documentation/devicemanagement/webcontentfilterpluginfilter_urlsobject": {
       "file_path": "documentation/DeviceManagement/webcontentfilterpluginfilter_urlsobject.md",
@@ -5718,7 +5734,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/accessibilitysettings.json": {
       "file_path": "documentation/DeviceManagement/accessibilitysettings.md",
-      "hash": "04b235af200a19b456d0b56e2c5c507b30abea0ba440e76ce40b7b4786b95e32"
+      "hash": "2288eb59d5419539899304a3866227378d100252d3273ccc442185188b497b47"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/accessibilitysettingsvisionobject.json": {
       "file_path": "documentation/DeviceManagement/accessibilitysettingsvisionobject.md",
@@ -5734,11 +5750,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/accountcaldav.json": {
       "file_path": "documentation/DeviceManagement/accountcaldav.md",
-      "hash": "620bad3817dbe4661465bb95cae399aacff600baf9adfc21605ec0bfb913249b"
+      "hash": "01dcce68274301740c6d282583472e2bbb4066ca5cd6b32755fdf078f7405080"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/accountcarddav.json": {
       "file_path": "documentation/DeviceManagement/accountcarddav.md",
-      "hash": "4a722244992a11b1f7241cdf35ac5282274d7978c52441e1f636cbf968ab26d0"
+      "hash": "6a7aa7fa448af7217b803d967a9e82a03159f99ed48e536fa86de3cc2284bb94"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/accountconfigurationcommand.json": {
       "file_path": "documentation/DeviceManagement/accountconfigurationcommand.md",
@@ -5770,7 +5786,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/accountexchange.json": {
       "file_path": "documentation/DeviceManagement/accountexchange.md",
-      "hash": "06016403f5b9c502a7ec6f633fc0dbc298396ad969349100e2ba6b7cbe79c0ce"
+      "hash": "2e23c43576e2ce6208a763fe0b1fd54927209c1aaf8240478b187d54e0035ab2"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/accountexchangeoauthobject.json": {
       "file_path": "documentation/DeviceManagement/accountexchangeoauthobject.md",
@@ -5790,11 +5806,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/accountgoogle.json": {
       "file_path": "documentation/DeviceManagement/accountgoogle.md",
-      "hash": "94124fd52e9367c01ab50095bc2b1090743493b74f431919f20adddae7f241b3"
+      "hash": "c230868525afd01caf583178cf5b545541335bf9132b0a35390bba63b2c771db"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/accountldap.json": {
       "file_path": "documentation/DeviceManagement/accountldap.md",
-      "hash": "8d98ab3898a528bee150e0dc556a80d71095700a7483d85f907102c36a8b5075"
+      "hash": "bea3deeece9129ae672e733c0d77266b5ab44b18d1dc8c76df2228d3e03b2406"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/accountldapsearchsettingsitemobject.json": {
       "file_path": "documentation/DeviceManagement/accountldapsearchsettingsitemobject.md",
@@ -5802,7 +5818,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/accountmail.json": {
       "file_path": "documentation/DeviceManagement/accountmail.md",
-      "hash": "667e8852743b4e1fdc4f4d63ca8b4af244bb910b61732a408894636586996e00"
+      "hash": "a80860294cfff1d056605cbd08ba755b11f199f708bb0b02f8493dabc2c009b0"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/accountmailincomingserverobject.json": {
       "file_path": "documentation/DeviceManagement/accountmailincomingserverobject.md",
@@ -5830,7 +5846,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/accountsettings.json": {
       "file_path": "documentation/DeviceManagement/accountsettings.md",
-      "hash": "7f64188ddc6d75a977e19a27b3a58aadbf27272a8813499a44546eeecfaddb71"
+      "hash": "fc889260ba3e99f7f2adf4d1c6156d938e80172d4a036bd2648cf6eecc073789"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/accountsettingsexchangeobject.json": {
       "file_path": "documentation/DeviceManagement/accountsettingsexchangeobject.md",
@@ -5838,7 +5854,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/accountsubscribedcalendar.json": {
       "file_path": "documentation/DeviceManagement/accountsubscribedcalendar.md",
-      "hash": "05911a8cb8fa6cccc5b018b22985e0e53a9b792d8a1c085e16d0d2c9eb7d5011"
+      "hash": "4db0064428c849d008ac583d8aa30ed44ab17d1d6279706beb9ac365569d479c"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/acmecertificate.json": {
       "file_path": "documentation/DeviceManagement/acmecertificate.md",
@@ -6014,7 +6030,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/appmanaged.json": {
       "file_path": "documentation/DeviceManagement/appmanaged.md",
-      "hash": "436ccf2ea51c1df2dd11679acb9fcd0f408e76a768c009b51474de1f68342fa5"
+      "hash": "14b7fd9607e917512af01b53474f858bbb4b21d4b46c894c039bf235839746f2"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/appmanagedappconfigdictionaryobject.json": {
       "file_path": "documentation/DeviceManagement/appmanagedappconfigdictionaryobject.md",
@@ -6114,7 +6130,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/appsettings.json": {
       "file_path": "documentation/DeviceManagement/appsettings.md",
-      "hash": "791f68e39d9650af6f3cf0d2e574e1670c33f6803e2f3a2ac723dfa172ad9ca1"
+      "hash": "2e69000bc7625d56502c9c0ab812d663aecdbe138012764842c01560661eea6e"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/appsettingsallowed_binaryidentifierobject.json": {
       "file_path": "documentation/DeviceManagement/appsettingsallowed_binaryidentifierobject.md",
@@ -6130,11 +6146,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/appsettingsprivacy_permissiondefaultsobject.json": {
       "file_path": "documentation/DeviceManagement/appsettingsprivacy_permissiondefaultsobject.md",
-      "hash": "fe14ef67a4219a836801177ecd09bc06d669fcfd6837d4af244dd6152e926404"
+      "hash": "217d07481c6ee2fdc28f06407fa2955eb8d0a34757fcb91bcc9f87629c024b19"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/appsettingsprivacyobject.json": {
       "file_path": "documentation/DeviceManagement/appsettingsprivacyobject.md",
-      "hash": "c874ae55daf9b996759f70972d763ac065c28022fbe2545e6f0be4981c84c1fa"
+      "hash": "bd30e9e6e0aeef83362ede179a2d257f9dbcc3bd7ea9c7da5c0824b951c159a5"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/appsresponse.json": {
       "file_path": "documentation/DeviceManagement/appsresponse.md",
@@ -6282,7 +6298,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/audioaccessorysettings.json": {
       "file_path": "documentation/DeviceManagement/audioaccessorysettings.md",
-      "hash": "eae5987c0115873b31e12fd2a74852380fd5ba8596e248945915f68470898959"
+      "hash": "a4b119290a6d48cdd68a1c989bf9f1b9106ff2f50df71c017afdf87c4e4bed25"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/audioaccessorysettingstemporarypairing_configuration_unpairingtimeobject.json": {
       "file_path": "documentation/DeviceManagement/audioaccessorysettingstemporarypairing_configuration_unpairingtimeobject.md",
@@ -6351,6 +6367,10 @@
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/baserosterlocation.json": {
       "file_path": "documentation/DeviceManagement/baserosterlocation.md",
       "hash": "a5d20f85fcb8eac4c1f258f942789b433a7602a0c2570ac2f378fe61d3a7408d"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/devicemanagement/batterysettings.json": {
+      "file_path": "documentation/DeviceManagement/batterysettings.md",
+      "hash": "3dcb8184a9b340576a0bf05b734c26c9db139211c481b70d91dd87d440a0f36b"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/books.json": {
       "file_path": "documentation/DeviceManagement/books.md",
@@ -6662,7 +6682,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/contentcaching.json": {
       "file_path": "documentation/DeviceManagement/contentcaching.md",
-      "hash": "8c8998f04652c48191e586fd037d5477408fbbc30ea3ba48675222d38b24eecb"
+      "hash": "14573ff3dc119d786497dd4ebf8b04143c97bd581112f50deff856e109911b20"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/contentcachinginformationcommand.json": {
       "file_path": "documentation/DeviceManagement/contentcachinginformationcommand.md",
@@ -6966,7 +6986,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/deviceinformationcommand/command-data.dictionary/queries-data.dictionary.json": {
       "file_path": "documentation/DeviceManagement/deviceinformationcommand/command-data.dictionary/queries-data.dictionary.md",
-      "hash": "6de4d92b5b5c47f2aa63cc799b87457e7bdea2d2c7036a8d3c04ed00996122ea"
+      "hash": "19b20d2f152fdd6d8652ac023d0b42f959578a870f26d799d93d2885ac352b27"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/deviceinformationresponse.json": {
       "file_path": "documentation/DeviceManagement/deviceinformationresponse.md",
@@ -6978,7 +6998,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/deviceinformationresponse/queryresponses-data.dictionary.json": {
       "file_path": "documentation/DeviceManagement/deviceinformationresponse/queryresponses-data.dictionary.md",
-      "hash": "bed463efdefef2bc3058afd9a8e0195d270cd319a3e16a535ea129d9a8bccbc8"
+      "hash": "31bf3d9ff6c0f206471ed9774dfea630371aad89780baed2fb791abf6484bff2"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/deviceinformationresponse/queryresponses-data.dictionary/accessibilitysettings-data.dictionary.json": {
       "file_path": "documentation/DeviceManagement/deviceinformationresponse/queryresponses-data.dictionary/accessibilitysettings-data.dictionary.md",
@@ -7054,7 +7074,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/devicemanagement-declarations.json": {
       "file_path": "documentation/DeviceManagement/devicemanagement-declarations.md",
-      "hash": "90c46bd6b15843778bbbcfb857edb21481aa515d44a5105ac72c286171ff895c"
+      "hash": "66b6e929d8a544de0e3688d1fe44b752197a716149d9df945975940f4601e506"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/devicestatusresponse.json": {
       "file_path": "documentation/DeviceManagement/devicestatusresponse.md",
@@ -7122,7 +7142,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/diskmanagementsettings.json": {
       "file_path": "documentation/DeviceManagement/diskmanagementsettings.md",
-      "hash": "4c29a2c3dae262bbd85f3e99cc6a8d7fa9be12982482e310f63c24a81906612d"
+      "hash": "e84185f25f5e5773bff5e84de5ed74c5a70eac5b02e6af5621079e8e6bc6b0fd"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/diskmanagementsettingsrestrictionsobject.json": {
       "file_path": "documentation/DeviceManagement/diskmanagementsettingsrestrictionsobject.md",
@@ -7410,7 +7430,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/extensiblesinglesignon.json": {
       "file_path": "documentation/DeviceManagement/extensiblesinglesignon.md",
-      "hash": "95c92ed055dc1f363a05c4814a16498bc0fa05920dcc4a7f25a974e413a986e6"
+      "hash": "3c3b8b603f3c1964d08be5d63a9d993fca4dfc17b422d4613eb57aa68036bb3d"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/extensiblesinglesignon/extensiondata-data.dictionary.json": {
       "file_path": "documentation/DeviceManagement/extensiblesinglesignon/extensiondata-data.dictionary.md",
@@ -7418,7 +7438,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/extensiblesinglesignon/platformsso-data.dictionary.json": {
       "file_path": "documentation/DeviceManagement/extensiblesinglesignon/platformsso-data.dictionary.md",
-      "hash": "ec8280519e5896793ca11800f42fa02f8434228d8bee2ee7a3f82190f1ed67f2"
+      "hash": "8b921945739569bdf27a099de84850f515d45ab3c295487e7b14f5e8bc2ab4f2"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/extensiblesinglesignon/platformsso-data.dictionary/additionalhttpheaders-data.dictionary.json": {
       "file_path": "documentation/DeviceManagement/extensiblesinglesignon/platformsso-data.dictionary/additionalhttpheaders-data.dictionary.md",
@@ -7446,7 +7466,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/extensiblesso.json": {
       "file_path": "documentation/DeviceManagement/extensiblesso.md",
-      "hash": "bb379553dac60d88e949d5c0d6e2585ff1e3a8ddaca1c94039701e9ba341eb02"
+      "hash": "093ee06e5629f12882e4fbb830753396731e406042ca3b9f13237a38ed98a479"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/extensiblessoextensiondataobject.json": {
       "file_path": "documentation/DeviceManagement/extensiblessoextensiondataobject.md",
@@ -7454,7 +7474,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/extensiblessoplatformsso_accesskeyobject.json": {
       "file_path": "documentation/DeviceManagement/extensiblessoplatformsso_accesskeyobject.md",
-      "hash": "ef9cf9141e1d08d8fd0f3c5872b98932a691c4f253e5c615c9ce5e72b396c1bf"
+      "hash": "a20354b9ca5399ca14f0f41093d46446042dc33917b42db0baeceb1b4924aaad"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/extensiblessoplatformsso_accountobject.json": {
       "file_path": "documentation/DeviceManagement/extensiblessoplatformsso_accountobject.md",
@@ -7470,11 +7490,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/extensiblessoplatformsso_authorizationobject.json": {
       "file_path": "documentation/DeviceManagement/extensiblessoplatformsso_authorizationobject.md",
-      "hash": "56329109ab8a763c9782892da0fb718f5ac0f98e33e3d493646280b08aa3b2e8"
+      "hash": "09eac34a6df84fd179e8532185df4d18b97780ee7019e388bbd728610ae4cbf5"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/extensiblessoplatformsso_policiesobject.json": {
       "file_path": "documentation/DeviceManagement/extensiblessoplatformsso_policiesobject.md",
-      "hash": "0e8db86e982794b44bef37026f72831372d454de3d40e2fe9476b9cdd4a73fc2"
+      "hash": "12f978baeb4f92ca8d8b5e12d80d2648f45fa115ac97378e670f3e151e62f9df"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/extensiblessoplatformsso_usercreation_tokentousermappingobject.json": {
       "file_path": "documentation/DeviceManagement/extensiblessoplatformsso_usercreation_tokentousermappingobject.md",
@@ -7482,19 +7502,19 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/extensiblessoplatformsso_usercreationobject.json": {
       "file_path": "documentation/DeviceManagement/extensiblessoplatformsso_usercreationobject.md",
-      "hash": "34eb54e677e32bfe2c692c325e37e1cc63b79cc4388b449979a805ad5b311565"
+      "hash": "fe668aa735b5d01c592291fe4816d396d11f08b5dd5d0343da5eaf5e323fed93"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/extensiblessoplatformsso_webauthenticationobject.json": {
       "file_path": "documentation/DeviceManagement/extensiblessoplatformsso_webauthenticationobject.md",
-      "hash": "f4b035e86553525223197e8bf25d070629ddeff39b9f0bf4b6a8e78963c72490"
+      "hash": "f45072d6f59fe479d97e7adb1748357dc54595191e2909d37487c8ef878d699c"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/extensiblessoplatformssoobject.json": {
       "file_path": "documentation/DeviceManagement/extensiblessoplatformssoobject.md",
-      "hash": "f8458b2367d1abf88ec21ea175959f0d61fb67fb6bc58778c6729f856eca669b"
+      "hash": "369d4231d4539c31b56a0f462e6b1def85ada56952f8bd6f20d4c07d8a940e42"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/externalintelligencesettings.json": {
       "file_path": "documentation/DeviceManagement/externalintelligencesettings.md",
-      "hash": "d728a10cccc4bdf7dad8b06fd4a3a1b3292d2cab6af2df8494a0d3c92c92e5c6"
+      "hash": "fbe8f30cb9861430b05397c3df68e65ce095007e964cc7a2b489e26fcd44fb46"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/fdefilevault.json": {
       "file_path": "documentation/DeviceManagement/fdefilevault.md",
@@ -8050,7 +8070,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/installapplicationcommand/command-data.dictionary/options-data.dictionary.json": {
       "file_path": "documentation/DeviceManagement/installapplicationcommand/command-data.dictionary/options-data.dictionary.md",
-      "hash": "37e6ce4416662df10ffd341f254c46b6e4bda21e87dcf5ad83644bd6f9d34370"
+      "hash": "3d251b60318558f01c0ac7cfddc9d4411344395151c499c8ea411a7da35f8688"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/installapplicationresponse.json": {
       "file_path": "documentation/DeviceManagement/installapplicationresponse.md",
@@ -8174,7 +8194,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/intelligencesettings.json": {
       "file_path": "documentation/DeviceManagement/intelligencesettings.md",
-      "hash": "bb2ad200e99e5444cd715a7b024e6915cde6c4bac17ae0045700264f1e71f21e"
+      "hash": "902830c4649d51074f86bbdcf58ed58bacd457ce61a2d7d406f38523c8611315"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/intelligencesettingsapps_calendarobject.json": {
       "file_path": "documentation/DeviceManagement/intelligencesettingsapps_calendarobject.md",
@@ -8222,7 +8242,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/keyboardsettings.json": {
       "file_path": "documentation/DeviceManagement/keyboardsettings.md",
-      "hash": "2e6640575c425e758adae2a389faeb4a80c22687de92753ff2c5b7fd705ccd34"
+      "hash": "01950f2591aecacb858451aceccde253bb9c5d4dc261fd8cbfa7ff29653492fb"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/ldap.json": {
       "file_path": "documentation/DeviceManagement/ldap.md",
@@ -8234,11 +8254,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/legacyinteractiveprofile.json": {
       "file_path": "documentation/DeviceManagement/legacyinteractiveprofile.md",
-      "hash": "193e3d6e9871096e984b1b3b19e83669579b3aa7d0cc68ff5c91f3dbc9c9208f"
+      "hash": "9f9f0c092d7e07fdcce495ae2b4adc56869bba43e35f1fb63fce10662e6cb73c"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/legacyprofile.json": {
       "file_path": "documentation/DeviceManagement/legacyprofile.md",
-      "hash": "c1a90cbc051650cb6db95d0d0fac3849fe26b43f7a963240444d3f579a95c678"
+      "hash": "aeaf4e53e7cf93b9f96cb4fdfbc6497336097f57fedb80ba4eeeb4e0df1fa5a6"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/leveraging-the-declarative-management-data-model-to-scale-devices.json": {
       "file_path": "documentation/DeviceManagement/leveraging-the-declarative-management-data-model-to-scale-devices.md",
@@ -8546,7 +8566,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/managementstatussubscriptions.json": {
       "file_path": "documentation/DeviceManagement/managementstatussubscriptions.md",
-      "hash": "72deebc9adad76aae8ddff33f85d1718f12b76f56193d1be7caa7583ca8125fd"
+      "hash": "9d0b7da771772ac2e77ab7cec32c4ca475672123d4150bf0cb750bc7a4ffb401"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/managementstatussubscriptionsstatusitemobject.json": {
       "file_path": "documentation/DeviceManagement/managementstatussubscriptionsstatusitemobject.md",
@@ -8554,7 +8574,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/managementtest.json": {
       "file_path": "documentation/DeviceManagement/managementtest.md",
-      "hash": "dbf4338df4ab275ef5e35787d3af85fab6b083940e96812de169f23e926106ba"
+      "hash": "35950eb89a77e1baf59c2be18af7839a6d3fa20bf2ebff42a6c1840c4168fa2c"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/managesubscriptionadminsrequest.json": {
       "file_path": "documentation/DeviceManagement/managesubscriptionadminsrequest.md",
@@ -8634,7 +8654,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/mathsettings.json": {
       "file_path": "documentation/DeviceManagement/mathsettings.md",
-      "hash": "420be98eb9fdf93395e4f342e90a6f35d123d1ab761d4ccabdea68de5394ee0d"
+      "hash": "4bff24b747bc16e38c5aed7b7cee3e353f9b0e964af979d93d2fefdee52f1a4c"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/mathsettingscalculator_basicmodeobject.json": {
       "file_path": "documentation/DeviceManagement/mathsettingscalculator_basicmodeobject.md",
@@ -8698,7 +8718,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/migrationassistantsettings.json": {
       "file_path": "documentation/DeviceManagement/migrationassistantsettings.md",
-      "hash": "09bcab68410cc4778c11d743375bbfe6fbf866cb1d5ff954f5c27b1e97c14550"
+      "hash": "09b630f56b2e8916ab66fc6bf9387d2fbfb85101151d01c72e387402907776c3"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/mobileaccounts.json": {
       "file_path": "documentation/DeviceManagement/mobileaccounts.md",
@@ -8706,7 +8726,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/networkdnsproxy.json": {
       "file_path": "documentation/DeviceManagement/networkdnsproxy.md",
-      "hash": "1558a638a6968268fe916dce77146eb966666e25c06c23885fb392bbe4232bdb"
+      "hash": "271ad665f505b6d3f45a363ec180f1024b0b85a8407e7de6538a09038b3354f6"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/networkdnsproxyproviderconfigurationobject.json": {
       "file_path": "documentation/DeviceManagement/networkdnsproxyproviderconfigurationobject.md",
@@ -8714,7 +8734,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/networkdnssettings.json": {
       "file_path": "documentation/DeviceManagement/networkdnssettings.md",
-      "hash": "b5c1e4c93263f28290da2742f77e364593a1f5a92bcf046ff3c506b5092167dc"
+      "hash": "6a0a3fbe23834808a1d3d02a7af5deb555838128c039397655365ac8e10dbce7"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/networkdnssettingsdnssettingsobject.json": {
       "file_path": "documentation/DeviceManagement/networkdnssettingsdnssettingsobject.md",
@@ -8738,7 +8758,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/networkrelay.json": {
       "file_path": "documentation/DeviceManagement/networkrelay.md",
-      "hash": "bbb84784450ae64cfab1f85837996b689f38b2eacdd83532c7e49ab16ad10857"
+      "hash": "f912834695f53f477686c1b5415c39732035dcfd39f2c6e1ed9d4be5e5bc9a65"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/networkrelayrelay_additionalhttpheaderfieldsobject.json": {
       "file_path": "documentation/DeviceManagement/networkrelayrelay_additionalhttpheaderfieldsobject.md",
@@ -8762,7 +8782,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/networkvpnalwayson.json": {
       "file_path": "documentation/DeviceManagement/networkvpnalwayson.md",
-      "hash": "dd2bcd7a8824c5cd7f07b672e67f6ae5ab4eb72f568dc94710aa6edf70ca386d"
+      "hash": "4d1080d807d7cff50e33e30b13615bda2c5989615d57f96bddf4e2a32fa84f3a"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/networkvpnalwaysonallowedcaptivenetworkpluginelementobject.json": {
       "file_path": "documentation/DeviceManagement/networkvpnalwaysonallowedcaptivenetworkpluginelementobject.md",
@@ -8806,7 +8826,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/networkvpnikev2.json": {
       "file_path": "documentation/DeviceManagement/networkvpnikev2.md",
-      "hash": "b0d837b8ce39ce3203c3813ece9f0c2200549c6dd3e67ff4a6c4c292d8d256b3"
+      "hash": "61ea4b81707f4324bd90220825f97c82549119d02775fa34e690baa8daf237ad"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/networkvpnikev2authentication_extendedauthobject.json": {
       "file_path": "documentation/DeviceManagement/networkvpnikev2authentication_extendedauthobject.md",
@@ -8866,7 +8886,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/networkvpnipsec.json": {
       "file_path": "documentation/DeviceManagement/networkvpnipsec.md",
-      "hash": "1b694c77194ad0443c83fe3c9796b31d1c2d25b0b118fb5e9e14aa71fb5ca4ec"
+      "hash": "2f6d7c57a67d567b48ac69b491d18b57d7773fc4451e2f2cc11d17b6c709197c"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/networkvpnipsecauthentication_xauthobject.json": {
       "file_path": "documentation/DeviceManagement/networkvpnipsecauthentication_xauthobject.md",
@@ -8914,7 +8934,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/networkvpnvpnplugin.json": {
       "file_path": "documentation/DeviceManagement/networkvpnvpnplugin.md",
-      "hash": "c48cd04bd4c946bf6f86aa60be54c57eaf06f553fb467236412205a4772139a4"
+      "hash": "f8911c3b8ae953cad9a3215fd8089ec330e9d32a99d1701e55850b073dd2461c"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/networkvpnvpnpluginauthenticationobject.json": {
       "file_path": "documentation/DeviceManagement/networkvpnvpnpluginauthenticationobject.md",
@@ -8938,7 +8958,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/networkvpnvpnpluginproviderobject.json": {
       "file_path": "documentation/DeviceManagement/networkvpnvpnpluginproviderobject.md",
-      "hash": "9bda0f08a0e24f5bf0ffa804c0f05340ff338b636ce7073d2e4210d6fc886131"
+      "hash": "8c4dc50021b8b77c30f5b8b7b0b2ba03463baa27712ceb2e6dc3a0d08d6f2829"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/networkvpnvpnpluginproxies_protocol_httpobject.json": {
       "file_path": "documentation/DeviceManagement/networkvpnvpnpluginproxies_protocol_httpobject.md",
@@ -8970,7 +8990,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/notifications.json": {
       "file_path": "documentation/DeviceManagement/notifications.md",
-      "hash": "e99d522d897e13e216dc18d222bf796a43ee3ce144ef4829fd44e5c0ba7d076d"
+      "hash": "7212c1fe4eb83b87193a9a5495a65cd65e508d8a998baed76b8befd122ea0de9"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/notifications/notificationsettingsitem.json": {
       "file_path": "documentation/DeviceManagement/notifications/notificationsettingsitem.md",
@@ -9034,7 +9054,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/package.json": {
       "file_path": "documentation/DeviceManagement/package.md",
-      "hash": "a4b501493fa7ad8af1815e900af5ff4d03707e635189f51a63ef6a58fe87d426"
+      "hash": "891a12b39ef41f1bd8c42b472144286337d344e1747aa76727956347c714e6d2"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/package/manifesturl.json": {
       "error": "HTTP 404",
@@ -9118,7 +9138,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/passcodesettings.json": {
       "file_path": "documentation/DeviceManagement/passcodesettings.md",
-      "hash": "555fa9cdbf6b33164d88c447176cf4773f1ba59d0f034596d915fad1e74c097c"
+      "hash": "729bf684b295b5b14ec28626c17f708364d5228675e0b62983cfe5b13919f2b7"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/passcodesettingscustomregex_descriptionobject.json": {
       "file_path": "documentation/DeviceManagement/passcodesettingscustomregex_descriptionobject.md",
@@ -9182,11 +9202,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/privacypreferencespolicycontrol/services-data.dictionary.json": {
       "file_path": "documentation/DeviceManagement/privacypreferencespolicycontrol/services-data.dictionary.md",
-      "hash": "84e9aac29219eb36e466f3990734357eebbb26b76689a55bccb27eeec32fad0d"
+      "hash": "c9db5b7147ea6a5d58bd8b722eb0cd30e90a8a3e01f742ac0f0a1cf30abed8c8"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/privacypreferencespolicycontrol/services-data.dictionary/identity.json": {
       "file_path": "documentation/DeviceManagement/privacypreferencespolicycontrol/services-data.dictionary/identity.md",
-      "hash": "9dd5b593005c34df339dbd35fa761377c09da8e3c973fadf72ba9e3b2379027e"
+      "hash": "edeb19989b9f18956043218d8a49edadd699efca001bf91f33cb437e70772997"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/processing-status-for-managed-apps.json": {
       "file_path": "documentation/DeviceManagement/processing-status-for-managed-apps.md",
@@ -9518,7 +9538,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/restrictions.json": {
       "file_path": "documentation/DeviceManagement/restrictions.md",
-      "hash": "2241e2e9aea813beda1c2359706212fbec8ac13d2e400d672bf5c8832a02e4b6"
+      "hash": "d4281335869e64316c844ce60cabefe26241dc198b616796145ed8a49c5d3daa"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/restrictionscommand.json": {
       "file_path": "documentation/DeviceManagement/restrictionscommand.md",
@@ -9738,7 +9758,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/safaribookmarks.json": {
       "file_path": "documentation/DeviceManagement/safaribookmarks.md",
-      "hash": "a765e467362635020efcc093ae46fedb5217832b868863b4629c7f0c5b895a90"
+      "hash": "ddc5fdb543123227d9a131234de0c55e111d0176270c8a1e5b8abc0332db34ba"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/safaribookmarksbookmarkgroupobject.json": {
       "file_path": "documentation/DeviceManagement/safaribookmarksbookmarkgroupobject.md",
@@ -9750,7 +9770,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/safariextensionsettings.json": {
       "file_path": "documentation/DeviceManagement/safariextensionsettings.md",
-      "hash": "ffceb602be13cf454c30e5e2b3e4997eb25ba60a0f34d4ee2b45ca1cd13f5121"
+      "hash": "d2c20d5c8b193ceda800ccfb616e258097a7a42e6417b82a932a5f7fc1f648d3"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/safariextensionsettingsextensiondictionaryobject.json": {
       "file_path": "documentation/DeviceManagement/safariextensionsettingsextensiondictionaryobject.md",
@@ -9762,7 +9782,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/safarisettings.json": {
       "file_path": "documentation/DeviceManagement/safarisettings.md",
-      "hash": "e72dad4f52cc1a16101d7e5bb7f6fe24791958079caad68b8b9299ecfc976113"
+      "hash": "a225828845162147dd3998a218eab6f75f2e8ec1b562ab318e915e03c2ad9eca"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/safarisettingsnewtabstartpageobject.json": {
       "file_path": "documentation/DeviceManagement/safarisettingsnewtabstartpageobject.md",
@@ -9862,7 +9882,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/screensharingconnection.json": {
       "file_path": "documentation/DeviceManagement/screensharingconnection.md",
-      "hash": "76f9d55fe239796b7c871d0adbed65a97823213525d88db7ea160ada9b11d1f9"
+      "hash": "af9657ac0f1fe535df392dbb6a0c1478c35517ac2b719b246b5f7f19e34a52ff"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/screensharingconnectiondisplayconfigurationobject.json": {
       "file_path": "documentation/DeviceManagement/screensharingconnectiondisplayconfigurationobject.md",
@@ -9870,11 +9890,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/screensharingconnectiongroup.json": {
       "file_path": "documentation/DeviceManagement/screensharingconnectiongroup.md",
-      "hash": "a80f84430ac66495990aad041da396d462e22bbbdbabb3639ba18e5e0c6c2d12"
+      "hash": "bb464f98713539a49b9de327682a49df668e76d52c0be9aaf5f8f2e58f2d02d7"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/screensharinghostsettings.json": {
       "file_path": "documentation/DeviceManagement/screensharinghostsettings.md",
-      "hash": "7db4846653bcc7b907cc419e94bc0b0a9c19cf600827a4fb18ae1a660ca193ba"
+      "hash": "25a5ce4aff0fef22bf009d85840f5cfc2439e7249f127f6a022ca834ad5d6a16"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/security-info-command.json": {
       "file_path": "documentation/DeviceManagement/security-info-command.md",
@@ -9882,11 +9902,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/securitycertificate.json": {
       "file_path": "documentation/DeviceManagement/securitycertificate.md",
-      "hash": "dac9c156dafb1e8fc5119354b3249fb6381716fdbe11758be1d6f833ff4ae661"
+      "hash": "5df8b1be72a3032567283cac0f759d3b2b342acc7b03c773931ec8cd7415bf91"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/securityidentity.json": {
       "file_path": "documentation/DeviceManagement/securityidentity.md",
-      "hash": "1c1c0f940c20fc46e2e8b398fee5a02991b7090a01cd13bf8beb42e38b0f725d"
+      "hash": "5f16cec67b261edc7fd1d563ff457f2f4ebfd7eb83174ed6358a659f6eecbfb5"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/securityinfocommand.json": {
       "file_path": "documentation/DeviceManagement/securityinfocommand.md",
@@ -9934,7 +9954,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/securitypasskeyattestation.json": {
       "file_path": "documentation/DeviceManagement/securitypasskeyattestation.md",
-      "hash": "ae42c4aba7d018770b0a9584da7c87cf02b3bf8e0a31c3f35eb6ca8dc863f860"
+      "hash": "7f2a56f8f119d8c867c258c28222746903b7448d13fdbe9c52e6a6e475d2e22b"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/securitypreferences.json": {
       "file_path": "documentation/DeviceManagement/securitypreferences.md",
@@ -9978,7 +9998,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/servicesbackgroundtasks.json": {
       "file_path": "documentation/DeviceManagement/servicesbackgroundtasks.md",
-      "hash": "3421f7850fd777766109fa306567531dfdad934cc2f4ee5538f0bdd677e18b50"
+      "hash": "897c4dc2814f6c73cebdd6e2117ce229d4003c5d86864457aa00039ce0316693"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/servicesbackgroundtaskslaunchditemobject.json": {
       "file_path": "documentation/DeviceManagement/servicesbackgroundtaskslaunchditemobject.md",
@@ -9986,7 +10006,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/servicesconfigurationfiles.json": {
       "file_path": "documentation/DeviceManagement/servicesconfigurationfiles.md",
-      "hash": "52fc09697faec107b1f5b212d0ecb1078ec83eeb7cfbc3b264fa30be33938ff4"
+      "hash": "fca34a5183dab4c80c3a01290392a1f2d21123fe66f6906ee489f3f2a058b906"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/set-auto-admin-password-command.json": {
       "file_path": "documentation/DeviceManagement/set-auto-admin-password-command.md",
@@ -10162,15 +10182,19 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/settingscommand/command-data.dictionary/settings-data.dictionary/shareddeviceconfiguration-data.dictionary.json": {
       "file_path": "documentation/DeviceManagement/settingscommand/command-data.dictionary/settings-data.dictionary/shareddeviceconfiguration-data.dictionary.md",
-      "hash": "7546257a98efe6e1d668aa49af1115f3093a2675fdc230abafb969f4d1da9a51"
+      "hash": "3af477ce64480ac323ff00959e09dfbb857ce758be4d7f2bd4848a5bd705ef27"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/devicemanagement/settingscommand/command-data.dictionary/settings-data.dictionary/shareddeviceconfiguration-data.dictionary/authenticatedtemporarysession-data.dictionary.json": {
+      "file_path": "documentation/DeviceManagement/settingscommand/command-data.dictionary/settings-data.dictionary/shareddeviceconfiguration-data.dictionary/authenticatedtemporarysession-data.dictionary.md",
+      "hash": "6b4e4cf85564577ec17ea525c5bd66f6e8b151004382aa987232e29642ef0264"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/settingscommand/command-data.dictionary/settings-data.dictionary/shareddeviceconfiguration-data.dictionary/awaituserconfiguration-data.dictionary.json": {
       "file_path": "documentation/DeviceManagement/settingscommand/command-data.dictionary/settings-data.dictionary/shareddeviceconfiguration-data.dictionary/awaituserconfiguration-data.dictionary.md",
-      "hash": "fa1f6627a9f75b189cb931878b8bd351527fedaf0fdd4491b24902cc587a7b61"
+      "hash": "9346883548a994c8472162e9d3065d8ec5adf221020abbebef0b37fa673aa858"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/settingscommand/command-data.dictionary/settings-data.dictionary/shareddeviceconfiguration-data.dictionary/passcodepolicy-data.dictionary.json": {
       "file_path": "documentation/DeviceManagement/settingscommand/command-data.dictionary/settings-data.dictionary/shareddeviceconfiguration-data.dictionary/passcodepolicy-data.dictionary.md",
-      "hash": "48a2d8e8465eb0fc9da5ac7e230904fc167d1fc41c7a5718fc7a782007fd1d97"
+      "hash": "1edfd5f4713f89f5450cf875f39eed4714a891a1e0baf5a6844032b98fcca919"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/settingscommand/command-data.dictionary/settings-data.dictionary/softwareupdatesettings-data.dictionary.json": {
       "file_path": "documentation/DeviceManagement/settingscommand/command-data.dictionary/settings-data.dictionary/softwareupdatesettings-data.dictionary.md",
@@ -10242,11 +10266,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/sirisettings.json": {
       "file_path": "documentation/DeviceManagement/sirisettings.md",
-      "hash": "25584eb668bc3bbeab257992ad07e7d07f2febc2a0ba88ded1c2f2ea36281055"
+      "hash": "7a79da74dd43078d129d46de8f5dfa0366ebeb631fc156ed6578e9b508a0e13e"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/skipkeys.json": {
       "file_path": "documentation/DeviceManagement/skipkeys.md",
-      "hash": "91fc923b24c77930f5d5305134192ee9610618a4a96421788b2f18fab6234309"
+      "hash": "da00513831144e6cc826504162e5582edacf35de988138f436fa11df36f60346"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/smartcard.json": {
       "file_path": "documentation/DeviceManagement/smartcard.md",
@@ -10258,11 +10282,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/softwareupdateenforcementspecific.json": {
       "file_path": "documentation/DeviceManagement/softwareupdateenforcementspecific.md",
-      "hash": "3e7cac48a13b6e9270f46984c4de03018146bf0b48cab4015c164ec84f53e4ca"
+      "hash": "6a231353f24a8f8600367c1e74cf01009b23d77b924811131559c7ddc8a142a5"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/softwareupdatesettings.json": {
       "file_path": "documentation/DeviceManagement/softwareupdatesettings.md",
-      "hash": "2f72a5872ca293f3c4cfc0a5d11b65c56efae12eeec89506d34a935b0d771947"
+      "hash": "f80d1a3f0e456505cd1b7703fc73ff852d7f65ab5277e5318d0398033d85ba3a"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/softwareupdatesettingsautomaticactionsobject.json": {
       "file_path": "documentation/DeviceManagement/softwareupdatesettingsautomaticactionsobject.md",
@@ -10290,7 +10314,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/status-items.json": {
       "file_path": "documentation/DeviceManagement/status-items.md",
-      "hash": "e7654804757545f1ebc9690f7da4b95bd5440b44b5ce20d30cec8e3f9428cb3d"
+      "hash": "08b99e204ee6c8b62327dc2181b05fa207dd9d74ef12b6c3e86f64c494662dc5"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/status.json": {
       "file_path": "documentation/DeviceManagement/status.md",
@@ -10318,7 +10342,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/statusaccountlistexchangeaccountobject.json": {
       "file_path": "documentation/DeviceManagement/statusaccountlistexchangeaccountobject.md",
-      "hash": "148d10bb4bc03c6c48f28fbb6b282711e25ae3de6994cf13f8da4d7e99d86b62"
+      "hash": "0adeea99aa78ac682119ddf7f7d62851399342743b0135665fa592a205b82e94"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/devicemanagement/statusaccountlistexchangegraphmigrationstateobject.json": {
+      "file_path": "documentation/DeviceManagement/statusaccountlistexchangegraphmigrationstateobject.md",
+      "hash": "998aa380adaaec20467ceb6010015ffcdb5864a6676861be25f948be33bfaa65"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/statusaccountlistgoogle.json": {
       "file_path": "documentation/DeviceManagement/statusaccountlistgoogle.md",
@@ -10422,55 +10450,59 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/statusdevicebatteryhealth.json": {
       "file_path": "documentation/DeviceManagement/statusdevicebatteryhealth.md",
-      "hash": "0d6f229f841d993333bd0e56f6808635510b9be258221161a903b47a6ce428eb"
+      "hash": "42215ad90c645dfd546dfaf6f03ed87fb228f4ce065f44241d7d99c73e522a9c"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/devicemanagement/statusdevicebatteryshipmode.json": {
+      "file_path": "documentation/DeviceManagement/statusdevicebatteryshipmode.md",
+      "hash": "6e8a740fa55d2916636009e332310dc4b496746a8ba1c9b6a89d367141e0e5c1"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/statusdevicemodelfamily.json": {
       "file_path": "documentation/DeviceManagement/statusdevicemodelfamily.md",
-      "hash": "12a412a63eda43874b7233b296c3f6975a7fca746cda7df0a44821e4781bee60"
+      "hash": "1722449c648f03ad0f6a5274b705c802be9eae5a5b62dfa5b61d3e5b2a01be27"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/statusdevicemodelidentifier.json": {
       "file_path": "documentation/DeviceManagement/statusdevicemodelidentifier.md",
-      "hash": "7d203ca524478c9db5fa0af2e40143a27e1ef3642fbe450669e556bffe3e1ecc"
+      "hash": "8b5699c3590295374ef6f929876c61d42427859c4f3d166477cf95f340943f38"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/statusdevicemodelmarketingname.json": {
       "file_path": "documentation/DeviceManagement/statusdevicemodelmarketingname.md",
-      "hash": "49050b7d801991f7e7b4368e9297f83131505fe8a683402e91a2d98c3e2513a0"
+      "hash": "05bc998d558a502c9790fd17a153eac0f101ca77c1dfd22159ec13c061857338"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/statusdevicemodelnumber.json": {
       "file_path": "documentation/DeviceManagement/statusdevicemodelnumber.md",
-      "hash": "8be8cfdeb1b1dd9fe614c3a9e0650f5a1e85edff2379d527a3914134c0efb094"
+      "hash": "863e45b8af5bcabfe68a276e841f940712a0ac6e5a7e9510c5de99fa20c87f5c"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/statusdeviceoperatingsystembuildversion.json": {
       "file_path": "documentation/DeviceManagement/statusdeviceoperatingsystembuildversion.md",
-      "hash": "26caa6856cfcdf8fa12179a33ff01dab0843e97a0cc55d6ae5c2eabfdcb1da1b"
+      "hash": "daa2dfb96ff7217b09785a627c8f3ba12e05e7db4cc9c1e4ae69084ab4f8797c"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/statusdeviceoperatingsystemfamily.json": {
       "file_path": "documentation/DeviceManagement/statusdeviceoperatingsystemfamily.md",
-      "hash": "6b7284b419eede62755c38125c5d8c84524d74284275ff27a22b5b9cdb3af2f9"
+      "hash": "caa87ef84318b6e0547a2914810a8bfcc278b99b4775aa4446e45053b0542e5c"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/statusdeviceoperatingsystemmarketingname.json": {
       "file_path": "documentation/DeviceManagement/statusdeviceoperatingsystemmarketingname.md",
-      "hash": "16314edf7ce372da0f74960cc92a129f60b5cb8ae971222186d0267ec211333d"
+      "hash": "17c4e044acc23acf4c006632af15e4a4ff6a02fae59da1586eeb940266d0f407"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/statusdeviceoperatingsystemsupplementalbuildversion.json": {
       "file_path": "documentation/DeviceManagement/statusdeviceoperatingsystemsupplementalbuildversion.md",
-      "hash": "e9669b5c4fb40575b01232b5a878da933e1ef5f230df60906ea8b7d708c32640"
+      "hash": "52a0ea995a855f2da11a22d79f72a21bf95d48c9031e9ae39ace6d8629f43712"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/statusdeviceoperatingsystemsupplementalextraversion.json": {
       "file_path": "documentation/DeviceManagement/statusdeviceoperatingsystemsupplementalextraversion.md",
-      "hash": "855a4b548c537641d36a796898e415638c261506f77a8b333ce4ded89331e5bd"
+      "hash": "b52c4b847e79fb77e0dec3d921916f192f4bec92596b29fe02a6abc60f59ca26"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/statusdeviceoperatingsystemversion.json": {
       "file_path": "documentation/DeviceManagement/statusdeviceoperatingsystemversion.md",
-      "hash": "f0eb94f9de61de4b2f81eeaecbaa1fd4f1846504b06182efaa8b775f3409d275"
+      "hash": "1280ecb46c7bd8ece5a15560b6993a4ff8ab5dd900a5d986f7b47cd2e13fc8ca"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/statusdeviceserialnumber.json": {
       "file_path": "documentation/DeviceManagement/statusdeviceserialnumber.md",
-      "hash": "d8d560a195d0ba8a8d481f324ba1d21bbb446c17a22ce9f342565b56cd1d3c2e"
+      "hash": "8d1908385e220918b8e4c963382033f01e10ad7343edd177e152577bf9feb0a9"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/statusdevicesystemhealth.json": {
       "file_path": "documentation/DeviceManagement/statusdevicesystemhealth.md",
-      "hash": "4d318d1697fad563db737a7cca46ecb9eaea6204837de3121b173b0bd9c97c45"
+      "hash": "c813d29b793b729a045eced7548bef85945cc8873f2ef2a917daf06033f4c8d5"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/statusdevicesystemhealthdevicesystemhealthobject.json": {
       "file_path": "documentation/DeviceManagement/statusdevicesystemhealthdevicesystemhealthobject.md",
@@ -10478,7 +10510,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/statusdeviceudid.json": {
       "file_path": "documentation/DeviceManagement/statusdeviceudid.md",
-      "hash": "75d42b5b27848445acd15e7fe6e6a8d699cd37f15f9824a75b813c41c392054e"
+      "hash": "c5bd8c880db545ac4905eb33efcad3fbe52c91b6fa36ee05cec94415c56985a7"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/statusdiskmanagementfilevaultenabled.json": {
       "file_path": "documentation/DeviceManagement/statusdiskmanagementfilevaultenabled.md",
@@ -11266,7 +11298,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/watchenrollment.json": {
       "file_path": "documentation/DeviceManagement/watchenrollment.md",
-      "hash": "fa6b48dc08885e27409fafdf7f793db364edc28a4713bf4ba491b286b867b4fd"
+      "hash": "779dfd2f1eaab9cd742ac092348de98b092e44513a14c0a3790d716b116e6799"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/webclip.json": {
       "file_path": "documentation/DeviceManagement/webclip.md",
@@ -11294,7 +11326,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/webcontentfilterplugin.json": {
       "file_path": "documentation/DeviceManagement/webcontentfilterplugin.md",
-      "hash": "9922472560f21cb8ed31a53edcd23d679a5c3d9bdcabbe52a2b0954b57b520c6"
+      "hash": "122383e6c34045189f077e52d460465fad07e4b0327e71649fee39af72bd43ee"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/webcontentfilterpluginauthenticationobject.json": {
       "file_path": "documentation/DeviceManagement/webcontentfilterpluginauthenticationobject.md",
@@ -11306,11 +11338,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/webcontentfilterpluginfilter_packetsobject.json": {
       "file_path": "documentation/DeviceManagement/webcontentfilterpluginfilter_packetsobject.md",
-      "hash": "887495aa824821cfd06e6cffdabd490890d2723d144c99980208100b02ae03c3"
+      "hash": "cb106ce337a68c9d0f88c79234c3646d202395e0255830a118c6f5fcf1568b10"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/webcontentfilterpluginfilter_socketsobject.json": {
       "file_path": "documentation/DeviceManagement/webcontentfilterpluginfilter_socketsobject.md",
-      "hash": "a2f31c3fea989419dc4a5a87402737704946e2836561fea7ff3b6ad1304a575d"
+      "hash": "1df7bc1c6c6ff392e9e840f226c617689d280f56a38d473a89c27d799f1b2eae"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/webcontentfilterpluginfilter_urls_parameters_pirobject.json": {
       "file_path": "documentation/DeviceManagement/webcontentfilterpluginfilter_urls_parameters_pirobject.md",
@@ -11318,7 +11350,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/webcontentfilterpluginfilter_urls_parametersobject.json": {
       "file_path": "documentation/DeviceManagement/webcontentfilterpluginfilter_urls_parametersobject.md",
-      "hash": "31e66da9a15c7b0f61cce7a6d58c96907fa8c3be13a680ffb2ef353e49095190"
+      "hash": "8dc94c320fd14b9697cc73e920a47c1a63142e4ee359305a5e184044191b7000"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/webcontentfilterpluginfilter_urlsobject.json": {
       "file_path": "documentation/DeviceManagement/webcontentfilterpluginfilter_urlsobject.md",
@@ -11374,6 +11406,6 @@
         "https://developer.apple.com/documentation/devicemanagement/package/manifesturl"
       ]
     },
-    "total_pages": 2841
+    "total_pages": 2849
   }
 }

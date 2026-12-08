@@ -54,6 +54,8 @@ if let today = Calendar.current.date(byAdding: .day, value: -120, to: Date()),
   A style for formatting a date and time.
 - [struct FormatStyle](../date/formatstyle.md)
   A structure that creates a locale-appropriate string representation of a date instance and converts strings of dates and times into date instances.
+- [static var iso8601: Date.ISO8601FormatStyle](./iso8601-773rn.md)
+  A style for formatting a date in accordance with the ISO-8601 standard.
 - [struct ISO8601FormatStyle](../date/iso8601formatstyle.md)
   A type that converts between dates and their ISO-8601 string representations.
 - [static func verbatim(Date.FormatString, locale: Locale?, timeZone: TimeZone, calendar: Calendar) -> Date.VerbatimFormatStyle](./verbatim%28_,locale,timezone,calendar%29.md)

@@ -25,6 +25,11 @@ init(@DynamicInstructionsBuilder content: () -> Content)
 
 - `content`: The dynamic instructions to group.
 
+## See Also
+
+### Creating an instance
+- [DynamicInstructions.Group](../dynamicinstructions/group.md)
+
 
 ---
 

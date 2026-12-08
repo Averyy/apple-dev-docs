@@ -32,7 +32,7 @@ Identify and address issues in your app using the Xcode debugger, Xcode Organize
 - [Building your app to include debugging information](./building-your-app-to-include-debugging-information.md)
   Configure Xcode to produce the symbol information for debugging and crash reports.
 - [Diagnosing issues using crash reports and device logs](./diagnosing-issues-using-crash-reports-and-device-logs.md)
-  Use crash reports and device logs to debug app issues.
+  Use crash reports and device logs from the App Store, TestFlight, and your devices to debug app issues.
 ### Entitlements
 - [Diagnosing Issues with Entitlements](../BundleResources/diagnosing-issues-with-entitlements.md)
   Verify your app’s entitlements at every stage of development to track down errors during distribution.

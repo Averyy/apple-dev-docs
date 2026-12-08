@@ -7,7 +7,7 @@
 Behavior flags for a rename operation, corresponding to the flags accepted by `renamex_np(2)`.
 
 **Availability**:
-- macOS 27.3+ (Beta)
+- macOS 27.3+
 
 ## Declaration
 

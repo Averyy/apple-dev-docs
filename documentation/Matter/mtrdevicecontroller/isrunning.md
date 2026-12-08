@@ -4,6 +4,8 @@
 **Kind**: property  
 **Role**: Instance Property
 
+If true, the controller has not been shut down yet.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

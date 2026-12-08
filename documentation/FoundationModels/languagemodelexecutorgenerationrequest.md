@@ -54,17 +54,9 @@ A generation request is the input payload that [`respond(to:model:streamingInto:
 
 ## See Also
 
-### Custom language model provider
-- [Running a Core AI model in a Foundation Models session](./running-a-core-ai-model-in-a-foundation-models-session.md)
-  Send requests on device to an open source model you export with Core AI to get a consistent API experience.
-- [Optimizing key-value caching in language model sessions](./optimizing-key-value-caching-in-language-model-sessions.md)
-  Prevent repeated token processing by preserving the cached state across turns.
-- [protocol LanguageModel](./languagemodel.md)
-  A protocol that you use to interface with a model.
-- [struct LanguageModelCapabilities](./languagemodelcapabilities.md)
-  A set of capabilities that a language model provides.
-- [protocol LanguageModelExecutor](./languagemodelexecutor.md)
-  A protocol that defines the interface for responding to session requests.
+### Processing model input and output
+- [func respond(to: LanguageModelExecutorGenerationRequest, model: Self.Model, streamingInto: LanguageModelExecutorGenerationChannel) async throws](./languagemodelexecutor/respond%28to,model,streaminginto%29.md)
+  Creates a response stream containing deltas.
 - [struct LanguageModelExecutorGenerationChannel](./languagemodelexecutorgenerationchannel.md)
   A type you use to send model output deltas and updates to the framework.
 

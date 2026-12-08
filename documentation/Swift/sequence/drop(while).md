@@ -50,6 +50,9 @@ If `predicate` matches every element in the sequence, the result is an empty seq
   Returns a sequence containing all but the given number of initial elements.
 - [func dropLast(Int) -> [Self.Element]](./droplast%28_%29.md)
   Returns a sequence containing all but the given number of final elements.
+- [func filter(Predicate<Self.Element>) throws -> [Self.Element]](./filter%28_%29-8li9y.md)
+- [func filter<E>((Self.Element) throws(E) -> Bool) throws(E) -> [Self.Element]](./filter%28_%29-3gbw.md)
+  Returns an array containing, in order, the elements of the sequence that satisfy the given predicate.
 
 
 ---

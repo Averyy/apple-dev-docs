@@ -42,7 +42,7 @@ Allow values of your type to be expressed using different kinds of literals.
 
 ## See Also
 
-### Tools for Your Types
+### Tools for your types
 - [Basic Behaviors](./basic-behaviors.md)
   Use your custom types in operations that depend on testing for equality or order and as members of sets and dictionaries.
 - [Encoding, Decoding, and Serialization](./encoding-decoding-and-serialization.md)

@@ -28,6 +28,7 @@ class MTRBaseClusterApplicationLauncher
 ### Initializers
 - [init?(device: MTRBaseDevice, endpoint: UInt16, queue: dispatch_queue_t)](./mtrbaseclusterapplicationlauncher/init%28device,endpoint,queue%29.md)
 - [init?(device: MTRBaseDevice, endpointID: NSNumber, queue: dispatch_queue_t)](./mtrbaseclusterapplicationlauncher/init%28device,endpointid,queue%29.md)
+  For all instance methods (reads, writes, commands) that take a completion, the completion will be called on the provided queue.
 ### Instance Methods
 - [func hideApp(completion: (MTRApplicationLauncherClusterLauncherResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterapplicationlauncher/hideapp%28completion%29.md)
 - [func hideApp(with: MTRApplicationLauncherClusterHideAppParams?, completion: (MTRApplicationLauncherClusterLauncherResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterapplicationlauncher/hideapp%28with,completion%29.md)

@@ -35,7 +35,9 @@ class MTRTestClusterClusterTestStructArrayArgumentRequestParams
 - [var arg5: NSNumber](./mtrtestclusterclusterteststructarrayargumentrequestparams/arg5.md)
 - [var arg6: NSNumber](./mtrtestclusterclusterteststructarrayargumentrequestparams/arg6.md)
 - [var serverSideProcessingTimeout: NSNumber?](./mtrtestclusterclusterteststructarrayargumentrequestparams/serversideprocessingtimeout.md)
+  Controls how much time, in seconds, we will allow for the server to process the command.
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrtestclusterclusterteststructarrayargumentrequestparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 
 ## Relationships
 

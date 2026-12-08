@@ -268,6 +268,18 @@ Apple releases updates to the on-device model as part of regular OS updates. If 
 
 When any model you use updates, it’s important to re-run all of your prompt tests in addition to your adversarial safety tests because the model’s response may change. Your risk assessment helps you track any change to safety risks in your app. Use the [Evaluations](../Evaluations/Evaluations.md) framework to regularly test your prompts and help you track your test results over time.
 
+## See Also
+
+### Prompts
+- [Prompting an on-device foundation model](./prompting-an-on-device-foundation-model.md)
+  Tailor your prompts to get effective results from an on-device model.
+- [Supporting languages and locales with Foundation Models](./supporting-languages-and-locales-with-foundation-models.md)
+  Generate content in the language people prefer when they interact with your app.
+- [Updating prompts for new model versions](./updating-prompts-for-new-model-versions.md)
+  Manage the prompts your app uses by versioning them to make the most out of model improvements.
+- [struct Prompt](./prompt.md)
+  A prompt from a person to the model.
+
 
 ---
 

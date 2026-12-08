@@ -27,7 +27,7 @@ Subprogress is returned from a call to `subprogress(assigningCount:)` by a paren
 
 ## Topics
 
-### Instance Methods
+### Creating a progress manager
 - [func start(totalCount: Int?) -> ProgressManager](./subprogress/start%28totalcount%29.md)
   Instantiates a ProgressManager which is a child to the parent from which `self` is returned.
 
@@ -36,6 +36,18 @@ Subprogress is returned from a call to `subprogress(assigningCount:)` by a paren
 ### Conforms To
 - [Sendable](../Swift/sendable.md)
 - [SendableMetatype](../Swift/sendablemetatype.md)
+
+## See Also
+
+### Progress
+- [class ProgressManager](./progressmanager.md)
+  An object that conveys ongoing progress to the user for a specified task.
+- [class ProgressReporter](./progressreporter.md)
+  ProgressReporter is a wrapper for ProgressManager that carries information about ProgressManager.
+- [protocol ProgressReporting](./progressreporting.md)
+  An interface for objects that report progress using a single progress instance.
+- [class Progress](./progress.md)
+  An object that conveys ongoing progress to the user for a specified task.
 
 
 ---

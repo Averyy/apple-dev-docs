@@ -29,7 +29,9 @@ class MTRGroupsClusterViewGroupParams
 - [var groupID: NSNumber](./mtrgroupsclusterviewgroupparams/groupid-4nbva.md)
 - [var groupId: NSNumber](./mtrgroupsclusterviewgroupparams/groupid-4nbw6.md)
 - [var serverSideProcessingTimeout: NSNumber?](./mtrgroupsclusterviewgroupparams/serversideprocessingtimeout.md)
+  Controls how much time, in seconds, we will allow for the server to process the command.
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrgroupsclusterviewgroupparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 
 ## Relationships
 

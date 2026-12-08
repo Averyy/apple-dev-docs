@@ -39,7 +39,7 @@ The HTML importer should not be called from a background thread (that is, the `o
 ## Parameters
 
 - `url`: An `NSURL` object specifying the document to load.
-- `options`: Document attributes for interpreting the document contents. [`documentType`](./documentattributekey/documenttype.md), [`characterEncoding`](./documentattributekey/characterencoding.md), and [`defaultAttributes`](./documentattributekey/defaultattributes.md) are supported option keys. If not specified, the method examines the data to attempt to determine the appropriate attributes.
+- `options`: Document attributes for interpreting the document contents. [`documentType`](./documentattributekey/documenttype.md), [`characterEncoding`](./documentattributekey/characterencoding.md), and [`defaultAttributes`](./documentattributekey/defaultattributes.md) are supported option keys. If not specified, the method examines the data to attempt to determine the appropriate attributes. For Objective-C, use the options defined by AppKit or UIKit, as listed in [Document reading option keys](../document-reading-option-keys.md).
 - `dict`: If non-`NULL`, returns a dictionary with various document-wide attributes accessible via document attribute keys.
 
 ## See Also

@@ -7,7 +7,7 @@
 The subset of `renamex_np(2)` flags this volume can honor.
 
 **Availability**:
-- macOS 27.3+ (Beta)
+- macOS 27.3+
 
 ## Declaration
 

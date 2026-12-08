@@ -128,6 +128,8 @@ A sequence should provide its iterator in O(1). The `Sequence` protocol makes no
   Returns a Boolean value indicating whether the sequence contains the given element.
 - [func contains(where: (Self.Element) throws -> Bool) rethrows -> Bool](./sequence/contains%28where%29.md)
   Returns a Boolean value indicating whether the sequence contains an element that satisfies the given predicate.
+- [func count<E>(where: (Self.Element) throws(E) -> Bool) throws(E) -> Int](./sequence/count%28where%29.md)
+  Returns the number of elements in the sequence that satisfy the given predicate.
 - [func allSatisfy((Self.Element) throws -> Bool) rethrows -> Bool](./sequence/allsatisfy%28_%29.md)
   Returns a Boolean value indicating whether every element of a sequence satisfies a given predicate.
 - [func first(where: (Self.Element) throws -> Bool) rethrows -> Self.Element?](./sequence/first%28where%29.md)
@@ -154,6 +156,9 @@ A sequence should provide its iterator in O(1). The `Sequence` protocol makes no
   Returns a sequence containing all but the given number of final elements.
 - [func drop(while: (Self.Element) throws -> Bool) rethrows -> DropWhileSequence<Self>](./sequence/drop%28while%29.md)
   Returns a sequence by skipping the initial, consecutive elements that satisfy the given predicate.
+- [func filter(Predicate<Self.Element>) throws -> [Self.Element]](./sequence/filter%28_%29-8li9y.md)
+- [func filter<E>((Self.Element) throws(E) -> Bool) throws(E) -> [Self.Element]](./sequence/filter%28_%29-3gbw.md)
+  Returns an array containing, in order, the elements of the sequence that satisfy the given predicate.
 ### Transforming a Sequence
 - [func map<T, E>((Self.Element) throws(E) -> T) throws(E) -> [T]](./sequence/map%28_%29.md)
   Returns an array containing the results of mapping the given closure over the sequence’s elements.
@@ -219,6 +224,8 @@ A sequence should provide its iterator in O(1). The `Sequence` protocol makes no
 ### Accessing Underlying Storage
 - [func withContiguousStorageIfAvailable<R>((UnsafeBufferPointer<Self.Element>) throws -> R) rethrows -> R?](./sequence/withcontiguousstorageifavailable%28_%29.md)
   Executes a closure on the sequence’s contiguous storage.
+### Working with Borrowing Iterators
+- [func makeBorrowingIterator() -> BorrowingIteratorAdapter<Self.Iterator>](./sequence/makeborrowingiterator%28%29.md)
 ### Publishing a Sequence
 - [var publisher: Publishers.Sequence<Self, Never>](./sequence/publisher.md)
 ### Applying AppKit Graphic Operations
@@ -231,15 +238,10 @@ A sequence should provide its iterator in O(1). The `Sequence` protocol makes no
 ### Instance Methods
 - [func compare<Comparator>(Comparator.Compared, Comparator.Compared) -> ComparisonResult](./sequence/compare%28_,_%29.md)
   If `lhs` is ordered before `rhs` in the ordering described by the given sequence of `SortComparator`s
-- [func count<E>(where: (Self.Element) throws(E) -> Bool) throws(E) -> Int](./sequence/count%28where%29.md)
-  Returns the number of elements in the sequence that satisfy the given predicate.
 - [func donatedWithin<DonationInfo>(Tips.DonationTimeRange) -> [Self.Element]](./sequence/donatedwithin%28_%29.md)
   Filters donations to only those that occurred within the specified time range.
 - [func fill(using: NSCompositingOperation)](./sequence/fill%28using%29-6sdhf.md)
   Fills this list of rects in the current NSGraphicsContext with that rect’s associated gray component value in the DeviceGray color space. The compositing operation of the fill defaults to the context’s compositing operation, not necessarily using `.copy` like `NSRectFillListWithGrays()`.
-- [func filter<E>((Self.Element) throws(E) -> Bool) throws(E) -> [Self.Element]](./sequence/filter%28_%29-3gbw.md)
-  Returns an array containing, in order, the elements of the sequence that satisfy the given predicate.
-- [func filter(Predicate<Self.Element>) throws -> [Self.Element]](./sequence/filter%28_%29-8li9y.md)
 - [func filter<T>(matchingCategory: CMTypedTag<T>.Category) -> [CMTypedTag<T>]](./sequence/filter%28matchingcategory%29.md)
   Filters a sequence of tags based on matching the specified category.  Returns the tags that match the specified category.
 - [func first<T>(matchingCategory: CMTypedTag<T>.Category) -> CMTypedTag<T>?](./sequence/first%28matchingcategory%29.md)
@@ -248,7 +250,6 @@ A sequence should provide its iterator in O(1). The `Sequence` protocol makes no
   Finds the first tag matching the specified category and returns the value of the matching tag.
 - [func largestSubset<DonationInfo, Value>(groupedBy: KeyPath<DonationInfo, Value>) -> [Self.Element]](./sequence/largestsubset%28groupedby%29.md)
   Returns the largest group of donations when grouped by the specified key path.
-- [func makeBorrowingIterator() -> BorrowingIteratorAdapter<Self.Iterator>](./sequence/makeborrowingiterator%28%29.md)
 - [func mapAnnotations<Feature, Input, Output>((Input) async throws -> Output) async rethrows -> [AnnotatedFeature<Feature, Output>]](./sequence/mapannotations%28_%29-48olp.md)
   Returns an array containing the results of mapping the given async closure over the sequence’s annotations.
 - [func mapAnnotations<Feature, Input, Output>((Input) throws -> Output) rethrows -> [AnnotatedFeature<Feature, Output>]](./sequence/mapannotations%28_%29-9q4pb.md)

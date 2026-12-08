@@ -21,6 +21,14 @@ The type of entry the view contains.
 typealias Element = Transcript.Entry
 ```
 
+## See Also
+
+### Modifying history
+- [func append(Transcript.Entry)](./append%28_%29.md)
+  Adds an entry to the end of the history view.
+- [func append(contentsOf: some Sequence<Transcript.Entry>)](./append%28contentsof%29.md)
+  Adds the entries of a sequence to the end of the history view.
+
 
 ---
 

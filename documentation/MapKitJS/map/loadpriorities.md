@@ -9,7 +9,7 @@ A static property that allows you to access the load priority enumeration.
 **Availability**:
 - MapKit JS 5.73+ - Deprecated in 6.0
 
-> **Deprecated**: Please use mapkit.MapLoadPriority instead.
+> **Deprecated**: Use [`MapLoadPriority`](../mapkit/maploadpriority.md) instead.
 
 ## Declaration
 

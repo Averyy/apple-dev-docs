@@ -326,6 +326,8 @@ For more information about the Unicode terms used in this discussion, see the [U
   Creates a new string that contains the specified number of characters from the given C array of UTF-16 code units.
 - [init<C, Encoding>(decoding: C, as: Encoding.Type)](./string/init%28decoding,as%29.md)
   Creates a string from the given Unicode code units in the specified encoding.
+- [init(copying: UTF8Span)](./string/init%28copying%29.md)
+  Creates a new string, copying the specified code units.
 ### Creating a String Using Formats
 - [init(format: String, any CVarArg...)](./string/init%28format,_%29.md)
   Returns a `String` object initialized by using a given format string as a template into which the remaining argument values are substituted.
@@ -378,6 +380,10 @@ For more information about the Unicode terms used in this discussion, see the [U
   Creates a new string by copying the null-terminated sequence of code units referenced by the given array.
 - [static func decodeCString<Encoding>(UnsafePointer<Encoding.CodeUnit>?, as: Encoding.Type, repairingInvalidCodeUnits: Bool) -> (result: String, repairsMade: Bool)?](./string/decodecstring%28_,as,repairinginvalidcodeunits%29-46n2p.md)
   Creates a new string by copying the null-terminated data referenced by the given pointer using the specified encoding.
+- [init(cString: [UInt8])](./string/init%28cstring%29-472zs.md)
+  Creates a new string by copying the null-terminated UTF-8 data referenced by the given array.
+- [init(cString: [CChar])](./string/init%28cstring%29-54awj.md)
+  Creates a new string by copying the null-terminated UTF-8 data referenced by the given array.
 ### Converting Other Types to Strings
 - [init<T>(T)](./string/init%28_%29-1ywfq.md)
   Creates an instance from the description of a given `LosslessStringConvertible` instance.
@@ -467,6 +473,10 @@ For more information about the Unicode terms used in this discussion, see the [U
   Removes the elements in the specified subrange from the collection.
 - [func removeSubrange<R>(R)](./string/removesubrange%28_%29-9twng.md)
   Removes the elements in the specified subrange from the collection.
+- [func filter<E>((Self.Element) throws(E) -> Bool) throws(E) -> Self](./string/filter%28_%29-66nw7.md)
+  Returns a new collection of the same type containing, in order, the elements of the original collection that satisfy the given predicate.
+- [func filter<E>((Self.Element) throws(E) -> Bool) throws(E) -> [Self.Element]](./string/filter%28_%29-7pg66.md)
+  Returns an array containing, in order, the elements of the sequence that satisfy the given predicate.
 - [func drop(while: (Self.Element) throws -> Bool) rethrows -> Self.SubSequence](./string/drop%28while%29.md)
   Returns a subsequence by skipping elements while `predicate` returns `true` and returning the remaining elements.
 - [func dropFirst(Int) -> Self.SubSequence](./string/dropfirst%28_%29.md)
@@ -484,8 +494,25 @@ For more information about the Unicode terms used in this discussion, see the [U
 - [static func == (String, String) -> Bool](./string/eqeq%28_,_%29.md)
   Returns a Boolean value indicating whether two values are equal.
 - [static func == <RHS>(Self, RHS) -> Bool](./string/eqeq%28_,_%29-8kzxf.md)
+- [static func != (borrowing Self, borrowing Self) -> Bool](./string/noteq%28_,_%29-9vqnx.md)
+  Returns a Boolean value indicating whether two values are not equal.
 - [static func != <RHS>(Self, RHS) -> Bool](./string/noteq%28_,_%29-frzf.md)
+- [static func < (String, String) -> Bool](./string/op%28_,_%29.md)
+  Returns a Boolean value indicating whether the value of the first argument is less than that of the second argument.
+- [static func < <RHS>(Self, RHS) -> Bool](./string/op%28_,_%29-8d1wy.md)
+- [static func <= (borrowing Self, borrowing Self) -> Bool](./string/opeq%28_,_%29-5i1qy.md)
+  Returns a Boolean value indicating whether the value of the first argument is less than or equal to that of the second argument.
+- [static func <= <RHS>(Self, RHS) -> Bool](./string/opeq%28_,_%29-5y22v.md)
+- [static func > (borrowing Self, borrowing Self) -> Bool](./string/op%28_,_%29-3izr3.md)
+  Returns a Boolean value indicating whether the value of the first argument is greater than that of the second argument.
+- [static func > <RHS>(Self, RHS) -> Bool](./string/op%28_,_%29-6o7qv.md)
+- [static func >= (borrowing Self, borrowing Self) -> Bool](./string/opeq%28_,_%29-5nvya.md)
+  Returns a Boolean value indicating whether the value of the first argument is greater than or equal to that of the second argument.
+- [static func >= <RHS>(Self, RHS) -> Bool](./string/opeq%28_,_%29-nd86.md)
 - [static func ~= (String, Substring) -> Bool](./string/tildeeq%28_,_%29.md)
+### Comparing Strings Using Methods
+- [func isTriviallyIdentical(to: String) -> Bool](./string/istriviallyidentical%28to%29.md)
+  Returns a boolean value indicating whether this string is identical to `other`.
 ### Comparing Characters
 - [func elementsEqual<OtherSequence>(OtherSequence) -> Bool](./string/elementsequal%28_%29.md)
   Returns a Boolean value indicating whether this sequence and another sequence contain the same elements in the same order.
@@ -510,6 +537,10 @@ For more information about the Unicode terms used in this discussion, see the [U
 - [func hasPrefix(String) -> Bool](./string/hasprefix%28_%29.md)
 - [func hasSuffix(String) -> Bool](./string/hassuffix%28_%29.md)
 ### Finding Characters
+- [var characters: String](./string/characters.md)
+  A view of the string’s contents as a collection of characters.
+- [var utf8Span: UTF8Span](./string/utf8span.md)
+  A UTF-8 span over the code units that make up this string.
 - [func contains(Self.Element) -> Bool](./string/contains%28_%29.md)
   Returns a Boolean value indicating whether the sequence contains the given element.
 - [func allSatisfy((Self.Element) throws -> Bool) rethrows -> Bool](./string/allsatisfy%28_%29.md)
@@ -588,6 +619,8 @@ For more information about the Unicode terms used in this discussion, see the [U
 ### Working with String Views
 - [var unicodeScalars: String.UnicodeScalarView](./string/unicodescalars.md)
   The string’s value represented as a collection of Unicode scalar values.
+- [typealias UnicodeScalarIndex](./string/unicodescalarindex.md)
+  The index type for a string’s `unicodeScalars` view.
 - [init(String.UnicodeScalarView)](./string/init%28_%29-2t931.md)
   Creates a string corresponding to the given collection of Unicode scalars.
 - [init(Substring.UnicodeScalarView)](./string/init%28_%29-11jx3.md)
@@ -616,6 +649,8 @@ For more information about the Unicode terms used in this discussion, see the [U
   Returns the result of combining the elements of the sequence using the given closure.
 - [var lazy: LazySequence<Self>](./string/lazy.md)
   A sequence containing the same elements as this sequence, but on which some operations, such as `map` and `filter`, are implemented lazily.
+- [func withMutableCharacters<R>((inout String) -> R) -> R](./string/withmutablecharacters%28_%29.md)
+  Applies the given closure to a mutable view of the string’s characters.
 ### Iterating over a String’s Characters
 - [func forEach((Self.Element) throws -> Void) rethrows](./string/foreach%28_%29.md)
   Calls the given closure on each element in the sequence in the same order as a `for`-`in` loop.
@@ -672,8 +707,12 @@ For more information about the Unicode terms used in this discussion, see the [U
 - [var indices: DefaultIndices<Self>](./string/indices-swift.property.md)
   The indices that are valid for subscripting the collection, in ascending order.
 ### Creating a Range Expression
+- [static func ..< (Self, Self) -> Range<Self>](./string/dotdotop%28_,_%29.md)
+  Returns a half-open range that contains its lower bound but not its upper bound.
 - [static func ... (Self, Self) -> ClosedRange<Self>](./string/dotdotdot%28_,_%29.md)
   Returns a closed range that contains both of its bounds.
+- [static func ..< (Self) -> PartialRangeUpTo<Self>](./string/dotdotop%28_%29.md)
+  Returns a partial range up to, but not including, its upper bound.
 - [static func ... (Self) -> PartialRangeThrough<Self>](./string/dotdotdot%28_%29-4mm4o.md)
   Returns a partial range up to, and including, its upper bound.
 - [static func ... (Self) -> PartialRangeFrom<Self>](./string/dotdotdot%28_%29-6ct5g.md)
@@ -694,6 +733,9 @@ For more information about the Unicode terms used in this discussion, see the [U
   The hash value.
 - [func hash(into: inout Hasher)](./string/hash%28into%29.md)
   Hashes the essential components of this value by feeding them into the given hasher.
+### Using a String as a Data Value
+- [init(from: any Decoder) throws](./string/init%28from%29.md)
+  Creates a new instance by decoding from the given decoder.
 ### Infrequently Used Functionality
 - [func index(of: Self.Element) -> Self.Index?](./string/index%28of%29.md)
   Returns the first index where the specified value appears in the collection.
@@ -708,6 +750,18 @@ For more information about the Unicode terms used in this discussion, see the [U
   A custom playground Quick Look for the `String` instance.
 - [func withContiguousStorageIfAvailable<R>((UnsafeBufferPointer<Self.Element>) throws -> R) rethrows -> R?](./string/withcontiguousstorageifavailable%28_%29.md)
   Executes a closure on the sequence’s contiguous storage.
+- [init(cString: inout CChar)](./string/init%28cstring%29-1gatt.md)
+- [init(cString: inout UInt8)](./string/init%28cstring%29-295hy.md)
+- [init(cString: String)](./string/init%28cstring%29-cgw2.md)
+- [init<Encoding>(decodingCString: String, as: Encoding.Type)](./string/init%28decodingcstring,as%29-2zmjc.md)
+- [init<Encoding>(decodingCString: inout Encoding.CodeUnit, as: Encoding.Type)](./string/init%28decodingcstring,as%29-534rp.md)
+- [init?(validatingCString: inout CChar)](./string/init%28validatingcstring%29-1x5p0.md)
+- [init?(validatingCString: String)](./string/init%28validatingcstring%29-7gjlg.md)
+- [typealias IndexDistance](./string/indexdistance.md)
+  A type that represents the number of steps between two `String.Index` values, where one value is reachable from the other.
+- [static func decodeCString<Encoding>(inout Encoding.CodeUnit, as: Encoding.Type, repairingInvalidCodeUnits: Bool) -> (result: String, repairsMade: Bool)?](./string/decodecstring%28_,as,repairinginvalidcodeunits%29-2l7u6.md)
+- [static func decodeCString<Encoding>(String, as: Encoding.Type, repairingInvalidCodeUnits: Bool) -> (result: String, repairsMade: Bool)?](./string/decodecstring%28_,as,repairinginvalidcodeunits%29-9pdmv.md)
+- [static func decodeCString<Encoding>([Encoding.CodeUnit], as: Encoding.Type, repairingInvalidCodeUnits: Bool) -> (result: String, repairsMade: Bool)?](./string/decodecstring%28_,as,repairinginvalidcodeunits%29-3mvvy.md)
 ### Reference Types
 - [class NSString](../Foundation/nsstring.md)
   A static, plain-text Unicode string object.
@@ -720,6 +774,8 @@ For more information about the Unicode terms used in this discussion, see the [U
   A type that can represent a string as a collection of characters.
 - [String.Index](./string/index.md)
   A position of a character or code unit in a string.
+- [typealias CharacterView](./string/characterview.md)
+  A view of a string’s contents as a collection of characters.
 - [String.UnicodeScalarView](./string/unicodescalarview.md)
   A view of a string’s contents as a collection of Unicode scalar values.
 - [String.UTF16View](./string/utf16view.md)
@@ -728,6 +784,7 @@ For more information about the Unicode terms used in this discussion, see the [U
   A view of a string’s contents as a collection of UTF-8 code units.
 - [String.Iterator](./string/iterator.md)
   A type that provides the collection’s iteration interface and encapsulates its iteration state.
+- [typealias Output](./string/output.md)
 - [String.Encoding](./string/encoding.md)
 ### Structures
 - [String.Comparator](./string/comparator.md)
@@ -739,23 +796,12 @@ For more information about the Unicode terms used in this discussion, see the [U
 - [init(URL.Template.VariableName)](./string/init%28_%29-1oup7.md)
 - [init(AttributedString.CharacterView)](./string/init%28_%29-2cuu.md)
 - [init(Slice<AttributedString.CharacterView>)](./string/init%28_%29-5ruqx.md)
-- [init(cString: inout CChar)](./string/init%28cstring%29-1gatt.md)
-- [init(cString: inout UInt8)](./string/init%28cstring%29-295hy.md)
-- [init(cString: [UInt8])](./string/init%28cstring%29-472zs.md)
-  Creates a new string by copying the null-terminated UTF-8 data referenced by the given array.
-- [init(cString: [CChar])](./string/init%28cstring%29-54awj.md)
-  Creates a new string by copying the null-terminated UTF-8 data referenced by the given array.
-- [init(cString: String)](./string/init%28cstring%29-cgw2.md)
 - [init?(cString: inout CChar, encoding: String.Encoding)](./string/init%28cstring,encoding%29-358mb.md)
 - [init?(cString: String, encoding: String.Encoding)](./string/init%28cstring,encoding%29-4ydt6.md)
-- [init(copying: UTF8Span)](./string/init%28copying%29.md)
-  Creates a new string, copying the specified code units.
 - [init(decoding: FilePath.Root)](./string/init%28decoding%29-364r2.md)
   On Unix, creates the string `"/"`
 - [init(decoding: FilePath.Component)](./string/init%28decoding%29-9xh58.md)
   Creates a string by interpreting the path component’s content as UTF-8 on Unix and UTF-16 on Windows.
-- [init<Encoding>(decodingCString: String, as: Encoding.Type)](./string/init%28decodingcstring,as%29-2zmjc.md)
-- [init<Encoding>(decodingCString: inout Encoding.CodeUnit, as: Encoding.Type)](./string/init%28decodingcstring,as%29-534rp.md)
 - [init(describingForTest: some Any)](./string/init%28describingfortest%29.md)
   Initialize this instance so that it can be presented in a test’s output.
 - [init(platformString: String)](./string/init%28platformstring%29-341sr.md)
@@ -772,8 +818,6 @@ For more information about the Unicode terms used in this discussion, see the [U
   Creates a string from a path component, validating its contents as UTF-8 on Unix and UTF-16 on Windows.
 - [init?(validating: FilePath)](./string/init%28validating%29-9dx2b.md)
   Creates a string from a file path, validating its contents as UTF-8 on Unix and UTF-16 on Windows.
-- [init?(validatingCString: inout CChar)](./string/init%28validatingcstring%29-1x5p0.md)
-- [init?(validatingCString: String)](./string/init%28validatingcstring%29-7gjlg.md)
 - [init?(validatingPlatformString: UnsafePointer<CInterop.PlatformChar>)](./string/init%28validatingplatformstring%29-2920w.md)
   Creates a string by interpreting the null-terminated platform string as UTF-8 on Unix and UTF-16 on Windows.
 - [init?(validatingPlatformString: inout CInterop.PlatformChar)](./string/init%28validatingplatformstring%29-8x1kn.md)
@@ -784,39 +828,19 @@ For more information about the Unicode terms used in this discussion, see the [U
   Creates a new string by copying and validating the null-terminated UTF-8 data referenced by the given array.
 - [init?(validatingUTF8: inout CChar)](./string/init%28validatingutf8%29-2o7g5.md)
 - [init?(validatingUTF8: String)](./string/init%28validatingutf8%29-8awk3.md)
-### Instance Properties
-- [var characters: String](./string/characters.md)
-  A view of the string’s contents as a collection of characters.
-- [var utf8Span: UTF8Span](./string/utf8span.md)
-  A UTF-8 span over the code units that make up this string.
 ### Instance Methods
 - [func data(using: String.Encoding, allowLossyConversion: Bool) -> Data?](./string/data%28using,allowlossyconversion%29.md)
-- [func isTriviallyIdentical(to: String) -> Bool](./string/istriviallyidentical%28to%29.md)
-  Returns a boolean value indicating whether this string is identical to `other`.
-- [func withMutableCharacters<R>((inout String) -> R) -> R](./string/withmutablecharacters%28_%29.md)
-  Applies the given closure to a mutable view of the string’s characters.
 - [func withPlatformString<Result>((UnsafePointer<CInterop.PlatformChar>) throws -> Result) rethrows -> Result](./string/withplatformstring%28_%29.md)
   Calls the given closure with a pointer to the contents of the string, represented as a null-terminated platform string.
 ### Type Aliases
-- [typealias CharacterView](./string/characterview.md)
-  A view of a string’s contents as a collection of characters.
 - [typealias CompareOptions](./string/compareoptions.md)
 - [typealias EncodingConversionOptions](./string/encodingconversionoptions.md)
 - [typealias EnumerationOptions](./string/enumerationoptions.md)
-- [typealias IndexDistance](./string/indexdistance.md)
-  A type that represents the number of steps between two `String.Index` values, where one value is reachable from the other.
-- [typealias Output](./string/output.md)
 - [typealias Specification](./string/specification.md)
-- [typealias UnicodeScalarIndex](./string/unicodescalarindex.md)
-  The index type for a string’s `unicodeScalars` view.
 - [typealias UnwrappedType](./string/unwrappedtype.md)
 - [typealias ValueType](./string/valuetype.md)
 ### Type Properties
 - [static var defaultResolverSpecification: some ResolverSpecification](./string/defaultresolverspecification.md)
-### Type Methods
-- [static func decodeCString<Encoding>(inout Encoding.CodeUnit, as: Encoding.Type, repairingInvalidCodeUnits: Bool) -> (result: String, repairsMade: Bool)?](./string/decodecstring%28_,as,repairinginvalidcodeunits%29-2l7u6.md)
-- [static func decodeCString<Encoding>([Encoding.CodeUnit], as: Encoding.Type, repairingInvalidCodeUnits: Bool) -> (result: String, repairsMade: Bool)?](./string/decodecstring%28_,as,repairinginvalidcodeunits%29-3mvvy.md)
-- [static func decodeCString<Encoding>(String, as: Encoding.Type, repairingInvalidCodeUnits: Bool) -> (result: String, repairsMade: Bool)?](./string/decodecstring%28_,as,repairinginvalidcodeunits%29-9pdmv.md)
 ### Default Implementations
 - [Attachable Implementations](./string/attachable-implementations.md)
 - [BidirectionalCollection Implementations](./string/bidirectionalcollection-implementations.md)
@@ -898,17 +922,9 @@ For more information about the Unicode terms used in this discussion, see the [U
 
 ## See Also
 
-### Standard Library
-- [struct Int](./int.md)
-  A signed integer value type.
-- [struct Double](./double.md)
-  A double-precision (64-bit), floating-point value type.
-- [struct Array](./array.md)
-  An ordered, random-access collection.
-- [struct Dictionary](./dictionary.md)
-  A collection whose elements are key-value pairs.
-- [Swift Standard Library](./swift-standard-library.md)
-  Solve complex problems and write high-performance, readable code.
+### Strings and Characters
+- [struct Character](./character.md)
+  A single extended grapheme cluster that approximates a user-perceived character.
 
 
 ---

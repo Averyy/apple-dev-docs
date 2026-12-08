@@ -30,6 +30,7 @@ class MTRTestClusterClusterTestNullableOptionalResponseParams
 ### Instance Properties
 - [var originalValue: NSNumber?](./mtrtestclusterclustertestnullableoptionalresponseparams/originalvalue.md)
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrtestclusterclustertestnullableoptionalresponseparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 - [var value: NSNumber?](./mtrtestclusterclustertestnullableoptionalresponseparams/value.md)
 - [var wasNull: NSNumber?](./mtrtestclusterclustertestnullableoptionalresponseparams/wasnull.md)
 - [var wasPresent: NSNumber](./mtrtestclusterclustertestnullableoptionalresponseparams/waspresent.md)

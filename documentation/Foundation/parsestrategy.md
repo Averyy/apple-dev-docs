@@ -54,6 +54,8 @@ let parsed = try? Decimal("$12,345.67",
 ### Commonly-used format styles
 - [static var dateTime: Date.FormatStyle](./parsestrategy/datetime.md)
   A default format style for formatting dates.
+- [static var iso8601: Date.ISO8601FormatStyle](./parsestrategy/iso8601-8z0au.md)
+  A style for formatting a date in accordance with the ISO-8601 standard.
 ### Supporting types
 - [associatedtype ParseInput](./parsestrategy/parseinput.md)
   The input type parsed by this strategy.
@@ -63,8 +65,6 @@ let parsed = try? Decimal("$12,345.67",
 - [static var http: Date.HTTPFormatStyle](./parsestrategy/http-5mpzc.md)
 - [static var http: DateComponents.HTTPFormatStyle](./parsestrategy/http-6hyig.md)
 - [static var iso8601: DateComponents.ISO8601FormatStyle](./parsestrategy/iso8601-69scf.md)
-- [static var iso8601: Date.ISO8601FormatStyle](./parsestrategy/iso8601-8z0au.md)
-  A style for formatting a date in accordance with the ISO-8601 standard.
 
 ## Relationships
 

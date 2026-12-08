@@ -4,6 +4,8 @@
 **Kind**: property  
 **Role**: Instance Property
 
+The same intermediate certificate as intermediateCertificate, in Matter TLV format.
+
 **Availability**:
 - iOS 16.5+
 - iPadOS 16.5+

@@ -28,6 +28,7 @@ class MTRClusterTargetNavigator
 ### Initializers
 - [init?(device: MTRDevice, endpoint: UInt16, queue: dispatch_queue_t)](./mtrclustertargetnavigator/init%28device,endpoint,queue%29.md)
 - [init?(device: MTRDevice, endpointID: NSNumber, queue: dispatch_queue_t)](./mtrclustertargetnavigator/init%28device,endpointid,queue%29.md)
+  For all instance methods that take a completion (i.e. command invocations), the completion will be called on the provided queue.
 ### Instance Methods
 - [func navigateTarget(with: MTRTargetNavigatorClusterNavigateTargetParams, expectedValues: [[String : Any]]?, expectedValueInterval: NSNumber?, completion: (MTRTargetNavigatorClusterNavigateTargetResponseParams?, (any Error)?) -> Void)](./mtrclustertargetnavigator/navigatetarget%28with,expectedvalues,expectedvalueinterval,completion%29.md)
 - [func navigateTarget(with: MTRTargetNavigatorClusterNavigateTargetParams, expectedValues: [[String : Any]]?, expectedValueInterval: NSNumber?, completionHandler: (MTRTargetNavigatorClusterNavigateTargetResponseParams?, (any Error)?) -> Void)](./mtrclustertargetnavigator/navigatetarget%28with,expectedvalues,expectedvalueinterval,completionhandler%29.md)

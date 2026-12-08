@@ -61,6 +61,22 @@ if 23 == numberFromString {
 - `lhs`: An optional value to compare.
 - `rhs`: Another optional value to compare.
 
+## See Also
+
+### Comparing Optional Values
+- [static func == (_OptionalNilComparisonType, borrowing Wrapped?) -> Bool](./eqeq%28_,_%29-1j2c8.md)
+  Returns a Boolean value indicating whether the right-hand-side argument is `nil`.
+- [static func == (borrowing Wrapped?, _OptionalNilComparisonType) -> Bool](./eqeq%28_,_%29-2tyup.md)
+  Returns a Boolean value indicating whether the left-hand-side argument is `nil`.
+- [static func != (borrowing Self, borrowing Self) -> Bool](./noteq%28_,_%29-9vqn3.md)
+  Returns a Boolean value indicating whether two values are not equal.
+- [static func != (_OptionalNilComparisonType, borrowing Wrapped?) -> Bool](./noteq%28_,_%29-6y4t6.md)
+  Returns a Boolean value indicating whether the right-hand-side argument is not `nil`.
+- [static func != (borrowing Wrapped?, _OptionalNilComparisonType) -> Bool](./noteq%28_,_%29-9e46a.md)
+  Returns a Boolean value indicating whether the left-hand-side argument is not `nil`.
+- [static func ~= (_OptionalNilComparisonType, borrowing Wrapped?) -> Bool](./tildeeq%28_,_%29.md)
+  Returns a Boolean value indicating whether an argument matches `nil`.
+
 
 ---
 

@@ -27,6 +27,7 @@ class MTRBaseClusterOTASoftwareUpdateProvider
 
 ### Initializers
 - [init?(device: MTRBaseDevice, endpointID: NSNumber, queue: dispatch_queue_t)](./mtrbaseclusterotasoftwareupdateprovider-8bnit/init%28device,endpointid,queue%29.md)
+  For all instance methods (reads, writes, commands) that take a completion, the completion will be called on the provided queue.
 ### Instance Methods
 - [func applyUpdateRequest(with: MTROTASoftwareUpdateProviderClusterApplyUpdateRequestParams, completion: (MTROTASoftwareUpdateProviderClusterApplyUpdateResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterotasoftwareupdateprovider-8bnit/applyupdaterequest%28with,completion%29.md)
 - [func notifyUpdateApplied(with: MTROTASoftwareUpdateProviderClusterNotifyUpdateAppliedParams, completion: ((any Error)?) -> Void)](./mtrbaseclusterotasoftwareupdateprovider-8bnit/notifyupdateapplied%28with,completion%29.md)

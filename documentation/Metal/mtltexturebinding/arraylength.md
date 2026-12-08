@@ -23,6 +23,13 @@ var arrayLength: Int { get }
 @property (readonly) NSUInteger arrayLength;
 ```
 
+## See Also
+
+### Inspecting the texture
+- [var textureType: MTLTextureType](./texturetype.md)
+- [var textureDataType: MTLDataType](./texturedatatype.md)
+- [var isDepthTexture: Bool](./isdepthtexture.md)
+
 
 ---
 

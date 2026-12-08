@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Commission the node with the given node ID.  The node ID must match the node ID that was used to set up the commissioning session.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -26,6 +28,10 @@ func commissionNode(withID nodeID: NSNumber, commissioningParams: MTRCommissioni
 ## Mentions
 
 - [Onboarding a Matter device](../onboarding-a-matter-device.md)
+
+## Discussion
+
+NOTE: The forceWiFiScan and forceThreadScan properties of MTRCommissioningParameters are ignored by this API.
 
 
 ---

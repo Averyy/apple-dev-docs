@@ -13,7 +13,7 @@ Initializes the receiver, a newly allocated `NSString` object, by converting the
 - visionOS 1.0+ - Deprecated in 1.0
 - watchOS 2.0+ - Deprecated in 2.0
 
-> **Deprecated**: Use `NSString/init(CString:encoding:)-20f9h` instead.
+> **Deprecated**: Use [`init(cString:encoding:)`](./init%28cstring,encoding%29-20f9h.md) instead.
 
 ## Declaration
 
@@ -29,6 +29,9 @@ To create an immutable string from an immutable C string buffer, do not attempt 
 
 ## See Also
 
+### Related Documentation
+- [convenience init?(cString: UnsafePointer<CChar>, encoding: UInt)](./init%28cstring,encoding%29-20f9h.md)
+  Returns an `NSString` object initialized using the characters in a given C array, interpreted according to a given encoding.
 ### Deprecated
 - [class func string(withCString: UnsafePointer<CChar>) -> Any?](./string%28withcstring%29.md)
   Creates a new string using a given C-string.

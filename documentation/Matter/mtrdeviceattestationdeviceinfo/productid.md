@@ -4,6 +4,8 @@
 **Kind**: property  
 **Role**: Instance Property
 
+The product ID from the Device Attestation Certificate. May be nil only if attestation verification failed.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+

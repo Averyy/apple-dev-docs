@@ -5,6 +5,8 @@
 **Role**: Instance Property  
 **Required**: Yes
 
+The name that identifies the resource.
+
 **Availability**:
 - iOS 16.0+
 - iPadOS 16.0+
@@ -22,6 +24,20 @@ var name: String { get }
 ```objc
 @property (readonly) NSString * name;
 ```
+
+## Discussion
+
+When a shader function declares the resource, this value is the name of the parameter or the global variable.
+
+For a tensor in a machine learning pipeline, this value is the name of the model input or output.
+
+## See Also
+
+### Identifying the binding
+- [var type: MTLBindingType](./type.md)
+  The kind of resource that the binding describes.
+- [var index: Int](./index.md)
+  The index that identifies where the resource binds.
 
 
 ---

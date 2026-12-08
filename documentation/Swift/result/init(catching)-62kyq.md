@@ -23,9 +23,19 @@ init(catching body: () throws(Failure) -> Success)
 
 Available when `Failure` conforms to `Error`.
 
+## Mentions
+
+- [Preserving the Results of a Throwing Expression](../preserving-the-results-of-a-throwing-expression.md)
+
 ## Parameters
 
 - `body`: A potentially throwing closure to evaluate.
+
+## See Also
+
+### Converting a Throwing Expression to a Result
+- [Preserving the Results of a Throwing Expression](../preserving-the-results-of-a-throwing-expression.md)
+  Call the initializer that wraps a throwing expression when you need to serialize or memoize the result.
 
 
 ---

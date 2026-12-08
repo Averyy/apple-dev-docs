@@ -24,19 +24,11 @@ static func buildEither<TrueContent, FalseContent>(second content: FalseContent)
 
 ## See Also
 
-### Building dynamic instructions
-- [static func buildBlock() -> EmptyDynamicInstructions](./buildblock%28%29.md)
-  Creates a builder with an empty block.
-- [static buildBlock(_:)](./buildblock%28_%29.md)
-  Creates a builder with a block.
+### Choosing between instructions
+- [struct ConditionalDynamicInstructions](../conditionaldynamicinstructions.md)
+  A dynamic instructions type that conditionally selects between two conditions.
 - [static func buildEither<TrueContent, FalseContent>(first: TrueContent) -> ConditionalDynamicInstructions<TrueContent, FalseContent>](./buildeither%28first%29.md)
   Creates a builder with the first component.
-- [static buildExpression(_:)](./buildexpression%28_%29.md)
-  Creates a builder with a list of tools expression.
-- [static func buildOptional<Content>(Content?) -> Content?](./buildoptional%28_%29.md)
-  Creates a builder with an optional component.
-- [static func buildLimitedAvailability(some DynamicInstructions) -> AnyDynamicInstructions](./buildlimitedavailability%28_%29.md)
-  Creates a builder with limited availability dynamic instructions.
 
 
 ---

@@ -28,6 +28,8 @@ This type contains information that includes camera definitions such as the lens
 ### Creating a venue descriptor
 - [init(device: (any MTLDevice)?)](./venuedescriptor/init%28device%29.md)
   Creates an empty venue descriptor instance.
+- [init(aimeData: Data, device: (any MTLDevice)?) async throws](./venuedescriptor/init%28aimedata,device%29.md)
+  Creates a venue descriptor instance from memory.
 - [convenience init(aimeURL: URL, device: (any MTLDevice)?) async throws](./venuedescriptor/init%28aimeurl,device%29.md)
   Creates a venue descriptor instance from an AIME file.
 ### Configuring cameras
@@ -44,9 +46,6 @@ This type contains information that includes camera definitions such as the lens
   Generates an AIME file at the specified location.
 - [var aimeData: Data?](./venuedescriptor/aimedata.md)
   Property holding the complete static metadata needed for the immersive media playback.
-### Initializers
-- [init(aimeData: Data, device: (any MTLDevice)?) async throws](./venuedescriptor/init%28aimedata,device%29.md)
-  Creates a venue descriptor instance from memory.
 
 ## Relationships
 

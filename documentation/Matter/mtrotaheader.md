@@ -29,15 +29,21 @@ class MTROTAHeader
 - [init(data: Data)](./mtrotaheader/init%28data%29.md)
 ### Instance Properties
 - [var imageDigest: Data](./mtrotaheader/imagedigest.md)
+  A digest of the payload that follows the header.  Can be used to verify that the payload is not truncated or corrupted.
 - [var imageDigestType: MTROTAImageDigestType](./mtrotaheader/imagedigesttype.md)
+  The specific algorithm that was used to compute imageDigest.
 - [var maxApplicableVersion: NSNumber?](./mtrotaheader/maxapplicableversion.md)
 - [var minApplicableVersion: NSNumber?](./mtrotaheader/minapplicableversion.md)
 - [var payloadSize: NSNumber](./mtrotaheader/payloadsize.md)
+  The size of the actual image payload, which follows the header in the OTA file.
 - [var productID: NSNumber](./mtrotaheader/productid.md)
 - [var releaseNotesURL: String?](./mtrotaheader/releasenotesurl.md)
+  If not nil a URL pointing to release notes for the software update represented by the image.
 - [var softwareVersion: NSNumber](./mtrotaheader/softwareversion.md)
 - [var softwareVersionString: String](./mtrotaheader/softwareversionstring.md)
+  Human-readable version of softwareVersion.  This must not be used for deciding which versions are newer or older; use softwareVersion for that.
 - [var vendorID: NSNumber](./mtrotaheader/vendorid.md)
+  The identifier of the vendor whose product this image is meant for.
 
 ## Relationships
 

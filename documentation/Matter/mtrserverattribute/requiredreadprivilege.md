@@ -4,6 +4,8 @@
 **Kind**: property  
 **Role**: Instance Property
 
+The privilege level necessary to read this attribute.
+
 **Availability**:
 - iOS 17.6+
 - iPadOS 17.6+

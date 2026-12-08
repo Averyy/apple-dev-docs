@@ -22,7 +22,7 @@ enum NSXMLDocumentContentKind : NSUInteger;
 
 ## Overview
 
-For possible values, see doc:xmldocument/document_content_types.
+For possible values, see [Document Content Types](../document-content-types.md).
 
 ## Topics
 

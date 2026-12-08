@@ -62,6 +62,8 @@ Prompts typically contain content sourced directly from the user, though you may
 ### Transcript entries
 - [Transcript.Entry](./entry.md)
   An entry in a transcript.
+- [Transcript.DataEntry](./dataentry.md)
+  A top-level transcript entry payload in a serialized, portable format.
 - [Transcript.Instructions](./instructions.md)
   Instructions you provide to the model that define its behavior.
 - [Transcript.Response](./response.md)

@@ -7,10 +7,10 @@
 A set of subscription option groups, where each group represents subscriptions merchandised with a common pricing model.
 
 **Availability**:
-- iOS 27.3+ (Beta)
-- iPadOS 27.3+ (Beta)
-- Mac Catalyst 27.3+ (Beta)
-- macOS 27.3+ (Beta)
+- iOS 27.3+
+- iPadOS 27.3+
+- Mac Catalyst 27.3+
+- macOS 27.3+
 
 ## Declaration
 

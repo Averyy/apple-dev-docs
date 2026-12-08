@@ -40,19 +40,21 @@ protocol ConvertibleFromGeneratedContent : SendableMetatype
 
 ## See Also
 
-### Structured output
-- [Generating Swift data structures with guided generation](./generating-swift-data-structures-with-guided-generation.md)
-  Create robust apps by describing output you want programmatically.
-- [macro Generable(description: String?)](./generable%28description%29.md)
-- [macro Guide(description: String)](./guide%28description%29.md)
-- [protocol Generable](./generable.md)
-  A type that the model uses when responding to prompts.
-- [struct GenerationSchema](./generationschema.md)
-  A type that describes the properties of an object and any guides on their values.
-- [struct DynamicGenerationSchema](./dynamicgenerationschema.md)
-  The dynamic counterpart to the generation schema type that you use to construct schemas at runtime.
-- [struct GeneratedContent](./generatedcontent.md)
-  A type that represents structured, generated content.
+### Converting between type representations
+- [init(_:)](./generatedcontent/init%28_%29.md)
+  Creates generated content from another value.
+- [init(some ConvertibleToGeneratedContent, id: GenerationID)](./generatedcontent/init%28_,id%29.md)
+  Creates content that contains a single value with a custom generation identifier.
+- [init<S>(elements: S, id: GenerationID?)](./generatedcontent/init%28elements,id%29.md)
+  Creates content representing an array of elements you specify.
+- [init(properties: KeyValuePairs<String, any ConvertibleToGeneratedContent>, id: GenerationID?)](./generatedcontent/init%28properties,id%29.md)
+  Creates generated content representing a structure with the properties you specify.
+- [init<S>(properties: S, id: GenerationID?, uniquingKeysWith: (GeneratedContent, GeneratedContent) throws -> some ConvertibleToGeneratedContent) rethrows](./generatedcontent/init%28properties,id,uniquingkeyswith%29.md)
+  Creates generated content from key-value pairs, resolving duplicate keys with a combining closure.
+- [init(json: String) throws](./generatedcontent/init%28json%29.md)
+  Creates equivalent content from a JSON string.
+- [init(kind: GeneratedContent.Kind, id: GenerationID?)](./generatedcontent/init%28kind,id%29.md)
+  Creates content with the specified kind and generation identifier.
 - [protocol ConvertibleToGeneratedContent](./convertibletogeneratedcontent.md)
   A type that can be converted to generated content.
 

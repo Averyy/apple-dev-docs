@@ -4,6 +4,8 @@
 **Kind**: property  
 **Role**: Instance Property
 
+Operational keypair to use.  If operationalCertificate is not nil, the public key must match operationalCertificate.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -22,6 +24,10 @@ var operationalKeypair: (any MTRKeypair)? { get set }
 ```objc
 @property (nonatomic, strong, nullable) id<MTRKeypair> operationalKeypair;
 ```
+
+## Discussion
+
+If not nil, and if operationalCertificate is nil, a new operational certificate will be generated for the given operationalKeypair.  The node id for that certificate will be determined as described in the documentation for nodeID.
 
 
 ---

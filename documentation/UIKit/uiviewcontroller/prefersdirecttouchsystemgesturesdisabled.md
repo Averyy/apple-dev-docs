@@ -7,7 +7,7 @@
 Indicates that the view controller prefers to disable direct-touch system gestures that land on its scene.
 
 **Availability**:
-- Mac Catalyst 27.3+ (Beta)
+- Mac Catalyst 27.3+
 
 ## Declaration
 

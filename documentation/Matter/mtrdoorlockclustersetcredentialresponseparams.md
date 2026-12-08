@@ -31,6 +31,7 @@ class MTRDoorLockClusterSetCredentialResponseParams
 - [var nextCredentialIndex: NSNumber?](./mtrdoorlockclustersetcredentialresponseparams/nextcredentialindex.md)
 - [var status: NSNumber](./mtrdoorlockclustersetcredentialresponseparams/status.md)
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrdoorlockclustersetcredentialresponseparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 - [var userIndex: NSNumber?](./mtrdoorlockclustersetcredentialresponseparams/userindex.md)
 
 ## Relationships

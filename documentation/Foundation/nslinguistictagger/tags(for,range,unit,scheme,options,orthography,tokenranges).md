@@ -44,6 +44,8 @@ This is a convenience method for initializing a linguistic tagger, setting the [
 - `unit`: The tag scheme. See [`NSLinguisticTagScheme`](../nslinguistictagscheme.md) for possible values.
 - `scheme`: The linguistic tagger options to use. See [`NSLinguisticTagger.Options`](./options.md) for possible values.
 - `options`: Returns by reference an array of token ranges.
+- `orthography`: The orthography of the string. If unspecified, the orthography is automatically detected.
+- `tokenRanges`: A pointer to the token range.
 
 ## See Also
 

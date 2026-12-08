@@ -8,7 +8,7 @@
 A session type that the handler serves.
 
 **Availability**:
-- iOS 27.3+ (Beta)
+- iOS 27.3+
 
 ## Declaration
 

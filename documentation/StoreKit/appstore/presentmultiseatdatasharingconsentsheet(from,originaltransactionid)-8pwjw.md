@@ -7,9 +7,9 @@
 Presents the data sharing consent sheet from a view controller, where a subscriber decides whether to share account-level data with you.
 
 **Availability**:
-- iOS 27.3+ (Beta)
-- iPadOS 27.3+ (Beta)
-- Mac Catalyst 27.3+ (Beta)
+- iOS 27.3+
+- iPadOS 27.3+
+- Mac Catalyst 27.3+
 
 ## Declaration
 

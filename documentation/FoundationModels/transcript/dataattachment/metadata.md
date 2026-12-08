@@ -21,6 +21,14 @@ Metadata pertinent to this attachment.
 var metadata: GeneratedContent
 ```
 
+## See Also
+
+### Inspecting a data attachment
+- [var content: Data](./content.md)
+  A raw binary representation of the attachment.
+- [var contentType: UTType](./contenttype.md)
+  A `UTType` identifying how to interpret [`content`](./content.md).
+
 
 ---
 

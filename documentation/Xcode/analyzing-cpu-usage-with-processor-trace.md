@@ -65,13 +65,20 @@ The Call Tree view shows a top-down tree of the processor cycles and instruction
 
 ![An Instruments screenshot of the Call Tree view showing a flame graph for a traced app.](https://developer.apple.com/tutorials/images/com.apple.Xcode/processor-trace-flame-graph@2x.png)
 
+Processor Trace provides two flame graph visualizations, and they answer different questions:
+
+- **Detail area flame graph**: An aggregated view. Each block’s width shows the percentage of time the process spends in that backtrace across the entire trace, or across the time range you select in the timeline. This flame graph doesn’t show when each call happens, so use it to find where your app spends the most time overall.
+- **Timeline flame graph**: A time-accurate view. It shows each individual function call at the moment it runs on a thread. Use it to see the order and duration of calls, as described in the next section.
+
+For more information about reading, navigating, and comparing flame graphs, see [Analyzing CPU profiles with call tree views](./analyzing-cpu-profiles-with-call-tree-views.md).
+
 The Summary: Function Calls view shows an aggregation of the functions that your app runs during the recording, along with statistics that include the number of times the app runs each function, the active duration of the function, and the number of instructions the processor uses running each function. The list of functions includes library code, as well as functions that the compiler synthesizes. Use this view to get an overview of where your app spends its time and to prioritize deeper investigation into specific functions.
 
 The Function Calls view shows a list of all the functions that Instruments traces during the recording, along with their duration, the thread they run on, and the number of instructions. Use this view to explore thread backtraces of individual calls to certain functions, or to focus the inspection range in Instruments on the duration of a single function call.
 
 ## View a time-ordered flow of function calls
 
-Click the disclosure triangle next to your target process’s name in the timeline to see a list of the threads that Instruments traces in that process, along with a visualization in the timeline of the functions that are active in each thread. Select the timeline track for a thread, then choose View > Selected Track > Size to Fit to expand the track and display the names of active functions in their entries in the timeline. Use this view to understand which function is running in your app’s thread, and correlate that information with other events in the Instruments timeline.
+Click the disclosure triangle next to your target process’s name in the timeline to see a list of the threads that Instruments traces in that process, along with a time-accurate flame graph in the timeline that shows each function call active in each thread at the moment it runs, rather than aggregating calls like the flame graph in the detail area. Select the timeline track for a thread, then choose View > Selected Track > Size to Fit to expand the track and display the names of active functions in their entries in the timeline. Use this view to understand which function is running in your app’s thread, and correlate that information with other events in the Instruments timeline.
 
 ![An Instruments screenshot of the timeline view showing the active functions on the main thread of a traced app.](https://developer.apple.com/tutorials/images/com.apple.Xcode/processor-trace-function-flow@2x.png)
 

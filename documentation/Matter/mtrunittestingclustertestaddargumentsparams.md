@@ -29,7 +29,9 @@ class MTRUnitTestingClusterTestAddArgumentsParams
 - [var arg1: NSNumber](./mtrunittestingclustertestaddargumentsparams/arg1.md)
 - [var arg2: NSNumber](./mtrunittestingclustertestaddargumentsparams/arg2.md)
 - [var serverSideProcessingTimeout: NSNumber?](./mtrunittestingclustertestaddargumentsparams/serversideprocessingtimeout.md)
+  Controls how much time, in seconds, we will allow for the server to process the command.
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrunittestingclustertestaddargumentsparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 
 ## Relationships
 

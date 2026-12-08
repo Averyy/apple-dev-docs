@@ -38,6 +38,12 @@ print(lessThanFive.contains(5.0))   // Prints "false"
 - `minimum`: The lower bound for the range.
 - `maximum`: The upper bound for the range.
 
+## See Also
+
+### Creating a Range
+- [static func ... (Self, Self) -> ClosedRange<Self>](./dotdotdot%28_,_%29.md)
+  Returns a closed range that contains both of its bounds.
+
 
 ---
 

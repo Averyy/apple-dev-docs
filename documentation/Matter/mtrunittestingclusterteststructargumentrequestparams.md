@@ -28,7 +28,9 @@ class MTRUnitTestingClusterTestStructArgumentRequestParams
 ### Instance Properties
 - [var arg1: MTRUnitTestingClusterSimpleStruct](./mtrunittestingclusterteststructargumentrequestparams/arg1.md)
 - [var serverSideProcessingTimeout: NSNumber?](./mtrunittestingclusterteststructargumentrequestparams/serversideprocessingtimeout.md)
+  Controls how much time, in seconds, we will allow for the server to process the command.
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrunittestingclusterteststructargumentrequestparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 
 ## Relationships
 

@@ -80,6 +80,8 @@ struct Index
   A slice of a string.
 - [protocol StringProtocol](../stringprotocol.md)
   A type that can represent a string as a collection of characters.
+- [typealias CharacterView](./characterview.md)
+  A view of a string’s contents as a collection of characters.
 - [String.UnicodeScalarView](./unicodescalarview.md)
   A view of a string’s contents as a collection of Unicode scalar values.
 - [String.UTF16View](./utf16view.md)
@@ -88,6 +90,7 @@ struct Index
   A view of a string’s contents as a collection of UTF-8 code units.
 - [String.Iterator](./iterator.md)
   A type that provides the collection’s iteration interface and encapsulates its iteration state.
+- [typealias Output](./output.md)
 - [String.Encoding](./encoding.md)
 
 

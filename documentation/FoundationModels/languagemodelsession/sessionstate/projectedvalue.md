@@ -21,6 +21,12 @@ A binding to this state for passing to child components.
 var projectedValue: LanguageModelSession.SessionBinding<Value> { get }
 ```
 
+## See Also
+
+### Getting the value
+- [var wrappedValue: Value](./wrappedvalue.md)
+  The underlying value.
+
 
 ---
 

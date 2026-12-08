@@ -13,9 +13,9 @@ Build the filter, sort, and pagination inputs for change history query requests.
 - [object AuditQuery](./auditquery.md)
   Request body for the Query Change History endpoint.
 - [object AuditFilter](./auditfilter.md)
-  A single filter condition in an audit query request, specifying the field to filter on, the comparison operator, and one or more values to match against.
+  A single filter condition in an audit query request.
 - [object AuditSorting](./auditsorting.md)
-  A sort directive in an audit query request, specifying a field to sort by and the direction.
+  A sort directive in an audit query request.
 - [object Pagination](./pagination.md)
   Pagination state in change history list responses.
 

@@ -82,7 +82,9 @@ struct PeopleView: View {
 
 ## See Also
 
-### Identifying a generation
+### Inspecting content as it generates
+- [var isComplete: Bool](./generatedcontent/iscomplete.md)
+  A Boolean value that indicates whether the generated content is complete.
 - [var id: GenerationID?](./generatedcontent/id.md)
   A unique id that is stable for the duration of a generated response.
 

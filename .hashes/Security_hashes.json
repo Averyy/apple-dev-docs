@@ -2,7 +2,7 @@
   "hashes": {
     "https://developer.apple.com/documentation/Security": {
       "file_path": "documentation/Security/Security.md",
-      "hash": "25662dc60038e2db17dc1cae0e5d73273336b082f7afb54f37b84be4a1871724"
+      "hash": "d31c58084c1f5586a1696c0d9c97eaf6e52402b7d0e174e635a27112395a6b4d"
     },
     "https://developer.apple.com/documentation/security/1434707-anonymous": {
       "file_path": "documentation/Security/api-1434707-anonymous.md",
@@ -38,7 +38,7 @@
     },
     "https://developer.apple.com/documentation/security/accessing-files-from-the-macos-app-sandbox": {
       "file_path": "documentation/Security/accessing-files-from-the-macos-app-sandbox.md",
-      "hash": "b6f950fda196f215e5e087ad6a9a1c9a6fe94b29b1d3d3b2a72474403720a778"
+      "hash": "71c367c3ebfd2ee4040d42c18db6cdd9feee34b07788f0140317fa70a11b3055"
     },
     "https://developer.apple.com/documentation/security/acl-authorization-keys": {
       "file_path": "documentation/Security/acl-authorization-keys.md",
@@ -350,7 +350,7 @@
     },
     "https://developer.apple.com/documentation/security/authorizationcallbacks-version": {
       "file_path": "documentation/Security/authorizationcallbacks-version.md",
-      "hash": "f2a60f6d82bd2f552009e913adf82a678078e89c62dce37355c723a9cd118a2a"
+      "hash": "8c879a6e0ffd8f1b8c937c89c23b9826c8246b72a5b5a84636ed257cca15f257"
     },
     "https://developer.apple.com/documentation/security/authorizationcallbacks/diddeactivate": {
       "file_path": "documentation/Security/authorizationcallbacks/diddeactivate.md",
@@ -602,7 +602,7 @@
     },
     "https://developer.apple.com/documentation/security/authorizationplugininterface-version": {
       "file_path": "documentation/Security/authorizationplugininterface-version.md",
-      "hash": "9aa2977ff04677d28074312a7829c50fc3d44d4e11fba9ed9f4a9355b8df4c7d"
+      "hash": "97e8248551fa58760ed0d4fd8ce45bbabd8ad580cf5858c144318899fda1bceb"
     },
     "https://developer.apple.com/documentation/security/authorizationplugininterface/mechanismcreate": {
       "file_path": "documentation/Security/authorizationplugininterface/mechanismcreate.md",
@@ -1122,11 +1122,11 @@
     },
     "https://developer.apple.com/documentation/security/ce_datatype-c.enum": {
       "file_path": "documentation/Security/ce_datatype-c.enum.md",
-      "hash": "356e3c0038e0127961c0fdc79fafd8f32701691901cc72155d39851d10e19f2d"
+      "hash": "8e6feabc5cdb8ad67ddc626fc916ffa63ec80d90b29258ab2aa0b1c0b29739ea"
     },
     "https://developer.apple.com/documentation/security/ce_datatype-swift.typealias": {
       "file_path": "documentation/Security/ce_datatype-swift.typealias.md",
-      "hash": "08aeb7123b277c48f8011abf6d17c70e40638f0ff8bfbcd1ac63b257a21e0c84"
+      "hash": "581ddba68c52dcc73079715cd918e178890072b5375b5fed45535be53df9e73a"
     },
     "https://developer.apple.com/documentation/security/ce_deltacrl": {
       "file_path": "documentation/Security/ce_deltacrl.md",
@@ -1154,7 +1154,7 @@
     },
     "https://developer.apple.com/documentation/security/ce_extendedkeyusage-c.struct": {
       "file_path": "documentation/Security/ce_extendedkeyusage-c.struct.md",
-      "hash": "21cc1a32ee7ab97f673cd1a6176417e58e97b42ff575ed418a97b9f162725d06"
+      "hash": "998f498428e74c6eca5144a4da7bce7731d508165c6047c7894de718d9da75c5"
     },
     "https://developer.apple.com/documentation/security/ce_extendedkeyusage-c.struct/numpurposes": {
       "file_path": "documentation/Security/ce_extendedkeyusage-c.struct/numpurposes.md",
@@ -1166,7 +1166,7 @@
     },
     "https://developer.apple.com/documentation/security/ce_extendedkeyusage-swift.typealias": {
       "file_path": "documentation/Security/ce_extendedkeyusage-swift.typealias.md",
-      "hash": "6545284af5d612f7df329ce9f960d4d70b837d0e73b86422b7dad826fc7fe82e"
+      "hash": "6c84dc7c0e320a938e01759eda226a13fc8c622dc17ef401e96febd72625f0b9"
     },
     "https://developer.apple.com/documentation/security/ce_extendedkeyusage-swift.typealias/numpurposes": {
       "file_path": "documentation/Security/ce_extendedkeyusage-swift.typealias/numpurposes.md",
@@ -1206,11 +1206,11 @@
     },
     "https://developer.apple.com/documentation/security/ce_generalnametype-c.enum": {
       "file_path": "documentation/Security/ce_generalnametype-c.enum.md",
-      "hash": "f0408550ff1648d3bbb10ec6a4c587c1ffb4f9b51a2df215b4c019ad02ed586d"
+      "hash": "0c85273edccb5f35a6369313615a7871ab1a94121de4686ff69ce6bf5b2c07eb"
     },
     "https://developer.apple.com/documentation/security/ce_generalnametype-swift.typealias": {
       "file_path": "documentation/Security/ce_generalnametype-swift.typealias.md",
-      "hash": "3fd692296e1210959cb64ec93ba2f5b49e7a9d79e3d8ef8e38ea9af0d22f77c8"
+      "hash": "49418155d913e2004b4bad61cbb6203f6ba7f15b2325c30915fb9b689cac905a"
     },
     "https://developer.apple.com/documentation/security/ce_generalsubtree": {
       "file_path": "documentation/Security/ce_generalsubtree.md",
@@ -1830,7 +1830,7 @@
     },
     "https://developer.apple.com/documentation/security/common-security-services-manager": {
       "file_path": "documentation/Security/common-security-services-manager.md",
-      "hash": "4fb2545b69c467149cd33d58cfe5c71f3f26df2ba27f47c6980bd27fa6d309ec"
+      "hash": "2df71632fe2f787761d346d7da139c2dce159c8e2385fbd7634dace4d954d21c"
     },
     "https://developer.apple.com/documentation/security/complying-with-encryption-export-regulations": {
       "file_path": "documentation/Security/complying-with-encryption-export-regulations.md",
@@ -16422,7 +16422,7 @@
     },
     "https://developer.apple.com/documentation/security/enabling-autofill-for-domain-bound-sms-codes": {
       "file_path": "documentation/Security/enabling-autofill-for-domain-bound-sms-codes.md",
-      "hash": "286c04d98097a7ef2c79d267a8513041f9bf1e68738b81110d898aa9e93d9b2b"
+      "hash": "acd3240a5c474ded32522db293ef878a91742616cced37bb8c72e6c8707f6149"
     },
     "https://developer.apple.com/documentation/security/enabling-password-autofill-on-a-text-input-view": {
       "file_path": "documentation/Security/enabling-password-autofill-on-a-text-input-view.md",
@@ -18370,11 +18370,11 @@
     },
     "https://developer.apple.com/documentation/security/errsecuredownloadinvaliddownload": {
       "file_path": "documentation/Security/errsecuredownloadinvaliddownload.md",
-      "hash": "7550d0a97c8ae078bff9d0177f485a753a588eec164851c6c2e935c7c47d12b9"
+      "hash": "8dc941a9b57c072f40d9de5f5863415b4da38a34f2a1d9f1c279ac9a7706de44"
     },
     "https://developer.apple.com/documentation/security/errsecuredownloadinvalidticket": {
       "file_path": "documentation/Security/errsecuredownloadinvalidticket.md",
-      "hash": "911bfd350b908f7efa185510653b1c13692ccfe41887a939c9db5f507a0e4b3d"
+      "hash": "528f23d62c90b1929cccc18e8dd4e0ce441f52d95df75e42c8a6427ab6a13623"
     },
     "https://developer.apple.com/documentation/security/errsecusercanceled": {
       "file_path": "documentation/Security/errsecusercanceled.md",
@@ -18894,7 +18894,7 @@
     },
     "https://developer.apple.com/documentation/security/identifying-the-source-of-blocked-connections": {
       "file_path": "documentation/Security/identifying-the-source-of-blocked-connections.md",
-      "hash": "0b9c18a7106d3d3c861bf62614405b9c36fd844a30ffdc57ac4befb6ebdada8b"
+      "hash": "804b15c4d518f57ff76b38bb8629f923642cc5c4f678027db847ccc4678e138c"
     },
     "https://developer.apple.com/documentation/security/identities": {
       "file_path": "documentation/Security/identities.md",
@@ -19006,7 +19006,7 @@
     },
     "https://developer.apple.com/documentation/security/kauthorizationcallbacksversion": {
       "file_path": "documentation/Security/kauthorizationcallbacksversion.md",
-      "hash": "8fdc156141816d029853012df2ce44a5c5bbe21ee88f6a0b1403f31cf53bf9ea"
+      "hash": "23805e730758d4a1ae57068d563a06da0e4effdaaf623838ca388f110a54cbcb"
     },
     "https://developer.apple.com/documentation/security/kauthorizationcomment": {
       "file_path": "documentation/Security/kauthorizationcomment.md",
@@ -19054,7 +19054,7 @@
     },
     "https://developer.apple.com/documentation/security/kauthorizationplugininterfaceversion": {
       "file_path": "documentation/Security/kauthorizationplugininterfaceversion.md",
-      "hash": "ce075e9d7e53ee005ff5b893680f1eceb17c0d3c102bc5fd427421ce7166cd52"
+      "hash": "94255f22747af9ac8b1f37d49bb2a28d8e4ee72d16c27dd64d9deb6c912538d3"
     },
     "https://developer.apple.com/documentation/security/kauthorizationrightexecute": {
       "file_path": "documentation/Security/kauthorizationrightexecute.md",
@@ -19746,11 +19746,11 @@
     },
     "https://developer.apple.com/documentation/security/ksecattrkeytypeec": {
       "file_path": "documentation/Security/ksecattrkeytypeec.md",
-      "hash": "01fc173191fdc1351a64d6090acfdf4b1b7b063d1fbd07676035e03c7ec1db7d"
+      "hash": "d04d8df1d333b53c58e50f9342f4a1aa461e32f8cecd4b09642e4dc63b73aaea"
     },
     "https://developer.apple.com/documentation/security/ksecattrkeytypeecdsa": {
       "file_path": "documentation/Security/ksecattrkeytypeecdsa.md",
-      "hash": "892eae474e8fde8b8ec58aa8253b4cee26ab56fe8a5cafc5d1f9e9c2e2bb7a50"
+      "hash": "fb840af52ffe01ff574a97a8951b95f8ec4c786e90ba405306e1197a731ce95e"
     },
     "https://developer.apple.com/documentation/security/ksecattrkeytypeecsecprimerandom": {
       "file_path": "documentation/Security/ksecattrkeytypeecsecprimerandom.md",
@@ -21482,7 +21482,7 @@
     },
     "https://developer.apple.com/documentation/security/ksecqwactlsbindingerrordomain": {
       "file_path": "documentation/Security/ksecqwactlsbindingerrordomain.md",
-      "hash": "93e40196c4036cc2790e35bf5fa13d9ce60a290de1663fdd7ec331dd738a5c67"
+      "hash": "2e1d605f046d42cbad90c1bb5cbb2627c4267500ddb6c1b05b3a0b5e9a0d53e9"
     },
     "https://developer.apple.com/documentation/security/ksecrandomdefault": {
       "file_path": "documentation/Security/ksecrandomdefault.md",
@@ -24154,7 +24154,7 @@
     },
     "https://developer.apple.com/documentation/security/secafpserversignature": {
       "file_path": "documentation/Security/secafpserversignature.md",
-      "hash": "a094b9693401eaf88d8d48671e38af56cb380778d6f6181930b12c893cf62847"
+      "hash": "349b19ef3f309a5e6eae29d5045240529b6c6079fccf97c2caf584c7aa8a78f0"
     },
     "https://developer.apple.com/documentation/security/secasn1algid": {
       "file_path": "documentation/Security/secasn1algid.md",
@@ -26318,7 +26318,7 @@
     },
     "https://developer.apple.com/documentation/security/seckeyimportexportparameters": {
       "file_path": "documentation/Security/seckeyimportexportparameters.md",
-      "hash": "00703c18bbb9deca69d7bf97f61c31beef1dd22419a28749c37386c48420c1e7"
+      "hash": "ade6a983344251116cad9893befa29e4fb6904056b930ada0b134e49d15e45c1"
     },
     "https://developer.apple.com/documentation/security/seckeyimportexportparameters/accessref": {
       "file_path": "documentation/Security/seckeyimportexportparameters/accessref.md",
@@ -26850,39 +26850,39 @@
     },
     "https://developer.apple.com/documentation/security/secqwactlsbindingerror": {
       "file_path": "documentation/Security/secqwactlsbindingerror.md",
-      "hash": "4e6af735d46f5102abae524095c66f8d01aeda2bac74c3283ceda7f243548f11"
+      "hash": "f12674ae30e8fde48380418050216b66454bc53db87fc9bd52fdfabe5ec315cf"
     },
     "https://developer.apple.com/documentation/security/secqwactlsbindingerror/certificate": {
       "file_path": "documentation/Security/secqwactlsbindingerror/certificate.md",
-      "hash": "5cb72415144c81125bb2cbc1ad7475fd83eafb91e295bfee75bbb2c2ce5144bb"
+      "hash": "5c25a8dc82e02617414f04372bc981283a62e34e159a69e807d9756376ba90d8"
     },
     "https://developer.apple.com/documentation/security/secqwactlsbindingerror/expired": {
       "file_path": "documentation/Security/secqwactlsbindingerror/expired.md",
-      "hash": "db4732a1e21357050015a3f92d715cc724b6afe75b48df85982d17734d9be72a"
+      "hash": "686b0a4e29a027e802b14b37d5183415fe085d994fd28273eb97ad2cd962d579"
     },
     "https://developer.apple.com/documentation/security/secqwactlsbindingerror/init(rawvalue:)": {
       "file_path": "documentation/Security/secqwactlsbindingerror/init(rawvalue).md",
-      "hash": "3d95f51e8b51f03056e0978253e701bda08cd2dd96a8c2f0d786b385e522d808"
+      "hash": "f018e41687a64d1b19077c3d9c1b94ab8a4f65044060a8e11563f5f407215f40"
     },
     "https://developer.apple.com/documentation/security/secqwactlsbindingerror/malformed": {
       "file_path": "documentation/Security/secqwactlsbindingerror/malformed.md",
-      "hash": "a1b319995e53d607e04d38d86dbf0e442fdafc17e9b47fe7627d62ddfc8d2635"
+      "hash": "56b3fb6cc2ac5f3fe5b357378408c5199bf4d99ec1d591294f975f9f0f90dbd6"
     },
     "https://developer.apple.com/documentation/security/secqwactlsbindingerror/notbound": {
       "file_path": "documentation/Security/secqwactlsbindingerror/notbound.md",
-      "hash": "ea7158e685eff9849c422afdf1b237c966b9c747c048dd470e7c80cd970b12df"
+      "hash": "4923abd345142c5615e894a59cc8bb0bb031d6fb271e2d330f8e2d14747b3b88"
     },
     "https://developer.apple.com/documentation/security/secqwactlsbindingerror/profile": {
       "file_path": "documentation/Security/secqwactlsbindingerror/profile.md",
-      "hash": "0d584d7ae8250d8701be2ed4b0964afa2c968b77f30fb03f68b3b57e80bb3a3f"
+      "hash": "5d9f25891c8ae284ab0e01742d822e99fd1563070c0f64d646474074adb54a53"
     },
     "https://developer.apple.com/documentation/security/secqwactlsbindingerror/signature": {
       "file_path": "documentation/Security/secqwactlsbindingerror/signature.md",
-      "hash": "bef0fa9ff9786401a949537b7bbb6f9bf7446aeb2edb502b4ff98f19322b79a8"
+      "hash": "627613db716eb450a3f327a63a00bbaffbf6dcd50f82353d38b080f7ca113347"
     },
     "https://developer.apple.com/documentation/security/secqwactlsbindingerror/unavailable": {
       "file_path": "documentation/Security/secqwactlsbindingerror/unavailable.md",
-      "hash": "7feb782a553e619e05c1a90dec2bcab5c3fa077333c32b0f48375154572bf0c8"
+      "hash": "abfc705efe1dc8ff466af658fee7955e102a3e1113c4ee7ac12104d63b93fa5a"
     },
     "https://developer.apple.com/documentation/security/secrandomcopybytes(_:_:_:)": {
       "file_path": "documentation/Security/secrandomcopybytes(_,_,_).md",
@@ -27238,7 +27238,7 @@
     },
     "https://developer.apple.com/documentation/security/sectrustcreateandverifyqwactlsbinding(_:_:_:)": {
       "file_path": "documentation/Security/sectrustcreateandverifyqwactlsbinding(_,_,_).md",
-      "hash": "efe7dc6b0e9ac7dbf23c66e0e3d2b8eccd568836ca2bc43d2a67523dde0962ca"
+      "hash": "719f67bdf703843ef05334a13b46adb5131da2b3a8e9e03c9fbde8a5451e1496"
     },
     "https://developer.apple.com/documentation/security/sectrustcreatewithcertificates(_:_:_:)": {
       "file_path": "documentation/Security/sectrustcreatewithcertificates(_,_,_).md",
@@ -27566,7 +27566,7 @@
     },
     "https://developer.apple.com/documentation/security/secure-download-result-codes": {
       "file_path": "documentation/Security/secure-download-result-codes.md",
-      "hash": "748fd96c07cc1099443e26c44f1561f7b83a2bd7d870af0d1aae4af4a90539c2"
+      "hash": "10a2ff9ef743670d16213fed26bdac43bb07a702391288765a5f7a581545a0bb"
     },
     "https://developer.apple.com/documentation/security/secure-transport": {
       "file_path": "documentation/Security/secure-transport.md",
@@ -27642,7 +27642,7 @@
     },
     "https://developer.apple.com/documentation/security/securedownloadupdatewithdata": {
       "file_path": "documentation/Security/securedownloadupdatewithdata.md",
-      "hash": "f73ee28186a276abcfd135604a8031b2a4f8f794f4e01918ed88ecfa16b10511"
+      "hash": "7494d35ec05fa4447e8578fe217250c02c23446e20908679374f38ddb8ce14a5"
     },
     "https://developer.apple.com/documentation/security/security-constants": {
       "file_path": "documentation/Security/security-constants.md",
@@ -29234,7 +29234,7 @@
     },
     "https://developer.apple.com/documentation/security/trust": {
       "file_path": "documentation/Security/trust.md",
-      "hash": "5eff60f1782da011d00bb548d5006f2de691a955b28080da447914a34970c812"
+      "hash": "508c78f8d113b1997bdf14d7ba5cd6b5f93a8ac652d2fdab5c0bfce8cfc0fd9b"
     },
     "https://developer.apple.com/documentation/security/trust-result-dictionary-keys": {
       "file_path": "documentation/Security/trust-result-dictionary-keys.md",
@@ -29306,7 +29306,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/Security.json": {
       "file_path": "documentation/Security/Security.md",
-      "hash": "25662dc60038e2db17dc1cae0e5d73273336b082f7afb54f37b84be4a1871724"
+      "hash": "d31c58084c1f5586a1696c0d9c97eaf6e52402b7d0e174e635a27112395a6b4d"
     },
     "https://developer.apple.com/tutorials/data/documentation/security/1434707-anonymous.json": {
       "file_path": "documentation/Security/api-1434707-anonymous.md",
@@ -29342,7 +29342,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/security/accessing-files-from-the-macos-app-sandbox.json": {
       "file_path": "documentation/Security/accessing-files-from-the-macos-app-sandbox.md",
-      "hash": "b6f950fda196f215e5e087ad6a9a1c9a6fe94b29b1d3d3b2a72474403720a778"
+      "hash": "71c367c3ebfd2ee4040d42c18db6cdd9feee34b07788f0140317fa70a11b3055"
     },
     "https://developer.apple.com/tutorials/data/documentation/security/acl-authorization-keys.json": {
       "file_path": "documentation/Security/acl-authorization-keys.md",
@@ -29650,7 +29650,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/security/authorizationcallbacks-version.json": {
       "file_path": "documentation/Security/authorizationcallbacks-version.md",
-      "hash": "f2a60f6d82bd2f552009e913adf82a678078e89c62dce37355c723a9cd118a2a"
+      "hash": "8c879a6e0ffd8f1b8c937c89c23b9826c8246b72a5b5a84636ed257cca15f257"
     },
     "https://developer.apple.com/tutorials/data/documentation/security/authorizationcallbacks.json": {
       "file_path": "documentation/Security/authorizationcallbacks.md",
@@ -29902,7 +29902,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/security/authorizationplugininterface-version.json": {
       "file_path": "documentation/Security/authorizationplugininterface-version.md",
-      "hash": "9aa2977ff04677d28074312a7829c50fc3d44d4e11fba9ed9f4a9355b8df4c7d"
+      "hash": "97e8248551fa58760ed0d4fd8ce45bbabd8ad580cf5858c144318899fda1bceb"
     },
     "https://developer.apple.com/tutorials/data/documentation/security/authorizationplugininterface.json": {
       "file_path": "documentation/Security/authorizationplugininterface.md",
@@ -30426,11 +30426,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/security/ce_datatype-c.enum.json": {
       "file_path": "documentation/Security/ce_datatype-c.enum.md",
-      "hash": "356e3c0038e0127961c0fdc79fafd8f32701691901cc72155d39851d10e19f2d"
+      "hash": "8e6feabc5cdb8ad67ddc626fc916ffa63ec80d90b29258ab2aa0b1c0b29739ea"
     },
     "https://developer.apple.com/tutorials/data/documentation/security/ce_datatype-swift.typealias.json": {
       "file_path": "documentation/Security/ce_datatype-swift.typealias.md",
-      "hash": "08aeb7123b277c48f8011abf6d17c70e40638f0ff8bfbcd1ac63b257a21e0c84"
+      "hash": "581ddba68c52dcc73079715cd918e178890072b5375b5fed45535be53df9e73a"
     },
     "https://developer.apple.com/tutorials/data/documentation/security/ce_deltacrl.json": {
       "file_path": "documentation/Security/ce_deltacrl.md",
@@ -30458,7 +30458,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/security/ce_extendedkeyusage-c.struct.json": {
       "file_path": "documentation/Security/ce_extendedkeyusage-c.struct.md",
-      "hash": "21cc1a32ee7ab97f673cd1a6176417e58e97b42ff575ed418a97b9f162725d06"
+      "hash": "998f498428e74c6eca5144a4da7bce7731d508165c6047c7894de718d9da75c5"
     },
     "https://developer.apple.com/tutorials/data/documentation/security/ce_extendedkeyusage-c.struct/numpurposes.json": {
       "file_path": "documentation/Security/ce_extendedkeyusage-c.struct/numpurposes.md",
@@ -30470,7 +30470,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/security/ce_extendedkeyusage-swift.typealias.json": {
       "file_path": "documentation/Security/ce_extendedkeyusage-swift.typealias.md",
-      "hash": "6545284af5d612f7df329ce9f960d4d70b837d0e73b86422b7dad826fc7fe82e"
+      "hash": "6c84dc7c0e320a938e01759eda226a13fc8c622dc17ef401e96febd72625f0b9"
     },
     "https://developer.apple.com/tutorials/data/documentation/security/ce_extendedkeyusage-swift.typealias/numpurposes.json": {
       "file_path": "documentation/Security/ce_extendedkeyusage-swift.typealias/numpurposes.md",
@@ -30510,11 +30510,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/security/ce_generalnametype-c.enum.json": {
       "file_path": "documentation/Security/ce_generalnametype-c.enum.md",
-      "hash": "f0408550ff1648d3bbb10ec6a4c587c1ffb4f9b51a2df215b4c019ad02ed586d"
+      "hash": "0c85273edccb5f35a6369313615a7871ab1a94121de4686ff69ce6bf5b2c07eb"
     },
     "https://developer.apple.com/tutorials/data/documentation/security/ce_generalnametype-swift.typealias.json": {
       "file_path": "documentation/Security/ce_generalnametype-swift.typealias.md",
-      "hash": "3fd692296e1210959cb64ec93ba2f5b49e7a9d79e3d8ef8e38ea9af0d22f77c8"
+      "hash": "49418155d913e2004b4bad61cbb6203f6ba7f15b2325c30915fb9b689cac905a"
     },
     "https://developer.apple.com/tutorials/data/documentation/security/ce_generalsubtree.json": {
       "file_path": "documentation/Security/ce_generalsubtree.md",
@@ -31134,7 +31134,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/security/common-security-services-manager.json": {
       "file_path": "documentation/Security/common-security-services-manager.md",
-      "hash": "4fb2545b69c467149cd33d58cfe5c71f3f26df2ba27f47c6980bd27fa6d309ec"
+      "hash": "2df71632fe2f787761d346d7da139c2dce159c8e2385fbd7634dace4d954d21c"
     },
     "https://developer.apple.com/tutorials/data/documentation/security/complying-with-encryption-export-regulations.json": {
       "file_path": "documentation/Security/complying-with-encryption-export-regulations.md",
@@ -45726,7 +45726,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/security/enabling-autofill-for-domain-bound-sms-codes.json": {
       "file_path": "documentation/Security/enabling-autofill-for-domain-bound-sms-codes.md",
-      "hash": "286c04d98097a7ef2c79d267a8513041f9bf1e68738b81110d898aa9e93d9b2b"
+      "hash": "acd3240a5c474ded32522db293ef878a91742616cced37bb8c72e6c8707f6149"
     },
     "https://developer.apple.com/tutorials/data/documentation/security/enabling-password-autofill-on-a-text-input-view.json": {
       "file_path": "documentation/Security/enabling-password-autofill-on-a-text-input-view.md",
@@ -47674,11 +47674,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/security/errsecuredownloadinvaliddownload.json": {
       "file_path": "documentation/Security/errsecuredownloadinvaliddownload.md",
-      "hash": "7550d0a97c8ae078bff9d0177f485a753a588eec164851c6c2e935c7c47d12b9"
+      "hash": "8dc941a9b57c072f40d9de5f5863415b4da38a34f2a1d9f1c279ac9a7706de44"
     },
     "https://developer.apple.com/tutorials/data/documentation/security/errsecuredownloadinvalidticket.json": {
       "file_path": "documentation/Security/errsecuredownloadinvalidticket.md",
-      "hash": "911bfd350b908f7efa185510653b1c13692ccfe41887a939c9db5f507a0e4b3d"
+      "hash": "528f23d62c90b1929cccc18e8dd4e0ce441f52d95df75e42c8a6427ab6a13623"
     },
     "https://developer.apple.com/tutorials/data/documentation/security/errsecusercanceled.json": {
       "file_path": "documentation/Security/errsecusercanceled.md",
@@ -48198,7 +48198,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/security/identifying-the-source-of-blocked-connections.json": {
       "file_path": "documentation/Security/identifying-the-source-of-blocked-connections.md",
-      "hash": "0b9c18a7106d3d3c861bf62614405b9c36fd844a30ffdc57ac4befb6ebdada8b"
+      "hash": "804b15c4d518f57ff76b38bb8629f923642cc5c4f678027db847ccc4678e138c"
     },
     "https://developer.apple.com/tutorials/data/documentation/security/identities.json": {
       "file_path": "documentation/Security/identities.md",
@@ -48310,7 +48310,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/security/kauthorizationcallbacksversion.json": {
       "file_path": "documentation/Security/kauthorizationcallbacksversion.md",
-      "hash": "8fdc156141816d029853012df2ce44a5c5bbe21ee88f6a0b1403f31cf53bf9ea"
+      "hash": "23805e730758d4a1ae57068d563a06da0e4effdaaf623838ca388f110a54cbcb"
     },
     "https://developer.apple.com/tutorials/data/documentation/security/kauthorizationcomment.json": {
       "file_path": "documentation/Security/kauthorizationcomment.md",
@@ -48358,7 +48358,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/security/kauthorizationplugininterfaceversion.json": {
       "file_path": "documentation/Security/kauthorizationplugininterfaceversion.md",
-      "hash": "ce075e9d7e53ee005ff5b893680f1eceb17c0d3c102bc5fd427421ce7166cd52"
+      "hash": "94255f22747af9ac8b1f37d49bb2a28d8e4ee72d16c27dd64d9deb6c912538d3"
     },
     "https://developer.apple.com/tutorials/data/documentation/security/kauthorizationrightexecute.json": {
       "file_path": "documentation/Security/kauthorizationrightexecute.md",
@@ -49050,11 +49050,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/security/ksecattrkeytypeec.json": {
       "file_path": "documentation/Security/ksecattrkeytypeec.md",
-      "hash": "01fc173191fdc1351a64d6090acfdf4b1b7b063d1fbd07676035e03c7ec1db7d"
+      "hash": "d04d8df1d333b53c58e50f9342f4a1aa461e32f8cecd4b09642e4dc63b73aaea"
     },
     "https://developer.apple.com/tutorials/data/documentation/security/ksecattrkeytypeecdsa.json": {
       "file_path": "documentation/Security/ksecattrkeytypeecdsa.md",
-      "hash": "892eae474e8fde8b8ec58aa8253b4cee26ab56fe8a5cafc5d1f9e9c2e2bb7a50"
+      "hash": "fb840af52ffe01ff574a97a8951b95f8ec4c786e90ba405306e1197a731ce95e"
     },
     "https://developer.apple.com/tutorials/data/documentation/security/ksecattrkeytypeecsecprimerandom.json": {
       "file_path": "documentation/Security/ksecattrkeytypeecsecprimerandom.md",
@@ -50786,7 +50786,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/security/ksecqwactlsbindingerrordomain.json": {
       "file_path": "documentation/Security/ksecqwactlsbindingerrordomain.md",
-      "hash": "93e40196c4036cc2790e35bf5fa13d9ce60a290de1663fdd7ec331dd738a5c67"
+      "hash": "2e1d605f046d42cbad90c1bb5cbb2627c4267500ddb6c1b05b3a0b5e9a0d53e9"
     },
     "https://developer.apple.com/tutorials/data/documentation/security/ksecrandomdefault.json": {
       "file_path": "documentation/Security/ksecrandomdefault.md",
@@ -53458,7 +53458,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/security/secafpserversignature.json": {
       "file_path": "documentation/Security/secafpserversignature.md",
-      "hash": "a094b9693401eaf88d8d48671e38af56cb380778d6f6181930b12c893cf62847"
+      "hash": "349b19ef3f309a5e6eae29d5045240529b6c6079fccf97c2caf584c7aa8a78f0"
     },
     "https://developer.apple.com/tutorials/data/documentation/security/secasn1algid.json": {
       "file_path": "documentation/Security/secasn1algid.md",
@@ -55622,7 +55622,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/security/seckeyimportexportparameters.json": {
       "file_path": "documentation/Security/seckeyimportexportparameters.md",
-      "hash": "00703c18bbb9deca69d7bf97f61c31beef1dd22419a28749c37386c48420c1e7"
+      "hash": "ade6a983344251116cad9893befa29e4fb6904056b930ada0b134e49d15e45c1"
     },
     "https://developer.apple.com/tutorials/data/documentation/security/seckeyimportexportparameters/accessref.json": {
       "file_path": "documentation/Security/seckeyimportexportparameters/accessref.md",
@@ -56154,39 +56154,39 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/security/secqwactlsbindingerror.json": {
       "file_path": "documentation/Security/secqwactlsbindingerror.md",
-      "hash": "4e6af735d46f5102abae524095c66f8d01aeda2bac74c3283ceda7f243548f11"
+      "hash": "f12674ae30e8fde48380418050216b66454bc53db87fc9bd52fdfabe5ec315cf"
     },
     "https://developer.apple.com/tutorials/data/documentation/security/secqwactlsbindingerror/certificate.json": {
       "file_path": "documentation/Security/secqwactlsbindingerror/certificate.md",
-      "hash": "5cb72415144c81125bb2cbc1ad7475fd83eafb91e295bfee75bbb2c2ce5144bb"
+      "hash": "5c25a8dc82e02617414f04372bc981283a62e34e159a69e807d9756376ba90d8"
     },
     "https://developer.apple.com/tutorials/data/documentation/security/secqwactlsbindingerror/expired.json": {
       "file_path": "documentation/Security/secqwactlsbindingerror/expired.md",
-      "hash": "db4732a1e21357050015a3f92d715cc724b6afe75b48df85982d17734d9be72a"
+      "hash": "686b0a4e29a027e802b14b37d5183415fe085d994fd28273eb97ad2cd962d579"
     },
     "https://developer.apple.com/tutorials/data/documentation/security/secqwactlsbindingerror/init(rawvalue:).json": {
       "file_path": "documentation/Security/secqwactlsbindingerror/init(rawvalue).md",
-      "hash": "3d95f51e8b51f03056e0978253e701bda08cd2dd96a8c2f0d786b385e522d808"
+      "hash": "f018e41687a64d1b19077c3d9c1b94ab8a4f65044060a8e11563f5f407215f40"
     },
     "https://developer.apple.com/tutorials/data/documentation/security/secqwactlsbindingerror/malformed.json": {
       "file_path": "documentation/Security/secqwactlsbindingerror/malformed.md",
-      "hash": "a1b319995e53d607e04d38d86dbf0e442fdafc17e9b47fe7627d62ddfc8d2635"
+      "hash": "56b3fb6cc2ac5f3fe5b357378408c5199bf4d99ec1d591294f975f9f0f90dbd6"
     },
     "https://developer.apple.com/tutorials/data/documentation/security/secqwactlsbindingerror/notbound.json": {
       "file_path": "documentation/Security/secqwactlsbindingerror/notbound.md",
-      "hash": "ea7158e685eff9849c422afdf1b237c966b9c747c048dd470e7c80cd970b12df"
+      "hash": "4923abd345142c5615e894a59cc8bb0bb031d6fb271e2d330f8e2d14747b3b88"
     },
     "https://developer.apple.com/tutorials/data/documentation/security/secqwactlsbindingerror/profile.json": {
       "file_path": "documentation/Security/secqwactlsbindingerror/profile.md",
-      "hash": "0d584d7ae8250d8701be2ed4b0964afa2c968b77f30fb03f68b3b57e80bb3a3f"
+      "hash": "5d9f25891c8ae284ab0e01742d822e99fd1563070c0f64d646474074adb54a53"
     },
     "https://developer.apple.com/tutorials/data/documentation/security/secqwactlsbindingerror/signature.json": {
       "file_path": "documentation/Security/secqwactlsbindingerror/signature.md",
-      "hash": "bef0fa9ff9786401a949537b7bbb6f9bf7446aeb2edb502b4ff98f19322b79a8"
+      "hash": "627613db716eb450a3f327a63a00bbaffbf6dcd50f82353d38b080f7ca113347"
     },
     "https://developer.apple.com/tutorials/data/documentation/security/secqwactlsbindingerror/unavailable.json": {
       "file_path": "documentation/Security/secqwactlsbindingerror/unavailable.md",
-      "hash": "7feb782a553e619e05c1a90dec2bcab5c3fa077333c32b0f48375154572bf0c8"
+      "hash": "abfc705efe1dc8ff466af658fee7955e102a3e1113c4ee7ac12104d63b93fa5a"
     },
     "https://developer.apple.com/tutorials/data/documentation/security/secrandomcopybytes(_:_:_:).json": {
       "file_path": "documentation/Security/secrandomcopybytes(_,_,_).md",
@@ -56542,7 +56542,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/security/sectrustcreateandverifyqwactlsbinding(_:_:_:).json": {
       "file_path": "documentation/Security/sectrustcreateandverifyqwactlsbinding(_,_,_).md",
-      "hash": "efe7dc6b0e9ac7dbf23c66e0e3d2b8eccd568836ca2bc43d2a67523dde0962ca"
+      "hash": "719f67bdf703843ef05334a13b46adb5131da2b3a8e9e03c9fbde8a5451e1496"
     },
     "https://developer.apple.com/tutorials/data/documentation/security/sectrustcreatewithcertificates(_:_:_:).json": {
       "file_path": "documentation/Security/sectrustcreatewithcertificates(_,_,_).md",
@@ -56866,7 +56866,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/security/secure-download-result-codes.json": {
       "file_path": "documentation/Security/secure-download-result-codes.md",
-      "hash": "748fd96c07cc1099443e26c44f1561f7b83a2bd7d870af0d1aae4af4a90539c2"
+      "hash": "10a2ff9ef743670d16213fed26bdac43bb07a702391288765a5f7a581545a0bb"
     },
     "https://developer.apple.com/tutorials/data/documentation/security/secure-download.json": {
       "file_path": "documentation/Security/secure-download.md",
@@ -56946,7 +56946,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/security/securedownloadupdatewithdata.json": {
       "file_path": "documentation/Security/securedownloadupdatewithdata.md",
-      "hash": "f73ee28186a276abcfd135604a8031b2a4f8f794f4e01918ed88ecfa16b10511"
+      "hash": "7494d35ec05fa4447e8578fe217250c02c23446e20908679374f38ddb8ce14a5"
     },
     "https://developer.apple.com/tutorials/data/documentation/security/security-constants.json": {
       "file_path": "documentation/Security/security-constants.md",
@@ -58542,7 +58542,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/security/trust.json": {
       "file_path": "documentation/Security/trust.md",
-      "hash": "5eff60f1782da011d00bb548d5006f2de691a955b28080da447914a34970c812"
+      "hash": "508c78f8d113b1997bdf14d7ba5cd6b5f93a8ac652d2fdab5c0bfce8cfc0fd9b"
     },
     "https://developer.apple.com/tutorials/data/documentation/security/type-tags.json": {
       "file_path": "documentation/Security/type-tags.md",

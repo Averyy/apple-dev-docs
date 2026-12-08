@@ -1,4 +1,4 @@
-# Property Keys
+# Property keys
 
 **Framework**: Assets Library  
 **Role**: API Collection
@@ -28,9 +28,9 @@ Constants for the keys for the properties you can get from an asset.
 ## See Also
 
 ### Constants
-- [Invalid Property Value](./invalid-property-value.md)
-  A constant to indicate that a property accessed by `ALAsset/value(forProperty:)` is invalid.
-- [Asset Types](./asset-types.md)
+- [Invalid property value](./invalid-property-value.md)
+  A constant to indicate that a property accessed by [`valueForProperty:`](./alasset/valueforproperty_.md) is invalid.
+- [Asset types](./asset-types.md)
   Constants that specify the type of an asset.
 
 

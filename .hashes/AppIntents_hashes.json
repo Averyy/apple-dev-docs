@@ -14,7 +14,7 @@
     },
     "https://developer.apple.com/documentation/appintents/adding-parameters-to-an-app-intent": {
       "file_path": "documentation/AppIntents/adding-parameters-to-an-app-intent.md",
-      "hash": "a92b6ec9b54c1efbd1a85b5f364631a2398f11a724b607238f862b98351b5ccc"
+      "hash": "c55fe9667f7268b310b3ce8da5dcd909bed8169c313330e0ebb8e6d63f3ce558"
     },
     "https://developer.apple.com/documentation/appintents/adopting-app-intents-to-support-system-experiences": {
       "file_path": "documentation/AppIntents/adopting-app-intents-to-support-system-experiences.md",
@@ -70,7 +70,7 @@
     },
     "https://developer.apple.com/documentation/appintents/app-schema-domain-audio": {
       "file_path": "documentation/AppIntents/app-schema-domain-audio.md",
-      "hash": "b3dcf284085e1d4e8e86aed7ee28fa7898779eb4d4598ba7e22dab520d6a0f02"
+      "hash": "0007ffac72c804d047ef22ce81e4d27fad9121d04056f3f7451e1aabafb910c2"
     },
     "https://developer.apple.com/documentation/appintents/app-schema-domain-books": {
       "file_path": "documentation/AppIntents/app-schema-domain-books.md",
@@ -146,7 +146,7 @@
     },
     "https://developer.apple.com/documentation/appintents/app-schema-domain-video": {
       "file_path": "documentation/AppIntents/app-schema-domain-video.md",
-      "hash": "38cdb024a42893ad663233cc11ef28ee2a8e1e3587fdf74eca32a84475e56cda"
+      "hash": "59be999628cd402e4d91e1aabbf054ec8fe1768a1c4ce2bcb3df0d368960e81f"
     },
     "https://developer.apple.com/documentation/appintents/app-schema-domain-visual-intelligence": {
       "file_path": "documentation/AppIntents/app-schema-domain-visual-intelligence.md",
@@ -238,11 +238,11 @@
     },
     "https://developer.apple.com/documentation/appintents/appentity(_:)": {
       "file_path": "documentation/AppIntents/appentity(_).md",
-      "hash": "d3cb11880c6ef2ee4026fd7de0da5fd2995a2911a85d8d426eb3dd07b8deb47a"
+      "hash": "38d6384c842df0a0025e076d608a950777eebb4d0eef9d8c68363cc676fdf474"
     },
     "https://developer.apple.com/documentation/appintents/appentity(_:schema:)": {
       "file_path": "documentation/AppIntents/appentity(_,schema).md",
-      "hash": "484b801b6eb52c3565645e876532c86a4a9d850c91429d5babb94a097a22947e"
+      "hash": "6664fb70c3da06affc917b4473285634fd2c8966ccdf6f20b29e4e6c15f785a3"
     },
     "https://developer.apple.com/documentation/appintents/appentity(schema:)": {
       "file_path": "documentation/AppIntents/appentity(schema).md",
@@ -250,11 +250,11 @@
     },
     "https://developer.apple.com/documentation/appintents/appentity/authenticationpolicy": {
       "file_path": "documentation/AppIntents/appentity/authenticationpolicy.md",
-      "hash": "7bfccb5d7ca1741e91f4cb714ba2ff437e6510b4f625ff736920c99cc2e80ec3"
+      "hash": "b14bd2034d0e275d1018a12b4c7b773ce5d1a6b5794eacc37f92293c4b01f472"
     },
     "https://developer.apple.com/documentation/appintents/appentity/authenticationpolicy-63wt1": {
       "file_path": "documentation/AppIntents/appentity/authenticationpolicy-63wt1.md",
-      "hash": "c4c23fb5df83d9b6623a8c70f63fe3e940461e6c2953f21a2e688ac152b28cb2"
+      "hash": "5a638c3891a35308b407a7d39f2b70e4b1c7185a865eaa075cfa55434046124a"
     },
     "https://developer.apple.com/documentation/appintents/appentity/defaultquery-3qobd": {
       "file_path": "documentation/AppIntents/appentity/defaultquery-3qobd.md",
@@ -306,7 +306,7 @@
     },
     "https://developer.apple.com/documentation/appintents/appentitycollectionvalue": {
       "file_path": "documentation/AppIntents/appentitycollectionvalue.md",
-      "hash": "724d0346f61a6dc267654089e65c83ac1b017f8d1d246fe9a8d42cf77b2cfc9d"
+      "hash": "b49ba3fab3bc74274ac334f06294581629582577efea8fc771e1461f666893f8"
     },
     "https://developer.apple.com/documentation/appintents/appentitycontext": {
       "file_path": "documentation/AppIntents/appentitycontext.md",
@@ -318,11 +318,11 @@
     },
     "https://developer.apple.com/documentation/appintents/appentitytraits": {
       "file_path": "documentation/AppIntents/appentitytraits.md",
-      "hash": "4f90ff90b0751786d79e6cbf72ff0a56ac4cabae4cc4a048701f075af08443fe"
+      "hash": "801a7a18bbf7a075d52743e8d29cddd276a1d1a68f944c9203d5362f7adf9c38"
     },
     "https://developer.apple.com/documentation/appintents/appentitytraits/generable": {
       "file_path": "documentation/AppIntents/appentitytraits/generable.md",
-      "hash": "902dbca6b077797dfb3a6c044881fc675b335424c374d5deb94c00e2225f80f8"
+      "hash": "6dd2e169fc4a679088f86b511c5710bee4a036998d5856a0ca12f9d628736197"
     },
     "https://developer.apple.com/documentation/appintents/appentityuielement": {
       "file_path": "documentation/AppIntents/appentityuielement.md",
@@ -406,11 +406,11 @@
     },
     "https://developer.apple.com/documentation/appintents/appintent(_:)": {
       "file_path": "documentation/AppIntents/appintent(_).md",
-      "hash": "b8c70a2ea5195a13205aa1a3f5ea0e74798702cadfde3d312c2a795ca7fed7fd"
+      "hash": "8fa4624d109ad6bbe9f18d07ab84193334c95842b56c846c793088f8dc035856"
     },
     "https://developer.apple.com/documentation/appintents/appintent(_:schema:)": {
       "file_path": "documentation/AppIntents/appintent(_,schema).md",
-      "hash": "c479243aa8910a1a8d92f62b862283cca927163d49d6241e174c9e9f7ecf6aad"
+      "hash": "9ad9de5b50948d19fddd39d78d8ac23aefde1594e5f70eb7bf210b6b6abfe45e"
     },
     "https://developer.apple.com/documentation/appintents/appintent(schema:)": {
       "file_path": "documentation/AppIntents/appintent(schema).md",
@@ -786,11 +786,11 @@
     },
     "https://developer.apple.com/documentation/appintents/appintenttraits": {
       "file_path": "documentation/AppIntents/appintenttraits.md",
-      "hash": "d1e802cde6102f39a031d7fdba8e7697bf360bd8149411a1d736f816f398d34a"
+      "hash": "81405b221b155f248b20e3fa0878705d654cfb6c0953eb71277222b00ea12a96"
     },
     "https://developer.apple.com/documentation/appintents/appintenttraits/tool": {
       "file_path": "documentation/AppIntents/appintenttraits/tool.md",
-      "hash": "db48d29543651791f5bb5a6de285c077da2f0faaa5041bcdc93c4117d675f720"
+      "hash": "ef827b11c9bf1986170093dada77f7e55e7232f73594f596aa2e3a79c4b51617"
     },
     "https://developer.apple.com/documentation/appintents/apple-intelligence-and-siri-ai": {
       "file_path": "documentation/AppIntents/apple-intelligence-and-siri-ai.md",
@@ -2150,75 +2150,75 @@
     },
     "https://developer.apple.com/documentation/appintents/appschema/videoentity": {
       "file_path": "documentation/AppIntents/appschema/videoentity.md",
-      "hash": "a66b6d9ece3e29ccde4e58483016cd4772d5f38560e7608422fe5c59f069dffe"
+      "hash": "6d36c7fe5d9bfbff08ac634385ec5ae1a3aa7b715475a8ab2e4c311bb395aac7"
     },
     "https://developer.apple.com/documentation/appintents/appschema/videoentity/contentcreator": {
       "file_path": "documentation/AppIntents/appschema/videoentity/contentcreator.md",
-      "hash": "5529c32cdb019a1bfd43b70348dfcdc74ed88b8bd504ea17c21617b47a5bad9f"
+      "hash": "2a9964b7785799632cc3afa8e8f2af1bc15fa89e74aa8a16bd2d3d7a9275613e"
     },
     "https://developer.apple.com/documentation/appintents/appschema/videoentity/freeformvideo": {
       "file_path": "documentation/AppIntents/appschema/videoentity/freeformvideo.md",
-      "hash": "78394c987bf5decee86b6f6095aae1206bd297cf493dc64f0fe77ce34926164f"
+      "hash": "43558b59ea0b0f27f1d3c8e520ea57ca226adbd540b0e92c46b500007315a1cc"
     },
     "https://developer.apple.com/documentation/appintents/appschema/videoentity/image": {
       "file_path": "documentation/AppIntents/appschema/videoentity/image.md",
-      "hash": "996e07b20085f35278843b434fcac0e35faacdb3084b987d3f08dd0dbe28604b"
+      "hash": "c9d715cf0b50ba544856295a5277630c1233779b5aa8a3f2decfd0e4bd6e53fb"
     },
     "https://developer.apple.com/documentation/appintents/appschema/videoentity/movie": {
       "file_path": "documentation/AppIntents/appschema/videoentity/movie.md",
-      "hash": "acb9352ed198443336e208343091719eec02fccef3f4d8d8dafca24ebf224c7d"
+      "hash": "8587b0d168d21f1df5c6e99e3255d204b111cbb8ca41a64c6ddfbe92ef941a12"
     },
     "https://developer.apple.com/documentation/appintents/appschema/videoentity/person": {
       "file_path": "documentation/AppIntents/appschema/videoentity/person.md",
-      "hash": "77b35c09574bf1f39591b0b51d497aa8bd56edfb4d3cce9e396daabaede8b6c7"
+      "hash": "f31c1d3271bde3a7e3845ae74e084dd519af07f28c499bd89d2f23b7a855a548"
     },
     "https://developer.apple.com/documentation/appintents/appschema/videoentity/tvepisode": {
       "file_path": "documentation/AppIntents/appschema/videoentity/tvepisode.md",
-      "hash": "0483d6382c0bc1168cf4f7fde08244160a3b98c35abbf4e400d7fca6b6a49873"
+      "hash": "e777e925623bf183f38935f90881ec7af2092b7f2a64d72dafd2aedeebead791"
     },
     "https://developer.apple.com/documentation/appintents/appschema/videoentity/tvseason": {
       "file_path": "documentation/AppIntents/appschema/videoentity/tvseason.md",
-      "hash": "37a37a927b84bdc39ad00cbe773b3b657bafbf3074a937a5793a94b78e66c9a2"
+      "hash": "bf7d4ee5871886d32d3a29e25a53905b4a0f6104ff404f4ceb758aa474b2fddf"
     },
     "https://developer.apple.com/documentation/appintents/appschema/videoentity/tvshow": {
       "file_path": "documentation/AppIntents/appschema/videoentity/tvshow.md",
-      "hash": "edfba69ca389d9f7d2fc8dbad212fff5e17edfee93556aa3c0911d7d172748c2"
+      "hash": "ea4b2cdc64ccd0e2c70b36b6b45d12747e23545388a7de21ef0def64157beeec"
     },
     "https://developer.apple.com/documentation/appintents/appschema/videoenum": {
       "file_path": "documentation/AppIntents/appschema/videoenum.md",
-      "hash": "2ec6607da78e5201df5897c3c7c345944f9d9ac37809905c36ed31d07e95b105"
+      "hash": "960d7f05d3a8f481cddcbe62fb4b966455bb195a8d2d47dc1c29151b24e1304b"
     },
     "https://developer.apple.com/documentation/appintents/appschema/videoenum/imagetype": {
       "file_path": "documentation/AppIntents/appschema/videoenum/imagetype.md",
-      "hash": "3d0da9efcd710a0978f976f2e1cf9ef63a7af2fb5e05a5b1edbd3b1448da0302"
+      "hash": "3bbc6450e940d1ec436405a338efaec1ccb0ebf0c3c516a30aafde82dbe8d948"
     },
     "https://developer.apple.com/documentation/appintents/appschema/videoenum/personrole": {
       "file_path": "documentation/AppIntents/appschema/videoenum/personrole.md",
-      "hash": "8b6215363193d6fd47d8c865ec2e9aaad4134a9d76009002a8dd482d5ac6542b"
+      "hash": "fcebeed93380bc370ce54be79a7909b359fe636a13e7dcdcf634f0f31a0467e8"
     },
     "https://developer.apple.com/documentation/appintents/appschema/videoenum/videocontenttype": {
       "file_path": "documentation/AppIntents/appschema/videoenum/videocontenttype.md",
-      "hash": "31025cd4b1a4baad378526b198a8f8005c58344431cbf69a56cd786476e715c5"
+      "hash": "97dc41eaefcb80f062748f6836c7f950c12ba769da3f56bee575eb6555b21fa2"
     },
     "https://developer.apple.com/documentation/appintents/appschema/videointent": {
       "file_path": "documentation/AppIntents/appschema/videointent.md",
-      "hash": "3f8d6120a6a449ffc115fcd6fdc0d50a5775e204cb707704cf0b36063f8c2421"
+      "hash": "3cb9be272a7135ec8d40a16e9327e3ce08abef32034b7ff4e23e507ade57f772"
     },
     "https://developer.apple.com/documentation/appintents/appschema/videointent/addtowatchlist": {
       "file_path": "documentation/AppIntents/appschema/videointent/addtowatchlist.md",
-      "hash": "d6224bdbbf5200ac4e722cbdccbfc96547d817478fa2c740b551f3d51c1a7f81"
+      "hash": "f96d854afbc0ae2dc2b9c3c9970bcd21b30683de151b9c8cc8e28b55644055f6"
     },
     "https://developer.apple.com/documentation/appintents/appschema/videointent/playcontent": {
       "file_path": "documentation/AppIntents/appschema/videointent/playcontent.md",
-      "hash": "fad359d6dcce97e06019437a027706e5ee31126c554094befdd626db12c856e7"
+      "hash": "3bf9545a25da9f527307239d51aad34b8cbb67d8738a4aeda53be046a8c7ffc4"
     },
     "https://developer.apple.com/documentation/appintents/appschema/videointent/playtrailer": {
       "file_path": "documentation/AppIntents/appschema/videointent/playtrailer.md",
-      "hash": "bc5d1be82887831fb3321e9e975e0c95f7a8ea81231480190c622817648db9d0"
+      "hash": "ff7c45e684220eb09a130201c6cc72c3be8f1f134a3d121eca9e5e02421e027e"
     },
     "https://developer.apple.com/documentation/appintents/appschema/videointent/removefromwatchlist": {
       "file_path": "documentation/AppIntents/appschema/videointent/removefromwatchlist.md",
-      "hash": "b3f175869e12ad2efc86e1d081e71d671234563ee281cff728983cf34768e2aa"
+      "hash": "482346e0eda38c0b6ae08d088ec56ed8216708192d19b77114202edb7bfd7201"
     },
     "https://developer.apple.com/documentation/appintents/appschema/visualintelligenceintent": {
       "file_path": "documentation/AppIntents/appschema/visualintelligenceintent.md",
@@ -2414,7 +2414,7 @@
     },
     "https://developer.apple.com/documentation/appintents/appschemaentity/video": {
       "file_path": "documentation/AppIntents/appschemaentity/video.md",
-      "hash": "4bf1bdf9ba1251e31aaa288d99ca8eed55e493b94768471f1cfad5781531ecfd"
+      "hash": "7bf5bf8f4eab2ab2908dbabbf95a8e1088dee4b917d281dd22fb3a302cdb5f6c"
     },
     "https://developer.apple.com/documentation/appintents/appschemaentity/whiteboard": {
       "file_path": "documentation/AppIntents/appschemaentity/whiteboard.md",
@@ -2482,7 +2482,7 @@
     },
     "https://developer.apple.com/documentation/appintents/appschemaenum/video": {
       "file_path": "documentation/AppIntents/appschemaenum/video.md",
-      "hash": "d33c75124690aec076e73bc690b9499c565de94cfa4c5115805db12eed546624"
+      "hash": "a4a92884dd0cbad9b4a3e0d5861be5c3340cc01b4632a640b3c7b7b09b311647"
     },
     "https://developer.apple.com/documentation/appintents/appschemaenum/whiteboard": {
       "file_path": "documentation/AppIntents/appschemaenum/whiteboard.md",
@@ -2574,7 +2574,7 @@
     },
     "https://developer.apple.com/documentation/appintents/appschemaintent/video": {
       "file_path": "documentation/AppIntents/appschemaintent/video.md",
-      "hash": "226ab3b53afdde83f97cb0fe86a38e2ec2bd701b867f7e885b489e9e0a96575e"
+      "hash": "91808b0e06f5f1125406151550a12ab3695f280e7386ecb50b07857167f5f4ad"
     },
     "https://developer.apple.com/documentation/appintents/appschemaintent/visualintelligence": {
       "file_path": "documentation/AppIntents/appschemaintent/visualintelligence.md",
@@ -4070,7 +4070,7 @@
     },
     "https://developer.apple.com/documentation/appintents/bringing-custom-actions-and-content-to-siri": {
       "file_path": "documentation/AppIntents/bringing-custom-actions-and-content-to-siri.md",
-      "hash": "ce050a1e4699464159b9c1db337054646f49e608a0ee1ee1a9f273639243753c"
+      "hash": "a860bcc84cc6f11d6dbb95da93f98327f52716301277a9af4f18507d3d65c97c"
     },
     "https://developer.apple.com/documentation/appintents/cameracaptureintent": {
       "file_path": "documentation/AppIntents/cameracaptureintent.md",
@@ -4098,11 +4098,11 @@
     },
     "https://developer.apple.com/documentation/appintents/cardsnippet": {
       "file_path": "documentation/AppIntents/cardsnippet.md",
-      "hash": "e366486ee3ce0949eb8bbdfa0da73b087cb1848c852106d19eac68a1bda03705"
+      "hash": "ab4cfa54a1c8ba15db0d2e233921440083f062e1d640e95eef4c5bc371e88e85"
     },
     "https://developer.apple.com/documentation/appintents/cardsnippet/init(supportedfamilies:content:)": {
       "file_path": "documentation/AppIntents/cardsnippet/init(supportedfamilies,content).md",
-      "hash": "cf3ee213a2020c4a21109aee4d19022b20d4a139c7fa8a58074c9ef0a5121a56"
+      "hash": "893a9d097702e8b2e5d0e63378a0e786c5b50d27e29fcec39bdfda089358ee32"
     },
     "https://developer.apple.com/documentation/appintents/cardsnippetcontext": {
       "file_path": "documentation/AppIntents/cardsnippetcontext.md",
@@ -4110,19 +4110,19 @@
     },
     "https://developer.apple.com/documentation/appintents/cardsnippetcontext/family": {
       "file_path": "documentation/AppIntents/cardsnippetcontext/family.md",
-      "hash": "c4f04f99f9f837a9ad4ee411c0b84adedc37f78329f95a6fc3fe891d36598537"
+      "hash": "8450a4dfe72cad3f796190bf324abefa22c53187dbf9b6570e30f88e0533909e"
     },
     "https://developer.apple.com/documentation/appintents/cardsnippetfamily": {
       "file_path": "documentation/AppIntents/cardsnippetfamily.md",
-      "hash": "44de7f13c9b23395a3187c1780e9d00fca92e2d6839adeee4d631b835b88e107"
+      "hash": "62724a3d7c29773f62509b5b8516afec36d0707908f04abde61ac0dc1fb9f7cd"
     },
     "https://developer.apple.com/documentation/appintents/cardsnippetfamily/compact": {
       "file_path": "documentation/AppIntents/cardsnippetfamily/compact.md",
-      "hash": "76ebd191aaa95e60b3607bc0074c8d5392156aa0c8f5c5d3be15ec83d8f87e9e"
+      "hash": "30c64667e7dd386df6441bd5aec9d2f94b776968c423ed224b66085df456031e"
     },
     "https://developer.apple.com/documentation/appintents/cardsnippetfamily/standard": {
       "file_path": "documentation/AppIntents/cardsnippetfamily/standard.md",
-      "hash": "6ee5bd934988fbb3862985565aea43d5ff1ca43f19f10c05b026371b34d4f2a8"
+      "hash": "434151e9538851c5cfce11981cc57ab84070a5f725e3d3d6b4f049764f17b608"
     },
     "https://developer.apple.com/documentation/appintents/casedisplayrepresentable": {
       "file_path": "documentation/AppIntents/casedisplayrepresentable.md",
@@ -4154,7 +4154,7 @@
     },
     "https://developer.apple.com/documentation/appintents/common-data-types": {
       "file_path": "documentation/AppIntents/common-data-types.md",
-      "hash": "b67657b30823d6d95799f820b362f01d7d3bd77551138fd1c1c49b66ae0e453a"
+      "hash": "728d0adbbc599a29edab1b17131fa2e1caa8976f5a3e395c3d1b6b7eff1f069c"
     },
     "https://developer.apple.com/documentation/appintents/comparablecomparisonoperator": {
       "file_path": "documentation/AppIntents/comparablecomparisonoperator.md",
@@ -4198,15 +4198,15 @@
     },
     "https://developer.apple.com/documentation/appintents/computedproperty(title:description:authenticationpolicy:visibility:)": {
       "file_path": "documentation/AppIntents/computedproperty(title,description,authenticationpolicy,visibility).md",
-      "hash": "ba065dffbaf6bcebbbc4eed7ee007d78197394b3f40331447a759f9e262dcbf6"
+      "hash": "915ff87d3681b720472a2684aeb2f37cac9cb61243c319fecfdfa97b270945d3"
     },
     "https://developer.apple.com/documentation/appintents/computedproperty(title:description:authenticationpolicy:visibility:customindexingkey:)": {
       "file_path": "documentation/AppIntents/computedproperty(title,description,authenticationpolicy,visibility,customindexingkey).md",
-      "hash": "a8f427d68f69be83c6c8bfe75ff68d76ee392ee41ba8f534c5486d1cc6c5667a"
+      "hash": "387b2697c67599ab2b4c233a06da93b0db0f23f81978379dc073a0124ec0cb6c"
     },
     "https://developer.apple.com/documentation/appintents/computedproperty(title:description:authenticationpolicy:visibility:indexingkey:)": {
       "file_path": "documentation/AppIntents/computedproperty(title,description,authenticationpolicy,visibility,indexingkey).md",
-      "hash": "f3579a172c415bb4e029170f7c0f845f7fb9a4723a1860e1b79e9393f08eb6a4"
+      "hash": "3a2e787818b85d086da730f5896eb3727bcd73979d47bf64def723dbda1e1e7c"
     },
     "https://developer.apple.com/documentation/appintents/computedproperty(title:indexingkey:)": {
       "file_path": "documentation/AppIntents/computedproperty(title,indexingkey).md",
@@ -4474,11 +4474,11 @@
     },
     "https://developer.apple.com/documentation/appintents/deferredproperty(title:description:authenticationpolicy:visibility:)": {
       "file_path": "documentation/AppIntents/deferredproperty(title,description,authenticationpolicy,visibility).md",
-      "hash": "2795ee0c72f33709f650a866fd16c0d8b8b99903ecd14b31fbdc35baab5a12a3"
+      "hash": "80a3e38eb37beddb0a57f661261403076dba8e994238662e8a45b74dc8236070"
     },
     "https://developer.apple.com/documentation/appintents/deferredproperty(title:description:authenticationpolicy:visibility:indexingkey:)": {
       "file_path": "documentation/AppIntents/deferredproperty(title,description,authenticationpolicy,visibility,indexingkey).md",
-      "hash": "01d54c6ae82a2743f3d773b82251ea18ae30d255037d5d3f8b8e1b291f193f2b"
+      "hash": "5209690cefe70667056fd56398c0fe1417843726b5aaacea82af626eb262ad01"
     },
     "https://developer.apple.com/documentation/appintents/deferredproperty(title:indexingkey:)": {
       "file_path": "documentation/AppIntents/deferredproperty(title,indexingkey).md",
@@ -4486,7 +4486,7 @@
     },
     "https://developer.apple.com/documentation/appintents/defining-app-entities-for-your-custom-data-types": {
       "file_path": "documentation/AppIntents/defining-app-entities-for-your-custom-data-types.md",
-      "hash": "cb46b459007936f2f21ef70f2a3ba7e576a51db2f3587401729b556a25c705c4"
+      "hash": "d544db30884c6673325693f5f10be2b3f393d7466b3ee2aaee6b3e1cf0e7996e"
     },
     "https://developer.apple.com/documentation/appintents/defining-your-app-s-focus-filter": {
       "file_path": "documentation/AppIntents/defining-your-app-s-focus-filter.md",
@@ -4502,11 +4502,11 @@
     },
     "https://developer.apple.com/documentation/appintents/deleteintent/entities-5etox": {
       "file_path": "documentation/AppIntents/deleteintent/entities-5etox.md",
-      "hash": "622dfdbe8dedb63f1ffd6d5099a911cb64ddc37d6b5e0cc03b1afdf8442bd2cb"
+      "hash": "606f58b25ba1685f357d9e0ba4b6534b83f3bc36d8fc6a660d72fae010b9d12c"
     },
     "https://developer.apple.com/documentation/appintents/deleteintent/entities-9b809": {
       "file_path": "documentation/AppIntents/deleteintent/entities-9b809.md",
-      "hash": "e48eeb54e4087d9b814e090793e82e04f342df22bc148da7878ed873db0f2609"
+      "hash": "d869f65d9cb44fa29f86985d3dc230e0163aee9a25e50082658754147e4f4744"
     },
     "https://developer.apple.com/documentation/appintents/deleteintent/entity": {
       "file_path": "documentation/AppIntents/deleteintent/entity.md",
@@ -4514,15 +4514,15 @@
     },
     "https://developer.apple.com/documentation/appintents/deleteintent/target-1cesv": {
       "file_path": "documentation/AppIntents/deleteintent/target-1cesv.md",
-      "hash": "0953f336439b8b1807129574ef96a9b3a0bc8cd06d19e248c7596b6847d21815"
+      "hash": "8bcada83efeddc2dca3c903727147b16e436aefd6566c62d2359ba007868a7ed"
     },
     "https://developer.apple.com/documentation/appintents/deleteintent/target-5b0ss": {
       "file_path": "documentation/AppIntents/deleteintent/target-5b0ss.md",
-      "hash": "ebf171a259bba6c001d1c5953a254f7c0a3280e1a5d7f9a22ae78b5ad150b420"
+      "hash": "e3ed6a33a74555aef51ad507d12aec388e9d730c833b392bc781e722847872c2"
     },
     "https://developer.apple.com/documentation/appintents/deleteintent/target-swift.associatedtype": {
       "file_path": "documentation/AppIntents/deleteintent/target-swift.associatedtype.md",
-      "hash": "350dee7c54f142526df520eaf1cad6d2a91f021aacd3a538d94fa533997a77b4"
+      "hash": "10da0e0a52e42126ae23340e8bbce24a7408310b1e6b8cb57d66e1db8d3cad50"
     },
     "https://developer.apple.com/documentation/appintents/deprecated-symbols": {
       "file_path": "documentation/AppIntents/deprecated-symbols.md",
@@ -8438,51 +8438,51 @@
     },
     "https://developer.apple.com/documentation/appintents/entityproperty/init(identifier:title:description:authenticationpolicy:visibility:)": {
       "file_path": "documentation/AppIntents/entityproperty/init(identifier,title,description,authenticationpolicy,visibility).md",
-      "hash": "83deae53aabe3a356f0780fcc54fee17b9f0e4f4dc231811ced2560a8293cf89"
+      "hash": "9c54204eb5bb242176405dbd69a4d04dd00a13cb76597b542b5f8c43c420baf9"
     },
     "https://developer.apple.com/documentation/appintents/entityproperty/init(identifier:title:description:authenticationpolicy:visibility:asyncgetter:)": {
       "file_path": "documentation/AppIntents/entityproperty/init(identifier,title,description,authenticationpolicy,visibility,asyncgetter).md",
-      "hash": "1fdde277e4b646a07add6f07905da352f28426af75da03666a529f4795e52ed2"
+      "hash": "e71425816b7fc66dbf43bb302ffc62c508584d065c0dae426d4b7771c23f6ede"
     },
     "https://developer.apple.com/documentation/appintents/entityproperty/init(identifier:title:description:authenticationpolicy:visibility:customindexingkey:)": {
       "file_path": "documentation/AppIntents/entityproperty/init(identifier,title,description,authenticationpolicy,visibility,customindexingkey).md",
-      "hash": "7c6448d36ae90523787783481eab5fe8fde256040e1f67ef7e226bb598a46f41"
+      "hash": "95127a6be00a8ae749e4540b189c7d1de591fcbe156e7075145d03453ce85535"
     },
     "https://developer.apple.com/documentation/appintents/entityproperty/init(identifier:title:description:authenticationpolicy:visibility:customindexingkey:asyncgetter:)": {
       "file_path": "documentation/AppIntents/entityproperty/init(identifier,title,description,authenticationpolicy,visibility,customindexingkey,asyncgetter).md",
-      "hash": "c0bf5b7f04c643ae133fc4b496d92c35c270ab3e2f88169bc12298da869dca2b"
+      "hash": "8e96f29431b2a5bac1f41088b9c0e6086f2eaec10cad1b2dedd16be6e0250840"
     },
     "https://developer.apple.com/documentation/appintents/entityproperty/init(identifier:title:description:authenticationpolicy:visibility:customindexingkey:getsetter:)": {
       "file_path": "documentation/AppIntents/entityproperty/init(identifier,title,description,authenticationpolicy,visibility,customindexingkey,getsetter).md",
-      "hash": "d32cecd90df1f7bb1af05179ff39e3b09b1690779df125b856b35f8bef4cc860"
+      "hash": "7907c7ecabfd4e1763b2e4622c0dc078318584c0ec9959413ac3df4217d24b8c"
     },
     "https://developer.apple.com/documentation/appintents/entityproperty/init(identifier:title:description:authenticationpolicy:visibility:customindexingkey:getter:)": {
       "file_path": "documentation/AppIntents/entityproperty/init(identifier,title,description,authenticationpolicy,visibility,customindexingkey,getter).md",
-      "hash": "3fd2cc8c8ff375c672b4a356a2b34d0faa538eb4af7e87e0aa668e42a5982ad6"
+      "hash": "be6c513290050ce3a456f826e99f99fc1f4d6364c6c28756a1b365225ae3ce3d"
     },
     "https://developer.apple.com/documentation/appintents/entityproperty/init(identifier:title:description:authenticationpolicy:visibility:getsetter:)": {
       "file_path": "documentation/AppIntents/entityproperty/init(identifier,title,description,authenticationpolicy,visibility,getsetter).md",
-      "hash": "2a57d850afb62168bf7fe4f98e9884536894527546f25d8c1012c121611defbf"
+      "hash": "b7250e67698e4c71c5239e19d28d0d2de60784486df62f5ba2515f165bcae96c"
     },
     "https://developer.apple.com/documentation/appintents/entityproperty/init(identifier:title:description:authenticationpolicy:visibility:getter:)": {
       "file_path": "documentation/AppIntents/entityproperty/init(identifier,title,description,authenticationpolicy,visibility,getter).md",
-      "hash": "448eca21ea56a1136f0b3fef45db5d80181e6f693e663c5347d26fd0207477b6"
+      "hash": "fbc2598f632f54a401654b2b980f4d343c6d991bafa23d1c212081d36bb1c356"
     },
     "https://developer.apple.com/documentation/appintents/entityproperty/init(identifier:title:description:authenticationpolicy:visibility:indexingkey:)": {
       "file_path": "documentation/AppIntents/entityproperty/init(identifier,title,description,authenticationpolicy,visibility,indexingkey).md",
-      "hash": "8266cc91b8401b17a5bd6ce43f72b56552fc1329ccbdb5b9a6bdaa629448a850"
+      "hash": "fda7a240f28f15c666253a7c1d393273d420bc430272e51113629d5dc4865e60"
     },
     "https://developer.apple.com/documentation/appintents/entityproperty/init(identifier:title:description:authenticationpolicy:visibility:indexingkey:asyncgetter:)": {
       "file_path": "documentation/AppIntents/entityproperty/init(identifier,title,description,authenticationpolicy,visibility,indexingkey,asyncgetter).md",
-      "hash": "06735bce1afb540770f4fba232802b385bc57c12870ef90ac3e46e057c04982f"
+      "hash": "fe2cafbd0f854346c83a3a29aac066530e259ae0b99cf826de43a701711a1117"
     },
     "https://developer.apple.com/documentation/appintents/entityproperty/init(identifier:title:description:authenticationpolicy:visibility:indexingkey:getsetter:)": {
       "file_path": "documentation/AppIntents/entityproperty/init(identifier,title,description,authenticationpolicy,visibility,indexingkey,getsetter).md",
-      "hash": "884601b313702e449f758043add4f3b989c3ccdabd7ce6611fc8823c44d55903"
+      "hash": "e6821d53ee1a63b0e1190feb6f350a0e03047886158cedaf4f76f2dd39750a8d"
     },
     "https://developer.apple.com/documentation/appintents/entityproperty/init(identifier:title:description:authenticationpolicy:visibility:indexingkey:getter:)": {
       "file_path": "documentation/AppIntents/entityproperty/init(identifier,title,description,authenticationpolicy,visibility,indexingkey,getter).md",
-      "hash": "d859f88cd8a1b2f842278b25b4683979b72ad1822871e699bac33ce256cea22e"
+      "hash": "2181617cf9c839e5dc2201e2fe28a90efd36c047a672f4cc0a69c94ac8439050"
     },
     "https://developer.apple.com/documentation/appintents/entityproperty/init(identifier:title:getsetter:)-13vpt": {
       "file_path": "documentation/AppIntents/entityproperty/init(identifier,title,getsetter)-13vpt.md",
@@ -10070,15 +10070,15 @@
     },
     "https://developer.apple.com/documentation/appintents/entityproperty/init(title:description:authenticationpolicy:visibility:)": {
       "file_path": "documentation/AppIntents/entityproperty/init(title,description,authenticationpolicy,visibility).md",
-      "hash": "fe2b7394013e993942a202dfa2d9115912617696f54cd3f4b17308bb9a6d9661"
+      "hash": "1c872c9e76af9593a238de11aa159e05f392ba5b29f59dedfbd180e12e7ca45c"
     },
     "https://developer.apple.com/documentation/appintents/entityproperty/init(title:description:authenticationpolicy:visibility:customindexingkey:)": {
       "file_path": "documentation/AppIntents/entityproperty/init(title,description,authenticationpolicy,visibility,customindexingkey).md",
-      "hash": "feadcd1a38bb9d580a47a6d83c931585f0d3a3c35a8b5f2b041b991741120938"
+      "hash": "da9227908d6bae879ec27e786a73826d0e889307fd6d276832f3530aef5ee034"
     },
     "https://developer.apple.com/documentation/appintents/entityproperty/init(title:description:authenticationpolicy:visibility:indexingkey:)": {
       "file_path": "documentation/AppIntents/entityproperty/init(title,description,authenticationpolicy,visibility,indexingkey).md",
-      "hash": "4c43268b144b13ded8e2e3f95d25b7f35f1e9d5dd998cd4022b36607fcc90cf1"
+      "hash": "d73737b7e13db060e8f0b574120b1d761fb1f275e55ae265594d3f250343415d"
     },
     "https://developer.apple.com/documentation/appintents/entityproperty/init(title:indexingkey:)-15les": {
       "file_path": "documentation/AppIntents/entityproperty/init(title,indexingkey)-15les.md",
@@ -10534,39 +10534,39 @@
     },
     "https://developer.apple.com/documentation/appintents/entitysnippetcontent": {
       "file_path": "documentation/AppIntents/entitysnippetcontent.md",
-      "hash": "f509e884aa3ed9fae1474b4cfd1c62e1db3513c7517ab7b03a6ebf71b04c1c92"
+      "hash": "c3f131d30a7cd05c35e8890fdfdef9784e43c2db6eda55d19efa2fd4a857d0e3"
     },
     "https://developer.apple.com/documentation/appintents/entitysnippetcontent/contentmarginsdisabled(_:)": {
       "file_path": "documentation/AppIntents/entitysnippetcontent/contentmarginsdisabled(_).md",
-      "hash": "6d678f8c2ca3fe80605dfb1e4a3ef019500f90cf00e33db88497e100ddb04e8e"
+      "hash": "5f71c13c0a547ceea79fdf34059878cf769eb09325d4f32274269b038ea5f649"
     },
     "https://developer.apple.com/documentation/appintents/entitysnippetcontent/entity": {
       "file_path": "documentation/AppIntents/entitysnippetcontent/entity.md",
-      "hash": "24c2a84c68ef9fd1263c4738e168b2df2e9f1c2702b628fa57fdcb271926f731"
+      "hash": "0f51f7ad2ca4920e64d5299091a6fadbcf6d19601d808de33ec9c6b33dbbac9b"
     },
     "https://developer.apple.com/documentation/appintents/entitysnippetcontent/input": {
       "file_path": "documentation/AppIntents/entitysnippetcontent/input.md",
-      "hash": "f35ee79dec5c0277a2eb3bad81618c9de1e8fa19d295493a3c461f74fc6de956"
+      "hash": "f8027ebe55c1ce5895b38b1484d9a0470116c97c1bbb2c4f8f16ed6bcb1eec27"
     },
     "https://developer.apple.com/documentation/appintents/entitysnippetcontent/output": {
       "file_path": "documentation/AppIntents/entitysnippetcontent/output.md",
-      "hash": "d349090e43e8cb28547980041097bd5fedf8ad7cf49952658cc3dfeefd542648"
+      "hash": "67dce2670913a70ffff037a2ee64f18b96e40103c34042e28176820d088bcbc5"
     },
     "https://developer.apple.com/documentation/appintents/entitysnippetcontentbuilder": {
       "file_path": "documentation/AppIntents/entitysnippetcontentbuilder.md",
-      "hash": "e1aeda50393c0f14c851a8f0b2058d138b681438c8f3476a95c03d6bde6a5072"
+      "hash": "d750a76907f61b1fd1ce0ce462c4696b67bd03d99adae42ca810f0a8b4850d97"
     },
     "https://developer.apple.com/documentation/appintents/entitysnippetcontentbuilder/buildblock(_:)": {
       "file_path": "documentation/AppIntents/entitysnippetcontentbuilder/buildblock(_).md",
-      "hash": "7887388b0b0bf8fc8d1158cbbebd578a2b2a7c885d144f93cd60a364706933fa"
+      "hash": "5b1a668542181fc19dc0448abe19e3605596848c5fdbfab21485d66ac72878fd"
     },
     "https://developer.apple.com/documentation/appintents/entitysnippetcontentbuilder/buildblock(_:_:)": {
       "file_path": "documentation/AppIntents/entitysnippetcontentbuilder/buildblock(_,_).md",
-      "hash": "ca0927e18bd4cfcc5d56788144e49ac03ebba87b06ac0dd1cdfe701476443751"
+      "hash": "7aeebff2a79360707526f8f06177767f195a3a3045fd898d83c84872cc7e393d"
     },
     "https://developer.apple.com/documentation/appintents/entitysnippetcontentbuilder/buildexpression(_:)": {
       "file_path": "documentation/AppIntents/entitysnippetcontentbuilder/buildexpression(_).md",
-      "hash": "765df3fe0448b7c19e0e3731a01ffc5c671e01873d5f86e0f204887b5e95b506"
+      "hash": "589e90e9f1a7bedb37980eac353385c32cf010ef40714803988d69d9f1071bc0"
     },
     "https://developer.apple.com/documentation/appintents/entitystringquery": {
       "file_path": "documentation/AppIntents/entitystringquery.md",
@@ -10718,7 +10718,7 @@
     },
     "https://developer.apple.com/documentation/appintents/generableentity": {
       "file_path": "documentation/AppIntents/generableentity.md",
-      "hash": "3f1dfe22254678c79a25de9fbd0a3664ebc39e974bdffcb59b6d1391800f3474"
+      "hash": "62696e39de43ef895a0c5370b4c5649f1358159892a5c81862457760f2cca4de"
     },
     "https://developer.apple.com/documentation/appintents/getting-started-with-the-app-intents-framework": {
       "file_path": "documentation/AppIntents/getting-started-with-the-app-intents-framework.md",
@@ -10882,11 +10882,11 @@
     },
     "https://developer.apple.com/documentation/appintents/integrating-your-calendar-app-with-apple-intelligence": {
       "file_path": "documentation/AppIntents/integrating-your-calendar-app-with-apple-intelligence.md",
-      "hash": "28eb8b5872bab7a564ad7f1b127bdb8eec86eeddb820a513be32793727bc81fc"
+      "hash": "45f2502597706dbf4554fb25e3112a9a334f7aa57650081c88e6f983a9753e01"
     },
     "https://developer.apple.com/documentation/appintents/integrating-your-messaging-app-with-apple-intelligence": {
       "file_path": "documentation/AppIntents/integrating-your-messaging-app-with-apple-intelligence.md",
-      "hash": "4c9ea391fe07aabcc9e00ad4201c35fcd648eba08b4feec6bd56835998db127e"
+      "hash": "265a3ba81f67bce7e0c84b65d594e38ff0c068a4d9d37ce03aec7b5d589990e5"
     },
     "https://developer.apple.com/documentation/appintents/integrating-your-music-app-with-apple-intelligence": {
       "file_path": "documentation/AppIntents/integrating-your-music-app-with-apple-intelligence.md",
@@ -16558,15 +16558,15 @@
     },
     "https://developer.apple.com/documentation/appintents/intentvisibility": {
       "file_path": "documentation/AppIntents/intentvisibility.md",
-      "hash": "59f65fe6085848f20ee7b64cdc41c1c70b63f821bc064d342fee3e0b07953566"
+      "hash": "757fd79ee7465da67c07809a642be82b1a0f1269cd3185744a6edfba383059f2"
     },
     "https://developer.apple.com/documentation/appintents/intentvisibility/default": {
       "file_path": "documentation/AppIntents/intentvisibility/default.md",
-      "hash": "106caeaced2bd8dbbfb5899d9990e58d5b580a24c3762e3a625439b1126cdfcb"
+      "hash": "005c7c91322609a07f3c32a3796c14228e6d90cda90f35837dfca4b7fdc773cf"
     },
     "https://developer.apple.com/documentation/appintents/intentvisibility/internal": {
       "file_path": "documentation/AppIntents/intentvisibility/internal.md",
-      "hash": "9066fcbd2f4bad28c34e89b1d5e80d3a9a87789c4f4ba34dfbdea565a48a7292"
+      "hash": "43bae584feec454df15284f981187bcfa30d137206058e1a58daf3b12306315d"
     },
     "https://developer.apple.com/documentation/appintents/intentwidgetfamily": {
       "file_path": "documentation/AppIntents/intentwidgetfamily.md",
@@ -16694,7 +16694,7 @@
     },
     "https://developer.apple.com/documentation/appintents/liveactivityintent": {
       "file_path": "documentation/AppIntents/liveactivityintent.md",
-      "hash": "ebf889d91905a20a9561ec902501ede10de77a440516d07323f9192cbbc4bc5e"
+      "hash": "b7e36e83f05e56591b149096bce246332da1fb62b520f0eee2823417b7a76feb"
     },
     "https://developer.apple.com/documentation/appintents/liveactivitystartingintent": {
       "file_path": "documentation/AppIntents/liveactivitystartingintent.md",
@@ -16846,7 +16846,7 @@
     },
     "https://developer.apple.com/documentation/appintents/orchestrating-complex-actions-with-app-skills": {
       "file_path": "documentation/AppIntents/orchestrating-complex-actions-with-app-skills.md",
-      "hash": "4d696b211e6b16c39251d96e745401ef7d925101c2a4018552cb3db7d1b494d4"
+      "hash": "faab862e2ac3b8dd791835337c017cd7d859c423bf48d8d1d6e2e6fe9ae417bf"
     },
     "https://developer.apple.com/documentation/appintents/ownershipprovidingentity": {
       "file_path": "documentation/AppIntents/ownershipprovidingentity.md",
@@ -17134,7 +17134,7 @@
     },
     "https://developer.apple.com/documentation/appintents/presenting-an-entity-as-a-card-snippet": {
       "file_path": "documentation/AppIntents/presenting-an-entity-as-a-card-snippet.md",
-      "hash": "b28a68cfd486396875029159ad2e627b9ee243483e661acf9d2fc61e3d6ebfbd"
+      "hash": "e0796d4e7a904b9b0c39207d15c9f09ba408fdfa5ecc7897bd2525fa54953438"
     },
     "https://developer.apple.com/documentation/appintents/progressreportingintent": {
       "file_path": "documentation/AppIntents/progressreportingintent.md",
@@ -17606,7 +17606,7 @@
     },
     "https://developer.apple.com/documentation/appintents/siri-ai-developer-preview": {
       "file_path": "documentation/AppIntents/siri-ai-developer-preview.md",
-      "hash": "defc43fbbb4f7057d37aae056323210488bdacc9441d8f564d9622d9acdbed48"
+      "hash": "822f272143261478d04b17259c9094f3b88ef38a52f23d37bf3f6b3ba6bcf600"
     },
     "https://developer.apple.com/documentation/appintents/siritipuiview": {
       "file_path": "documentation/AppIntents/siritipuiview.md",
@@ -17678,19 +17678,19 @@
     },
     "https://developer.apple.com/documentation/appintents/snippetrepresentableentity": {
       "file_path": "documentation/AppIntents/snippetrepresentableentity.md",
-      "hash": "3f2540496639a37bdcfb6a381c14b9a40c452de4df75070594bf631ff49de94a"
+      "hash": "d9bf263eeb3829878a438b88c4bf257bcea365a232a807f948f2acb348c16de4"
     },
     "https://developer.apple.com/documentation/appintents/snippetrepresentableentity/body": {
       "file_path": "documentation/AppIntents/snippetrepresentableentity/body.md",
-      "hash": "b9f8343be7e57a288bd99a43e4ed66ecf89169e5a9e59eb78920ca5afe9ea888"
+      "hash": "c6f0be862a35678649a1d5fee8727799ef97871295f716a5bed8137f47370e0f"
     },
     "https://developer.apple.com/documentation/appintents/snippetrepresentableentity/snippet-swift.type.property": {
       "file_path": "documentation/AppIntents/snippetrepresentableentity/snippet-swift.type.property.md",
-      "hash": "c2a51cce48ad327fd5e46b9a2f6ddb483751b3129d65625cf6f8abef980113b4"
+      "hash": "c9aee34525136ebd172045423e2c9bbd5b318e260b01f9043857a1383f8fe49d"
     },
     "https://developer.apple.com/documentation/appintents/snippetrepresentableentity/snippet-swift.typealias": {
       "file_path": "documentation/AppIntents/snippetrepresentableentity/snippet-swift.typealias.md",
-      "hash": "5402cf7bd112b75fb5fc4f76dde8427b3eb2a819be0e38109ef6aa5f08f6a68a"
+      "hash": "1ec6425c013728125f9dea7615a97282e928ae93c295c6e2d77263712119e8bc"
     },
     "https://developer.apple.com/documentation/appintents/spotlight": {
       "file_path": "documentation/AppIntents/spotlight.md",
@@ -17914,7 +17914,7 @@
     },
     "https://developer.apple.com/documentation/appintents/toolintent": {
       "file_path": "documentation/AppIntents/toolintent.md",
-      "hash": "8dcd3c1492ba786023c95b7a27e3e048ec7a63010f9992dd7175aa7b244a31a0"
+      "hash": "21dd785e768bf3fb5ab2c2d145b38f4cf34de029df2b6d13e5f6a05ace7cb136"
     },
     "https://developer.apple.com/documentation/appintents/transientappentity": {
       "file_path": "documentation/AppIntents/transientappentity.md",
@@ -18130,7 +18130,7 @@
     },
     "https://developer.apple.com/documentation/appintents/verifying-your-app-intents-implementation": {
       "file_path": "documentation/AppIntents/verifying-your-app-intents-implementation.md",
-      "hash": "348b591d866f88040dc75c9bdd36e81fb5010a8a0a46e068f7939201d168074a"
+      "hash": "49236bc0d5701df842445d699a13a77d4391429f3ae899d8c63fca3c2e503902"
     },
     "https://developer.apple.com/documentation/appintents/videocategory": {
       "file_path": "documentation/AppIntents/videocategory.md",
@@ -18194,7 +18194,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/adding-parameters-to-an-app-intent.json": {
       "file_path": "documentation/AppIntents/adding-parameters-to-an-app-intent.md",
-      "hash": "a92b6ec9b54c1efbd1a85b5f364631a2398f11a724b607238f862b98351b5ccc"
+      "hash": "c55fe9667f7268b310b3ce8da5dcd909bed8169c313330e0ebb8e6d63f3ce558"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/adopting-app-intents-to-support-system-experiences.json": {
       "file_path": "documentation/AppIntents/adopting-app-intents-to-support-system-experiences.md",
@@ -18250,7 +18250,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/app-schema-domain-audio.json": {
       "file_path": "documentation/AppIntents/app-schema-domain-audio.md",
-      "hash": "b3dcf284085e1d4e8e86aed7ee28fa7898779eb4d4598ba7e22dab520d6a0f02"
+      "hash": "0007ffac72c804d047ef22ce81e4d27fad9121d04056f3f7451e1aabafb910c2"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/app-schema-domain-books.json": {
       "file_path": "documentation/AppIntents/app-schema-domain-books.md",
@@ -18326,7 +18326,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/app-schema-domain-video.json": {
       "file_path": "documentation/AppIntents/app-schema-domain-video.md",
-      "hash": "38cdb024a42893ad663233cc11ef28ee2a8e1e3587fdf74eca32a84475e56cda"
+      "hash": "59be999628cd402e4d91e1aabbf054ec8fe1768a1c4ce2bcb3df0d368960e81f"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/app-schema-domain-visual-intelligence.json": {
       "file_path": "documentation/AppIntents/app-schema-domain-visual-intelligence.md",
@@ -18414,11 +18414,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/appentity(_:).json": {
       "file_path": "documentation/AppIntents/appentity(_).md",
-      "hash": "d3cb11880c6ef2ee4026fd7de0da5fd2995a2911a85d8d426eb3dd07b8deb47a"
+      "hash": "38d6384c842df0a0025e076d608a950777eebb4d0eef9d8c68363cc676fdf474"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/appentity(_:schema:).json": {
       "file_path": "documentation/AppIntents/appentity(_,schema).md",
-      "hash": "484b801b6eb52c3565645e876532c86a4a9d850c91429d5babb94a097a22947e"
+      "hash": "6664fb70c3da06affc917b4473285634fd2c8966ccdf6f20b29e4e6c15f785a3"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/appentity(schema:).json": {
       "file_path": "documentation/AppIntents/appentity(schema).md",
@@ -18430,11 +18430,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/appentity/authenticationpolicy-63wt1.json": {
       "file_path": "documentation/AppIntents/appentity/authenticationpolicy-63wt1.md",
-      "hash": "c4c23fb5df83d9b6623a8c70f63fe3e940461e6c2953f21a2e688ac152b28cb2"
+      "hash": "5a638c3891a35308b407a7d39f2b70e4b1c7185a865eaa075cfa55434046124a"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/appentity/authenticationpolicy.json": {
       "file_path": "documentation/AppIntents/appentity/authenticationpolicy.md",
-      "hash": "7bfccb5d7ca1741e91f4cb714ba2ff437e6510b4f625ff736920c99cc2e80ec3"
+      "hash": "b14bd2034d0e275d1018a12b4c7b773ce5d1a6b5794eacc37f92293c4b01f472"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/appentity/defaultquery-3qobd.json": {
       "file_path": "documentation/AppIntents/appentity/defaultquery-3qobd.md",
@@ -18486,7 +18486,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/appentitycollectionvalue.json": {
       "file_path": "documentation/AppIntents/appentitycollectionvalue.md",
-      "hash": "724d0346f61a6dc267654089e65c83ac1b017f8d1d246fe9a8d42cf77b2cfc9d"
+      "hash": "b49ba3fab3bc74274ac334f06294581629582577efea8fc771e1461f666893f8"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/appentitycontext.json": {
       "file_path": "documentation/AppIntents/appentitycontext.md",
@@ -18498,11 +18498,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/appentitytraits.json": {
       "file_path": "documentation/AppIntents/appentitytraits.md",
-      "hash": "4f90ff90b0751786d79e6cbf72ff0a56ac4cabae4cc4a048701f075af08443fe"
+      "hash": "801a7a18bbf7a075d52743e8d29cddd276a1d1a68f944c9203d5362f7adf9c38"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/appentitytraits/generable.json": {
       "file_path": "documentation/AppIntents/appentitytraits/generable.md",
-      "hash": "902dbca6b077797dfb3a6c044881fc675b335424c374d5deb94c00e2225f80f8"
+      "hash": "6dd2e169fc4a679088f86b511c5710bee4a036998d5856a0ca12f9d628736197"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/appentityuielement.json": {
       "file_path": "documentation/AppIntents/appentityuielement.md",
@@ -18582,11 +18582,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/appintent(_:).json": {
       "file_path": "documentation/AppIntents/appintent(_).md",
-      "hash": "b8c70a2ea5195a13205aa1a3f5ea0e74798702cadfde3d312c2a795ca7fed7fd"
+      "hash": "8fa4624d109ad6bbe9f18d07ab84193334c95842b56c846c793088f8dc035856"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/appintent(_:schema:).json": {
       "file_path": "documentation/AppIntents/appintent(_,schema).md",
-      "hash": "c479243aa8910a1a8d92f62b862283cca927163d49d6241e174c9e9f7ecf6aad"
+      "hash": "9ad9de5b50948d19fddd39d78d8ac23aefde1594e5f70eb7bf210b6b6abfe45e"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/appintent(schema:).json": {
       "file_path": "documentation/AppIntents/appintent(schema).md",
@@ -18966,11 +18966,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/appintenttraits.json": {
       "file_path": "documentation/AppIntents/appintenttraits.md",
-      "hash": "d1e802cde6102f39a031d7fdba8e7697bf360bd8149411a1d736f816f398d34a"
+      "hash": "81405b221b155f248b20e3fa0878705d654cfb6c0953eb71277222b00ea12a96"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/appintenttraits/tool.json": {
       "file_path": "documentation/AppIntents/appintenttraits/tool.md",
-      "hash": "db48d29543651791f5bb5a6de285c077da2f0faaa5041bcdc93c4117d675f720"
+      "hash": "ef827b11c9bf1986170093dada77f7e55e7232f73594f596aa2e3a79c4b51617"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/apple-intelligence-and-siri-ai.json": {
       "file_path": "documentation/AppIntents/apple-intelligence-and-siri-ai.md",
@@ -20330,75 +20330,75 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/appschema/videoentity.json": {
       "file_path": "documentation/AppIntents/appschema/videoentity.md",
-      "hash": "a66b6d9ece3e29ccde4e58483016cd4772d5f38560e7608422fe5c59f069dffe"
+      "hash": "6d36c7fe5d9bfbff08ac634385ec5ae1a3aa7b715475a8ab2e4c311bb395aac7"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/appschema/videoentity/contentcreator.json": {
       "file_path": "documentation/AppIntents/appschema/videoentity/contentcreator.md",
-      "hash": "5529c32cdb019a1bfd43b70348dfcdc74ed88b8bd504ea17c21617b47a5bad9f"
+      "hash": "2a9964b7785799632cc3afa8e8f2af1bc15fa89e74aa8a16bd2d3d7a9275613e"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/appschema/videoentity/freeformvideo.json": {
       "file_path": "documentation/AppIntents/appschema/videoentity/freeformvideo.md",
-      "hash": "78394c987bf5decee86b6f6095aae1206bd297cf493dc64f0fe77ce34926164f"
+      "hash": "43558b59ea0b0f27f1d3c8e520ea57ca226adbd540b0e92c46b500007315a1cc"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/appschema/videoentity/image.json": {
       "file_path": "documentation/AppIntents/appschema/videoentity/image.md",
-      "hash": "996e07b20085f35278843b434fcac0e35faacdb3084b987d3f08dd0dbe28604b"
+      "hash": "c9d715cf0b50ba544856295a5277630c1233779b5aa8a3f2decfd0e4bd6e53fb"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/appschema/videoentity/movie.json": {
       "file_path": "documentation/AppIntents/appschema/videoentity/movie.md",
-      "hash": "acb9352ed198443336e208343091719eec02fccef3f4d8d8dafca24ebf224c7d"
+      "hash": "8587b0d168d21f1df5c6e99e3255d204b111cbb8ca41a64c6ddfbe92ef941a12"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/appschema/videoentity/person.json": {
       "file_path": "documentation/AppIntents/appschema/videoentity/person.md",
-      "hash": "77b35c09574bf1f39591b0b51d497aa8bd56edfb4d3cce9e396daabaede8b6c7"
+      "hash": "f31c1d3271bde3a7e3845ae74e084dd519af07f28c499bd89d2f23b7a855a548"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/appschema/videoentity/tvepisode.json": {
       "file_path": "documentation/AppIntents/appschema/videoentity/tvepisode.md",
-      "hash": "0483d6382c0bc1168cf4f7fde08244160a3b98c35abbf4e400d7fca6b6a49873"
+      "hash": "e777e925623bf183f38935f90881ec7af2092b7f2a64d72dafd2aedeebead791"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/appschema/videoentity/tvseason.json": {
       "file_path": "documentation/AppIntents/appschema/videoentity/tvseason.md",
-      "hash": "37a37a927b84bdc39ad00cbe773b3b657bafbf3074a937a5793a94b78e66c9a2"
+      "hash": "bf7d4ee5871886d32d3a29e25a53905b4a0f6104ff404f4ceb758aa474b2fddf"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/appschema/videoentity/tvshow.json": {
       "file_path": "documentation/AppIntents/appschema/videoentity/tvshow.md",
-      "hash": "edfba69ca389d9f7d2fc8dbad212fff5e17edfee93556aa3c0911d7d172748c2"
+      "hash": "ea4b2cdc64ccd0e2c70b36b6b45d12747e23545388a7de21ef0def64157beeec"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/appschema/videoenum.json": {
       "file_path": "documentation/AppIntents/appschema/videoenum.md",
-      "hash": "2ec6607da78e5201df5897c3c7c345944f9d9ac37809905c36ed31d07e95b105"
+      "hash": "960d7f05d3a8f481cddcbe62fb4b966455bb195a8d2d47dc1c29151b24e1304b"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/appschema/videoenum/imagetype.json": {
       "file_path": "documentation/AppIntents/appschema/videoenum/imagetype.md",
-      "hash": "3d0da9efcd710a0978f976f2e1cf9ef63a7af2fb5e05a5b1edbd3b1448da0302"
+      "hash": "3bbc6450e940d1ec436405a338efaec1ccb0ebf0c3c516a30aafde82dbe8d948"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/appschema/videoenum/personrole.json": {
       "file_path": "documentation/AppIntents/appschema/videoenum/personrole.md",
-      "hash": "8b6215363193d6fd47d8c865ec2e9aaad4134a9d76009002a8dd482d5ac6542b"
+      "hash": "fcebeed93380bc370ce54be79a7909b359fe636a13e7dcdcf634f0f31a0467e8"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/appschema/videoenum/videocontenttype.json": {
       "file_path": "documentation/AppIntents/appschema/videoenum/videocontenttype.md",
-      "hash": "31025cd4b1a4baad378526b198a8f8005c58344431cbf69a56cd786476e715c5"
+      "hash": "97dc41eaefcb80f062748f6836c7f950c12ba769da3f56bee575eb6555b21fa2"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/appschema/videointent.json": {
       "file_path": "documentation/AppIntents/appschema/videointent.md",
-      "hash": "3f8d6120a6a449ffc115fcd6fdc0d50a5775e204cb707704cf0b36063f8c2421"
+      "hash": "3cb9be272a7135ec8d40a16e9327e3ce08abef32034b7ff4e23e507ade57f772"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/appschema/videointent/addtowatchlist.json": {
       "file_path": "documentation/AppIntents/appschema/videointent/addtowatchlist.md",
-      "hash": "d6224bdbbf5200ac4e722cbdccbfc96547d817478fa2c740b551f3d51c1a7f81"
+      "hash": "f96d854afbc0ae2dc2b9c3c9970bcd21b30683de151b9c8cc8e28b55644055f6"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/appschema/videointent/playcontent.json": {
       "file_path": "documentation/AppIntents/appschema/videointent/playcontent.md",
-      "hash": "fad359d6dcce97e06019437a027706e5ee31126c554094befdd626db12c856e7"
+      "hash": "3bf9545a25da9f527307239d51aad34b8cbb67d8738a4aeda53be046a8c7ffc4"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/appschema/videointent/playtrailer.json": {
       "file_path": "documentation/AppIntents/appschema/videointent/playtrailer.md",
-      "hash": "bc5d1be82887831fb3321e9e975e0c95f7a8ea81231480190c622817648db9d0"
+      "hash": "ff7c45e684220eb09a130201c6cc72c3be8f1f134a3d121eca9e5e02421e027e"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/appschema/videointent/removefromwatchlist.json": {
       "file_path": "documentation/AppIntents/appschema/videointent/removefromwatchlist.md",
-      "hash": "b3f175869e12ad2efc86e1d081e71d671234563ee281cff728983cf34768e2aa"
+      "hash": "482346e0eda38c0b6ae08d088ec56ed8216708192d19b77114202edb7bfd7201"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/appschema/visualintelligenceintent.json": {
       "file_path": "documentation/AppIntents/appschema/visualintelligenceintent.md",
@@ -20594,7 +20594,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/appschemaentity/video.json": {
       "file_path": "documentation/AppIntents/appschemaentity/video.md",
-      "hash": "4bf1bdf9ba1251e31aaa288d99ca8eed55e493b94768471f1cfad5781531ecfd"
+      "hash": "7bf5bf8f4eab2ab2908dbabbf95a8e1088dee4b917d281dd22fb3a302cdb5f6c"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/appschemaentity/whiteboard.json": {
       "file_path": "documentation/AppIntents/appschemaentity/whiteboard.md",
@@ -20662,7 +20662,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/appschemaenum/video.json": {
       "file_path": "documentation/AppIntents/appschemaenum/video.md",
-      "hash": "d33c75124690aec076e73bc690b9499c565de94cfa4c5115805db12eed546624"
+      "hash": "a4a92884dd0cbad9b4a3e0d5861be5c3340cc01b4632a640b3c7b7b09b311647"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/appschemaenum/whiteboard.json": {
       "file_path": "documentation/AppIntents/appschemaenum/whiteboard.md",
@@ -20754,7 +20754,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/appschemaintent/video.json": {
       "file_path": "documentation/AppIntents/appschemaintent/video.md",
-      "hash": "226ab3b53afdde83f97cb0fe86a38e2ec2bd701b867f7e885b489e9e0a96575e"
+      "hash": "91808b0e06f5f1125406151550a12ab3695f280e7386ecb50b07857167f5f4ad"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/appschemaintent/visualintelligence.json": {
       "file_path": "documentation/AppIntents/appschemaintent/visualintelligence.md",
@@ -22250,7 +22250,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/bringing-custom-actions-and-content-to-siri.json": {
       "file_path": "documentation/AppIntents/bringing-custom-actions-and-content-to-siri.md",
-      "hash": "ce050a1e4699464159b9c1db337054646f49e608a0ee1ee1a9f273639243753c"
+      "hash": "a860bcc84cc6f11d6dbb95da93f98327f52716301277a9af4f18507d3d65c97c"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/cameracaptureintent.json": {
       "file_path": "documentation/AppIntents/cameracaptureintent.md",
@@ -22278,11 +22278,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/cardsnippet.json": {
       "file_path": "documentation/AppIntents/cardsnippet.md",
-      "hash": "e366486ee3ce0949eb8bbdfa0da73b087cb1848c852106d19eac68a1bda03705"
+      "hash": "ab4cfa54a1c8ba15db0d2e233921440083f062e1d640e95eef4c5bc371e88e85"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/cardsnippet/init(supportedfamilies:content:).json": {
       "file_path": "documentation/AppIntents/cardsnippet/init(supportedfamilies,content).md",
-      "hash": "cf3ee213a2020c4a21109aee4d19022b20d4a139c7fa8a58074c9ef0a5121a56"
+      "hash": "893a9d097702e8b2e5d0e63378a0e786c5b50d27e29fcec39bdfda089358ee32"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/cardsnippetcontext.json": {
       "file_path": "documentation/AppIntents/cardsnippetcontext.md",
@@ -22290,19 +22290,19 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/cardsnippetcontext/family.json": {
       "file_path": "documentation/AppIntents/cardsnippetcontext/family.md",
-      "hash": "c4f04f99f9f837a9ad4ee411c0b84adedc37f78329f95a6fc3fe891d36598537"
+      "hash": "8450a4dfe72cad3f796190bf324abefa22c53187dbf9b6570e30f88e0533909e"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/cardsnippetfamily.json": {
       "file_path": "documentation/AppIntents/cardsnippetfamily.md",
-      "hash": "44de7f13c9b23395a3187c1780e9d00fca92e2d6839adeee4d631b835b88e107"
+      "hash": "62724a3d7c29773f62509b5b8516afec36d0707908f04abde61ac0dc1fb9f7cd"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/cardsnippetfamily/compact.json": {
       "file_path": "documentation/AppIntents/cardsnippetfamily/compact.md",
-      "hash": "76ebd191aaa95e60b3607bc0074c8d5392156aa0c8f5c5d3be15ec83d8f87e9e"
+      "hash": "30c64667e7dd386df6441bd5aec9d2f94b776968c423ed224b66085df456031e"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/cardsnippetfamily/standard.json": {
       "file_path": "documentation/AppIntents/cardsnippetfamily/standard.md",
-      "hash": "6ee5bd934988fbb3862985565aea43d5ff1ca43f19f10c05b026371b34d4f2a8"
+      "hash": "434151e9538851c5cfce11981cc57ab84070a5f725e3d3d6b4f049764f17b608"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/casedisplayrepresentable.json": {
       "file_path": "documentation/AppIntents/casedisplayrepresentable.md",
@@ -22334,7 +22334,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/common-data-types.json": {
       "file_path": "documentation/AppIntents/common-data-types.md",
-      "hash": "b67657b30823d6d95799f820b362f01d7d3bd77551138fd1c1c49b66ae0e453a"
+      "hash": "728d0adbbc599a29edab1b17131fa2e1caa8976f5a3e395c3d1b6b7eff1f069c"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/comparablecomparisonoperator.json": {
       "file_path": "documentation/AppIntents/comparablecomparisonoperator.md",
@@ -22378,15 +22378,15 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/computedproperty(title:description:authenticationpolicy:visibility:).json": {
       "file_path": "documentation/AppIntents/computedproperty(title,description,authenticationpolicy,visibility).md",
-      "hash": "ba065dffbaf6bcebbbc4eed7ee007d78197394b3f40331447a759f9e262dcbf6"
+      "hash": "915ff87d3681b720472a2684aeb2f37cac9cb61243c319fecfdfa97b270945d3"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/computedproperty(title:description:authenticationpolicy:visibility:customindexingkey:).json": {
       "file_path": "documentation/AppIntents/computedproperty(title,description,authenticationpolicy,visibility,customindexingkey).md",
-      "hash": "a8f427d68f69be83c6c8bfe75ff68d76ee392ee41ba8f534c5486d1cc6c5667a"
+      "hash": "387b2697c67599ab2b4c233a06da93b0db0f23f81978379dc073a0124ec0cb6c"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/computedproperty(title:description:authenticationpolicy:visibility:indexingkey:).json": {
       "file_path": "documentation/AppIntents/computedproperty(title,description,authenticationpolicy,visibility,indexingkey).md",
-      "hash": "f3579a172c415bb4e029170f7c0f845f7fb9a4723a1860e1b79e9393f08eb6a4"
+      "hash": "3a2e787818b85d086da730f5896eb3727bcd73979d47bf64def723dbda1e1e7c"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/computedproperty(title:indexingkey:).json": {
       "file_path": "documentation/AppIntents/computedproperty(title,indexingkey).md",
@@ -22654,11 +22654,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/deferredproperty(title:description:authenticationpolicy:visibility:).json": {
       "file_path": "documentation/AppIntents/deferredproperty(title,description,authenticationpolicy,visibility).md",
-      "hash": "2795ee0c72f33709f650a866fd16c0d8b8b99903ecd14b31fbdc35baab5a12a3"
+      "hash": "80a3e38eb37beddb0a57f661261403076dba8e994238662e8a45b74dc8236070"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/deferredproperty(title:description:authenticationpolicy:visibility:indexingkey:).json": {
       "file_path": "documentation/AppIntents/deferredproperty(title,description,authenticationpolicy,visibility,indexingkey).md",
-      "hash": "01d54c6ae82a2743f3d773b82251ea18ae30d255037d5d3f8b8e1b291f193f2b"
+      "hash": "5209690cefe70667056fd56398c0fe1417843726b5aaacea82af626eb262ad01"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/deferredproperty(title:indexingkey:).json": {
       "file_path": "documentation/AppIntents/deferredproperty(title,indexingkey).md",
@@ -22666,7 +22666,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/defining-app-entities-for-your-custom-data-types.json": {
       "file_path": "documentation/AppIntents/defining-app-entities-for-your-custom-data-types.md",
-      "hash": "cb46b459007936f2f21ef70f2a3ba7e576a51db2f3587401729b556a25c705c4"
+      "hash": "d544db30884c6673325693f5f10be2b3f393d7466b3ee2aaee6b3e1cf0e7996e"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/defining-your-app-s-focus-filter.json": {
       "file_path": "documentation/AppIntents/defining-your-app-s-focus-filter.md",
@@ -22678,11 +22678,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/deleteintent/entities-5etox.json": {
       "file_path": "documentation/AppIntents/deleteintent/entities-5etox.md",
-      "hash": "622dfdbe8dedb63f1ffd6d5099a911cb64ddc37d6b5e0cc03b1afdf8442bd2cb"
+      "hash": "606f58b25ba1685f357d9e0ba4b6534b83f3bc36d8fc6a660d72fae010b9d12c"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/deleteintent/entities-9b809.json": {
       "file_path": "documentation/AppIntents/deleteintent/entities-9b809.md",
-      "hash": "e48eeb54e4087d9b814e090793e82e04f342df22bc148da7878ed873db0f2609"
+      "hash": "d869f65d9cb44fa29f86985d3dc230e0163aee9a25e50082658754147e4f4744"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/deleteintent/entities.json": {
       "file_path": "documentation/AppIntents/deleteintent/entities.md",
@@ -22694,15 +22694,15 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/deleteintent/target-1cesv.json": {
       "file_path": "documentation/AppIntents/deleteintent/target-1cesv.md",
-      "hash": "0953f336439b8b1807129574ef96a9b3a0bc8cd06d19e248c7596b6847d21815"
+      "hash": "8bcada83efeddc2dca3c903727147b16e436aefd6566c62d2359ba007868a7ed"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/deleteintent/target-5b0ss.json": {
       "file_path": "documentation/AppIntents/deleteintent/target-5b0ss.md",
-      "hash": "ebf171a259bba6c001d1c5953a254f7c0a3280e1a5d7f9a22ae78b5ad150b420"
+      "hash": "e3ed6a33a74555aef51ad507d12aec388e9d730c833b392bc781e722847872c2"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/deleteintent/target-swift.associatedtype.json": {
       "file_path": "documentation/AppIntents/deleteintent/target-swift.associatedtype.md",
-      "hash": "350dee7c54f142526df520eaf1cad6d2a91f021aacd3a538d94fa533997a77b4"
+      "hash": "10da0e0a52e42126ae23340e8bbce24a7408310b1e6b8cb57d66e1db8d3cad50"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/deprecated-symbols.json": {
       "file_path": "documentation/AppIntents/deprecated-symbols.md",
@@ -26618,51 +26618,51 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/entityproperty/init(identifier:title:description:authenticationpolicy:visibility:).json": {
       "file_path": "documentation/AppIntents/entityproperty/init(identifier,title,description,authenticationpolicy,visibility).md",
-      "hash": "83deae53aabe3a356f0780fcc54fee17b9f0e4f4dc231811ced2560a8293cf89"
+      "hash": "9c54204eb5bb242176405dbd69a4d04dd00a13cb76597b542b5f8c43c420baf9"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/entityproperty/init(identifier:title:description:authenticationpolicy:visibility:asyncgetter:).json": {
       "file_path": "documentation/AppIntents/entityproperty/init(identifier,title,description,authenticationpolicy,visibility,asyncgetter).md",
-      "hash": "1fdde277e4b646a07add6f07905da352f28426af75da03666a529f4795e52ed2"
+      "hash": "e71425816b7fc66dbf43bb302ffc62c508584d065c0dae426d4b7771c23f6ede"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/entityproperty/init(identifier:title:description:authenticationpolicy:visibility:customindexingkey:).json": {
       "file_path": "documentation/AppIntents/entityproperty/init(identifier,title,description,authenticationpolicy,visibility,customindexingkey).md",
-      "hash": "7c6448d36ae90523787783481eab5fe8fde256040e1f67ef7e226bb598a46f41"
+      "hash": "95127a6be00a8ae749e4540b189c7d1de591fcbe156e7075145d03453ce85535"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/entityproperty/init(identifier:title:description:authenticationpolicy:visibility:customindexingkey:asyncgetter:).json": {
       "file_path": "documentation/AppIntents/entityproperty/init(identifier,title,description,authenticationpolicy,visibility,customindexingkey,asyncgetter).md",
-      "hash": "c0bf5b7f04c643ae133fc4b496d92c35c270ab3e2f88169bc12298da869dca2b"
+      "hash": "8e96f29431b2a5bac1f41088b9c0e6086f2eaec10cad1b2dedd16be6e0250840"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/entityproperty/init(identifier:title:description:authenticationpolicy:visibility:customindexingkey:getsetter:).json": {
       "file_path": "documentation/AppIntents/entityproperty/init(identifier,title,description,authenticationpolicy,visibility,customindexingkey,getsetter).md",
-      "hash": "d32cecd90df1f7bb1af05179ff39e3b09b1690779df125b856b35f8bef4cc860"
+      "hash": "7907c7ecabfd4e1763b2e4622c0dc078318584c0ec9959413ac3df4217d24b8c"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/entityproperty/init(identifier:title:description:authenticationpolicy:visibility:customindexingkey:getter:).json": {
       "file_path": "documentation/AppIntents/entityproperty/init(identifier,title,description,authenticationpolicy,visibility,customindexingkey,getter).md",
-      "hash": "3fd2cc8c8ff375c672b4a356a2b34d0faa538eb4af7e87e0aa668e42a5982ad6"
+      "hash": "be6c513290050ce3a456f826e99f99fc1f4d6364c6c28756a1b365225ae3ce3d"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/entityproperty/init(identifier:title:description:authenticationpolicy:visibility:getsetter:).json": {
       "file_path": "documentation/AppIntents/entityproperty/init(identifier,title,description,authenticationpolicy,visibility,getsetter).md",
-      "hash": "2a57d850afb62168bf7fe4f98e9884536894527546f25d8c1012c121611defbf"
+      "hash": "b7250e67698e4c71c5239e19d28d0d2de60784486df62f5ba2515f165bcae96c"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/entityproperty/init(identifier:title:description:authenticationpolicy:visibility:getter:).json": {
       "file_path": "documentation/AppIntents/entityproperty/init(identifier,title,description,authenticationpolicy,visibility,getter).md",
-      "hash": "448eca21ea56a1136f0b3fef45db5d80181e6f693e663c5347d26fd0207477b6"
+      "hash": "fbc2598f632f54a401654b2b980f4d343c6d991bafa23d1c212081d36bb1c356"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/entityproperty/init(identifier:title:description:authenticationpolicy:visibility:indexingkey:).json": {
       "file_path": "documentation/AppIntents/entityproperty/init(identifier,title,description,authenticationpolicy,visibility,indexingkey).md",
-      "hash": "8266cc91b8401b17a5bd6ce43f72b56552fc1329ccbdb5b9a6bdaa629448a850"
+      "hash": "fda7a240f28f15c666253a7c1d393273d420bc430272e51113629d5dc4865e60"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/entityproperty/init(identifier:title:description:authenticationpolicy:visibility:indexingkey:asyncgetter:).json": {
       "file_path": "documentation/AppIntents/entityproperty/init(identifier,title,description,authenticationpolicy,visibility,indexingkey,asyncgetter).md",
-      "hash": "06735bce1afb540770f4fba232802b385bc57c12870ef90ac3e46e057c04982f"
+      "hash": "fe2cafbd0f854346c83a3a29aac066530e259ae0b99cf826de43a701711a1117"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/entityproperty/init(identifier:title:description:authenticationpolicy:visibility:indexingkey:getsetter:).json": {
       "file_path": "documentation/AppIntents/entityproperty/init(identifier,title,description,authenticationpolicy,visibility,indexingkey,getsetter).md",
-      "hash": "884601b313702e449f758043add4f3b989c3ccdabd7ce6611fc8823c44d55903"
+      "hash": "e6821d53ee1a63b0e1190feb6f350a0e03047886158cedaf4f76f2dd39750a8d"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/entityproperty/init(identifier:title:description:authenticationpolicy:visibility:indexingkey:getter:).json": {
       "file_path": "documentation/AppIntents/entityproperty/init(identifier,title,description,authenticationpolicy,visibility,indexingkey,getter).md",
-      "hash": "d859f88cd8a1b2f842278b25b4683979b72ad1822871e699bac33ce256cea22e"
+      "hash": "2181617cf9c839e5dc2201e2fe28a90efd36c047a672f4cc0a69c94ac8439050"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/entityproperty/init(identifier:title:getsetter:)-13vpt.json": {
       "file_path": "documentation/AppIntents/entityproperty/init(identifier,title,getsetter)-13vpt.md",
@@ -28250,15 +28250,15 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/entityproperty/init(title:description:authenticationpolicy:visibility:).json": {
       "file_path": "documentation/AppIntents/entityproperty/init(title,description,authenticationpolicy,visibility).md",
-      "hash": "fe2b7394013e993942a202dfa2d9115912617696f54cd3f4b17308bb9a6d9661"
+      "hash": "1c872c9e76af9593a238de11aa159e05f392ba5b29f59dedfbd180e12e7ca45c"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/entityproperty/init(title:description:authenticationpolicy:visibility:customindexingkey:).json": {
       "file_path": "documentation/AppIntents/entityproperty/init(title,description,authenticationpolicy,visibility,customindexingkey).md",
-      "hash": "feadcd1a38bb9d580a47a6d83c931585f0d3a3c35a8b5f2b041b991741120938"
+      "hash": "da9227908d6bae879ec27e786a73826d0e889307fd6d276832f3530aef5ee034"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/entityproperty/init(title:description:authenticationpolicy:visibility:indexingkey:).json": {
       "file_path": "documentation/AppIntents/entityproperty/init(title,description,authenticationpolicy,visibility,indexingkey).md",
-      "hash": "4c43268b144b13ded8e2e3f95d25b7f35f1e9d5dd998cd4022b36607fcc90cf1"
+      "hash": "d73737b7e13db060e8f0b574120b1d761fb1f275e55ae265594d3f250343415d"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/entityproperty/init(title:indexingkey:)-15les.json": {
       "file_path": "documentation/AppIntents/entityproperty/init(title,indexingkey)-15les.md",
@@ -28714,39 +28714,39 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/entitysnippetcontent.json": {
       "file_path": "documentation/AppIntents/entitysnippetcontent.md",
-      "hash": "f509e884aa3ed9fae1474b4cfd1c62e1db3513c7517ab7b03a6ebf71b04c1c92"
+      "hash": "c3f131d30a7cd05c35e8890fdfdef9784e43c2db6eda55d19efa2fd4a857d0e3"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/entitysnippetcontent/contentmarginsdisabled(_:).json": {
       "file_path": "documentation/AppIntents/entitysnippetcontent/contentmarginsdisabled(_).md",
-      "hash": "6d678f8c2ca3fe80605dfb1e4a3ef019500f90cf00e33db88497e100ddb04e8e"
+      "hash": "5f71c13c0a547ceea79fdf34059878cf769eb09325d4f32274269b038ea5f649"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/entitysnippetcontent/entity.json": {
       "file_path": "documentation/AppIntents/entitysnippetcontent/entity.md",
-      "hash": "24c2a84c68ef9fd1263c4738e168b2df2e9f1c2702b628fa57fdcb271926f731"
+      "hash": "0f51f7ad2ca4920e64d5299091a6fadbcf6d19601d808de33ec9c6b33dbbac9b"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/entitysnippetcontent/input.json": {
       "file_path": "documentation/AppIntents/entitysnippetcontent/input.md",
-      "hash": "f35ee79dec5c0277a2eb3bad81618c9de1e8fa19d295493a3c461f74fc6de956"
+      "hash": "f8027ebe55c1ce5895b38b1484d9a0470116c97c1bbb2c4f8f16ed6bcb1eec27"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/entitysnippetcontent/output.json": {
       "file_path": "documentation/AppIntents/entitysnippetcontent/output.md",
-      "hash": "d349090e43e8cb28547980041097bd5fedf8ad7cf49952658cc3dfeefd542648"
+      "hash": "67dce2670913a70ffff037a2ee64f18b96e40103c34042e28176820d088bcbc5"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/entitysnippetcontentbuilder.json": {
       "file_path": "documentation/AppIntents/entitysnippetcontentbuilder.md",
-      "hash": "e1aeda50393c0f14c851a8f0b2058d138b681438c8f3476a95c03d6bde6a5072"
+      "hash": "d750a76907f61b1fd1ce0ce462c4696b67bd03d99adae42ca810f0a8b4850d97"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/entitysnippetcontentbuilder/buildblock(_:).json": {
       "file_path": "documentation/AppIntents/entitysnippetcontentbuilder/buildblock(_).md",
-      "hash": "7887388b0b0bf8fc8d1158cbbebd578a2b2a7c885d144f93cd60a364706933fa"
+      "hash": "5b1a668542181fc19dc0448abe19e3605596848c5fdbfab21485d66ac72878fd"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/entitysnippetcontentbuilder/buildblock(_:_:).json": {
       "file_path": "documentation/AppIntents/entitysnippetcontentbuilder/buildblock(_,_).md",
-      "hash": "ca0927e18bd4cfcc5d56788144e49ac03ebba87b06ac0dd1cdfe701476443751"
+      "hash": "7aeebff2a79360707526f8f06177767f195a3a3045fd898d83c84872cc7e393d"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/entitysnippetcontentbuilder/buildexpression(_:).json": {
       "file_path": "documentation/AppIntents/entitysnippetcontentbuilder/buildexpression(_).md",
-      "hash": "765df3fe0448b7c19e0e3731a01ffc5c671e01873d5f86e0f204887b5e95b506"
+      "hash": "589e90e9f1a7bedb37980eac353385c32cf010ef40714803988d69d9f1071bc0"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/entitystringquery.json": {
       "file_path": "documentation/AppIntents/entitystringquery.md",
@@ -28898,7 +28898,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/generableentity.json": {
       "file_path": "documentation/AppIntents/generableentity.md",
-      "hash": "3f1dfe22254678c79a25de9fbd0a3664ebc39e974bdffcb59b6d1391800f3474"
+      "hash": "62696e39de43ef895a0c5370b4c5649f1358159892a5c81862457760f2cca4de"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/getting-started-with-the-app-intents-framework.json": {
       "file_path": "documentation/AppIntents/getting-started-with-the-app-intents-framework.md",
@@ -29062,11 +29062,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/integrating-your-calendar-app-with-apple-intelligence.json": {
       "file_path": "documentation/AppIntents/integrating-your-calendar-app-with-apple-intelligence.md",
-      "hash": "28eb8b5872bab7a564ad7f1b127bdb8eec86eeddb820a513be32793727bc81fc"
+      "hash": "45f2502597706dbf4554fb25e3112a9a334f7aa57650081c88e6f983a9753e01"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/integrating-your-messaging-app-with-apple-intelligence.json": {
       "file_path": "documentation/AppIntents/integrating-your-messaging-app-with-apple-intelligence.md",
-      "hash": "4c9ea391fe07aabcc9e00ad4201c35fcd648eba08b4feec6bd56835998db127e"
+      "hash": "265a3ba81f67bce7e0c84b65d594e38ff0c068a4d9d37ce03aec7b5d589990e5"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/integrating-your-music-app-with-apple-intelligence.json": {
       "file_path": "documentation/AppIntents/integrating-your-music-app-with-apple-intelligence.md",
@@ -34738,15 +34738,15 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/intentvisibility.json": {
       "file_path": "documentation/AppIntents/intentvisibility.md",
-      "hash": "59f65fe6085848f20ee7b64cdc41c1c70b63f821bc064d342fee3e0b07953566"
+      "hash": "757fd79ee7465da67c07809a642be82b1a0f1269cd3185744a6edfba383059f2"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/intentvisibility/default.json": {
       "file_path": "documentation/AppIntents/intentvisibility/default.md",
-      "hash": "106caeaced2bd8dbbfb5899d9990e58d5b580a24c3762e3a625439b1126cdfcb"
+      "hash": "005c7c91322609a07f3c32a3796c14228e6d90cda90f35837dfca4b7fdc773cf"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/intentvisibility/internal.json": {
       "file_path": "documentation/AppIntents/intentvisibility/internal.md",
-      "hash": "9066fcbd2f4bad28c34e89b1d5e80d3a9a87789c4f4ba34dfbdea565a48a7292"
+      "hash": "43bae584feec454df15284f981187bcfa30d137206058e1a58daf3b12306315d"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/intentwidgetfamily.json": {
       "file_path": "documentation/AppIntents/intentwidgetfamily.md",
@@ -34874,7 +34874,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/liveactivityintent.json": {
       "file_path": "documentation/AppIntents/liveactivityintent.md",
-      "hash": "ebf889d91905a20a9561ec902501ede10de77a440516d07323f9192cbbc4bc5e"
+      "hash": "b7e36e83f05e56591b149096bce246332da1fb62b520f0eee2823417b7a76feb"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/liveactivitystartingintent.json": {
       "file_path": "documentation/AppIntents/liveactivitystartingintent.md",
@@ -35026,7 +35026,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/orchestrating-complex-actions-with-app-skills.json": {
       "file_path": "documentation/AppIntents/orchestrating-complex-actions-with-app-skills.md",
-      "hash": "4d696b211e6b16c39251d96e745401ef7d925101c2a4018552cb3db7d1b494d4"
+      "hash": "faab862e2ac3b8dd791835337c017cd7d859c423bf48d8d1d6e2e6fe9ae417bf"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/ownershipprovidingentity.json": {
       "file_path": "documentation/AppIntents/ownershipprovidingentity.md",
@@ -35314,7 +35314,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/presenting-an-entity-as-a-card-snippet.json": {
       "file_path": "documentation/AppIntents/presenting-an-entity-as-a-card-snippet.md",
-      "hash": "b28a68cfd486396875029159ad2e627b9ee243483e661acf9d2fc61e3d6ebfbd"
+      "hash": "e0796d4e7a904b9b0c39207d15c9f09ba408fdfa5ecc7897bd2525fa54953438"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/progressreportingintent.json": {
       "file_path": "documentation/AppIntents/progressreportingintent.md",
@@ -35786,7 +35786,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/siri-ai-developer-preview.json": {
       "file_path": "documentation/AppIntents/siri-ai-developer-preview.md",
-      "hash": "defc43fbbb4f7057d37aae056323210488bdacc9441d8f564d9622d9acdbed48"
+      "hash": "822f272143261478d04b17259c9094f3b88ef38a52f23d37bf3f6b3ba6bcf600"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/siritipuiview.json": {
       "file_path": "documentation/AppIntents/siritipuiview.md",
@@ -35858,19 +35858,19 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/snippetrepresentableentity.json": {
       "file_path": "documentation/AppIntents/snippetrepresentableentity.md",
-      "hash": "3f2540496639a37bdcfb6a381c14b9a40c452de4df75070594bf631ff49de94a"
+      "hash": "d9bf263eeb3829878a438b88c4bf257bcea365a232a807f948f2acb348c16de4"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/snippetrepresentableentity/body.json": {
       "file_path": "documentation/AppIntents/snippetrepresentableentity/body.md",
-      "hash": "b9f8343be7e57a288bd99a43e4ed66ecf89169e5a9e59eb78920ca5afe9ea888"
+      "hash": "c6f0be862a35678649a1d5fee8727799ef97871295f716a5bed8137f47370e0f"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/snippetrepresentableentity/snippet-swift.type.property.json": {
       "file_path": "documentation/AppIntents/snippetrepresentableentity/snippet-swift.type.property.md",
-      "hash": "c2a51cce48ad327fd5e46b9a2f6ddb483751b3129d65625cf6f8abef980113b4"
+      "hash": "c9aee34525136ebd172045423e2c9bbd5b318e260b01f9043857a1383f8fe49d"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/snippetrepresentableentity/snippet-swift.typealias.json": {
       "file_path": "documentation/AppIntents/snippetrepresentableentity/snippet-swift.typealias.md",
-      "hash": "5402cf7bd112b75fb5fc4f76dde8427b3eb2a819be0e38109ef6aa5f08f6a68a"
+      "hash": "1ec6425c013728125f9dea7615a97282e928ae93c295c6e2d77263712119e8bc"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/spotlight.json": {
       "file_path": "documentation/AppIntents/spotlight.md",
@@ -36094,7 +36094,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/toolintent.json": {
       "file_path": "documentation/AppIntents/toolintent.md",
-      "hash": "8dcd3c1492ba786023c95b7a27e3e048ec7a63010f9992dd7175aa7b244a31a0"
+      "hash": "21dd785e768bf3fb5ab2c2d145b38f4cf34de029df2b6d13e5f6a05ace7cb136"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/transientappentity.json": {
       "file_path": "documentation/AppIntents/transientappentity.md",
@@ -36310,7 +36310,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/verifying-your-app-intents-implementation.json": {
       "file_path": "documentation/AppIntents/verifying-your-app-intents-implementation.md",
-      "hash": "348b591d866f88040dc75c9bdd36e81fb5010a8a0a46e068f7939201d168074a"
+      "hash": "49236bc0d5701df842445d699a13a77d4391429f3ae899d8c63fca3c2e503902"
     },
     "https://developer.apple.com/tutorials/data/documentation/appintents/videocategory.json": {
       "file_path": "documentation/AppIntents/videocategory.md",

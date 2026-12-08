@@ -72,6 +72,11 @@ For design guidance, see [Toolbars](https://developer.apple.com/design/human-int
   Configures the semantic role for the content populating the toolbar.
 - [struct ToolbarRole](./toolbarrole.md)
   The purpose of content that populates the toolbar.
+### Configuring toolbar container behavior
+- [func toolbarContainerBehavior(ToolbarContainerBehavior) -> some View](./view/toolbarcontainerbehavior%28_%29.md)
+  Whether the container this modifier is applied to acts as a toolbar container, reading the toolbar content of its child views and placing that content into its own bar.
+- [struct ToolbarContainerBehavior](./toolbarcontainerbehavior.md)
+  Whether a container acts as a toolbar container, reading the toolbar content of its child views and placing that content into its own bar.
 ### Styling a toolbar
 - [func toolbarColorScheme(ColorScheme?, for: ToolbarPlacement...) -> some View](./view/toolbarcolorscheme%28_,for%29.md)
   Specifies the preferred color scheme of a bar managed by SwiftUI.

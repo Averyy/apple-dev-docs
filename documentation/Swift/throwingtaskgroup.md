@@ -104,6 +104,14 @@ For information about the language-level concurrency model that `ThrowingTaskGro
   Creates an asynchronous sequence that contains, in order, the elements of the base sequence that satisfy the given predicate.
 - [func first(where: (Self.Element) async throws -> Bool) async rethrows -> Self.Element?](./throwingtaskgroup/first%28where%29.md)
   Returns the first element of the sequence that satisfies the given predicate.
+- [func flatMap<SegmentOfResult>((Self.Element) async -> SegmentOfResult) -> AsyncFlatMapSequence<Self, SegmentOfResult>](./throwingtaskgroup/flatmap%28_%29-dwsi.md)
+  Creates an asynchronous sequence that concatenates the results of calling the given transformation with each element of this sequence.
+- [func flatMap<SegmentOfResult>((Self.Element) async -> SegmentOfResult) -> AsyncFlatMapSequence<Self, SegmentOfResult>](./throwingtaskgroup/flatmap%28_%29-319er.md)
+  Creates an asynchronous sequence that concatenates the results of calling the given transformation with each element of this sequence.
+- [func flatMap<SegmentOfResult>((Self.Element) async -> SegmentOfResult) -> AsyncFlatMapSequence<Self, SegmentOfResult>](./throwingtaskgroup/flatmap%28_%29-8ved0.md)
+  Creates an asynchronous sequence that concatenates the results of calling the given transformation with each element of this sequence.
+- [func flatMap<SegmentOfResult>((Self.Element) async throws -> SegmentOfResult) -> AsyncThrowingFlatMapSequence<Self, SegmentOfResult>](./throwingtaskgroup/flatmap%28_%29-vhiz.md)
+  Creates an asynchronous sequence that concatenates the results of calling the given error-throwing transformation with each element of this sequence.
 - [func map<Transformed>((Self.Element) async throws -> Transformed) -> AsyncThrowingMapSequence<Self, Transformed>](./throwingtaskgroup/map%28_%29-58nrv.md)
   Creates an asynchronous sequence that maps the given error-throwing closure over the asynchronous sequence’s elements.
 - [func map<Transformed>((Self.Element) async -> Transformed) -> AsyncMapSequence<Self, Transformed>](./throwingtaskgroup/map%28_%29-4a4ju.md)

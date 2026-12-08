@@ -57,6 +57,8 @@ Typical construction of `Duration` values should be created via the static metho
   Construct a `Duration` given a number of nanoseconds represented as a `BinaryInteger`.
 - [static func nanoseconds(Double) -> Duration](./duration/nanoseconds%28_%29-1cg32.md)
   Construct a `Duration` given a number of nanoseconds as a `Double` by converting the value into the closest attosecond scale value.
+- [init(attoseconds: Int128)](./duration/init%28attoseconds%29.md)
+  Construct a `Duration` from the given number of attoseconds.
 ### Accessing a duration’s components
 - [var components: (seconds: Int64, attoseconds: Int64)](./duration/components.md)
   The composite components of the `Duration`.
@@ -66,6 +68,9 @@ Typical construction of `Duration` values should be created via the static metho
 - [static func / (Duration, Double) -> Duration](./duration/op%28_,_%29-7fkmh.md)
 - [static func /= (inout Duration, Double)](./duration/opeq%28_,_%29-10rgx.md)
 - [static func /= <T>(inout Duration, T)](./duration/opeq%28_,_%29-1qfv3.md)
+### Converting a duration
+- [var attoseconds: Int128](./duration/attoseconds.md)
+  The number of attoseconds represented by this `Duration`.
 ### Formatting a duration
 - [func formatted() -> String](./duration/formatted%28%29.md)
   Formats the string using a localized hour-minute-second time pattern.
@@ -75,12 +80,6 @@ Typical construction of `Duration` values should be created via the static metho
   A format style that shows durations in a compact, localized format with separators.
 - [Duration.UnitsFormatStyle](./duration/unitsformatstyle.md)
   A format style that shows durations with localized labeled components
-### Initializers
-- [init(attoseconds: Int128)](./duration/init%28attoseconds%29.md)
-  Construct a `Duration` from the given number of attoseconds.
-### Instance Properties
-- [var attoseconds: Int128](./duration/attoseconds.md)
-  The number of attoseconds represented by this `Duration`.
 ### Type Aliases
 - [typealias Specification](./duration/specification.md)
 - [typealias UnwrappedType](./duration/unwrappedtype.md)

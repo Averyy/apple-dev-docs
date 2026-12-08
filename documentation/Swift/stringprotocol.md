@@ -217,6 +217,8 @@ Do not declare new conformances to `StringProtocol`. Only the `String` and `Subs
   A slice of a string.
 - [String.Index](./string/index.md)
   A position of a character or code unit in a string.
+- [typealias CharacterView](./string/characterview.md)
+  A view of a string’s contents as a collection of characters.
 - [String.UnicodeScalarView](./string/unicodescalarview.md)
   A view of a string’s contents as a collection of Unicode scalar values.
 - [String.UTF16View](./string/utf16view.md)
@@ -225,6 +227,7 @@ Do not declare new conformances to `StringProtocol`. Only the `String` and `Subs
   A view of a string’s contents as a collection of UTF-8 code units.
 - [String.Iterator](./string/iterator.md)
   A type that provides the collection’s iteration interface and encapsulates its iteration state.
+- [typealias Output](./string/output.md)
 - [String.Encoding](./string/encoding.md)
 
 

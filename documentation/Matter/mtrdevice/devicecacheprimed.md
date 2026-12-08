@@ -4,6 +4,8 @@
 **Kind**: property  
 **Role**: Instance Property
 
+Is the device cache primed for this device?
+
 **Availability**:
 - iOS 17.6+
 - iPadOS 17.6+
@@ -22,6 +24,12 @@ var deviceCachePrimed: Bool { get }
 ```objc
 @property (readonly) BOOL deviceCachePrimed;
 ```
+
+## Discussion
+
+This will be true after the deviceCachePrimed: delegate callback has been called, false if not.
+
+Please note if you have a storage delegate implemented, the cache is then stored persistently, so the delegate would then only be called once, ever - and this property would basically always be true if a subscription has ever been established at any point in the past.
 
 
 ---

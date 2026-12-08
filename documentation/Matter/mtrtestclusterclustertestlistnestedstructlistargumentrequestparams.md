@@ -30,7 +30,9 @@ class MTRTestClusterClusterTestListNestedStructListArgumentRequestParams
 ### Instance Properties
 - [var arg1: [Any]](./mtrtestclusterclustertestlistnestedstructlistargumentrequestparams/arg1.md)
 - [var serverSideProcessingTimeout: NSNumber?](./mtrtestclusterclustertestlistnestedstructlistargumentrequestparams/serversideprocessingtimeout.md)
+  Controls how much time, in seconds, we will allow for the server to process the command.
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrtestclusterclustertestlistnestedstructlistargumentrequestparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 
 ## Relationships
 

@@ -40,7 +40,7 @@ Specify `com.apple.configuration.network.vpn.vpn-plugin` as the declaration type
 
 **Password**:
 
-This configuration sets up a VPN plugin using username and password credentials from an asset.
+This configuration sets up a VPN plugin using username and password credentials from an asset, identifying the provider by its bundle ID.
 
 ```json
 {
@@ -50,7 +50,10 @@ This configuration sets up a VPN plugin using username and password credentials 
     "Payload": {
         "VisibleName": "Corporate VPN",
         "HostName": "vpn.example.com",
-        "SubType": "com.example.vpn.plugin",
+        "SubType": "com.example.vpn",
+        "Provider": {
+            "ComposedIdentifier": "com.example.vpn.plugin"
+        },
         "Authentication": {
             "Method": "Password",
             "CredentialsAssetReference": "64BF8F5C-8CFD-40AA-9082-A0B594D4E100"
@@ -75,6 +78,30 @@ This configuration sets up a VPN plugin using a certificate identity asset for a
         "Authentication": {
             "Method": "Certificate",
             "IdentityAssetReference": "CB3E6C7F-2318-437B-8A9E-D50C69376DE4"
+        }
+    }
+}
+```
+
+**Password in macOS with a designated requirement**:
+
+This configuration sets up a VPN plugin using username and password credentials from an asset, identifying the provider by its bundle ID and designated requirement.
+
+```json
+{
+    "Type": "com.apple.configuration.network.vpn.vpn-plugin",
+    "Identifier": "5D4C3B2A-1F0E-4D9C-8B7A-6F5E4D3C2B1A",
+    "ServerToken": "A9B8C7D6-E5F4-4A3B-8C2D-1E0F9A8B7C6D",
+    "Payload": {
+        "VisibleName": "Corporate VPN (macOS)",
+        "HostName": "vpn.example.com",
+        "SubType": "com.example.vpn",
+        "Provider": {
+            "ComposedIdentifier": "com.example.vpn.plugin {identifier \"com.example.vpn.plugin\" and anchor apple generic and certificate leaf[subject.OU] = \"ABCDE12345\"}"
+        },
+        "Authentication": {
+            "Method": "Password",
+            "CredentialsAssetReference": "64BF8F5C-8CFD-40AA-9082-A0B594D4E100"
         }
     }
 }
@@ -153,12 +180,12 @@ This configuration sets up a VPN plugin using a certificate identity asset for a
   The declaration to configure app settings.
 - [object AudioAccessorySettings](./audioaccessorysettings.md)
   The declaration to configure audio accessory settings.
+- [object BatterySettings](./batterysettings.md)
+  The declaration to configure battery settings.
 - [object ContentCaching](./contentcaching.md)
   The declaration to configure the Content Caching service.
 - [object DiskManagementSettings](./diskmanagementsettings.md)
   The declaration to configure disk management settings on the device.
-- [object ExtensibleSSO](./extensiblesso.md)
-  The declaration to configure Extensible Single Sign-On.
 
 
 ---

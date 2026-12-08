@@ -54,12 +54,17 @@ object ImpressionShareQueryRequest
 }
 ```
 
+## Topics
+
+### Dictionaries
+- [object ImpressionShareQueryRequest.Pagination](./impressionsharequeryrequest/pagination-data.dictionary.md)
+
 ## Properties
 
-- `filters` ([Filter]) *(required)*: Filter conditions. A `promotedObjectId` filter is optional. See [`Filter`](./filter.md) for the supported operators.
-- `sorting` ([Sorting]): Sort criteria. Maximum 2 sort fields.
-- `timeRange` (ImpressionShareTimeRange) *(required)*: Specifies the date window to query. Timezone is fixed to UTC. See [`ImpressionShareTimeRange`](./impressionsharetimerange.md) for details.
-- `pagination` (RequestPagination): Pagination controls. Default `pageSize` is `100`. Maximum `pageSize` is `10000`. See [`RequestPagination`](./requestpagination.md) for details.
+- `filters` ([Filter]): Filter conditions. All filters are optional. See [`Filter`](./filter.md) for the supported operators.
+- `sorting` ([Sorting]): Sort criteria. Maximum 2 sort fields. Any response field can be sorted on. Default is `day` descending for `DAILY` and `week` descending for `WEEKLY_SUN_SAT`.
+- `timeRange` (ImpressionShareTimeRange) *(required)*: Specifies the date window to query. `timeZone` is optional and fixed to UTC. See [`ImpressionShareTimeRange`](./impressionsharetimerange.md) for details.
+- `pagination` (ImpressionShareQueryRequest.Pagination): Pagination controls. Default `pageSize` is `100`. Maximum `pageSize` is `10000`. See [`RequestPagination`](./requestpagination.md) for details.
 - `options` (ImpressionShareOptions): Allows additional configuration of the impression share calculation. See [`ImpressionShareOptions`](./impressionshareoptions.md) for details.
 
 ## See Also

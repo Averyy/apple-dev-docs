@@ -4,6 +4,8 @@
 **Kind**: property  
 **Role**: Instance Property
 
+The product attestation intermediate certificate that can be used to verify the authenticity of the device attestation certificate.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+

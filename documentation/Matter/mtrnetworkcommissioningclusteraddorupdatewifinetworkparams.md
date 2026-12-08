@@ -29,8 +29,10 @@ class MTRNetworkCommissioningClusterAddOrUpdateWiFiNetworkParams
 - [var breadcrumb: NSNumber?](./mtrnetworkcommissioningclusteraddorupdatewifinetworkparams/breadcrumb.md)
 - [var credentials: Data](./mtrnetworkcommissioningclusteraddorupdatewifinetworkparams/credentials.md)
 - [var serverSideProcessingTimeout: NSNumber?](./mtrnetworkcommissioningclusteraddorupdatewifinetworkparams/serversideprocessingtimeout.md)
+  Controls how much time, in seconds, we will allow for the server to process the command.
 - [var ssid: Data](./mtrnetworkcommissioningclusteraddorupdatewifinetworkparams/ssid.md)
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrnetworkcommissioningclusteraddorupdatewifinetworkparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 
 ## Relationships
 

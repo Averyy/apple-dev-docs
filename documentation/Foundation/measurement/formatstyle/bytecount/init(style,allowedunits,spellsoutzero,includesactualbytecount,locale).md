@@ -23,7 +23,7 @@ init(style: Measurement<UnitType>.FormatStyle.ByteCount.Style, allowedUnits: Mea
 
 ## Discussion
 
-In situations that infer the [`Measurement.FormatStyle.ByteCount`](../bytecount.md) type, you can call `Measurement/FormatStyle/ByteCount/byteCount(style:allowedUnits:spellsOutZero:includesActualByteCount:)` instead of explicitly using this initializer. This is the case when you call [`formatted()`](../../formatted%28%29.md) on a [`Measurement`](../../../measurement.md) whose unit type is [`UnitInformationStorage`](../../../unitinformationstorage.md).
+In situations that infer the [`Measurement.FormatStyle.ByteCount`](../bytecount.md) type, you can call [`byteCount(style:allowedUnits:spellsOutZero:includesActualByteCount:)`](../../../formatstyle/bytecount%28style,allowedunits,spellsoutzero,includesactualbytecount%29-ev0u.md) instead of explicitly using this initializer. This is the case when you call [`formatted()`](../../formatted%28%29.md) on a [`Measurement`](../../../measurement.md) whose unit type is [`UnitInformationStorage`](../../../unitinformationstorage.md).
 
 ## Parameters
 

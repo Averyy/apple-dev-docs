@@ -29,6 +29,7 @@ class MTRUnitTestingClusterBooleanResponseParams
 - [init(responseValue: [String : Any]) throws](./mtrunittestingclusterbooleanresponseparams/init%28responsevalue%29.md)
 ### Instance Properties
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrunittestingclusterbooleanresponseparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 - [var value: NSNumber](./mtrunittestingclusterbooleanresponseparams/value.md)
 
 ## Relationships

@@ -110,6 +110,8 @@ When you use a `ChoiceOf` initializer, the initializer’s closure parameter has
 ## See Also
 
 ### Builders
+- [protocol RegexComponent](../Swift/regexcomponent.md)
+  A type that represents a regular expression.
 - [enum RegexComponentBuilder](./regexcomponentbuilder.md)
   A custom parameter attribute that constructs regular expressions from closures.
 

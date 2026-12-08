@@ -24,6 +24,16 @@ var threadGroupSizeIsMultipleOfThreadExecutionWidth: Bool { get set }
 @property (nonatomic, readwrite) BOOL threadGroupSizeIsMultipleOfThreadExecutionWidth;
 ```
 
+## See Also
+
+### Configuring the compute execution environment
+- [var computeFunctionDescriptor: MTL4FunctionDescriptor?](./computefunctiondescriptor.md)
+  A descriptor representing the compute pipeline’s function.
+- [var maxTotalThreadsPerThreadgroup: Int](./maxtotalthreadsperthreadgroup.md)
+  The maximum total number of threads that Metal can execute in a single threadgroup for the compute function.
+- [var requiredThreadsPerThreadgroup: MTLSize](./requiredthreadsperthreadgroup.md)
+  The required number of threads per threadgroup for compute dispatches.
+
 
 ---
 

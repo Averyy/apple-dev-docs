@@ -54,9 +54,11 @@ struct GameCharacter {
 
 ## See Also
 
-### Getting the minimum value
-- [static func minimumCount<Element>(Int) -> GenerationGuide<[Element]>](./minimumcount%28_%29.md)
-  Enforces a minimum number of elements in the array.
+### Constraining number generation
+- [static range(_:)](./range%28_%29.md)
+  Enforces values that fall within a range.
+- [static maximum(_:)](./maximum%28_%29.md)
+  Enforces a maximum value.
 
 
 ---

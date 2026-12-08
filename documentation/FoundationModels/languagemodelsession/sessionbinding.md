@@ -67,9 +67,22 @@ struct IncrementBudget: Tool {
 
 ## Topics
 
-### Instance Properties
+### Getting the value
 - [var projectedValue: LanguageModelSession.SessionBinding<Value>](./sessionbinding/projectedvalue.md)
 - [var wrappedValue: Value](./sessionbinding/wrappedvalue.md)
+
+## See Also
+
+### Accessing session state
+- [LanguageModelSession.SessionState](./sessionstate.md)
+  A property wrapper type that stores session state.
+- [LanguageModelSession.SessionProperty](./sessionproperty.md)
+  A property wrapper that provides access to properties from within profiles, dynamic instructions, and tools.
+- [class SessionPropertyValues](../sessionpropertyvalues.md)
+  A container for property values.
+- [protocol SessionPropertyKey](../sessionpropertykey.md)
+  A protocol for defining a custom session property key.
+- [macro SessionPropertyEntry()](../sessionpropertyentry%28%29.md)
 
 
 ---

@@ -19,6 +19,12 @@ A result format descriptor for overriding a mutable video track that’s used to
 var requiredFormatDescription: CMFormatDescription? { get }
 ```
 
+## See Also
+
+### Instance Properties
+- [var isAssetConvertible: Bool](./isassetconvertible.md)
+  A result Boolean value that indicates whether the asset can be converted to parametric immersive. If opt-out `computeFormatDescription` in the initializer, this Boolean indicates whether the asset is convertible.
+
 
 ---
 

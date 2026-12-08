@@ -7,7 +7,7 @@
 Creates a feature session for the provided handler.
 
 **Availability**:
-- iOS 27.3+ (Beta)
+- iOS 27.3+
 
 ## Declaration
 

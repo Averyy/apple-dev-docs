@@ -29,9 +29,11 @@ class MTRLevelControlClusterStepParams
 - [var optionsMask: NSNumber](./mtrlevelcontrolclusterstepparams/optionsmask.md)
 - [var optionsOverride: NSNumber](./mtrlevelcontrolclusterstepparams/optionsoverride.md)
 - [var serverSideProcessingTimeout: NSNumber?](./mtrlevelcontrolclusterstepparams/serversideprocessingtimeout.md)
+  Controls how much time, in seconds, we will allow for the server to process the command.
 - [var stepMode: NSNumber](./mtrlevelcontrolclusterstepparams/stepmode.md)
 - [var stepSize: NSNumber](./mtrlevelcontrolclusterstepparams/stepsize.md)
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrlevelcontrolclusterstepparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 - [var transitionTime: NSNumber?](./mtrlevelcontrolclusterstepparams/transitiontime.md)
 
 ## Relationships

@@ -9,7 +9,7 @@ A static property that allows you to access the available display priority enume
 **Availability**:
 - MapKit JS 5.0+ - Deprecated in 6.0
 
-> **Deprecated**: Please use mapkit.AnnotationDisplayPriority instead.
+> **Deprecated**: Use [`AnnotationDisplayPriority`](../mapkit/annotationdisplaypriority.md) instead.
 
 ## Declaration
 

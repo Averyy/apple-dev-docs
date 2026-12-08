@@ -47,6 +47,8 @@ print(lessThanFive.contains(5.0))   // Prints "false"
   Returns a partial range up to, and including, its upper bound.
 - [static func ... (Self, Self) -> ClosedRange<Self>](./dotdotdot%28_,_%29.md)
   Returns a closed range that contains both of its bounds.
+- [static func ... (Self, Self) -> ClosedRange<Self>](./dotdotdot%28_,_%29.md)
+  Returns a closed range that contains both of its bounds.
 - [static func ..< (Self) -> PartialRangeUpTo<Self>](./dotdotop%28_%29.md)
   Returns a partial range up to, but not including, its upper bound.
 

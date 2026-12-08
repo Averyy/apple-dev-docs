@@ -7,10 +7,10 @@
 Siri chose the call and its arguments, and asked the person to confirm before running it.
 
 **Availability**:
-- iOS 27.3+ (Beta)
-- iPadOS 27.3+ (Beta)
-- macOS 27.3+ (Beta)
-- visionOS 27.3+ (Beta)
+- iOS 27.3+
+- iPadOS 27.3+
+- macOS 27.3+
+- visionOS 27.3+
 
 ## Declaration
 

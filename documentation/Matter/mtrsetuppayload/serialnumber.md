@@ -4,6 +4,8 @@
 **Kind**: property  
 **Role**: Instance Property
 
+The value of the Serial Number extension element, if any.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

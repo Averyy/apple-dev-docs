@@ -27,6 +27,12 @@ An array of PresentationCommand instances representing the commands that need to
 
 - `time`: PTS time to query for commands
 
+## See Also
+
+### Instance Methods
+- [func processPresentationCommands(for: CMTime)](./processpresentationcommands%28for%29.md)
+  Processes the commands and updates the publishers exported by this reader when called by the application (e.g. render/playback loop)
+
 
 ---
 

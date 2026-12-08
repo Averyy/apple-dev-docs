@@ -47,9 +47,13 @@ The `Criteria` enum describes the nature of a person’s audio search and playba
 
 ## See Also
 
-### Describing result criteria
+### Describing audio search results
+- [init(criteria: AudioSearch.Criteria)](./init%28criteria%29.md)
+  Creates an audio search with a person’s search criteria.
 - [var criteria: AudioSearch.Criteria](./criteria-swift.property.md)
   The search criteria for the audio request.
+- [static let defaultResolverSpecification: EmptyResolverSpecification<AudioSearch>](./defaultresolverspecification.md)
+- [init(criteria: AudioSearch.Criteria, spotlightSearchResults: [Never])](./init%28criteria,spotlightsearchresults%29.md)
 
 
 ---

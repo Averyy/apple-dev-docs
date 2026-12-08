@@ -1,4 +1,4 @@
-# visionOS 27.3 Beta 3 Release Notes
+# visionOS 27.3 RC Release Notes
 
 **Framework**: visionOS Release Notes  
 **Role**: Article
@@ -7,7 +7,7 @@ Update your apps to use new features, and test your apps against API changes.
 
 ## Overview
 
-The visionOS 27.3 SDK provides support to develop apps for Apple Vision Pro devices running visionOS 27.3 beta 3. The SDK comes bundled with Xcode 27.3. For information on the compatibility requirements for Xcode 27.3, see [Xcode 27.3 Release Notes](../Xcode-Release-Notes/xcode-27_3-release-notes.md).
+The visionOS 27.3 SDK provides support to develop apps for Apple Vision Pro devices running visionOS 27.3 RC. The SDK comes bundled with Xcode 27.3. For information on the compatibility requirements for Xcode 27.3, see [Xcode 27.3 Release Notes](../Xcode-Release-Notes/xcode-27_3-release-notes.md).
 
 ### App Intents
 
@@ -15,17 +15,17 @@ The visionOS 27.3 SDK provides support to develop apps for Apple Vision Pro devi
 
 - The Video schema domain is now available for apps to integrate with Siri AI on tvOS, iOS, macOS, and visionOS. (189805051)
 
-### CoreImage
+### Core Image
 
 #### New Features
 
-- CIRAWFilter now relies on resources that aren’t included with the operating system. To download them, use the `downloadresources` and `downloadallresources` methods of CIRAWFilter. (190766743)
+- `CIRAWFilter` now relies on resources that aren’t included with the operating system. To download them, use the `downloadresources` and `downloadallresources` methods of `CIRAWFilter`. (190766743)
 
 ### Siri
 
 #### Known Issues
 
-- Testing the Siri AI Developer Preview requires iOS, iPadOS, macOS, or visionOS 27.3 or later, on a device that supports Apple Intelligence, in a region where Apple Intelligence and Siri AI are available. On a device that meets these requirements, the Developer Preview is available for your app when you do either of the following:
+- The Siri AI Developer Preview is available for testing on devices that support Apple Intelligence running iOS, iPadOS, macOS, or visionOS 27.3 or later, in regions where Apple Intelligence and Siri AI are available. On a qualifying device, the Developer Preview is available for your app when you do either of the following:
 
   - Build your app with Xcode, sign it with a development profile, and run it on the device.
   - Distribute your app to internal testers in TestFlight.

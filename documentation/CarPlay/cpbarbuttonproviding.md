@@ -21,6 +21,10 @@ protocol CPBarButtonProviding : NSObjectProtocol
 @protocol CPBarButtonProviding <NSObject>
 ```
 
+## Mentions
+
+- [Configuring your app’s navigation bar content](./configuring-your-apps-navigation-bar-content.md)
+
 ## Overview
 
 This protocol adds support for displaying custom buttons in the navigation bar that appears above your app’s template-based content. CarPlay implements a navigation-style interface for apps, which allows your app to make changes to the interface by pushing and popping templates off the system-managed navigation stack. The navigation bar at the top of each template offers a place to add custom actions relevant to the current content.
@@ -59,6 +63,8 @@ System-provided templates adopt this protocol to support the addition of buttons
 ## See Also
 
 ### Navigation bar
+- [Configuring your app’s navigation bar content](./configuring-your-apps-navigation-bar-content.md)
+  Add custom actions to the system-provided navigation bar, and change the behavior of the back button.
 - [class CPBarButton](./cpbarbutton.md)
   A button that appears in a navigation bar.
 - [class CPMessageComposeBarButton](./cpmessagecomposebarbutton.md)

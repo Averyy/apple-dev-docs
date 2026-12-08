@@ -4,6 +4,8 @@
 **Kind**: protocol  
 **Role**: Protocol
 
+A protocol that receives Spatial Audio state changes and forwards head-tracking sensor data to the system.
+
 **Availability**:
 - iOS 27.0+
 
@@ -13,17 +15,27 @@
 protocol Handler : Sendable
 ```
 
+## Overview
+
+Adopt this protocol in your accessory data-provider extension to support Spatial Audio. The system calls [`activate(for:)`](./handler/activate%28for%29.md) when a session starts, and delivers state changes through [`headTrackingStateDidChange(isActive:)`](./handler/headtrackingstatedidchange%28isactive%29.md).
+
+When the session ends, the framework calls [`invalidate()`](./handler/invalidate%28%29.md). Save the [`AudioAccessoryHeadTracking.Session`](./session.md) instance that [`activate(for:)`](./handler/activate%28for%29.md) returns to forward sensor data while the session is active.
+
+Sensor-stream data arrives through [`sendDataToAudioExtension(_:)`](./session/senddatatoaudioextension%28_%29.md). Configuration acknowledgements and vendor-specific messages, on the other hand, arrive through [`handleAccessorySensorMessage(_:)`](./handler/handleaccessorysensormessage%28_%29.md).
+
 ## Topics
 
-### Instance Methods
+### Handling the session life cycle
 - [func activate(for: AudioAccessoryHeadTracking.Session)](./handler/activate%28for%29.md)
-  Called when a head-tracking session has been established with the host.
-- [func handleAccessorySensorMessage(TransportMessage)](./handler/handleaccessorysensormessage%28_%29.md)
-  Called when a `TransportMessage` arrives from the accessory’s transport extension on the inbound channel.
-- [func headTrackingStateDidChange(isActive: Bool)](./handler/headtrackingstatedidchange%28isactive%29.md)
-  Called when the user-facing Head Tracking state for this accessory changes (e.g. via Settings or Control Center).
+  Notifies the handler that a head-tracking session starts.
 - [func invalidate()](./handler/invalidate%28%29.md)
-  Called when the head-tracking session has been invalidated.
+  Notifies the handler when the head-tracking session ends.
+### Responding to state changes
+- [func headTrackingStateDidChange(isActive: Bool)](./handler/headtrackingstatedidchange%28isactive%29.md)
+  Notifies the handler when someone adjusts the system Head Tracking setting for the accessory.
+### Receiving transport messages
+- [func handleAccessorySensorMessage(TransportMessage)](./handler/handleaccessorysensormessage%28_%29.md)
+  Notifies the handler when your transport extension sends a message.
 
 ## Relationships
 

@@ -4,7 +4,7 @@
 
 Store fundamental types of data, and discover the key behaviors that make using those types easier.
 
-All apps use basic data structures to manage information. To manage simple types of data, use the types in [Swift Standard Library](../Swift/swift-standard-library.md) and the [Foundation](../Foundation/Foundation.md) framework. The types in these frameworks are often more capable than most primitive types like `int` and are also portable between Apple platforms. Use the framework types to manage:
+All apps use basic data structures to manage information. To manage simple types of data, use the types in https://developer.apple.com/documentation/swift/swift-standard-library and the [Foundation](../Foundation/Foundation.md) framework. The types in these frameworks are often more capable than most primitive types like `int` and are also portable between Apple platforms. Use the framework types to manage:
 
 - [Integers](../Swift/int.md), [floating-point values](../Swift/float.md) [double-precision floats](../Swift/double.md), and [Boolean](../Swift/bool.md) values
 - [Strings](../Swift/string.md), [characters](../Swift/character.md), and [stylized text strings](../Foundation/attributedstring.md)

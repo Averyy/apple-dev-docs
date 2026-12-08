@@ -66,6 +66,8 @@ Your subclass may use a different reference date than the absolute reference dat
   Returns a date object initialized to the current date and time.
 - [convenience init(timeIntervalSinceNow: TimeInterval)](./nsdate/init%28timeintervalsincenow%29.md)
   Returns a date object initialized relative to the current date and time by a given number of seconds.
+- [convenience init(timeInterval: TimeInterval, since: Date)](./nsdate/init%28timeinterval,since%29.md)
+  Returns a date object initialized relative to another given date by a given number of seconds.
 - [init(timeIntervalSinceReferenceDate: TimeInterval)](./nsdate/init%28timeintervalsincereferencedate%29.md)
   Returns a date object initialized relative to 00:00:00 UTC on 1 January 2001 by a given number of seconds.
 - [convenience init(timeIntervalSince1970: TimeInterval)](./nsdate/init%28timeintervalsince1970%29.md)
@@ -133,8 +135,6 @@ Your subclass may use a different reference date than the absolute reference dat
 ### Initializers
 - [convenience init(SRAbsoluteTime: SRAbsoluteTime)](./nsdate/init%28srabsolutetime%29-886t8.md)
 - [convenience init(SRAbsoluteTime: SRAbsoluteTime)](./nsdate/init%28srabsolutetime%29-9wpl1.md)
-- [convenience init(timeInterval: TimeInterval, since: Date)](./nsdate/init%28timeinterval,since%29.md)
-  Returns a date object initialized relative to another given date by a given number of seconds.
 ### Instance Properties
 - [var srAbsoluteTime: SRAbsoluteTime](./nsdate/srabsolutetime.md)
 ### Default Implementations
@@ -144,13 +144,12 @@ Your subclass may use a different reference date than the absolute reference dat
   Creates and returns a new date object set to the current date and time.
 - [+ dateWithTimeIntervalSinceNow:](./nsdate/datewithtimeintervalsincenow_.md)
   Creates and returns a date object set to a given number of seconds from the current date and time.
+- [+ dateWithTimeInterval:sinceDate:](./nsdate/datewithtimeinterval_sincedate_.md)
+  Creates and returns a date object set to a given number of seconds from the specified date.
 - [+ dateWithTimeIntervalSinceReferenceDate:](./nsdate/datewithtimeintervalsincereferencedate_.md)
   Creates and returns a date object set to a given number of seconds from 00:00:00 UTC on 1 January 2001.
 - [+ dateWithTimeIntervalSince1970:](./nsdate/datewithtimeintervalsince1970_.md)
   Creates and returns a date object set to the given number of seconds from 00:00:00 UTC on 1 January 1970.
-### Type Methods
-- [+ dateWithTimeInterval:sinceDate:](./nsdate/datewithtimeinterval_sincedate_.md)
-  Creates and returns a date object set to a given number of seconds from the specified date.
 
 ## Relationships
 

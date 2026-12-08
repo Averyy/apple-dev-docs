@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Type Method
 
+Create a cluster description for the descriptor cluster.  This will set clusterRevision to the current version implemented by Matter.framework.
+
 **Availability**:
 - iOS 17.6+
 - iPadOS 17.6+

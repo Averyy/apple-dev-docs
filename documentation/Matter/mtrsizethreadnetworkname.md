@@ -4,6 +4,8 @@
 **Kind**: var  
 **Role**: Global Variable
 
+The expected lengths of each of the NSData fields in the MTRThreadOperationalDataset
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

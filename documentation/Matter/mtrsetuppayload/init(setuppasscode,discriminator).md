@@ -4,6 +4,8 @@
 **Kind**: init  
 **Role**: Initializer
 
+Initialize an MTRSetupPayload with the given passcode and discriminator. This will pre-set version, product id, and vendor id to 0.
+
 **Availability**:
 - iOS 16.2+
 - iPadOS 16.2+

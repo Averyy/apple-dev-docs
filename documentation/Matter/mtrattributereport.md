@@ -29,8 +29,10 @@ class MTRAttributeReport
 - [init(responseValue: [String : Any]) throws](./mtrattributereport/init%28responsevalue%29.md)
 ### Instance Properties
 - [var error: (any Error)?](./mtrattributereport/error.md)
+  If this specific path resulted in an error, the error (in the MTRInteractionErrorDomain or MTRErrorDomain) that corresponds to this path.
 - [var path: MTRAttributePath](./mtrattributereport/path.md)
 - [var value: Any?](./mtrattributereport/value.md)
+  value will be nil in the following cases:
 
 ## Relationships
 

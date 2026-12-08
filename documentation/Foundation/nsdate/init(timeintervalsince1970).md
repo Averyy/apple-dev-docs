@@ -44,6 +44,8 @@ This method is useful for creating `NSDate` objects from time_t values returned 
   Returns a date object initialized to the current date and time.
 - [convenience init(timeIntervalSinceNow: TimeInterval)](./init%28timeintervalsincenow%29.md)
   Returns a date object initialized relative to the current date and time by a given number of seconds.
+- [convenience init(timeInterval: TimeInterval, since: Date)](./init%28timeinterval,since%29.md)
+  Returns a date object initialized relative to another given date by a given number of seconds.
 - [init(timeIntervalSinceReferenceDate: TimeInterval)](./init%28timeintervalsincereferencedate%29.md)
   Returns a date object initialized relative to 00:00:00 UTC on 1 January 2001 by a given number of seconds.
 - [init?(coder: NSCoder)](./init%28coder%29.md)

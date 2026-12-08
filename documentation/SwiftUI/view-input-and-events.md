@@ -55,6 +55,10 @@ Use input and event modifiers to configure and provide handlers for a wide varie
   Adds an action to be called when the view crosses the threshold to be considered on/off screen.
 - [func onScrollPhaseChange(_:)](./view/onscrollphasechange%28_%29.md)
   Adds an action to perform when the scroll phase of the first scroll view in the hierarchy changes.
+- [func scrollGestureAxisLock(ScrollGestureAxisLock) -> some View](./view/scrollgestureaxislock%28_%29.md)
+  Sets whether scrollable views within this view lock each scroll gesture to its predominant axis.
+- [struct ScrollGestureAxisLock](./scrollgestureaxislock.md)
+  Controls whether a scrollable view locks scroll gestures to one axis during scrolling.
 ### Geometry
 - [func onGeometryChange(for:of:action:)](./view/ongeometrychange%28for,of,action%29.md)
   Adds an action to be performed when a value, created from a geometry proxy, changes.
@@ -63,6 +67,8 @@ Use input and event modifiers to configure and provide handlers for a wide varie
 - [func onInteractiveResizeChange((Bool) -> Void) -> some View](./view/oninteractiveresizechange%28_%29.md)
   Adds an action to perform when the enclosing window is being interactively resized.
 ### Taps and gestures
+- [func directTouchSystemGesturesDisabled(Bool) -> some View](./view/directtouchsystemgesturesdisabled%28_%29.md)
+  Disables direct-touch system gestures.
 - [func onTapGesture(count: Int, perform: () -> Void) -> some View](./view/ontapgesture%28count,perform%29.md)
   Adds an action to perform when this view recognizes a tap gesture.
 - [func onTapGesture(count: Int, coordinateSpace: some CoordinateSpaceProtocol, inputKinds: GestureInputKinds, perform: (CGPoint) -> Void) -> some View](./view/ontapgesture%28count,coordinatespace,inputkinds,perform%29.md)
@@ -238,6 +244,10 @@ Use input and event modifiers to configure and provide handlers for a wide varie
 - [func draggable(_:)](./view/draggable%28_%29.md)
   Activates this view as the source of a drag and drop operation, preserving the identifier of the dragged item.
 - [func draggable(_:preview:)](./view/draggable%28_,preview%29.md)
+  Activates this view as the source of a drag and drop operation with a custom preview, preserving the identifier of the dragged item.
+- [func draggable<Item>(@autoclosure () -> Item, containerNamespace: Namespace.ID) -> some View](./view/draggable%28_,containernamespace%29.md)
+  Activates this view as the source of a drag and drop operation, preserving the identifier of the dragged item.
+- [func draggable<Item, Preview>(@autoclosure () -> Item, containerNamespace: Namespace.ID, preview: () -> Preview) -> some View](./view/draggable%28_,containernamespace,preview%29.md)
   Activates this view as the source of a drag and drop operation with a custom preview, preserving the identifier of the dragged item.
 - [func draggable<Item>(Item.Type, containerNamespace: Namespace.ID?, () -> Item?) -> some View](./view/draggable%28_,containernamespace,_%29.md)
   Activates this view as the source of a drag and drop operation, allowing to provide optional identifiable payload and specify the namespace of the drag container this view belongs to.

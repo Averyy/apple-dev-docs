@@ -215,6 +215,8 @@ struct Double
 - [init(from: any Decoder) throws](./double/init%28from%29.md)
   Creates a new instance by decoding from the given decoder.
 ### Creating a Range
+- [static func ..< (Self, Self) -> Range<Self>](./double/dotdotop%28_,_%29.md)
+  Returns a half-open range that contains its lower bound but not its upper bound.
 - [static func ... (Self, Self) -> ClosedRange<Self>](./double/dotdotdot%28_,_%29.md)
   Returns a closed range that contains both of its bounds.
 ### Describing a Double
@@ -226,6 +228,9 @@ struct Double
   A mirror that reflects the `Double` instance.
 - [func hash(into: inout Hasher)](./double/hash%28into%29.md)
   Hashes the essential components of this value by feeding them into the given hasher.
+### Using a Double as a Data Value
+- [init(from: any Decoder) throws](./double/init%28from%29.md)
+  Creates a new instance by decoding from the given decoder.
 ### Infrequently Used Functionality
 - [init()](./double/init%28%29.md)
 - [init(floatLiteral: Double)](./double/init%28floatliteral%29.md)
@@ -354,17 +359,11 @@ struct Double
 
 ## See Also
 
-### Standard Library
+### Numeric Values
 - [struct Int](./int.md)
   A signed integer value type.
-- [struct String](./string.md)
-  A Unicode string value that is a collection of characters.
-- [struct Array](./array.md)
-  An ordered, random-access collection.
-- [struct Dictionary](./dictionary.md)
-  A collection whose elements are key-value pairs.
-- [Swift Standard Library](./swift-standard-library.md)
-  Solve complex problems and write high-performance, readable code.
+- [struct Float](./float.md)
+  A single-precision (32-bit), floating-point value type.
 
 
 ---

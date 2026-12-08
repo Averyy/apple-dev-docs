@@ -8,7 +8,7 @@
 Notifies the handler when its feature session starts.
 
 **Availability**:
-- iOS 27.3+ (Beta)
+- iOS 27.3+
 
 ## Declaration
 

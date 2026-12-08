@@ -34,7 +34,7 @@ let previousAppearance = XCUIDevice.shared.appearance
 XCUIDevice.shared.appearance = .dark
 ```
 
-Set the property once in your test fixture’s setup or intialization code to set an appearance for all the test methods in that fixture.
+Set the property in your test suite’s initializer, or in [`setUp()`](../../XCTest/xctest-page/setup%28%29.md) if you use XCTest, to set an appearance for all the tests in that suite.
 
 ## See Also
 

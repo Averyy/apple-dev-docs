@@ -29,16 +29,6 @@ extern NSString * const NSAssertionHandlerKey;
 
 If you need to customize the behavior of `NSAssertionHandler`, create a subclass, overriding [`handleFailureInMethod:object:file:lineNumber:description:`](./nsassertionhandler/handlefailureinmethod_object_file_linenumber_description_.md) and [`handleFailureInFunction:file:lineNumber:description:`](./nsassertionhandler/handlefailureinfunction_file_linenumber_description_.md), and install your instance into the current thread’s attributes dictionary with this key.
 
-## See Also
-
-### Working with Thread Properties
-- [var threadDictionary: NSMutableDictionary](./thread/threaddictionary.md)
-  The thread object’s dictionary.
-- [var name: String?](./thread/name.md)
-  The name of the receiver.
-- [var stackSize: Int](./thread/stacksize.md)
-  The stack size of the receiver, in bytes.
-
 
 ---
 

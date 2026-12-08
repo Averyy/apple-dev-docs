@@ -33,6 +33,14 @@ func respond(to request: LanguageModelExecutorGenerationRequest, model: Self.Mod
 - `model`: The model instance for this request, providing live model state.
 - `channel`: A channel used to send events.
 
+## See Also
+
+### Processing model input and output
+- [struct LanguageModelExecutorGenerationRequest](../languagemodelexecutorgenerationrequest.md)
+  A type that contains the details for a generation request.
+- [struct LanguageModelExecutorGenerationChannel](../languagemodelexecutorgenerationchannel.md)
+  A type you use to send model output deltas and updates to the framework.
+
 
 ---
 

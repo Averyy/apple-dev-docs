@@ -7,7 +7,7 @@
 A feature for GPU work that carries data between your data provider and transport extensions.
 
 **Availability**:
-- iOS 27.3+ (Beta)
+- iOS 27.3+
 
 ## Declaration
 

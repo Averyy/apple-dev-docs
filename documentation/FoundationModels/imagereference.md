@@ -77,7 +77,7 @@ struct MyTool: Tool {
 
 ## See Also
 
-### Prompt attachments
+### Multimodal input
 - [Analyzing images with multimodal prompting](./analyzing-images-with-multimodal-prompting.md)
   Analyze and extract information from images by combining them with descriptive text prompts.
 - [struct Attachment](./attachment.md)

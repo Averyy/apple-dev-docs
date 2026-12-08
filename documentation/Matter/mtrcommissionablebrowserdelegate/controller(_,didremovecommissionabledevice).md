@@ -5,6 +5,8 @@
 **Role**: Instance Method  
 **Required**: Yes
 
+Tells the delegate a previously discovered device is is no longer available.
+
 **Availability**:
 - iOS 17.0+
 - iPadOS 17.0+

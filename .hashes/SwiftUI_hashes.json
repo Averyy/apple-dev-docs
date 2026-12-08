@@ -2,7 +2,7 @@
   "hashes": {
     "https://developer.apple.com/documentation/SwiftUI": {
       "file_path": "documentation/SwiftUI/SwiftUI.md",
-      "hash": "39dba9d11a099a867648d565b43443134f95a15006021aa1cf4ffe0b3e43b933"
+      "hash": "9373659ec5040685d282f1375505a8241c9d86fc79d70b300f614f38841ede4e"
     },
     "https://developer.apple.com/documentation/swiftui/accessibility-fundamentals": {
       "file_path": "documentation/SwiftUI/accessibility-fundamentals.md",
@@ -650,7 +650,7 @@
     },
     "https://developer.apple.com/documentation/swiftui/adopting-drag-and-drop-using-swiftui": {
       "file_path": "documentation/SwiftUI/adopting-drag-and-drop-using-swiftui.md",
-      "hash": "4b264a753b21f8078717794dfebe276fc33eb92f5ed8adbe3e0151b11fc2e09d"
+      "hash": "19b1bd7e60d97e747fdcdace284dc1039177e8d408cd02dfb3ccae3348d4b12a"
     },
     "https://developer.apple.com/documentation/swiftui/alert": {
       "file_path": "documentation/SwiftUI/alert.md",
@@ -2390,7 +2390,7 @@
     },
     "https://developer.apple.com/documentation/swiftui/backyard-birds-sample": {
       "file_path": "documentation/SwiftUI/backyard-birds-sample.md",
-      "hash": "07259f25a28b8b9e62adef4ab810086f806836bf7d2949df93e6bf31cb5abbe4"
+      "hash": "cd7247e1ae017fd3277d39cf12200ffac947ed57ad0e11bf907c20530e460ee5"
     },
     "https://developer.apple.com/documentation/swiftui/badgeprominence": {
       "file_path": "documentation/SwiftUI/badgeprominence.md",
@@ -2762,7 +2762,7 @@
     },
     "https://developer.apple.com/documentation/swiftui/building-a-document-based-app-using-swiftdata": {
       "file_path": "documentation/SwiftUI/building-a-document-based-app-using-swiftdata.md",
-      "hash": "6016c278491ba7c3f782cde1acf8823eabc7ed6b65bb8eadb99abf49f9b3f5c8"
+      "hash": "6825423732ffd9166fb783009753a5b249624d77dd5e96df78f33f491a7b99d8"
     },
     "https://developer.apple.com/documentation/swiftui/building-a-document-based-app-with-swiftui": {
       "file_path": "documentation/SwiftUI/building-a-document-based-app-with-swiftui.md",
@@ -4054,11 +4054,11 @@
     },
     "https://developer.apple.com/documentation/swiftui/containerbackgroundplacement": {
       "file_path": "documentation/SwiftUI/containerbackgroundplacement.md",
-      "hash": "16a9572589475ca067934ea0a63464f64880e3aaca4415b2d81c569948a921f0"
+      "hash": "ea9b6bd60948f668b105044260a94f58c30a22bb39234bb23269e14fa3b4442a"
     },
     "https://developer.apple.com/documentation/swiftui/containerbackgroundplacement/cardsnippet": {
       "file_path": "documentation/SwiftUI/containerbackgroundplacement/cardsnippet.md",
-      "hash": "434a06176010078ceed07e25c22c6ae5bc94476303786219864e2982512956f5"
+      "hash": "9fc25f4730b53a6faebc95ba37a1a2d1b8a68a6db5d021dcbe73ac71aaad5d97"
     },
     "https://developer.apple.com/documentation/swiftui/containerbackgroundplacement/navigation": {
       "file_path": "documentation/SwiftUI/containerbackgroundplacement/navigation.md",
@@ -4086,7 +4086,7 @@
     },
     "https://developer.apple.com/documentation/swiftui/containerbackgroundplacement/widget": {
       "file_path": "documentation/SwiftUI/containerbackgroundplacement/widget.md",
-      "hash": "b7c159972ec88edac6380c4d599f9c83c8cce163c10003fe6d92c965a88a091c"
+      "hash": "222e5eb8eea2526a6e07bc95f29b1d653c90e1b96c579751e7f3928619cb2260"
     },
     "https://developer.apple.com/documentation/swiftui/containerbackgroundplacement/window": {
       "file_path": "documentation/SwiftUI/containerbackgroundplacement/window.md",
@@ -4682,7 +4682,7 @@
     },
     "https://developer.apple.com/documentation/swiftui/creating-a-document-based-app": {
       "file_path": "documentation/SwiftUI/creating-a-document-based-app.md",
-      "hash": "119fae06b9a7cc6dfb7efbbaeef1b63589bd6455b0d0d6dcfcb87b4b0cdbc771"
+      "hash": "45e0eab25757371288880b9d4e333bd0b0b1a9f5bcfb7092d88e77ace111ef83"
     },
     "https://developer.apple.com/documentation/swiftui/creating-a-tvos-media-catalog-app-in-swiftui": {
       "file_path": "documentation/SwiftUI/creating-a-tvos-media-catalog-app-in-swiftui.md",
@@ -6046,7 +6046,7 @@
     },
     "https://developer.apple.com/documentation/swiftui/drag-and-drop": {
       "file_path": "documentation/SwiftUI/drag-and-drop.md",
-      "hash": "334c3fc17c8f06368142b6fe58a0cbd7df87b999b119e8ff80e600d51214620f"
+      "hash": "2736fbec1c7e59c61f748872d1de4c83ef7db423132a5ca7fb4ea7a7d1cd3876"
     },
     "https://developer.apple.com/documentation/swiftui/dragconfiguration": {
       "file_path": "documentation/SwiftUI/dragconfiguration.md",
@@ -7282,7 +7282,7 @@
     },
     "https://developer.apple.com/documentation/swiftui/environmentvalues": {
       "file_path": "documentation/SwiftUI/environmentvalues.md",
-      "hash": "aaa30e0b59af786e5463957751b4a30792d594ea57cd76582f3c5bbdcfdb11b3"
+      "hash": "6abd26ba4bccf9031729203141dd25f40191901e5a559a9a2b7e2de2e1604716"
     },
     "https://developer.apple.com/documentation/swiftui/environmentvalues-deprecated": {
       "file_path": "documentation/SwiftUI/environmentvalues-deprecated.md",
@@ -7358,7 +7358,7 @@
     },
     "https://developer.apple.com/documentation/swiftui/environmentvalues/activityfamily": {
       "file_path": "documentation/SwiftUI/environmentvalues/activityfamily.md",
-      "hash": "7f528a9ac13008b95135b0395534939d39bc03963ac8087ebc2e661398a4f8a4"
+      "hash": "bb3a6da9573dc955d0a3d05abadf37aef56552f4247a0f67dd3a3376fea3c68a"
     },
     "https://developer.apple.com/documentation/swiftui/environmentvalues/alloweddynamicrange": {
       "file_path": "documentation/SwiftUI/environmentvalues/alloweddynamicrange.md",
@@ -7578,15 +7578,15 @@
     },
     "https://developer.apple.com/documentation/swiftui/environmentvalues/isactivityfullscreen": {
       "file_path": "documentation/SwiftUI/environmentvalues/isactivityfullscreen.md",
-      "hash": "df6773ad2b4aa55903254345e84134fc27cc2180711bbcdb9588c2cf4963b7ed"
+      "hash": "783ecc7ee2c80d9ebb53551dd7b749d49ab11a0b640b9701f3d69174fbb32642"
     },
     "https://developer.apple.com/documentation/swiftui/environmentvalues/isactivityupdatereduced": {
       "file_path": "documentation/SwiftUI/environmentvalues/isactivityupdatereduced.md",
-      "hash": "eea53034858400f72d3d6c50fd2e7c74df2076a024e1ab09b2a73d77a5c66a68"
+      "hash": "26b912b40f497dd24c276307504a183666b416ca3ba8d471c4034156f5ce0779"
     },
     "https://developer.apple.com/documentation/swiftui/environmentvalues/isdynamicislandlimitedinwidth": {
       "file_path": "documentation/SwiftUI/environmentvalues/isdynamicislandlimitedinwidth.md",
-      "hash": "a38f2d6ce7c5836e8f05389cba2be0e39973626e5e7a9291a3ae8537317e1162"
+      "hash": "af715cd5bbfa55d1968074cdb68870b2c62f6ca271282e1e1ee017e73d5baf67"
     },
     "https://developer.apple.com/documentation/swiftui/environmentvalues/isenabled": {
       "file_path": "documentation/SwiftUI/environmentvalues/isenabled.md",
@@ -7794,7 +7794,7 @@
     },
     "https://developer.apple.com/documentation/swiftui/environmentvalues/requestagerange": {
       "file_path": "documentation/SwiftUI/environmentvalues/requestagerange.md",
-      "hash": "3aeb25a7ade7e1e0de8cc9acf7eab267f92f90ba4f001d1ad966ba6f79026499"
+      "hash": "9a4f88ae5576a79b7924c2d3ef27cf6d6c392a0fc769a7bef08c540c715d112c"
     },
     "https://developer.apple.com/documentation/swiftui/environmentvalues/requestappdeletion": {
       "file_path": "documentation/SwiftUI/environmentvalues/requestappdeletion.md",
@@ -7822,11 +7822,11 @@
     },
     "https://developer.apple.com/documentation/swiftui/environmentvalues/showsignificantupdateacknowledgment": {
       "file_path": "documentation/SwiftUI/environmentvalues/showsignificantupdateacknowledgment.md",
-      "hash": "3fac9f359915a2f9ecfeb8ca71c1308e17c3e6cd7576f0512a8a891afbf8b622"
+      "hash": "0c9fdedd3933e17a105f08eb639ded6341624d8792c4330d5cb2eac1bfcc1630"
     },
     "https://developer.apple.com/documentation/swiftui/environmentvalues/showswidgetcontainerbackground": {
       "file_path": "documentation/SwiftUI/environmentvalues/showswidgetcontainerbackground.md",
-      "hash": "769f1e13efc41ef2d93d0fe5d69e15db76daa9bb1dd3bd2a46d71e1139a02c94"
+      "hash": "ed673af5d1b849a0525d23dbed617036e646ba311270dcd4c3ea1d5cb4a94082"
     },
     "https://developer.apple.com/documentation/swiftui/environmentvalues/showswidgetlabel": {
       "file_path": "documentation/SwiftUI/environmentvalues/showswidgetlabel.md",
@@ -7842,7 +7842,7 @@
     },
     "https://developer.apple.com/documentation/swiftui/environmentvalues/snippetcontentmargins": {
       "file_path": "documentation/SwiftUI/environmentvalues/snippetcontentmargins.md",
-      "hash": "297661ac6cf25b1d9b2ccf65708fe13cdcbfc6d1d06cc6394da7f00bc3c9a433"
+      "hash": "cc6f775a23691ae5ec42700b9f35e4c81d9bba46350163fbcb5a9d9b63fd9eba"
     },
     "https://developer.apple.com/documentation/swiftui/environmentvalues/splitarrangementaxis": {
       "file_path": "documentation/SwiftUI/environmentvalues/splitarrangementaxis.md",
@@ -7866,7 +7866,7 @@
     },
     "https://developer.apple.com/documentation/swiftui/environmentvalues/supportedactivityfamilies": {
       "file_path": "documentation/SwiftUI/environmentvalues/supportedactivityfamilies.md",
-      "hash": "ad2722d0f99e3dc2f1b470f66dbb968259837c2acb89884d5d7cac23862ff6f4"
+      "hash": "377edd09ad91c18c8785d0aefded06470418e4afe474255eb4feaed3fe7abcaa"
     },
     "https://developer.apple.com/documentation/swiftui/environmentvalues/supportsimageplayground": {
       "file_path": "documentation/SwiftUI/environmentvalues/supportsimageplayground.md",
@@ -7962,7 +7962,7 @@
     },
     "https://developer.apple.com/documentation/swiftui/environmentvalues/widgetcontentmargins": {
       "file_path": "documentation/SwiftUI/environmentvalues/widgetcontentmargins.md",
-      "hash": "cdf238bd14839c3fbe07f181d8763d56decdbaca9bc1ecddc67d183cc412d9a4"
+      "hash": "32f3d695359fdd67abec0feb162a83c9fa77e30a8c96d3dd4580fd1b17a74fa4"
     },
     "https://developer.apple.com/documentation/swiftui/environmentvalues/widgetfamily": {
       "file_path": "documentation/SwiftUI/environmentvalues/widgetfamily.md",
@@ -13018,7 +13018,7 @@
     },
     "https://developer.apple.com/documentation/swiftui/making-a-view-into-a-drag-source": {
       "file_path": "documentation/SwiftUI/making-a-view-into-a-drag-source.md",
-      "hash": "d2de9fb438acaafa0c99c39c974ff9fe0b2d926c869df9491e2455a262167c72"
+      "hash": "1aa429b7a27ebb0ce8e32f12778f32643e23dfaa7a34dac7fbdd2b96cb94f7dd"
     },
     "https://developer.apple.com/documentation/swiftui/making-fine-adjustments-to-a-view-s-position": {
       "file_path": "documentation/SwiftUI/making-fine-adjustments-to-a-view-s-position.md",
@@ -18826,19 +18826,19 @@
     },
     "https://developer.apple.com/documentation/swiftui/scrollgestureaxislock": {
       "file_path": "documentation/SwiftUI/scrollgestureaxislock.md",
-      "hash": "7109cdd0edc7c99958e3a17cb6222e78e01c731c6bc77bce6a9d07cf8fe60536"
+      "hash": "3d644620203ea978097351695ec4316cefacccebbe799b3be0c58af93a27c39c"
     },
     "https://developer.apple.com/documentation/swiftui/scrollgestureaxislock/automatic": {
       "file_path": "documentation/SwiftUI/scrollgestureaxislock/automatic.md",
-      "hash": "8b642bd51d96bfc0ed833b9fa959c9d462faec19560c450174212510c5bc7fd9"
+      "hash": "87ad069b94eeccc7335ba4f43c0bb349ba79d102c513aae69c730795595b9fcd"
     },
     "https://developer.apple.com/documentation/swiftui/scrollgestureaxislock/directional": {
       "file_path": "documentation/SwiftUI/scrollgestureaxislock/directional.md",
-      "hash": "30d2002d4931160dcc659f8b0edb1c5540061c9792201bcb445179ac72e4c902"
+      "hash": "e17e362a71520551d01b662d4acc5911b3c1e91edf613741ee3d1942fa20e3ac"
     },
     "https://developer.apple.com/documentation/swiftui/scrollgestureaxislock/disabled": {
       "file_path": "documentation/SwiftUI/scrollgestureaxislock/disabled.md",
-      "hash": "319c8b2da240804ca4a7001cbf031b477959a685397bbca1be3f652e2a04b019"
+      "hash": "b17b204894bf56c74a5fb65362e63fc66c5bd4f676227b6eaf636065cd08757a"
     },
     "https://developer.apple.com/documentation/swiftui/scrollindicatorvisibility": {
       "file_path": "documentation/SwiftUI/scrollindicatorvisibility.md",
@@ -25014,7 +25014,7 @@
     },
     "https://developer.apple.com/documentation/swiftui/textinputbordershape": {
       "file_path": "documentation/SwiftUI/textinputbordershape.md",
-      "hash": "0210b0d601ad9e06792f773ef1b468dc4d2eeab5da424c76ae5f443c332c0626"
+      "hash": "2a3a4cf1044378326d89a1e3db88b00a60f76c8f2768f168312250e037552679"
     },
     "https://developer.apple.com/documentation/swiftui/textinputbordershape/automatic": {
       "file_path": "documentation/SwiftUI/textinputbordershape/automatic.md",
@@ -25526,15 +25526,15 @@
     },
     "https://developer.apple.com/documentation/swiftui/toolbarcontainerbehavior": {
       "file_path": "documentation/SwiftUI/toolbarcontainerbehavior.md",
-      "hash": "32105aa5b7c4a289b5fe9574f76f3820da90d3f71ad24ed60c66a418e632db1b"
+      "hash": "57fb516f4fc9b2d6dddac7f60777ea52c1aaeaf819a31279e86dafe6678a0063"
     },
     "https://developer.apple.com/documentation/swiftui/toolbarcontainerbehavior/automatic": {
       "file_path": "documentation/SwiftUI/toolbarcontainerbehavior/automatic.md",
-      "hash": "d5170a2f195fd589260195e14d11027735ed6bc7958e0e5d3052d751ceb8cd18"
+      "hash": "7c2c70c6521568a3ed588024b33b0ba5fb51840efc09a6211ccffdedad5180d5"
     },
     "https://developer.apple.com/documentation/swiftui/toolbarcontainerbehavior/local": {
       "file_path": "documentation/SwiftUI/toolbarcontainerbehavior/local.md",
-      "hash": "7beb40d0ec32fcb23bd051cdead8dc329e6009e6dc2d9b10e64ccfd6eb67de48"
+      "hash": "0b99d982f303f6cad2418128a15d7aa79381c2b3e03cc4c34cd6dd7f6eefa080"
     },
     "https://developer.apple.com/documentation/swiftui/toolbarcontent": {
       "file_path": "documentation/SwiftUI/toolbarcontent.md",
@@ -26038,7 +26038,7 @@
     },
     "https://developer.apple.com/documentation/swiftui/toolbars": {
       "file_path": "documentation/SwiftUI/toolbars.md",
-      "hash": "c5f7bff373cee608359260082c1864b85983726ddf349b23072bf6e5c3879c9d"
+      "hash": "758877ea77840fd2a0583f585d87752dbadf1ccc9867f964aeb0f3d8b41e009b"
     },
     "https://developer.apple.com/documentation/swiftui/toolbarspacer": {
       "file_path": "documentation/SwiftUI/toolbarspacer.md",
@@ -27462,7 +27462,7 @@
     },
     "https://developer.apple.com/documentation/swiftui/view": {
       "file_path": "documentation/SwiftUI/view.md",
-      "hash": "ca7c0ff7374e5bda3964ef97ac9ba461ca300329142e25f1d36a59269417fea2"
+      "hash": "abbe4412659d5dccf4abe90940ad505233e30bc914b15147867acd8a8e342ab2"
     },
     "https://developer.apple.com/documentation/swiftui/view-accessibility": {
       "file_path": "documentation/SwiftUI/view-accessibility.md",
@@ -27474,7 +27474,7 @@
     },
     "https://developer.apple.com/documentation/swiftui/view-auxiliary-views": {
       "file_path": "documentation/SwiftUI/view-auxiliary-views.md",
-      "hash": "c77187c0c78cec7fd984f8cf24cc2c20b2ca4640d3b42d65f12b8a130979e6be"
+      "hash": "de0f827a281e2acd8933028772fcc5bf9a63b3b88c658d7a32934b8a96001b90"
     },
     "https://developer.apple.com/documentation/swiftui/view-chart-view": {
       "file_path": "documentation/SwiftUI/view-chart-view.md",
@@ -27502,7 +27502,7 @@
     },
     "https://developer.apple.com/documentation/swiftui/view-input-and-events": {
       "file_path": "documentation/SwiftUI/view-input-and-events.md",
-      "hash": "dcab609856a4688c4cfebc8b41f42d51a2a570d7765b7699f0257899f57a00ee"
+      "hash": "e8e5d72f2f3cda13556cb3cbacfd76e1dcd0850b3881a64c3dfb0087ad8c8814"
     },
     "https://developer.apple.com/documentation/swiftui/view-layout": {
       "file_path": "documentation/SwiftUI/view-layout.md",
@@ -27510,7 +27510,7 @@
     },
     "https://developer.apple.com/documentation/swiftui/view-presentation": {
       "file_path": "documentation/SwiftUI/view-presentation.md",
-      "hash": "61f52d7313c5b3d647ddaabc51c53bbfe659a68e9bf66fb2358c676afb887191"
+      "hash": "e358b8c97bd87de30e3842b10ec6a2397970df9bddc6006ed290987e4fc17343"
     },
     "https://developer.apple.com/documentation/swiftui/view-search": {
       "file_path": "documentation/SwiftUI/view-search.md",
@@ -27530,7 +27530,7 @@
     },
     "https://developer.apple.com/documentation/swiftui/view-technology-modifiers": {
       "file_path": "documentation/SwiftUI/view-technology-modifiers.md",
-      "hash": "f5070394853afae09e820ef36b0164977216459a7ace3d30ce531aeb473d922c"
+      "hash": "a3e2b8c52ca7787fcc1c504df9a5b71af3db3e173a2312efbf57b9c6bc414d76"
     },
     "https://developer.apple.com/documentation/swiftui/view-text-and-symbols": {
       "file_path": "documentation/SwiftUI/view-text-and-symbols.md",
@@ -28126,11 +28126,11 @@
     },
     "https://developer.apple.com/documentation/swiftui/view/activitybackgroundtint(_:)": {
       "file_path": "documentation/SwiftUI/view/activitybackgroundtint(_).md",
-      "hash": "34e3119ed32e3797feb9500701b9a55b27a8a5728cd028021252b6a2e049f920"
+      "hash": "fce24181d8477366bb094c1aa5704a0663b9f9d2feec11cb82c5bdc299915a1b"
     },
     "https://developer.apple.com/documentation/swiftui/view/activitysystemactionforegroundcolor(_:)": {
       "file_path": "documentation/SwiftUI/view/activitysystemactionforegroundcolor(_).md",
-      "hash": "4770353bb34b667120200a8928eecdfb134cb87bd4244f1e3573236a5b302624"
+      "hash": "9ef9e6c17b71633df9e24f1aa5ad23887ce463e6813be104fa18cdaccf2321a3"
     },
     "https://developer.apple.com/documentation/swiftui/view/addordertowalletbuttonstyle(_:)": {
       "file_path": "documentation/SwiftUI/view/addordertowalletbuttonstyle(_).md",
@@ -28734,7 +28734,7 @@
     },
     "https://developer.apple.com/documentation/swiftui/view/chartxaxis(content:)": {
       "file_path": "documentation/SwiftUI/view/chartxaxis(content).md",
-      "hash": "4775f9f530d757a7d28e3e901dc61cb4bc3abf7ba4f9b2292459015f5213e89e"
+      "hash": "0bffef62eaad91008b654344189fa4a7ab1c59c2d0dd158e0c2fafc566c858a8"
     },
     "https://developer.apple.com/documentation/swiftui/view/chartxaxislabel(_:position:alignment:spacing:)": {
       "file_path": "documentation/SwiftUI/view/chartxaxislabel(_,position,alignment,spacing).md",
@@ -28790,7 +28790,7 @@
     },
     "https://developer.apple.com/documentation/swiftui/view/chartyaxis(content:)": {
       "file_path": "documentation/SwiftUI/view/chartyaxis(content).md",
-      "hash": "b0c3b96829377862669cf13549f5654feeb8d95921f00aa6e794351160a859f2"
+      "hash": "475e618b5cf79ec4b772c7b8576af4309da853a8f00ad401bc9dbe1a28fedac6"
     },
     "https://developer.apple.com/documentation/swiftui/view/chartyaxislabel(_:position:alignment:spacing:)": {
       "file_path": "documentation/SwiftUI/view/chartyaxislabel(_,position,alignment,spacing).md",
@@ -29090,7 +29090,7 @@
     },
     "https://developer.apple.com/documentation/swiftui/view/contenttoolbar(for:content:)": {
       "file_path": "documentation/SwiftUI/view/contenttoolbar(for,content).md",
-      "hash": "e651363f77a07c8a86f18fbd421e58b503782f962026105766f37454ee8024c1"
+      "hash": "ab10f9af388064357df5e2c16f3fa1b67e6ca75ded88d614df3930a3ae70905a"
     },
     "https://developer.apple.com/documentation/swiftui/view/contenttoolbar(for:content:)-2gtxa": {
       "file_path": "documentation/SwiftUI/view/contenttoolbar(for,content)-2gtxa.md",
@@ -29246,7 +29246,7 @@
     },
     "https://developer.apple.com/documentation/swiftui/view/devicemotionanchor(manager:isenabled:)": {
       "file_path": "documentation/SwiftUI/view/devicemotionanchor(manager,isenabled).md",
-      "hash": "1b4ee987223a58a50d8852165a8641038dba308baea39d485b154d89ebc675b3"
+      "hash": "9dd62a4736a6c993d793a3fc9b969f2e83c1886f0fba565f519022da2b051572"
     },
     "https://developer.apple.com/documentation/swiftui/view/dialogicon(_:)": {
       "file_path": "documentation/SwiftUI/view/dialogicon(_).md",
@@ -29314,7 +29314,7 @@
     },
     "https://developer.apple.com/documentation/swiftui/view/directtouchsystemgesturesdisabled(_:)": {
       "file_path": "documentation/SwiftUI/view/directtouchsystemgesturesdisabled(_).md",
-      "hash": "972db986d7131ac2d6ac4d79f573687730d008c8b503b958e168e528426e242b"
+      "hash": "ce9e16a103b2bef9365bc240cb6e4208f024b3d9f1697d20a9a141fce057e302"
     },
     "https://developer.apple.com/documentation/swiftui/view/disableautocorrection(_:)": {
       "file_path": "documentation/SwiftUI/view/disableautocorrection(_).md",
@@ -29406,19 +29406,19 @@
     },
     "https://developer.apple.com/documentation/swiftui/view/dragcontainer(for:in:_:)": {
       "file_path": "documentation/SwiftUI/view/dragcontainer(for,in,_).md",
-      "hash": "61c91e4dae23e383289014566d378ec21c3c53705c9dacd1bb30615fbdd7c8dc"
+      "hash": "1c5bf0abdb39cc698aef5e6238feb704cd38118038f0ee96f495ed2e621cd1dd"
     },
     "https://developer.apple.com/documentation/swiftui/view/dragcontainer(for:in:_:)-21kc6": {
       "file_path": "documentation/SwiftUI/view/dragcontainer(for,in,_)-21kc6.md",
-      "hash": "6c3dab61821de8d791427e50c6e68b0dfd2d8fc7058b8fbaae6e32df75411d09"
+      "hash": "1cd0fd20f140d514f91bb6d6c9edefe59cfb2a25f97e39e6937e9c882a5a0f92"
     },
     "https://developer.apple.com/documentation/swiftui/view/dragcontainer(for:itemid:in:_:)": {
       "file_path": "documentation/SwiftUI/view/dragcontainer(for,itemid,in,_).md",
-      "hash": "9ed1c3869b36e55c99676f8e9083c26035883a789a77630832a29beed6074015"
+      "hash": "31bddc547a01d37a5363ae57b93afc598a7750b394cc750c18594e05f8d4ba55"
     },
     "https://developer.apple.com/documentation/swiftui/view/dragcontainer(for:itemid:in:_:)-7xrvw": {
       "file_path": "documentation/SwiftUI/view/dragcontainer(for,itemid,in,_)-7xrvw.md",
-      "hash": "c097bf73510ed391ea79a9894baf71136951015815640c1248e96b47e50adf19"
+      "hash": "24f588373e759246f59ebd26d0b8bf34376ecaace95f078754ba9ee2d2e02a0b"
     },
     "https://developer.apple.com/documentation/swiftui/view/dragcontainerselection(_:containernamespace:)": {
       "file_path": "documentation/SwiftUI/view/dragcontainerselection(_,containernamespace).md",
@@ -29426,47 +29426,47 @@
     },
     "https://developer.apple.com/documentation/swiftui/view/draggable(_:)": {
       "file_path": "documentation/SwiftUI/view/draggable(_).md",
-      "hash": "de3f64ffe816c6963fbc5a6e65665b1077af25d1eae62354427466e33745fca6"
+      "hash": "a95ec6367c7f50c819fef3af626b33a78f727f4da9b1a2bdd6fa84fad7387129"
     },
     "https://developer.apple.com/documentation/swiftui/view/draggable(_:)-5tmkq": {
       "file_path": "documentation/SwiftUI/view/draggable(_)-5tmkq.md",
-      "hash": "abee6b20d79c16dcef7dc6eaaa039794ef4630733d3a78995588e94f4c45ca44"
+      "hash": "c73ec8626529ac13a25a945f32ff1dee7697b1b91f862d593bd5c0f6c35a293c"
     },
     "https://developer.apple.com/documentation/swiftui/view/draggable(_:containernamespace:)": {
       "file_path": "documentation/SwiftUI/view/draggable(_,containernamespace).md",
-      "hash": "b21d9c0b58fac9bb1caca8d96214ddc96e077504fa2d6f39651565a0599032dc"
+      "hash": "f88e7cd12ab37a45b7347675350bd12cc5cddc80ae04f5221b7197214d1fa2a0"
     },
     "https://developer.apple.com/documentation/swiftui/view/draggable(_:containernamespace:_:)": {
       "file_path": "documentation/SwiftUI/view/draggable(_,containernamespace,_).md",
-      "hash": "892712a756c8d589ed3812058accd83cc3cda8ae582978226a544d66a6279954"
+      "hash": "6e6372f933d29a7c9d098b4ad9b569afb18f06a85d31088e4f6a5d687199c968"
     },
     "https://developer.apple.com/documentation/swiftui/view/draggable(_:containernamespace:preview:)": {
       "file_path": "documentation/SwiftUI/view/draggable(_,containernamespace,preview).md",
-      "hash": "47d3e63cdc6013f02d4ffd1fd37c3ffde9e5229e252021c288447d6fdd44891c"
+      "hash": "5f84f17763949146775ee7cb1dbc84b658afc9ea0bd60f5f2b90bbfade520cdc"
     },
     "https://developer.apple.com/documentation/swiftui/view/draggable(_:id:containernamespace:_:)": {
       "file_path": "documentation/SwiftUI/view/draggable(_,id,containernamespace,_).md",
-      "hash": "1799c8f570046846d5a175d905cacc98002a3634e7891ff9584f6217bfd80061"
+      "hash": "9106c39ab89206303df69a7b622edb4ff6e8a25458f7abf32c9602f09db45d6b"
     },
     "https://developer.apple.com/documentation/swiftui/view/draggable(_:id:item:containernamespace:)": {
       "file_path": "documentation/SwiftUI/view/draggable(_,id,item,containernamespace).md",
-      "hash": "c680db0b2a31546e0e7cdca804cbd9d4584010ea5af49e270f5a684c95cec481"
+      "hash": "9d64860c13905003336cfdd95aef7a221bc55543ac329d976613562a20654212"
     },
     "https://developer.apple.com/documentation/swiftui/view/draggable(_:item:containernamespace:)": {
       "file_path": "documentation/SwiftUI/view/draggable(_,item,containernamespace).md",
-      "hash": "ae71bba49a88c55beb24edd7478f2bec491ac0857fc20264ddcc1069e4553478"
+      "hash": "a4fedfd2a038075a67d6918a127ca994b50c3f8cd2023623a354be997225e0a3"
     },
     "https://developer.apple.com/documentation/swiftui/view/draggable(_:preview:)": {
       "file_path": "documentation/SwiftUI/view/draggable(_,preview).md",
-      "hash": "ebd32ae4e40d803d7b1cdc571e40a2af94e8fb3cd8418930a3836aa16f94515c"
+      "hash": "8e866edba1fb61a7126b3d3ce7e1fc867ec06bc3d67a7e25692d28d1e8067e1c"
     },
     "https://developer.apple.com/documentation/swiftui/view/draggable(_:preview:)-8rqkp": {
       "file_path": "documentation/SwiftUI/view/draggable(_,preview)-8rqkp.md",
-      "hash": "8ac8520217e61a21741b51313ba0fec08f0bebcf5354bde6664a40def4eeaaf7"
+      "hash": "1a2ef88e76361a8c2dcc7c664da608d2c7601548311f82d14262d7bee64aa6a5"
     },
     "https://developer.apple.com/documentation/swiftui/view/draggable(containeritemid:containernamespace:)": {
       "file_path": "documentation/SwiftUI/view/draggable(containeritemid,containernamespace).md",
-      "hash": "d65c6b5531123af24c9b570aa60fcc2985dab7c79e678411d090b92e6ca30c9b"
+      "hash": "42120577364eba711d692dc9bd8095493b15323baafbc3675d87348992dd8499"
     },
     "https://developer.apple.com/documentation/swiftui/view/dragpreviewsformation(_:)": {
       "file_path": "documentation/SwiftUI/view/dragpreviewsformation(_).md",
@@ -29486,7 +29486,7 @@
     },
     "https://developer.apple.com/documentation/swiftui/view/dropdestination(for:isenabled:action:)": {
       "file_path": "documentation/SwiftUI/view/dropdestination(for,isenabled,action).md",
-      "hash": "149d60f31e105c6c7850f86bccb8ea1f4d2f1320bef511ca162a3b53b33aabbc"
+      "hash": "131a19afcc4ec12f38fcad0ed27022ac3af37ea19076bd3750b041b3d048ea18"
     },
     "https://developer.apple.com/documentation/swiftui/view/droppreviewsformation(_:)": {
       "file_path": "documentation/SwiftUI/view/droppreviewsformation(_).md",
@@ -29494,7 +29494,7 @@
     },
     "https://developer.apple.com/documentation/swiftui/view/dynamicisland(verticalplacement:)": {
       "file_path": "documentation/SwiftUI/view/dynamicisland(verticalplacement).md",
-      "hash": "87b8e1dcea670c3708f781e8df1503952377bb8351b7effba3a325439b2ce3f3"
+      "hash": "c946c9cde51611b35e83e885560f4b944b6d25e1c0f8e574c63504dda2db440d"
     },
     "https://developer.apple.com/documentation/swiftui/view/dynamictypesize(_:)": {
       "file_path": "documentation/SwiftUI/view/dynamictypesize(_).md",
@@ -29974,7 +29974,7 @@
     },
     "https://developer.apple.com/documentation/swiftui/view/healthdataaccessrequest(store:objecttype:predicate:trigger:completion:)": {
       "file_path": "documentation/SwiftUI/view/healthdataaccessrequest(store,objecttype,predicate,trigger,completion).md",
-      "hash": "f9aa41594ca261cab1dfd6f55cdc036862fd545f579ecc7e65d4286e3d8f25e1"
+      "hash": "fe4e37d8fc18fd1c31fc5989126ea317a2957b07eda991a9bb1ce62e581bedae"
     },
     "https://developer.apple.com/documentation/swiftui/view/healthdataaccessrequest(store:readtypes:trigger:completion:)": {
       "file_path": "documentation/SwiftUI/view/healthdataaccessrequest(store,readtypes,trigger,completion).md",
@@ -30362,7 +30362,7 @@
     },
     "https://developer.apple.com/documentation/swiftui/view/locationheadinganchor(manager:isenabled:)": {
       "file_path": "documentation/SwiftUI/view/locationheadinganchor(manager,isenabled).md",
-      "hash": "c2382edd4a9ee643319218926bf9996bcb3ef2a36ce9e94c95c2ad5ed5e4b351"
+      "hash": "d0a0f18f2a9830f047bc6d5f90ffd7f7198bda171b6bfeea66010fcada58d37c"
     },
     "https://developer.apple.com/documentation/swiftui/view/lookaroundviewer(ispresented:initialscene:allowsnavigation:showsroadlabels:pointsofinterest:ondismiss:)": {
       "file_path": "documentation/SwiftUI/view/lookaroundviewer(ispresented,initialscene,allowsnavigation,showsroadlabels,pointsofinterest,ondismiss).md",
@@ -30382,11 +30382,11 @@
     },
     "https://developer.apple.com/documentation/swiftui/view/managesubscriptionssheet(ispresented:)": {
       "file_path": "documentation/SwiftUI/view/managesubscriptionssheet(ispresented).md",
-      "hash": "3e7211ec2cf82355e65a6f10c5cd23b6189137d2ae8a592b2652c842ea076f9f"
+      "hash": "d1e517492a37dda77cc2dfc99bca1c9e4b8d4e3fbc06a749e44a2020ffdff063"
     },
     "https://developer.apple.com/documentation/swiftui/view/managesubscriptionssheet(ispresented:subscriptiongroupid:)": {
       "file_path": "documentation/SwiftUI/view/managesubscriptionssheet(ispresented,subscriptiongroupid).md",
-      "hash": "c5aa05d1c9e1d57a724e0471cb3e01d6572051183fc44de1ecf6975fd2d94737"
+      "hash": "e78b2544b97e7180a3054deed6786a8e25dc141f62acb802bb4c13f328924e6a"
     },
     "https://developer.apple.com/documentation/swiftui/view/manipulable(coordinatespace:operations:inertia:isenabled:onchanged:)": {
       "file_path": "documentation/SwiftUI/view/manipulable(coordinatespace,operations,inertia,isenabled,onchanged).md",
@@ -30554,15 +30554,15 @@
     },
     "https://developer.apple.com/documentation/swiftui/view/multiseatdatasharingconsentsheet(ispresented:originaltransactionid:oncompletion:)": {
       "file_path": "documentation/SwiftUI/view/multiseatdatasharingconsentsheet(ispresented,originaltransactionid,oncompletion).md",
-      "hash": "2567628cc0fb237da092ee05b7b558629a3a56fee56757e944158feacf3f028f"
+      "hash": "3ba085307bf4e2dc5d371d073da0eee1f0b3d77689dc6ae7068f6b052b7390e9"
     },
     "https://developer.apple.com/documentation/swiftui/view/multiseatinvitationbehavior(_:)": {
       "file_path": "documentation/SwiftUI/view/multiseatinvitationbehavior(_).md",
-      "hash": "afb2f2f72747e896a5e6d1cbafd9ca9ad587344160b14cd3aa9c8024e1f5d7c7"
+      "hash": "6d6660cd60d6408c78fec6542a04ca4b1c141c3eabd6387c2335d1994456563d"
     },
     "https://developer.apple.com/documentation/swiftui/view/multiseatinvitationsheet(ispresented:originaltransactionid:oncompletion:)": {
       "file_path": "documentation/SwiftUI/view/multiseatinvitationsheet(ispresented,originaltransactionid,oncompletion).md",
-      "hash": "562264c73674f083ebdab78e820b8e84f94556acdb9aa5b8496b5cf98c4e6975"
+      "hash": "67df8ecfd22c306db7e7f1fdaf6e098b8c39129ac3b06cab09b2ba7a91db1fac"
     },
     "https://developer.apple.com/documentation/swiftui/view/musicpicker(ispresented:title:selection:)": {
       "file_path": "documentation/SwiftUI/view/musicpicker(ispresented,title,selection).md",
@@ -30730,7 +30730,7 @@
     },
     "https://developer.apple.com/documentation/swiftui/view/nearbyinteractionoriginanchor(session:isenabled:)": {
       "file_path": "documentation/SwiftUI/view/nearbyinteractionoriginanchor(session,isenabled).md",
-      "hash": "48fabb40cc5a37a1fc243c37005103d9e81a072e0f7ddae38eabbec9e77dba21"
+      "hash": "f80b82a25662825f030356daef26a5339a7995436cabe2664d8367fa9061f684"
     },
     "https://developer.apple.com/documentation/swiftui/view/offercoderedemption(ispresented:oncompletion:)": {
       "file_path": "documentation/SwiftUI/view/offercoderedemption(ispresented,oncompletion).md",
@@ -30758,7 +30758,7 @@
     },
     "https://developer.apple.com/documentation/swiftui/view/onappintentexecution(_:perform:)": {
       "file_path": "documentation/SwiftUI/view/onappintentexecution(_,perform).md",
-      "hash": "d3e2c1bde8fb6fba67a2c9c563d653d8a29b80cdaf89c4fa7de5af81a97f6016"
+      "hash": "16073964fd1ea13efaee0d0b9828c26c2e0a79e8b0440c093cb9722c37c6db30"
     },
     "https://developer.apple.com/documentation/swiftui/view/onapplepaycouponcodechange(perform:)": {
       "file_path": "documentation/SwiftUI/view/onapplepaycouponcodechange(perform).md",
@@ -30870,15 +30870,15 @@
     },
     "https://developer.apple.com/documentation/swiftui/view/ondrag(_:)": {
       "file_path": "documentation/SwiftUI/view/ondrag(_).md",
-      "hash": "5dea21e8524bedfe518f8844dd683ff5029ed15071f790deb5104a465cfa8baf"
+      "hash": "4ea025285f1e752025418930f296d608069a394e6350b0b13e9b35a2c1ee2464"
     },
     "https://developer.apple.com/documentation/swiftui/view/ondrag(_:preview:)": {
       "file_path": "documentation/SwiftUI/view/ondrag(_,preview).md",
-      "hash": "1ab2a85aaf61e83bf92dda80d08348703147817253f3ed9f0412c69723d735d1"
+      "hash": "17e85aeda4b1ce6f32f0cf7027be568f21fd8c5df5c5af49474491eed48eedc7"
     },
     "https://developer.apple.com/documentation/swiftui/view/ondragsessionupdated(_:)": {
       "file_path": "documentation/SwiftUI/view/ondragsessionupdated(_).md",
-      "hash": "2e7e8ff0beb8b058dfc65febaf66bee48f4d06384bc44ff7a176e85b6c3addc0"
+      "hash": "b0c5df31e9d86872fc55f89f36b0c243cfbfa1a3cc4a174b910a02f6d35d084f"
     },
     "https://developer.apple.com/documentation/swiftui/view/ondrop(of:delegate:)": {
       "file_path": "documentation/SwiftUI/view/ondrop(of,delegate).md",
@@ -30914,7 +30914,7 @@
     },
     "https://developer.apple.com/documentation/swiftui/view/ondropsessionupdated(_:)": {
       "file_path": "documentation/SwiftUI/view/ondropsessionupdated(_).md",
-      "hash": "58ea847e2c15e828939f6696bb365e15ce1adac4ed070de6f05580067f9ae4fd"
+      "hash": "e4d70840070b0f2a9a0a810239f13a17bea450927a3b5192680662d4936394ca"
     },
     "https://developer.apple.com/documentation/swiftui/view/onexitcommand(perform:)": {
       "file_path": "documentation/SwiftUI/view/onexitcommand(perform).md",
@@ -31266,27 +31266,31 @@
     },
     "https://developer.apple.com/documentation/swiftui/view/photospicker(ispresented:selection:selectionrange:selectionbehavior:matching:preferreditemencoding:)": {
       "file_path": "documentation/SwiftUI/view/photospicker(ispresented,selection,selectionrange,selectionbehavior,matching,preferreditemencoding).md",
-      "hash": "6b5e93da0b782d86fc07cc54db3e1375f6aec4243f7bea88902b5ad0749b3c1a"
+      "hash": "8029eeb0d2bc4cc5f510b4011a7c31b72a522509044f2e03b6d139861a5fa8cb"
     },
     "https://developer.apple.com/documentation/swiftui/view/photospicker(ispresented:selection:selectionrange:selectionbehavior:matching:preferreditemencoding:photolibrary:)": {
       "file_path": "documentation/SwiftUI/view/photospicker(ispresented,selection,selectionrange,selectionbehavior,matching,preferreditemencoding,photolibrary).md",
-      "hash": "9eba6d335db5f81c74869a6f1eb657e6600f166da0a5d0ffea9f65501e8ea21c"
+      "hash": "abb09bbff261aa24563342187753541cf287a2249199dfb15abc78de33e9a84c"
     },
     "https://developer.apple.com/documentation/swiftui/view/photospickeraccessoryvisibility(_:edges:)": {
       "file_path": "documentation/SwiftUI/view/photospickeraccessoryvisibility(_,edges).md",
       "hash": "ccef3703249fb85ea9afeec4f881091fa2517e4f632b16b0a4b45742c010c854"
     },
+    "https://developer.apple.com/documentation/swiftui/view/photospickeraspectratio(_:)": {
+      "file_path": "documentation/SwiftUI/view/photospickeraspectratio(_).md",
+      "hash": "eb38dd7358dd5cc6d9aa74ea8556eda9fd414f6a87eb289f81dac82cdd4ad6b6"
+    },
     "https://developer.apple.com/documentation/swiftui/view/photospickerautomaticdismissdisabled(_:)": {
       "file_path": "documentation/SwiftUI/view/photospickerautomaticdismissdisabled(_).md",
-      "hash": "7ed5062ed3b60d5fdf065cb07c34f9eff2434adbfa6f7629a29e193ea1063bdc"
+      "hash": "93f7187a13aea88e8a6ef811e68d26907d05acfe1faf78672ab298486694d318"
     },
     "https://developer.apple.com/documentation/swiftui/view/photospickerbuttontype(primary:secondary:)": {
       "file_path": "documentation/SwiftUI/view/photospickerbuttontype(primary,secondary).md",
-      "hash": "b517ac3a97813b720becd27cf08aab44b2311522ee5e541d3bcea6af845807ee"
+      "hash": "e7742cbfcd588f1e6ec1370b1a0525d8fe6aed1535eb8f2efb51d0cf696df9ec"
     },
     "https://developer.apple.com/documentation/swiftui/view/photospickercontaineridentifier(_:)": {
       "file_path": "documentation/SwiftUI/view/photospickercontaineridentifier(_).md",
-      "hash": "b38e583f4cc6d5d98aa97963f4296395a07915b6922930e7ed212cc2a80f9bf2"
+      "hash": "262bdeee8c2bfdddd4a06d0162a7b5e60b00f1d86ee6df07c3af3cbae990a1a9"
     },
     "https://developer.apple.com/documentation/swiftui/view/photospickerdisabledcapabilities(_:)": {
       "file_path": "documentation/SwiftUI/view/photospickerdisabledcapabilities(_).md",
@@ -31298,15 +31302,15 @@
     },
     "https://developer.apple.com/documentation/swiftui/view/photospickeronprimaryaction(_:)": {
       "file_path": "documentation/SwiftUI/view/photospickeronprimaryaction(_).md",
-      "hash": "f4d97a15890d4acbddd0270e486e4a6f22ec7fcc185f84b9cda686eb157b0251"
+      "hash": "44915e271c70f9aa8af7d8bb6df832d56e43349a99f06638258b84bd03d7a668"
     },
     "https://developer.apple.com/documentation/swiftui/view/photospickeronsecondaryaction(_:)": {
       "file_path": "documentation/SwiftUI/view/photospickeronsecondaryaction(_).md",
-      "hash": "75d640e202ab135a2785f89329c5c27b186a587b061c01f15356f5d455a88a97"
+      "hash": "021d2823a73da4f1e1ba041c3428f9ecd60e574f836cb37220560c7a7cc2c1e3"
     },
     "https://developer.apple.com/documentation/swiftui/view/photospickerprompt(_:)": {
       "file_path": "documentation/SwiftUI/view/photospickerprompt(_).md",
-      "hash": "9dce908a5dfc537198d2dc9a9d55a3dec164b56d74515276fc4ac3216e5ba3fe"
+      "hash": "62b78ed4a9960099cf4a5b7c7b5bed98a8eb70a5e01eae55489527c1b1eb6853"
     },
     "https://developer.apple.com/documentation/swiftui/view/photospickersearchtext(_:)": {
       "file_path": "documentation/SwiftUI/view/photospickersearchtext(_).md",
@@ -31322,11 +31326,11 @@
     },
     "https://developer.apple.com/documentation/swiftui/view/photospickertitle(_:)": {
       "file_path": "documentation/SwiftUI/view/photospickertitle(_).md",
-      "hash": "8a4e6065c109c25a18651b43c23486f3473215027d2aa63d51247622a64e0e2c"
+      "hash": "cf34c06ab2f7becc7a88d44939fbf6484bbdf7eec65444b539279be738f42b22"
     },
     "https://developer.apple.com/documentation/swiftui/view/photosreferenceimageviewer(asset:adjustedimage:onprocessingcompletion:)": {
       "file_path": "documentation/SwiftUI/view/photosreferenceimageviewer(asset,adjustedimage,onprocessingcompletion).md",
-      "hash": "cc97960f7d659bd38050993a5eba44d42137b36ef42268f1f5afde8537ab11c3"
+      "hash": "f0eb955baa5c7ee654f71a41f27eb81b9aa6ed8cbda33a69f5f92bac017869b0"
     },
     "https://developer.apple.com/documentation/swiftui/view/photosreferenceimageviewer(asset:onprocessingcompletion:)": {
       "file_path": "documentation/SwiftUI/view/photosreferenceimageviewer(asset,onprocessingcompletion).md",
@@ -31334,7 +31338,7 @@
     },
     "https://developer.apple.com/documentation/swiftui/view/photosreferenceimageviewer(fileurl:adjustedimage:onprocessingcompletion:)": {
       "file_path": "documentation/SwiftUI/view/photosreferenceimageviewer(fileurl,adjustedimage,onprocessingcompletion).md",
-      "hash": "347e2d7b5ef8ec969a13cd066f464017eb30d05858c7f7a2fe8850a7a8c95066"
+      "hash": "a24e95a66cde1f0ad2967a43e52642cdb400c300fa001419100e3162ca8cc72e"
     },
     "https://developer.apple.com/documentation/swiftui/view/photosreferenceimageviewer(fileurl:onprocessingcompletion:)": {
       "file_path": "documentation/SwiftUI/view/photosreferenceimageviewer(fileurl,onprocessingcompletion).md",
@@ -31342,7 +31346,7 @@
     },
     "https://developer.apple.com/documentation/swiftui/view/photosreferenceimageviewer(pickeritem:adjustedimage:onprocessingcompletion:)": {
       "file_path": "documentation/SwiftUI/view/photosreferenceimageviewer(pickeritem,adjustedimage,onprocessingcompletion).md",
-      "hash": "1caa2abd0f45b15f7f606e47dd03948a7c4d0e1adf47044422b9b15ea40ca7db"
+      "hash": "ab036bc694c59a27be5da10670167a3de19a78abb6c67e8c0dbb12bd631b9372"
     },
     "https://developer.apple.com/documentation/swiftui/view/photosreferenceimageviewer(pickeritem:onprocessingcompletion:)": {
       "file_path": "documentation/SwiftUI/view/photosreferenceimageviewer(pickeritem,onprocessingcompletion).md",
@@ -31350,7 +31354,7 @@
     },
     "https://developer.apple.com/documentation/swiftui/view/photosreferenceimageviewer(pickerresult:adjustedimage:onprocessingcompletion:)": {
       "file_path": "documentation/SwiftUI/view/photosreferenceimageviewer(pickerresult,adjustedimage,onprocessingcompletion).md",
-      "hash": "4f80d7f94c7ec81b9269839da31d9ae96db9f038890ccb88e4439503d1df470e"
+      "hash": "73c808509d14fc4e5d8d041bc2c6976f2569934793debbfbc0090616fe117167"
     },
     "https://developer.apple.com/documentation/swiftui/view/photosreferenceimageviewer(pickerresult:onprocessingcompletion:)": {
       "file_path": "documentation/SwiftUI/view/photosreferenceimageviewer(pickerresult,onprocessingcompletion).md",
@@ -31782,7 +31786,7 @@
     },
     "https://developer.apple.com/documentation/swiftui/view/scrollgestureaxislock(_:)": {
       "file_path": "documentation/SwiftUI/view/scrollgestureaxislock(_).md",
-      "hash": "e0357e48ed7e03a5450bd19291d0d407046b50faa6bd822ad30f3fc4384dee02"
+      "hash": "9b22b615e59b1eda6854a5208398ec0040ef01a77f99f95b762b16de3f80b380"
     },
     "https://developer.apple.com/documentation/swiftui/view/scrollindicators(_:axes:)": {
       "file_path": "documentation/SwiftUI/view/scrollindicators(_,axes).md",
@@ -32530,7 +32534,7 @@
     },
     "https://developer.apple.com/documentation/swiftui/view/toolbarcontainerbehavior(_:)": {
       "file_path": "documentation/SwiftUI/view/toolbarcontainerbehavior(_).md",
-      "hash": "ea19b1ea454ed57dc0be4ce4ff9af804d6416a7a9faf331d3949c0d40499ca06"
+      "hash": "15c0fa4385c7de62ddf9a465446e0af7cafbf45e291e6dcbbd714e1a3c3c0f03"
     },
     "https://developer.apple.com/documentation/swiftui/view/toolbarforegroundstyle(_:for:)": {
       "file_path": "documentation/SwiftUI/view/toolbarforegroundstyle(_,for).md",
@@ -32666,11 +32670,11 @@
     },
     "https://developer.apple.com/documentation/swiftui/view/translationtask(source:target:action:)": {
       "file_path": "documentation/SwiftUI/view/translationtask(source,target,action).md",
-      "hash": "6b2c4eb2dbcf4b594a7d751f66125479e911f143b20ee615a0c9e8ed27b788d0"
+      "hash": "d546289bd0901d1ff7ae139604633b1053d220378d6feb722ecf3c55c15c13b0"
     },
     "https://developer.apple.com/documentation/swiftui/view/translationtask(source:target:preferredstrategy:action:)": {
       "file_path": "documentation/SwiftUI/view/translationtask(source,target,preferredstrategy,action).md",
-      "hash": "ec92589ba49a448a51024c1e27cfbead89147f89379f327a95cb5090dbb7a518"
+      "hash": "38a5164958b853cbf8874a676445f2cf8a583e9ea8aacfb8867d35a0db70e7db"
     },
     "https://developer.apple.com/documentation/swiftui/view/truncationmode(_:)": {
       "file_path": "documentation/SwiftUI/view/truncationmode(_).md",
@@ -32782,7 +32786,7 @@
     },
     "https://developer.apple.com/documentation/swiftui/view/widgetcurvescontent(_:)": {
       "file_path": "documentation/SwiftUI/view/widgetcurvescontent(_).md",
-      "hash": "ce39fde9d47e9a0677d8ddd96230612da27fcfab9a8c13a40df58e164974ddd9"
+      "hash": "f5a669131e2bd034cdf20d794217843fb930b93f3fcaee69cb40aab3f2bcd39a"
     },
     "https://developer.apple.com/documentation/swiftui/view/widgetlabel(_:)": {
       "file_path": "documentation/SwiftUI/view/widgetlabel(_).md",
@@ -33486,7 +33490,7 @@
     },
     "https://developer.apple.com/documentation/swiftui/widgetconfiguration/supplementalactivityfamilies(_:)": {
       "file_path": "documentation/SwiftUI/widgetconfiguration/supplementalactivityfamilies(_).md",
-      "hash": "c27eeb42c0fcf4ab99f64bfaafcaa61cb5ed5bd01ee794d14c0a6278d99994a8"
+      "hash": "bdccb86bc21457ddfce7fa17a3c9b60d98c46f9a48d36fcdb5b9ea0dc6ccde90"
     },
     "https://developer.apple.com/documentation/swiftui/widgetconfiguration/supportedfamilies(_:)": {
       "file_path": "documentation/SwiftUI/widgetconfiguration/supportedfamilies(_).md",
@@ -33530,7 +33534,7 @@
     },
     "https://developer.apple.com/documentation/swiftui/windowdraggesture": {
       "file_path": "documentation/SwiftUI/windowdraggesture.md",
-      "hash": "45b2372ece99b958f956f701466eedf879f1dd700d4f5ada6d1915053bf3da01"
+      "hash": "b9ac5168979d93f4741eabab381653ff5cdc9f27caa20cd540fe0407781a88e8"
     },
     "https://developer.apple.com/documentation/swiftui/windowdraggesture/init()": {
       "file_path": "documentation/SwiftUI/windowdraggesture/init().md",
@@ -33966,7 +33970,7 @@
     },
     "https://developer.apple.com/documentation/swiftui/wishlist-planning-travel-in-a-swiftui-app": {
       "file_path": "documentation/SwiftUI/wishlist-planning-travel-in-a-swiftui-app.md",
-      "hash": "50b16220ebc4c450992179d03503f28df619a0337023404af9f0b8cfbdc747f0"
+      "hash": "686f4f56bf042e5aae786f54fbd5e1f97d3a476f6471a44b54edd7c19b5dc074"
     },
     "https://developer.apple.com/documentation/swiftui/withanimation(_:_:)": {
       "file_path": "documentation/SwiftUI/withanimation(_,_).md",
@@ -34314,7 +34318,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/SwiftUI.json": {
       "file_path": "documentation/SwiftUI/SwiftUI.md",
-      "hash": "39dba9d11a099a867648d565b43443134f95a15006021aa1cf4ffe0b3e43b933"
+      "hash": "9373659ec5040685d282f1375505a8241c9d86fc79d70b300f614f38841ede4e"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/accessibility-fundamentals.json": {
       "file_path": "documentation/SwiftUI/accessibility-fundamentals.md",
@@ -34962,7 +34966,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/adopting-drag-and-drop-using-swiftui.json": {
       "file_path": "documentation/SwiftUI/adopting-drag-and-drop-using-swiftui.md",
-      "hash": "4b264a753b21f8078717794dfebe276fc33eb92f5ed8adbe3e0151b11fc2e09d"
+      "hash": "19b1bd7e60d97e747fdcdace284dc1039177e8d408cd02dfb3ccae3348d4b12a"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/alert.json": {
       "file_path": "documentation/SwiftUI/alert.md",
@@ -36702,7 +36706,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/backyard-birds-sample.json": {
       "file_path": "documentation/SwiftUI/backyard-birds-sample.md",
-      "hash": "07259f25a28b8b9e62adef4ab810086f806836bf7d2949df93e6bf31cb5abbe4"
+      "hash": "cd7247e1ae017fd3277d39cf12200ffac947ed57ad0e11bf907c20530e460ee5"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/badgeprominence.json": {
       "file_path": "documentation/SwiftUI/badgeprominence.md",
@@ -37074,7 +37078,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/building-a-document-based-app-using-swiftdata.json": {
       "file_path": "documentation/SwiftUI/building-a-document-based-app-using-swiftdata.md",
-      "hash": "6016c278491ba7c3f782cde1acf8823eabc7ed6b65bb8eadb99abf49f9b3f5c8"
+      "hash": "6825423732ffd9166fb783009753a5b249624d77dd5e96df78f33f491a7b99d8"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/building-a-document-based-app-with-swiftui.json": {
       "file_path": "documentation/SwiftUI/building-a-document-based-app-with-swiftui.md",
@@ -38366,11 +38370,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/containerbackgroundplacement.json": {
       "file_path": "documentation/SwiftUI/containerbackgroundplacement.md",
-      "hash": "16a9572589475ca067934ea0a63464f64880e3aaca4415b2d81c569948a921f0"
+      "hash": "ea9b6bd60948f668b105044260a94f58c30a22bb39234bb23269e14fa3b4442a"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/containerbackgroundplacement/cardsnippet.json": {
       "file_path": "documentation/SwiftUI/containerbackgroundplacement/cardsnippet.md",
-      "hash": "434a06176010078ceed07e25c22c6ae5bc94476303786219864e2982512956f5"
+      "hash": "9fc25f4730b53a6faebc95ba37a1a2d1b8a68a6db5d021dcbe73ac71aaad5d97"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/containerbackgroundplacement/navigation.json": {
       "file_path": "documentation/SwiftUI/containerbackgroundplacement/navigation.md",
@@ -38398,7 +38402,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/containerbackgroundplacement/widget.json": {
       "file_path": "documentation/SwiftUI/containerbackgroundplacement/widget.md",
-      "hash": "b7c159972ec88edac6380c4d599f9c83c8cce163c10003fe6d92c965a88a091c"
+      "hash": "222e5eb8eea2526a6e07bc95f29b1d653c90e1b96c579751e7f3928619cb2260"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/containerbackgroundplacement/window.json": {
       "file_path": "documentation/SwiftUI/containerbackgroundplacement/window.md",
@@ -38994,7 +38998,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/creating-a-document-based-app.json": {
       "file_path": "documentation/SwiftUI/creating-a-document-based-app.md",
-      "hash": "119fae06b9a7cc6dfb7efbbaeef1b63589bd6455b0d0d6dcfcb87b4b0cdbc771"
+      "hash": "45e0eab25757371288880b9d4e333bd0b0b1a9f5bcfb7092d88e77ace111ef83"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/creating-a-tvos-media-catalog-app-in-swiftui.json": {
       "file_path": "documentation/SwiftUI/creating-a-tvos-media-catalog-app-in-swiftui.md",
@@ -40358,7 +40362,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/drag-and-drop.json": {
       "file_path": "documentation/SwiftUI/drag-and-drop.md",
-      "hash": "334c3fc17c8f06368142b6fe58a0cbd7df87b999b119e8ff80e600d51214620f"
+      "hash": "2736fbec1c7e59c61f748872d1de4c83ef7db423132a5ca7fb4ea7a7d1cd3876"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/dragconfiguration.json": {
       "file_path": "documentation/SwiftUI/dragconfiguration.md",
@@ -41598,7 +41602,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/environmentvalues.json": {
       "file_path": "documentation/SwiftUI/environmentvalues.md",
-      "hash": "aaa30e0b59af786e5463957751b4a30792d594ea57cd76582f3c5bbdcfdb11b3"
+      "hash": "6abd26ba4bccf9031729203141dd25f40191901e5a559a9a2b7e2de2e1604716"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/environmentvalues/accessibilityassistiveaccessenabled.json": {
       "file_path": "documentation/SwiftUI/environmentvalues/accessibilityassistiveaccessenabled.md",
@@ -41670,7 +41674,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/environmentvalues/activityfamily.json": {
       "file_path": "documentation/SwiftUI/environmentvalues/activityfamily.md",
-      "hash": "7f528a9ac13008b95135b0395534939d39bc03963ac8087ebc2e661398a4f8a4"
+      "hash": "bb3a6da9573dc955d0a3d05abadf37aef56552f4247a0f67dd3a3376fea3c68a"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/environmentvalues/alloweddynamicrange.json": {
       "file_path": "documentation/SwiftUI/environmentvalues/alloweddynamicrange.md",
@@ -41890,15 +41894,15 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/environmentvalues/isactivityfullscreen.json": {
       "file_path": "documentation/SwiftUI/environmentvalues/isactivityfullscreen.md",
-      "hash": "df6773ad2b4aa55903254345e84134fc27cc2180711bbcdb9588c2cf4963b7ed"
+      "hash": "783ecc7ee2c80d9ebb53551dd7b749d49ab11a0b640b9701f3d69174fbb32642"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/environmentvalues/isactivityupdatereduced.json": {
       "file_path": "documentation/SwiftUI/environmentvalues/isactivityupdatereduced.md",
-      "hash": "eea53034858400f72d3d6c50fd2e7c74df2076a024e1ab09b2a73d77a5c66a68"
+      "hash": "26b912b40f497dd24c276307504a183666b416ca3ba8d471c4034156f5ce0779"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/environmentvalues/isdynamicislandlimitedinwidth.json": {
       "file_path": "documentation/SwiftUI/environmentvalues/isdynamicislandlimitedinwidth.md",
-      "hash": "a38f2d6ce7c5836e8f05389cba2be0e39973626e5e7a9291a3ae8537317e1162"
+      "hash": "af715cd5bbfa55d1968074cdb68870b2c62f6ca271282e1e1ee017e73d5baf67"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/environmentvalues/isenabled.json": {
       "file_path": "documentation/SwiftUI/environmentvalues/isenabled.md",
@@ -42106,7 +42110,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/environmentvalues/requestagerange.json": {
       "file_path": "documentation/SwiftUI/environmentvalues/requestagerange.md",
-      "hash": "3aeb25a7ade7e1e0de8cc9acf7eab267f92f90ba4f001d1ad966ba6f79026499"
+      "hash": "9a4f88ae5576a79b7924c2d3ef27cf6d6c392a0fc769a7bef08c540c715d112c"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/environmentvalues/requestappdeletion.json": {
       "file_path": "documentation/SwiftUI/environmentvalues/requestappdeletion.md",
@@ -42134,11 +42138,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/environmentvalues/showsignificantupdateacknowledgment.json": {
       "file_path": "documentation/SwiftUI/environmentvalues/showsignificantupdateacknowledgment.md",
-      "hash": "3fac9f359915a2f9ecfeb8ca71c1308e17c3e6cd7576f0512a8a891afbf8b622"
+      "hash": "0c9fdedd3933e17a105f08eb639ded6341624d8792c4330d5cb2eac1bfcc1630"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/environmentvalues/showswidgetcontainerbackground.json": {
       "file_path": "documentation/SwiftUI/environmentvalues/showswidgetcontainerbackground.md",
-      "hash": "769f1e13efc41ef2d93d0fe5d69e15db76daa9bb1dd3bd2a46d71e1139a02c94"
+      "hash": "ed673af5d1b849a0525d23dbed617036e646ba311270dcd4c3ea1d5cb4a94082"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/environmentvalues/showswidgetlabel.json": {
       "file_path": "documentation/SwiftUI/environmentvalues/showswidgetlabel.md",
@@ -42154,7 +42158,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/environmentvalues/snippetcontentmargins.json": {
       "file_path": "documentation/SwiftUI/environmentvalues/snippetcontentmargins.md",
-      "hash": "297661ac6cf25b1d9b2ccf65708fe13cdcbfc6d1d06cc6394da7f00bc3c9a433"
+      "hash": "cc6f775a23691ae5ec42700b9f35e4c81d9bba46350163fbcb5a9d9b63fd9eba"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/environmentvalues/splitarrangementaxis.json": {
       "file_path": "documentation/SwiftUI/environmentvalues/splitarrangementaxis.md",
@@ -42178,7 +42182,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/environmentvalues/supportedactivityfamilies.json": {
       "file_path": "documentation/SwiftUI/environmentvalues/supportedactivityfamilies.md",
-      "hash": "ad2722d0f99e3dc2f1b470f66dbb968259837c2acb89884d5d7cac23862ff6f4"
+      "hash": "377edd09ad91c18c8785d0aefded06470418e4afe474255eb4feaed3fe7abcaa"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/environmentvalues/supportsimageplayground.json": {
       "file_path": "documentation/SwiftUI/environmentvalues/supportsimageplayground.md",
@@ -42274,7 +42278,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/environmentvalues/widgetcontentmargins.json": {
       "file_path": "documentation/SwiftUI/environmentvalues/widgetcontentmargins.md",
-      "hash": "cdf238bd14839c3fbe07f181d8763d56decdbaca9bc1ecddc67d183cc412d9a4"
+      "hash": "32f3d695359fdd67abec0feb162a83c9fa77e30a8c96d3dd4580fd1b17a74fa4"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/environmentvalues/widgetfamily.json": {
       "file_path": "documentation/SwiftUI/environmentvalues/widgetfamily.md",
@@ -47330,7 +47334,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/making-a-view-into-a-drag-source.json": {
       "file_path": "documentation/SwiftUI/making-a-view-into-a-drag-source.md",
-      "hash": "d2de9fb438acaafa0c99c39c974ff9fe0b2d926c869df9491e2455a262167c72"
+      "hash": "1aa429b7a27ebb0ce8e32f12778f32643e23dfaa7a34dac7fbdd2b96cb94f7dd"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/making-fine-adjustments-to-a-view-s-position.json": {
       "file_path": "documentation/SwiftUI/making-fine-adjustments-to-a-view-s-position.md",
@@ -53142,19 +53146,19 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/scrollgestureaxislock.json": {
       "file_path": "documentation/SwiftUI/scrollgestureaxislock.md",
-      "hash": "7109cdd0edc7c99958e3a17cb6222e78e01c731c6bc77bce6a9d07cf8fe60536"
+      "hash": "3d644620203ea978097351695ec4316cefacccebbe799b3be0c58af93a27c39c"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/scrollgestureaxislock/automatic.json": {
       "file_path": "documentation/SwiftUI/scrollgestureaxislock/automatic.md",
-      "hash": "8b642bd51d96bfc0ed833b9fa959c9d462faec19560c450174212510c5bc7fd9"
+      "hash": "87ad069b94eeccc7335ba4f43c0bb349ba79d102c513aae69c730795595b9fcd"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/scrollgestureaxislock/directional.json": {
       "file_path": "documentation/SwiftUI/scrollgestureaxislock/directional.md",
-      "hash": "30d2002d4931160dcc659f8b0edb1c5540061c9792201bcb445179ac72e4c902"
+      "hash": "e17e362a71520551d01b662d4acc5911b3c1e91edf613741ee3d1942fa20e3ac"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/scrollgestureaxislock/disabled.json": {
       "file_path": "documentation/SwiftUI/scrollgestureaxislock/disabled.md",
-      "hash": "319c8b2da240804ca4a7001cbf031b477959a685397bbca1be3f652e2a04b019"
+      "hash": "b17b204894bf56c74a5fb65362e63fc66c5bd4f676227b6eaf636065cd08757a"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/scrollindicatorvisibility.json": {
       "file_path": "documentation/SwiftUI/scrollindicatorvisibility.md",
@@ -59330,7 +59334,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/textinputbordershape.json": {
       "file_path": "documentation/SwiftUI/textinputbordershape.md",
-      "hash": "0210b0d601ad9e06792f773ef1b468dc4d2eeab5da424c76ae5f443c332c0626"
+      "hash": "2a3a4cf1044378326d89a1e3db88b00a60f76c8f2768f168312250e037552679"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/textinputbordershape/automatic.json": {
       "file_path": "documentation/SwiftUI/textinputbordershape/automatic.md",
@@ -59842,15 +59846,15 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/toolbarcontainerbehavior.json": {
       "file_path": "documentation/SwiftUI/toolbarcontainerbehavior.md",
-      "hash": "32105aa5b7c4a289b5fe9574f76f3820da90d3f71ad24ed60c66a418e632db1b"
+      "hash": "57fb516f4fc9b2d6dddac7f60777ea52c1aaeaf819a31279e86dafe6678a0063"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/toolbarcontainerbehavior/automatic.json": {
       "file_path": "documentation/SwiftUI/toolbarcontainerbehavior/automatic.md",
-      "hash": "d5170a2f195fd589260195e14d11027735ed6bc7958e0e5d3052d751ceb8cd18"
+      "hash": "7c2c70c6521568a3ed588024b33b0ba5fb51840efc09a6211ccffdedad5180d5"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/toolbarcontainerbehavior/local.json": {
       "file_path": "documentation/SwiftUI/toolbarcontainerbehavior/local.md",
-      "hash": "7beb40d0ec32fcb23bd051cdead8dc329e6009e6dc2d9b10e64ccfd6eb67de48"
+      "hash": "0b99d982f303f6cad2418128a15d7aa79381c2b3e03cc4c34cd6dd7f6eefa080"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/toolbarcontent.json": {
       "file_path": "documentation/SwiftUI/toolbarcontent.md",
@@ -60354,7 +60358,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/toolbars.json": {
       "file_path": "documentation/SwiftUI/toolbars.md",
-      "hash": "c5f7bff373cee608359260082c1864b85983726ddf349b23072bf6e5c3879c9d"
+      "hash": "758877ea77840fd2a0583f585d87752dbadf1ccc9867f964aeb0f3d8b41e009b"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/toolbarspacer.json": {
       "file_path": "documentation/SwiftUI/toolbarspacer.md",
@@ -61786,7 +61790,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view-auxiliary-views.json": {
       "file_path": "documentation/SwiftUI/view-auxiliary-views.md",
-      "hash": "c77187c0c78cec7fd984f8cf24cc2c20b2ca4640d3b42d65f12b8a130979e6be"
+      "hash": "de0f827a281e2acd8933028772fcc5bf9a63b3b88c658d7a32934b8a96001b90"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view-chart-view.json": {
       "file_path": "documentation/SwiftUI/view-chart-view.md",
@@ -61814,7 +61818,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view-input-and-events.json": {
       "file_path": "documentation/SwiftUI/view-input-and-events.md",
-      "hash": "dcab609856a4688c4cfebc8b41f42d51a2a570d7765b7699f0257899f57a00ee"
+      "hash": "e8e5d72f2f3cda13556cb3cbacfd76e1dcd0850b3881a64c3dfb0087ad8c8814"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view-layout.json": {
       "file_path": "documentation/SwiftUI/view-layout.md",
@@ -61822,7 +61826,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view-presentation.json": {
       "file_path": "documentation/SwiftUI/view-presentation.md",
-      "hash": "61f52d7313c5b3d647ddaabc51c53bbfe659a68e9bf66fb2358c676afb887191"
+      "hash": "e358b8c97bd87de30e3842b10ec6a2397970df9bddc6006ed290987e4fc17343"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view-search.json": {
       "file_path": "documentation/SwiftUI/view-search.md",
@@ -61842,7 +61846,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view-technology-modifiers.json": {
       "file_path": "documentation/SwiftUI/view-technology-modifiers.md",
-      "hash": "f5070394853afae09e820ef36b0164977216459a7ace3d30ce531aeb473d922c"
+      "hash": "a3e2b8c52ca7787fcc1c504df9a5b71af3db3e173a2312efbf57b9c6bc414d76"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view-text-and-symbols.json": {
       "file_path": "documentation/SwiftUI/view-text-and-symbols.md",
@@ -61850,7 +61854,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view.json": {
       "file_path": "documentation/SwiftUI/view.md",
-      "hash": "ca7c0ff7374e5bda3964ef97ac9ba461ca300329142e25f1d36a59269417fea2"
+      "hash": "abbe4412659d5dccf4abe90940ad505233e30bc914b15147867acd8a8e342ab2"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/accentcolor(_:).json": {
       "file_path": "documentation/SwiftUI/view/accentcolor(_).md",
@@ -62442,11 +62446,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/activitybackgroundtint(_:).json": {
       "file_path": "documentation/SwiftUI/view/activitybackgroundtint(_).md",
-      "hash": "34e3119ed32e3797feb9500701b9a55b27a8a5728cd028021252b6a2e049f920"
+      "hash": "fce24181d8477366bb094c1aa5704a0663b9f9d2feec11cb82c5bdc299915a1b"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/activitysystemactionforegroundcolor(_:).json": {
       "file_path": "documentation/SwiftUI/view/activitysystemactionforegroundcolor(_).md",
-      "hash": "4770353bb34b667120200a8928eecdfb134cb87bd4244f1e3573236a5b302624"
+      "hash": "9ef9e6c17b71633df9e24f1aa5ad23887ce463e6813be104fa18cdaccf2321a3"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/addordertowalletbuttonstyle(_:).json": {
       "file_path": "documentation/SwiftUI/view/addordertowalletbuttonstyle(_).md",
@@ -63050,7 +63054,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/chartxaxis(content:).json": {
       "file_path": "documentation/SwiftUI/view/chartxaxis(content).md",
-      "hash": "4775f9f530d757a7d28e3e901dc61cb4bc3abf7ba4f9b2292459015f5213e89e"
+      "hash": "0bffef62eaad91008b654344189fa4a7ab1c59c2d0dd158e0c2fafc566c858a8"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/chartxaxislabel(_:position:alignment:spacing:)-4avsl.json": {
       "file_path": "documentation/SwiftUI/view/chartxaxislabel(_,position,alignment,spacing)-4avsl.md",
@@ -63106,7 +63110,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/chartyaxis(content:).json": {
       "file_path": "documentation/SwiftUI/view/chartyaxis(content).md",
-      "hash": "b0c3b96829377862669cf13549f5654feeb8d95921f00aa6e794351160a859f2"
+      "hash": "475e618b5cf79ec4b772c7b8576af4309da853a8f00ad401bc9dbe1a28fedac6"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/chartyaxislabel(_:position:alignment:spacing:)-49skl.json": {
       "file_path": "documentation/SwiftUI/view/chartyaxislabel(_,position,alignment,spacing)-49skl.md",
@@ -63410,7 +63414,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/contenttoolbar(for:content:).json": {
       "file_path": "documentation/SwiftUI/view/contenttoolbar(for,content).md",
-      "hash": "e651363f77a07c8a86f18fbd421e58b503782f962026105766f37454ee8024c1"
+      "hash": "ab10f9af388064357df5e2c16f3fa1b67e6ca75ded88d614df3930a3ae70905a"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/contenttransition(_:).json": {
       "file_path": "documentation/SwiftUI/view/contenttransition(_).md",
@@ -63562,7 +63566,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/devicemotionanchor(manager:isenabled:).json": {
       "file_path": "documentation/SwiftUI/view/devicemotionanchor(manager,isenabled).md",
-      "hash": "1b4ee987223a58a50d8852165a8641038dba308baea39d485b154d89ebc675b3"
+      "hash": "9dd62a4736a6c993d793a3fc9b969f2e83c1886f0fba565f519022da2b051572"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/dialogicon(_:).json": {
       "file_path": "documentation/SwiftUI/view/dialogicon(_).md",
@@ -63630,7 +63634,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/directtouchsystemgesturesdisabled(_:).json": {
       "file_path": "documentation/SwiftUI/view/directtouchsystemgesturesdisabled(_).md",
-      "hash": "972db986d7131ac2d6ac4d79f573687730d008c8b503b958e168e528426e242b"
+      "hash": "ce9e16a103b2bef9365bc240cb6e4208f024b3d9f1697d20a9a141fce057e302"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/disableautocorrection(_:).json": {
       "file_path": "documentation/SwiftUI/view/disableautocorrection(_).md",
@@ -63722,19 +63726,19 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/dragcontainer(for:in:_:)-21kc6.json": {
       "file_path": "documentation/SwiftUI/view/dragcontainer(for,in,_)-21kc6.md",
-      "hash": "6c3dab61821de8d791427e50c6e68b0dfd2d8fc7058b8fbaae6e32df75411d09"
+      "hash": "1cd0fd20f140d514f91bb6d6c9edefe59cfb2a25f97e39e6937e9c882a5a0f92"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/dragcontainer(for:in:_:).json": {
       "file_path": "documentation/SwiftUI/view/dragcontainer(for,in,_).md",
-      "hash": "61c91e4dae23e383289014566d378ec21c3c53705c9dacd1bb30615fbdd7c8dc"
+      "hash": "1c5bf0abdb39cc698aef5e6238feb704cd38118038f0ee96f495ed2e621cd1dd"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/dragcontainer(for:itemid:in:_:)-7xrvw.json": {
       "file_path": "documentation/SwiftUI/view/dragcontainer(for,itemid,in,_)-7xrvw.md",
-      "hash": "c097bf73510ed391ea79a9894baf71136951015815640c1248e96b47e50adf19"
+      "hash": "24f588373e759246f59ebd26d0b8bf34376ecaace95f078754ba9ee2d2e02a0b"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/dragcontainer(for:itemid:in:_:).json": {
       "file_path": "documentation/SwiftUI/view/dragcontainer(for,itemid,in,_).md",
-      "hash": "9ed1c3869b36e55c99676f8e9083c26035883a789a77630832a29beed6074015"
+      "hash": "31bddc547a01d37a5363ae57b93afc598a7750b394cc750c18594e05f8d4ba55"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/dragcontainerselection(_:containernamespace:).json": {
       "file_path": "documentation/SwiftUI/view/dragcontainerselection(_,containernamespace).md",
@@ -63742,47 +63746,47 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/draggable(_:)-5tmkq.json": {
       "file_path": "documentation/SwiftUI/view/draggable(_)-5tmkq.md",
-      "hash": "abee6b20d79c16dcef7dc6eaaa039794ef4630733d3a78995588e94f4c45ca44"
+      "hash": "c73ec8626529ac13a25a945f32ff1dee7697b1b91f862d593bd5c0f6c35a293c"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/draggable(_:).json": {
       "file_path": "documentation/SwiftUI/view/draggable(_).md",
-      "hash": "de3f64ffe816c6963fbc5a6e65665b1077af25d1eae62354427466e33745fca6"
+      "hash": "a95ec6367c7f50c819fef3af626b33a78f727f4da9b1a2bdd6fa84fad7387129"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/draggable(_:containernamespace:).json": {
       "file_path": "documentation/SwiftUI/view/draggable(_,containernamespace).md",
-      "hash": "b21d9c0b58fac9bb1caca8d96214ddc96e077504fa2d6f39651565a0599032dc"
+      "hash": "f88e7cd12ab37a45b7347675350bd12cc5cddc80ae04f5221b7197214d1fa2a0"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/draggable(_:containernamespace:_:).json": {
       "file_path": "documentation/SwiftUI/view/draggable(_,containernamespace,_).md",
-      "hash": "892712a756c8d589ed3812058accd83cc3cda8ae582978226a544d66a6279954"
+      "hash": "6e6372f933d29a7c9d098b4ad9b569afb18f06a85d31088e4f6a5d687199c968"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/draggable(_:containernamespace:preview:).json": {
       "file_path": "documentation/SwiftUI/view/draggable(_,containernamespace,preview).md",
-      "hash": "47d3e63cdc6013f02d4ffd1fd37c3ffde9e5229e252021c288447d6fdd44891c"
+      "hash": "5f84f17763949146775ee7cb1dbc84b658afc9ea0bd60f5f2b90bbfade520cdc"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/draggable(_:id:containernamespace:_:).json": {
       "file_path": "documentation/SwiftUI/view/draggable(_,id,containernamespace,_).md",
-      "hash": "1799c8f570046846d5a175d905cacc98002a3634e7891ff9584f6217bfd80061"
+      "hash": "9106c39ab89206303df69a7b622edb4ff6e8a25458f7abf32c9602f09db45d6b"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/draggable(_:id:item:containernamespace:).json": {
       "file_path": "documentation/SwiftUI/view/draggable(_,id,item,containernamespace).md",
-      "hash": "c680db0b2a31546e0e7cdca804cbd9d4584010ea5af49e270f5a684c95cec481"
+      "hash": "9d64860c13905003336cfdd95aef7a221bc55543ac329d976613562a20654212"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/draggable(_:item:containernamespace:).json": {
       "file_path": "documentation/SwiftUI/view/draggable(_,item,containernamespace).md",
-      "hash": "ae71bba49a88c55beb24edd7478f2bec491ac0857fc20264ddcc1069e4553478"
+      "hash": "a4fedfd2a038075a67d6918a127ca994b50c3f8cd2023623a354be997225e0a3"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/draggable(_:preview:)-8rqkp.json": {
       "file_path": "documentation/SwiftUI/view/draggable(_,preview)-8rqkp.md",
-      "hash": "8ac8520217e61a21741b51313ba0fec08f0bebcf5354bde6664a40def4eeaaf7"
+      "hash": "1a2ef88e76361a8c2dcc7c664da608d2c7601548311f82d14262d7bee64aa6a5"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/draggable(_:preview:).json": {
       "file_path": "documentation/SwiftUI/view/draggable(_,preview).md",
-      "hash": "ebd32ae4e40d803d7b1cdc571e40a2af94e8fb3cd8418930a3836aa16f94515c"
+      "hash": "8e866edba1fb61a7126b3d3ce7e1fc867ec06bc3d67a7e25692d28d1e8067e1c"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/draggable(containeritemid:containernamespace:).json": {
       "file_path": "documentation/SwiftUI/view/draggable(containeritemid,containernamespace).md",
-      "hash": "d65c6b5531123af24c9b570aa60fcc2985dab7c79e678411d090b92e6ca30c9b"
+      "hash": "42120577364eba711d692dc9bd8095493b15323baafbc3675d87348992dd8499"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/dragpreviewsformation(_:).json": {
       "file_path": "documentation/SwiftUI/view/dragpreviewsformation(_).md",
@@ -63802,7 +63806,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/dropdestination(for:isenabled:action:).json": {
       "file_path": "documentation/SwiftUI/view/dropdestination(for,isenabled,action).md",
-      "hash": "149d60f31e105c6c7850f86bccb8ea1f4d2f1320bef511ca162a3b53b33aabbc"
+      "hash": "131a19afcc4ec12f38fcad0ed27022ac3af37ea19076bd3750b041b3d048ea18"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/droppreviewsformation(_:).json": {
       "file_path": "documentation/SwiftUI/view/droppreviewsformation(_).md",
@@ -63810,7 +63814,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/dynamicisland(verticalplacement:).json": {
       "file_path": "documentation/SwiftUI/view/dynamicisland(verticalplacement).md",
-      "hash": "87b8e1dcea670c3708f781e8df1503952377bb8351b7effba3a325439b2ce3f3"
+      "hash": "c946c9cde51611b35e83e885560f4b944b6d25e1c0f8e574c63504dda2db440d"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/dynamictypesize(_:)-26aj0.json": {
       "file_path": "documentation/SwiftUI/view/dynamictypesize(_)-26aj0.md",
@@ -64290,7 +64294,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/healthdataaccessrequest(store:objecttype:predicate:trigger:completion:).json": {
       "file_path": "documentation/SwiftUI/view/healthdataaccessrequest(store,objecttype,predicate,trigger,completion).md",
-      "hash": "f9aa41594ca261cab1dfd6f55cdc036862fd545f579ecc7e65d4286e3d8f25e1"
+      "hash": "fe4e37d8fc18fd1c31fc5989126ea317a2957b07eda991a9bb1ce62e581bedae"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/healthdataaccessrequest(store:readtypes:trigger:completion:).json": {
       "file_path": "documentation/SwiftUI/view/healthdataaccessrequest(store,readtypes,trigger,completion).md",
@@ -64678,7 +64682,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/locationheadinganchor(manager:isenabled:).json": {
       "file_path": "documentation/SwiftUI/view/locationheadinganchor(manager,isenabled).md",
-      "hash": "c2382edd4a9ee643319218926bf9996bcb3ef2a36ce9e94c95c2ad5ed5e4b351"
+      "hash": "d0a0f18f2a9830f047bc6d5f90ffd7f7198bda171b6bfeea66010fcada58d37c"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/lookaroundviewer(ispresented:initialscene:allowsnavigation:showsroadlabels:pointsofinterest:ondismiss:).json": {
       "file_path": "documentation/SwiftUI/view/lookaroundviewer(ispresented,initialscene,allowsnavigation,showsroadlabels,pointsofinterest,ondismiss).md",
@@ -64698,11 +64702,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/managesubscriptionssheet(ispresented:).json": {
       "file_path": "documentation/SwiftUI/view/managesubscriptionssheet(ispresented).md",
-      "hash": "3e7211ec2cf82355e65a6f10c5cd23b6189137d2ae8a592b2652c842ea076f9f"
+      "hash": "d1e517492a37dda77cc2dfc99bca1c9e4b8d4e3fbc06a749e44a2020ffdff063"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/managesubscriptionssheet(ispresented:subscriptiongroupid:).json": {
       "file_path": "documentation/SwiftUI/view/managesubscriptionssheet(ispresented,subscriptiongroupid).md",
-      "hash": "c5aa05d1c9e1d57a724e0471cb3e01d6572051183fc44de1ecf6975fd2d94737"
+      "hash": "e78b2544b97e7180a3054deed6786a8e25dc141f62acb802bb4c13f328924e6a"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/manipulable(coordinatespace:operations:inertia:isenabled:onchanged:).json": {
       "file_path": "documentation/SwiftUI/view/manipulable(coordinatespace,operations,inertia,isenabled,onchanged).md",
@@ -64870,15 +64874,15 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/multiseatdatasharingconsentsheet(ispresented:originaltransactionid:oncompletion:).json": {
       "file_path": "documentation/SwiftUI/view/multiseatdatasharingconsentsheet(ispresented,originaltransactionid,oncompletion).md",
-      "hash": "2567628cc0fb237da092ee05b7b558629a3a56fee56757e944158feacf3f028f"
+      "hash": "3ba085307bf4e2dc5d371d073da0eee1f0b3d77689dc6ae7068f6b052b7390e9"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/multiseatinvitationbehavior(_:).json": {
       "file_path": "documentation/SwiftUI/view/multiseatinvitationbehavior(_).md",
-      "hash": "afb2f2f72747e896a5e6d1cbafd9ca9ad587344160b14cd3aa9c8024e1f5d7c7"
+      "hash": "6d6660cd60d6408c78fec6542a04ca4b1c141c3eabd6387c2335d1994456563d"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/multiseatinvitationsheet(ispresented:originaltransactionid:oncompletion:).json": {
       "file_path": "documentation/SwiftUI/view/multiseatinvitationsheet(ispresented,originaltransactionid,oncompletion).md",
-      "hash": "562264c73674f083ebdab78e820b8e84f94556acdb9aa5b8496b5cf98c4e6975"
+      "hash": "67df8ecfd22c306db7e7f1fdaf6e098b8c39129ac3b06cab09b2ba7a91db1fac"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/musicpicker(ispresented:title:selection:)-2p1nz.json": {
       "file_path": "documentation/SwiftUI/view/musicpicker(ispresented,title,selection)-2p1nz.md",
@@ -65046,7 +65050,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/nearbyinteractionoriginanchor(session:isenabled:).json": {
       "file_path": "documentation/SwiftUI/view/nearbyinteractionoriginanchor(session,isenabled).md",
-      "hash": "48fabb40cc5a37a1fc243c37005103d9e81a072e0f7ddae38eabbec9e77dba21"
+      "hash": "f80b82a25662825f030356daef26a5339a7995436cabe2664d8367fa9061f684"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/offercoderedemption(ispresented:oncompletion:).json": {
       "file_path": "documentation/SwiftUI/view/offercoderedemption(ispresented,oncompletion).md",
@@ -65074,7 +65078,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/onappintentexecution(_:perform:).json": {
       "file_path": "documentation/SwiftUI/view/onappintentexecution(_,perform).md",
-      "hash": "d3e2c1bde8fb6fba67a2c9c563d653d8a29b80cdaf89c4fa7de5af81a97f6016"
+      "hash": "16073964fd1ea13efaee0d0b9828c26c2e0a79e8b0440c093cb9722c37c6db30"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/onapplepaycouponcodechange(perform:).json": {
       "file_path": "documentation/SwiftUI/view/onapplepaycouponcodechange(perform).md",
@@ -65186,15 +65190,15 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/ondrag(_:).json": {
       "file_path": "documentation/SwiftUI/view/ondrag(_).md",
-      "hash": "5dea21e8524bedfe518f8844dd683ff5029ed15071f790deb5104a465cfa8baf"
+      "hash": "4ea025285f1e752025418930f296d608069a394e6350b0b13e9b35a2c1ee2464"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/ondrag(_:preview:).json": {
       "file_path": "documentation/SwiftUI/view/ondrag(_,preview).md",
-      "hash": "1ab2a85aaf61e83bf92dda80d08348703147817253f3ed9f0412c69723d735d1"
+      "hash": "17e85aeda4b1ce6f32f0cf7027be568f21fd8c5df5c5af49474491eed48eedc7"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/ondragsessionupdated(_:).json": {
       "file_path": "documentation/SwiftUI/view/ondragsessionupdated(_).md",
-      "hash": "2e7e8ff0beb8b058dfc65febaf66bee48f4d06384bc44ff7a176e85b6c3addc0"
+      "hash": "b0c5df31e9d86872fc55f89f36b0c243cfbfa1a3cc4a174b910a02f6d35d084f"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/ondrop(of:delegate:)-2vr9o.json": {
       "file_path": "documentation/SwiftUI/view/ondrop(of,delegate)-2vr9o.md",
@@ -65230,7 +65234,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/ondropsessionupdated(_:).json": {
       "file_path": "documentation/SwiftUI/view/ondropsessionupdated(_).md",
-      "hash": "58ea847e2c15e828939f6696bb365e15ce1adac4ed070de6f05580067f9ae4fd"
+      "hash": "e4d70840070b0f2a9a0a810239f13a17bea450927a3b5192680662d4936394ca"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/onexitcommand(perform:).json": {
       "file_path": "documentation/SwiftUI/view/onexitcommand(perform).md",
@@ -65582,27 +65586,31 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/photospicker(ispresented:selection:selectionrange:selectionbehavior:matching:preferreditemencoding:).json": {
       "file_path": "documentation/SwiftUI/view/photospicker(ispresented,selection,selectionrange,selectionbehavior,matching,preferreditemencoding).md",
-      "hash": "6b5e93da0b782d86fc07cc54db3e1375f6aec4243f7bea88902b5ad0749b3c1a"
+      "hash": "8029eeb0d2bc4cc5f510b4011a7c31b72a522509044f2e03b6d139861a5fa8cb"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/photospicker(ispresented:selection:selectionrange:selectionbehavior:matching:preferreditemencoding:photolibrary:).json": {
       "file_path": "documentation/SwiftUI/view/photospicker(ispresented,selection,selectionrange,selectionbehavior,matching,preferreditemencoding,photolibrary).md",
-      "hash": "9eba6d335db5f81c74869a6f1eb657e6600f166da0a5d0ffea9f65501e8ea21c"
+      "hash": "abb09bbff261aa24563342187753541cf287a2249199dfb15abc78de33e9a84c"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/photospickeraccessoryvisibility(_:edges:).json": {
       "file_path": "documentation/SwiftUI/view/photospickeraccessoryvisibility(_,edges).md",
       "hash": "ccef3703249fb85ea9afeec4f881091fa2517e4f632b16b0a4b45742c010c854"
     },
+    "https://developer.apple.com/tutorials/data/documentation/swiftui/view/photospickeraspectratio(_:).json": {
+      "file_path": "documentation/SwiftUI/view/photospickeraspectratio(_).md",
+      "hash": "eb38dd7358dd5cc6d9aa74ea8556eda9fd414f6a87eb289f81dac82cdd4ad6b6"
+    },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/photospickerautomaticdismissdisabled(_:).json": {
       "file_path": "documentation/SwiftUI/view/photospickerautomaticdismissdisabled(_).md",
-      "hash": "7ed5062ed3b60d5fdf065cb07c34f9eff2434adbfa6f7629a29e193ea1063bdc"
+      "hash": "93f7187a13aea88e8a6ef811e68d26907d05acfe1faf78672ab298486694d318"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/photospickerbuttontype(primary:secondary:).json": {
       "file_path": "documentation/SwiftUI/view/photospickerbuttontype(primary,secondary).md",
-      "hash": "b517ac3a97813b720becd27cf08aab44b2311522ee5e541d3bcea6af845807ee"
+      "hash": "e7742cbfcd588f1e6ec1370b1a0525d8fe6aed1535eb8f2efb51d0cf696df9ec"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/photospickercontaineridentifier(_:).json": {
       "file_path": "documentation/SwiftUI/view/photospickercontaineridentifier(_).md",
-      "hash": "b38e583f4cc6d5d98aa97963f4296395a07915b6922930e7ed212cc2a80f9bf2"
+      "hash": "262bdeee8c2bfdddd4a06d0162a7b5e60b00f1d86ee6df07c3af3cbae990a1a9"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/photospickerdisabledcapabilities(_:).json": {
       "file_path": "documentation/SwiftUI/view/photospickerdisabledcapabilities(_).md",
@@ -65614,15 +65622,15 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/photospickeronprimaryaction(_:).json": {
       "file_path": "documentation/SwiftUI/view/photospickeronprimaryaction(_).md",
-      "hash": "f4d97a15890d4acbddd0270e486e4a6f22ec7fcc185f84b9cda686eb157b0251"
+      "hash": "44915e271c70f9aa8af7d8bb6df832d56e43349a99f06638258b84bd03d7a668"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/photospickeronsecondaryaction(_:).json": {
       "file_path": "documentation/SwiftUI/view/photospickeronsecondaryaction(_).md",
-      "hash": "75d640e202ab135a2785f89329c5c27b186a587b061c01f15356f5d455a88a97"
+      "hash": "021d2823a73da4f1e1ba041c3428f9ecd60e574f836cb37220560c7a7cc2c1e3"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/photospickerprompt(_:).json": {
       "file_path": "documentation/SwiftUI/view/photospickerprompt(_).md",
-      "hash": "9dce908a5dfc537198d2dc9a9d55a3dec164b56d74515276fc4ac3216e5ba3fe"
+      "hash": "62b78ed4a9960099cf4a5b7c7b5bed98a8eb70a5e01eae55489527c1b1eb6853"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/photospickersearchtext(_:)-51dtr.json": {
       "file_path": "documentation/SwiftUI/view/photospickersearchtext(_)-51dtr.md",
@@ -65638,11 +65646,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/photospickertitle(_:).json": {
       "file_path": "documentation/SwiftUI/view/photospickertitle(_).md",
-      "hash": "8a4e6065c109c25a18651b43c23486f3473215027d2aa63d51247622a64e0e2c"
+      "hash": "cf34c06ab2f7becc7a88d44939fbf6484bbdf7eec65444b539279be738f42b22"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/photosreferenceimageviewer(asset:adjustedimage:onprocessingcompletion:).json": {
       "file_path": "documentation/SwiftUI/view/photosreferenceimageviewer(asset,adjustedimage,onprocessingcompletion).md",
-      "hash": "cc97960f7d659bd38050993a5eba44d42137b36ef42268f1f5afde8537ab11c3"
+      "hash": "f0eb955baa5c7ee654f71a41f27eb81b9aa6ed8cbda33a69f5f92bac017869b0"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/photosreferenceimageviewer(asset:onprocessingcompletion:).json": {
       "file_path": "documentation/SwiftUI/view/photosreferenceimageviewer(asset,onprocessingcompletion).md",
@@ -65650,7 +65658,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/photosreferenceimageviewer(fileurl:adjustedimage:onprocessingcompletion:).json": {
       "file_path": "documentation/SwiftUI/view/photosreferenceimageviewer(fileurl,adjustedimage,onprocessingcompletion).md",
-      "hash": "347e2d7b5ef8ec969a13cd066f464017eb30d05858c7f7a2fe8850a7a8c95066"
+      "hash": "a24e95a66cde1f0ad2967a43e52642cdb400c300fa001419100e3162ca8cc72e"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/photosreferenceimageviewer(fileurl:onprocessingcompletion:).json": {
       "file_path": "documentation/SwiftUI/view/photosreferenceimageviewer(fileurl,onprocessingcompletion).md",
@@ -65658,7 +65666,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/photosreferenceimageviewer(pickeritem:adjustedimage:onprocessingcompletion:).json": {
       "file_path": "documentation/SwiftUI/view/photosreferenceimageviewer(pickeritem,adjustedimage,onprocessingcompletion).md",
-      "hash": "1caa2abd0f45b15f7f606e47dd03948a7c4d0e1adf47044422b9b15ea40ca7db"
+      "hash": "ab036bc694c59a27be5da10670167a3de19a78abb6c67e8c0dbb12bd631b9372"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/photosreferenceimageviewer(pickeritem:onprocessingcompletion:).json": {
       "file_path": "documentation/SwiftUI/view/photosreferenceimageviewer(pickeritem,onprocessingcompletion).md",
@@ -65666,7 +65674,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/photosreferenceimageviewer(pickerresult:adjustedimage:onprocessingcompletion:).json": {
       "file_path": "documentation/SwiftUI/view/photosreferenceimageviewer(pickerresult,adjustedimage,onprocessingcompletion).md",
-      "hash": "4f80d7f94c7ec81b9269839da31d9ae96db9f038890ccb88e4439503d1df470e"
+      "hash": "73c808509d14fc4e5d8d041bc2c6976f2569934793debbfbc0090616fe117167"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/photosreferenceimageviewer(pickerresult:onprocessingcompletion:).json": {
       "file_path": "documentation/SwiftUI/view/photosreferenceimageviewer(pickerresult,onprocessingcompletion).md",
@@ -66098,7 +66106,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/scrollgestureaxislock(_:).json": {
       "file_path": "documentation/SwiftUI/view/scrollgestureaxislock(_).md",
-      "hash": "e0357e48ed7e03a5450bd19291d0d407046b50faa6bd822ad30f3fc4384dee02"
+      "hash": "9b22b615e59b1eda6854a5208398ec0040ef01a77f99f95b762b16de3f80b380"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/scrollindicators(_:axes:).json": {
       "file_path": "documentation/SwiftUI/view/scrollindicators(_,axes).md",
@@ -66846,7 +66854,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/toolbarcontainerbehavior(_:).json": {
       "file_path": "documentation/SwiftUI/view/toolbarcontainerbehavior(_).md",
-      "hash": "ea19b1ea454ed57dc0be4ce4ff9af804d6416a7a9faf331d3949c0d40499ca06"
+      "hash": "15c0fa4385c7de62ddf9a465446e0af7cafbf45e291e6dcbbd714e1a3c3c0f03"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/toolbarforegroundstyle(_:for:).json": {
       "file_path": "documentation/SwiftUI/view/toolbarforegroundstyle(_,for).md",
@@ -66982,11 +66990,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/translationtask(source:target:action:).json": {
       "file_path": "documentation/SwiftUI/view/translationtask(source,target,action).md",
-      "hash": "6b2c4eb2dbcf4b594a7d751f66125479e911f143b20ee615a0c9e8ed27b788d0"
+      "hash": "d546289bd0901d1ff7ae139604633b1053d220378d6feb722ecf3c55c15c13b0"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/translationtask(source:target:preferredstrategy:action:).json": {
       "file_path": "documentation/SwiftUI/view/translationtask(source,target,preferredstrategy,action).md",
-      "hash": "ec92589ba49a448a51024c1e27cfbead89147f89379f327a95cb5090dbb7a518"
+      "hash": "38a5164958b853cbf8874a676445f2cf8a583e9ea8aacfb8867d35a0db70e7db"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/truncationmode(_:).json": {
       "file_path": "documentation/SwiftUI/view/truncationmode(_).md",
@@ -67098,7 +67106,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/widgetcurvescontent(_:).json": {
       "file_path": "documentation/SwiftUI/view/widgetcurvescontent(_).md",
-      "hash": "ce39fde9d47e9a0677d8ddd96230612da27fcfab9a8c13a40df58e164974ddd9"
+      "hash": "f5a669131e2bd034cdf20d794217843fb930b93f3fcaee69cb40aab3f2bcd39a"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/view/widgetlabel(_:)-7wguh.json": {
       "file_path": "documentation/SwiftUI/view/widgetlabel(_)-7wguh.md",
@@ -67802,7 +67810,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/widgetconfiguration/supplementalactivityfamilies(_:).json": {
       "file_path": "documentation/SwiftUI/widgetconfiguration/supplementalactivityfamilies(_).md",
-      "hash": "c27eeb42c0fcf4ab99f64bfaafcaa61cb5ed5bd01ee794d14c0a6278d99994a8"
+      "hash": "bdccb86bc21457ddfce7fa17a3c9b60d98c46f9a48d36fcdb5b9ea0dc6ccde90"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/widgetconfiguration/supportedfamilies(_:).json": {
       "file_path": "documentation/SwiftUI/widgetconfiguration/supportedfamilies(_).md",
@@ -67846,7 +67854,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/windowdraggesture.json": {
       "file_path": "documentation/SwiftUI/windowdraggesture.md",
-      "hash": "45b2372ece99b958f956f701466eedf879f1dd700d4f5ada6d1915053bf3da01"
+      "hash": "b9ac5168979d93f4741eabab381653ff5cdc9f27caa20cd540fe0407781a88e8"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/windowdraggesture/init().json": {
       "file_path": "documentation/SwiftUI/windowdraggesture/init().md",
@@ -68282,7 +68290,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/wishlist-planning-travel-in-a-swiftui-app.json": {
       "file_path": "documentation/SwiftUI/wishlist-planning-travel-in-a-swiftui-app.md",
-      "hash": "50b16220ebc4c450992179d03503f28df619a0337023404af9f0b8cfbdc747f0"
+      "hash": "686f4f56bf042e5aae786f54fbd5e1f97d3a476f6471a44b54edd7c19b5dc074"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/withanimation(_:_:).json": {
       "file_path": "documentation/SwiftUI/withanimation(_,_).md",
@@ -68630,17 +68638,17 @@
     }
   },
   "metadata": {
+    "gone_links": [
+      "https://developer.apple.com/documentation/pdfkit/pdfdocument/init(url:)"
+    ],
     "render": {
       "version": 4
     },
     "text_links": {
-      "https://developer.apple.com/tutorials/data/documentation/swiftui/creating-a-document-based-app.json": [
-        "https://developer.apple.com/documentation/pdfkit/pdfdocument/init(url:)"
-      ],
       "https://developer.apple.com/tutorials/data/documentation/swiftui/handling-advanced-document-scenarios.json": [
         "https://developer.apple.com/documentation/foundation/progressreporter/complete(count:)"
       ]
     },
-    "total_pages": 17157
+    "total_pages": 17159
   }
 }

@@ -29,16 +29,14 @@ This clock is suitable for high resolution measurements of execution.
 
 ## Topics
 
-### Structures
-- [ContinuousClock.Instant](./continuousclock/instant.md)
-  A continuous point in time used for `ContinuousClock`.
-### Initializers
+### Creating a Continuous Clock
 - [init()](./continuousclock/init%28%29.md)
-### Instance Properties
-- [var systemEpoch: ContinuousClock.Instant](./continuousclock/systemepoch.md)
-### Type Properties
+### Accessing Points in Time
 - [static var now: ContinuousClock.Instant](./continuousclock/now-swift.type.property.md)
   The current continuous instant.
+- [var systemEpoch: ContinuousClock.Instant](./continuousclock/systemepoch.md)
+- [ContinuousClock.Instant](./continuousclock/instant.md)
+  A continuous point in time used for `ContinuousClock`.
 ### Default Implementations
 - [Clock Implementations](./continuousclock/clock-implementations.md)
 

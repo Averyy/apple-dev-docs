@@ -12,7 +12,7 @@ A filter that includes all point-of-interest categories.
 ## Declaration
 
 ```
-static includingAllCategories: () => PointOfInterestFilter;
+static includingAllCategories: PointOfInterestFilter;
 ```
 
 ## See Also

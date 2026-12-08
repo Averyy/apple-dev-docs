@@ -87,7 +87,7 @@ Consider the following guiding principles to use Simulator effectively in your M
 
 **Decide whether to provide long-term support for Simulator.** Maintaining a separate Metal path for Simulator takes time and effort. A large game development team can have many game designers and engine developers. Supporting Simulator lets designers work in Simulator to perfect gameplay while engineers work with devices to design the game engine and tune its performance. On a smaller team, you might find that your time is better spent focusing on device support rather than devoting resources to keep your game running in Simulator.
 
-For more information about Simulator, see [Device Hub](../Xcode/device-hub.md). For more information about the differences between testing on device and testing in Simulator, see https://developer.apple.com/documentation/xcode/testing-in-simulator-versus-testing-on-hardware-devices.
+For more information about Simulator, see [Device Hub](../Xcode/device-hub.md). For guidance on testing on simulated versus physical devices, see [Running your app on simulated or physical devices](../Xcode/running-your-app-on-simulated-or-physical-devices.md).
 
 ## See Also
 

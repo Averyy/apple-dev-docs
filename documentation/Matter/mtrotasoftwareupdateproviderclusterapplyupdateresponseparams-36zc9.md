@@ -31,6 +31,7 @@ class MTROTASoftwareUpdateProviderClusterApplyUpdateResponseParams
 - [var action: NSNumber](./mtrotasoftwareupdateproviderclusterapplyupdateresponseparams-36zc9/action.md)
 - [var delayedActionTime: NSNumber](./mtrotasoftwareupdateproviderclusterapplyupdateresponseparams-36zc9/delayedactiontime.md)
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrotasoftwareupdateproviderclusterapplyupdateresponseparams-36zc9/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 
 ## Relationships
 

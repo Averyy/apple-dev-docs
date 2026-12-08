@@ -27,10 +27,14 @@ class MTRCommissionableBrowserResult
 
 ### Instance Properties
 - [var commissioningMode: Bool](./mtrcommissionablebrowserresult/commissioningmode.md)
+  A boolean indicating whether the device has a commissioning window open.
 - [var discriminator: NSNumber](./mtrcommissionablebrowserresult/discriminator.md)
+  A 12-bit value matching the field of the same name in MTRSetupPayload.
 - [var instanceName: String](./mtrcommissionablebrowserresult/instancename.md)
 - [var productID: NSNumber](./mtrcommissionablebrowserresult/productid.md)
+  A 16-bit unsigned value identifying the product.
 - [var vendorID: NSNumber](./mtrcommissionablebrowserresult/vendorid.md)
+  A 16-bit unsigned value identifying the device manufacturer.
 
 ## Relationships
 

@@ -5,6 +5,8 @@
 **Role**: Instance Property  
 **Required**: Yes
 
+A Boolean value that indicates whether the binding is a parameter of the function.
+
 **Availability**:
 - iOS 16.0+
 - iPadOS 16.0+
@@ -22,6 +24,14 @@ var isArgument: Bool { get }
 ```objc
 @property (readonly, getter=isArgument) BOOL argument;
 ```
+
+## See Also
+
+### Inspecting access and usage
+- [var access: MTLBindingAccess](./access.md)
+  The read and write access that the function has to the resource.
+- [var isUsed: Bool](./isused.md)
+  A Boolean value that indicates whether the function code uses the binding.
 
 
 ---

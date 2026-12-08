@@ -5,6 +5,8 @@
 **Role**: Instance Method  
 **Required**: Yes
 
+Requests subscribing attribute.  The minInterval/maxInterval arguments override whatever intervals might be present in params.
+
 **Availability**:
 - iOS 16.0+
 - iPadOS 16.0+

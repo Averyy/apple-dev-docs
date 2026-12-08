@@ -2,13 +2,13 @@
 
 **Framework**: AVFoundation  
 **Role**: Sample Code  
-**Download**: [SupportingRemoteInteractionsInTvOS.zip](https://docs-assets.developer.apple.com/published/684fd81a8996/SupportingRemoteInteractionsInTvOS.zip)
+**Download**: [SupportingRemoteInteractionsInTvOS.zip](https://docs-assets.developer.apple.com/published/f9b0ff7ecee9/SupportingRemoteInteractionsInTvOS.zip)
 
 Set up your app to support remote commands and events in a variety of scenarios by using the relevant approach.
 
 **Availability**:
 - tvOS 16.0+
-- Xcode 14.3+
+- Xcode 27.0+
 
 ## Overview
 

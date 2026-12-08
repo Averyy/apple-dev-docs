@@ -4,6 +4,8 @@
 **Kind**: property  
 **Role**: Instance Property
 
+Human-readable version of softwareVersion.  This must not be used for deciding which versions are newer or older; use softwareVersion for that.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

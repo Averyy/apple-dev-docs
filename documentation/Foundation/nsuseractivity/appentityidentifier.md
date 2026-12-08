@@ -25,7 +25,7 @@ var appEntityIdentifier: EntityIdentifier? { get set }
 
 By associating an app entity with a user activity, you make the entity available to Siri and Apple Intelligence. To clear the association with the app entity, set `appEntityIdentifier` to `nil`.
 
-For more information, refer to https://developer.apple.com/documentation/appintents/Making-onscreen-content-available-to-siri-and-apple-intelligence and [App Intents](../../AppIntents/AppIntents.md).
+For more information, refer to [Providing contextual cues to Apple Intelligence and Siri](../../AppIntents/providing-contextual-cues-to-apple-intelligence-and-siri.md) and [App Intents](../../AppIntents/AppIntents.md).
 
 ## See Also
 

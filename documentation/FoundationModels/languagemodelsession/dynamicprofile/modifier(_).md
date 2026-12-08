@@ -23,17 +23,9 @@ func modifier<Modifier>(_ modifier: Modifier) -> some LanguageModelSession.Dynam
 
 ## See Also
 
-### Configuring the model
-- [func model(_:)](./model%28_%29.md)
-  Sets the model.
-- [func temperature(Double?) -> some LanguageModelSession.DynamicProfile](./temperature%28_%29.md)
-  Sets the model temperature.
-- [func samplingMode(GenerationOptions.SamplingMode?) -> some LanguageModelSession.DynamicProfile](./samplingmode%28_%29.md)
-  Sets the samping mode.
-- [func reasoningLevel(ContextOptions.ReasoningLevel?) -> some LanguageModelSession.DynamicProfile](./reasoninglevel%28_%29.md)
-  Sets the reasoning level.
-- [func maximumResponseTokens(Int?) -> some LanguageModelSession.DynamicProfile](./maximumresponsetokens%28_%29.md)
-  Sets the maximum response tokens.
+### Modifying a profile
+- [LanguageModelSession.DynamicProfileModifier](../dynamicprofilemodifier.md)
+  A protocol for creating reusable wrappers around dynamic profile content.
 
 
 ---

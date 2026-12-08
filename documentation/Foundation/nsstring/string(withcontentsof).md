@@ -14,7 +14,7 @@ Returns a string created by reading data from the file named by a given URL.
 - visionOS 1.0+ - Deprecated in 1.0
 - watchOS 2.0+ - Deprecated in 2.0
 
-> **Deprecated**: Use `NSString/init(contentsOfURL:encoding:)-x6cv` or `NSString/init(contentsOfURL:usedEncoding:)-9jrum` instead.
+> **Deprecated**: Use [`stringWithContentsOfURL:encoding:error:`](./stringwithcontentsofurl_encoding_error_.md) or [`stringWithContentsOfURL:usedEncoding:error:`](./stringwithcontentsofurl_usedencoding_error_.md) instead.
 
 ## Declaration
 
@@ -71,6 +71,11 @@ If the contents begin with a byte-order mark (`U+FEFF` or `U+FFFE`), interprets 
   Returns a representation of the receiver using a given encoding to determine the percent escapes necessary to convert the receiver into a legal URL string.
 - [- stringByReplacingPercentEscapesUsingEncoding:](./replacingpercentescapes%28using%29.md)
   Returns a new string made by replacing in the receiver all percent escapes with the matching characters as determined by a given encoding.
+### Related Documentation
+- [+ stringWithContentsOfURL:encoding:error:](./stringwithcontentsofurl_encoding_error_.md)
+  Returns a string created by reading data from a given URL interpreted using a given encoding.
+- [+ stringWithContentsOfURL:usedEncoding:error:](./stringwithcontentsofurl_usedencoding_error_.md)
+  Returns a string created by reading data from a given URL and returns by reference the encoding used to interpret the data.
 
 
 ---

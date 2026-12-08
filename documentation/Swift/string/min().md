@@ -44,6 +44,10 @@ print(lowestHeight)
 ## See Also
 
 ### Finding Characters
+- [var characters: String](./characters.md)
+  A view of the string’s contents as a collection of characters.
+- [var utf8Span: UTF8Span](./utf8span.md)
+  A UTF-8 span over the code units that make up this string.
 - [func contains(Self.Element) -> Bool](./contains%28_%29.md)
   Returns a Boolean value indicating whether the sequence contains the given element.
 - [func allSatisfy((Self.Element) throws -> Bool) rethrows -> Bool](./allsatisfy%28_%29.md)
@@ -68,8 +72,6 @@ print(lowestHeight)
 - [func max(by: (Self.Element, Self.Element) throws -> Bool) rethrows -> Self.Element?](./max%28by%29.md)
   Returns the maximum element in the sequence, using the given predicate as the comparison between elements.
 - [func min<T>(T, T) -> T](./min%28_,_%29.md)
-- [func min(by: (Self.Element, Self.Element) throws -> Bool) rethrows -> Self.Element?](./min%28by%29.md)
-  Returns the minimum element in the sequence, using the given predicate as the comparison between elements.
 
 
 ---

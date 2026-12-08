@@ -43,6 +43,20 @@ print(y.isNaN)
 // Prints "true"
 ```
 
+## See Also
+
+### Accessing numeric constants
+- [static var infinity: Self](./infinity.md)
+  Positive infinity.
+- [static var pi: Self](./pi.md)
+  The mathematical constant pi (π), approximately equal to 3.14159.
+- [static var radix: Int](./radix.md)
+  The radix, or base of exponentiation, for a floating-point type.
+- [static var signalingNaN: Self](./signalingnan.md)
+  A signaling NaN (“not a number”).
+- [static var ulpOfOne: Self](./ulpofone.md)
+  The unit in the last place of 1.0.
+
 
 ---
 

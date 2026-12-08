@@ -7,9 +7,9 @@
 This navigation controller reads the bar content of its child view controllers and always renders a distinct, local bar.
 
 **Availability**:
-- iOS 27.3+ (Beta)
-- iPadOS 27.3+ (Beta)
-- Mac Catalyst 27.3+ (Beta)
+- iOS 27.3+
+- iPadOS 27.3+
+- Mac Catalyst 27.3+
 
 ## Declaration
 

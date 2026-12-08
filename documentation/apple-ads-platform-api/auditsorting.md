@@ -4,7 +4,7 @@
 **Kind**: dictionary  
 **Role**: Object
 
-A sort directive in an audit query request, specifying a field to sort by and the direction.
+A sort directive in an audit query request.
 
 **Availability**:
 - Apple Ads Platform API 1.0+
@@ -38,15 +38,15 @@ The API applies multiple sort directives in order. The first directive is the pr
 
 ## Properties
 
-- `field` (string): The name of the field to sort by. Common values: `eventTime`, `entityType`, `eventType`, `userType`.
-- `order` (AuditSortOrder): The sort direction. See [`AuditSortOrder`](./auditsortorder.md). Defaults to `DESC`.
+- `field` (string): The name of the field to sort by. Supported values: `eventTime`, `entityType`, `eventType`, `userType`, `userId`, `modifiedBy`, `transactionId`, `entityId`.
+- `order` (AuditSortOrder): The sort direction. See [`AuditSortOrder`](./auditsortorder.md). Defaults to `ASC` when omitted.
 
 ## See Also
 
 - [object AuditQuery](./auditquery.md)
   Request body for the Query Change History endpoint.
 - [object AuditFilter](./auditfilter.md)
-  A single filter condition in an audit query request, specifying the field to filter on, the comparison operator, and one or more values to match against.
+  A single filter condition in an audit query request.
 - [object Pagination](./pagination.md)
   Pagination state in change history list responses.
 

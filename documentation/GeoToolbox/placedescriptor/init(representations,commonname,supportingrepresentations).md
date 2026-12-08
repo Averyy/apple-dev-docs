@@ -23,6 +23,8 @@ init(representations: [PlaceDescriptor.PlaceRepresentation], commonName: String?
 
 ## Discussion
 
+> ❗ **Important**: Starting in iOS 27, the `representations` property of a `PlaceDescriptor` needs at least one valid member. Initializing a `PlaceDescriptor` with an empty `representations` array, an empty address representation ( `.addresss("")` ), or an invalid coordinate such as  `.coordinate(CLLocationCoordinate2DMake(190, -190))` results in a crash.
+
 The `representations` property needs to have at least one member. Sort arrays with original or most accurate representations first.
 
 ## Parameters

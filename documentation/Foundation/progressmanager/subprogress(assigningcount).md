@@ -33,6 +33,16 @@ If the `Subprogress` is not converted into a `ProgressManager` (for example, due
 
 - `portionOfParentTotal`: The portion of `totalCount` to be delegated to the `Subprogress`.
 
+## See Also
+
+### Working with other progress reporters
+- [struct Subprogress](../subprogress.md)
+  Subprogress is used to establish parent-child relationship between two instances of `ProgressManager`.
+- [func assign(count: Int, to: Progress)](./assign%28count,to%29-87zdf.md)
+  Adds a Foundation’s `Progress` instance as a child which constitutes a certain `count` of `self`’s `totalCount`.
+- [func assign(count: Int, to: ProgressReporter)](./assign%28count,to%29-98a77.md)
+  Adds a `ProgressReporter` as a child, with its progress representing a portion of `self`’s progress.
+
 
 ---
 

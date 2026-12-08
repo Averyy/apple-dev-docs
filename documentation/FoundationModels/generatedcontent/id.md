@@ -29,7 +29,9 @@ Instances of [`GeneratedContent`](../generatedcontent.md) that you produce manua
 
 ## See Also
 
-### Identifying a generation
+### Inspecting content as it generates
+- [var isComplete: Bool](./iscomplete.md)
+  A Boolean value that indicates whether the generated content is complete.
 - [struct GenerationID](../generationid.md)
   A unique identifier that is stable for the duration of a response, but not across responses.
 

@@ -4,6 +4,8 @@
 **Kind**: property  
 **Role**: Instance Property
 
+The device attestation certificate for the device.  This can be used to verify signatures created with the device attestation private key.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+

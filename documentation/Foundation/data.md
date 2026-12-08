@@ -47,6 +47,8 @@ The [`Data`](./data.md) value type allows simple byte buffers to take on the beh
 ### Creating Populated Data
 - [init()](./data/init%28%29.md)
   Creates an empty data buffer.
+- [init(Data)](./data/init%28_%29-53ewf.md)
+- [init(some ContiguousBytes & Sequence<UInt8>)](./data/init%28_%29-2r3sw.md)
 - [init<SourceType>(buffer: UnsafeBufferPointer<SourceType>)](./data/init%28buffer%29-75sng.md)
   Creates a data buffer with copied memory content using a buffer pointer.
 - [init<SourceType>(buffer: UnsafeMutableBufferPointer<SourceType>)](./data/init%28buffer%29-6xgv4.md)
@@ -164,8 +166,6 @@ The [`Data`](./data.md) value type allows simple byte buffers to take on the beh
 - [class NSMutableData](./nsmutabledata.md)
   An object representing a dynamic byte buffer in memory.
 ### Initializers
-- [init(some ContiguousBytes & Sequence<UInt8>)](./data/init%28_%29-2r3sw.md)
-- [init(Data)](./data/init%28_%29-53ewf.md)
 - [init?(base64Encoded: Data, options: Data.Base64DecodingOptions)](./data/init%28base64encoded,options%29-1g88z.md)
   Initialize a `Data` from a Base-64, UTF-8 encoded `Data`.
 - [init?(base64Encoded: String, options: Data.Base64DecodingOptions)](./data/init%28base64encoded,options%29-654f.md)

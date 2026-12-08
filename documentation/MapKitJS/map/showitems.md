@@ -13,9 +13,9 @@ Adjusts the map’s visible region to bring the specified overlays and annotatio
 
 ```
 showItems(
-    items: (Overlay | Annotation)[],
+    items: Item | Item[],
     options?: MapShowItemsOptions,
-): (Annotation | Overlay)[];
+): Item | Item[];
 ```
 
 ## Mentions

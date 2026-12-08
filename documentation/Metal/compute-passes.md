@@ -86,6 +86,10 @@ For device support and other tile memory limitations, see [Metal feature set tab
   An instance describing the desired GPU state for a kernel call in a compute pass.
 - [protocol MTLComputePipelineState](./mtlcomputepipelinestate.md)
   An interface that represents a GPU pipeline configuration for running kernels in a compute pass.
+- [enum MTLForwardProgressUsage](./mtlforwardprogressusage.md)
+  Options for how a pipeline depends on blocking synchronization across SIMD groups.
+- [enum MTLContentionRelief](./mtlcontentionrelief.md)
+  Options that control whether the compiler inserts contention relief.
 - [class MTLStageInputOutputDescriptor](./mtlstageinputoutputdescriptor.md)
   A description of the input and output data of a function.
 - [class MTLPipelineBufferDescriptor](./mtlpipelinebufferdescriptor.md)

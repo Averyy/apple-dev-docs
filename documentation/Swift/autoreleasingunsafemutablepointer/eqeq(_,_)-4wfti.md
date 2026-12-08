@@ -25,6 +25,14 @@ static func == (x: Self, y: Self) -> Bool
 
 Equality is the inverse of inequality. For any values `a` and `b`, `a == b` implies that `a != b` is `false`.
 
+## See Also
+
+### Comparing Pointers
+- [static func != (borrowing Self, borrowing Self) -> Bool](./noteq%28_,_%29-9vqnj.md)
+  Returns a Boolean value indicating whether two values are not equal.
+- [static func != <Other>(Self, Other) -> Bool](./noteq%28_,_%29-48qvt.md)
+  Returns a Boolean value indicating whether two pointers represent different memory addresses.
+
 
 ---
 

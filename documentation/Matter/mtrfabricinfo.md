@@ -27,17 +27,27 @@ class MTRFabricInfo
 
 ### Instance Properties
 - [var fabricID: NSNumber](./mtrfabricinfo/fabricid.md)
+  Fabric identifier (scoped to the root public key) for the fabric.
 - [var fabricIndex: NSNumber](./mtrfabricinfo/fabricindex.md)
+  The fabric index which identifies the fabric on the node.
 - [var intermediateCertificate: Data?](./mtrfabricinfo/intermediatecertificate.md)
 - [var intermediateCertificateTLV: Data?](./mtrfabricinfo/intermediatecertificatetlv.md)
+  The same intermediate certificate as intermediateCertificate, in Matter TLV format.
 - [var label: String](./mtrfabricinfo/label.md)
+  The string label for the fabric.  May be empty.
 - [var nodeID: NSNumber](./mtrfabricinfo/nodeid.md)
+  Node identifier for the given node on the fabric.
 - [var operationalCertificate: Data?](./mtrfabricinfo/operationalcertificate.md)
+  The operational certificate for the node.  This might be nil if the node is not on a fabric we have access to.
 - [var operationalCertificateTLV: Data?](./mtrfabricinfo/operationalcertificatetlv.md)
+  The same operational certificate as operationalCertificate, in Matter TLV format.
 - [var rootCertificate: Data?](./mtrfabricinfo/rootcertificate.md)
 - [var rootCertificateTLV: Data?](./mtrfabricinfo/rootcertificatetlv.md)
+  The same root certificate as rootCertificate, in Matter TLV format.
 - [var rootPublicKey: Data](./mtrfabricinfo/rootpublickey.md)
+  Root public key for the fabric.
 - [var vendorID: NSNumber](./mtrfabricinfo/vendorid.md)
+  Vendor identifier for the fabric.
 
 ## Relationships
 

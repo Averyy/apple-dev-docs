@@ -4,6 +4,8 @@
 **Kind**: init  
 **Role**: Initializer
 
+The provided deviceTypeID must be in the range 0xVVVV0000-0xVVVVBFFF, where VVVV is the vendor identifier (0 for standard device types).
+
 **Availability**:
 - iOS 17.6+
 - iPadOS 17.6+
@@ -22,6 +24,10 @@ init?(deviceTypeID: NSNumber, revision: NSNumber)
 ```objc
 - (instancetype) initWithDeviceTypeID:(NSNumber *) deviceTypeID revision:(NSNumber *) revision;
 ```
+
+## Discussion
+
+The provided deviceTypeRevision must be in the range 1-65535.
 
 
 ---

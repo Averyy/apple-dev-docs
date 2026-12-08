@@ -32,6 +32,7 @@ class MTROTASoftwareUpdateRequestorClusterAnnounceOTAProviderParams
 - [var providerNodeID: NSNumber](./mtrotasoftwareupdaterequestorclusterannounceotaproviderparams-8dobu/providernodeid-7l401.md)
 - [var providerNodeId: NSNumber](./mtrotasoftwareupdaterequestorclusterannounceotaproviderparams-8dobu/providernodeid-7l40x.md)
 - [var serverSideProcessingTimeout: NSNumber?](./mtrotasoftwareupdaterequestorclusterannounceotaproviderparams-8dobu/serversideprocessingtimeout.md)
+  Controls how much time, in seconds, we will allow for the server to process the command.
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrotasoftwareupdaterequestorclusterannounceotaproviderparams-8dobu/timedinvoketimeoutms.md)
   Controls whether the command is a timed command (using Timed Invoke).
 - [var vendorID: NSNumber](./mtrotasoftwareupdaterequestorclusterannounceotaproviderparams-8dobu/vendorid-4g13v.md)

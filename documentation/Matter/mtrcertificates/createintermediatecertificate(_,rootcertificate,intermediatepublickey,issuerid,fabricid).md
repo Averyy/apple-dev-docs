@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Type Method
 
+As above, but defaults to no expiration time.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+

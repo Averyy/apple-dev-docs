@@ -37,6 +37,26 @@ For any finite value `x`, `x.nextDown` is less than `x`. For `nan` or `-infinity
 - [var nextDown: Self](./nextdown-92vef.md)
   The greatest representable value that compares less than this value.
 
+## See Also
+
+### Querying a floating point value
+- [var sign: FloatingPointSign](./sign.md)
+  The sign of the floating-point value.
+- [var significand: Self](./significand.md)
+  The significand of the floating-point value.
+- [var exponent: Self.Exponent](./exponent-swift.property.md)
+  The exponent of the floating-point value.
+- [associatedtype Exponent : SignedInteger](./exponent-swift.associatedtype.md)
+  A type that can represent any written exponent.
+- [var floatingPointClass: FloatingPointClassification](./floatingpointclass.md)
+  The classification of this value.
+- [enum FloatingPointClassification](../floatingpointclassification.md)
+  The IEEE 754 floating-point classes.
+- [var ulp: Self](./ulp.md)
+  The unit in the last place of this value.
+- [var nextUp: Self](./nextup.md)
+  The least representable value that compares greater than this value.
+
 
 ---
 

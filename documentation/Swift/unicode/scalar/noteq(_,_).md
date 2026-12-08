@@ -39,6 +39,12 @@ This is the default implementation of the not-equal-to operator (`!=`) for any t
   Returns a Boolean value indicating whether two values are equal.
 - [static func < (Unicode.Scalar, Unicode.Scalar) -> Bool](./op%28_,_%29.md)
   Returns a Boolean value indicating whether the value of the first argument is less than that of the second argument.
+- [static func <= (borrowing Self, borrowing Self) -> Bool](./opeq%28_,_%29-7hkwk.md)
+  Returns a Boolean value indicating whether the value of the first argument is less than or equal to that of the second argument.
+- [static func > (borrowing Self, borrowing Self) -> Bool](./op%28_,_%29-4qx8y.md)
+  Returns a Boolean value indicating whether the value of the first argument is greater than that of the second argument.
+- [static func >= (borrowing Self, borrowing Self) -> Bool](./opeq%28_,_%29-2g2qx.md)
+  Returns a Boolean value indicating whether the value of the first argument is greater than or equal to that of the second argument.
 
 
 ---

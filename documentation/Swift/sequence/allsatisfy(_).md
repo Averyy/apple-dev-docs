@@ -50,6 +50,8 @@ If the sequence is empty, this method returns `true`.
   Returns a Boolean value indicating whether the sequence contains the given element.
 - [func contains(where: (Self.Element) throws -> Bool) rethrows -> Bool](./contains%28where%29.md)
   Returns a Boolean value indicating whether the sequence contains an element that satisfies the given predicate.
+- [func count<E>(where: (Self.Element) throws(E) -> Bool) throws(E) -> Int](./count%28where%29.md)
+  Returns the number of elements in the sequence that satisfy the given predicate.
 - [func first(where: (Self.Element) throws -> Bool) rethrows -> Self.Element?](./first%28where%29.md)
   Returns the first element of the sequence that satisfies the given predicate.
 - [func min() -> Self.Element?](./min%28%29.md)

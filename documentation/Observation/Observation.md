@@ -61,6 +61,11 @@ func render() {
   Defines and implements conformance of the Observable protocol.
 - [protocol Observable](./observable.md)
   A type that emits notifications to observers when underlying data changes.
+### Fine-tuning
+- [macro ObservationIgnored()](./observationignored%28%29.md)
+  Disables observation tracking of a property.
+- [macro ObservationTracked()](./observationtracked%28%29.md)
+  Synthesizes a property for accessors.
 ### Change tracking
 - [func withObservationTracking<T>(() -> T, onChange: @autoclosure () -> () -> Void) -> T](./withobservationtracking%28_,onchange%29.md)
   Tracks access to properties.
@@ -78,11 +83,6 @@ func render() {
 ### Functions
 - [func withContinuousObservation(options: ObservationTracking.Options, apply: (borrowing ObservationTracking.Event) -> Void) -> ObservationTracking.Token](./withcontinuousobservation%28options,apply%29.md)
 - [func withObservationTracking<Result, Failure>(options: ObservationTracking.Options, () throws(Failure) -> Result, onChange: (borrowing ObservationTracking.Event) -> Void) throws(Failure) -> Result](./withobservationtracking%28options,_,onchange%29.md)
-### Macros
-- [macro ObservationIgnored()](./observationignored%28%29.md)
-  Disables observation tracking of a property.
-- [macro ObservationTracked()](./observationtracked%28%29.md)
-  Synthesizes a property for accessors.
 
 
 ---

@@ -37,8 +37,11 @@ class MTROperationalCSRInfo
 ### Instance Properties
 - [var attestationSignature: Data](./mtroperationalcsrinfo/attestationsignature.md)
 - [var csr: Data](./mtroperationalcsrinfo/csr.md)
+  DER-encoded certificate signing request.
 - [var csrElementsTLV: Data](./mtroperationalcsrinfo/csrelementstlv.md)
+  TLV-encoded nocsr-elements structure.  This includes the “csr” and “csrNonce” fields, and can include additional vendor-specific information.
 - [var csrNonce: Data](./mtroperationalcsrinfo/csrnonce.md)
+  The nonce associated with this CSR.
 
 ## Relationships
 

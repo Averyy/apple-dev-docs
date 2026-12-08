@@ -49,6 +49,10 @@ An `NSString` object initialized by converting the bytes in `data` into UTF-16 c
   Returns an initialized `NSString` object that contains a given number of characters from a given C array of UTF-16 code units.
 - [convenience init(string: String)](./init%28string%29-210xa.md)
   Returns an `NSString` object initialized by copying the characters from another given string.
+- [convenience init?(cString: UnsafePointer<CChar>, encoding: UInt)](./init%28cstring,encoding%29-20f9h.md)
+  Returns an `NSString` object initialized using the characters in a given C array, interpreted according to a given encoding.
+- [convenience init?(utf8String: UnsafePointer<CChar>)](./init%28utf8string%29-vg2b.md)
+  Returns an `NSString` object initialized by copying the characters from a given C array of UTF8-encoded bytes.
 - [convenience init(format: String, arguments: CVaListPointer)](./init%28format,arguments%29.md)
   Returns an `NSString` object initialized by using a given format string as a template into which the remaining argument values are substituted without any localization.
 - [convenience init(format: String, locale: Any?, arguments: CVaListPointer)](./init%28format,locale,arguments%29.md)
@@ -68,8 +72,6 @@ An `NSString` object initialized by converting the bytes in `data` into UTF-16 c
   Returns a string created by using a given format string as a template into which the remaining argument values are substituted.
 - [+ localizedStringWithFormat:](./localizedstringwithformat_.md)
   Returns a string created by using a given format string as a template into which the remaining argument values are substituted according to the current locale.
-- [+ stringWithCharacters:length:](./stringwithcharacters_length_.md)
-  Returns a string containing a given number of characters taken from a given C array of UTF-16 code units.
 
 
 ---

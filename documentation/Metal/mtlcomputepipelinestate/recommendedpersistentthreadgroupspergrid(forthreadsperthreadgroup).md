@@ -37,6 +37,12 @@ This method applies to pipelines you create with an [`MTLComputePipelineDescript
 
 - `threadsPerThreadgroup`: The number of threads in each threadgroup.
 
+## See Also
+
+### Checking compute pass progress settings
+- [var forwardProgressUsage: MTLForwardProgressUsage](./forwardprogressusage.md)
+  A forward progress strategy the framework applies to the pipeline.
+
 
 ---
 

@@ -24,8 +24,10 @@ init(configuration: Self.Configuration) throws
 
 ## See Also
 
-### Creating an executor
+### Pairing a model with an executor
 - [associatedtype Configuration : Hashable, Sendable](./configuration.md)
+- [protocol LanguageModel](../languagemodel.md)
+  A protocol that you use to interface with a model.
 
 
 ---

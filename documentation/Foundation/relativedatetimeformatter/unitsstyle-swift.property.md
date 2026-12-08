@@ -27,7 +27,7 @@ var unitsStyle: RelativeDateTimeFormatter.UnitsStyle { get set }
 
 ## Discussion
 
-The default value is `full`.
+The default value is [`RelativeDateTimeFormatter.UnitsStyle.full`](./unitsstyle-swift.enum/full.md).
 
 ## See Also
 

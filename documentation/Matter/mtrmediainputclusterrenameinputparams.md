@@ -29,7 +29,9 @@ class MTRMediaInputClusterRenameInputParams
 - [var index: NSNumber](./mtrmediainputclusterrenameinputparams/index.md)
 - [var name: String](./mtrmediainputclusterrenameinputparams/name.md)
 - [var serverSideProcessingTimeout: NSNumber?](./mtrmediainputclusterrenameinputparams/serversideprocessingtimeout.md)
+  Controls how much time, in seconds, we will allow for the server to process the command.
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrmediainputclusterrenameinputparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 
 ## Relationships
 

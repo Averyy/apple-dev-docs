@@ -99,6 +99,10 @@ To customize the mirror representation of a custom type, add conformance to the 
   A unique identifier for a class instance, actor instance, or metatype.
 - [func type<T, Metatype>(of: borrowing T) -> Metatype](./type%28of%29.md)
   Returns the dynamic type of a value.
+- [func == ((), ()) -> Bool](./eqeq%28_,_%29-958in.md)
+  Returns a Boolean value indicating whether the corresponding components of two tuples are equal.
+- [func != ((), ()) -> Bool](./noteq%28_,_%29-18co7.md)
+  Returns a Boolean value indicating whether any corresponding components of the two tuples are not equal.
 
 
 ---

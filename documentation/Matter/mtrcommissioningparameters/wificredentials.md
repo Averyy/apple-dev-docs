@@ -4,6 +4,8 @@
 **Kind**: property  
 **Role**: Instance Property
 
+The Wi-Fi Credentials.  Allowed to be nil or 0-length data for an open network, as long as wifiSSID is not nil.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

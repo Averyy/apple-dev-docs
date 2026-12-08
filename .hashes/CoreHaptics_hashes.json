@@ -850,7 +850,7 @@
     },
     "https://developer.apple.com/documentation/corehaptics/delivering-rich-app-experiences-with-haptics": {
       "file_path": "documentation/CoreHaptics/delivering-rich-app-experiences-with-haptics.md",
-      "hash": "fea95acec27e3033e7f895149b46a5fda1e9d3e3086bcce897400cd0933e9ea6"
+      "hash": "242a57f6c85fc63da2bb23b48da553499a60045803bea0af904303e169963e42"
     },
     "https://developer.apple.com/documentation/corehaptics/error-constants": {
       "file_path": "documentation/CoreHaptics/error-constants.md",
@@ -858,7 +858,7 @@
     },
     "https://developer.apple.com/documentation/corehaptics/playing-a-custom-haptic-pattern-from-a-file": {
       "file_path": "documentation/CoreHaptics/playing-a-custom-haptic-pattern-from-a-file.md",
-      "hash": "68d843a5b54f6cfcdae3adbe9452cfd1f9be43544f6b4714e65f015b2e54cc55"
+      "hash": "98bd0f368a77a886cba11fc18c74ea71913214386498bf780f9d80b70dd7ba8a"
     },
     "https://developer.apple.com/documentation/corehaptics/playing-a-single-tap-haptic-pattern": {
       "file_path": "documentation/CoreHaptics/playing-a-single-tap-haptic-pattern.md",
@@ -866,7 +866,7 @@
     },
     "https://developer.apple.com/documentation/corehaptics/playing-collision-based-haptic-patterns": {
       "file_path": "documentation/CoreHaptics/playing-collision-based-haptic-patterns.md",
-      "hash": "c50ceac03d521cb57f0f06b2c8635986884ac21ce583231ec1403ced295ca9b3"
+      "hash": "8693ec937e73ab4d4a164b88cb7b6d34a9173d24ed3bdcdb34f339b339429b0e"
     },
     "https://developer.apple.com/documentation/corehaptics/playing-haptics-on-game-controllers": {
       "file_path": "documentation/CoreHaptics/playing-haptics-on-game-controllers.md",
@@ -882,7 +882,7 @@
     },
     "https://developer.apple.com/documentation/corehaptics/updating-continuous-and-transient-haptic-parameters-in-real-time": {
       "file_path": "documentation/CoreHaptics/updating-continuous-and-transient-haptic-parameters-in-real-time.md",
-      "hash": "97da1006b544e2efa9c5822cf3725df7264d0640093cc268029b8c78072fd8de"
+      "hash": "d00def843dd4854029708f4fcf93f1a37653880328b5f533175ecbb2f9280696"
     },
     "https://developer.apple.com/tutorials/data/documentation/CoreHaptics.json": {
       "file_path": "documentation/CoreHaptics/CoreHaptics.md",
@@ -1734,7 +1734,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/corehaptics/delivering-rich-app-experiences-with-haptics.json": {
       "file_path": "documentation/CoreHaptics/delivering-rich-app-experiences-with-haptics.md",
-      "hash": "fea95acec27e3033e7f895149b46a5fda1e9d3e3086bcce897400cd0933e9ea6"
+      "hash": "242a57f6c85fc63da2bb23b48da553499a60045803bea0af904303e169963e42"
     },
     "https://developer.apple.com/tutorials/data/documentation/corehaptics/error-constants.json": {
       "file_path": "documentation/CoreHaptics/error-constants.md",
@@ -1742,7 +1742,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/corehaptics/playing-a-custom-haptic-pattern-from-a-file.json": {
       "file_path": "documentation/CoreHaptics/playing-a-custom-haptic-pattern-from-a-file.md",
-      "hash": "68d843a5b54f6cfcdae3adbe9452cfd1f9be43544f6b4714e65f015b2e54cc55"
+      "hash": "98bd0f368a77a886cba11fc18c74ea71913214386498bf780f9d80b70dd7ba8a"
     },
     "https://developer.apple.com/tutorials/data/documentation/corehaptics/playing-a-single-tap-haptic-pattern.json": {
       "file_path": "documentation/CoreHaptics/playing-a-single-tap-haptic-pattern.md",
@@ -1750,7 +1750,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/corehaptics/playing-collision-based-haptic-patterns.json": {
       "file_path": "documentation/CoreHaptics/playing-collision-based-haptic-patterns.md",
-      "hash": "c50ceac03d521cb57f0f06b2c8635986884ac21ce583231ec1403ced295ca9b3"
+      "hash": "8693ec937e73ab4d4a164b88cb7b6d34a9173d24ed3bdcdb34f339b339429b0e"
     },
     "https://developer.apple.com/tutorials/data/documentation/corehaptics/playing-haptics-on-game-controllers.json": {
       "file_path": "documentation/CoreHaptics/playing-haptics-on-game-controllers.md",
@@ -1766,7 +1766,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/corehaptics/updating-continuous-and-transient-haptic-parameters-in-real-time.json": {
       "file_path": "documentation/CoreHaptics/updating-continuous-and-transient-haptic-parameters-in-real-time.md",
-      "hash": "97da1006b544e2efa9c5822cf3725df7264d0640093cc268029b8c78072fd8de"
+      "hash": "d00def843dd4854029708f4fcf93f1a37653880328b5f533175ecbb2f9280696"
     }
   },
   "metadata": {

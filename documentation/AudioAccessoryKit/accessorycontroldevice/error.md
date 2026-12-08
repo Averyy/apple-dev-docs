@@ -41,6 +41,12 @@ Use error cases to identify the cause of failures when registering devices or up
 - [Sendable](../../Swift/sendable.md)
 - [SendableMetatype](../../Swift/sendablemetatype.md)
 
+## See Also
+
+### Errors
+- [enum AudioAccessoryError](../audioaccessoryerror.md)
+  An error that occurs when the system can’t forward a frame of head-tracking sensor data to the Spatial Audio renderer.
+
 
 ---
 

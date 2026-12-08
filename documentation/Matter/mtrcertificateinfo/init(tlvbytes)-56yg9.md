@@ -4,6 +4,8 @@
 **Kind**: init  
 **Role**: Initializer
 
+Initializes the receiver with an operational certificate in Matter TLV format.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -22,6 +24,10 @@ init?(tlvBytes bytes: Data)
 ```objc
 - (instancetype) initWithTLVBytes:(MTRCertificateTLVBytes) bytes;
 ```
+
+## Discussion
+
+This can be a node operational certificate, a Matter intermediate certificate, or a Matter root certificate.
 
 
 ---

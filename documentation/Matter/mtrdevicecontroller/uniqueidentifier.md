@@ -4,6 +4,8 @@
 **Kind**: property  
 **Role**: Instance Property
 
+The ID assigned to this controller at creation time.
+
 **Availability**:
 - iOS 17.6+
 - iPadOS 17.6+

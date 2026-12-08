@@ -7,13 +7,13 @@
 Whether a container acts as a toolbar container, reading the toolbar content of its child views and placing that content into its own bar.
 
 **Availability**:
-- iOS 27.3+ (Beta)
-- iPadOS 27.3+ (Beta)
-- Mac Catalyst 27.3+ (Beta)
-- macOS 27.3+ (Beta)
-- tvOS 27.3+ (Beta)
-- visionOS 27.3+ (Beta)
-- watchOS 27.3+ (Beta)
+- iOS 27.3+
+- iPadOS 27.3+
+- Mac Catalyst 27.3+
+- macOS 27.3+
+- tvOS 27.3+
+- visionOS 27.3+
+- watchOS 27.3+
 
 ## Declaration
 
@@ -40,6 +40,12 @@ For example, if your app has a split view where the detail column has multiple c
 - [Hashable](../Swift/hashable.md)
 - [Sendable](../Swift/sendable.md)
 - [SendableMetatype](../Swift/sendablemetatype.md)
+
+## See Also
+
+### Configuring toolbar container behavior
+- [func toolbarContainerBehavior(ToolbarContainerBehavior) -> some View](./view/toolbarcontainerbehavior%28_%29.md)
+  Whether the container this modifier is applied to acts as a toolbar container, reading the toolbar content of its child views and placing that content into its own bar.
 
 
 ---

@@ -46,6 +46,8 @@ init<C, Encoding>(decoding codeUnits: C, as sourceEncoding: Encoding.Type) where
   Creates a new string that contains the specified number of characters from the given C array of Unicode characters.
 - [init(utf16CodeUnitsNoCopy: UnsafePointer<unichar>, count: Int, freeWhenDone: Bool)](./init%28utf16codeunitsnocopy,count,freewhendone%29.md)
   Creates a new string that contains the specified number of characters from the given C array of UTF-16 code units.
+- [init(copying: UTF8Span)](./init%28copying%29.md)
+  Creates a new string, copying the specified code units.
 
 
 ---

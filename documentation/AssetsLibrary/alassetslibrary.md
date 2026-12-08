@@ -32,49 +32,64 @@ Many of the methods declared by `ALAssetsLibrary` take blocks for failure and su
 
 ## Topics
 
+### Accessing assets
+- [+ authorizationStatus](./alassetslibrary/authorizationstatus.md)
+  Returns photo data authorization status for this application.
+### Managing notifications
+- [+ disableSharedPhotoStreamsSupport](./alassetslibrary/disablesharedphotostreamssupport.md)
+  Disables shared photo streams notifications and asset retrieval.
+### Finding assets
+- [- assetForURL:resultBlock:failureBlock:](./alassetslibrary/assetforurl_resultblock_failureblock_.md)
+  Invokes a given block passing as a parameter an asset identified by a specified file URL.
+### Enumerating assets
+- [- enumerateGroupsWithTypes:usingBlock:failureBlock:](./alassetslibrary/enumerategroupswithtypes_usingblock_failureblock_.md)
+  Invokes a given block passing as a parameter each of the asset groups that match the given asset group type.
+### Saving assets
+- [- writeVideoAtPathToSavedPhotosAlbum:completionBlock:](./alassetslibrary/writevideoatpathtosavedphotosalbum_completionblock_.md)
+  Saves a video identified by a given URL to the Saved Photos album.
+- [- videoAtPathIsCompatibleWithSavedPhotosAlbum:](./alassetslibrary/videoatpathiscompatiblewithsavedphotosalbum_.md)
+  Returns a Boolean value that indicates whether a video identified by a given URL is compatible with the Saved Photos album.
+- [- writeImageToSavedPhotosAlbum:orientation:completionBlock:](./alassetslibrary/writeimagetosavedphotosalbum_orientation_completionblock_.md)
+  Saves a given image to the Saved Photos album.
+- [- writeImageDataToSavedPhotosAlbum:metadata:completionBlock:](./alassetslibrary/writeimagedatatosavedphotosalbum_metadata_completionblock_.md)
+  Writes given image data and metadata to the Photos Album.
+- [- writeImageToSavedPhotosAlbum:metadata:completionBlock:](./alassetslibrary/writeimagetosavedphotosalbum_metadata_completionblock_.md)
+  Writes a given image and metadata to the Photos Album.
+### Managing asset groups
+- [- addAssetsGroupAlbumWithName:resultBlock:failureBlock:](./alassetslibrary/addassetsgroupalbumwithname_resultblock_failureblock_.md)
+  Adds a new assets group to the library.
+- [- groupForURL:resultBlock:failureBlock:](./alassetslibrary/groupforurl_resultblock_failureblock_.md)
+  Returns an assets group in the result block for a URL previously retrieved from an `ALAssetsGroup` object.
 ### Constants
 - [ALAssetsGroupType](./alassetsgrouptype.md)
   A bitfield to identify types of asset.
-- [Types of Asset](./types-of-asset.md)
+- [Types of asset](./types-of-asset.md)
   Constants to identify types of asset.
 - [ALAssetOrientation](./alassetorientation.md)
   Constants to indicate the orientation of an asset.
 - [ALAssetsLibraryGroupsEnumerationResultsBlock](./alassetslibrarygroupsenumerationresultsblock.md)
-  Signature for the block executed when a match is found during enumeration using `ALAssetsLibrary/enumerateGroups(withTypes:using:failureBlock:)`.
+  Signature for the block executed when a match is found during enumeration using [`enumerateGroupsWithTypes:usingBlock:failureBlock:`](./alassetslibrary/enumerategroupswithtypes_usingblock_failureblock_.md).
 - [ALAssetsLibraryAssetForURLResultBlock](./alassetslibraryassetforurlresultblock.md)
-  Signature for the block executed if the user has granted access to the caller to access the data managed by the framework in `ALAssetsLibrary/asset(for:resultBlock:failureBlock:)`.
+  Signature for the block executed if the user has granted access to the caller to access the data managed by the framework in [`assetForURL:resultBlock:failureBlock:`](./alassetslibrary/assetforurl_resultblock_failureblock_.md).
 - [ALAssetsLibraryWriteImageCompletionBlock](./alassetslibrarywriteimagecompletionblock.md)
-  Signature for the block executed when `ALAssetsLibrary/writeImage(toSavedPhotosAlbum:orientation:completionBlock:)` completes.
+  Signature for the block executed when [`writeImageToSavedPhotosAlbum:orientation:completionBlock:`](./alassetslibrary/writeimagetosavedphotosalbum_orientation_completionblock_.md) completes.
 - [ALAssetsLibraryWriteVideoCompletionBlock](./alassetslibrarywritevideocompletionblock.md)
-  Signature for the block executed when `ALAssetsLibrary/writeVideoAtPath(toSavedPhotosAlbum:completionBlock:)` completes.
+  Signature for the block executed when [`writeVideoAtPathToSavedPhotosAlbum:completionBlock:`](./alassetslibrary/writevideoatpathtosavedphotosalbum_completionblock_.md) completes.
 - [ALAssetsLibraryAccessFailureBlock](./alassetslibraryaccessfailureblock.md)
   Signature for the block executed if the user does not grant access to the caller to access the data managed by the framework.
 - [ALAssetsLibraryGroupResultBlock](./alassetslibrarygroupresultblock.md)
   Signature for the block executed if the user grants access to the caller to access the data managed by the framework..
 - [ALAuthorizationStatus](./alauthorizationstatus.md)
   Constants to indicate authorization status.
-- [Notification Keys](./notification-keys.md)
+- [Notification keys](./notification-keys.md)
   Keys used to get values from the user information dictionary of the [`ALAssetsLibraryChangedNotification`](./alassetslibrarychangednotification.md) notification.
-- [Error Domain](./error-domain.md)
+- [Error domain](./error-domain.md)
   Constant for the AssetsLibrary domain.
-- [Error Codes](./error-codes.md)
+- [Error codes](./error-codes.md)
   AssetsLibrary-related error codes
 ### Notifications
 - [ALAssetsLibraryChangedNotification](./alassetslibrarychangednotification.md)
   Sent when the contents of the assets library have changed from under the app that is using the data.
-### Instance Methods
-- [- addAssetsGroupAlbumWithName:resultBlock:failureBlock:](./alassetslibrary/addassetsgroupalbumwithname_resultblock_failureblock_.md)
-- [- assetForURL:resultBlock:failureBlock:](./alassetslibrary/assetforurl_resultblock_failureblock_.md)
-- [- enumerateGroupsWithTypes:usingBlock:failureBlock:](./alassetslibrary/enumerategroupswithtypes_usingblock_failureblock_.md)
-- [- groupForURL:resultBlock:failureBlock:](./alassetslibrary/groupforurl_resultblock_failureblock_.md)
-- [- videoAtPathIsCompatibleWithSavedPhotosAlbum:](./alassetslibrary/videoatpathiscompatiblewithsavedphotosalbum_.md)
-- [- writeImageDataToSavedPhotosAlbum:metadata:completionBlock:](./alassetslibrary/writeimagedatatosavedphotosalbum_metadata_completionblock_.md)
-- [- writeImageToSavedPhotosAlbum:metadata:completionBlock:](./alassetslibrary/writeimagetosavedphotosalbum_metadata_completionblock_.md)
-- [- writeImageToSavedPhotosAlbum:orientation:completionBlock:](./alassetslibrary/writeimagetosavedphotosalbum_orientation_completionblock_.md)
-- [- writeVideoAtPathToSavedPhotosAlbum:completionBlock:](./alassetslibrary/writevideoatpathtosavedphotosalbum_completionblock_.md)
-### Type Methods
-- [+ authorizationStatus](./alassetslibrary/authorizationstatus.md)
-- [+ disableSharedPhotoStreamsSupport](./alassetslibrary/disablesharedphotostreamssupport.md)
 
 ## Relationships
 

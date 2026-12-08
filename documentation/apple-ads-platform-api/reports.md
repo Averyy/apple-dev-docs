@@ -7,7 +7,7 @@ Retrieve performance data for campaigns, ad groups, ads, keywords, and search te
 
 ## Overview
 
-All report endpoints follow a shared `POST /query` pattern. You parameterize each request with `promotedObjectType`: either `apps` for App Store app campaigns or `business-brands` for Apple Maps campaigns. The request body, response objects, available groupBy dimensions, and supported options differ between the two promoted object types.
+All report endpoints follow a shared `POST /query` pattern. You parameterize each request with `promotedObjectType`: either `apps` for App Store app campaigns or `business-brands` for Apple Maps campaigns. The request body, response objects, available groupBy dimensions, and supported options differ between the two promoted object types. To correlate a shift in performance with a configuration change, use [`Query Change History`](./query-audit-summary-grouped-by-transaction.md) to find what changed during the same period.
 
 ## Choose a Reporting Endpoint
 

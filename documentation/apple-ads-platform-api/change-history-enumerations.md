@@ -11,9 +11,9 @@ Look up the enumerated values accepted in change history query and response fiel
 ## Topics
 
 - [type AuditEventType](./auditeventtype.md)
-  Enumeration of change operation types in change history, used in audit summary objects, change detail objects, and query filters.
+  Enumeration of change operation types in change history.
 - [type AuditOperator](./auditoperator.md)
-  Enumeration of comparison operators supported in audit filter conditions for change history queries.
+  Enumeration of supported operators.
 - [type AuditSortOrder](./auditsortorder.md)
   Sort direction for audit sorting entries in a change history query.
 - [type AuditUserType](./auditusertype.md)

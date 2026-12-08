@@ -33,7 +33,7 @@ Specify `com.apple.configuration.siri.settings` as the declaration type.
 | Allowed in device enrollment | N/A |
 | Allowed in user enrollment | N/A |
 | Allowed in local enrollment | N/A |
-| Allowed in system scope | iOS, macOS, tvOS, visionOS, watchOS |
+| Allowed in system scope | iOS, macOS, Shared iPad, tvOS, visionOS, watchOS |
 | Allowed in user scope | macOS, Shared iPad |
 | Apply | Multiple configurations are combined and applied as a single effective configuration |
 
@@ -59,6 +59,16 @@ This configuration restricts Siri features.
 
 ## Properties
 
+- `AllowAutomaticNotes` (boolean): If `false`, disables Siri Automatic Notes on any Apple Watch paired with an iPhone.
+
+  Available: iOS 27.3+ | iPadOS 27.3+
+
+  **Default**: `true`
+- `AllowLiveRewind` (boolean): If `false`, disables Siri Live Rewind on any Apple Watch paired with an iPhone.
+
+  Available: iOS 27.3+ | iPadOS 27.3+
+
+  **Default**: `true`
 - `AllowSiriAI` (boolean): If `false`, disables the Siri AI specific features of Siri.
 
   Available: iOS 27+ | iPadOS 27+ | macOS 27+ | visionOS 27+
@@ -117,12 +127,12 @@ This configuration restricts Siri features.
   The declaration to configure app settings.
 - [object AudioAccessorySettings](./audioaccessorysettings.md)
   The declaration to configure audio accessory settings.
+- [object BatterySettings](./batterysettings.md)
+  The declaration to configure battery settings.
 - [object ContentCaching](./contentcaching.md)
   The declaration to configure the Content Caching service.
 - [object DiskManagementSettings](./diskmanagementsettings.md)
   The declaration to configure disk management settings on the device.
-- [object ExtensibleSSO](./extensiblesso.md)
-  The declaration to configure Extensible Single Sign-On.
 
 
 ---

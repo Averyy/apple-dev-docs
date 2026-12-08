@@ -27,6 +27,7 @@ class MTRGenericCluster
 
 ### Instance Properties
 - [var device: MTRDevice](./mtrgenericcluster/device.md)
+  The device this cluster object is associated with.
 
 ## Relationships
 

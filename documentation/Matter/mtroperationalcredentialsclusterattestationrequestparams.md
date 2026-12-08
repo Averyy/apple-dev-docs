@@ -28,7 +28,9 @@ class MTROperationalCredentialsClusterAttestationRequestParams
 ### Instance Properties
 - [var attestationNonce: Data](./mtroperationalcredentialsclusterattestationrequestparams/attestationnonce.md)
 - [var serverSideProcessingTimeout: NSNumber?](./mtroperationalcredentialsclusterattestationrequestparams/serversideprocessingtimeout.md)
+  Controls how much time, in seconds, we will allow for the server to process the command.
 - [var timedInvokeTimeoutMs: NSNumber?](./mtroperationalcredentialsclusterattestationrequestparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 
 ## Relationships
 

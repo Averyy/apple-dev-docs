@@ -111,7 +111,7 @@ If you don’t create any suboperation progress objects between the calls to [`b
 
 #### Adding a Progress Operation Explicitly
 
-To add a progress operation explicitly, call `addChild(_:withPendingUnitCount:)` on the containing progress object. The value for the pending unit count is the amount of the containing progress object’s [`totalUnitCount`](./progress/totalunitcount.md) that the suboperation consumes, which conforms to the [`ProgressReporting`](./progressreporting.md) protocol.
+To add a progress operation explicitly, call [`addChild(_:withPendingUnitCount:)`](./progress/addchild%28_,withpendingunitcount%29-9yrs3.md) on the containing progress object. The value for the pending unit count is the amount of the containing progress object’s [`totalUnitCount`](./progress/totalunitcount.md) that the suboperation consumes, which conforms to the [`ProgressReporting`](./progressreporting.md) protocol.
 
 In the following example, the overall progress object has 10 units. The suboperation progress for the download gets eight units and tracks the download of a photo. The progress for the filter takes a lot less time and gets the remaining two units. When the download completes, the system updates the containing progress object’s completed unit count by eight. When the filter completes, the system updates it by the remaining two units.
 
@@ -143,6 +143,8 @@ In the following example, the overall progress object has 10 units. The subopera
   Returns the progress instance, if any.
 - [func becomeCurrent(withPendingUnitCount: Int64)](./progress/becomecurrent%28withpendingunitcount%29.md)
   Sets the progress object as the current object of the current thread, and assigns the amount of work for the next suboperation progress object to perform.
+- [func addChild(Progress, withPendingUnitCount: Int64)](./progress/addchild%28_,withpendingunitcount%29-9yrs3.md)
+  Adds a process object as a suboperation of a progress tree.
 - [func performAsCurrent<ReturnType>(withPendingUnitCount: Int64, using: () throws -> ReturnType) rethrows -> ReturnType](./progress/performascurrent%28withpendingunitcount,using%29.md)
   Retrieves the current thread’s progress object, executes the specified block, and increments the progress object by the specified units of work.
 - [func resignCurrent()](./progress/resigncurrent%28%29.md)
@@ -239,8 +241,6 @@ In the following example, the overall progress object has 10 units. The subopera
 ### Instance Methods
 - [func addChild(ProgressReporter, withPendingUnitCount: Int)](./progress/addchild%28_,withpendingunitcount%29-4hi92.md)
   Adds a ProgressReporter as a child to a Progress, which constitutes a portion of Progress’s totalUnitCount.
-- [func addChild(Progress, withPendingUnitCount: Int64)](./progress/addchild%28_,withpendingunitcount%29-9yrs3.md)
-  Adds a process object as a suboperation of a progress tree.
 - [func subprogress(assigningCount: Int) -> Subprogress](./progress/subprogress%28assigningcount%29.md)
   Returns a Subprogress which can be passed to any method that reports progress It can be then used to create a child `ProgressManager` reporting to this `Progress`
 
@@ -261,6 +261,12 @@ In the following example, the overall progress object has 10 units. The subopera
 ## See Also
 
 ### Progress
+- [class ProgressManager](./progressmanager.md)
+  An object that conveys ongoing progress to the user for a specified task.
+- [struct Subprogress](./subprogress.md)
+  Subprogress is used to establish parent-child relationship between two instances of `ProgressManager`.
+- [class ProgressReporter](./progressreporter.md)
+  ProgressReporter is a wrapper for ProgressManager that carries information about ProgressManager.
 - [protocol ProgressReporting](./progressreporting.md)
   An interface for objects that report progress using a single progress instance.
 

@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Stop scanning for commissionable devices.
+
 **Availability**:
 - iOS 17.0+
 - iPadOS 17.0+
@@ -22,6 +24,10 @@ func stopBrowseForCommissionables() -> Bool
 ```objc
 - (BOOL) stopBrowseForCommissionables;
 ```
+
+## Discussion
+
+This method will fail if the controller factory is not running or the browse has not been started.
 
 
 ---

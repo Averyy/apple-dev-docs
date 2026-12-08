@@ -2,7 +2,7 @@
 
 **Framework**: AVFoundation  
 **Role**: Sample Code  
-**Download**: [AVMultiCamPiPCapturingFromMultipleCameras.zip](https://docs-assets.developer.apple.com/published/cc1a2216fde0/AVMultiCamPiPCapturingFromMultipleCameras.zip)
+**Download**: [AVMultiCamPiPCapturingFromMultipleCameras.zip](https://docs-assets.developer.apple.com/published/b47957dc351d/AVMultiCamPiPCapturingFromMultipleCameras.zip)
 
 Simultaneously record the output from the front and back cameras into a single movie file by using a multi-camera capture session.
 
@@ -10,7 +10,7 @@ Simultaneously record the output from the front and back cameras into a single m
 - iOS 15.0+
 - iPadOS 15.0+
 - Mac Catalyst 15.0+
-- Xcode 16.0+
+- Xcode 27.0+
 
 ## Overview
 

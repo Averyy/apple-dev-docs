@@ -43,7 +43,7 @@ mapkit.addEventListener("configuration-change", function(event) {
 - [class MapKitConfigurationErrorEvent](./mapkitconfigurationerrorevent.md)
   An event that represents a configuration error.
 - [class MapKitLibraryLoadEvent](./mapkitlibraryloadevent.md)
-  An event that occurs when the MapKit JS library is loaded or fails loading.
+  An event that occurs when the requested libraries finish loading or fail to load.
 ### Initialization and error status
 - [const ConfigurationChangeStatus](./configurationchangestatus.md)
   Values that represent the status of a configuration change.

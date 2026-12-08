@@ -28,6 +28,14 @@ This value compares greater than or equal to all finite numbers, but less than `
 
 This value corresponds to type-specific C macros such as `FLT_MAX` and `DBL_MAX`. The naming of those macros is slightly misleading, because `infinity` is greater than this value.
 
+## See Also
+
+### Accessing magnitude limits
+- [static var leastNonzeroMagnitude: Self](./leastnonzeromagnitude.md)
+  The least positive number.
+- [static var leastNormalMagnitude: Self](./leastnormalmagnitude.md)
+  The least positive normal number.
+
 
 ---
 

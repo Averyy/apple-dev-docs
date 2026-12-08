@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Change the value of the attribute to a new value.  The value is a data-value as documented in MTRBaseDevice.h.
+
 **Availability**:
 - iOS 17.6+
 - iPadOS 17.6+
@@ -22,6 +24,10 @@ func setValue(_ value: [String : Any]) -> Bool
 ```objc
 - (BOOL) setValue:(NSDictionary<NSString *,id> *) value;
 ```
+
+## Discussion
+
+Will fail if the attribute is not a valid data-value.
 
 
 ---

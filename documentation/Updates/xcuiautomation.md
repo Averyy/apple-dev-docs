@@ -9,6 +9,10 @@ Learn about important changes to XCUIAutomation.
 
 Browse notable changes in [XCUIAutomation](../XCUIAutomation/XCUIAutomation.md).
 
+## November 2026
+
+- Write UI tests with Swift Testing and XCUIAutomation, by using `@Test` functions and `#expect` instead of an `XCTestCase` subclass. Your existing XCTest UI tests keep working in the same UI test bundle. For more information, see [Adding tests to your Xcode project](../Xcode/adding-tests-to-your-xcode-project.md).
+
 ## June 2025
 
 - Record UI tests in Xcode using an updated interface. For more information, see [Recording UI automation for testing](../XCUIAutomation/recording-ui-automation-for-testing.md).

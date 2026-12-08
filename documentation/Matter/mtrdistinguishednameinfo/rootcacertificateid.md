@@ -4,6 +4,8 @@
 **Kind**: property  
 **Role**: Instance Property
 
+The `RCAC` ID contained in the DN, if any.  Will be non-nil for the subject of a valid root certificate.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+

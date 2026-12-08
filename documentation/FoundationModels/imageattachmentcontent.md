@@ -34,7 +34,7 @@ You don’t create `ImageAttachmentContent` directly. Instead, use one of the [`
 
 ## See Also
 
-### Prompt attachments
+### Multimodal input
 - [Analyzing images with multimodal prompting](./analyzing-images-with-multimodal-prompting.md)
   Analyze and extract information from images by combining them with descriptive text prompts.
 - [struct Attachment](./attachment.md)

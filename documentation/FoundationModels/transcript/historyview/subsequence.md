@@ -21,6 +21,12 @@ The type that represents a contiguous subrange of the view’s entries.
 typealias SubSequence = Transcript.HistoryView
 ```
 
+## See Also
+
+### Accessing a range of history
+- [subscript(_:)](./subscript%28_%29.md)
+  Accesses the subsequence of entries within the specified bounds.
+
 
 ---
 

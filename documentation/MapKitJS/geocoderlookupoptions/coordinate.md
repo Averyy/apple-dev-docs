@@ -25,7 +25,7 @@ Tell the geocoder to return results around this coordinate. For example, constra
 - [language](./language.md)
   The language to use when displaying the lookup results.
 - [limitToCountries](./limittocountries.md)
-  A list of countries for constraining the lookup results.
+  A list of countries or regions the framework should use to constrain the lookup results.
 - [region](./region.md)
   A region for constraining lookup results.
 - [signal](./signal.md)

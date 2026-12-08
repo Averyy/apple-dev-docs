@@ -21,6 +21,10 @@ class CPBarButton
 @interface CPBarButton : NSObject
 ```
 
+## Mentions
+
+- [Configuring your app’s navigation bar content](./configuring-your-apps-navigation-bar-content.md)
+
 ## Overview
 
 A `CPBarButton` object is a button you display in the navigation bar of one of your app’s templates. Create buttons when you want to make custom actions available at all times from the template. For example, you might add a plus button to a list template to support adding items to the list. Configure buttons with either an image or custom text you provide.
@@ -74,6 +78,8 @@ A `CPBarButton` object is a button you display in the navigation bar of one of y
 ## See Also
 
 ### Navigation bar
+- [Configuring your app’s navigation bar content](./configuring-your-apps-navigation-bar-content.md)
+  Add custom actions to the system-provided navigation bar, and change the behavior of the back button.
 - [protocol CPBarButtonProviding](./cpbarbuttonproviding.md)
   The interface templates you use to manage buttons in the navigation bar.
 - [class CPMessageComposeBarButton](./cpmessagecomposebarbutton.md)

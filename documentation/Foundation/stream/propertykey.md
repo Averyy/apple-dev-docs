@@ -54,7 +54,7 @@ typedef NSString * NSStreamPropertyKey;
 
 ### Constants
 - [Stream.Status](./status.md)
-  The type declared for the constants listed in doc:stream/stream_status_constants.
+  The type declared for the constants listed in [Stream Status Constants](../stream_status_constants.md).
 - [Stream Status Constants](../stream_status_constants.md)
   These constants indicate the current status of a stream. They are returned by [`streamStatus`](./streamstatus.md).
 - [Stream.Event](./event.md)

@@ -46,6 +46,36 @@ y &<<= 19
 - `lhs`: The value to shift.
 - `rhs`: The number of bits to shift `lhs` to the left. If `rhs` is outside the range `0..<lhs.bitWidth`, it is masked to produce a value within that range.
 
+## See Also
+
+### Bit Shift
+- [static func << <Other>(Self, Other) -> Self](./opop%28_,_%29-60q97.md)
+  Returns the result of shifting a value’s binary representation the specified number of digits to the left.
+- [static func << <RHS>(Self, RHS) -> Self](./opop%28_,_%29-2xfjq.md)
+  Returns the result of shifting a value’s binary representation the specified number of digits to the left.
+- [static func <<= <Other>(inout Self, Other)](./opopeq%28_,_%29-66xgb.md)
+  Stores the result of shifting a value’s binary representation the specified number of digits to the left in the left-hand-side variable.
+- [static func >> <Other>(Self, Other) -> Self](./opop%28_,_%29-635pg.md)
+  Returns the result of shifting a value’s binary representation the specified number of digits to the right.
+- [static func >> <RHS>(Self, RHS) -> Self](./opop%28_,_%29-97tkh.md)
+  Returns the result of shifting a value’s binary representation the specified number of digits to the right.
+- [static func >>= <Other>(inout Self, Other)](./opopeq%28_,_%29-9p0ct.md)
+  Stores the result of shifting a value’s binary representation the specified number of digits to the right in the left-hand-side variable.
+- [static func &<< (Int, Int) -> Int](./ampopop%28_,_%29-3euzz.md)
+  Returns the result of shifting a value’s binary representation the specified number of digits to the left, masking the shift amount to the type’s bit width.
+- [static func &<< <Other>(Self, Other) -> Self](./ampopop%28_,_%29-voti.md)
+  Returns the result of shifting a value’s binary representation the specified number of digits to the left, masking the shift amount to the type’s bit width.
+- [static func &<<= <Other>(inout Self, Other)](./ampopopeq%28_,_%29-13miv.md)
+  Returns the result of shifting a value’s binary representation the specified number of digits to the left, masking the shift amount to the type’s bit width, and stores the result in the left-hand-side variable.
+- [static func &>> (Int, Int) -> Int](./ampopop%28_,_%29-35o0c.md)
+  Returns the result of shifting a value’s binary representation the specified number of digits to the right, masking the shift amount to the type’s bit width.
+- [static func &>> <Other>(Self, Other) -> Self](./ampopop%28_,_%29-76ndv.md)
+  Returns the result of shifting a value’s binary representation the specified number of digits to the right, masking the shift amount to the type’s bit width.
+- [static func &>>= (inout Int, Int)](./ampopopeq%28_,_%29-2i06i.md)
+  Calculates the result of shifting a value’s binary representation the specified number of digits to the right, masking the shift amount to the type’s bit width, and stores the result in the left-hand-side variable.
+- [static func &>>= <Other>(inout Self, Other)](./ampopopeq%28_,_%29-704vj.md)
+  Calculates the result of shifting a value’s binary representation the specified number of digits to the right, masking the shift amount to the type’s bit width, and stores the result in the left-hand-side variable.
+
 
 ---
 

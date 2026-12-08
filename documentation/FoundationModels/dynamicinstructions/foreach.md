@@ -28,8 +28,7 @@ typealias ForEach = DynamicInstructionsForEach
   The content of the dynamic instructions.
 - [associatedtype Body : DynamicInstructions](./body-swift.associatedtype.md)
   The type of dynamic instructions that represent these instructions.
-- [DynamicInstructions.SessionProperty](./sessionproperty.md)
-  A property wrapper that provides access to a session property within dynamic instructions.
+- [DynamicInstructions.Group](./group.md)
 
 
 ---

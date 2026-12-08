@@ -26,7 +26,7 @@ final var quotaUsage: PrivateCloudComputeLanguageModel.QuotaUsage { get }
 
 ## See Also
 
-### Getting the quota
+### Getting quota usage
 - [PrivateCloudComputeLanguageModel.QuotaUsage](./quotausage-swift.struct.md)
   The usage quota state for a Private Cloud Compute language model.
 

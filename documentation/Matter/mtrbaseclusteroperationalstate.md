@@ -27,6 +27,7 @@ class MTRBaseClusterOperationalState
 
 ### Initializers
 - [init?(device: MTRBaseDevice, endpointID: NSNumber, queue: dispatch_queue_t)](./mtrbaseclusteroperationalstate/init%28device,endpointid,queue%29.md)
+  For all instance methods (reads, writes, commands) that take a completion, the completion will be called on the provided queue.
 ### Instance Methods
 - [func pause(completion: (MTROperationalStateClusterOperationalCommandResponseParams?, (any Error)?) -> Void)](./mtrbaseclusteroperationalstate/pause%28completion%29.md)
 - [func pause(with: MTROperationalStateClusterPauseParams?, completion: (MTROperationalStateClusterOperationalCommandResponseParams?, (any Error)?) -> Void)](./mtrbaseclusteroperationalstate/pause%28with,completion%29.md)

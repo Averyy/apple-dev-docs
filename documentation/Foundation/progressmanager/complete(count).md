@@ -25,6 +25,11 @@ final func complete(count: Int)
 
 - `count`: Units of work.
 
+## See Also
+
+### Adjusting progress
+- [func setCounts((inout Int, inout Int?) -> Void)](./setcounts%28_%29.md)
+
 
 ---
 

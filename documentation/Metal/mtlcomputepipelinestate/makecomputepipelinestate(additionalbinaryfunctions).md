@@ -33,6 +33,12 @@ A new compute pipeline state upon success, otherwise `nil`.
 
 - `additionalBinaryFunctions`: A non-`nil` array containing binary functions to add to this pipeline.
 
+## See Also
+
+### Adding visible functions
+- [func makeComputePipelineStateWithAdditionalBinaryFunctions(functions: [any MTLFunction]) throws -> any MTLComputePipelineState](./makecomputepipelinestatewithadditionalbinaryfunctions%28functions%29.md)
+  Creates a new pipeline state object with additional callable functions.
+
 
 ---
 

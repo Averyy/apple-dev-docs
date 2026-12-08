@@ -23,7 +23,7 @@ func asPartiallyGenerated() -> Self.PartiallyGenerated
 
 ## See Also
 
-### Converting to partially generated
+### Streaming partial results
 - [associatedtype PartiallyGenerated : ConvertibleFromGeneratedContent = Self](./partiallygenerated.md)
   A representation of partially generated content
 

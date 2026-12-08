@@ -23,6 +23,8 @@ Each ad account is authorized for App Store or Apple Maps advertising, not both.
 
 The `systemStatus` field reflects operational readiness. If `INACTIVE`, check `systemStatusReasons`. Common causes include a missing payment method or pending tax verification.
 
+To review who changed this object and when, query [`Query Change History`](./query-audit-summary-grouped-by-transaction.md) with `entityType` set to `AdAccount`.
+
 ### Example
 
 ```json

@@ -38,10 +38,6 @@ HealthKit uses the session’s configuration data to fine tune Apple Watch’s s
 ### Deprecated methods
 - [init(activityType: HKWorkoutActivityType, locationType: HKWorkoutSessionLocationType)](./init%28activitytype,locationtype%29.md)
   Returns a newly instantiated workout session.
-- [var activityType: HKWorkoutActivityType](./activitytype.md)
-  The workout activity performed during this session.
-- [var locationType: HKWorkoutSessionLocationType](./locationtype.md)
-  A value that indicates whether the workout session occurred indoors or outdoors.
 
 
 ---

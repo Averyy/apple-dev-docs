@@ -25,6 +25,8 @@ A required `dailyBudget` cap controls the campaign’s budget and limits daily s
 
 Fields you can filter and sort on when querying campaigns are listed in [`Query Campaigns`](./post-campaigns-query.md). For the complete list of required and optional fields at creation, see [`CampaignCreate`](./campaigncreate.md). For the fields that you can change after creation, see [`CampaignUpdate`](./campaignupdate.md).
 
+To review who changed this object and when, query [`Query Change History`](./query-audit-summary-grouped-by-transaction.md) with `entityType` set to `Campaign`.
+
 ### Example
 
 ```json

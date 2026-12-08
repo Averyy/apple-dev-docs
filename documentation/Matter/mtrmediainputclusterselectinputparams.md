@@ -28,7 +28,9 @@ class MTRMediaInputClusterSelectInputParams
 ### Instance Properties
 - [var index: NSNumber](./mtrmediainputclusterselectinputparams/index.md)
 - [var serverSideProcessingTimeout: NSNumber?](./mtrmediainputclusterselectinputparams/serversideprocessingtimeout.md)
+  Controls how much time, in seconds, we will allow for the server to process the command.
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrmediainputclusterselectinputparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 
 ## Relationships
 

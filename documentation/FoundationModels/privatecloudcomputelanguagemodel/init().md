@@ -20,6 +20,12 @@ Creates a Private Cloud Compute language model instance.
 convenience init()
 ```
 
+## See Also
+
+### Creating an instance
+- [com.apple.developer.private-cloud-compute](../../BundleResources/entitlements/com.apple.developer.private-cloud-compute.md)
+  A Boolean value that indicates whether the app can use Private Cloud Compute.
+
 
 ---
 

@@ -67,6 +67,14 @@ For more information about the Unicode terms used in this discussion, see the [U
   Returns a Boolean value indicating whether two values are equal.
 - [static func != (borrowing Self, borrowing Self) -> Bool](./character/noteq%28_,_%29.md)
   Returns a Boolean value indicating whether two values are not equal.
+- [static func < (Character, Character) -> Bool](./character/op%28_,_%29.md)
+  Returns a Boolean value indicating whether the value of the first argument is less than that of the second argument.
+- [static func <= (borrowing Self, borrowing Self) -> Bool](./character/opeq%28_,_%29-5i1qb.md)
+  Returns a Boolean value indicating whether the value of the first argument is less than or equal to that of the second argument.
+- [static func > (borrowing Self, borrowing Self) -> Bool](./character/op%28_,_%29-3izqe.md)
+  Returns a Boolean value indicating whether the value of the first argument is greater than that of the second argument.
+- [static func >= (borrowing Self, borrowing Self) -> Bool](./character/opeq%28_,_%29-5nvyz.md)
+  Returns a Boolean value indicating whether the value of the first argument is greater than or equal to that of the second argument.
 ### Working with a Character’s Unicode Values
 - [init(Unicode.Scalar)](./character/init%28_%29-8hq6x.md)
   Creates a character containing the given Unicode scalar value.
@@ -114,8 +122,14 @@ For more information about the Unicode terms used in this discussion, see the [U
 - [var hexDigitValue: Int?](./character/hexdigitvalue.md)
   The numeric value this character represents, if it is a hexadecimal digit.
 ### Creating a Range Expression
+- [static func ..< (Self, Self) -> Range<Self>](./character/dotdotop%28_,_%29.md)
+  Returns a half-open range that contains its lower bound but not its upper bound.
 - [static func ... (Self, Self) -> ClosedRange<Self>](./character/dotdotdot%28_,_%29.md)
   Returns a closed range that contains both of its bounds.
+- [static func ... (Self, Self) -> ClosedRange<Self>](./character/dotdotdot%28_,_%29.md)
+  Returns a closed range that contains both of its bounds.
+- [static func ..< (Self) -> PartialRangeUpTo<Self>](./character/dotdotop%28_%29.md)
+  Returns a partial range up to, but not including, its upper bound.
 - [static func ... (Self) -> PartialRangeThrough<Self>](./character/dotdotdot%28_%29-4mm4x.md)
   Returns a partial range up to, and including, its upper bound.
 - [static func ... (Self) -> PartialRangeFrom<Self>](./character/dotdotdot%28_%29-6ct59.md)

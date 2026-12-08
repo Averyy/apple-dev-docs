@@ -22,6 +22,10 @@ class CPListImageRowItemRowElement
 @interface CPListImageRowItemRowElement : CPListImageRowItemElement
 ```
 
+## Mentions
+
+- [Creating a list-based interface for your CarPlay app](./creating-a-list-based-interface-for-your-carplay-app.md)
+
 ## Overview
 
 The `CPListImageRowItemRowElement` class defines an element you add to a row in a list template. Use this class in conjunction with the [`CPListImageRowItem`](./cplistimagerowitem.md) type to include more content in each row of your list. This element type displays a required image and an optional title and subtitle on top of the standard background. Provide the text values when possible to add meaningful information. For example, an element displaying the artwork for an album might display the album’s name and band information in the text fields.

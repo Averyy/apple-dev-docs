@@ -11,7 +11,7 @@ Parse the audit summary and change detail objects returned by change history end
 ## Topics
 
 - [object ActivityDetail](./activitydetail.md)
-  A group of field-level changes that occurred within a single activity context in a change details record.
+  A group of field-level changes that occurred within a single activity context.
 - [object AuditSummary](./auditsummary.md)
   One row in the query change history response, grouping a single actor’s entity changes in one transaction by entity type and event type.
 - [object AuditSummaryResponse](./auditsummaryresponse.md)

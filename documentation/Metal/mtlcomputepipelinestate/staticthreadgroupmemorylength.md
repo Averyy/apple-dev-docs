@@ -32,6 +32,7 @@ var staticThreadgroupMemoryLength: Int { get }
   The maximum number of threads in a threadgroup that you can dispatch to the pipeline.
 - [var threadExecutionWidth: Int](./threadexecutionwidth.md)
   The number of threads that the GPU executes simultaneously.
+- [var requiredThreadsPerThreadgroup: MTLSize](./requiredthreadsperthreadgroup.md)
 
 
 ---

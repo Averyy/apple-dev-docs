@@ -4,6 +4,8 @@
 **Kind**: property  
 **Role**: Instance Property
 
+The list of attributes supported by the cluster.
+
 **Availability**:
 - iOS 17.6+
 - iPadOS 17.6+

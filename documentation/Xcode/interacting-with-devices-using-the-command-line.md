@@ -149,6 +149,32 @@ A device mount point contains one or more of these domain-specific subfolders: `
 
 > **Note**: Physical device mount points also appear in Finder under Locations in the sidebar with the device name.
 
+## Collect diagnostics from devices
+
+Use the `devicectl diagnose` command to gather diagnostic information from your Mac and from devices that have a mounted Developer Disk Image. The command creates a `.zip` file that includes a sysdiagnose for your Mac and for each device, which you can attach when you file a bug report:
+
+```shell
+% devicectl diagnose
+```
+
+Collecting diagnostics can take several minutes. When the command finishes, it writes the archive to your temporary directory and shows it in Finder. To save the archive to a different location, use the `--archive-destination` option followed by the path for the `.zip` file:
+
+```shell
+% devicectl diagnose --archive-destination <path>
+```
+
+By default, `devicectl diagnose` collects diagnostics from all of your connected devices. To limit collection to specific devices, add the `--devices` option followed by the UUID, ECID, UDID, or name of a device. To target more than one device, supply the option and an identifier once for each device.
+
+```shell
+% devicectl diagnose --devices <uuid|ecid|udid|name>
+```
+
+When the command finishes, it lists the devices that it captured a sysdiagnose from. If you have an issue with a device that isn’t in the list, capture a sysdiagnose from that device separately.
+
+The diagnostic files may contain personal information found on your devices. Apple uses the diagnostic files in accordance with its privacy policy. For more information, see [Apple Privacy Policy](https://www.apple.com/privacy).
+
+To send feedback and report bugs, use [Feedback Assistant](https://developer.apple.com/bug-reporting/).
+
 
 ---
 

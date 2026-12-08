@@ -4,6 +4,8 @@
 **Kind**: property  
 **Role**: Instance Property
 
+The operational certificate for the node.  This might be nil if the node is not on a fabric we have access to.
+
 **Availability**:
 - iOS 16.5+
 - iPadOS 16.5+

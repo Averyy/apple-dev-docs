@@ -86,7 +86,7 @@ Other properties and methods let you track the progress of a download, change th
 - [NSBundleOnDemandResourceInvalidTagError](./nsbundleondemandresourceinvalidtagerror-c.enum.case.md)
   The application specified a tag that the system couldn’t find in the application tag manifest.
 - [NSBundleOnDemandResourceOutOfSpaceError](./nsbundleondemandresourceoutofspaceerror-c.enum.case.md)
-  Insufficient space available to download the requested On Demand Resources.
+  Insufficient space available to download the requested on-demand resources.
 ### Working with notifications
 - [static let NSBundleResourceRequestLowDiskSpace: NSNotification.Name](./nsnotification/name-swift.struct/nsbundleresourcerequestlowdiskspace.md)
   Posted after the system detects that the amount of available disk space is getting low. The notification is posted to the default notification center.

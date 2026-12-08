@@ -31,6 +31,12 @@ subscript(position: Transcript.HistoryView.Index) -> Transcript.Entry { get set 
 
 - `bounds`: A range of valid indices in the view.
 
+## See Also
+
+### Accessing a range of history
+- [Transcript.HistoryView.SubSequence](./subsequence.md)
+  The type that represents a contiguous subrange of the view’s entries.
+
 
 ---
 

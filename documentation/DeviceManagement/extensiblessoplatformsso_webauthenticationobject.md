@@ -20,7 +20,7 @@ object ExtensibleSSOPlatformSSO_WebAuthenticationObject
 - `AllowPasswordSync` (boolean): If `true`, the system detects the password during web authentication and synchronizes it to the local account password for the user.
 
   **Default**: `false`
-- `URLAllowList` ([string]): The set of allowed hosts that the system can load in the PSSO web view. Required if `AuthenticationMethod` is set to `OpenID`, or `UserCreation.AuthenticationMethods` contains `OpenID`.
+- `URLAllowList` ([string]): The set of allowed hosts that the system can load in the PSSO web view. Required if `AuthenticationMethod` is set to `OpenID`, or `UserCreation.NewUserAuthenticationMethods` contains `OpenID`.
 
 ## See Also
 

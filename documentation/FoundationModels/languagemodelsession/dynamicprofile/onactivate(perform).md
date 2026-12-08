@@ -44,7 +44,9 @@ struct MyDynamicProfile: LanguageModelSession.DynamicProfile {
 
 ## See Also
 
-### Observing life cycle modifiers
+### Responding to events
+- [func onDataEntry(perform:)](./ondataentry%28perform%29.md)
+  Runs an action whenever this dynamic profile produces a data entry.
 - [func onDeactivate(perform: sending () async -> Void) -> some LanguageModelSession.DynamicProfile](./ondeactivate%28perform%29.md)
   Runs an action when this dynamic profile becomes inactive.
 - [func onPrompt(perform:)](./onprompt%28perform%29.md)

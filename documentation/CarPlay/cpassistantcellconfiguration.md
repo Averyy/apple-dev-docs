@@ -21,6 +21,10 @@ class CPAssistantCellConfiguration
 @interface CPAssistantCellConfiguration : NSObject
 ```
 
+## Mentions
+
+- [Creating a list-based interface for your CarPlay app](./creating-a-list-based-interface-for-your-carplay-app.md)
+
 ## Overview
 
 The `CPAssistantCellConfiguration` type tells CarPlay how to display the *assistant cell* in a list interface. The assistant cell is a system-provided row that allows people to play audio or video content or start a call using Siri. If you’re building an audio, video, or communication app, you can add this cell to your list to give people the ability a hands-free way to perform these actions.

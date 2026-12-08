@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Removes the extension element with the specified tag, if any. The tag must be in the range 0x80 - 0xFF.
+
 **Availability**:
 - iOS 17.6+
 - iPadOS 17.6+

@@ -52,7 +52,7 @@ controller.abort();
 - [language](./language.md)
   A language ID that determines the language for the search result text.
 - [limitToCountries](./limittocountries.md)
-  A string that constrains search results to within the provided countries.
+  A string that constrains search results to within the provided countries or regions.
 - [pointOfInterestFilter](./pointofinterestfilter.md)
   A filter for including or excluding point-of-interest categories in search results.
 - [region](./region.md)

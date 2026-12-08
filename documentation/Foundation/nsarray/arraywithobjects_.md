@@ -58,6 +58,8 @@ NSArray *array = @[@"alpha", @"bravo", @"charlie"];
   Creates and returns an array containing the objects in another given array.
 - [+ arrayWithContentsOfFile:](./arraywithcontentsoffile_.md)
   Creates and returns an array containing the contents of the file specified by a given path.
+- [+ arrayWithContentsOfURL:](./arraywithcontentsofurl_.md)
+  Creates and returns an array containing the contents specified by a given URL.
 - [convenience init(object: Any)](./init%28object%29.md)
   Creates and returns an array containing a given object.
 - [convenience init(objects: UnsafePointer<AnyObject>, count: Int)](./init%28objects,count%29-7dct1.md)

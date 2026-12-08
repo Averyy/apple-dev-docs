@@ -6442,7 +6442,7 @@
     },
     "https://developer.apple.com/documentation/webkit/webframeview": {
       "file_path": "documentation/WebKit/webframeview.md",
-      "hash": "69eaf36b146d703ffecd335cd653db9e27b7388cb8a66bd1442c014d306f85b5"
+      "hash": "6b63941ad3c36c1bcf013244f25240bfadd6708c16a6be819ae99413528dc3d0"
     },
     "https://developer.apple.com/documentation/webkit/webframeview/allowsscrolling": {
       "file_path": "documentation/WebKit/webframeview/allowsscrolling.md",
@@ -12166,7 +12166,7 @@
     },
     "https://developer.apple.com/documentation/webkit/wkwebview": {
       "file_path": "documentation/WebKit/wkwebview.md",
-      "hash": "b6bb3c73aa6e2c25bec4aea8bccf80d2f77cd9c91813ff1b6c8c7efc5f979ee6"
+      "hash": "ae212d609e00db52f6f24cc13f80549bc29d9fa0136ef31a8b624eeff7cdaa2c"
     },
     "https://developer.apple.com/documentation/webkit/wkwebview-deprecated-symbols": {
       "file_path": "documentation/WebKit/wkwebview-deprecated-symbols.md",
@@ -12478,7 +12478,7 @@
     },
     "https://developer.apple.com/documentation/webkit/wkwebview/qualifiedservertrust": {
       "file_path": "documentation/WebKit/wkwebview/qualifiedservertrust.md",
-      "hash": "2a88d9a19f046433957ea2742cc911bdfa8d024588ef49a8dcca573f3608b34f"
+      "hash": "e40f635a654d32e53b4894c8661aa431601120ada1ad853a3d846b17e6a40b58"
     },
     "https://developer.apple.com/documentation/webkit/wkwebview/refreshcontroller": {
       "file_path": "documentation/WebKit/wkwebview/refreshcontroller.md",
@@ -19206,7 +19206,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/webkit/webframeview.json": {
       "file_path": "documentation/WebKit/webframeview.md",
-      "hash": "69eaf36b146d703ffecd335cd653db9e27b7388cb8a66bd1442c014d306f85b5"
+      "hash": "6b63941ad3c36c1bcf013244f25240bfadd6708c16a6be819ae99413528dc3d0"
     },
     "https://developer.apple.com/tutorials/data/documentation/webkit/webframeview/allowsscrolling.json": {
       "file_path": "documentation/WebKit/webframeview/allowsscrolling.md",
@@ -24938,7 +24938,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/webkit/wkwebview.json": {
       "file_path": "documentation/WebKit/wkwebview.md",
-      "hash": "b6bb3c73aa6e2c25bec4aea8bccf80d2f77cd9c91813ff1b6c8c7efc5f979ee6"
+      "hash": "ae212d609e00db52f6f24cc13f80549bc29d9fa0136ef31a8b624eeff7cdaa2c"
     },
     "https://developer.apple.com/tutorials/data/documentation/webkit/wkwebview/allowsbackforwardnavigationgestures.json": {
       "file_path": "documentation/WebKit/wkwebview/allowsbackforwardnavigationgestures.md",
@@ -25246,7 +25246,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/webkit/wkwebview/qualifiedservertrust.json": {
       "file_path": "documentation/WebKit/wkwebview/qualifiedservertrust.md",
-      "hash": "2a88d9a19f046433957ea2742cc911bdfa8d024588ef49a8dcca573f3608b34f"
+      "hash": "e40f635a654d32e53b4894c8661aa431601120ada1ad853a3d846b17e6a40b58"
     },
     "https://developer.apple.com/tutorials/data/documentation/webkit/wkwebview/refreshcontroller.json": {
       "file_path": "documentation/WebKit/wkwebview/refreshcontroller.md",

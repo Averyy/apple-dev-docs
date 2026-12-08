@@ -94,6 +94,8 @@ Use these modifiers to manage supplemental views that present context-specific c
   Configures the overflow menu of a toolbar.
 - [func toolbarRole(ToolbarRole) -> some View](./view/toolbarrole%28_%29.md)
   Configures the semantic role for the content populating the toolbar.
+- [func toolbarContainerBehavior(ToolbarContainerBehavior) -> some View](./view/toolbarcontainerbehavior%28_%29.md)
+  Whether the container this modifier is applied to acts as a toolbar container, reading the toolbar content of its child views and placing that content into its own bar.
 - [func toolbarMinimizationBehavior(ToolbarMinimizationBehavior, for: ToolbarPlacement...) -> some View](./view/toolbarminimizationbehavior%28_,for%29.md)
   Sets the minimize behavior for the specified bars.
 - [func toolbarMinimizationRestoration(ToolbarMinimizationRestoration, for: ToolbarPlacement...) -> some View](./view/toolbarminimizationrestoration%28_,for%29.md)

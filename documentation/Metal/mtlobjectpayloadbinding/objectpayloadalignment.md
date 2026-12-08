@@ -5,6 +5,8 @@
 **Role**: Instance Property  
 **Required**: Yes
 
+The alignment, in bytes, of the payload type.
+
 **Availability**:
 - iOS 16.0+
 - iPadOS 16.0+
@@ -22,6 +24,12 @@ var objectPayloadAlignment: Int { get }
 ```objc
 @property (readonly) NSUInteger objectPayloadAlignment;
 ```
+
+## See Also
+
+### Inspecting the payload layout
+- [var objectPayloadDataSize: Int](./objectpayloaddatasize.md)
+  The size, in bytes, of the payload type as the shader declares it.
 
 
 ---

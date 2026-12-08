@@ -11,11 +11,13 @@ Query audit summaries grouped by transaction across a specified time range.
 
 ## Discussion
 
-This endpoint returns one `AuditSummary` row per (`userType`, `modifiedBy`, `transactionId`, `eventType`, `entityType`) combination. The `count` field on each row indicates how many individual field changes that transaction group contains.
+This endpoint returns one `AuditSummary` row per (`userType`, `modifiedBy`, `transactionId`, `eventType`, `entityType`) combination. The `count` field on each row indicates how many entity changes that transaction group contains.
 
-To fetch field-level details via `GET /v1/change-history/{detailId}` ([`Get Change History Detail`](./get-change-details-by-detailid.md)), you need a composite `detailId` in the form `EntityType.entityId.txnId`. A summary row alone doesn’t include `entityId`, so set `options.metadata` to `latest` or `snapshot` on the query request: each resulting row’s `metas` array then includes a ready-to-use `detailId` you can pass directly to the detail endpoint.
+To fetch field-level details with [`Get Change History Detail`](./get-change-details-by-detailid.md), use the `detailId` in each row’s `metas` array. See [`AuditSummary.Metas`](./auditsummary/metas-data.dictionary.md).
 
 See [`AuditOperator`](./auditoperator.md) for the full set of supported comparison operators.
+
+This endpoint is ad account scoped, so every request requires the `X-AP-Context` header with your `adAccountId`. See [Managing Ad Accounts and API Access](./access-overview.md). To audit changes on a Campaign, AdGroup, Keyword, NegativeKeyword, Ad, Creative, or LocationGroup, see [`Campaign`](./campaign.md), [`AdGroup`](./adgroup.md), [`Keyword`](./keyword.md), [`NegativeKeyword`](./negativekeyword.md), [`Ad`](./ad.md), [`Creative`](./creative.md), and [`LocationGroup`](./locationgroup.md). To audit AdAccount or Org changes, see [`AdAccount`](./adaccount.md) and [`Org`](./org.md).
 
 ## Request Body
 
@@ -25,28 +27,30 @@ The following fields support filtering. For non-time fields, the API supports on
 
 | Field | Operators | Notes |
 | --- | --- | --- |
-| `eventTime` | `BETWEEN`, `GREATER_THAN`, `LESS_THAN` | **Required.** ISO 8601 date strings. Maximum lookback is 6 months. `BETWEEN` requires two values. `GREATER_THAN` and `LESS_THAN` take one. |
-| `entityType` | `IN` | **Required.** Not a closed enum. A string matching the name of the API entity that changed, such as `Campaign`, `AdGroup`, `Keyword`, `NegativeKeyword`, `Ad`, `Creative`, `AdAccount`, `Org`, or `LocationGroup`. See [Change History Endpoints](./change-history-endpoints.md) for the entity types this endpoint reports on. |
+| `eventTime` | `BETWEEN`, `GREATER_THAN`, `LESS_THAN` | **Required.** ISO 8601 dates (`2025-03-01`) or timestamps (`2025-03-01T00:00:00.000Z`). Maximum lookback is 183 days (about 6 months). `BETWEEN` requires two values. `GREATER_THAN` and `LESS_THAN` take one. |
+| `entityType` | `EQUALS`, `IN` | **Required.** The API entity that changed, such as `Campaign`, `AdGroup`, `Keyword`, `NegativeKeyword`, `Ad`, `Creative`, `AdAccount`, `Org`, or `LocationGroup`. See [`AuditFilter`](./auditfilter.md) for the entity types this endpoint reports on. Unsupported values return a `400 Bad Request` error. |
 | `entityId` | `EQUALS`, `IN` | The specific entity that changed. |
-| `eventType` | `IN` | `CREATE`, `UPDATE`, `DELETE` |
-| `userType` | `IN` | `CUSTOMER`, `CUSTOMER_API`, `APPLE_SUPPORT` |
+| `eventType` | `EQUALS`, `IN` | `CREATE`, `UPDATE`, `DELETE` |
+| `userType` | `EQUALS`, `IN` | `CUSTOMER`, `CUSTOMER_API`, `APPLE_SUPPORT` |
 | `userId` | `EQUALS`, `IN` | The user who made the change. |
 | `txnId` | `EQUALS`, `IN` | Transaction ID. Matches `transactionId` in response rows. |
-| `adAccountId` | `EQUALS`, `IN` | Available when `entityType` is `Campaign` or `AdGroup`. |
-| `campaignId` | `EQUALS`, `IN` | Available when `entityType` is `AdGroup`, `Keyword`, or `NegativeKeyword`. |
-| `adGroupId` | `EQUALS`, `IN` | Available when `entityType` is `Keyword` or `NegativeKeyword`. |
+| `adAccountId` | `EQUALS`, `IN` | Applies to every entity type. Must match the ad account in the request context, otherwise the API returns a `403 Forbidden` error. |
+| `campaignId` | `EQUALS`, `IN` | Available when `entityType` is `Campaign`, `AdGroup`, `Ad`, `Keyword`, or `NegativeKeyword`. |
+| `adGroupId` | `EQUALS`, `IN` | Available when `entityType` is `AdGroup`, `Ad`, `Keyword`, or `NegativeKeyword`. |
 
 ### Sorting
 
-Sort by any filterable field using `field` and `order` (`ASC` or `DESC`). Default sort is by `eventTime` descending.
+Sort by `eventTime`, `entityType`, `eventType`, `userType`, `userId`, `modifiedBy`, `transactionId`, or `entityId` using `field` and `order` (`ASC` or `DESC`). Other fields, including `count`, return a `400 Bad Request` error. Default sort is by `eventTime` descending. Paging uses `offset` and `pageSize`. See [`Pagination`](./pagination.md).
+
+### Options
 
 The `options` object controls response performance and metadata behavior.
 
 | Option | Values | Default | Description |
 | --- | --- | --- | --- |
 | `needTotals` | `"true"`, `"false"` | `"true"` | Include total row count in the response pagination object. Set to `"false"` to skip the COUNT query for faster responses on large datasets. |
-| `timeZone` | `"UTC"`, `"ORTZ"` | `"UTC"` | Timezone for `eventTime` filter values. `ORTZ` converts filter values from the org’s configured timezone to UTC server-side. |
-| `metadata` | `"none"`, `"latest"`, `"snapshot"` | `"none"` | Controls entity metadata in change detail responses. `"none"` returns no metadata. `"latest"` joins current entity metadata. `"snapshot"` uses metadata captured at the time of the event. |
+| `timeZone` | `"UTC"`, `"ORTZ"` | `"UTC"` | Timezone for `eventTime` filter values. `ORTZ` converts filter values from the org’s configured timezone (the `timezone` field on [`Org`](./org.md)) to UTC server-side. |
+| `metadata` | `"none"`, `"latest"`, `"snapshot"` | `"snapshot"` | Controls entity metadata in each row’s `metas` entries. `"none"` returns no metadata. `"latest"` joins current entity metadata. `"snapshot"` uses metadata captured at the time of the event. |
 
 ## Payload Examples
 
@@ -97,7 +101,6 @@ POST /v1/change-history/query
 
 ```json
 {
- "dataType": "AuditSummary",
  "pagination": {
    "offset": 0,
    "pageSize": 50,
@@ -140,7 +143,7 @@ POST /v1/change-history/query
 
 **Filter by Event Type**:
 
-Query all entity updates (no creations or deletions) over a 30-day window.
+Query ad group and keyword updates (no creations or deletions) over a 30-day window.
 
 ### Request
 
@@ -155,6 +158,14 @@ POST /v1/change-history/query
      "value": [
        "2025-02-01",
        "2025-03-01"
+     ]
+   },
+   {
+     "field": "entityType",
+     "operator": "IN",
+     "value": [
+       "AdGroup",
+       "Keyword"
      ]
    },
    {
@@ -179,7 +190,6 @@ POST /v1/change-history/query
 
 ```json
 {
- "dataType": "AuditSummary",
  "pagination": {
    "offset": 0,
    "pageSize": 100,
@@ -212,7 +222,7 @@ POST /v1/change-history/query
 
 **Filter by User Type**:
 
-Audit all changes made via the API (`CUSTOMER_API`) across all entity types for a single day.
+Audit changes made via the API (`CUSTOMER_API`) to campaigns, ad groups, keywords, and ads for a single day.
 
 ### Request
 
@@ -227,6 +237,16 @@ POST /v1/change-history/query
      "value": [
        "2025-03-15",
        "2025-03-16"
+     ]
+   },
+   {
+     "field": "entityType",
+     "operator": "IN",
+     "value": [
+       "Campaign",
+       "AdGroup",
+       "Keyword",
+       "Ad"
      ]
    },
    {
@@ -252,7 +272,6 @@ POST /v1/change-history/query
 
 ```json
 {
- "dataType": "AuditSummary",
  "pagination": {
    "offset": 0,
    "pageSize": 100,
@@ -345,7 +364,6 @@ POST /v1/change-history/query
 
 ```json
 {
- "dataType": "AuditSummary",
  "pagination": {
    "offset": 0,
    "pageSize": 50,
@@ -420,18 +438,18 @@ An [`AuditQuery`](./auditquery.md) object specifying filter fields, sorting, pag
 
 - `200` OK (`AuditSummaryResponse`, `application/json`): Successful operation. Returns [`AuditSummaryResponse`](./auditsummaryresponse.md) (`result`: array of [`AuditSummary`](./auditsummary.md)).
 - `400` Bad Request (`Error`, `application/json`): Bad Request. Returns [`ErrorMessage`](./errormessage.md).
-- `401` Unauthorized (`Error`, `application/json`): Unauthorized.
-- `403` Forbidden (`Error`, `application/json`): Forbidden.
+- `401` Unauthorized (`Error`, `application/json`): Unauthorized. See [Managing Ad Accounts and API Access](./access-overview.md) for how to obtain and send a bearer token.
+- `403` Forbidden (`Error`, `application/json`): Forbidden. Check the `X-AP-Context` header and your role. See [Managing Ad Accounts and API Access](./access-overview.md).
 - `404` Not Found (`Error`, `application/json`): Not Found. Returns [`ErrorMessage`](./errormessage.md).
-- `429` Too Many Requests (`Error`, `application/json`): Rate Limit Exceeded. Returns [`ErrorMessage`](./errormessage.md).
+- `429` Too Many Requests (`Error`, `application/json`): Rate Limit Exceeded. Returns [`ErrorMessage`](./errormessage.md). See [Applying Rate Limits](./rate-limits.md) for the headers and backoff strategy.
 - `500` Internal Server Error (`Error`, `application/json`): Internal Server Error. Returns [`ErrorMessage`](./errormessage.md).
 
 ## See Also
 
 - [Get Change History Detail](./get-change-details-by-detailid.md)
-  Retrieve field-level before and after values for a single entity change by its detail ID.
+  Retrieve field-level before and after values for a single entity change.
 
 
 ---
 
-*[View on Apple Developer](https://developer.apple.com/documentation/apple-ads-platform-api/query-audit-summary-_-grouped-by-transaction)*
+*[View on Apple Developer](https://developer.apple.com/documentation/apple-ads-platform-api/query-audit-summary-grouped-by-transaction)*

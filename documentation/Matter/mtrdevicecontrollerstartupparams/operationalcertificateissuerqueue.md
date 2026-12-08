@@ -4,6 +4,8 @@
 **Kind**: property  
 **Role**: Instance Property
 
+The dispatch queue on which operationalCertificateIssuer should be called. Allowed to be nil if and only if operationalCertificateIssuer is nil.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+

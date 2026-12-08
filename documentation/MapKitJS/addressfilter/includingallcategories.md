@@ -12,7 +12,7 @@ A value that includes all address categories.
 ## Declaration
 
 ```
-static includingAllCategories: () => AddressFilter;
+static includingAllCategories: AddressFilter;
 ```
 
 ## See Also

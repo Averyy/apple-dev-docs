@@ -23,7 +23,7 @@ object PrivacyPreferencesPolicyControl.Services
 
 ## Properties
 
-- `Accessibility` ([PrivacyPreferencesPolicyControl.Services.Identity]) *(deprecated)*: Specifies the policies for the app via the Accessibility subsystem. In macOS 27.0, the device shows a non-blocking notification for each application when this setting is applied, and it allows the user to make changes to the setting in the System Settings app.
+- `Accessibility` ([PrivacyPreferencesPolicyControl.Services.Identity]) *(deprecated)*: Specifies the policies for the app via the Accessibility subsystem. In macOS 27.0, the device shows a non-blocking notification for each application when this setting is applied, and it allows the user to make changes to the setting in the System Settings app. In macOS 27.3, the device shows a non-blocking notification for each application when this setting is applied, and it allows the user to make changes to the setting in the System Settings app.
 
   Deprecated: use the `Privacy` key in the declarative management `com.apple.configuration.app.settings` configuration.
 

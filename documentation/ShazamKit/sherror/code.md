@@ -72,6 +72,7 @@ enum SHErrorCode : NSInteger;
 ## See Also
 
 ### Inspecting an error
+- [static var errorDomain: String](./errordomain.md)
 - [Error Constants](../error-constants.md)
   Error code constants for framework operations.
 

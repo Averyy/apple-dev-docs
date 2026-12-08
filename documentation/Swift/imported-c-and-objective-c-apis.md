@@ -26,6 +26,8 @@ You can access and use pieces of code written in C and Objective-C from within y
 - [Using Imported Protocol-Qualified Classes in Swift](./using-imported-protocol-qualified-classes-in-swift.md)
   Learn how imported Objective-C protocol-qualified classes and metaclasses are represented.
 ### C APIs
+- [Customizing Your C Code for Swift](./customizing-your-c-code-for-swift.md)
+  Use the `CF_SWIFT_NAME` macro to group functions that have related behavior.
 - [Using Imported C Structs and Unions in Swift](./using-imported-c-structs-and-unions-in-swift.md)
   Learn how Swift represents imported C structures and unions, including types with bitfields and unnamed fields.
 - [Using Imported C Functions in Swift](./using-imported-c-functions-in-swift.md)
@@ -35,19 +37,15 @@ You can access and use pieces of code written in C and Objective-C from within y
 
 ## See Also
 
-### Language Interoperability with Objective-C and C
-- [Objective-C and C Code Customization](./objective-c-and-c-code-customization.md)
-  Apply macros to your Objective-C APIs to customize how they’re imported into Swift.
+### Language interoperability with Objective-C and C
 - [Migrating Your Objective-C Code to Swift](./migrating-your-objective-c-code-to-swift.md)
   Learn the recommended steps to migrate your code.
+- [Objective-C interoperability](./objective-c-interoperability.md)
+  Apply distinct Objective-C features in your Swift code.
+- [Objective-C and C Code Customization](./objective-c-and-c-code-customization.md)
+  Apply macros to your Objective-C APIs to customize how they’re imported into Swift.
 - [Cocoa Design Patterns](./cocoa-design-patterns.md)
   Adopt and interoperate with Cocoa design patterns in your Swift apps.
-- [Handling Dynamically Typed Methods and Objects in Swift](./handling-dynamically-typed-methods-and-objects-in-swift.md)
-  Cast instances of the Objective-C `id` type to a specific Swift type.
-- [Using Objective-C Runtime Features in Swift](./using-objective-c-runtime-features-in-swift.md)
-  Use selectors and key paths to interact with dynamic Objective-C APIs.
-- [Calling Objective-C APIs Asynchronously](./calling-objective-c-apis-asynchronously.md)
-  Learn how functions and methods that take a completion handler are converted to Swift asynchronous functions.
 
 
 ---

@@ -28,7 +28,9 @@ class MTRUnitTestingClusterTestListInt8UArgumentRequestParams
 ### Instance Properties
 - [var arg1: [Any]](./mtrunittestingclustertestlistint8uargumentrequestparams/arg1.md)
 - [var serverSideProcessingTimeout: NSNumber?](./mtrunittestingclustertestlistint8uargumentrequestparams/serversideprocessingtimeout.md)
+  Controls how much time, in seconds, we will allow for the server to process the command.
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrunittestingclustertestlistint8uargumentrequestparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 
 ## Relationships
 

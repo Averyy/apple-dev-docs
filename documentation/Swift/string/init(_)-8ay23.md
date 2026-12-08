@@ -40,6 +40,8 @@ init(_ scalar: Unicode.Scalar)
   Creates a new string that contains the specified number of characters from the given C array of UTF-16 code units.
 - [init<C, Encoding>(decoding: C, as: Encoding.Type)](./init%28decoding,as%29.md)
   Creates a string from the given Unicode code units in the specified encoding.
+- [init(copying: UTF8Span)](./init%28copying%29.md)
+  Creates a new string, copying the specified code units.
 
 
 ---

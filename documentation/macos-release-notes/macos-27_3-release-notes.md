@@ -1,4 +1,4 @@
-# macOS 27.3 Golden Gate Beta 3 Release Notes
+# macOS 27.3 Golden Gate RC Release Notes
 
 **Framework**: macOS Release Notes  
 **Role**: Article
@@ -7,7 +7,7 @@ Update your apps to use new features, and test your apps against API changes.
 
 ## Overview
 
-The macOS 27.3 SDK provides support to develop apps for Mac computers running macOS 27.3 Golden Gate beta 3. The SDK comes bundled with Xcode 27.3. For information on the compatibility requirements for Xcode 27.3, see [Xcode 27.3 Release Notes](../Xcode-Release-Notes/xcode-27_3-release-notes.md).
+The macOS 27.3 SDK provides support to develop apps for Mac computers running macOS 27.3 Golden Gate RC. The SDK comes bundled with Xcode 27.3. For information on the compatibility requirements for Xcode 27.3, see [Xcode 27.3 Release Notes](../Xcode-Release-Notes/xcode-27_3-release-notes.md).
 
 ### App Intents
 
@@ -15,17 +15,17 @@ The macOS 27.3 SDK provides support to develop apps for Mac computers running ma
 
 - The Video schema domain is now available for apps to integrate with Siri AI on tvOS, iOS, macOS, and visionOS. (189805051)
 
-### Apple Video Podcasts in the TV App
+### Apple Video Podcasts in the Apple TV app
 
 #### New Features
 
 - Apple Video Podcasts are now available in the Apple TV app. Watch full episodes of your favorite video podcasts, and pick up where you left off from Apple Podcasts. (192370477)
 
-### CoreImage
+### Core Image
 
 #### New Features
 
-- CIRAWFilter now relies on resources that aren’t included with the operating system. To download them, use the `downloadresources` and `downloadallresources` methods of CIRAWFilter. (190766743)
+- `CIRAWFilter` now relies on resources that aren’t included with the operating system. To download them, use the `downloadresources` and `downloadallresources` methods of `CIRAWFilter`. (190766743)
 
 ### DriverKit
 
@@ -63,12 +63,12 @@ The macOS 27.3 SDK provides support to develop apps for Mac computers running ma
 
   - A split of Device Control and Data Access into two settings: (1) System & App Protection Override, and (2) Accessibility
   - A single method for granting permissions by selecting the requesting app from a list
-  - Guidance to encourage users to grant access to just the specific apps (for System & App Protection Override) or folders (for Full Disk Access) that are required for their workflows
-  - Increased visibility into the wide range of data apps will receive access to or control over if full permissions are granted
+  - Guidance to encourage users to grant access to only the specific apps (for System & App Protection Override) or folders (for Full Disk Access) that are required for their workflows
+  - Increased visibility into the wide range of data apps receive access to or control over if full permissions are granted
   - The option for users to configure apps to ask every time they require access
   - A transparency indicator when a requesting app is controlling another app using System & App Protection Override
 
-  You should be prepared to adjust how you onboard users and make sure apps can gracefully handle having access to only a limited set of folders or apps when utilizing these APIs. Users will see these updates when approving new app permission requests. All app permissions previously granted by users will remain in effect.
+  You should be prepared to adjust how you onboard users and make sure apps can gracefully handle having access to only a limited set of folders or apps when utilizing these APIs. Users see these updates when approving new app permission requests. All app permissions previously granted by users remain in effect.
 
   If your apps use Full Disk Access for disk backup, or the new Accessibility settings to provide assistive technologies, you can request entitlements to deliver the same experience for new installations that they offered before macOS 27.3. Currently, known apps aren’t affected and will keep the same experience without an entitlement. Additional entitlement details will be available soon. (192585326)
 
@@ -104,7 +104,7 @@ The macOS 27.3 SDK provides support to develop apps for Mac computers running ma
 
 #### Known Issues
 
-- Testing the Siri AI Developer Preview requires iOS, iPadOS, macOS, or visionOS 27.3 or later, on a device that supports Apple Intelligence, in a region where Apple Intelligence and Siri AI are available. On a device that meets these requirements, the Developer Preview is available for your app when you do either of the following:
+- The Siri AI Developer Preview is available for testing on devices that support Apple Intelligence running iOS, iPadOS, macOS, or visionOS 27.3 or later, in regions where Apple Intelligence and Siri AI are available. On a qualifying device, the Developer Preview is available for your app when you do either of the following:
 
   - Build your app with Xcode, sign it with a development profile, and run it on the device.
   - Distribute your app to internal testers in TestFlight.

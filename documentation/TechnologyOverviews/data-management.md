@@ -10,7 +10,7 @@ Your app’s data drives everything you do, and Apple frameworks provide the typ
 
 [Read about the standard types and processes](./standard-data-types-and-processes.md)
 
-All apps use integers, floating-point numbers, strings, URLs, collections, and other primitive types to store data. When you use [Swift Standard Library](../Swift/swift-standard-library.md) and the [Foundation](../Foundation/Foundation.md) framework, you get object-oriented versions of these types that work on all Apple platforms. These types also support security and convenience features that make them easier to use in your code.
+All apps use integers, floating-point numbers, strings, URLs, collections, and other primitive types to store data. When you use https://developer.apple.com/documentation/swift/swift-standard-library and the [Foundation](../Foundation/Foundation.md) framework, you get object-oriented versions of these types that work on all Apple platforms. These types also support security and convenience features that make them easier to use in your code.
 
 - Create types as mutable or immutable to match your planned usage.
 - Serialize types and data structures to a binary format that you can write to disk.

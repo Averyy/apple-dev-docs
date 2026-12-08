@@ -29,6 +29,12 @@ A `MutableSpan` over the elements of this array.
 
 > **Complexity**: O(1) when the array’s storage is uniquely referenced, O(*n*) otherwise.
 
+## See Also
+
+### Working with Spans
+- [var span: Span<Element>](./span.md)
+  A span over the elements of this array.
+
 
 ---
 

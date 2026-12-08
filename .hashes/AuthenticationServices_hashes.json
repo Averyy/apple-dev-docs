@@ -3346,35 +3346,35 @@
     },
     "https://developer.apple.com/documentation/authenticationservices/asdeliveredverificationcodesmanager": {
       "file_path": "documentation/AuthenticationServices/asdeliveredverificationcodesmanager.md",
-      "hash": "8dc1e46338ffb84eda1663d8479ea9041f9402752c7e355b644f82b4ac0b0f39"
+      "hash": "9c56a7d2afa4f413fd002c3f14962c03a9d751205936f636c590fdda7291c19e"
     },
     "https://developer.apple.com/documentation/authenticationservices/asdeliveredverificationcodesmanager/accountrecordforsetup": {
       "file_path": "documentation/AuthenticationServices/asdeliveredverificationcodesmanager/accountrecordforsetup.md",
-      "hash": "32f62ac24a9afda561b9d5beef0259a1df48487bb16a11b9ff654c6f7c2a17a2"
+      "hash": "e9fb6beca30e66f4ff4df4a24e5bb0fc390cbd03cab4f001c1673933ca2f459d"
     },
     "https://developer.apple.com/documentation/authenticationservices/asdeliveredverificationcodesmanager/accountrecordforsetup/contactmethod-swift.enum": {
       "file_path": "documentation/AuthenticationServices/asdeliveredverificationcodesmanager/accountrecordforsetup/contactmethod-swift.enum.md",
-      "hash": "ad6ad1c26f02e37b53beb6c71df98c31d2929b1251fc35719031044a968c64eb"
+      "hash": "e227f062e01556c659b8add1d82203fb7a25382cf5a43d07571f2fc9e6f6889f"
     },
     "https://developer.apple.com/documentation/authenticationservices/asdeliveredverificationcodesmanager/accountrecordforsetup/contactmethod-swift.enum/email(_:)": {
       "file_path": "documentation/AuthenticationServices/asdeliveredverificationcodesmanager/accountrecordforsetup/contactmethod-swift.enum/email(_).md",
-      "hash": "30cbdc804232180572b96b17b443523d5f254a3999f26248061be6a43470b4fb"
+      "hash": "c66f64335872cb3d1fb75eb6b0fb5382579137680e77fd8c11da519fad9c38ef"
     },
     "https://developer.apple.com/documentation/authenticationservices/asdeliveredverificationcodesmanager/accountrecordforsetup/contactmethod-swift.property": {
       "file_path": "documentation/AuthenticationServices/asdeliveredverificationcodesmanager/accountrecordforsetup/contactmethod-swift.property.md",
-      "hash": "cd027e7ccab4e9ca45acb44f375c4bc89e57e7f9e0972e8861cd741649e7aa60"
+      "hash": "64fdf4dcf01ab9d544bcfb040d05018652b4f61eb258c6fc18c6b870e69a6e3c"
     },
     "https://developer.apple.com/documentation/authenticationservices/asdeliveredverificationcodesmanager/accountrecordforsetup/init(contactmethod:user:serviceidentifier:)": {
       "file_path": "documentation/AuthenticationServices/asdeliveredverificationcodesmanager/accountrecordforsetup/init(contactmethod,user,serviceidentifier).md",
-      "hash": "84982f27c331dd348625245ce129c2de60fb681d6dab35ecdc2c01b8afe7a880"
+      "hash": "ba1775a133c1eae799ff3c9675b018da5ba86cf755cf1cc104ce9b54531d4a2f"
     },
     "https://developer.apple.com/documentation/authenticationservices/asdeliveredverificationcodesmanager/accountrecordforsetup/serviceidentifier": {
       "file_path": "documentation/AuthenticationServices/asdeliveredverificationcodesmanager/accountrecordforsetup/serviceidentifier.md",
-      "hash": "17e83d0fc2bd6e270715c07f65a7e206c2b39d1ba2791c8a77f8f51752b75987"
+      "hash": "6e523267bdbe000517148be32425380ddf3a61f0073f7cb5bdca2595f7d39e5d"
     },
     "https://developer.apple.com/documentation/authenticationservices/asdeliveredverificationcodesmanager/accountrecordforsetup/user": {
       "file_path": "documentation/AuthenticationServices/asdeliveredverificationcodesmanager/accountrecordforsetup/user.md",
-      "hash": "6550021495df23299d5207bcbe82f3acd7aa0feb277b13f7b8e3630dab54c506"
+      "hash": "03aa8babb1cb7057cea614f6aeb8b40358df105c8b789c4994418d76a1c437aa"
     },
     "https://developer.apple.com/documentation/authenticationservices/asdeliveredverificationcodesmanager/consumeonetimecode(_:)": {
       "file_path": "documentation/AuthenticationServices/asdeliveredverificationcodesmanager/consumeonetimecode(_).md",
@@ -3394,23 +3394,23 @@
     },
     "https://developer.apple.com/documentation/authenticationservices/asdeliveredverificationcodesmanager/presentaccountstosetup(_:reason:anchor:)-7e3ja": {
       "file_path": "documentation/AuthenticationServices/asdeliveredverificationcodesmanager/presentaccountstosetup(_,reason,anchor)-7e3ja.md",
-      "hash": "ace8e11c73a3e23e9f77d0791e7b4ef93d17c1e2e9528f37e62cd10fd1d891f2"
+      "hash": "ddadf15d43c654b0626f619e40c42c1adeac6e1f66f0b211eaeee23099f3d926"
     },
     "https://developer.apple.com/documentation/authenticationservices/asdeliveredverificationcodesmanager/presentaccountstosetup(_:reason:anchor:)-8utoh": {
       "file_path": "documentation/AuthenticationServices/asdeliveredverificationcodesmanager/presentaccountstosetup(_,reason,anchor)-8utoh.md",
-      "hash": "8f6ee2389544bd32f06216dd1101b4991562301cebfde7b3b8b9b377b4cee80f"
+      "hash": "dada35fff2ed05a7d8c4929142bc81060513cb94a63596affb382a37bce2e460"
     },
     "https://developer.apple.com/documentation/authenticationservices/asdeliveredverificationcodesmanager/setupreason": {
       "file_path": "documentation/AuthenticationServices/asdeliveredverificationcodesmanager/setupreason.md",
-      "hash": "5f4af49b8f794ee43defaa1a3936c9df5b61d5ba33a4f7e7b4a63aa55c6da7c1"
+      "hash": "e65b83b36daaf892b67d2d7eff20c2519bb1403c28829ca6ceda7c1c5447aa5e"
     },
     "https://developer.apple.com/documentation/authenticationservices/asdeliveredverificationcodesmanager/setupreason/passwordchange": {
       "file_path": "documentation/AuthenticationServices/asdeliveredverificationcodesmanager/setupreason/passwordchange.md",
-      "hash": "746cf18ddebdd83608e50026701ab05c4afcc07e6b4178d362e4bc42f2790a9c"
+      "hash": "f44fc8fdbc1e115f0f39404f0f7a4c381651380dcc7e8f86f0f7b1a3451e7fd3"
     },
     "https://developer.apple.com/documentation/authenticationservices/asdeliveredverificationcodesmanager/setupreason/signin": {
       "file_path": "documentation/AuthenticationServices/asdeliveredverificationcodesmanager/setupreason/signin.md",
-      "hash": "845903bc5b16c79d3552613ad01d4101255b46a91543cde9a9a4564a3ec486dc"
+      "hash": "9a7cfaa32e6cc1ca245b672ca5d134db2211037cec99fc891d6354e25d7f8805"
     },
     "https://developer.apple.com/documentation/authenticationservices/asdeliveredverificationcodesmanager/verificationerror": {
       "file_path": "documentation/AuthenticationServices/asdeliveredverificationcodesmanager/verificationerror.md",
@@ -5686,11 +5686,11 @@
     },
     "https://developer.apple.com/documentation/authenticationservices/deliveredverificationcodesmanager": {
       "file_path": "documentation/AuthenticationServices/deliveredverificationcodesmanager.md",
-      "hash": "efba09949bc0a10db40e8e7cbf623499536e2fc37a5d3ee9d6213ec67dc43573"
+      "hash": "4e3392123c5d2b64cef56cf91342ac345c5d4328a120bc91b1900409771efe1a"
     },
     "https://developer.apple.com/documentation/authenticationservices/deliveredverificationcodesmanager/accountrecordforsetup": {
       "file_path": "documentation/AuthenticationServices/deliveredverificationcodesmanager/accountrecordforsetup.md",
-      "hash": "61ff1b99c04d6004f5c143c023478603deb64fab6b84c1af6443410cdef74e43"
+      "hash": "eb6692ce7f853d598434238f7d647d8e95e8735a2adbf8d4aa0ca5efc28dbf9a"
     },
     "https://developer.apple.com/documentation/authenticationservices/deliveredverificationcodesmanager/consumeonetimecode(_:)": {
       "file_path": "documentation/AuthenticationServices/deliveredverificationcodesmanager/consumeonetimecode(_).md",
@@ -5702,11 +5702,11 @@
     },
     "https://developer.apple.com/documentation/authenticationservices/deliveredverificationcodesmanager/presentaccountstosetup(_:reason:)": {
       "file_path": "documentation/AuthenticationServices/deliveredverificationcodesmanager/presentaccountstosetup(_,reason).md",
-      "hash": "536ad396ab88a2d8ed4c3403c959d761c952afa5d10443e5b0e439043091f2e6"
+      "hash": "53e7463a245eb0f687942b4cae7274949eef6527b6dc1a04981289e4d8401dc1"
     },
     "https://developer.apple.com/documentation/authenticationservices/deliveredverificationcodesmanager/setupreason": {
       "file_path": "documentation/AuthenticationServices/deliveredverificationcodesmanager/setupreason.md",
-      "hash": "d1713ba30a9ef2a7571b621bbdd9220c04adff17c7fb713d75b78bb00674f040"
+      "hash": "5ec8dc64d78ae3d23155ddcd3d8696d01806f0485429232ac9855f45fcdecd45"
     },
     "https://developer.apple.com/documentation/authenticationservices/deliveredverificationcodesmanager/verificationerror": {
       "file_path": "documentation/AuthenticationServices/deliveredverificationcodesmanager/verificationerror.md",
@@ -9222,35 +9222,35 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/authenticationservices/asdeliveredverificationcodesmanager.json": {
       "file_path": "documentation/AuthenticationServices/asdeliveredverificationcodesmanager.md",
-      "hash": "8dc1e46338ffb84eda1663d8479ea9041f9402752c7e355b644f82b4ac0b0f39"
+      "hash": "9c56a7d2afa4f413fd002c3f14962c03a9d751205936f636c590fdda7291c19e"
     },
     "https://developer.apple.com/tutorials/data/documentation/authenticationservices/asdeliveredverificationcodesmanager/accountrecordforsetup.json": {
       "file_path": "documentation/AuthenticationServices/asdeliveredverificationcodesmanager/accountrecordforsetup.md",
-      "hash": "32f62ac24a9afda561b9d5beef0259a1df48487bb16a11b9ff654c6f7c2a17a2"
+      "hash": "e9fb6beca30e66f4ff4df4a24e5bb0fc390cbd03cab4f001c1673933ca2f459d"
     },
     "https://developer.apple.com/tutorials/data/documentation/authenticationservices/asdeliveredverificationcodesmanager/accountrecordforsetup/contactmethod-swift.enum.json": {
       "file_path": "documentation/AuthenticationServices/asdeliveredverificationcodesmanager/accountrecordforsetup/contactmethod-swift.enum.md",
-      "hash": "ad6ad1c26f02e37b53beb6c71df98c31d2929b1251fc35719031044a968c64eb"
+      "hash": "e227f062e01556c659b8add1d82203fb7a25382cf5a43d07571f2fc9e6f6889f"
     },
     "https://developer.apple.com/tutorials/data/documentation/authenticationservices/asdeliveredverificationcodesmanager/accountrecordforsetup/contactmethod-swift.enum/email(_:).json": {
       "file_path": "documentation/AuthenticationServices/asdeliveredverificationcodesmanager/accountrecordforsetup/contactmethod-swift.enum/email(_).md",
-      "hash": "30cbdc804232180572b96b17b443523d5f254a3999f26248061be6a43470b4fb"
+      "hash": "c66f64335872cb3d1fb75eb6b0fb5382579137680e77fd8c11da519fad9c38ef"
     },
     "https://developer.apple.com/tutorials/data/documentation/authenticationservices/asdeliveredverificationcodesmanager/accountrecordforsetup/contactmethod-swift.property.json": {
       "file_path": "documentation/AuthenticationServices/asdeliveredverificationcodesmanager/accountrecordforsetup/contactmethod-swift.property.md",
-      "hash": "cd027e7ccab4e9ca45acb44f375c4bc89e57e7f9e0972e8861cd741649e7aa60"
+      "hash": "64fdf4dcf01ab9d544bcfb040d05018652b4f61eb258c6fc18c6b870e69a6e3c"
     },
     "https://developer.apple.com/tutorials/data/documentation/authenticationservices/asdeliveredverificationcodesmanager/accountrecordforsetup/init(contactmethod:user:serviceidentifier:).json": {
       "file_path": "documentation/AuthenticationServices/asdeliveredverificationcodesmanager/accountrecordforsetup/init(contactmethod,user,serviceidentifier).md",
-      "hash": "84982f27c331dd348625245ce129c2de60fb681d6dab35ecdc2c01b8afe7a880"
+      "hash": "ba1775a133c1eae799ff3c9675b018da5ba86cf755cf1cc104ce9b54531d4a2f"
     },
     "https://developer.apple.com/tutorials/data/documentation/authenticationservices/asdeliveredverificationcodesmanager/accountrecordforsetup/serviceidentifier.json": {
       "file_path": "documentation/AuthenticationServices/asdeliveredverificationcodesmanager/accountrecordforsetup/serviceidentifier.md",
-      "hash": "17e83d0fc2bd6e270715c07f65a7e206c2b39d1ba2791c8a77f8f51752b75987"
+      "hash": "6e523267bdbe000517148be32425380ddf3a61f0073f7cb5bdca2595f7d39e5d"
     },
     "https://developer.apple.com/tutorials/data/documentation/authenticationservices/asdeliveredverificationcodesmanager/accountrecordforsetup/user.json": {
       "file_path": "documentation/AuthenticationServices/asdeliveredverificationcodesmanager/accountrecordforsetup/user.md",
-      "hash": "6550021495df23299d5207bcbe82f3acd7aa0feb277b13f7b8e3630dab54c506"
+      "hash": "03aa8babb1cb7057cea614f6aeb8b40358df105c8b789c4994418d76a1c437aa"
     },
     "https://developer.apple.com/tutorials/data/documentation/authenticationservices/asdeliveredverificationcodesmanager/consumeonetimecode(_:).json": {
       "file_path": "documentation/AuthenticationServices/asdeliveredverificationcodesmanager/consumeonetimecode(_).md",
@@ -9270,23 +9270,23 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/authenticationservices/asdeliveredverificationcodesmanager/presentaccountstosetup(_:reason:anchor:)-7e3ja.json": {
       "file_path": "documentation/AuthenticationServices/asdeliveredverificationcodesmanager/presentaccountstosetup(_,reason,anchor)-7e3ja.md",
-      "hash": "ace8e11c73a3e23e9f77d0791e7b4ef93d17c1e2e9528f37e62cd10fd1d891f2"
+      "hash": "ddadf15d43c654b0626f619e40c42c1adeac6e1f66f0b211eaeee23099f3d926"
     },
     "https://developer.apple.com/tutorials/data/documentation/authenticationservices/asdeliveredverificationcodesmanager/presentaccountstosetup(_:reason:anchor:)-8utoh.json": {
       "file_path": "documentation/AuthenticationServices/asdeliveredverificationcodesmanager/presentaccountstosetup(_,reason,anchor)-8utoh.md",
-      "hash": "8f6ee2389544bd32f06216dd1101b4991562301cebfde7b3b8b9b377b4cee80f"
+      "hash": "dada35fff2ed05a7d8c4929142bc81060513cb94a63596affb382a37bce2e460"
     },
     "https://developer.apple.com/tutorials/data/documentation/authenticationservices/asdeliveredverificationcodesmanager/setupreason.json": {
       "file_path": "documentation/AuthenticationServices/asdeliveredverificationcodesmanager/setupreason.md",
-      "hash": "5f4af49b8f794ee43defaa1a3936c9df5b61d5ba33a4f7e7b4a63aa55c6da7c1"
+      "hash": "e65b83b36daaf892b67d2d7eff20c2519bb1403c28829ca6ceda7c1c5447aa5e"
     },
     "https://developer.apple.com/tutorials/data/documentation/authenticationservices/asdeliveredverificationcodesmanager/setupreason/passwordchange.json": {
       "file_path": "documentation/AuthenticationServices/asdeliveredverificationcodesmanager/setupreason/passwordchange.md",
-      "hash": "746cf18ddebdd83608e50026701ab05c4afcc07e6b4178d362e4bc42f2790a9c"
+      "hash": "f44fc8fdbc1e115f0f39404f0f7a4c381651380dcc7e8f86f0f7b1a3451e7fd3"
     },
     "https://developer.apple.com/tutorials/data/documentation/authenticationservices/asdeliveredverificationcodesmanager/setupreason/signin.json": {
       "file_path": "documentation/AuthenticationServices/asdeliveredverificationcodesmanager/setupreason/signin.md",
-      "hash": "845903bc5b16c79d3552613ad01d4101255b46a91543cde9a9a4564a3ec486dc"
+      "hash": "9a7cfaa32e6cc1ca245b672ca5d134db2211037cec99fc891d6354e25d7f8805"
     },
     "https://developer.apple.com/tutorials/data/documentation/authenticationservices/asdeliveredverificationcodesmanager/verificationerror.json": {
       "file_path": "documentation/AuthenticationServices/asdeliveredverificationcodesmanager/verificationerror.md",
@@ -11562,11 +11562,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/authenticationservices/deliveredverificationcodesmanager.json": {
       "file_path": "documentation/AuthenticationServices/deliveredverificationcodesmanager.md",
-      "hash": "efba09949bc0a10db40e8e7cbf623499536e2fc37a5d3ee9d6213ec67dc43573"
+      "hash": "4e3392123c5d2b64cef56cf91342ac345c5d4328a120bc91b1900409771efe1a"
     },
     "https://developer.apple.com/tutorials/data/documentation/authenticationservices/deliveredverificationcodesmanager/accountrecordforsetup.json": {
       "file_path": "documentation/AuthenticationServices/deliveredverificationcodesmanager/accountrecordforsetup.md",
-      "hash": "61ff1b99c04d6004f5c143c023478603deb64fab6b84c1af6443410cdef74e43"
+      "hash": "eb6692ce7f853d598434238f7d647d8e95e8735a2adbf8d4aa0ca5efc28dbf9a"
     },
     "https://developer.apple.com/tutorials/data/documentation/authenticationservices/deliveredverificationcodesmanager/consumeonetimecode(_:).json": {
       "file_path": "documentation/AuthenticationServices/deliveredverificationcodesmanager/consumeonetimecode(_).md",
@@ -11578,11 +11578,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/authenticationservices/deliveredverificationcodesmanager/presentaccountstosetup(_:reason:).json": {
       "file_path": "documentation/AuthenticationServices/deliveredverificationcodesmanager/presentaccountstosetup(_,reason).md",
-      "hash": "536ad396ab88a2d8ed4c3403c959d761c952afa5d10443e5b0e439043091f2e6"
+      "hash": "53e7463a245eb0f687942b4cae7274949eef6527b6dc1a04981289e4d8401dc1"
     },
     "https://developer.apple.com/tutorials/data/documentation/authenticationservices/deliveredverificationcodesmanager/setupreason.json": {
       "file_path": "documentation/AuthenticationServices/deliveredverificationcodesmanager/setupreason.md",
-      "hash": "d1713ba30a9ef2a7571b621bbdd9220c04adff17c7fb713d75b78bb00674f040"
+      "hash": "5ec8dc64d78ae3d23155ddcd3d8696d01806f0485429232ac9855f45fcdecd45"
     },
     "https://developer.apple.com/tutorials/data/documentation/authenticationservices/deliveredverificationcodesmanager/verificationerror.json": {
       "file_path": "documentation/AuthenticationServices/deliveredverificationcodesmanager/verificationerror.md",

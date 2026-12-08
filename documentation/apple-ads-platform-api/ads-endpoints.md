@@ -52,7 +52,6 @@ When `systemStatus` is `NOT_RUNNING`, the system populates the `systemStatusReas
 | `CREATIVE_SET_UNSUPPORTED` | The current placement doesn’t support the associated ad creative type. |
 | `CREATIVE_INVALID` | The associated ad creative is invalid and can’t serve. |
 | `CREATIVE_PENDING` | The associated ad creative is pending validation or Apple review. |
-| `CREATIVE_LOCALE_INCOMPATIBLE` | The ad creative locale doesn’t match the targeted market. |
 | `PRODUCT_PAGE_DELETED` | **App Store-specific.** The developer deleted the linked product page in App Store Connect. |
 | `PRODUCT_PAGE_HIDDEN` | **App Store-specific.** The developer hid the linked product page in App Store Connect. |
 | `PRODUCT_PAGE_INCOMPATIBLE` | **App Store-specific.** The product page is incompatible with the current campaign configuration. |

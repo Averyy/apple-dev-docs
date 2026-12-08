@@ -22,6 +22,10 @@ class CPContactTemplate
 @interface CPContactTemplate : CPTemplate
 ```
 
+## Mentions
+
+- [Configuring your app’s navigation bar content](./configuring-your-apps-navigation-bar-content.md)
+
 ## Overview
 
 The contact template can provide up to four contextual actions a user can invoke. For example, you might have an action that provides directions to the contact’s address.

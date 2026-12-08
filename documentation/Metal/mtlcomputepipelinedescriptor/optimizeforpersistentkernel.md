@@ -32,6 +32,14 @@ This property can’t be `true` when [`forwardProgressUsage`](./forwardprogressu
 
 The default value is `false`.
 
+## See Also
+
+### Configuring compute pass progress settings
+- [var forwardProgressUsage: MTLForwardProgressUsage](./forwardprogressusage.md)
+  A scheduling strategy for code that blocks across SIMD groups.
+- [var contentionRelief: MTLContentionRelief](./contentionrelief.md)
+  A contention relief strategy the compiler applies to the pipeline.
+
 
 ---
 

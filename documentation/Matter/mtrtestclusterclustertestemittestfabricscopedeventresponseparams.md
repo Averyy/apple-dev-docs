@@ -29,6 +29,7 @@ class MTRTestClusterClusterTestEmitTestFabricScopedEventResponseParams
 
 ### Instance Properties
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrtestclusterclustertestemittestfabricscopedeventresponseparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 - [var value: NSNumber](./mtrtestclusterclustertestemittestfabricscopedeventresponseparams/value.md)
 
 ## Relationships

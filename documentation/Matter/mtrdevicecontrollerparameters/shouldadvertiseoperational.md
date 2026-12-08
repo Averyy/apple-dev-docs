@@ -4,6 +4,8 @@
 **Kind**: property  
 **Role**: Instance Property
 
+Whether the controller should advertise its operational identity.  Defaults to NO.
+
 **Availability**:
 - iOS 17.6+
 - iPadOS 17.6+

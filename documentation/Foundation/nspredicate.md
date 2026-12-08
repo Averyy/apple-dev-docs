@@ -61,20 +61,22 @@ You can also create predicates that include variables using the [`evaluate(with:
   Creates a predicate with a metadata query string.
 - [+ predicateWithFormat:](./nspredicate/predicatewithformat_.md)
   Creates and returns a new predicate formed by creating a new string with a specified format and parsing the result.
+### Validating a predicate
+- [func allowEvaluation(validator: any NSPredicateValidating) throws](./nspredicate/allowevaluation%28validator%29.md)
+- [protocol NSPredicateValidating](./nspredicatevalidating.md)
+  A protocol that defines methods for validating predicates.
+- [func allowEvaluation()](./nspredicate/allowevaluation%28%29.md)
+  Forces a securely decoded predicate to allow evaluation.
 ### Evaluating a Predicate
 - [func evaluate(with: Any?) -> Bool](./nspredicate/evaluate%28with%29.md)
   Returns a Boolean value that indicates whether the specified object matches the conditions that the predicate specifies.
 - [func evaluate(with: Any?, substitutionVariables: [String : Any]?) -> Bool](./nspredicate/evaluate%28with,substitutionvariables%29.md)
   Returns a Boolean value that indicates whether the specified object matches the conditions that the predicate specifies after substituting in the values from a specified variables dictionary.
-- [func allowEvaluation()](./nspredicate/allowevaluation%28%29.md)
-  Forces a securely decoded predicate to allow evaluation.
 ### Getting a String Representation
 - [var predicateFormat: String](./nspredicate/predicateformat.md)
   The predicate’s format string.
 ### Initializers
 - [init?(coder: NSCoder)](./nspredicate/init%28coder%29.md)
-### Instance Methods
-- [func allowEvaluation(validator: any NSPredicateValidating) throws](./nspredicate/allowevaluation%28validator%29.md)
 ### Instance Variables
 - [reserved](./nspredicate/reserved.md)
 

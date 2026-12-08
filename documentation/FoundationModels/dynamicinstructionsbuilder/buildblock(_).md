@@ -32,18 +32,14 @@ static func buildBlock<each Content>(_ contents: repeat each Content) -> TupleDy
 ## See Also
 
 ### Building dynamic instructions
-- [static func buildBlock() -> EmptyDynamicInstructions](./buildblock%28%29.md)
-  Creates a builder with an empty block.
-- [static func buildEither<TrueContent, FalseContent>(first: TrueContent) -> ConditionalDynamicInstructions<TrueContent, FalseContent>](./buildeither%28first%29.md)
-  Creates a builder with the first component.
-- [static func buildEither<TrueContent, FalseContent>(second: FalseContent) -> ConditionalDynamicInstructions<TrueContent, FalseContent>](./buildeither%28second%29.md)
-  Creates a builder with the second component.
 - [static buildExpression(_:)](./buildexpression%28_%29.md)
   Creates a builder with a list of tools expression.
 - [static func buildOptional<Content>(Content?) -> Content?](./buildoptional%28_%29.md)
   Creates a builder with an optional component.
 - [static func buildLimitedAvailability(some DynamicInstructions) -> AnyDynamicInstructions](./buildlimitedavailability%28_%29.md)
   Creates a builder with limited availability dynamic instructions.
+- [struct AnyDynamicInstructions](../anydynamicinstructions.md)
+  A dynamic instructions type that’s type-erased.
 
 
 ---

@@ -16,13 +16,22 @@ Build a travel planning app that organizes trips into collections and tracks act
 
 The Wishlist sample app helps people organize travel plans by grouping trips into seasonal collections. Within each trip, people can create activities and mark them complete as they explore. The app rewards progress with achievement badges, tracking milestones like completing a first trip or reaching an activity milestone across all adventures.
 
-The sample project demonstrates how to:
+The sample project includes two versions of the app. The SwiftUI version demonstrates how to:
 
 - Compose custom views.
 - Manage state with the [`Observable()`](../Observation/observable%28%29.md) macro.
 - Customize navigation title appearance.
 - Animate view changes.
 - Create zoom transitions to navigation destinations and between buttons and sheets.
+
+The SwiftData version demonstrates how to:
+
+- Convert observable state to schemas for persistent models.
+- Manage to-many relationships between models.
+- Write targeted database queries with the [`Predicate(_:)`](../Foundation/predicate%28_%29.md) macro.
+- Customize synchronization of view state and models with property observation.
+
+The sections below describe the SwiftUI version.
 
 ### Compose custom views
 

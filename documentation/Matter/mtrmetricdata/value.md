@@ -4,6 +4,8 @@
 **Kind**: property  
 **Role**: Instance Property
 
+Value for the metric data. The value may be nil depending on the event emitted.
+
 **Availability**:
 - iOS 17.6+
 - iPadOS 17.6+

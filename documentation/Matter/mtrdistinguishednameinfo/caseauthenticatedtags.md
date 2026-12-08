@@ -4,6 +4,8 @@
 **Kind**: property  
 **Role**: Instance Property
 
+The set of CASE Authenticated Tags contained in the DN.  Maybe be non-empty for the subject of a valid node operational certificate.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+

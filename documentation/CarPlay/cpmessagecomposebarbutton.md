@@ -53,6 +53,8 @@ Include a `CPMessageComposeBarButton` in your template’s navigation bar to sup
 ## See Also
 
 ### Navigation bar
+- [Configuring your app’s navigation bar content](./configuring-your-apps-navigation-bar-content.md)
+  Add custom actions to the system-provided navigation bar, and change the behavior of the back button.
 - [protocol CPBarButtonProviding](./cpbarbuttonproviding.md)
   The interface templates you use to manage buttons in the navigation bar.
 - [class CPBarButton](./cpbarbutton.md)

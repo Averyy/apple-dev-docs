@@ -4,6 +4,8 @@
 **Kind**: enum  
 **Role**: Enumeration
 
+An error that a sensor update sequence throws when it can’t continue delivering data.
+
 **Availability**:
 - iOS 27.0+
 
@@ -15,9 +17,9 @@ enum StreamError
 
 ## Topics
 
-### Enumeration Cases
+### Error cases
 - [AccessorySensorUpdates.StreamError.connectionLost](./streamerror/connectionlost.md)
-  The XPC connection was permanently lost; the stream is finished.
+  A value that indicates that the stream ends because the XPC connection fails.
 
 ## Relationships
 

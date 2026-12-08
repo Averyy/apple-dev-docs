@@ -44,7 +44,7 @@ Explore samples that highlight new APIs featured at this year’s conference.
 - [Building an audio sequencer to arrange and play clips](../AVFAudio/building-an-audio-sequencer-to-arrange-and-play-clips.md)
   Synchronize audio loops with a main tempo by creating a real-time clip launcher.
 - [Building and testing a Safari web extension](../SafariServices/building-and-testing-a-safari-web-extension.md)
-  Get started with Safari web extensions by creating one from the ground up, using any code editor.
+  Block distracting sites in Safari by building a web extension from HTML, CSS, and JavaScript, then connect it to a native app.
 - [Composing advanced graphics effects with SwiftUI](../SwiftUI/composing-advanced-graphics-effects-with-swiftui.md)
   Create compelling visuals in your app by combining graphical effects.
 - [Creating visuals with Music Understanding analysis results](../MusicUnderstanding/create-visuals-using-musicunderstanding-analysis-results.md)
@@ -175,8 +175,6 @@ Explore samples that highlight new APIs featured at this year’s conference.
   Make improvements to your app’s interaction model to support assistive technologies such as VoiceOver.
 - [Enhancing the accessibility of your SwiftUI app](../Accessibility/enhancing-the-accessibility-of-your-swiftui-app.md)
   Support advancements in SwiftUI accessibility to make your app accessible to everyone.
-- [Integrating accessibility into your app](../Accessibility/integrating-accessibility-into-your-app.md)
-  Make your app more accessible to users with disabilities by adding accessibility features.
 - [Responding to changes in the flashing lights setting](../MediaAccessibility/responding-to-changes-in-the-flashing-lights-setting.md)
   Adjust your UI when a person chooses to dim flashing lights on their Apple device.
 - [Translating text within your app](../Translation/translating-text-within-your-app.md)

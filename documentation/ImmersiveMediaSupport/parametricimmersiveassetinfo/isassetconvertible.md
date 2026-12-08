@@ -19,6 +19,12 @@ A result Boolean value that indicates whether the asset can be converted to para
 var isAssetConvertible: Bool { get }
 ```
 
+## See Also
+
+### Instance Properties
+- [var requiredFormatDescription: CMFormatDescription?](./requiredformatdescription.md)
+  A result format descriptor for overriding a mutable video track that’s used to convert the asset to parametric immersive asset. Use `replaceFormatDescription` to replace the format description on the `AVMutableMovieTrack`.
+
 
 ---
 

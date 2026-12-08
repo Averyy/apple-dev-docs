@@ -17,6 +17,12 @@
 init(from decoder: any Decoder) throws
 ```
 
+## See Also
+
+### Initializers
+- [init(id: Int, time: CMTime, duration: CMTime, offset: CMTime?)](./init%28id,time,duration,offset%29.md)
+  Creates a command instance for a certain time, duration and offset.
+
 
 ---
 

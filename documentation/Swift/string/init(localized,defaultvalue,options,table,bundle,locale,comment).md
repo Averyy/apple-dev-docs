@@ -53,6 +53,7 @@ To use the default localization as the key rather than an explicit key, use [`in
 
 ## Parameters
 
+- `key`: A static string that provides the localization key to look up.
 - `defaultValue`: A default value to use if looking up a localized string from the bundle fails. This is typically the localizable string in the development language.
 - `options`: A localization options instance that specifies localization options to apply, such as replacement values for formatted strings.
 - `table`: The bundle’s string table to search. If `table` is `nil` or is an empty string, the method attempts to use the table named `Localizable`. The default is `nil`.

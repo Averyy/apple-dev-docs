@@ -22,6 +22,8 @@ var layout: ImmersiveVideoMask.Layout { get }
 ## See Also
 
 ### Instance Properties
+- [var isInEquirectangularProjection: Bool](./isinequirectangularprojection.md)
+  A Boolean value that indicates whether the generated mask texture is in equirectangular projection space. If `true`, the app renderer needs to transform vertices of the mesh to equirectangular projection space to generate UVs to access the mask texture.
 - [var texture: any MTLTexture](./texture.md)
   The mask texture ready for rendering.
 

@@ -68,7 +68,7 @@ enum GenerationError
 
 ## See Also
 
-### Errors
+### Handling errors
 - [LanguageModelSession.Error](./error.md)
   A failure caused by incorrect use of a language model session.
 - [LanguageModelSession.ToolCallError](./toolcallerror.md)

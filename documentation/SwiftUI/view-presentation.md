@@ -224,14 +224,34 @@ For more information about how to use these modifiers, see [Modal presentations]
   Presents a Photos picker that selects a collection of `PhotosPickerItem`.
 - [func photosPicker(isPresented: Binding<Bool>, selection: Binding<[PhotosPickerItem]>, maxSelectionCount: Int?, selectionBehavior: PhotosPickerSelectionBehavior, matching: PHPickerFilter?, preferredItemEncoding: PhotosPickerItem.EncodingDisambiguationPolicy, photoLibrary: PHPhotoLibrary) -> some View](./view/photospicker%28ispresented,selection,maxselectioncount,selectionbehavior,matching,preferreditemencoding,photolibrary%29.md)
   Presents a Photos picker that selects a collection of `PhotosPickerItem` from a given photo library.
+- [func photosPicker<R>(isPresented: Binding<Bool>, selection: Binding<[PhotosPickerItem]>, selectionRange: R, selectionBehavior: PhotosPickerSelectionBehavior, matching: PHPickerFilter?, preferredItemEncoding: PhotosPickerItem.EncodingDisambiguationPolicy) -> some View](./view/photospicker%28ispresented,selection,selectionrange,selectionbehavior,matching,preferreditemencoding%29.md)
+  Presents a Photos picker that selects a collection of `PhotosPickerItem`, constrained to a range of selection counts.
+- [func photosPicker<R>(isPresented: Binding<Bool>, selection: Binding<[PhotosPickerItem]>, selectionRange: R, selectionBehavior: PhotosPickerSelectionBehavior, matching: PHPickerFilter?, preferredItemEncoding: PhotosPickerItem.EncodingDisambiguationPolicy, photoLibrary: PHPhotoLibrary) -> some View](./view/photospicker%28ispresented,selection,selectionrange,selectionbehavior,matching,preferreditemencoding,photolibrary%29.md)
+  Presents a Photos picker that selects a collection of `PhotosPickerItem` from a given photo library, constrained to a range of selection counts.
 - [func photosPickerAccessoryVisibility(Visibility, edges: Edge.Set) -> some View](./view/photospickeraccessoryvisibility%28_,edges%29.md)
   Sets the accessory visibility of the Photos picker. Accessories include anything between the content and the edge, like the navigation bar or the sidebar.
+- [func photosPickerAutomaticDismissDisabled(Bool) -> some View](./view/photospickerautomaticdismissdisabled%28_%29.md)
+  Conditionally prevents automatic dismissal of the Photos picker.
+- [func photosPickerButtonType(primary: PHPickerPrimaryButtonType, secondary: PHPickerSecondaryButtonType) -> some View](./view/photospickerbuttontype%28primary,secondary%29.md)
+  Sets the primary and secondary button types of the Photos picker.
+- [func photosPickerContainerIdentifier(String?) -> some View](./view/photospickercontaineridentifier%28_%29.md)
+  Limits the Photos picker to only show items in the specified container.
 - [func photosPickerDisabledCapabilities(PHPickerCapabilities) -> some View](./view/photospickerdisabledcapabilities%28_%29.md)
   Disables capabilities of the Photos picker.
+- [func photosPickerMetadataOptions(PHPickerMetadataOptions) -> some View](./view/photospickermetadataoptions%28_%29.md)
+  Sets metadata options for the Photos picker.
+- [func photosPickerOnPrimaryAction(() -> Void) -> some View](./view/photospickeronprimaryaction%28_%29.md)
+  Sets the primary action handler for the Photos picker.
+- [func photosPickerOnSecondaryAction(() -> Void) -> some View](./view/photospickeronsecondaryaction%28_%29.md)
+  Sets the secondary action handler for the Photos picker.
+- [func photosPickerPrompt(String?) -> some View](./view/photospickerprompt%28_%29.md)
+  Sets the prompt of the Photos picker.
 - [func photosPickerSearchText(_:)](./view/photospickersearchtext%28_%29.md)
   Sets search text of the Photos picker.
 - [func photosPickerStyle(PhotosPickerStyle) -> some View](./view/photospickerstyle%28_%29.md)
   Sets the mode of the Photos picker.
+- [func photosPickerTitle(String?) -> some View](./view/photospickertitle%28_%29.md)
+  Overrides the title of the Photos picker.
 - [func photosSharedAlbumCreationSheet(isPresented: Binding<Bool>, defaultTitle: String?, defaultSharingPolicy: PHSharedAlbumCreationSharingPolicy?, photoLibrary: PHPhotoLibrary, onCompletion: ((PHSharedAlbumCreationResult?) -> Void)?) -> some View](./view/photossharedalbumcreationsheet%28ispresented,defaulttitle,defaultsharingpolicy,photolibrary,oncompletion%29.md)
   Presents a view for allowing the user to create a new shared album.
 - [func photosSharedAlbumCustomizationSheet(isPresented: Binding<Bool>, albumIdentifier: String?, photoLibrary: PHPhotoLibrary, onCompletion: (((any Error)?) -> Void)?) -> some View](./view/photossharedalbumcustomizationsheet%28ispresented,albumidentifier,photolibrary,oncompletion%29.md)
@@ -240,11 +260,19 @@ For more information about how to use these modifiers, see [Modal presentations]
   Presents an “Add to Shared Album” sheet that allows the user to post the given items to a shared album.
 - [func photosReferenceImageViewer(asset: Binding<PHAsset?>, onProcessingCompletion: ((Result<PHAsset, any Error>) -> Void)?) -> some View](./view/photosreferenceimageviewer%28asset,onprocessingcompletion%29.md)
   Presents an image viewer for an asset in a photo library that contains Apple Reference Image data when `asset` is set.
+- [func photosReferenceImageViewer(asset: Binding<PHAsset?>, adjustedImage: CGImage?, onProcessingCompletion: ((Result<PHAsset, any Error>) -> Void)?) -> some View](./view/photosreferenceimageviewer%28asset,adjustedimage,onprocessingcompletion%29.md)
+  Presents an image viewer for an asset in a photo library that contains Apple Reference Image data when `asset` is set.
 - [func photosReferenceImageViewer(fileURL: Binding<URL?>, onProcessingCompletion: ((Result<URL, any Error>) -> Void)?) -> some View](./view/photosreferenceimageviewer%28fileurl,onprocessingcompletion%29.md)
+  Presents an image viewer for a given image file containing Apple Reference Image data when `fileURL` is set.
+- [func photosReferenceImageViewer(fileURL: Binding<URL?>, adjustedImage: CGImage?, onProcessingCompletion: ((Result<URL, any Error>) -> Void)?) -> some View](./view/photosreferenceimageviewer%28fileurl,adjustedimage,onprocessingcompletion%29.md)
   Presents an image viewer for a given image file containing Apple Reference Image data when `fileURL` is set.
 - [func photosReferenceImageViewer(pickerItem: Binding<PhotosPickerItem?>, onProcessingCompletion: ((Result<PHAsset, any Error>) -> Void)?) -> some View](./view/photosreferenceimageviewer%28pickeritem,onprocessingcompletion%29.md)
   Presents an image viewer for an image containing Apple Reference Image data selected from the Photos picker when `pickerItem` is set.
+- [func photosReferenceImageViewer(pickerItem: Binding<PhotosPickerItem?>, adjustedImage: CGImage?, onProcessingCompletion: ((Result<PHAsset, any Error>) -> Void)?) -> some View](./view/photosreferenceimageviewer%28pickeritem,adjustedimage,onprocessingcompletion%29.md)
+  Presents an image viewer for an image containing Apple Reference Image data selected from the Photos picker when `pickerItem` is set.
 - [func photosReferenceImageViewer(pickerResult: Binding<PHPickerResult?>, onProcessingCompletion: ((Result<PHAsset, any Error>) -> Void)?) -> some View](./view/photosreferenceimageviewer%28pickerresult,onprocessingcompletion%29.md)
+  Presents an image viewer for the resulting image containing Apple Reference Image data from `PHPickerViewController` when `pickerResult` is set.
+- [func photosReferenceImageViewer(pickerResult: Binding<PHPickerResult?>, adjustedImage: CGImage?, onProcessingCompletion: ((Result<PHAsset, any Error>) -> Void)?) -> some View](./view/photosreferenceimageviewer%28pickerresult,adjustedimage,onprocessingcompletion%29.md)
   Presents an image viewer for the resulting image containing Apple Reference Image data from `PHPickerViewController` when `pickerResult` is set.
 ### Translation
 - [func translationPresentation(isPresented: Binding<Bool>, text: String, attachmentAnchor: PopoverAttachmentAnchor, arrowEdge: Edge, replacementAction: ((String) -> Void)?) -> some View](./view/translationpresentation%28ispresented,text,attachmentanchor,arrowedge,replacementaction%29.md)

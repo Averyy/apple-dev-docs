@@ -72,7 +72,7 @@ The Analytics Reports framework delivers new portions of report content as insta
 | Event Grouping | Commitment-Based Payments | The number of commitment-based subscriptions that made their monthly payment. |
 | Event Grouping | Entered Billing Issue | The total number of subscriptions that entered a grace period or billing retry due to a billing issue. |
 | Event Grouping | Recoveries from Billing Issue | The number of subscriptions that Apple was able to recover following a billing issue. |
-| Event Grouping | Involuntary Churn | The number of subscriptions that were canceled at the end of the 60-day billing retry period. |
+| Event Grouping | Involuntary Churn | The number of subscriptions that were canceled at the end of the 60-day billing retry period. For commitment-based subscriptions, if the App Store is unable to recover the payment within 90 days, the commitment ends and you revoke service permanently for that transaction. |
 | Event Grouping | Voluntary Churn | The number of subscriptions that were canceled by the user. |
 | Event Grouping | Exits | The total number of subscriptions or offers that ended where another subscription or offer was started. |
 | Event Grouping | Extensions | The total number of subscriptions that were provided with a renewal extension. |
@@ -107,6 +107,9 @@ The Analytics Reports framework delivers new portions of report content as insta
 | Event Sub Type | Entered Billing Retry from Free Trial | The number of free trials that entered billing retry due to a billing issue at the time of renewal. |
 | Event Sub Type | Entered Billing Retry from Paid Offer | The number of paid offers that entered billing retry due to a billing issue at the time of renewal or conversion. |
 | Event Sub Type | Entered Billing Retry from Grace Period | The number of subscriptions that didn’t recover from a billing issue during the grace period and moved to billing retry. Apple will continue trying to recover these subscriptions during the billing retry period. |
+| Event Sub Type | Suspended from Full Price | The number of full price commitment-based subscriptions that failed to renew due to a billing issue. |
+| Event Sub Type | Suspended from Contingent Price | The number of contingent price commitment-based subscriptions that failed to renew due to a billing issue. |
+| Event Sub Type | Suspended from Preserved Price | The number of preserved price commitment-based subscriptions that failed to renew due to a billing issue. |
 | Event Sub Type | Full Price Recoveries from Grace Period | The number of subscriptions that were recovered to full price from a grace period. |
 | Event Sub Type | Contingent Price Recoveries from Grace Period | The number of subscriptions that were recovered to a contingent price from a grace period. |
 | Event Sub Type | Preserved Price Recoveries from Grace Period | The number of subscriptions that were recovered to a preserved price from a grace period. |
@@ -117,11 +120,14 @@ The Analytics Reports framework delivers new portions of report content as insta
 | Event Sub Type | Preserved Price Recoveries from Billing Retry | The number of preserved price subscriptions recovered from billing retry. |
 | Event Sub Type | Paid Offer Recoveries from Billing Retry | The number of paid offers that were started or renewed from billing retry. |
 | Event Sub Type | Free Trial Recoveries from Billing Retry | The number of free trials that were started from a billing retry. |
+| Event Sub Type | Full Price Recoveries from Suspended | The number of subscriptions that were recovered to full price from a suspended state. |
+| Event Sub Type | Contingent Price Recoveries from Suspended | The number of subscriptions that were recovered to a contingent price from a suspended state. |
+| Event Sub Type | Preserved Price Recoveries from Suspended | The number of subscriptions that were recovered to a preserved price from a suspended state. |
 | Event Sub Type | Involuntary Churn from Free Trials | The number of free trials that were canceled at the end of the 60-day billing retry period. |
 | Event Sub Type | Involuntary Churn from Paid Offers | The number of paid offers that were canceled at the end of the 60-day billing retry period. |
-| Event Sub Type | Involuntary Churn from Full Price | The number of full price subscriptions that were canceled at the end of the 60-day billing retry period. |
-| Event Sub Type | Involuntary Churn from Contingent Price | The number of contingent price subscriptions that were canceled at the end of the 60-day billing retry period. |
-| Event Sub Type | Involuntary Churn from Preserved Price | The number of preserved price subscriptions that were canceled at the end of the 60-day billing retry period. |
+| Event Sub Type | Involuntary Churn from Full Price | The number of full price subscriptions that were canceled at the end of the 60-day billing retry period. For commitment-based subscriptions, if the App Store is unable to recover the payment within 90 days, the commitment ends and you revoke service permanently for that transaction. |
+| Event Sub Type | Involuntary Churn from Contingent Price | The number of contingent price subscriptions that were canceled at the end of the 60-day billing retry period. For commitment-based subscriptions, if the App Store is unable to recover the payment within 90 days, the commitment ends and you revoke service permanently for that transaction. |
+| Event Sub Type | Involuntary Churn from Preserved Price | The number of preserved price subscriptions that were canceled at the end of the 60-day billing retry period. For commitment-based subscriptions, if the App Store is unable to recover the payment within 90 days, the commitment ends and you revoke service permanently for that transaction. |
 | Event Sub Type | Voluntary Churn from Free Trials | The number of free trials that were canceled by the user. |
 | Event Sub Type | Voluntary Churn from Paid Offers | The number of paid offers that were canceled by the user. |
 | Event Sub Type | Voluntary Churn from Full Price | The number of full price subscriptions that were canceled by the user. |

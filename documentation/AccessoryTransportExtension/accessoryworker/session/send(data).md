@@ -7,7 +7,7 @@
 Sends data to the transport extension within a session.
 
 **Availability**:
-- iOS 27.3+ (Beta)
+- iOS 27.3+
 
 ## Declaration
 

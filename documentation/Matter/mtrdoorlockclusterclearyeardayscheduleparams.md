@@ -27,7 +27,9 @@ class MTRDoorLockClusterClearYearDayScheduleParams
 
 ### Instance Properties
 - [var serverSideProcessingTimeout: NSNumber?](./mtrdoorlockclusterclearyeardayscheduleparams/serversideprocessingtimeout.md)
+  Controls how much time, in seconds, we will allow for the server to process the command.
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrdoorlockclusterclearyeardayscheduleparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 - [var userIndex: NSNumber](./mtrdoorlockclusterclearyeardayscheduleparams/userindex.md)
 - [var yearDayIndex: NSNumber](./mtrdoorlockclusterclearyeardayscheduleparams/yeardayindex.md)
 

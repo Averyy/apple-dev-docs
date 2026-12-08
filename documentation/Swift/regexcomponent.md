@@ -141,18 +141,11 @@ You can use types that conform to `RegexComponent` as parameters to string searc
 
 ## See Also
 
-### Regular Expressions
-- [struct Regex](./regex.md)
-  A regular expression.
-- [struct RegexRepetitionBehavior](./regexrepetitionbehavior.md)
-  Specifies how much to attempt to match when using a quantifier.
-- [struct RegexSemanticLevel](./regexsemanticlevel.md)
-  A semantic level to use during regex matching.
-- [struct RegexWordBoundaryKind](./regexwordboundarykind.md)
-  A word boundary algorithm to use during regex matching.
-- [struct AnyRegexOutput](./anyregexoutput.md)
-  The type-erased, dynamic output of a regular expression match.
-- [protocol CustomConsumingRegexComponent](./customconsumingregexcomponent.md)
+### Builders
+- [enum RegexComponentBuilder](../RegexBuilder/regexcomponentbuilder.md)
+  A custom parameter attribute that constructs regular expressions from closures.
+- [struct AlternationBuilder](../RegexBuilder/alternationbuilder.md)
+  A custom parameter attribute that constructs regular expression alternations from closures.
 
 
 ---

@@ -4,6 +4,8 @@
 **Kind**: protocol  
 **Role**: Protocol
 
+A description of a texture that a shader function uses.
+
 **Availability**:
 - iOS 16.0+
 - iPadOS 16.0+
@@ -22,13 +24,17 @@ protocol MTLTextureBinding : MTLBinding
 @protocol MTLTextureBinding <MTLBinding>
 ```
 
+## Overview
+
+Metal returns an object of this type when the [`type`](./mtlbinding/type.md) property is [`MTLBindingType.texture`](./mtlbindingtype/texture.md).
+
 ## Topics
 
-### Instance Properties
-- [var arrayLength: Int](./mtltexturebinding/arraylength.md)
-- [var isDepthTexture: Bool](./mtltexturebinding/isdepthtexture.md)
-- [var textureDataType: MTLDataType](./mtltexturebinding/texturedatatype.md)
+### Inspecting the texture
 - [var textureType: MTLTextureType](./mtltexturebinding/texturetype.md)
+- [var textureDataType: MTLDataType](./mtltexturebinding/texturedatatype.md)
+- [var isDepthTexture: Bool](./mtltexturebinding/isdepthtexture.md)
+- [var arrayLength: Int](./mtltexturebinding/arraylength.md)
 
 ## Relationships
 
@@ -50,11 +56,16 @@ protocol MTLTextureBinding : MTLBinding
 - [typealias MTLAutoreleasedRenderPipelineReflection](./mtlautoreleasedrenderpipelinereflection.md)
   A convenience type alias for an autoreleased pipeline reflection instance.
 - [enum MTLBindingType](./mtlbindingtype.md)
+  The kinds of resources that you bind to a shader function or pipeline.
 - [protocol MTLBinding](./mtlbinding.md)
+  Properties that all bindings share.
 - [enum MTLBindingAccess](./mtlbindingaccess.md)
 - [protocol MTLBufferBinding](./mtlbufferbinding.md)
+  A description of a buffer that a shader function uses.
 - [protocol MTLThreadgroupBinding](./mtlthreadgroupbinding.md)
+  A description of threadgroup memory that a shader function uses.
 - [protocol MTLObjectPayloadBinding](./mtlobjectpayloadbinding.md)
+  A description of the payload that an object function passes to a mesh function.
 
 
 ---

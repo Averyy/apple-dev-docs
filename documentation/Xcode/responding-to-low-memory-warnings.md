@@ -14,6 +14,8 @@ iOS sends your app a warning when its memory use approaches the limit of availab
 - iOS posts [`didReceiveMemoryWarningNotification`](../UIKit/uiapplication/didreceivememorywarningnotification.md) to the default notification center.
 - Dispatch queues receive an event with source type [`DISPATCH_SOURCE_TYPE_MEMORYPRESSURE`](../Dispatch/dispatch_source_type_memorypressure.md).
 
+> **Note**: To simulate a memory pressure notification in Device Hub, choose Device > Simulate Memory Warning.
+
 The operating system sends low-memory warnings using a best-effort approach, and your app needs to respond to them as quickly as possible. If memory demand on the system increases faster than the warnings relieve memory pressure, the system may not have time to send the low-memory warnings and wait for apps to respond. When this occurs, the system resorts to jettisoning apps to reclaim their memory and recording the reason in a log file, as described in [Identifying high-memory use with jetsam event reports](./identifying-high-memory-use-with-jetsam-event-reports.md).
 
 Make sure your app changes its approach for allocating memory when it receives a memory warning—adopting a conservative policy of looking for opportunities to release objects or reduce their size as it uses them. If your app allocates large amounts of memory at once and crashes before it receives the low-memory warning during the large allocation, modify your code to slowly allocate the necessary memory, so the system has adequate time to free memory from across the system.

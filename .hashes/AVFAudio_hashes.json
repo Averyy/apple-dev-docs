@@ -450,15 +450,15 @@
     },
     "https://developer.apple.com/documentation/avfaudio/avaudiocompressedbuffer/dataspan": {
       "file_path": "documentation/AVFAudio/avaudiocompressedbuffer/dataspan.md",
-      "hash": "69086cc457d1b66e1873b1d175c59d748037313273830e3280b57e14779954cf"
+      "hash": "68cb4a0d6f7e361c35d0a67486d9bed591e288da84184a836bfcf6560e1bd115"
     },
     "https://developer.apple.com/documentation/avfaudio/avaudiocompressedbuffer/init(copying:)-65xzn": {
       "file_path": "documentation/AVFAudio/avaudiocompressedbuffer/init(copying)-65xzn.md",
-      "hash": "5a314b8117415ac05faa71093b4416497d8fe9054f226d97eee796b2b686e7bf"
+      "hash": "8772110345c0ac54e53d26a86e09f615317c35e89e6b97cd13ea767fe81c7be8"
     },
     "https://developer.apple.com/documentation/avfaudio/avaudiocompressedbuffer/init(copying:)-6ztfu": {
       "file_path": "documentation/AVFAudio/avaudiocompressedbuffer/init(copying)-6ztfu.md",
-      "hash": "9a45c42f7e81263e5f19ae339700a583e0362003104fc2393fbca27dbc63848c"
+      "hash": "2a2bca39f5658f449e4df905bd664af85044408d77c347c50ff39c4e1ed15922"
     },
     "https://developer.apple.com/documentation/avfaudio/avaudiocompressedbuffer/init(format:packetcapacity:)": {
       "file_path": "documentation/AVFAudio/avaudiocompressedbuffer/init(format,packetcapacity).md",
@@ -474,15 +474,15 @@
     },
     "https://developer.apple.com/documentation/avfaudio/avaudiocompressedbuffer/mutabledataspan": {
       "file_path": "documentation/AVFAudio/avaudiocompressedbuffer/mutabledataspan.md",
-      "hash": "820a83a4af127aecedd4a2823f5398fc8f2fe5905d68d017eab79f36f70f7ab8"
+      "hash": "96f8acb25db1fd4c6d43c38fec346a8d13994411781ba75a1960a197e37b01fb"
     },
     "https://developer.apple.com/documentation/avfaudio/avaudiocompressedbuffer/mutablepacketdependencyspan": {
       "file_path": "documentation/AVFAudio/avaudiocompressedbuffer/mutablepacketdependencyspan.md",
-      "hash": "08079cc866f6baecdcdea1d4cb3eb4c4c8b83e6e8b750d44cc292429863a0054"
+      "hash": "83359715a11815c5a707504a4b13c8f5ad2a39c738eddc362caf9d181fb8a8a4"
     },
     "https://developer.apple.com/documentation/avfaudio/avaudiocompressedbuffer/mutablepacketdescriptionsspan": {
       "file_path": "documentation/AVFAudio/avaudiocompressedbuffer/mutablepacketdescriptionsspan.md",
-      "hash": "715643a43f353532ba32da9ccc536421625c387a14225aae5671b43b28b073dc"
+      "hash": "947f8452ad0ef1cc2c07e8b76c20d45490c6e3ee67e3fd59e111402f8d60b20a"
     },
     "https://developer.apple.com/documentation/avfaudio/avaudiocompressedbuffer/packetcapacity": {
       "file_path": "documentation/AVFAudio/avaudiocompressedbuffer/packetcapacity.md",
@@ -502,7 +502,7 @@
     },
     "https://developer.apple.com/documentation/avfaudio/avaudiocompressedbuffer/packetdependencyspan": {
       "file_path": "documentation/AVFAudio/avaudiocompressedbuffer/packetdependencyspan.md",
-      "hash": "775880bdc7a9b6334fbdcd477754e483ff008a50ecc69e68d6605b004d911599"
+      "hash": "6ae642ac77fee62770affab9fd872131dc4e572d2f63e7900fac397b5ddb24e3"
     },
     "https://developer.apple.com/documentation/avfaudio/avaudiocompressedbuffer/packetdescriptions": {
       "file_path": "documentation/AVFAudio/avaudiocompressedbuffer/packetdescriptions.md",
@@ -510,7 +510,7 @@
     },
     "https://developer.apple.com/documentation/avfaudio/avaudiocompressedbuffer/packetdescriptionsspan": {
       "file_path": "documentation/AVFAudio/avaudiocompressedbuffer/packetdescriptionsspan.md",
-      "hash": "b50764a208efbb4895eb616560be87124bff297adf3bdecaaaea61a957ec50a9"
+      "hash": "10650f1410e72ecf8cd4a0bf7fbcb552f4adeb71051882c52b45be0cb1412e2c"
     },
     "https://developer.apple.com/documentation/avfaudio/avaudioconnectionpoint": {
       "file_path": "documentation/AVFAudio/avaudioconnectionpoint.md",
@@ -530,15 +530,15 @@
     },
     "https://developer.apple.com/documentation/avfaudio/avaudiocontentsource": {
       "file_path": "documentation/AVFAudio/avaudiocontentsource.md",
-      "hash": "81065d93a79edf35e97470987b3855698fe2d96088cde10972231adf0965762a"
+      "hash": "87d5db826f0ad2e1689d53744957da30a896cda233c6f36efb762e75bbd6ccba"
     },
     "https://developer.apple.com/documentation/avfaudio/avaudiocontentsource/alarm_spatial": {
       "file_path": "documentation/AVFAudio/avaudiocontentsource/alarm_spatial.md",
-      "hash": "ff97186982032b94f552385c97ad57d355016e803aee725086c1db0fe312cf05"
+      "hash": "909d86bf26d8e21e71ebb6afa746c0c930b55edce54347c293627e1f369ee93c"
     },
     "https://developer.apple.com/documentation/avfaudio/avaudiocontentsource/alarm_traditional": {
       "file_path": "documentation/AVFAudio/avaudiocontentsource/alarm_traditional.md",
-      "hash": "a48d658b2297f7b357b8e8d7d857cdafdf6f4a59b490e07a619c3f778c59b836"
+      "hash": "d1425f667aa313995433b0dc65e6acc1dfc5aca59ca95da37db1f6b69ef1093a"
     },
     "https://developer.apple.com/documentation/avfaudio/avaudiocontentsource/appleav_spatial_live": {
       "file_path": "documentation/AVFAudio/avaudiocontentsource/appleav_spatial_live.md",
@@ -610,11 +610,11 @@
     },
     "https://developer.apple.com/documentation/avfaudio/avaudiocontentsource/feedbacksound_spatial": {
       "file_path": "documentation/AVFAudio/avaudiocontentsource/feedbacksound_spatial.md",
-      "hash": "8185275b6af058e3ad383a6f28d0027aa08e455e494617ffa324fd93e2f322d9"
+      "hash": "16223d5f1ecaba5c4580fa2104dcf3f105b43278034ba9f1bedbbfd0b6ed86ae"
     },
     "https://developer.apple.com/documentation/avfaudio/avaudiocontentsource/feedbacksound_traditional": {
       "file_path": "documentation/AVFAudio/avaudiocontentsource/feedbacksound_traditional.md",
-      "hash": "c69ec1b964ca8ab5487ace7a6a62e7ace8a179f0f85f4fc9eceb5c3e84ffd30d"
+      "hash": "f7c51310c445e836677433d2cd6e6372f2c847e650b66debb45af8b52e99e511"
     },
     "https://developer.apple.com/documentation/avfaudio/avaudiocontentsource/init(rawvalue:)": {
       "file_path": "documentation/AVFAudio/avaudiocontentsource/init(rawvalue).md",
@@ -630,11 +630,11 @@
     },
     "https://developer.apple.com/documentation/avfaudio/avaudiocontentsource/othersystemsound_spatial": {
       "file_path": "documentation/AVFAudio/avaudiocontentsource/othersystemsound_spatial.md",
-      "hash": "71800e269e3be9d00a319ef00204ffb5d81542c32d24d420c08e485dfea515a5"
+      "hash": "f704e53fc8b1457db7494f52e61a423106e3cc8361b4e6ad8df9fbc70485a403"
     },
     "https://developer.apple.com/documentation/avfaudio/avaudiocontentsource/othersystemsound_traditional": {
       "file_path": "documentation/AVFAudio/avaudiocontentsource/othersystemsound_traditional.md",
-      "hash": "c46baa8248330c45d9d680feafaf8537315b5092837c21dc80bba4af6f71e24b"
+      "hash": "d4138492458af1f8bb12f7b16843451c9b4c88753181f27e0052f5d85f04d419"
     },
     "https://developer.apple.com/documentation/avfaudio/avaudiocontentsource/passthrough": {
       "file_path": "documentation/AVFAudio/avaudiocontentsource/passthrough.md",
@@ -642,11 +642,11 @@
     },
     "https://developer.apple.com/documentation/avfaudio/avaudiocontentsource/podcast_audiobook_spatial": {
       "file_path": "documentation/AVFAudio/avaudiocontentsource/podcast_audiobook_spatial.md",
-      "hash": "d7bee8de2813febc37052eced4bdf01a36c8946fe897d6c5819173927e56981b"
+      "hash": "4ab8e61b779d19844a5009f7bc78a030cf295dabe70f269f4b9210b01f06b948"
     },
     "https://developer.apple.com/documentation/avfaudio/avaudiocontentsource/podcast_audiobook_traditional": {
       "file_path": "documentation/AVFAudio/avaudiocontentsource/podcast_audiobook_traditional.md",
-      "hash": "7ea787631268fe321f1da9ccf04f804b4e117d9f8a8c47999e3583b4f0f7a8c3"
+      "hash": "9afbbfc7b9d41b820a6a8fa233f3960e15dfc6d7fcee186c3863cdeefa3e905a"
     },
     "https://developer.apple.com/documentation/avfaudio/avaudiocontentsource/reserved": {
       "file_path": "documentation/AVFAudio/avaudiocontentsource/reserved.md",
@@ -654,19 +654,19 @@
     },
     "https://developer.apple.com/documentation/avfaudio/avaudiocontentsource/ringtone_spatial": {
       "file_path": "documentation/AVFAudio/avaudiocontentsource/ringtone_spatial.md",
-      "hash": "ce3395fd98c7f6e391a7bd194a529fd6ec84de2646c36d3fcdea944b8115c841"
+      "hash": "5eddb29b1fb01d3a5c530b5353987229251e1f8eecc871a8ebf859bb5e61e8bb"
     },
     "https://developer.apple.com/documentation/avfaudio/avaudiocontentsource/ringtone_traditional": {
       "file_path": "documentation/AVFAudio/avaudiocontentsource/ringtone_traditional.md",
-      "hash": "8fdefdb321c3a9130a8697a37aa8a315261a9d22a623a7a1cd48213f902fe426"
+      "hash": "421f822b8776b129ca76b05920bf25573ef1ff579047fdd477974dade80c80a9"
     },
     "https://developer.apple.com/documentation/avfaudio/avaudiocontentsource/spokenresponse_spatial": {
       "file_path": "documentation/AVFAudio/avaudiocontentsource/spokenresponse_spatial.md",
-      "hash": "93a0f47094cb7276b969345b8a0c6bf16ea1c00d0521f9d1daf62f42c2f2eba0"
+      "hash": "59a0ae2f44828842ce5321dc197de59c5ca371f33147fd270fb50aae1c87dce4"
     },
     "https://developer.apple.com/documentation/avfaudio/avaudiocontentsource/spokenresponse_traditional": {
       "file_path": "documentation/AVFAudio/avaudiocontentsource/spokenresponse_traditional.md",
-      "hash": "d4b17a01836423a0b7372bab445214366e12f7cebc41f49eaaaf56bc7f511ffe"
+      "hash": "3280c494408e90206e059e7981f4560f064457f867a769c3321dd79ce2cbe55c"
     },
     "https://developer.apple.com/documentation/avfaudio/avaudiocontentsource/unspecified": {
       "file_path": "documentation/AVFAudio/avaudiocontentsource/unspecified.md",
@@ -5686,59 +5686,59 @@
     },
     "https://developer.apple.com/documentation/avfaudio/avreadonlyaudiocompressedbuffer": {
       "file_path": "documentation/AVFAudio/avreadonlyaudiocompressedbuffer.md",
-      "hash": "04c1e7ec2aa3d3dd20cbefef74a33d3951ac43c23a1dbde17df5b5abea3892af"
+      "hash": "fccfe49c87ddf82eef4b2678998791381acfd67550be30487aa4e0a60160c27e"
     },
     "https://developer.apple.com/documentation/avfaudio/avreadonlyaudiocompressedbuffer/bytecapacity": {
       "file_path": "documentation/AVFAudio/avreadonlyaudiocompressedbuffer/bytecapacity.md",
-      "hash": "6e98dc26ca1a8fe843d1250762ea92873d248cd066e1f09e658dabd4e31b137a"
+      "hash": "8b01bb7bc63684fcd5dfc1cd7b7be86a11b46f4fa427e4e06da6204ec30dbae6"
     },
     "https://developer.apple.com/documentation/avfaudio/avreadonlyaudiocompressedbuffer/bytelength": {
       "file_path": "documentation/AVFAudio/avreadonlyaudiocompressedbuffer/bytelength.md",
-      "hash": "eb776d1055cab8740228aa3b998cdfaeb3413aa415bc89e9ee2ee788cc4a19df"
+      "hash": "5ae2e4fea2374b3e71fdd616814e697c15cd3feb6707c02e69a97f106afb26b4"
     },
     "https://developer.apple.com/documentation/avfaudio/avreadonlyaudiocompressedbuffer/data": {
       "file_path": "documentation/AVFAudio/avreadonlyaudiocompressedbuffer/data.md",
-      "hash": "96d473fc0938d83f2bb6550e827dca9a9ff2bf72390d721cafebbc8767141906"
+      "hash": "448d05bb2a075df226366c780b6c0a19332f6ba4aad55277b04bba63541d981a"
     },
     "https://developer.apple.com/documentation/avfaudio/avreadonlyaudiocompressedbuffer/format": {
       "file_path": "documentation/AVFAudio/avreadonlyaudiocompressedbuffer/format.md",
-      "hash": "e33d010e80096c30925dedf58fcb68db077069c3c3aafb23e6c94a0cad900ee3"
+      "hash": "0aa7f20c24ff4be91afb9d240a1a72a95a297a227053decaec063938c765c2cd"
     },
     "https://developer.apple.com/documentation/avfaudio/avreadonlyaudiocompressedbuffer/init(copying:)": {
       "file_path": "documentation/AVFAudio/avreadonlyaudiocompressedbuffer/init(copying).md",
-      "hash": "549fe275a2381dc562437a09d8414bbeef809cd3ce495ebe6e0daf114b8261f0"
+      "hash": "f53d550f97d00f202cbfc4a0118c7375380767aec034275ad1d6f07b3db08dd6"
     },
     "https://developer.apple.com/documentation/avfaudio/avreadonlyaudiocompressedbuffer/init(format:packetcapacity:initializingwith:)": {
       "file_path": "documentation/AVFAudio/avreadonlyaudiocompressedbuffer/init(format,packetcapacity,initializingwith).md",
-      "hash": "98d54a4ac35cc2f051ca34a40b826049cff7c5578fbf44c53d42e2fd6917babb"
+      "hash": "7fb33834a2c58f6ed162cb5620acb04bbad1cbd25b851e494d0c3bf251a26525"
     },
     "https://developer.apple.com/documentation/avfaudio/avreadonlyaudiocompressedbuffer/init(format:packetcapacity:maximumpacketsize:initializingwith:)": {
       "file_path": "documentation/AVFAudio/avreadonlyaudiocompressedbuffer/init(format,packetcapacity,maximumpacketsize,initializingwith).md",
-      "hash": "38e7edf024e5297f27fd6e378119f54de41736b9cef6781fee762fcc77a6b5d8"
+      "hash": "6f92b08b796a00172c2f982ef12c5c7658736467a98c07b2e98c9ef7a3b81c0a"
     },
     "https://developer.apple.com/documentation/avfaudio/avreadonlyaudiocompressedbuffer/init(unsaferetaining:)": {
       "file_path": "documentation/AVFAudio/avreadonlyaudiocompressedbuffer/init(unsaferetaining).md",
-      "hash": "379b34c21e1f9e2d96b43af1a3844ab5fed9116a092bbfe8e706f8e92d0c4109"
+      "hash": "0995d0e330accea7a8073ba1803a23539ddaddb750b3d857e5292cdfd53bb55d"
     },
     "https://developer.apple.com/documentation/avfaudio/avreadonlyaudiocompressedbuffer/maximumpacketsize": {
       "file_path": "documentation/AVFAudio/avreadonlyaudiocompressedbuffer/maximumpacketsize.md",
-      "hash": "40bc3edf39eac49ac2ac633c0a07cdefbd97cffc80dd5422ad33b9a5eb77899f"
+      "hash": "7f30bd97743932f1fa17a5734dee1f26c75e518c0e27fec07e1cd3e41c989610"
     },
     "https://developer.apple.com/documentation/avfaudio/avreadonlyaudiocompressedbuffer/packetcapacity": {
       "file_path": "documentation/AVFAudio/avreadonlyaudiocompressedbuffer/packetcapacity.md",
-      "hash": "ebde5378d833fd32ed73585dd714dee0fa545e910026c126343570039ccaa51c"
+      "hash": "cb2aae514d9f85f8ed7bdc5771f79a1740ca823aae2dd64f30e0e4e38efb8d1d"
     },
     "https://developer.apple.com/documentation/avfaudio/avreadonlyaudiocompressedbuffer/packetcount": {
       "file_path": "documentation/AVFAudio/avreadonlyaudiocompressedbuffer/packetcount.md",
-      "hash": "83d7e0f40a02375186a4e3048f6379398d367f49247f13f2262457bbff48b60e"
+      "hash": "a393848dbd675dc23c82ef0d91d4c33b1849271cab12d503f73f1d6da95981f9"
     },
     "https://developer.apple.com/documentation/avfaudio/avreadonlyaudiocompressedbuffer/packetdependencies": {
       "file_path": "documentation/AVFAudio/avreadonlyaudiocompressedbuffer/packetdependencies.md",
-      "hash": "7a1649f87cbf95204095a38b7ddb9aa22728519db654448de609a9e01c9a6aec"
+      "hash": "0e20a115b1e08f6bbc3b37144ba179ace6a164ebbab8eb54ec24b6684fc1c826"
     },
     "https://developer.apple.com/documentation/avfaudio/avreadonlyaudiocompressedbuffer/packetdescriptions": {
       "file_path": "documentation/AVFAudio/avreadonlyaudiocompressedbuffer/packetdescriptions.md",
-      "hash": "187afb6de829d5d2952df1e4620a92327c5e2d1a5fbe1051a4d29576ee178c5f"
+      "hash": "18e18eec0c6b7cd040b14ca99e01876fad4ea3fb929abaa0443346477bf28a17"
     },
     "https://developer.apple.com/documentation/avfaudio/avreadonlyaudiopcmbuffer": {
       "file_path": "documentation/AVFAudio/avreadonlyaudiopcmbuffer.md",
@@ -6374,7 +6374,7 @@
     },
     "https://developer.apple.com/documentation/avfaudio/creating-custom-audio-effects": {
       "file_path": "documentation/AVFAudio/creating-custom-audio-effects.md",
-      "hash": "7168511b013ff41187863dc5dbd0720d11379f83d39604f78192acfbc8bfba11"
+      "hash": "096bdb9fa88f4a5429c98f1ea2804906c1a156f3a8749e66580c69c7ce03f08e"
     },
     "https://developer.apple.com/documentation/avfaudio/deprecated-symbols": {
       "file_path": "documentation/AVFAudio/deprecated-symbols.md",
@@ -6434,7 +6434,7 @@
     },
     "https://developer.apple.com/documentation/avfaudio/using-voice-processing": {
       "file_path": "documentation/AVFAudio/using-voice-processing.md",
-      "hash": "2b71cf2076d95d6bbfe16d7a24867b18ed40d001be01fd09d1f07adec171a9b0"
+      "hash": "13cbaefa23f38283effe92c5a5c8f04ab0c658a30cfe0f9ee76c980f873cb7f5"
     },
     "https://developer.apple.com/tutorials/data/documentation/AVFAudio.json": {
       "file_path": "documentation/AVFAudio/AVFAudio.md",
@@ -6886,15 +6886,15 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/avfaudio/avaudiocompressedbuffer/dataspan.json": {
       "file_path": "documentation/AVFAudio/avaudiocompressedbuffer/dataspan.md",
-      "hash": "69086cc457d1b66e1873b1d175c59d748037313273830e3280b57e14779954cf"
+      "hash": "68cb4a0d6f7e361c35d0a67486d9bed591e288da84184a836bfcf6560e1bd115"
     },
     "https://developer.apple.com/tutorials/data/documentation/avfaudio/avaudiocompressedbuffer/init(copying:)-65xzn.json": {
       "file_path": "documentation/AVFAudio/avaudiocompressedbuffer/init(copying)-65xzn.md",
-      "hash": "5a314b8117415ac05faa71093b4416497d8fe9054f226d97eee796b2b686e7bf"
+      "hash": "8772110345c0ac54e53d26a86e09f615317c35e89e6b97cd13ea767fe81c7be8"
     },
     "https://developer.apple.com/tutorials/data/documentation/avfaudio/avaudiocompressedbuffer/init(copying:)-6ztfu.json": {
       "file_path": "documentation/AVFAudio/avaudiocompressedbuffer/init(copying)-6ztfu.md",
-      "hash": "9a45c42f7e81263e5f19ae339700a583e0362003104fc2393fbca27dbc63848c"
+      "hash": "2a2bca39f5658f449e4df905bd664af85044408d77c347c50ff39c4e1ed15922"
     },
     "https://developer.apple.com/tutorials/data/documentation/avfaudio/avaudiocompressedbuffer/init(format:packetcapacity:).json": {
       "file_path": "documentation/AVFAudio/avaudiocompressedbuffer/init(format,packetcapacity).md",
@@ -6910,15 +6910,15 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/avfaudio/avaudiocompressedbuffer/mutabledataspan.json": {
       "file_path": "documentation/AVFAudio/avaudiocompressedbuffer/mutabledataspan.md",
-      "hash": "820a83a4af127aecedd4a2823f5398fc8f2fe5905d68d017eab79f36f70f7ab8"
+      "hash": "96f8acb25db1fd4c6d43c38fec346a8d13994411781ba75a1960a197e37b01fb"
     },
     "https://developer.apple.com/tutorials/data/documentation/avfaudio/avaudiocompressedbuffer/mutablepacketdependencyspan.json": {
       "file_path": "documentation/AVFAudio/avaudiocompressedbuffer/mutablepacketdependencyspan.md",
-      "hash": "08079cc866f6baecdcdea1d4cb3eb4c4c8b83e6e8b750d44cc292429863a0054"
+      "hash": "83359715a11815c5a707504a4b13c8f5ad2a39c738eddc362caf9d181fb8a8a4"
     },
     "https://developer.apple.com/tutorials/data/documentation/avfaudio/avaudiocompressedbuffer/mutablepacketdescriptionsspan.json": {
       "file_path": "documentation/AVFAudio/avaudiocompressedbuffer/mutablepacketdescriptionsspan.md",
-      "hash": "715643a43f353532ba32da9ccc536421625c387a14225aae5671b43b28b073dc"
+      "hash": "947f8452ad0ef1cc2c07e8b76c20d45490c6e3ee67e3fd59e111402f8d60b20a"
     },
     "https://developer.apple.com/tutorials/data/documentation/avfaudio/avaudiocompressedbuffer/packetcapacity.json": {
       "file_path": "documentation/AVFAudio/avaudiocompressedbuffer/packetcapacity.md",
@@ -6938,7 +6938,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/avfaudio/avaudiocompressedbuffer/packetdependencyspan.json": {
       "file_path": "documentation/AVFAudio/avaudiocompressedbuffer/packetdependencyspan.md",
-      "hash": "775880bdc7a9b6334fbdcd477754e483ff008a50ecc69e68d6605b004d911599"
+      "hash": "6ae642ac77fee62770affab9fd872131dc4e572d2f63e7900fac397b5ddb24e3"
     },
     "https://developer.apple.com/tutorials/data/documentation/avfaudio/avaudiocompressedbuffer/packetdescriptions.json": {
       "file_path": "documentation/AVFAudio/avaudiocompressedbuffer/packetdescriptions.md",
@@ -6946,7 +6946,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/avfaudio/avaudiocompressedbuffer/packetdescriptionsspan.json": {
       "file_path": "documentation/AVFAudio/avaudiocompressedbuffer/packetdescriptionsspan.md",
-      "hash": "b50764a208efbb4895eb616560be87124bff297adf3bdecaaaea61a957ec50a9"
+      "hash": "10650f1410e72ecf8cd4a0bf7fbcb552f4adeb71051882c52b45be0cb1412e2c"
     },
     "https://developer.apple.com/tutorials/data/documentation/avfaudio/avaudioconnectionpoint.json": {
       "file_path": "documentation/AVFAudio/avaudioconnectionpoint.md",
@@ -6966,15 +6966,15 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/avfaudio/avaudiocontentsource.json": {
       "file_path": "documentation/AVFAudio/avaudiocontentsource.md",
-      "hash": "81065d93a79edf35e97470987b3855698fe2d96088cde10972231adf0965762a"
+      "hash": "87d5db826f0ad2e1689d53744957da30a896cda233c6f36efb762e75bbd6ccba"
     },
     "https://developer.apple.com/tutorials/data/documentation/avfaudio/avaudiocontentsource/alarm_spatial.json": {
       "file_path": "documentation/AVFAudio/avaudiocontentsource/alarm_spatial.md",
-      "hash": "ff97186982032b94f552385c97ad57d355016e803aee725086c1db0fe312cf05"
+      "hash": "909d86bf26d8e21e71ebb6afa746c0c930b55edce54347c293627e1f369ee93c"
     },
     "https://developer.apple.com/tutorials/data/documentation/avfaudio/avaudiocontentsource/alarm_traditional.json": {
       "file_path": "documentation/AVFAudio/avaudiocontentsource/alarm_traditional.md",
-      "hash": "a48d658b2297f7b357b8e8d7d857cdafdf6f4a59b490e07a619c3f778c59b836"
+      "hash": "d1425f667aa313995433b0dc65e6acc1dfc5aca59ca95da37db1f6b69ef1093a"
     },
     "https://developer.apple.com/tutorials/data/documentation/avfaudio/avaudiocontentsource/appleav_spatial_live.json": {
       "file_path": "documentation/AVFAudio/avaudiocontentsource/appleav_spatial_live.md",
@@ -7046,11 +7046,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/avfaudio/avaudiocontentsource/feedbacksound_spatial.json": {
       "file_path": "documentation/AVFAudio/avaudiocontentsource/feedbacksound_spatial.md",
-      "hash": "8185275b6af058e3ad383a6f28d0027aa08e455e494617ffa324fd93e2f322d9"
+      "hash": "16223d5f1ecaba5c4580fa2104dcf3f105b43278034ba9f1bedbbfd0b6ed86ae"
     },
     "https://developer.apple.com/tutorials/data/documentation/avfaudio/avaudiocontentsource/feedbacksound_traditional.json": {
       "file_path": "documentation/AVFAudio/avaudiocontentsource/feedbacksound_traditional.md",
-      "hash": "c69ec1b964ca8ab5487ace7a6a62e7ace8a179f0f85f4fc9eceb5c3e84ffd30d"
+      "hash": "f7c51310c445e836677433d2cd6e6372f2c847e650b66debb45af8b52e99e511"
     },
     "https://developer.apple.com/tutorials/data/documentation/avfaudio/avaudiocontentsource/init(rawvalue:).json": {
       "file_path": "documentation/AVFAudio/avaudiocontentsource/init(rawvalue).md",
@@ -7066,11 +7066,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/avfaudio/avaudiocontentsource/othersystemsound_spatial.json": {
       "file_path": "documentation/AVFAudio/avaudiocontentsource/othersystemsound_spatial.md",
-      "hash": "71800e269e3be9d00a319ef00204ffb5d81542c32d24d420c08e485dfea515a5"
+      "hash": "f704e53fc8b1457db7494f52e61a423106e3cc8361b4e6ad8df9fbc70485a403"
     },
     "https://developer.apple.com/tutorials/data/documentation/avfaudio/avaudiocontentsource/othersystemsound_traditional.json": {
       "file_path": "documentation/AVFAudio/avaudiocontentsource/othersystemsound_traditional.md",
-      "hash": "c46baa8248330c45d9d680feafaf8537315b5092837c21dc80bba4af6f71e24b"
+      "hash": "d4138492458af1f8bb12f7b16843451c9b4c88753181f27e0052f5d85f04d419"
     },
     "https://developer.apple.com/tutorials/data/documentation/avfaudio/avaudiocontentsource/passthrough.json": {
       "file_path": "documentation/AVFAudio/avaudiocontentsource/passthrough.md",
@@ -7078,11 +7078,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/avfaudio/avaudiocontentsource/podcast_audiobook_spatial.json": {
       "file_path": "documentation/AVFAudio/avaudiocontentsource/podcast_audiobook_spatial.md",
-      "hash": "d7bee8de2813febc37052eced4bdf01a36c8946fe897d6c5819173927e56981b"
+      "hash": "4ab8e61b779d19844a5009f7bc78a030cf295dabe70f269f4b9210b01f06b948"
     },
     "https://developer.apple.com/tutorials/data/documentation/avfaudio/avaudiocontentsource/podcast_audiobook_traditional.json": {
       "file_path": "documentation/AVFAudio/avaudiocontentsource/podcast_audiobook_traditional.md",
-      "hash": "7ea787631268fe321f1da9ccf04f804b4e117d9f8a8c47999e3583b4f0f7a8c3"
+      "hash": "9afbbfc7b9d41b820a6a8fa233f3960e15dfc6d7fcee186c3863cdeefa3e905a"
     },
     "https://developer.apple.com/tutorials/data/documentation/avfaudio/avaudiocontentsource/reserved.json": {
       "file_path": "documentation/AVFAudio/avaudiocontentsource/reserved.md",
@@ -7090,19 +7090,19 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/avfaudio/avaudiocontentsource/ringtone_spatial.json": {
       "file_path": "documentation/AVFAudio/avaudiocontentsource/ringtone_spatial.md",
-      "hash": "ce3395fd98c7f6e391a7bd194a529fd6ec84de2646c36d3fcdea944b8115c841"
+      "hash": "5eddb29b1fb01d3a5c530b5353987229251e1f8eecc871a8ebf859bb5e61e8bb"
     },
     "https://developer.apple.com/tutorials/data/documentation/avfaudio/avaudiocontentsource/ringtone_traditional.json": {
       "file_path": "documentation/AVFAudio/avaudiocontentsource/ringtone_traditional.md",
-      "hash": "8fdefdb321c3a9130a8697a37aa8a315261a9d22a623a7a1cd48213f902fe426"
+      "hash": "421f822b8776b129ca76b05920bf25573ef1ff579047fdd477974dade80c80a9"
     },
     "https://developer.apple.com/tutorials/data/documentation/avfaudio/avaudiocontentsource/spokenresponse_spatial.json": {
       "file_path": "documentation/AVFAudio/avaudiocontentsource/spokenresponse_spatial.md",
-      "hash": "93a0f47094cb7276b969345b8a0c6bf16ea1c00d0521f9d1daf62f42c2f2eba0"
+      "hash": "59a0ae2f44828842ce5321dc197de59c5ca371f33147fd270fb50aae1c87dce4"
     },
     "https://developer.apple.com/tutorials/data/documentation/avfaudio/avaudiocontentsource/spokenresponse_traditional.json": {
       "file_path": "documentation/AVFAudio/avaudiocontentsource/spokenresponse_traditional.md",
-      "hash": "d4b17a01836423a0b7372bab445214366e12f7cebc41f49eaaaf56bc7f511ffe"
+      "hash": "3280c494408e90206e059e7981f4560f064457f867a769c3321dd79ce2cbe55c"
     },
     "https://developer.apple.com/tutorials/data/documentation/avfaudio/avaudiocontentsource/unspecified.json": {
       "file_path": "documentation/AVFAudio/avaudiocontentsource/unspecified.md",
@@ -12126,59 +12126,59 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/avfaudio/avreadonlyaudiocompressedbuffer.json": {
       "file_path": "documentation/AVFAudio/avreadonlyaudiocompressedbuffer.md",
-      "hash": "04c1e7ec2aa3d3dd20cbefef74a33d3951ac43c23a1dbde17df5b5abea3892af"
+      "hash": "fccfe49c87ddf82eef4b2678998791381acfd67550be30487aa4e0a60160c27e"
     },
     "https://developer.apple.com/tutorials/data/documentation/avfaudio/avreadonlyaudiocompressedbuffer/bytecapacity.json": {
       "file_path": "documentation/AVFAudio/avreadonlyaudiocompressedbuffer/bytecapacity.md",
-      "hash": "6e98dc26ca1a8fe843d1250762ea92873d248cd066e1f09e658dabd4e31b137a"
+      "hash": "8b01bb7bc63684fcd5dfc1cd7b7be86a11b46f4fa427e4e06da6204ec30dbae6"
     },
     "https://developer.apple.com/tutorials/data/documentation/avfaudio/avreadonlyaudiocompressedbuffer/bytelength.json": {
       "file_path": "documentation/AVFAudio/avreadonlyaudiocompressedbuffer/bytelength.md",
-      "hash": "eb776d1055cab8740228aa3b998cdfaeb3413aa415bc89e9ee2ee788cc4a19df"
+      "hash": "5ae2e4fea2374b3e71fdd616814e697c15cd3feb6707c02e69a97f106afb26b4"
     },
     "https://developer.apple.com/tutorials/data/documentation/avfaudio/avreadonlyaudiocompressedbuffer/data.json": {
       "file_path": "documentation/AVFAudio/avreadonlyaudiocompressedbuffer/data.md",
-      "hash": "96d473fc0938d83f2bb6550e827dca9a9ff2bf72390d721cafebbc8767141906"
+      "hash": "448d05bb2a075df226366c780b6c0a19332f6ba4aad55277b04bba63541d981a"
     },
     "https://developer.apple.com/tutorials/data/documentation/avfaudio/avreadonlyaudiocompressedbuffer/format.json": {
       "file_path": "documentation/AVFAudio/avreadonlyaudiocompressedbuffer/format.md",
-      "hash": "e33d010e80096c30925dedf58fcb68db077069c3c3aafb23e6c94a0cad900ee3"
+      "hash": "0aa7f20c24ff4be91afb9d240a1a72a95a297a227053decaec063938c765c2cd"
     },
     "https://developer.apple.com/tutorials/data/documentation/avfaudio/avreadonlyaudiocompressedbuffer/init(copying:).json": {
       "file_path": "documentation/AVFAudio/avreadonlyaudiocompressedbuffer/init(copying).md",
-      "hash": "549fe275a2381dc562437a09d8414bbeef809cd3ce495ebe6e0daf114b8261f0"
+      "hash": "f53d550f97d00f202cbfc4a0118c7375380767aec034275ad1d6f07b3db08dd6"
     },
     "https://developer.apple.com/tutorials/data/documentation/avfaudio/avreadonlyaudiocompressedbuffer/init(format:packetcapacity:initializingwith:).json": {
       "file_path": "documentation/AVFAudio/avreadonlyaudiocompressedbuffer/init(format,packetcapacity,initializingwith).md",
-      "hash": "98d54a4ac35cc2f051ca34a40b826049cff7c5578fbf44c53d42e2fd6917babb"
+      "hash": "7fb33834a2c58f6ed162cb5620acb04bbad1cbd25b851e494d0c3bf251a26525"
     },
     "https://developer.apple.com/tutorials/data/documentation/avfaudio/avreadonlyaudiocompressedbuffer/init(format:packetcapacity:maximumpacketsize:initializingwith:).json": {
       "file_path": "documentation/AVFAudio/avreadonlyaudiocompressedbuffer/init(format,packetcapacity,maximumpacketsize,initializingwith).md",
-      "hash": "38e7edf024e5297f27fd6e378119f54de41736b9cef6781fee762fcc77a6b5d8"
+      "hash": "6f92b08b796a00172c2f982ef12c5c7658736467a98c07b2e98c9ef7a3b81c0a"
     },
     "https://developer.apple.com/tutorials/data/documentation/avfaudio/avreadonlyaudiocompressedbuffer/init(unsaferetaining:).json": {
       "file_path": "documentation/AVFAudio/avreadonlyaudiocompressedbuffer/init(unsaferetaining).md",
-      "hash": "379b34c21e1f9e2d96b43af1a3844ab5fed9116a092bbfe8e706f8e92d0c4109"
+      "hash": "0995d0e330accea7a8073ba1803a23539ddaddb750b3d857e5292cdfd53bb55d"
     },
     "https://developer.apple.com/tutorials/data/documentation/avfaudio/avreadonlyaudiocompressedbuffer/maximumpacketsize.json": {
       "file_path": "documentation/AVFAudio/avreadonlyaudiocompressedbuffer/maximumpacketsize.md",
-      "hash": "40bc3edf39eac49ac2ac633c0a07cdefbd97cffc80dd5422ad33b9a5eb77899f"
+      "hash": "7f30bd97743932f1fa17a5734dee1f26c75e518c0e27fec07e1cd3e41c989610"
     },
     "https://developer.apple.com/tutorials/data/documentation/avfaudio/avreadonlyaudiocompressedbuffer/packetcapacity.json": {
       "file_path": "documentation/AVFAudio/avreadonlyaudiocompressedbuffer/packetcapacity.md",
-      "hash": "ebde5378d833fd32ed73585dd714dee0fa545e910026c126343570039ccaa51c"
+      "hash": "cb2aae514d9f85f8ed7bdc5771f79a1740ca823aae2dd64f30e0e4e38efb8d1d"
     },
     "https://developer.apple.com/tutorials/data/documentation/avfaudio/avreadonlyaudiocompressedbuffer/packetcount.json": {
       "file_path": "documentation/AVFAudio/avreadonlyaudiocompressedbuffer/packetcount.md",
-      "hash": "83d7e0f40a02375186a4e3048f6379398d367f49247f13f2262457bbff48b60e"
+      "hash": "a393848dbd675dc23c82ef0d91d4c33b1849271cab12d503f73f1d6da95981f9"
     },
     "https://developer.apple.com/tutorials/data/documentation/avfaudio/avreadonlyaudiocompressedbuffer/packetdependencies.json": {
       "file_path": "documentation/AVFAudio/avreadonlyaudiocompressedbuffer/packetdependencies.md",
-      "hash": "7a1649f87cbf95204095a38b7ddb9aa22728519db654448de609a9e01c9a6aec"
+      "hash": "0e20a115b1e08f6bbc3b37144ba179ace6a164ebbab8eb54ec24b6684fc1c826"
     },
     "https://developer.apple.com/tutorials/data/documentation/avfaudio/avreadonlyaudiocompressedbuffer/packetdescriptions.json": {
       "file_path": "documentation/AVFAudio/avreadonlyaudiocompressedbuffer/packetdescriptions.md",
-      "hash": "187afb6de829d5d2952df1e4620a92327c5e2d1a5fbe1051a4d29576ee178c5f"
+      "hash": "18e18eec0c6b7cd040b14ca99e01876fad4ea3fb929abaa0443346477bf28a17"
     },
     "https://developer.apple.com/tutorials/data/documentation/avfaudio/avreadonlyaudiopcmbuffer.json": {
       "file_path": "documentation/AVFAudio/avreadonlyaudiopcmbuffer.md",
@@ -12814,7 +12814,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/avfaudio/creating-custom-audio-effects.json": {
       "file_path": "documentation/AVFAudio/creating-custom-audio-effects.md",
-      "hash": "7168511b013ff41187863dc5dbd0720d11379f83d39604f78192acfbc8bfba11"
+      "hash": "096bdb9fa88f4a5429c98f1ea2804906c1a156f3a8749e66580c69c7ce03f08e"
     },
     "https://developer.apple.com/tutorials/data/documentation/avfaudio/deprecated-symbols.json": {
       "file_path": "documentation/AVFAudio/deprecated-symbols.md",
@@ -12874,7 +12874,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/avfaudio/using-voice-processing.json": {
       "file_path": "documentation/AVFAudio/using-voice-processing.md",
-      "hash": "2b71cf2076d95d6bbfe16d7a24867b18ed40d001be01fd09d1f07adec171a9b0"
+      "hash": "13cbaefa23f38283effe92c5a5c8f04ab0c658a30cfe0f9ee76c980f873cb7f5"
     }
   },
   "metadata": {

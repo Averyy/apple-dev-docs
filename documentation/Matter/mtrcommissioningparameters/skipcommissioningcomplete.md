@@ -4,6 +4,8 @@
 **Kind**: property  
 **Role**: Instance Property
 
+Only perform the PASE steps of commissioning. If set to YES, commissioning will be completed by another admin on the network.
+
 **Availability**:
 - iOS 17.0+
 - iPadOS 17.0+
@@ -22,6 +24,10 @@ var skipCommissioningComplete: Bool { get set }
 ```objc
 @property (nonatomic, assign) BOOL skipCommissioningComplete;
 ```
+
+## Discussion
+
+Defaults to NO.
 
 
 ---

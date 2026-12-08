@@ -54,11 +54,11 @@
     },
     "https://developer.apple.com/documentation/immersivemediasupport/fadecommand/init(from:)": {
       "file_path": "documentation/ImmersiveMediaSupport/fadecommand/init(from).md",
-      "hash": "7889f71d37f7a830113ded3883f53e70ae9dfc06d39cd684b52f4ca3bfbf4190"
+      "hash": "782f66acfc128d486641294f8eed0dd6c578ff1648df5933788d5d5725146eda"
     },
     "https://developer.apple.com/documentation/immersivemediasupport/fadecommand/init(id:time:duration:direction:color:offset:)": {
       "file_path": "documentation/ImmersiveMediaSupport/fadecommand/init(id,time,duration,direction,color,offset).md",
-      "hash": "ca7c95c772aa12b3baac627cf9430550fec82f621b0a3cecdf24f8865af52653"
+      "hash": "92eefb6d82f2767e090c75739cc21650708a2c4433ad4332c90ca9658897fe32"
     },
     "https://developer.apple.com/documentation/immersivemediasupport/fadecommand/offset": {
       "file_path": "documentation/ImmersiveMediaSupport/fadecommand/offset.md",
@@ -102,11 +102,11 @@
     },
     "https://developer.apple.com/documentation/immersivemediasupport/fadeenvironmentcommand/init(from:)": {
       "file_path": "documentation/ImmersiveMediaSupport/fadeenvironmentcommand/init(from).md",
-      "hash": "25302105739ab8925ef190b80d40249a3f5144102245ea527e83ffca5d819b9a"
+      "hash": "f5459ec8800e5cb748bc46ae8316e1a7550c342a199fdbd9d5587fca47874669"
     },
     "https://developer.apple.com/documentation/immersivemediasupport/fadeenvironmentcommand/init(id:time:duration:direction:opacity:offset:)": {
       "file_path": "documentation/ImmersiveMediaSupport/fadeenvironmentcommand/init(id,time,duration,direction,opacity,offset).md",
-      "hash": "11011465a1e1e3fb41aef9522acc37d09232a0ae4a08103e7aaa9ee73679f81b"
+      "hash": "83bd5546be1d5474a9d9803f1982f9057945add6343156eb78bbc7c3268112f0"
     },
     "https://developer.apple.com/documentation/immersivemediasupport/fadeenvironmentcommand/offset": {
       "file_path": "documentation/ImmersiveMediaSupport/fadeenvironmentcommand/offset.md",
@@ -162,15 +162,15 @@
     },
     "https://developer.apple.com/documentation/immersivemediasupport/immersivecameracalibration": {
       "file_path": "documentation/ImmersiveMediaSupport/immersivecameracalibration.md",
-      "hash": "158e8a1f677ca0bcdfc62c6e086ef22eea19c0e6874b1f21fc2ff24f502cc238"
+      "hash": "c57df9a88920dcbfd2b6d9402bb9dc3601c994b82d21157b013dc264014b96d0"
     },
     "https://developer.apple.com/documentation/immersivemediasupport/immersivecameracalibration/calibrationtype": {
       "file_path": "documentation/ImmersiveMediaSupport/immersivecameracalibration/calibrationtype.md",
-      "hash": "43cfba376311493bc878fcc511223650657c796473834cc4c165f2e0e4f25126"
+      "hash": "17dd9ff29d01e061a8f1b7c0d13952d103a88dd625cc7cb6d1f3338fe9dff5af"
     },
     "https://developer.apple.com/documentation/immersivemediasupport/immersivecameracalibration/calibrationtype/immersivecameralensdefinition(_:)": {
       "file_path": "documentation/ImmersiveMediaSupport/immersivecameracalibration/calibrationtype/immersivecameralensdefinition(_).md",
-      "hash": "0107f3749654f126ba6578f800e66b532d84f1922f8a13a82ed6b001f8966841"
+      "hash": "9169700cfe59bccc4972b930620f94012d8b5f97b5d4976ce7881656d64103eb"
     },
     "https://developer.apple.com/documentation/immersivemediasupport/immersivecameracalibration/calibrationtype/usdzmesh": {
       "file_path": "documentation/ImmersiveMediaSupport/immersivecameracalibration/calibrationtype/usdzmesh.md",
@@ -178,7 +178,7 @@
     },
     "https://developer.apple.com/documentation/immersivemediasupport/immersivecameracalibration/calibrationtype/usdzmesh(_:)": {
       "file_path": "documentation/ImmersiveMediaSupport/immersivecameracalibration/calibrationtype/usdzmesh(_).md",
-      "hash": "70d49edced2617c72cfe4f31321e7bf65555df11499b3e14e5d907875384c5f5"
+      "hash": "63769d6548d2eb030e8af07b6866e7f7e018c05c35d1f63f34ad25aafb5d0328"
     },
     "https://developer.apple.com/documentation/immersivemediasupport/immersivecameracalibration/cameraorigin": {
       "file_path": "documentation/ImmersiveMediaSupport/immersivecameracalibration/cameraorigin.md",
@@ -330,11 +330,11 @@
     },
     "https://developer.apple.com/documentation/immersivemediasupport/immersivedynamicmask": {
       "file_path": "documentation/ImmersiveMediaSupport/immersivedynamicmask.md",
-      "hash": "4c41a8124eff28198e885effb470fd315b0e878b8f79c2cff8e739ea8cb49616"
+      "hash": "a05e4ac3ccc33f0b73184934f9bf51ceb2cd649faba12a1381ee3b0112533437"
     },
     "https://developer.apple.com/documentation/immersivemediasupport/immersivedynamicmask/controlpointinterpolation-swift.enum": {
       "file_path": "documentation/ImmersiveMediaSupport/immersivedynamicmask/controlpointinterpolation-swift.enum.md",
-      "hash": "cea9eace9d6d4af4d50e466274ee29355d4d39815ce0eeab0a17edd4d70e8dc4"
+      "hash": "eca5264f428b0e1a5e44d08cf81953c90cc0c657b6bc006a1a11ae07550da372"
     },
     "https://developer.apple.com/documentation/immersivemediasupport/immersivedynamicmask/controlpointinterpolation-swift.enum/cubichermite": {
       "file_path": "documentation/ImmersiveMediaSupport/immersivedynamicmask/controlpointinterpolation-swift.enum/cubichermite.md",
@@ -346,11 +346,11 @@
     },
     "https://developer.apple.com/documentation/immersivemediasupport/immersivedynamicmask/controlpointinterpolation-swift.property": {
       "file_path": "documentation/ImmersiveMediaSupport/immersivedynamicmask/controlpointinterpolation-swift.property.md",
-      "hash": "732a42e0b019a9d955a03466415d2f47b440bdfa595bc755e6792f500b8ace2a"
+      "hash": "7d4502407b4747d4a4f7c4dc8240f750d335768539338dff1e08d9e058b8bb3f"
     },
     "https://developer.apple.com/documentation/immersivemediasupport/immersivedynamicmask/edgetreatment-swift.enum": {
       "file_path": "documentation/ImmersiveMediaSupport/immersivedynamicmask/edgetreatment-swift.enum.md",
-      "hash": "d2bb10c62d467e90ead2e5abf98cc2b97ad7db204fc260270ef32e67255b7512"
+      "hash": "16ffa322cad6cb622b2a4d48e16d23df38b53c4c4a7dd47414abfbaadcf2769d"
     },
     "https://developer.apple.com/documentation/immersivemediasupport/immersivedynamicmask/edgetreatment-swift.enum/easeinout": {
       "file_path": "documentation/ImmersiveMediaSupport/immersivedynamicmask/edgetreatment-swift.enum/easeinout.md",
@@ -362,11 +362,11 @@
     },
     "https://developer.apple.com/documentation/immersivemediasupport/immersivedynamicmask/edgetreatment-swift.property": {
       "file_path": "documentation/ImmersiveMediaSupport/immersivedynamicmask/edgetreatment-swift.property.md",
-      "hash": "4246e2aeabaf3760f99c6e960d01c92f0ed92657ed5beda6e7406b2f0e096df2"
+      "hash": "d4c77a1516a5c598daa74134bfd782b36b9c2123b77bd47f4c3eb714bfaee040"
     },
     "https://developer.apple.com/documentation/immersivemediasupport/immersivedynamicmask/edgewidthindegrees": {
       "file_path": "documentation/ImmersiveMediaSupport/immersivedynamicmask/edgewidthindegrees.md",
-      "hash": "892180253dd08c52c583e12b1fcbabb082b5c4d7a7c4610e4253a78165d59470"
+      "hash": "249770dcf4d3085a04f7a05b8bd21276f1de83238c9247873c22cc477da916a7"
     },
     "https://developer.apple.com/documentation/immersivemediasupport/immersivedynamicmask/init(name:stereorelation:edgetreatment:controlpointinterpolation:leftcontrolpoints:rightcontrolpoints:edgewidthindegrees:)": {
       "file_path": "documentation/ImmersiveMediaSupport/immersivedynamicmask/init(name,stereorelation,edgetreatment,controlpointinterpolation,leftcontrolpoints,rightcontrolpoints,edgewidthindegrees).md",
@@ -374,19 +374,19 @@
     },
     "https://developer.apple.com/documentation/immersivemediasupport/immersivedynamicmask/leftcontrolpoints": {
       "file_path": "documentation/ImmersiveMediaSupport/immersivedynamicmask/leftcontrolpoints.md",
-      "hash": "658457d3d077b29746a7e89ea585394f1d3a27d6dcea90801812fa8b86ca4dc9"
+      "hash": "ccff78531408d94a2a4920e7c54dc15edc35887505ac049f93d1bc639aaf63c0"
     },
     "https://developer.apple.com/documentation/immersivemediasupport/immersivedynamicmask/name": {
       "file_path": "documentation/ImmersiveMediaSupport/immersivedynamicmask/name.md",
-      "hash": "734baa00c7761c86e23dceb082abf40883a8b80d1aeca754ffe293c94eac099b"
+      "hash": "2a11ba9ca8e0c6079febeef9251f8bb851f4c7d66401ecbe97a4a8a720107721"
     },
     "https://developer.apple.com/documentation/immersivemediasupport/immersivedynamicmask/rightcontrolpoints": {
       "file_path": "documentation/ImmersiveMediaSupport/immersivedynamicmask/rightcontrolpoints.md",
-      "hash": "0a6ae7d4689841e26b3330483a4cfd62c1349649685f6cd3e189fea6dbb98fa8"
+      "hash": "4b0895dae5cd4f51dcd5c20ae8de8fdb0166644fa4fdeec057584e95968e2790"
     },
     "https://developer.apple.com/documentation/immersivemediasupport/immersivedynamicmask/stereorelation-swift.enum": {
       "file_path": "documentation/ImmersiveMediaSupport/immersivedynamicmask/stereorelation-swift.enum.md",
-      "hash": "9c80f5df08f64fb5884fc016f5b4b14d2b939c1ec05edf6f48dae1847f0a2885"
+      "hash": "455dce2f4971a5ed1e5e555b69770b1ac9bef3d25203a97a2ba8c1c0eb4e0f5a"
     },
     "https://developer.apple.com/documentation/immersivemediasupport/immersivedynamicmask/stereorelation-swift.enum/identical": {
       "file_path": "documentation/ImmersiveMediaSupport/immersivedynamicmask/stereorelation-swift.enum/identical.md",
@@ -402,7 +402,7 @@
     },
     "https://developer.apple.com/documentation/immersivemediasupport/immersivedynamicmask/stereorelation-swift.property": {
       "file_path": "documentation/ImmersiveMediaSupport/immersivedynamicmask/stereorelation-swift.property.md",
-      "hash": "e9c10c912a73c3bc32339b5e2dabe2be60b23819c7f45f699f731a46eed52918"
+      "hash": "b23906c1b69bee174d05cf1e75cd33b9620379399a538b7107f3d00a52d0640d"
     },
     "https://developer.apple.com/documentation/immersivemediasupport/immersiveimagemask": {
       "file_path": "documentation/ImmersiveMediaSupport/immersiveimagemask.md",
@@ -634,7 +634,7 @@
     },
     "https://developer.apple.com/documentation/immersivemediasupport/immersivevideomask": {
       "file_path": "documentation/ImmersiveMediaSupport/immersivevideomask.md",
-      "hash": "ab80e75dbc0fd771cfd163913e893a2538ef3a7a9cc86a7dc21f91238a86701d"
+      "hash": "2e7435d0db42f36ccc64b24e009fe3d2539d2fb02d2c0cbca924d70e1d648daa"
     },
     "https://developer.apple.com/documentation/immersivemediasupport/immersivevideomask/==(_:_:)": {
       "file_path": "documentation/ImmersiveMediaSupport/immersivevideomask/eqeq(_,_).md",
@@ -646,7 +646,7 @@
     },
     "https://developer.apple.com/documentation/immersivemediasupport/immersivevideomask/isinequirectangularprojection": {
       "file_path": "documentation/ImmersiveMediaSupport/immersivevideomask/isinequirectangularprojection.md",
-      "hash": "607d88c80ac972da89522e9059f6b2cf19ea2adf009c2937c7569272a9710fba"
+      "hash": "5549bca8d36907c3a7e2d72725f4b710d3edcc42133dcf2dc85c962169955feb"
     },
     "https://developer.apple.com/documentation/immersivemediasupport/immersivevideomask/layout-swift.enum": {
       "file_path": "documentation/ImmersiveMediaSupport/immersivevideomask/layout-swift.enum.md",
@@ -670,15 +670,15 @@
     },
     "https://developer.apple.com/documentation/immersivemediasupport/immersivevideomask/layout-swift.property": {
       "file_path": "documentation/ImmersiveMediaSupport/immersivevideomask/layout-swift.property.md",
-      "hash": "499981a0f81c553366d4a87f39897d00126e0236b3e7687a799fc77447c6d684"
+      "hash": "e40ff3520bcc32b24a60e58a6ac192bd42464cffee5bd2fc5ea3f522483ca100"
     },
     "https://developer.apple.com/documentation/immersivemediasupport/immersivevideomask/texture": {
       "file_path": "documentation/ImmersiveMediaSupport/immersivevideomask/texture.md",
-      "hash": "74eaef610203d2f3feb23e76bae13b99335bcf9b1e92f65828aad0226a29d04a"
+      "hash": "b77cfae70051957e135279ba3c8acd52773652d535aa554b5f15a7b189e3090d"
     },
     "https://developer.apple.com/documentation/immersivemediasupport/parametricimmersiveassetinfo": {
       "file_path": "documentation/ImmersiveMediaSupport/parametricimmersiveassetinfo.md",
-      "hash": "14f7cf172feec14027b5e1f190ca66f2f6d8f5d1baa1d9b96e2f5eb6d2843eee"
+      "hash": "cabdb20308e454f2fd311036637623151c06e10e200888123b7bf97583a2340a"
     },
     "https://developer.apple.com/documentation/immersivemediasupport/parametricimmersiveassetinfo/conversionresult": {
       "file_path": "documentation/ImmersiveMediaSupport/parametricimmersiveassetinfo/conversionresult.md",
@@ -718,7 +718,7 @@
     },
     "https://developer.apple.com/documentation/immersivemediasupport/parametricimmersiveassetinfo/isassetconvertible": {
       "file_path": "documentation/ImmersiveMediaSupport/parametricimmersiveassetinfo/isassetconvertible.md",
-      "hash": "8d306fb6fbe3b8de04e4e2d61fba59c69904a3ad5327782db2f01466005d9540"
+      "hash": "03751b610b4e846f2a9a9f60fc8eaa33382d3e8dc45866108ea649d9cba5039e"
     },
     "https://developer.apple.com/documentation/immersivemediasupport/parametricimmersiveassetinfo/isparametricimmersive(asset:)": {
       "file_path": "documentation/ImmersiveMediaSupport/parametricimmersiveassetinfo/isparametricimmersive(asset).md",
@@ -726,7 +726,7 @@
     },
     "https://developer.apple.com/documentation/immersivemediasupport/parametricimmersiveassetinfo/requiredformatdescription": {
       "file_path": "documentation/ImmersiveMediaSupport/parametricimmersiveassetinfo/requiredformatdescription.md",
-      "hash": "31018d52afcd5d8542a056f259974e57aa6db92c7b2203dfbe0e991fd1fe95f2"
+      "hash": "eb1191f42a18b8a340588fee8a85867d063e6a9a1513c4c5804fc24c34287311"
     },
     "https://developer.apple.com/documentation/immersivemediasupport/presentationcommand": {
       "file_path": "documentation/ImmersiveMediaSupport/presentationcommand.md",
@@ -790,7 +790,7 @@
     },
     "https://developer.apple.com/documentation/immersivemediasupport/presentationdescriptorreader": {
       "file_path": "documentation/ImmersiveMediaSupport/presentationdescriptorreader.md",
-      "hash": "e2fa88c62fdff03913e7357423f6281282cef145a529184e1c3e1bc564f90b6e"
+      "hash": "1a793c0a46d09cc9291753b2b8b738bcf9b6114cf57bd737a9c6063436e4d858"
     },
     "https://developer.apple.com/documentation/immersivemediasupport/presentationdescriptorreader/cameraid": {
       "file_path": "documentation/ImmersiveMediaSupport/presentationdescriptorreader/cameraid.md",
@@ -838,7 +838,7 @@
     },
     "https://developer.apple.com/documentation/immersivemediasupport/presentationdescriptorreader/outputpresentationcommands(for:)": {
       "file_path": "documentation/ImmersiveMediaSupport/presentationdescriptorreader/outputpresentationcommands(for).md",
-      "hash": "2b52d788912868c6c09fad40f39daecad69e82f5c6df4c2b86ff135f0df179e8"
+      "hash": "d9fe6dd8373aa36fb1c74511b705629f6076345eacde615971cc4c7dbcd04a78"
     },
     "https://developer.apple.com/documentation/immersivemediasupport/presentationdescriptorreader/presentationcommands": {
       "file_path": "documentation/ImmersiveMediaSupport/presentationdescriptorreader/presentationcommands.md",
@@ -850,7 +850,7 @@
     },
     "https://developer.apple.com/documentation/immersivemediasupport/presentationdescriptorreader/processpresentationcommands(for:)": {
       "file_path": "documentation/ImmersiveMediaSupport/presentationdescriptorreader/processpresentationcommands(for).md",
-      "hash": "b7b3036f027dec3126367f02b64480d8a0f48d201a87f6fea7b711d89bf746d4"
+      "hash": "b8359e1bc1ab15209cfc61102b9693dff1ef78fcdd9964e6883cd961af6e13a8"
     },
     "https://developer.apple.com/documentation/immersivemediasupport/processing-apple-immersive-video-with-foveation": {
       "file_path": "documentation/ImmersiveMediaSupport/processing-apple-immersive-video-with-foveation.md",
@@ -878,11 +878,11 @@
     },
     "https://developer.apple.com/documentation/immersivemediasupport/setcameracommand/init(from:)": {
       "file_path": "documentation/ImmersiveMediaSupport/setcameracommand/init(from).md",
-      "hash": "2ad58d43ee3a263ba374bea08ea1e4e2bf15d2cc7393ced71d7dab0a8a05c4c4"
+      "hash": "d85fbe56226c4c81a8f766c87082f4d67ef7de18776c2a79b36f445bd5dec50a"
     },
     "https://developer.apple.com/documentation/immersivemediasupport/setcameracommand/init(id:time:cameraid:)": {
       "file_path": "documentation/ImmersiveMediaSupport/setcameracommand/init(id,time,cameraid).md",
-      "hash": "ae97b467ef7b343bae1eeb4beb4ece5007d89db98fb9d5e0066e44c080d5ff23"
+      "hash": "fdcf0f7b824d6b69dba39017e38e25ea6618576ef1cee752f49fa632728afacc"
     },
     "https://developer.apple.com/documentation/immersivemediasupport/setcameracommand/init(id:time:cameraid:overrides:)": {
       "file_path": "documentation/ImmersiveMediaSupport/setcameracommand/init(id,time,cameraid,overrides).md",
@@ -970,11 +970,11 @@
     },
     "https://developer.apple.com/documentation/immersivemediasupport/shotflopcommand/init(from:)": {
       "file_path": "documentation/ImmersiveMediaSupport/shotflopcommand/init(from).md",
-      "hash": "3f2500659fefaf6288911f0eaee5494fa54718e38f45c52ec3790d24c169faa4"
+      "hash": "b2c83b823645f57e6001f460a9f4376b42dbcf5b2473bdb2d75c352df94cb04f"
     },
     "https://developer.apple.com/documentation/immersivemediasupport/shotflopcommand/init(id:time:duration:offset:)": {
       "file_path": "documentation/ImmersiveMediaSupport/shotflopcommand/init(id,time,duration,offset).md",
-      "hash": "02da4559b7642ae04d6d0f3bc0a9f0aa2bc1ec980e5ea6b7a72ffbc9709fd013"
+      "hash": "60997a8e6d610a2cbd2d977d56e469eed68ad29d8810d28bab0d8fd8406616b8"
     },
     "https://developer.apple.com/documentation/immersivemediasupport/shotflopcommand/offset": {
       "file_path": "documentation/ImmersiveMediaSupport/shotflopcommand/offset.md",
@@ -986,7 +986,7 @@
     },
     "https://developer.apple.com/documentation/immersivemediasupport/venuedescriptor": {
       "file_path": "documentation/ImmersiveMediaSupport/venuedescriptor.md",
-      "hash": "d8cb2747de4d59d6c068e27dde5cf06424287715fe0093b5d1bd592a784f0257"
+      "hash": "d260f984d68109373b89cbb039b7b10574d9aff36e5bc3fb7d86eb014c7c4476"
     },
     "https://developer.apple.com/documentation/immersivemediasupport/venuedescriptor/addcamera(_:)": {
       "file_path": "documentation/ImmersiveMediaSupport/venuedescriptor/addcamera(_).md",
@@ -1006,15 +1006,15 @@
     },
     "https://developer.apple.com/documentation/immersivemediasupport/venuedescriptor/init(aimedata:device:)": {
       "file_path": "documentation/ImmersiveMediaSupport/venuedescriptor/init(aimedata,device).md",
-      "hash": "46aec7247fe5a41c4dbf2255bc82c0616720a9af23f9c7125ddfe94a6a786484"
+      "hash": "fe919a821b48e9f7ddf278832280907d6fdc5f60fe7398640caed0250b45b603"
     },
     "https://developer.apple.com/documentation/immersivemediasupport/venuedescriptor/init(aimeurl:device:)": {
       "file_path": "documentation/ImmersiveMediaSupport/venuedescriptor/init(aimeurl,device).md",
-      "hash": "234a708015adaf5a4d4e5e93a5a5fb9135bf3a00d0c9f67cf741329e870ddfb4"
+      "hash": "40e48a17e84d3499d2dc6f18bf44fce131fab9775a029aee63e597bfc117ead2"
     },
     "https://developer.apple.com/documentation/immersivemediasupport/venuedescriptor/init(device:)": {
       "file_path": "documentation/ImmersiveMediaSupport/venuedescriptor/init(device).md",
-      "hash": "f8e6b6c4c0340962f4fd22c4d0753900692f18022e72373a190f3e9b6ba67427"
+      "hash": "d119cfa6cbd03095d9d2498a74b8fe60a24bfcb9fb6ca690510eac714cd836ad"
     },
     "https://developer.apple.com/documentation/immersivemediasupport/venuedescriptor/removecamera(id:)": {
       "file_path": "documentation/ImmersiveMediaSupport/venuedescriptor/removecamera(id).md",
@@ -1078,11 +1078,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/immersivemediasupport/fadecommand/init(from:).json": {
       "file_path": "documentation/ImmersiveMediaSupport/fadecommand/init(from).md",
-      "hash": "7889f71d37f7a830113ded3883f53e70ae9dfc06d39cd684b52f4ca3bfbf4190"
+      "hash": "782f66acfc128d486641294f8eed0dd6c578ff1648df5933788d5d5725146eda"
     },
     "https://developer.apple.com/tutorials/data/documentation/immersivemediasupport/fadecommand/init(id:time:duration:direction:color:offset:).json": {
       "file_path": "documentation/ImmersiveMediaSupport/fadecommand/init(id,time,duration,direction,color,offset).md",
-      "hash": "ca7c95c772aa12b3baac627cf9430550fec82f621b0a3cecdf24f8865af52653"
+      "hash": "92eefb6d82f2767e090c75739cc21650708a2c4433ad4332c90ca9658897fe32"
     },
     "https://developer.apple.com/tutorials/data/documentation/immersivemediasupport/fadecommand/offset.json": {
       "file_path": "documentation/ImmersiveMediaSupport/fadecommand/offset.md",
@@ -1126,11 +1126,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/immersivemediasupport/fadeenvironmentcommand/init(from:).json": {
       "file_path": "documentation/ImmersiveMediaSupport/fadeenvironmentcommand/init(from).md",
-      "hash": "25302105739ab8925ef190b80d40249a3f5144102245ea527e83ffca5d819b9a"
+      "hash": "f5459ec8800e5cb748bc46ae8316e1a7550c342a199fdbd9d5587fca47874669"
     },
     "https://developer.apple.com/tutorials/data/documentation/immersivemediasupport/fadeenvironmentcommand/init(id:time:duration:direction:opacity:offset:).json": {
       "file_path": "documentation/ImmersiveMediaSupport/fadeenvironmentcommand/init(id,time,duration,direction,opacity,offset).md",
-      "hash": "11011465a1e1e3fb41aef9522acc37d09232a0ae4a08103e7aaa9ee73679f81b"
+      "hash": "83bd5546be1d5474a9d9803f1982f9057945add6343156eb78bbc7c3268112f0"
     },
     "https://developer.apple.com/tutorials/data/documentation/immersivemediasupport/fadeenvironmentcommand/offset.json": {
       "file_path": "documentation/ImmersiveMediaSupport/fadeenvironmentcommand/offset.md",
@@ -1186,19 +1186,19 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/immersivemediasupport/immersivecameracalibration.json": {
       "file_path": "documentation/ImmersiveMediaSupport/immersivecameracalibration.md",
-      "hash": "158e8a1f677ca0bcdfc62c6e086ef22eea19c0e6874b1f21fc2ff24f502cc238"
+      "hash": "c57df9a88920dcbfd2b6d9402bb9dc3601c994b82d21157b013dc264014b96d0"
     },
     "https://developer.apple.com/tutorials/data/documentation/immersivemediasupport/immersivecameracalibration/calibrationtype.json": {
       "file_path": "documentation/ImmersiveMediaSupport/immersivecameracalibration/calibrationtype.md",
-      "hash": "43cfba376311493bc878fcc511223650657c796473834cc4c165f2e0e4f25126"
+      "hash": "17dd9ff29d01e061a8f1b7c0d13952d103a88dd625cc7cb6d1f3338fe9dff5af"
     },
     "https://developer.apple.com/tutorials/data/documentation/immersivemediasupport/immersivecameracalibration/calibrationtype/immersivecameralensdefinition(_:).json": {
       "file_path": "documentation/ImmersiveMediaSupport/immersivecameracalibration/calibrationtype/immersivecameralensdefinition(_).md",
-      "hash": "0107f3749654f126ba6578f800e66b532d84f1922f8a13a82ed6b001f8966841"
+      "hash": "9169700cfe59bccc4972b930620f94012d8b5f97b5d4976ce7881656d64103eb"
     },
     "https://developer.apple.com/tutorials/data/documentation/immersivemediasupport/immersivecameracalibration/calibrationtype/usdzmesh(_:).json": {
       "file_path": "documentation/ImmersiveMediaSupport/immersivecameracalibration/calibrationtype/usdzmesh(_).md",
-      "hash": "70d49edced2617c72cfe4f31321e7bf65555df11499b3e14e5d907875384c5f5"
+      "hash": "63769d6548d2eb030e8af07b6866e7f7e018c05c35d1f63f34ad25aafb5d0328"
     },
     "https://developer.apple.com/tutorials/data/documentation/immersivemediasupport/immersivecameracalibration/calibrationtype/usdzmesh.json": {
       "file_path": "documentation/ImmersiveMediaSupport/immersivecameracalibration/calibrationtype/usdzmesh.md",
@@ -1354,11 +1354,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/immersivemediasupport/immersivedynamicmask.json": {
       "file_path": "documentation/ImmersiveMediaSupport/immersivedynamicmask.md",
-      "hash": "4c41a8124eff28198e885effb470fd315b0e878b8f79c2cff8e739ea8cb49616"
+      "hash": "a05e4ac3ccc33f0b73184934f9bf51ceb2cd649faba12a1381ee3b0112533437"
     },
     "https://developer.apple.com/tutorials/data/documentation/immersivemediasupport/immersivedynamicmask/controlpointinterpolation-swift.enum.json": {
       "file_path": "documentation/ImmersiveMediaSupport/immersivedynamicmask/controlpointinterpolation-swift.enum.md",
-      "hash": "cea9eace9d6d4af4d50e466274ee29355d4d39815ce0eeab0a17edd4d70e8dc4"
+      "hash": "eca5264f428b0e1a5e44d08cf81953c90cc0c657b6bc006a1a11ae07550da372"
     },
     "https://developer.apple.com/tutorials/data/documentation/immersivemediasupport/immersivedynamicmask/controlpointinterpolation-swift.enum/cubichermite.json": {
       "file_path": "documentation/ImmersiveMediaSupport/immersivedynamicmask/controlpointinterpolation-swift.enum/cubichermite.md",
@@ -1370,11 +1370,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/immersivemediasupport/immersivedynamicmask/controlpointinterpolation-swift.property.json": {
       "file_path": "documentation/ImmersiveMediaSupport/immersivedynamicmask/controlpointinterpolation-swift.property.md",
-      "hash": "732a42e0b019a9d955a03466415d2f47b440bdfa595bc755e6792f500b8ace2a"
+      "hash": "7d4502407b4747d4a4f7c4dc8240f750d335768539338dff1e08d9e058b8bb3f"
     },
     "https://developer.apple.com/tutorials/data/documentation/immersivemediasupport/immersivedynamicmask/edgetreatment-swift.enum.json": {
       "file_path": "documentation/ImmersiveMediaSupport/immersivedynamicmask/edgetreatment-swift.enum.md",
-      "hash": "d2bb10c62d467e90ead2e5abf98cc2b97ad7db204fc260270ef32e67255b7512"
+      "hash": "16ffa322cad6cb622b2a4d48e16d23df38b53c4c4a7dd47414abfbaadcf2769d"
     },
     "https://developer.apple.com/tutorials/data/documentation/immersivemediasupport/immersivedynamicmask/edgetreatment-swift.enum/easeinout.json": {
       "file_path": "documentation/ImmersiveMediaSupport/immersivedynamicmask/edgetreatment-swift.enum/easeinout.md",
@@ -1386,11 +1386,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/immersivemediasupport/immersivedynamicmask/edgetreatment-swift.property.json": {
       "file_path": "documentation/ImmersiveMediaSupport/immersivedynamicmask/edgetreatment-swift.property.md",
-      "hash": "4246e2aeabaf3760f99c6e960d01c92f0ed92657ed5beda6e7406b2f0e096df2"
+      "hash": "d4c77a1516a5c598daa74134bfd782b36b9c2123b77bd47f4c3eb714bfaee040"
     },
     "https://developer.apple.com/tutorials/data/documentation/immersivemediasupport/immersivedynamicmask/edgewidthindegrees.json": {
       "file_path": "documentation/ImmersiveMediaSupport/immersivedynamicmask/edgewidthindegrees.md",
-      "hash": "892180253dd08c52c583e12b1fcbabb082b5c4d7a7c4610e4253a78165d59470"
+      "hash": "249770dcf4d3085a04f7a05b8bd21276f1de83238c9247873c22cc477da916a7"
     },
     "https://developer.apple.com/tutorials/data/documentation/immersivemediasupport/immersivedynamicmask/init(name:stereorelation:edgetreatment:controlpointinterpolation:leftcontrolpoints:rightcontrolpoints:edgewidthindegrees:).json": {
       "file_path": "documentation/ImmersiveMediaSupport/immersivedynamicmask/init(name,stereorelation,edgetreatment,controlpointinterpolation,leftcontrolpoints,rightcontrolpoints,edgewidthindegrees).md",
@@ -1398,19 +1398,19 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/immersivemediasupport/immersivedynamicmask/leftcontrolpoints.json": {
       "file_path": "documentation/ImmersiveMediaSupport/immersivedynamicmask/leftcontrolpoints.md",
-      "hash": "658457d3d077b29746a7e89ea585394f1d3a27d6dcea90801812fa8b86ca4dc9"
+      "hash": "ccff78531408d94a2a4920e7c54dc15edc35887505ac049f93d1bc639aaf63c0"
     },
     "https://developer.apple.com/tutorials/data/documentation/immersivemediasupport/immersivedynamicmask/name.json": {
       "file_path": "documentation/ImmersiveMediaSupport/immersivedynamicmask/name.md",
-      "hash": "734baa00c7761c86e23dceb082abf40883a8b80d1aeca754ffe293c94eac099b"
+      "hash": "2a11ba9ca8e0c6079febeef9251f8bb851f4c7d66401ecbe97a4a8a720107721"
     },
     "https://developer.apple.com/tutorials/data/documentation/immersivemediasupport/immersivedynamicmask/rightcontrolpoints.json": {
       "file_path": "documentation/ImmersiveMediaSupport/immersivedynamicmask/rightcontrolpoints.md",
-      "hash": "0a6ae7d4689841e26b3330483a4cfd62c1349649685f6cd3e189fea6dbb98fa8"
+      "hash": "4b0895dae5cd4f51dcd5c20ae8de8fdb0166644fa4fdeec057584e95968e2790"
     },
     "https://developer.apple.com/tutorials/data/documentation/immersivemediasupport/immersivedynamicmask/stereorelation-swift.enum.json": {
       "file_path": "documentation/ImmersiveMediaSupport/immersivedynamicmask/stereorelation-swift.enum.md",
-      "hash": "9c80f5df08f64fb5884fc016f5b4b14d2b939c1ec05edf6f48dae1847f0a2885"
+      "hash": "455dce2f4971a5ed1e5e555b69770b1ac9bef3d25203a97a2ba8c1c0eb4e0f5a"
     },
     "https://developer.apple.com/tutorials/data/documentation/immersivemediasupport/immersivedynamicmask/stereorelation-swift.enum/identical.json": {
       "file_path": "documentation/ImmersiveMediaSupport/immersivedynamicmask/stereorelation-swift.enum/identical.md",
@@ -1426,7 +1426,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/immersivemediasupport/immersivedynamicmask/stereorelation-swift.property.json": {
       "file_path": "documentation/ImmersiveMediaSupport/immersivedynamicmask/stereorelation-swift.property.md",
-      "hash": "e9c10c912a73c3bc32339b5e2dabe2be60b23819c7f45f699f731a46eed52918"
+      "hash": "b23906c1b69bee174d05cf1e75cd33b9620379399a538b7107f3d00a52d0640d"
     },
     "https://developer.apple.com/tutorials/data/documentation/immersivemediasupport/immersiveimagemask.json": {
       "file_path": "documentation/ImmersiveMediaSupport/immersiveimagemask.md",
@@ -1658,7 +1658,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/immersivemediasupport/immersivevideomask.json": {
       "file_path": "documentation/ImmersiveMediaSupport/immersivevideomask.md",
-      "hash": "ab80e75dbc0fd771cfd163913e893a2538ef3a7a9cc86a7dc21f91238a86701d"
+      "hash": "2e7435d0db42f36ccc64b24e009fe3d2539d2fb02d2c0cbca924d70e1d648daa"
     },
     "https://developer.apple.com/tutorials/data/documentation/immersivemediasupport/immersivevideomask/==(_:_:).json": {
       "file_path": "documentation/ImmersiveMediaSupport/immersivevideomask/eqeq(_,_).md",
@@ -1670,7 +1670,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/immersivemediasupport/immersivevideomask/isinequirectangularprojection.json": {
       "file_path": "documentation/ImmersiveMediaSupport/immersivevideomask/isinequirectangularprojection.md",
-      "hash": "607d88c80ac972da89522e9059f6b2cf19ea2adf009c2937c7569272a9710fba"
+      "hash": "5549bca8d36907c3a7e2d72725f4b710d3edcc42133dcf2dc85c962169955feb"
     },
     "https://developer.apple.com/tutorials/data/documentation/immersivemediasupport/immersivevideomask/layout-swift.enum.json": {
       "file_path": "documentation/ImmersiveMediaSupport/immersivevideomask/layout-swift.enum.md",
@@ -1694,15 +1694,15 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/immersivemediasupport/immersivevideomask/layout-swift.property.json": {
       "file_path": "documentation/ImmersiveMediaSupport/immersivevideomask/layout-swift.property.md",
-      "hash": "499981a0f81c553366d4a87f39897d00126e0236b3e7687a799fc77447c6d684"
+      "hash": "e40ff3520bcc32b24a60e58a6ac192bd42464cffee5bd2fc5ea3f522483ca100"
     },
     "https://developer.apple.com/tutorials/data/documentation/immersivemediasupport/immersivevideomask/texture.json": {
       "file_path": "documentation/ImmersiveMediaSupport/immersivevideomask/texture.md",
-      "hash": "74eaef610203d2f3feb23e76bae13b99335bcf9b1e92f65828aad0226a29d04a"
+      "hash": "b77cfae70051957e135279ba3c8acd52773652d535aa554b5f15a7b189e3090d"
     },
     "https://developer.apple.com/tutorials/data/documentation/immersivemediasupport/parametricimmersiveassetinfo.json": {
       "file_path": "documentation/ImmersiveMediaSupport/parametricimmersiveassetinfo.md",
-      "hash": "14f7cf172feec14027b5e1f190ca66f2f6d8f5d1baa1d9b96e2f5eb6d2843eee"
+      "hash": "cabdb20308e454f2fd311036637623151c06e10e200888123b7bf97583a2340a"
     },
     "https://developer.apple.com/tutorials/data/documentation/immersivemediasupport/parametricimmersiveassetinfo/conversionresult.json": {
       "file_path": "documentation/ImmersiveMediaSupport/parametricimmersiveassetinfo/conversionresult.md",
@@ -1742,7 +1742,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/immersivemediasupport/parametricimmersiveassetinfo/isassetconvertible.json": {
       "file_path": "documentation/ImmersiveMediaSupport/parametricimmersiveassetinfo/isassetconvertible.md",
-      "hash": "8d306fb6fbe3b8de04e4e2d61fba59c69904a3ad5327782db2f01466005d9540"
+      "hash": "03751b610b4e846f2a9a9f60fc8eaa33382d3e8dc45866108ea649d9cba5039e"
     },
     "https://developer.apple.com/tutorials/data/documentation/immersivemediasupport/parametricimmersiveassetinfo/isparametricimmersive(asset:).json": {
       "file_path": "documentation/ImmersiveMediaSupport/parametricimmersiveassetinfo/isparametricimmersive(asset).md",
@@ -1750,7 +1750,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/immersivemediasupport/parametricimmersiveassetinfo/requiredformatdescription.json": {
       "file_path": "documentation/ImmersiveMediaSupport/parametricimmersiveassetinfo/requiredformatdescription.md",
-      "hash": "31018d52afcd5d8542a056f259974e57aa6db92c7b2203dfbe0e991fd1fe95f2"
+      "hash": "eb1191f42a18b8a340588fee8a85867d063e6a9a1513c4c5804fc24c34287311"
     },
     "https://developer.apple.com/tutorials/data/documentation/immersivemediasupport/presentationcommand.json": {
       "file_path": "documentation/ImmersiveMediaSupport/presentationcommand.md",
@@ -1814,7 +1814,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/immersivemediasupport/presentationdescriptorreader.json": {
       "file_path": "documentation/ImmersiveMediaSupport/presentationdescriptorreader.md",
-      "hash": "e2fa88c62fdff03913e7357423f6281282cef145a529184e1c3e1bc564f90b6e"
+      "hash": "1a793c0a46d09cc9291753b2b8b738bcf9b6114cf57bd737a9c6063436e4d858"
     },
     "https://developer.apple.com/tutorials/data/documentation/immersivemediasupport/presentationdescriptorreader/cameraid.json": {
       "file_path": "documentation/ImmersiveMediaSupport/presentationdescriptorreader/cameraid.md",
@@ -1862,7 +1862,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/immersivemediasupport/presentationdescriptorreader/outputpresentationcommands(for:).json": {
       "file_path": "documentation/ImmersiveMediaSupport/presentationdescriptorreader/outputpresentationcommands(for).md",
-      "hash": "2b52d788912868c6c09fad40f39daecad69e82f5c6df4c2b86ff135f0df179e8"
+      "hash": "d9fe6dd8373aa36fb1c74511b705629f6076345eacde615971cc4c7dbcd04a78"
     },
     "https://developer.apple.com/tutorials/data/documentation/immersivemediasupport/presentationdescriptorreader/presentationcommands.json": {
       "file_path": "documentation/ImmersiveMediaSupport/presentationdescriptorreader/presentationcommands.md",
@@ -1874,7 +1874,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/immersivemediasupport/presentationdescriptorreader/processpresentationcommands(for:).json": {
       "file_path": "documentation/ImmersiveMediaSupport/presentationdescriptorreader/processpresentationcommands(for).md",
-      "hash": "b7b3036f027dec3126367f02b64480d8a0f48d201a87f6fea7b711d89bf746d4"
+      "hash": "b8359e1bc1ab15209cfc61102b9693dff1ef78fcdd9964e6883cd961af6e13a8"
     },
     "https://developer.apple.com/tutorials/data/documentation/immersivemediasupport/processing-apple-immersive-video-with-foveation.json": {
       "file_path": "documentation/ImmersiveMediaSupport/processing-apple-immersive-video-with-foveation.md",
@@ -1902,11 +1902,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/immersivemediasupport/setcameracommand/init(from:).json": {
       "file_path": "documentation/ImmersiveMediaSupport/setcameracommand/init(from).md",
-      "hash": "2ad58d43ee3a263ba374bea08ea1e4e2bf15d2cc7393ced71d7dab0a8a05c4c4"
+      "hash": "d85fbe56226c4c81a8f766c87082f4d67ef7de18776c2a79b36f445bd5dec50a"
     },
     "https://developer.apple.com/tutorials/data/documentation/immersivemediasupport/setcameracommand/init(id:time:cameraid:).json": {
       "file_path": "documentation/ImmersiveMediaSupport/setcameracommand/init(id,time,cameraid).md",
-      "hash": "ae97b467ef7b343bae1eeb4beb4ece5007d89db98fb9d5e0066e44c080d5ff23"
+      "hash": "fdcf0f7b824d6b69dba39017e38e25ea6618576ef1cee752f49fa632728afacc"
     },
     "https://developer.apple.com/tutorials/data/documentation/immersivemediasupport/setcameracommand/init(id:time:cameraid:overrides:).json": {
       "file_path": "documentation/ImmersiveMediaSupport/setcameracommand/init(id,time,cameraid,overrides).md",
@@ -1994,11 +1994,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/immersivemediasupport/shotflopcommand/init(from:).json": {
       "file_path": "documentation/ImmersiveMediaSupport/shotflopcommand/init(from).md",
-      "hash": "3f2500659fefaf6288911f0eaee5494fa54718e38f45c52ec3790d24c169faa4"
+      "hash": "b2c83b823645f57e6001f460a9f4376b42dbcf5b2473bdb2d75c352df94cb04f"
     },
     "https://developer.apple.com/tutorials/data/documentation/immersivemediasupport/shotflopcommand/init(id:time:duration:offset:).json": {
       "file_path": "documentation/ImmersiveMediaSupport/shotflopcommand/init(id,time,duration,offset).md",
-      "hash": "02da4559b7642ae04d6d0f3bc0a9f0aa2bc1ec980e5ea6b7a72ffbc9709fd013"
+      "hash": "60997a8e6d610a2cbd2d977d56e469eed68ad29d8810d28bab0d8fd8406616b8"
     },
     "https://developer.apple.com/tutorials/data/documentation/immersivemediasupport/shotflopcommand/offset.json": {
       "file_path": "documentation/ImmersiveMediaSupport/shotflopcommand/offset.md",
@@ -2010,7 +2010,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/immersivemediasupport/venuedescriptor.json": {
       "file_path": "documentation/ImmersiveMediaSupport/venuedescriptor.md",
-      "hash": "d8cb2747de4d59d6c068e27dde5cf06424287715fe0093b5d1bd592a784f0257"
+      "hash": "d260f984d68109373b89cbb039b7b10574d9aff36e5bc3fb7d86eb014c7c4476"
     },
     "https://developer.apple.com/tutorials/data/documentation/immersivemediasupport/venuedescriptor/addcamera(_:).json": {
       "file_path": "documentation/ImmersiveMediaSupport/venuedescriptor/addcamera(_).md",
@@ -2030,15 +2030,15 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/immersivemediasupport/venuedescriptor/init(aimedata:device:).json": {
       "file_path": "documentation/ImmersiveMediaSupport/venuedescriptor/init(aimedata,device).md",
-      "hash": "46aec7247fe5a41c4dbf2255bc82c0616720a9af23f9c7125ddfe94a6a786484"
+      "hash": "fe919a821b48e9f7ddf278832280907d6fdc5f60fe7398640caed0250b45b603"
     },
     "https://developer.apple.com/tutorials/data/documentation/immersivemediasupport/venuedescriptor/init(aimeurl:device:).json": {
       "file_path": "documentation/ImmersiveMediaSupport/venuedescriptor/init(aimeurl,device).md",
-      "hash": "234a708015adaf5a4d4e5e93a5a5fb9135bf3a00d0c9f67cf741329e870ddfb4"
+      "hash": "40e48a17e84d3499d2dc6f18bf44fce131fab9775a029aee63e597bfc117ead2"
     },
     "https://developer.apple.com/tutorials/data/documentation/immersivemediasupport/venuedescriptor/init(device:).json": {
       "file_path": "documentation/ImmersiveMediaSupport/venuedescriptor/init(device).md",
-      "hash": "f8e6b6c4c0340962f4fd22c4d0753900692f18022e72373a190f3e9b6ba67427"
+      "hash": "d119cfa6cbd03095d9d2498a74b8fe60a24bfcb9fb6ca690510eac714cd836ad"
     },
     "https://developer.apple.com/tutorials/data/documentation/immersivemediasupport/venuedescriptor/removecamera(id:).json": {
       "file_path": "documentation/ImmersiveMediaSupport/venuedescriptor/removecamera(id).md",

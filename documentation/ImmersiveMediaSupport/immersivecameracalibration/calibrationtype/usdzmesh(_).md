@@ -19,6 +19,12 @@ A value that represents a calibration type that uses a calibration mesh containi
 case usdzMesh(ImmersiveCameraMeshCalibration)
 ```
 
+## See Also
+
+### Enumeration Cases
+- [ImmersiveCameraCalibration.CalibrationType.immersiveCameraLensDefinition(_:)](./immersivecameralensdefinition%28_%29.md)
+  A value that represents a calibration type that uses coefficients to present each camera lens.
+
 
 ---
 

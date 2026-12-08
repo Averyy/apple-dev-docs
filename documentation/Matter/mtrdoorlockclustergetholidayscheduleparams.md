@@ -28,7 +28,9 @@ class MTRDoorLockClusterGetHolidayScheduleParams
 ### Instance Properties
 - [var holidayIndex: NSNumber](./mtrdoorlockclustergetholidayscheduleparams/holidayindex.md)
 - [var serverSideProcessingTimeout: NSNumber?](./mtrdoorlockclustergetholidayscheduleparams/serversideprocessingtimeout.md)
+  Controls how much time, in seconds, we will allow for the server to process the command.
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrdoorlockclustergetholidayscheduleparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 
 ## Relationships
 

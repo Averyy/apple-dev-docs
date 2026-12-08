@@ -7,7 +7,7 @@
 A child view controller to query for the preference to disable direct-touch system gestures.
 
 **Availability**:
-- Mac Catalyst 27.3+ (Beta)
+- Mac Catalyst 27.3+
 
 ## Declaration
 

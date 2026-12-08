@@ -14,7 +14,7 @@ extern NSString * const ALAssetPropertyType;
 
 ## Discussion
 
-Possible values are given in [Asset Types](./asset-types.md).
+Possible values are given in [Asset types](./asset-types.md).
 
 ## See Also
 

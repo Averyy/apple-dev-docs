@@ -27,10 +27,10 @@ A [`Transcript.DataEntry`](./dataentry.md) records the bytes and identifier of a
 
 ## Topics
 
-### Initializers
+### Creating a data entry
 - [init(id: String, contentType: UTType, content: Data, metadata: GeneratedContent)](./dataentry/init%28id,contenttype,content,metadata%29.md)
   Creates a data entry with the content type, content, and metadata you provide.
-### Instance Properties
+### Inspecting a data entry
 - [var content: Data](./dataentry/content.md)
   A raw binary representation of the entry.
 - [var contentType: UTType](./dataentry/contenttype.md)
@@ -48,6 +48,20 @@ A [`Transcript.DataEntry`](./dataentry.md) records the bytes and identifier of a
 - [Identifiable](../../Swift/identifiable.md)
 - [Sendable](../../Swift/sendable.md)
 - [SendableMetatype](../../Swift/sendablemetatype.md)
+
+## See Also
+
+### Transcript entries
+- [Transcript.Entry](./entry.md)
+  An entry in a transcript.
+- [Transcript.Instructions](./instructions.md)
+  Instructions you provide to the model that define its behavior.
+- [Transcript.Prompt](./prompt.md)
+  A prompt from the user to the model.
+- [Transcript.Response](./response.md)
+  A response from the model.
+- [Transcript.Reasoning](./reasoning.md)
+  A reasoning entry from the model.
 
 
 ---

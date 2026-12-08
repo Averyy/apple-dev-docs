@@ -22,6 +22,10 @@ class CPGridTemplate
 @interface CPGridTemplate : CPTemplate
 ```
 
+## Mentions
+
+- [Configuring your app’s navigation bar content](./configuring-your-apps-navigation-bar-content.md)
+
 ## Overview
 
 Use this template to display a grid of items as buttons. When creating the grid template, provide an array of [`CPGridButton`](./cpgridbutton.md) objects. Each button contains a title, an image, and an optional handler that the system invokes after the user taps the button on the CarPlay screen.

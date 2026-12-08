@@ -27,6 +27,16 @@ override static func += (lhs: inout Self, rhs: Self)
 - `lhs`: The first value to add.
 - `rhs`: The second value to add.
 
+## See Also
+
+### Performing arithmetic with assignment
+- [static func -= (inout Self, Self)](./minuseq%28_,_%29.md)
+  Subtracts the second value from the first and stores the difference in the left-hand-side variable, rounding to a representable value.
+- [static func *= (inout Self, Self)](./stareq%28_,_%29.md)
+  Multiplies two values and stores the result in the left-hand-side variable, rounding to a representable value.
+- [static func /= (inout Self, Self)](./opeq%28_,_%29.md)
+  Divides the first value by the second and stores the quotient in the left-hand-side variable, rounding to a representable value.
+
 
 ---
 

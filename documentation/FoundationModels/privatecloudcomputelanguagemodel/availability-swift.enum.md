@@ -40,7 +40,7 @@ enum Availability
 
 ## See Also
 
-### Inspecting the availability
+### Checking model availability
 - [var isAvailable: Bool](./isavailable.md)
   A Boolean value that indicates whether the system is entirely ready.
 - [var availability: PrivateCloudComputeLanguageModel.Availability](./availability-swift.property.md)

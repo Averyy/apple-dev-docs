@@ -24,7 +24,7 @@ var preferredPresentationStyle: NSItemProvider.PreferredPresentationStyle { get 
 
 ## Discussion
 
-The default preferred presentation style is `unspecified`.
+The default preferred presentation style is [`NSItemProvider.PreferredPresentationStyle.unspecified`](./preferredpresentationstyle-swift.enum/unspecified.md).
 
 ## See Also
 

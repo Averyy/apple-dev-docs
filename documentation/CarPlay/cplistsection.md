@@ -21,6 +21,10 @@ class CPListSection
 @interface CPListSection : NSObject
 ```
 
+## Mentions
+
+- [Creating a list-based interface for your CarPlay app](./creating-a-list-based-interface-for-your-carplay-app.md)
+
 ## Overview
 
 A `CPListSection` object contains one or more rows of a list interface and optional header information. In a list with a large number of rows, sections organize your content into logical groups so people can navigate it more easily. For example, an alphabetical list of songs might have sections for each letter of the alphabet. The section presents the rows in the order you specify and precedes them with any header information you provide.
@@ -85,6 +89,8 @@ Vehicles can impose restrictions on the number of sections and items in a single
 ## See Also
 
 ### Lists
+- [Creating a list-based interface for your CarPlay app](./creating-a-list-based-interface-for-your-carplay-app.md)
+  Display content as a scrollable list of rows, and configure each row with a single item or multiple items.
 - [class CPListTemplate](./cplisttemplate.md)
   A template that displays a single-column list of items in one of several visual styles.
 - [class CPListItem](./cplistitem.md)

@@ -27,6 +27,7 @@ class MTRSubscribeParams
 
 ### Initializers
 - [init(minInterval: NSNumber, maxInterval: NSNumber)](./mtrsubscribeparams/init%28mininterval,maxinterval%29.md)
+  Initialize an MTRSubscribeParams.  Must provide a minInterval and maxInterval; there are no default values for those.
 - [- init](./mtrsubscribeparams/init.md)
 ### Instance Properties
 - [var autoResubscribe: NSNumber?](./mtrsubscribeparams/autoresubscribe.md)
@@ -34,8 +35,11 @@ class MTRSubscribeParams
 - [var maxInterval: NSNumber](./mtrsubscribeparams/maxinterval.md)
 - [var minInterval: NSNumber](./mtrsubscribeparams/mininterval.md)
 - [var shouldReplaceExistingSubscriptions: Bool](./mtrsubscribeparams/shouldreplaceexistingsubscriptions.md)
+  Whether the subscribe should replace already-existing subscriptions.  The default value is YES.
 - [var shouldReportEventsUrgently: Bool](./mtrsubscribeparams/shouldreporteventsurgently.md)
+  Controls whether events will be reported urgently. The default value is YES.
 - [var shouldResubscribeAutomatically: Bool](./mtrsubscribeparams/shouldresubscribeautomatically.md)
+  Whether the subscription should automatically try to re-establish if it drops.  The default value is YES.
 ### Type Methods
 - [class func new() -> Self](./mtrsubscribeparams/new%28%29.md)
 

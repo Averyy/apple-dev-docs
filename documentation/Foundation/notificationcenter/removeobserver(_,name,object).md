@@ -29,7 +29,7 @@ func removeObserver(_ observer: Any, name aName: NSNotification.Name?, object an
 
 Removing the observer stops it from receiving notifications.
 
-If you used [`addObserver(forName:object:queue:using:)`](./addobserver%28forname,object,queue,using%29.md) to create your observer, you should call this method or `NotificationCenter/removeObserver(_:)` before the system deallocates any object that [`addObserver(forName:object:queue:using:)`](./addobserver%28forname,object,queue,using%29.md) specifies.
+If you used [`addObserver(forName:object:queue:using:)`](./addobserver%28forname,object,queue,using%29.md) to create your observer, you should call this method or [`removeObserver(_:)`](./removeobserver%28_%29-2yciv.md) before the system deallocates any object that [`addObserver(forName:object:queue:using:)`](./addobserver%28forname,object,queue,using%29.md) specifies.
 
 If your app targets iOS 9.0 and later or macOS 10.11 and later, and you used [`addObserver(_:selector:name:object:)`](./addobserver%28_,selector,name,object%29.md) to create your observer, you do not need to unregister the observer. If you forget or are unable to remove the observer, the system cleans up the next time it would have posted to it.
 

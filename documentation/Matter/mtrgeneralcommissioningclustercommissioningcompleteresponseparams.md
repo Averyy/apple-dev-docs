@@ -31,6 +31,7 @@ class MTRGeneralCommissioningClusterCommissioningCompleteResponseParams
 - [var debugText: String](./mtrgeneralcommissioningclustercommissioningcompleteresponseparams/debugtext.md)
 - [var errorCode: NSNumber](./mtrgeneralcommissioningclustercommissioningcompleteresponseparams/errorcode.md)
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrgeneralcommissioningclustercommissioningcompleteresponseparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 
 ## Relationships
 

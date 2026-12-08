@@ -177,6 +177,8 @@ You can call this generic function with an instance of either `String` or `Subst
   A type that can represent a string as a collection of characters.
 - [String.Index](./string/index.md)
   A position of a character or code unit in a string.
+- [typealias CharacterView](./string/characterview.md)
+  A view of a string’s contents as a collection of characters.
 - [String.UnicodeScalarView](./string/unicodescalarview.md)
   A view of a string’s contents as a collection of Unicode scalar values.
 - [String.UTF16View](./string/utf16view.md)
@@ -185,6 +187,7 @@ You can call this generic function with an instance of either `String` or `Subst
   A view of a string’s contents as a collection of UTF-8 code units.
 - [String.Iterator](./string/iterator.md)
   A type that provides the collection’s iteration interface and encapsulates its iteration state.
+- [typealias Output](./string/output.md)
 - [String.Encoding](./string/encoding.md)
 
 

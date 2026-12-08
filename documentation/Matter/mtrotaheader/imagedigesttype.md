@@ -4,6 +4,8 @@
 **Kind**: property  
 **Role**: Instance Property
 
+The specific algorithm that was used to compute imageDigest.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

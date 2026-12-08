@@ -31,6 +31,12 @@ A `Span` over the elements of this array.
 
 > **Complexity**: O(1) for native arrays, amortized O(1) for bridged arrays.
 
+## See Also
+
+### Working with Spans
+- [var mutableSpan: MutableSpan<Element>](./mutablespan.md)
+  A mutable span over the elements of this array.
+
 
 ---
 

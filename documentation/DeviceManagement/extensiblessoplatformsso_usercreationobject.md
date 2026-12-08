@@ -23,13 +23,13 @@ object ExtensibleSSOPlatformSSO_UserCreationObject
 
 ## Properties
 
-- `EnableAtLogin` (boolean): Enables creating users at the Login Window with an `AuthenticationMethod` of either `Password` or `SmartCard`. Requires that `UseSharedDeviceKeys` is `true`.
+- `EnableAtLogin` (boolean): Enables creating users at the Login Window with an `AuthenticationMethod` of either `Password` or `SmartCard`. Requires `UseSharedDeviceKeys` to be `true`.
 
   **Default**: `false`
 - `EnableFirstUserDuringSetup` (boolean): If `true`, the device uses Platform SSO to create the first user account on the Mac during `Setup Assistant`.
 
   **Default**: `true`
-- `EnableRegistrationDuringSetup` (boolean): If `true`, the system enables the PlatformSSO registration process during Setup Assistant on devices running macOS 26 and later. Set this key to `true` when configuring PlatformSSO before enrollment using the `com.apple.psso.required` error response.
+- `EnableRegistrationDuringSetup` (boolean): If `true`, the system enables the Platform SSO registration process during Setup Assistant. Set this key to `true` when you use the `com.apple.psso.required` error response to configure Platform SSO before enrollment. Requires `UseSharedDeviceKeys` to be `true`.
 
   **Default**: `false`
 - `NewUserAuthenticationMethods` ([string]): The set of authentication methods to use for newly created accounts at login or during `Setup Assistant`. The system uses `Password` and `SmartCard` if this key isn’t present.
@@ -40,7 +40,7 @@ object ExtensibleSSOPlatformSSO_UserCreationObject
   - `Standard`: The account is a standard user.
   - `Admin`: The system adds the account to the local administrators group.
   - `Groups`: The system assigns groups to the account using `Authorization.AdministratorGroups`, `Authorization.AdditionalGroups`, or `Authorization.AuthorizationGroups`.
-  - `Temporary`: The system uses a temporary session configuration for newly created accounts at login.
+  - `Temporary`: The system uses a temporary session configuration for newly created accounts at login. Requires `UseSharedDeviceKeys` to be `true`.
 
   **Allowed Values**: `Standard`, `Admin`, `Groups`, `Temporary`
 - `TemporarySessionQuickLogin` (boolean): If `true`, the system uses a quicker Authenticated Guest Mode login to Mac behavior. The system erases user data from only select locations in the user home directory after each session completes. Once every eight hours the system erases the full user home directory after a session completes. Turn this on for shared environments that have a high frequency of short sessions.

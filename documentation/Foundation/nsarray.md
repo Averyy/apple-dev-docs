@@ -116,6 +116,8 @@ If the behavior you want to add supplements that of the existing class, you coul
   Creates and returns an array containing the objects in another given array.
 - [+ arrayWithContentsOfFile:](./nsarray/arraywithcontentsoffile_.md)
   Creates and returns an array containing the contents of the file specified by a given path.
+- [+ arrayWithContentsOfURL:](./nsarray/arraywithcontentsofurl_.md)
+  Creates and returns an array containing the contents specified by a given URL.
 - [+ arrayWithObjects:](./nsarray/arraywithobjects_.md)
   Creates and returns an array containing the objects in the argument list.
 ### Initializing an Array
@@ -127,6 +129,8 @@ If the behavior you want to add supplements that of the existing class, you coul
   Initializes a newly allocated array using `anArray` as the source of data objects for the array.
 - [convenience init?(contentsOfFile: String)](./nsarray/init%28contentsoffile%29.md)
   Initializes a newly allocated array with the contents of the file specified by a given path.
+- [convenience init?(contentsOf: URL)](./nsarray/init%28contentsof%29.md)
+  Initializes a newly allocated array with the contents of the location specified by a given URL.
 - [init(objects: UnsafePointer<AnyObject>?, count: Int)](./nsarray/init%28objects,count%29-5odxv.md)
   Initializes a newly allocated array to include a given number of objects from a given C array.
 - [- initWithObjects:](./nsarray/initwithobjects_.md)
@@ -279,8 +283,6 @@ If the behavior you want to add supplements that of the existing class, you coul
 ### Initializers
 - [convenience init(array: NSArray)](./nsarray/init%28array%29-9rh7.md)
   Initializes a newly allocated array by placing in it the objects contained in a given array.
-- [convenience init?(contentsOf: URL)](./nsarray/init%28contentsof%29.md)
-  Initializes a newly allocated array with the contents of the location specified by a given URL.
 - [convenience init(contentsOf: URL, error: ()) throws](./nsarray/init%28contentsof,error%29.md)
 - [convenience init(objects: Any...)](./nsarray/init%28objects%29.md)
 ### Instance Methods
@@ -292,8 +294,6 @@ If the behavior you want to add supplements that of the existing class, you coul
 - [NSArray Implementations](./nsarray/nsarray-implementations.md)
 - [Sequence Implementations](./nsarray/sequence-implementations.md)
 ### Type Methods
-- [+ arrayWithContentsOfURL:](./nsarray/arraywithcontentsofurl_.md)
-  Creates and returns an array containing the contents specified by a given URL.
 - [+ arrayWithContentsOfURL:error:](./nsarray/arraywithcontentsofurl_error_.md)
 
 ## Relationships

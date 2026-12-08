@@ -27,6 +27,8 @@ Available when `Element` conforms to `MLDataValueConvertible`.
 ### Converting Between Arrays and Create ML Types
 - [init(MLUntypedColumn)](./init%28_%29-86ka8.md)
   Constructs an Array with the elements of an MLUntypedColumn.
+- [init(from: any Decoder) throws](./init%28from%29.md)
+  Creates a new array by decoding from the given decoder.
 
 
 ---

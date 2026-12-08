@@ -25,7 +25,7 @@ var httpShouldUsePipelining: Bool { get set }
 
 ## Discussion
 
-HTTP/2 and later ignore this property. HTTP/1.1 only considers this property in the classic loading mode (`usesClassicLoadingMode`).
+HTTP/2 and later ignore this property. HTTP/1.1 only considers this property in the classic loading mode ([`usesClassicLoadingMode`](../urlsessionconfiguration/usesclassicloadingmode.md)).
 
 ## See Also
 

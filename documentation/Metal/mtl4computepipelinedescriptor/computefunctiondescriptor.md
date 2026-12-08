@@ -29,6 +29,16 @@ var computeFunctionDescriptor: MTL4FunctionDescriptor? { get set }
 
 You don’t assign instances of [`MTL4FunctionDescriptor`](../mtl4functiondescriptor.md) to this property directly, instead assign an instance of one of its subclasses, such as [`MTL4LibraryFunctionDescriptor`](../mtl4libraryfunctiondescriptor.md), which represents a function from a Metal library.
 
+## See Also
+
+### Configuring the compute execution environment
+- [var threadGroupSizeIsMultipleOfThreadExecutionWidth: Bool](./threadgroupsizeismultipleofthreadexecutionwidth.md)
+  A boolean value indicating whether each dimension of the threadgroup size is a multiple of its corresponding thread execution width.
+- [var maxTotalThreadsPerThreadgroup: Int](./maxtotalthreadsperthreadgroup.md)
+  The maximum total number of threads that Metal can execute in a single threadgroup for the compute function.
+- [var requiredThreadsPerThreadgroup: MTLSize](./requiredthreadsperthreadgroup.md)
+  The required number of threads per threadgroup for compute dispatches.
+
 
 ---
 

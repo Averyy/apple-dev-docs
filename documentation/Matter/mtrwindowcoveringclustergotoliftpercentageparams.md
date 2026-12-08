@@ -28,7 +28,9 @@ class MTRWindowCoveringClusterGoToLiftPercentageParams
 ### Instance Properties
 - [var liftPercent100thsValue: NSNumber](./mtrwindowcoveringclustergotoliftpercentageparams/liftpercent100thsvalue.md)
 - [var serverSideProcessingTimeout: NSNumber?](./mtrwindowcoveringclustergotoliftpercentageparams/serversideprocessingtimeout.md)
+  Controls how much time, in seconds, we will allow for the server to process the command.
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrwindowcoveringclustergotoliftpercentageparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 
 ## Relationships
 

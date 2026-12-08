@@ -26,6 +26,14 @@ static var leastNonzeroMagnitude: Self { get }
 
 This value compares less than or equal to all positive numbers, but greater than zero. If the type supports subnormal values, `leastNonzeroMagnitude` is smaller than `leastNormalMagnitude`; otherwise they are equal.
 
+## See Also
+
+### Accessing magnitude limits
+- [static var greatestFiniteMagnitude: Self](./greatestfinitemagnitude.md)
+  The greatest finite number representable by this type.
+- [static var leastNormalMagnitude: Self](./leastnormalmagnitude.md)
+  The least positive normal number.
+
 
 ---
 

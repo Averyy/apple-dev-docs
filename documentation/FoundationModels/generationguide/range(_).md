@@ -54,6 +54,14 @@ struct ShopItem {
 }
 ```
 
+## See Also
+
+### Constraining number generation
+- [static minimum(_:)](./minimum%28_%29.md)
+  Enforces a minimum value.
+- [static maximum(_:)](./maximum%28_%29.md)
+  Enforces a maximum value.
+
 
 ---
 

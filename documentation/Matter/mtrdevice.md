@@ -27,13 +27,19 @@ class MTRDevice
 
 ### Initializers
 - [init(nodeID: NSNumber, controller: MTRDeviceController)](./mtrdevice/init%28nodeid,controller%29.md)
+  Get an MTRDevice object representing a device with a specific node ID associated with a specific controller.
 - [init(nodeID: UInt64, deviceController: MTRDeviceController)](./mtrdevice/init%28nodeid,devicecontroller%29.md)
+  Deprecated MTRDevice APIs.
 ### Instance Properties
 - [var deviceCachePrimed: Bool](./mtrdevice/devicecacheprimed.md)
+  Is the device cache primed for this device?
 - [var deviceController: MTRDeviceController?](./mtrdevice/devicecontroller.md)
+  The controller this device was created for.  May return nil if that controller has been shut down.
 - [var estimatedStartTime: Date?](./mtrdevice/estimatedstarttime.md)
+  The estimated device system start time.
 - [var estimatedSubscriptionLatency: NSNumber?](./mtrdevice/estimatedsubscriptionlatency.md)
 - [var state: MTRDeviceState](./mtrdevice/state.md)
+  The current state of the device.
 - [var networkCommissioningFeatures: MTRNetworkCommissioningFeature](./mtrdevice/networkcommissioningfeatures.md)
   Network commissioning features supported by the device.
 - [var productID: NSNumber?](./mtrdevice/productid.md)
@@ -41,6 +47,7 @@ class MTRDevice
 - [var vendorID: NSNumber?](./mtrdevice/vendorid.md)
   The Vendor Identifier associated with the device.
 - [nodeID](./mtrdevice/nodeid.md)
+  The node ID of the node this device corresponds to.
 ### Instance Methods
 - [func downloadLog(of: MTRDiagnosticLogType, timeout: TimeInterval, queue: dispatch_queue_t, completion: (URL?, (any Error)?) -> Void)](./mtrdevice/downloadlog%28of,timeout,queue,completion%29.md)
 - [func invokeCommand(withEndpointID: NSNumber, clusterID: NSNumber, commandID: NSNumber, commandFields: [String : Any]?, expectedValues: [[String : Any]]?, expectedValueInterval: NSNumber?, queue: dispatch_queue_t, completion: ([[String : Any]]?, (any Error)?) -> Void)](./mtrdevice/invokecommand%28withendpointid,clusterid,commandid,commandfields,expectedvalues,expectedvalueinterval,queue,completion%29.md)
@@ -50,6 +57,7 @@ class MTRDevice
 - [func openCommissioningWindow(withSetupPasscode: NSNumber, discriminator: NSNumber, duration: NSNumber, queue: dispatch_queue_t, completion: (MTRSetupPayload?, (any Error)?) -> Void)](./mtrdevice/opencommissioningwindow%28withsetuppasscode,discriminator,duration,queue,completion%29.md)
 - [func readAttribute(withEndpointID: NSNumber, clusterID: NSNumber, attributeID: NSNumber, params: MTRReadParams?) -> [String : Any]?](./mtrdevice/readattribute%28withendpointid,clusterid,attributeid,params%29.md)
 - [func setDelegate(any MTRDeviceDelegate, queue: dispatch_queue_t)](./mtrdevice/setdelegate%28_,queue%29.md)
+  Set the delegate to receive asynchronous callbacks about the device.
 - [func writeAttribute(withEndpointID: NSNumber, clusterID: NSNumber, attributeID: NSNumber, value: Any, expectedValueInterval: NSNumber, timedWriteTimeout: NSNumber?)](./mtrdevice/writeattribute%28withendpointid,clusterid,attributeid,value,expectedvalueinterval,timedwritetimeout%29.md)
 - [func add(any MTRDeviceDelegate, queue: dispatch_queue_t)](./mtrdevice/add%28_,queue%29.md)
   Adds a delegate to receive asynchronous callbacks about the device.

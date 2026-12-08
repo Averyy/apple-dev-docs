@@ -10,7 +10,7 @@
     },
     "https://developer.apple.com/documentation/shazamkit/error-constants": {
       "file_path": "documentation/ShazamKit/error-constants.md",
-      "hash": "bc0458f3d1288585d755e37f4d65028fcb69c6b592e44dcd178bfc98ec59f7ef"
+      "hash": "81771e833100a71d1ff79ab681d97813e310d114683e9060a5abb46f449edc89"
     },
     "https://developer.apple.com/documentation/shazamkit/generating-a-signature-from-an-audio-buffer": {
       "file_path": "documentation/ShazamKit/generating-a-signature-from-an-audio-buffer.md",
@@ -90,7 +90,7 @@
     },
     "https://developer.apple.com/documentation/shazamkit/sherror": {
       "file_path": "documentation/ShazamKit/sherror.md",
-      "hash": "ab346cefb114a758bc8b2ea8585d4cb93b6e5fc7becde9a560e291faa33d9ba9"
+      "hash": "ae3afdef1f7096f0c7c1ecab67fc3ac99ce518dd9bb78a60d581d0f93185cef2"
     },
     "https://developer.apple.com/documentation/shazamkit/sherror/audiodiscontinuity": {
       "file_path": "documentation/ShazamKit/sherror/audiodiscontinuity.md",
@@ -98,7 +98,7 @@
     },
     "https://developer.apple.com/documentation/shazamkit/sherror/code": {
       "file_path": "documentation/ShazamKit/sherror/code.md",
-      "hash": "790981434f30884099b5aeebcdc44f81453f96fe92d8a57ea8ab72a460b169d3"
+      "hash": "60b5f072226179351d4666a140c5132d5fe6ea14540dcc62f81c80cb6e7f8935"
     },
     "https://developer.apple.com/documentation/shazamkit/sherror/code/audiodiscontinuity": {
       "file_path": "documentation/ShazamKit/sherror/code/audiodiscontinuity.md",
@@ -154,7 +154,7 @@
     },
     "https://developer.apple.com/documentation/shazamkit/sherror/errordomain": {
       "file_path": "documentation/ShazamKit/sherror/errordomain.md",
-      "hash": "9b6036f50b9aefbb4a84b647ac30dbb85a345eb4cda855ba772fb83bfd4aa4b3"
+      "hash": "84a007bc297259fba49fa6fbfd684b9101801b2a0ce0621c7b90e9676281a98a"
     },
     "https://developer.apple.com/documentation/shazamkit/sherror/internalerror": {
       "file_path": "documentation/ShazamKit/sherror/internalerror.md",
@@ -674,7 +674,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/shazamkit/error-constants.json": {
       "file_path": "documentation/ShazamKit/error-constants.md",
-      "hash": "bc0458f3d1288585d755e37f4d65028fcb69c6b592e44dcd178bfc98ec59f7ef"
+      "hash": "81771e833100a71d1ff79ab681d97813e310d114683e9060a5abb46f449edc89"
     },
     "https://developer.apple.com/tutorials/data/documentation/shazamkit/generating-a-signature-from-an-audio-buffer.json": {
       "file_path": "documentation/ShazamKit/generating-a-signature-from-an-audio-buffer.md",
@@ -754,7 +754,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/shazamkit/sherror.json": {
       "file_path": "documentation/ShazamKit/sherror.md",
-      "hash": "ab346cefb114a758bc8b2ea8585d4cb93b6e5fc7becde9a560e291faa33d9ba9"
+      "hash": "ae3afdef1f7096f0c7c1ecab67fc3ac99ce518dd9bb78a60d581d0f93185cef2"
     },
     "https://developer.apple.com/tutorials/data/documentation/shazamkit/sherror/audiodiscontinuity.json": {
       "file_path": "documentation/ShazamKit/sherror/audiodiscontinuity.md",
@@ -762,7 +762,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/shazamkit/sherror/code.json": {
       "file_path": "documentation/ShazamKit/sherror/code.md",
-      "hash": "790981434f30884099b5aeebcdc44f81453f96fe92d8a57ea8ab72a460b169d3"
+      "hash": "60b5f072226179351d4666a140c5132d5fe6ea14540dcc62f81c80cb6e7f8935"
     },
     "https://developer.apple.com/tutorials/data/documentation/shazamkit/sherror/code/audiodiscontinuity.json": {
       "file_path": "documentation/ShazamKit/sherror/code/audiodiscontinuity.md",
@@ -818,7 +818,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/shazamkit/sherror/errordomain.json": {
       "file_path": "documentation/ShazamKit/sherror/errordomain.md",
-      "hash": "9b6036f50b9aefbb4a84b647ac30dbb85a345eb4cda855ba772fb83bfd4aa4b3"
+      "hash": "84a007bc297259fba49fa6fbfd684b9101801b2a0ce0621c7b90e9676281a98a"
     },
     "https://developer.apple.com/tutorials/data/documentation/shazamkit/sherror/internalerror.json": {
       "file_path": "documentation/ShazamKit/sherror/internalerror.md",

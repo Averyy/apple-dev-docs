@@ -27,6 +27,7 @@ class MTRBaseClusterValveConfigurationAndControl
 
 ### Initializers
 - [init?(device: MTRBaseDevice, endpointID: NSNumber, queue: dispatch_queue_t)](./mtrbaseclustervalveconfigurationandcontrol/init%28device,endpointid,queue%29.md)
+  For all instance methods (reads, writes, commands) that take a completion, the completion will be called on the provided queue.
 ### Instance Methods
 - [func close(completion: ((any Error)?) -> Void)](./mtrbaseclustervalveconfigurationandcontrol/close%28completion%29.md)
 - [func close(with: MTRValveConfigurationAndControlClusterCloseParams?, completion: ((any Error)?) -> Void)](./mtrbaseclustervalveconfigurationandcontrol/close%28with,completion%29.md)

@@ -27,10 +27,14 @@ class MTRDistinguishedNameInfo
 
 ### Instance Properties
 - [var caseAuthenticatedTags: Set<NSNumber>](./mtrdistinguishednameinfo/caseauthenticatedtags.md)
+  The set of CASE Authenticated Tags contained in the DN.  Maybe be non-empty for the subject of a valid node operational certificate.
 - [var fabricID: NSNumber?](./mtrdistinguishednameinfo/fabricid.md)
 - [var intermediateCACertificateID: NSNumber?](./mtrdistinguishednameinfo/intermediatecacertificateid.md)
+  The `ICAC` ID contained in the DN, if any.  Will be non-nil for the subject of a valid intermediate certificate.
 - [var nodeID: NSNumber?](./mtrdistinguishednameinfo/nodeid.md)
+  The Node ID contained in the DN, if any.  Will be non-nil for the subject of a valid node operational certificate.
 - [var rootCACertificateID: NSNumber?](./mtrdistinguishednameinfo/rootcacertificateid.md)
+  The `RCAC` ID contained in the DN, if any.  Will be non-nil for the subject of a valid root certificate.
 
 ## Relationships
 

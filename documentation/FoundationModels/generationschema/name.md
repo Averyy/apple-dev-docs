@@ -25,6 +25,12 @@ var name: String { get }
 
 Typically this will the name of a Swift type, but it can be an arbitrary string for schemas created dynamically.
 
+## See Also
+
+### Inspecting the schema
+- [var debugDescription: String](../../Swift/customdebugstringconvertible/debugdescription.md)
+  A textual representation of this instance, suitable for debugging.
+
 
 ---
 

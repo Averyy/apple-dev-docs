@@ -49,9 +49,9 @@ Setting the object value or string value of an [`XMLDTDNode`](./xmldtdnode.md) o
   Returns the system identifier associated with the receiver.
 ### Constants
 - [XMLDTDNode.DTDKind](./xmldtdnode/dtdkind-swift.enum.md)
-  The type defined for the constants that specify the kind and subkind of DTD declaration represented by an `NSXMLDTDNode` object. You set the DTD-node kind using the doc:nsxmldtdnode/1806486-setdtdkind method.
+  The type defined for the constants that specify the kind and subkind of DTD declaration represented by an `NSXMLDTDNode` object. You set the DTD-node kind using the [`dtdKind`](./xmldtdnode/dtdkind-swift.property.md) method.
 - [DTD Node Kind Constants](./dtd_node_kind_constants.md)
-  Constants that specify the kind and subkind of DTD declaration represented by an `NSXMLDTDNode` object. You set the DTD-node kind using the doc:nsxmldtdnode/1806486-setdtdkind method.
+  Constants that specify the kind and subkind of DTD declaration represented by an DTD node object.
 ### Initializers
 - [init()](./xmldtdnode/init%28%29.md)
 - [init?(XMLString: String)](./xmldtdnode/init%28xmlstring%29-1bnga.md)

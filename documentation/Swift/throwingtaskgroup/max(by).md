@@ -76,16 +76,16 @@ print(max ?? "none")
   Creates an asynchronous sequence that contains, in order, the elements of the base sequence that satisfy the given predicate.
 - [func first(where: (Self.Element) async throws -> Bool) async rethrows -> Self.Element?](./first%28where%29.md)
   Returns the first element of the sequence that satisfies the given predicate.
+- [func flatMap<SegmentOfResult>((Self.Element) async -> SegmentOfResult) -> AsyncFlatMapSequence<Self, SegmentOfResult>](./flatmap%28_%29-dwsi.md)
+  Creates an asynchronous sequence that concatenates the results of calling the given transformation with each element of this sequence.
+- [func flatMap<SegmentOfResult>((Self.Element) async -> SegmentOfResult) -> AsyncFlatMapSequence<Self, SegmentOfResult>](./flatmap%28_%29-319er.md)
+  Creates an asynchronous sequence that concatenates the results of calling the given transformation with each element of this sequence.
+- [func flatMap<SegmentOfResult>((Self.Element) async -> SegmentOfResult) -> AsyncFlatMapSequence<Self, SegmentOfResult>](./flatmap%28_%29-8ved0.md)
+  Creates an asynchronous sequence that concatenates the results of calling the given transformation with each element of this sequence.
+- [func flatMap<SegmentOfResult>((Self.Element) async throws -> SegmentOfResult) -> AsyncThrowingFlatMapSequence<Self, SegmentOfResult>](./flatmap%28_%29-vhiz.md)
+  Creates an asynchronous sequence that concatenates the results of calling the given error-throwing transformation with each element of this sequence.
 - [func map<Transformed>((Self.Element) async throws -> Transformed) -> AsyncThrowingMapSequence<Self, Transformed>](./map%28_%29-58nrv.md)
   Creates an asynchronous sequence that maps the given error-throwing closure over the asynchronous sequence’s elements.
-- [func map<Transformed>((Self.Element) async -> Transformed) -> AsyncMapSequence<Self, Transformed>](./map%28_%29-4a4ju.md)
-  Creates an asynchronous sequence that maps the given closure over the asynchronous sequence’s elements.
-- [func max() async rethrows -> Self.Element?](./max%28%29.md)
-  Returns the maximum element in an asynchronous sequence of comparable elements.
-- [func min() async rethrows -> Self.Element?](./min%28%29.md)
-  Returns the minimum element in an asynchronous sequence of comparable elements.
-- [func min(by: (Self.Element, Self.Element) async throws -> Bool) async rethrows -> Self.Element?](./min%28by%29.md)
-  Returns the minimum element in the asynchronous sequence, using the given predicate as the comparison between elements.
 
 
 ---

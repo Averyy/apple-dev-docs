@@ -53,6 +53,8 @@ Because arrays increase their allocated capacity using an exponential strategy, 
   Replaces the specified subrange of elements with the given collection.
 - [func reserveCapacity(Int)](./reservecapacity%28_%29.md)
   Reserves enough space to store the specified number of elements.
+- [func append<E>(addingCapacity: Int, initializingWith: (inout OutputSpan<Element>) throws(E) -> Void) throws(E)](./append%28addingcapacity,initializingwith%29.md)
+  Grows the array to have enough capacity for the specified number of elements, then calls the closure with an output span covering the array’s uninitialized memory.
 
 
 ---

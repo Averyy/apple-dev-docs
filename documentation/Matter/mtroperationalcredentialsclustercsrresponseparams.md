@@ -31,6 +31,7 @@ class MTROperationalCredentialsClusterCSRResponseParams
 - [var attestationSignature: Data](./mtroperationalcredentialsclustercsrresponseparams/attestationsignature.md)
 - [var nocsrElements: Data](./mtroperationalcredentialsclustercsrresponseparams/nocsrelements.md)
 - [var timedInvokeTimeoutMs: NSNumber?](./mtroperationalcredentialsclustercsrresponseparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 
 ## Relationships
 

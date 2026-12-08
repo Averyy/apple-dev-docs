@@ -10,7 +10,7 @@ Presents the App Store sheet for managing subscriptions for a subscription group
 - iOS 17.0+
 - iPadOS 17.0+
 - Mac Catalyst 17.0+
-- macOS 27.3+ (Beta)
+- macOS 27.3+
 - visionOS 1.0+
 
 ## Declaration

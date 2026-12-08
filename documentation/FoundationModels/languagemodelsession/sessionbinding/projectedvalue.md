@@ -19,6 +19,11 @@
 var projectedValue: LanguageModelSession.SessionBinding<Value> { get }
 ```
 
+## See Also
+
+### Getting the value
+- [var wrappedValue: Value](./wrappedvalue.md)
+
 
 ---
 

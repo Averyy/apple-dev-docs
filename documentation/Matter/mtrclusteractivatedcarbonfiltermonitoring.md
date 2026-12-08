@@ -27,6 +27,7 @@ class MTRClusterActivatedCarbonFilterMonitoring
 
 ### Initializers
 - [init?(device: MTRDevice, endpointID: NSNumber, queue: dispatch_queue_t)](./mtrclusteractivatedcarbonfiltermonitoring/init%28device,endpointid,queue%29.md)
+  For all instance methods that take a completion (i.e. command invocations), the completion will be called on the provided queue.
 ### Instance Methods
 - [func readAttributeAcceptedCommandList(with: MTRReadParams?) -> [String : Any]?](./mtrclusteractivatedcarbonfiltermonitoring/readattributeacceptedcommandlist%28with%29.md)
 - [func readAttributeAttributeList(with: MTRReadParams?) -> [String : Any]?](./mtrclusteractivatedcarbonfiltermonitoring/readattributeattributelist%28with%29.md)

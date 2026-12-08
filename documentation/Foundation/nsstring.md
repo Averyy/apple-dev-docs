@@ -94,6 +94,10 @@ If the behavior you want to add supplements that of the existing class, you coul
   Returns an initialized `NSString` object that contains a given number of characters from a given C array of UTF-16 code units.
 - [convenience init(string: String)](./nsstring/init%28string%29-210xa.md)
   Returns an `NSString` object initialized by copying the characters from another given string.
+- [convenience init?(cString: UnsafePointer<CChar>, encoding: UInt)](./nsstring/init%28cstring,encoding%29-20f9h.md)
+  Returns an `NSString` object initialized using the characters in a given C array, interpreted according to a given encoding.
+- [convenience init?(utf8String: UnsafePointer<CChar>)](./nsstring/init%28utf8string%29-vg2b.md)
+  Returns an `NSString` object initialized by copying the characters from a given C array of UTF8-encoded bytes.
 - [convenience init(format: String, arguments: CVaListPointer)](./nsstring/init%28format,arguments%29.md)
   Returns an `NSString` object initialized by using a given format string as a template into which the remaining argument values are substituted without any localization.
 - [convenience init(format: String, locale: Any?, arguments: CVaListPointer)](./nsstring/init%28format,locale,arguments%29.md)
@@ -119,6 +123,10 @@ If the behavior you want to add supplements that of the existing class, you coul
   Returns a string containing a given number of characters taken from a given C array of UTF-16 code units.
 - [+ stringWithString:](./nsstring/stringwithstring_.md)
   Returns a string created by copying the characters from another given string.
+- [+ stringWithCString:encoding:](./nsstring/stringwithcstring_encoding_.md)
+  Returns a string containing the bytes in a given C array, interpreted according to a given encoding.
+- [+ stringWithUTF8String:](./nsstring/stringwithutf8string_.md)
+  Returns a string created by copying the data from a given C array of UTF8-encoded bytes.
 ### Creating and Initializing a String from a File
 - [convenience init(contentsOfFile: String, encoding: UInt) throws](./nsstring/init%28contentsoffile,encoding%29.md)
   Returns an `NSString` object initialized by reading data from the file at a given path using a given encoding.
@@ -128,6 +136,15 @@ If the behavior you want to add supplements that of the existing class, you coul
   Returns a string created by reading data from the file at a given path interpreted using a given encoding.
 - [+ stringWithContentsOfFile:usedEncoding:error:](./nsstring/stringwithcontentsoffile_usedencoding_error_.md)
   Returns a string created by reading data from the file at a given path and returns by reference the encoding used to interpret the file.
+### Creating and Initializing a String from an URL
+- [convenience init(contentsOf: URL, encoding: UInt) throws](./nsstring/init%28contentsof,encoding%29.md)
+  Returns an `NSString` object initialized by reading data from a given URL interpreted using a given encoding.
+- [convenience init(contentsOf: URL, usedEncoding: UnsafeMutablePointer<UInt>?) throws](./nsstring/init%28contentsof,usedencoding%29.md)
+  Returns an `NSString` object initialized by reading data from a given URL and returns by reference the encoding used to interpret the data.
+- [+ stringWithContentsOfURL:encoding:error:](./nsstring/stringwithcontentsofurl_encoding_error_.md)
+  Returns a string created by reading data from a given URL interpreted using a given encoding.
+- [+ stringWithContentsOfURL:usedEncoding:error:](./nsstring/stringwithcontentsofurl_usedencoding_error_.md)
+  Returns a string created by reading data from a given URL and returns by reference the encoding used to interpret the data.
 ### Getting a String’s Length
 - [var length: Int](./nsstring/length.md)
   The number of UTF-16 code units in the receiver.
@@ -472,24 +489,16 @@ If the behavior you want to add supplements that of the existing class, you coul
 ### Initializers
 - [convenience init?(bytesNoCopy: UnsafeMutableRawPointer, length: Int, encoding: UInt, deallocator: ((UnsafeMutableRawPointer, Int) -> Void)?)](./nsstring/init%28bytesnocopy,length,encoding,deallocator%29.md)
 - [convenience init?(cString: UnsafePointer<CChar>)](./nsstring/init%28cstring%29-5mpk8.md)
-- [convenience init?(cString: UnsafePointer<CChar>, encoding: UInt)](./nsstring/init%28cstring,encoding%29-20f9h.md)
-  Returns an @c NSString object initialized using the characters in a given C array, interpreted according to a given encoding.
 - [convenience init?(cString: UnsafePointer<CChar>, length: Int)](./nsstring/init%28cstring,length%29-4bbpi.md)
 - [convenience init?(cStringNoCopy: UnsafeMutablePointer<CChar>, length: Int, freeWhenDone: Bool)](./nsstring/init%28cstringnocopy,length,freewhendone%29-7ssxw.md)
 - [convenience init(charactersNoCopy: UnsafeMutablePointer<unichar>, length: Int, deallocator: ((UnsafeMutablePointer<unichar>, Int) -> Void)?)](./nsstring/init%28charactersnocopy,length,deallocator%29.md)
 - [init?(coder: NSCoder)](./nsstring/init%28coder%29.md)
 - [convenience init?(contentsOf: URL)](./nsstring/init%28contentsof%29.md)
   Returns an @c NSString object initialized by reading data from the URL named by @c url.
-- [convenience init(contentsOf: URL, encoding: UInt) throws](./nsstring/init%28contentsof,encoding%29.md)
-  Returns an @c NSString object initialized by reading data from a given URL interpreted using a given encoding.
-- [convenience init(contentsOf: URL, usedEncoding: UnsafeMutablePointer<UInt>?) throws](./nsstring/init%28contentsof,usedencoding%29.md)
-  Returns an @c NSString object initialized by reading data from a given URL and returns by reference the encoding used to interpret the data.
 - [convenience init(format: NSString, any CVarArg...)](./nsstring/init%28format,_%29.md)
 - [convenience init(format: NSString, locale: Locale?, any CVarArg...)](./nsstring/init%28format,locale,_%29.md)
 - [convenience init(string: NSString)](./nsstring/init%28string%29-7xgq7.md)
   Returns an `NSString` object initialized by copying the characters from another given string.
-- [convenience init?(utf8String: UnsafePointer<CChar>)](./nsstring/init%28utf8string%29-vg2b.md)
-  Returns an @c NSString object initialized by copying the characters from a given C array of UTF8-encoded bytes.
 ### Instance Properties
 - [var customPlaygroundQuickLook: PlaygroundQuickLook](./nsstring/customplaygroundquicklook.md)
   A custom playground Quick Look for this instance.
@@ -509,14 +518,6 @@ If the behavior you want to add supplements that of the existing class, you coul
 - [+ deferredLocalizedIntentsStringWithFormat:fromTable:](./nsstring/deferredlocalizedintentsstringwithformat_fromtable_.md)
 - [+ deferredLocalizedIntentsStringWithFormat:fromTable:arguments:](./nsstring/deferredlocalizedintentsstringwithformat_fromtable_arguments_.md)
 - [+ localizedStringWithValidatedFormat:validFormatSpecifiers:error:](./nsstring/localizedstringwithvalidatedformat_validformatspecifiers_error_.md)
-- [+ stringWithCString:encoding:](./nsstring/stringwithcstring_encoding_.md)
-  Returns a string containing the bytes in a given C array, interpreted according to a given encoding.
-- [+ stringWithContentsOfURL:encoding:error:](./nsstring/stringwithcontentsofurl_encoding_error_.md)
-  Returns a string created by reading data from the file at a given path interpreted using a given encoding.
-- [+ stringWithContentsOfURL:usedEncoding:error:](./nsstring/stringwithcontentsofurl_usedencoding_error_.md)
-  Returns a string created by reading data from the file at a given URL and returns by reference the encoding used to interpret the data.
-- [+ stringWithUTF8String:](./nsstring/stringwithutf8string_.md)
-  Returns a string created by copying the data from a given C array of UTF8-encoded bytes.
 - [+ stringWithValidatedFormat:validFormatSpecifiers:error:](./nsstring/stringwithvalidatedformat_validformatspecifiers_error_.md)
 ### Default Implementations
 - [ExpressibleByStringLiteral Implementations](./nsstring/expressiblebystringliteral-implementations.md)

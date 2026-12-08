@@ -36,7 +36,6 @@ string AdSystemStatusReason
 - `PRODUCT_PAGE_INSUFFICIENT_ASSETS`: The App Store product page does not have enough assets to render the ad.
 - `PRODUCT_PAGE_UNAVAILABLE`: The App Store product page is unavailable.
 - `PRODUCT_PAGE_INCOMPATIBLE`: The product page is incompatible with this ad’s targeting.
-- `CREATIVE_LOCALE_INCOMPATIBLE`: The ad creative locale does not match the targeted market.
 
 ## Discussion
 

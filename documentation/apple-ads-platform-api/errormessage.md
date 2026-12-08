@@ -66,7 +66,7 @@ A `429 Too Many Requests` or `500 Internal Server Error` response also populates
 ## See Also
 
 - [object ActivityDetail](./activitydetail.md)
-  A group of field-level changes that occurred within a single activity context in a change details record.
+  A group of field-level changes that occurred within a single activity context.
 - [object AuditSummary](./auditsummary.md)
   One row in the query change history response, grouping a single actor’s entity changes in one transaction by entity type and event type.
 - [object AuditSummaryResponse](./auditsummaryresponse.md)

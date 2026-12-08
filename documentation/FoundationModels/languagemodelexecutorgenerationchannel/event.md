@@ -34,7 +34,6 @@ Construct one with a leading-dot factory — [`response(entryID:action:)`](./eve
   A tool-calls event addressed to a transcript entry.
 - [static func reasoning(entryID: String?, action: LanguageModelExecutorGenerationChannel.Reasoning.Action) -> LanguageModelExecutorGenerationChannel.Event](./event/reasoning%28entryid,action%29.md)
   A reasoning event addressed to a transcript entry.
-### Type Methods
 - [static func data(entryID: String?, action: LanguageModelExecutorGenerationChannel.DataEntry.Action) -> LanguageModelExecutorGenerationChannel.Event](./event/data%28entryid,action%29.md)
   A data-entry event addressed to a transcript entry.
 

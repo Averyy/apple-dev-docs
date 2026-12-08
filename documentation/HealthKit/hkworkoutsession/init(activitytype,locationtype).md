@@ -39,10 +39,6 @@ HealthKit uses the session’s workout activity and location type to fine tune A
 ### Deprecated methods
 - [init(configuration: HKWorkoutConfiguration) throws](./init%28configuration%29.md)
   Returns a newly instantiated workout session.
-- [var activityType: HKWorkoutActivityType](./activitytype.md)
-  The workout activity performed during this session.
-- [var locationType: HKWorkoutSessionLocationType](./locationtype.md)
-  A value that indicates whether the workout session occurred indoors or outdoors.
 
 
 ---

@@ -21,6 +21,18 @@ The proportion of work completed. This takes into account the fraction completed
 final var fractionCompleted: Double { get }
 ```
 
+## See Also
+
+### Inspecting progress
+- [var totalCount: Int?](./totalcount.md)
+  The total units of work.
+- [var completedCount: Int](./completedcount.md)
+  The completed units of work.
+- [var isIndeterminate: Bool](./isindeterminate.md)
+  The state of initialization of `totalCount`. If `totalCount` is `nil`, the value will be `true`.
+- [var isFinished: Bool](./isfinished.md)
+  The state of completion of work. If `completedCount` >= `totalCount`, the value will be `true`.
+
 
 ---
 

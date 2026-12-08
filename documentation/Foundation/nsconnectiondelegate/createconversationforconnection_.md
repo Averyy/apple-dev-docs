@@ -31,6 +31,8 @@ New conversations are created only if [`independentConversationQueueing`](../nsc
 ## See Also
 
 ### Related Documentation
+- [conversation](../nsdistantobjectrequest/conversation.md)
+  Returns the token object representing the conversation in which the receiver was created.
 - [+ currentConversation](../nsconnection/currentconversation.md)
   Returns a token object representing any conversation in progress in the current thread.
 ### Responding to a Connection

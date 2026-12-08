@@ -2,7 +2,7 @@
   "hashes": {
     "https://developer.apple.com/documentation/HealthKit": {
       "file_path": "documentation/HealthKit/HealthKit.md",
-      "hash": "072143f24e69c6dfb331b5cd50204346c8837341525c7110a81169821ff269a1"
+      "hash": "d370d67ef7929912eb8aa036590677383c9e948434351c46b7d7c3a366580793"
     },
     "https://developer.apple.com/documentation/healthkit/about-the-healthkit-framework": {
       "file_path": "documentation/HealthKit/about-the-healthkit-framework.md",
@@ -1758,7 +1758,7 @@
     },
     "https://developer.apple.com/documentation/healthkit/hkcharacteristictypeidentifier": {
       "file_path": "documentation/HealthKit/hkcharacteristictypeidentifier.md",
-      "hash": "6a9dffe7209b494612164345a1d22c963bc2508e33e45d206c5d4d41aaee082e"
+      "hash": "6f2e947a43168d5c70c0b14cb6159c5997ebb6a706a80cf0d04ad6330d687889"
     },
     "https://developer.apple.com/documentation/healthkit/hkcharacteristictypeidentifier/activitymovemode": {
       "file_path": "documentation/HealthKit/hkcharacteristictypeidentifier/activitymovemode.md",
@@ -1786,7 +1786,7 @@
     },
     "https://developer.apple.com/documentation/healthkit/hkcharacteristictypeidentifier/referencesex": {
       "file_path": "documentation/HealthKit/hkcharacteristictypeidentifier/referencesex.md",
-      "hash": "766332959314b0956c9b748c0f1960676c010cf55f0ced6768bd358954e20688"
+      "hash": "9179dba44b0d060f002edaf85c83e56965a3f3ba07d4ecdff92f841856b314bc"
     },
     "https://developer.apple.com/documentation/healthkit/hkcharacteristictypeidentifier/wheelchairuse": {
       "file_path": "documentation/HealthKit/hkcharacteristictypeidentifier/wheelchairuse.md",
@@ -2922,7 +2922,7 @@
     },
     "https://developer.apple.com/documentation/healthkit/hkhealthstore": {
       "file_path": "documentation/HealthKit/hkhealthstore.md",
-      "hash": "fb8d533db5798c0c1d76097df904a293b4565fa918280b27097707d3b0d94d67"
+      "hash": "86b3cb9be8afec6ba14962cddfb5974636e8ac6aeb907d341034205ae2879d3e"
     },
     "https://developer.apple.com/documentation/healthkit/hkhealthstore/activitymovemode()": {
       "file_path": "documentation/HealthKit/hkhealthstore/activitymovemode().md",
@@ -3002,7 +3002,7 @@
     },
     "https://developer.apple.com/documentation/healthkit/hkhealthstore/getreferencesex:error:": {
       "file_path": "documentation/HealthKit/hkhealthstore/getreferencesex_error_.md",
-      "hash": "9d836c9f35af0692eb03d691dc0dc522c76d011f221f0efc2a5d9d70e96772e6"
+      "hash": "b1279cbba1cf3f0d36f39effd4a44edfde970316bd8fbbbe12234c6320714379"
     },
     "https://developer.apple.com/documentation/healthkit/hkhealthstore/getrequeststatusforauthorization(toshare:read:completion:)": {
       "file_path": "documentation/HealthKit/hkhealthstore/getrequeststatusforauthorization(toshare,read,completion).md",
@@ -3042,7 +3042,7 @@
     },
     "https://developer.apple.com/documentation/healthkit/hkhealthstore/referencesex": {
       "file_path": "documentation/HealthKit/hkhealthstore/referencesex.md",
-      "hash": "255a57a76ac547238974dbc6553dc2abbbf5cf3a1603cecaf3946b1a97d30261"
+      "hash": "7004d3840422dd704fdf281fc73a0989f6329c6f627b2303b201abcf7529d490"
     },
     "https://developer.apple.com/documentation/healthkit/hkhealthstore/relateworkouteffortsample(_:with:activity:completion:)": {
       "file_path": "documentation/HealthKit/hkhealthstore/relateworkouteffortsample(_,with,activity,completion).md",
@@ -4666,7 +4666,7 @@
     },
     "https://developer.apple.com/documentation/healthkit/hkquantitytypeidentifier": {
       "file_path": "documentation/HealthKit/hkquantitytypeidentifier.md",
-      "hash": "15ab3aed88a0187e9240b0509353f4ebf6b1076cdc6e9427f4e78db5f12ee5f7"
+      "hash": "8bbdf1472696a44de163ae659799a78ced1582f31032d0817fe89f2486a81f52"
     },
     "https://developer.apple.com/documentation/healthkit/hkquantitytypeidentifier/activeenergyburned": {
       "file_path": "documentation/HealthKit/hkquantitytypeidentifier/activeenergyburned.md",
@@ -5006,7 +5006,7 @@
     },
     "https://developer.apple.com/documentation/healthkit/hkquantitytypeidentifier/hipcircumference": {
       "file_path": "documentation/HealthKit/hkquantitytypeidentifier/hipcircumference.md",
-      "hash": "7bbe6dd7e8bcf762eb3ffc52cd8d9e751a95b51ad5ecfff5ef4b7df73a7b1972"
+      "hash": "1e4e2078057667f09c2f095a6735f0478e32939ed5ffc250f2fb4f7021dc9ecf"
     },
     "https://developer.apple.com/documentation/healthkit/hkquantitytypeidentifier/inhalerusage": {
       "file_path": "documentation/HealthKit/hkquantitytypeidentifier/inhalerusage.md",
@@ -5454,23 +5454,23 @@
     },
     "https://developer.apple.com/documentation/healthkit/hkreferencesex": {
       "file_path": "documentation/HealthKit/hkreferencesex.md",
-      "hash": "97d0dbde2d228a9a39b27dd97a63a228532478f13466fa9e45c2b34a665b4a0c"
+      "hash": "fd4c44104287329a1b3b576e9ce46ac551c83a99ddccab3c304c132b211f60a2"
     },
     "https://developer.apple.com/documentation/healthkit/hkreferencesex/female": {
       "file_path": "documentation/HealthKit/hkreferencesex/female.md",
-      "hash": "5bd60b9e9a696bb329942729edcfbf88f65ae167c10a1cade40d5d7a8e80e4e2"
+      "hash": "4754bd6aecc6eca183d310eb3a7fd74214103cf11ca77d35ea6194af02d523f1"
     },
     "https://developer.apple.com/documentation/healthkit/hkreferencesex/init(rawvalue:)": {
       "file_path": "documentation/HealthKit/hkreferencesex/init(rawvalue).md",
-      "hash": "18a8e19e898237d2160a0e58b730c1bac535b9510fbc1d2dfb9d1ad441d97dfa"
+      "hash": "b0510256385e3807cff7f1a4f2d0b8b572e9dc96911f084c5fbd8eeb3fda0543"
     },
     "https://developer.apple.com/documentation/healthkit/hkreferencesex/male": {
       "file_path": "documentation/HealthKit/hkreferencesex/male.md",
-      "hash": "60861a5f9a7d49e12a844ed5cfb15b0880a0980985fa785cb1afa9e711c7bfa9"
+      "hash": "0056657a3040d1fd2918eb614d7559a5182aa9678ad623fbc9ac979d547f47f7"
     },
     "https://developer.apple.com/documentation/healthkit/hkreferencesex/notset": {
       "file_path": "documentation/HealthKit/hkreferencesex/notset.md",
-      "hash": "9c16905ccfca5ce88bf581da0e2b3fa4ee5ae82bdf5ce85374e93093306f51a9"
+      "hash": "c974cbf44fd986eff03589e333edefdd5272d67266c07cabf2efe07f33833035"
     },
     "https://developer.apple.com/documentation/healthkit/hksample": {
       "file_path": "documentation/HealthKit/hksample.md",
@@ -6890,11 +6890,11 @@
     },
     "https://developer.apple.com/documentation/healthkit/hkverifiableclinicalrecord": {
       "file_path": "documentation/HealthKit/hkverifiableclinicalrecord.md",
-      "hash": "10765388037657198600e5b550f186d800e6fe6a010a0e17bb63edfc8b18cce8"
+      "hash": "afb344d2ed2fe13db2462e3d6ea9f4924257abcaa7cb67d79a8f907df5f2c26a"
     },
     "https://developer.apple.com/documentation/healthkit/hkverifiableclinicalrecord/datarepresentation": {
       "file_path": "documentation/HealthKit/hkverifiableclinicalrecord/datarepresentation.md",
-      "hash": "d3586339d52e6a835c044fd715c94ab76e6ae02fe456b5d861720218ee1ca05d"
+      "hash": "5973d61856926a2238f275e8e2c013375b2d31f57dff8ca67353718e6f922f27"
     },
     "https://developer.apple.com/documentation/healthkit/hkverifiableclinicalrecord/expirationdate": {
       "file_path": "documentation/HealthKit/hkverifiableclinicalrecord/expirationdate.md",
@@ -6914,7 +6914,7 @@
     },
     "https://developer.apple.com/documentation/healthkit/hkverifiableclinicalrecord/jwsrepresentation": {
       "file_path": "documentation/HealthKit/hkverifiableclinicalrecord/jwsrepresentation.md",
-      "hash": "eb974950919a1ef9a4f2cd8c7fe090053cea42e84bc6abfe6ef38c27aa16439e"
+      "hash": "7c2d2e88898f6176543a210a3234994051d80af5fe62c328ee5baafa050b1ab1"
     },
     "https://developer.apple.com/documentation/healthkit/hkverifiableclinicalrecord/recordtypes": {
       "file_path": "documentation/HealthKit/hkverifiableclinicalrecord/recordtypes.md",
@@ -8218,11 +8218,11 @@
     },
     "https://developer.apple.com/documentation/healthkit/hkworkoutsession": {
       "file_path": "documentation/HealthKit/hkworkoutsession.md",
-      "hash": "f7f56fc89e18b8d3b3202ba7710ef0a9ba6eb917f35b97d84a22f07024c1676a"
+      "hash": "dc7143e0afceec0ff87ec44e5f32a05ed92105c9d1702de72195661029703a62"
     },
     "https://developer.apple.com/documentation/healthkit/hkworkoutsession/activitytype": {
       "file_path": "documentation/HealthKit/hkworkoutsession/activitytype.md",
-      "hash": "71fc6bbb047b6bb3c0e6e3de3a0e1908c55b7fcbdc66a289d7c0e601ccea0117"
+      "hash": "b5d9fbbf704d431ba0d71cf6975876e9a0bb03e4cd34b017a2f1be198cb43a91"
     },
     "https://developer.apple.com/documentation/healthkit/hkworkoutsession/associatedworkoutbuilder()": {
       "file_path": "documentation/HealthKit/hkworkoutsession/associatedworkoutbuilder().md",
@@ -8250,11 +8250,11 @@
     },
     "https://developer.apple.com/documentation/healthkit/hkworkoutsession/enddate": {
       "file_path": "documentation/HealthKit/hkworkoutsession/enddate.md",
-      "hash": "96e177ac2abf2637f29c8001cdd2664d0da6ef3b77f8bae7e24a030b30966d6d"
+      "hash": "42c9a9fc985c8fed2e987b6310eceaca0c30bafb575e47670e8acfd103d4f8a5"
     },
     "https://developer.apple.com/documentation/healthkit/hkworkoutsession/init(activitytype:locationtype:)": {
       "file_path": "documentation/HealthKit/hkworkoutsession/init(activitytype,locationtype).md",
-      "hash": "ebbf46898d8f19a1cc5f67520242e536659d4f326e1b23cde18ff2222f5a08d2"
+      "hash": "25a741e1534ce5d9ef18a61182cf218f1e08b81816936c42fe868761fab0bde9"
     },
     "https://developer.apple.com/documentation/healthkit/hkworkoutsession/init(coder:)": {
       "file_path": "documentation/HealthKit/hkworkoutsession/init(coder).md",
@@ -8262,7 +8262,7 @@
     },
     "https://developer.apple.com/documentation/healthkit/hkworkoutsession/init(configuration:)": {
       "file_path": "documentation/HealthKit/hkworkoutsession/init(configuration).md",
-      "hash": "8e280086b72c923f293ce03bf56a001d0ac607dcef1023301230b715eaf19244"
+      "hash": "01c44d8c1a4c912f0f34447e6f8d3492b383358b0a593bda89733da79fb6f0a5"
     },
     "https://developer.apple.com/documentation/healthkit/hkworkoutsession/init(healthstore:configuration:)": {
       "file_path": "documentation/HealthKit/hkworkoutsession/init(healthstore,configuration).md",
@@ -8270,7 +8270,7 @@
     },
     "https://developer.apple.com/documentation/healthkit/hkworkoutsession/locationtype": {
       "file_path": "documentation/HealthKit/hkworkoutsession/locationtype.md",
-      "hash": "d8e608c2ba02f7882efac740e8d2660a22851f4fac7c95e9d67bdf6bffe5e90f"
+      "hash": "d4ab20733b86afecb01d133ace5f64f1d332cf033b1dd2a2df22d27e0d04984e"
     },
     "https://developer.apple.com/documentation/healthkit/hkworkoutsession/pause()": {
       "file_path": "documentation/HealthKit/hkworkoutsession/pause().md",
@@ -8294,7 +8294,7 @@
     },
     "https://developer.apple.com/documentation/healthkit/hkworkoutsession/startdate": {
       "file_path": "documentation/HealthKit/hkworkoutsession/startdate.md",
-      "hash": "a630ac8c8fef74f31f4bc6e4b5d08452fc44d9d8b7d58af7749807a14c298f16"
+      "hash": "348d6eeef9e4b461d7cd479754b661a60f310bf0821c8af27c10815849ce723d"
     },
     "https://developer.apple.com/documentation/healthkit/hkworkoutsession/startmirroringtocompaniondevice(completion:)": {
       "file_path": "documentation/HealthKit/hkworkoutsession/startmirroringtocompaniondevice(completion).md",
@@ -8302,7 +8302,7 @@
     },
     "https://developer.apple.com/documentation/healthkit/hkworkoutsession/state": {
       "file_path": "documentation/HealthKit/hkworkoutsession/state.md",
-      "hash": "58a9cc41b3d9ffed0f928d035f861bb7e0e281f657ceb242a7c59140e512b958"
+      "hash": "0743b8c7bb5889ca69178278aed8c518bc563523fac12e078c915ff161b0e6ad"
     },
     "https://developer.apple.com/documentation/healthkit/hkworkoutsession/stopactivity(with:)": {
       "file_path": "documentation/HealthKit/hkworkoutsession/stopactivity(with).md",
@@ -8314,11 +8314,11 @@
     },
     "https://developer.apple.com/documentation/healthkit/hkworkoutsession/type": {
       "file_path": "documentation/HealthKit/hkworkoutsession/type.md",
-      "hash": "8906d582575c93c3e1160ef655bc577314f1dda4fe7d8290c9e6c1a6c2ea0d26"
+      "hash": "7397deef01f9c79234f22a6915617704a76b0990e72a46bf33747bebc49e8de9"
     },
     "https://developer.apple.com/documentation/healthkit/hkworkoutsession/workoutconfiguration": {
       "file_path": "documentation/HealthKit/hkworkoutsession/workoutconfiguration.md",
-      "hash": "24c012cbfa0139b8a4cb5505c9545c886c1f30c92285e2ed6cbba4d9184b77f1"
+      "hash": "b2decf3046cff1fb28bcdcaba0593cdbc3dc396512cec3323fe99f62d2153b3a"
     },
     "https://developer.apple.com/documentation/healthkit/hkworkoutsessiondelegate": {
       "file_path": "documentation/HealthKit/hkworkoutsessiondelegate.md",
@@ -8638,7 +8638,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/HealthKit.json": {
       "file_path": "documentation/HealthKit/HealthKit.md",
-      "hash": "072143f24e69c6dfb331b5cd50204346c8837341525c7110a81169821ff269a1"
+      "hash": "d370d67ef7929912eb8aa036590677383c9e948434351c46b7d7c3a366580793"
     },
     "https://developer.apple.com/tutorials/data/documentation/healthkit/about-the-healthkit-framework.json": {
       "file_path": "documentation/HealthKit/about-the-healthkit-framework.md",
@@ -10394,7 +10394,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/healthkit/hkcharacteristictypeidentifier.json": {
       "file_path": "documentation/HealthKit/hkcharacteristictypeidentifier.md",
-      "hash": "6a9dffe7209b494612164345a1d22c963bc2508e33e45d206c5d4d41aaee082e"
+      "hash": "6f2e947a43168d5c70c0b14cb6159c5997ebb6a706a80cf0d04ad6330d687889"
     },
     "https://developer.apple.com/tutorials/data/documentation/healthkit/hkcharacteristictypeidentifier/activitymovemode.json": {
       "file_path": "documentation/HealthKit/hkcharacteristictypeidentifier/activitymovemode.md",
@@ -10422,7 +10422,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/healthkit/hkcharacteristictypeidentifier/referencesex.json": {
       "file_path": "documentation/HealthKit/hkcharacteristictypeidentifier/referencesex.md",
-      "hash": "766332959314b0956c9b748c0f1960676c010cf55f0ced6768bd358954e20688"
+      "hash": "9179dba44b0d060f002edaf85c83e56965a3f3ba07d4ecdff92f841856b314bc"
     },
     "https://developer.apple.com/tutorials/data/documentation/healthkit/hkcharacteristictypeidentifier/wheelchairuse.json": {
       "file_path": "documentation/HealthKit/hkcharacteristictypeidentifier/wheelchairuse.md",
@@ -11558,7 +11558,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/healthkit/hkhealthstore.json": {
       "file_path": "documentation/HealthKit/hkhealthstore.md",
-      "hash": "fb8d533db5798c0c1d76097df904a293b4565fa918280b27097707d3b0d94d67"
+      "hash": "86b3cb9be8afec6ba14962cddfb5974636e8ac6aeb907d341034205ae2879d3e"
     },
     "https://developer.apple.com/tutorials/data/documentation/healthkit/hkhealthstore/activitymovemode().json": {
       "file_path": "documentation/HealthKit/hkhealthstore/activitymovemode().md",
@@ -11638,7 +11638,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/healthkit/hkhealthstore/getreferencesex:error:.json": {
       "file_path": "documentation/HealthKit/hkhealthstore/getreferencesex_error_.md",
-      "hash": "9d836c9f35af0692eb03d691dc0dc522c76d011f221f0efc2a5d9d70e96772e6"
+      "hash": "b1279cbba1cf3f0d36f39effd4a44edfde970316bd8fbbbe12234c6320714379"
     },
     "https://developer.apple.com/tutorials/data/documentation/healthkit/hkhealthstore/getrequeststatusforauthorization(toshare:read:completion:).json": {
       "file_path": "documentation/HealthKit/hkhealthstore/getrequeststatusforauthorization(toshare,read,completion).md",
@@ -11678,7 +11678,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/healthkit/hkhealthstore/referencesex.json": {
       "file_path": "documentation/HealthKit/hkhealthstore/referencesex.md",
-      "hash": "255a57a76ac547238974dbc6553dc2abbbf5cf3a1603cecaf3946b1a97d30261"
+      "hash": "7004d3840422dd704fdf281fc73a0989f6329c6f627b2303b201abcf7529d490"
     },
     "https://developer.apple.com/tutorials/data/documentation/healthkit/hkhealthstore/relateworkouteffortsample(_:with:activity:completion:).json": {
       "file_path": "documentation/HealthKit/hkhealthstore/relateworkouteffortsample(_,with,activity,completion).md",
@@ -13302,7 +13302,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/healthkit/hkquantitytypeidentifier.json": {
       "file_path": "documentation/HealthKit/hkquantitytypeidentifier.md",
-      "hash": "15ab3aed88a0187e9240b0509353f4ebf6b1076cdc6e9427f4e78db5f12ee5f7"
+      "hash": "8bbdf1472696a44de163ae659799a78ced1582f31032d0817fe89f2486a81f52"
     },
     "https://developer.apple.com/tutorials/data/documentation/healthkit/hkquantitytypeidentifier/activeenergyburned.json": {
       "file_path": "documentation/HealthKit/hkquantitytypeidentifier/activeenergyburned.md",
@@ -13642,7 +13642,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/healthkit/hkquantitytypeidentifier/hipcircumference.json": {
       "file_path": "documentation/HealthKit/hkquantitytypeidentifier/hipcircumference.md",
-      "hash": "7bbe6dd7e8bcf762eb3ffc52cd8d9e751a95b51ad5ecfff5ef4b7df73a7b1972"
+      "hash": "1e4e2078057667f09c2f095a6735f0478e32939ed5ffc250f2fb4f7021dc9ecf"
     },
     "https://developer.apple.com/tutorials/data/documentation/healthkit/hkquantitytypeidentifier/inhalerusage.json": {
       "file_path": "documentation/HealthKit/hkquantitytypeidentifier/inhalerusage.md",
@@ -14090,23 +14090,23 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/healthkit/hkreferencesex.json": {
       "file_path": "documentation/HealthKit/hkreferencesex.md",
-      "hash": "97d0dbde2d228a9a39b27dd97a63a228532478f13466fa9e45c2b34a665b4a0c"
+      "hash": "fd4c44104287329a1b3b576e9ce46ac551c83a99ddccab3c304c132b211f60a2"
     },
     "https://developer.apple.com/tutorials/data/documentation/healthkit/hkreferencesex/female.json": {
       "file_path": "documentation/HealthKit/hkreferencesex/female.md",
-      "hash": "5bd60b9e9a696bb329942729edcfbf88f65ae167c10a1cade40d5d7a8e80e4e2"
+      "hash": "4754bd6aecc6eca183d310eb3a7fd74214103cf11ca77d35ea6194af02d523f1"
     },
     "https://developer.apple.com/tutorials/data/documentation/healthkit/hkreferencesex/init(rawvalue:).json": {
       "file_path": "documentation/HealthKit/hkreferencesex/init(rawvalue).md",
-      "hash": "18a8e19e898237d2160a0e58b730c1bac535b9510fbc1d2dfb9d1ad441d97dfa"
+      "hash": "b0510256385e3807cff7f1a4f2d0b8b572e9dc96911f084c5fbd8eeb3fda0543"
     },
     "https://developer.apple.com/tutorials/data/documentation/healthkit/hkreferencesex/male.json": {
       "file_path": "documentation/HealthKit/hkreferencesex/male.md",
-      "hash": "60861a5f9a7d49e12a844ed5cfb15b0880a0980985fa785cb1afa9e711c7bfa9"
+      "hash": "0056657a3040d1fd2918eb614d7559a5182aa9678ad623fbc9ac979d547f47f7"
     },
     "https://developer.apple.com/tutorials/data/documentation/healthkit/hkreferencesex/notset.json": {
       "file_path": "documentation/HealthKit/hkreferencesex/notset.md",
-      "hash": "9c16905ccfca5ce88bf581da0e2b3fa4ee5ae82bdf5ce85374e93093306f51a9"
+      "hash": "c974cbf44fd986eff03589e333edefdd5272d67266c07cabf2efe07f33833035"
     },
     "https://developer.apple.com/tutorials/data/documentation/healthkit/hksample.json": {
       "file_path": "documentation/HealthKit/hksample.md",
@@ -15526,11 +15526,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/healthkit/hkverifiableclinicalrecord.json": {
       "file_path": "documentation/HealthKit/hkverifiableclinicalrecord.md",
-      "hash": "10765388037657198600e5b550f186d800e6fe6a010a0e17bb63edfc8b18cce8"
+      "hash": "afb344d2ed2fe13db2462e3d6ea9f4924257abcaa7cb67d79a8f907df5f2c26a"
     },
     "https://developer.apple.com/tutorials/data/documentation/healthkit/hkverifiableclinicalrecord/datarepresentation.json": {
       "file_path": "documentation/HealthKit/hkverifiableclinicalrecord/datarepresentation.md",
-      "hash": "d3586339d52e6a835c044fd715c94ab76e6ae02fe456b5d861720218ee1ca05d"
+      "hash": "5973d61856926a2238f275e8e2c013375b2d31f57dff8ca67353718e6f922f27"
     },
     "https://developer.apple.com/tutorials/data/documentation/healthkit/hkverifiableclinicalrecord/expirationdate.json": {
       "file_path": "documentation/HealthKit/hkverifiableclinicalrecord/expirationdate.md",
@@ -15550,7 +15550,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/healthkit/hkverifiableclinicalrecord/jwsrepresentation.json": {
       "file_path": "documentation/HealthKit/hkverifiableclinicalrecord/jwsrepresentation.md",
-      "hash": "eb974950919a1ef9a4f2cd8c7fe090053cea42e84bc6abfe6ef38c27aa16439e"
+      "hash": "7c2d2e88898f6176543a210a3234994051d80af5fe62c328ee5baafa050b1ab1"
     },
     "https://developer.apple.com/tutorials/data/documentation/healthkit/hkverifiableclinicalrecord/recordtypes.json": {
       "file_path": "documentation/HealthKit/hkverifiableclinicalrecord/recordtypes.md",
@@ -16854,11 +16854,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/healthkit/hkworkoutsession.json": {
       "file_path": "documentation/HealthKit/hkworkoutsession.md",
-      "hash": "f7f56fc89e18b8d3b3202ba7710ef0a9ba6eb917f35b97d84a22f07024c1676a"
+      "hash": "dc7143e0afceec0ff87ec44e5f32a05ed92105c9d1702de72195661029703a62"
     },
     "https://developer.apple.com/tutorials/data/documentation/healthkit/hkworkoutsession/activitytype.json": {
       "file_path": "documentation/HealthKit/hkworkoutsession/activitytype.md",
-      "hash": "71fc6bbb047b6bb3c0e6e3de3a0e1908c55b7fcbdc66a289d7c0e601ccea0117"
+      "hash": "b5d9fbbf704d431ba0d71cf6975876e9a0bb03e4cd34b017a2f1be198cb43a91"
     },
     "https://developer.apple.com/tutorials/data/documentation/healthkit/hkworkoutsession/associatedworkoutbuilder().json": {
       "file_path": "documentation/HealthKit/hkworkoutsession/associatedworkoutbuilder().md",
@@ -16886,11 +16886,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/healthkit/hkworkoutsession/enddate.json": {
       "file_path": "documentation/HealthKit/hkworkoutsession/enddate.md",
-      "hash": "96e177ac2abf2637f29c8001cdd2664d0da6ef3b77f8bae7e24a030b30966d6d"
+      "hash": "42c9a9fc985c8fed2e987b6310eceaca0c30bafb575e47670e8acfd103d4f8a5"
     },
     "https://developer.apple.com/tutorials/data/documentation/healthkit/hkworkoutsession/init(activitytype:locationtype:).json": {
       "file_path": "documentation/HealthKit/hkworkoutsession/init(activitytype,locationtype).md",
-      "hash": "ebbf46898d8f19a1cc5f67520242e536659d4f326e1b23cde18ff2222f5a08d2"
+      "hash": "25a741e1534ce5d9ef18a61182cf218f1e08b81816936c42fe868761fab0bde9"
     },
     "https://developer.apple.com/tutorials/data/documentation/healthkit/hkworkoutsession/init(coder:).json": {
       "file_path": "documentation/HealthKit/hkworkoutsession/init(coder).md",
@@ -16898,7 +16898,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/healthkit/hkworkoutsession/init(configuration:).json": {
       "file_path": "documentation/HealthKit/hkworkoutsession/init(configuration).md",
-      "hash": "8e280086b72c923f293ce03bf56a001d0ac607dcef1023301230b715eaf19244"
+      "hash": "01c44d8c1a4c912f0f34447e6f8d3492b383358b0a593bda89733da79fb6f0a5"
     },
     "https://developer.apple.com/tutorials/data/documentation/healthkit/hkworkoutsession/init(healthstore:configuration:).json": {
       "file_path": "documentation/HealthKit/hkworkoutsession/init(healthstore,configuration).md",
@@ -16906,7 +16906,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/healthkit/hkworkoutsession/locationtype.json": {
       "file_path": "documentation/HealthKit/hkworkoutsession/locationtype.md",
-      "hash": "d8e608c2ba02f7882efac740e8d2660a22851f4fac7c95e9d67bdf6bffe5e90f"
+      "hash": "d4ab20733b86afecb01d133ace5f64f1d332cf033b1dd2a2df22d27e0d04984e"
     },
     "https://developer.apple.com/tutorials/data/documentation/healthkit/hkworkoutsession/pause().json": {
       "file_path": "documentation/HealthKit/hkworkoutsession/pause().md",
@@ -16930,7 +16930,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/healthkit/hkworkoutsession/startdate.json": {
       "file_path": "documentation/HealthKit/hkworkoutsession/startdate.md",
-      "hash": "a630ac8c8fef74f31f4bc6e4b5d08452fc44d9d8b7d58af7749807a14c298f16"
+      "hash": "348d6eeef9e4b461d7cd479754b661a60f310bf0821c8af27c10815849ce723d"
     },
     "https://developer.apple.com/tutorials/data/documentation/healthkit/hkworkoutsession/startmirroringtocompaniondevice(completion:).json": {
       "file_path": "documentation/HealthKit/hkworkoutsession/startmirroringtocompaniondevice(completion).md",
@@ -16938,7 +16938,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/healthkit/hkworkoutsession/state.json": {
       "file_path": "documentation/HealthKit/hkworkoutsession/state.md",
-      "hash": "58a9cc41b3d9ffed0f928d035f861bb7e0e281f657ceb242a7c59140e512b958"
+      "hash": "0743b8c7bb5889ca69178278aed8c518bc563523fac12e078c915ff161b0e6ad"
     },
     "https://developer.apple.com/tutorials/data/documentation/healthkit/hkworkoutsession/stopactivity(with:).json": {
       "file_path": "documentation/HealthKit/hkworkoutsession/stopactivity(with).md",
@@ -16950,11 +16950,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/healthkit/hkworkoutsession/type.json": {
       "file_path": "documentation/HealthKit/hkworkoutsession/type.md",
-      "hash": "8906d582575c93c3e1160ef655bc577314f1dda4fe7d8290c9e6c1a6c2ea0d26"
+      "hash": "7397deef01f9c79234f22a6915617704a76b0990e72a46bf33747bebc49e8de9"
     },
     "https://developer.apple.com/tutorials/data/documentation/healthkit/hkworkoutsession/workoutconfiguration.json": {
       "file_path": "documentation/HealthKit/hkworkoutsession/workoutconfiguration.md",
-      "hash": "24c012cbfa0139b8a4cb5505c9545c886c1f30c92285e2ed6cbba4d9184b77f1"
+      "hash": "b2decf3046cff1fb28bcdcaba0593cdbc3dc396512cec3323fe99f62d2153b3a"
     },
     "https://developer.apple.com/tutorials/data/documentation/healthkit/hkworkoutsessiondelegate.json": {
       "file_path": "documentation/HealthKit/hkworkoutsessiondelegate.md",

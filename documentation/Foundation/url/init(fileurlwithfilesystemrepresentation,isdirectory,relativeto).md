@@ -29,6 +29,7 @@ File system representation is a null-terminated C string with canonical UTF-8 en
 
 - `path`: The location in the file system.
 - `isDirectory`: A Boolean value that indicates whether the location is a directory.
+- `base`: A URL that provides a file system location that the path extends.
 
 ## See Also
 

@@ -7,7 +7,7 @@
 An error that indicates the feature isn’t available on the device.
 
 **Availability**:
-- iOS 27.3+ (Beta)
+- iOS 27.3+
 
 ## Declaration
 

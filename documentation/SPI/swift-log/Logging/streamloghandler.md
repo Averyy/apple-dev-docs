@@ -65,6 +65,9 @@ Metadata is merged in the following order:
   The precision of the timestamp written at the start of each log line.
 - [StreamLogHandler.TimestampPrecision](./streamloghandler/timestampprecision-swift.enum.md)
   The precision of the timestamp that a [`StreamLogHandler`](./streamloghandler.md) writes at the start of each log line.
+### Configuring whitespace
+- [var escapeWhitespace: Bool](./streamloghandler/escapewhitespace.md)
+  Whether the handler escapes line feed, carriage return, and tab as `\n`, `\r`, and `\t`.
 ### Default Implementations
 - [LogHandler Implementations](./streamloghandler/loghandler-implementations.md)
 

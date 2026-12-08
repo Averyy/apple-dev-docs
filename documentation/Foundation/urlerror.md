@@ -32,6 +32,8 @@ These error codes are for [`NSError`](./nserror.md) objects in the domain [`NSUR
 ## Topics
 
 ### Error details
+- [var errorCode: Int](./urlerror/errorcode.md)
+- [var errorUserInfo: [String : Any]](./urlerror/erroruserinfo.md)
 - [var failingURL: URL?](./urlerror/failingurl.md)
   The URL which caused a load to fail.
 - [var failureURLPeerTrust: SecTrust?](./urlerror/failureurlpeertrust.md)

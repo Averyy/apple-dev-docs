@@ -246,6 +246,8 @@ When the destination array’s element type is a nonclass type that bridges to a
   Creates an array containing the elements of a sequence.
 - [init(repeating: Element, count: Int)](./array/init%28repeating,count%29.md)
   Creates a new array containing the specified number of a single, repeated value.
+- [init<E>(capacity: Int, initializingWith: (inout OutputSpan<Element>) throws(E) -> Void) throws(E)](./array/init%28capacity,initializingwith%29.md)
+  Creates an array with the specified capacity, and then calls the given closure with an output span covering the array’s uninitialized memory.
 - [init<E>(unsafeUninitializedCapacity: Int, initializingWith: (inout UnsafeMutableBufferPointer<Element>, inout Int) throws(E) -> Void) throws(E)](./array/init%28unsafeuninitializedcapacity,initializingwith%29.md)
   Creates an array with the specified capacity, and then calls the given closure with a buffer covering the array’s uninitialized memory.
 ### Inspecting an Array
@@ -285,6 +287,8 @@ When the destination array’s element type is a nonclass type that bridges to a
   Replaces the specified subrange of elements with the given collection.
 - [func reserveCapacity(Int)](./array/reservecapacity%28_%29.md)
   Reserves enough space to store the specified number of elements.
+- [func append<E>(addingCapacity: Int, initializingWith: (inout OutputSpan<Element>) throws(E) -> Void) throws(E)](./array/append%28addingcapacity,initializingwith%29.md)
+  Grows the array to have enough capacity for the specified number of elements, then calls the closure with an output span covering the array’s uninitialized memory.
 ### Combining Arrays
 - [func append<S>(contentsOf: S)](./array/append%28contentsof%29.md)
   Adds the elements of a sequence to the end of the array.
@@ -453,6 +457,8 @@ When the destination array’s element type is a nonclass type that bridges to a
   Returns a Boolean value indicating whether the sequence precedes another sequence in a lexicographical (dictionary) ordering, using the less-than operator (`<`) to compare elements.
 - [func lexicographicallyPrecedes<OtherSequence>(OtherSequence, by: (Self.Element, Self.Element) throws -> Bool) rethrows -> Bool](./array/lexicographicallyprecedes%28_,by%29.md)
   Returns a Boolean value indicating whether the sequence precedes another sequence in a lexicographical (dictionary) ordering, using the given predicate to compare elements.
+- [func isTriviallyIdentical(to: Array<Element>) -> Bool](./array/istriviallyidentical%28to%29.md)
+  Returns a boolean value indicating whether this array is identical to `other`.
 ### Manipulating Indices
 - [var startIndex: Int](./array/startindex.md)
   The position of the first element in a nonempty array.
@@ -508,6 +514,8 @@ When the destination array’s element type is a nonclass type that bridges to a
   Constructs an Array with the elements of a DataColumn.
 - [init(MLUntypedColumn)](./array/init%28_%29-86ka8.md)
   Constructs an Array with the elements of an MLUntypedColumn.
+- [init(from: any Decoder) throws](./array/init%28from%29.md)
+  Creates a new array by decoding from the given decoder.
 ### Related Array Types
 - [struct ContiguousArray](./contiguousarray.md)
   A contiguously stored array.
@@ -529,14 +537,17 @@ When the destination array’s element type is a nonclass type that bridges to a
   The type of the elements of an array literal.
 - [typealias SubSequence](./array/subsequence.md)
   A collection representing a contiguous subrange of this collection’s elements. The subsequence shares indices with the original collection.
+### Working with Spans
+- [var span: Span<Element>](./array/span.md)
+  A span over the elements of this array.
+- [var mutableSpan: MutableSpan<Element>](./array/mutablespan.md)
+  A mutable span over the elements of this array.
 ### Infrequently Used Functionality
 - [init(arrayLiteral: Element...)](./array/init%28arrayliteral%29.md)
   Creates an array from the given array literal.
 - [var hashValue: Int](./array/hashvalue.md)
   The hash value.
 ### Initializers
-- [init<E>(capacity: Int, initializingWith: (inout OutputSpan<Element>) throws(E) -> Void) throws(E)](./array/init%28capacity,initializingwith%29.md)
-  Creates an array with the specified capacity, and then calls the given closure with an output span covering the array’s uninitialized memory.
 - [init(fromSplitComplex: DSPSplitComplex, scale: Float, count: Int)](./array/init%28fromsplitcomplex,scale,count%29-5eirc.md)
   Creates a new array of single-precision values from a `DSPSplitComplex` structure.
 - [init(fromSplitComplex: DSPDoubleSplitComplex, scale: Double, count: Int)](./array/init%28fromsplitcomplex,scale,count%29-5kgr3.md)
@@ -548,15 +559,7 @@ When the destination array’s element type is a nonclass type that bridges to a
   State entries grouped by their StateReporting domain.
 - [var fullDayEntry: MetricReport.IntervalEntry](./array/fulldayentry.md)
   The full day interval entry spanning the entire report collection period.
-- [var mutableSpan: MutableSpan<Element>](./array/mutablespan.md)
-  A mutable span over the elements of this array.
-- [var span: Span<Element>](./array/span.md)
-  A span over the elements of this array.
 ### Instance Methods
-- [func append<E>(addingCapacity: Int, initializingWith: (inout OutputSpan<Element>) throws(E) -> Void) throws(E)](./array/append%28addingcapacity,initializingwith%29.md)
-  Grows the array to have enough capacity for the specified number of elements, then calls the closure with an output span covering the array’s uninitialized memory.
-- [func isTriviallyIdentical(to: Array<Element>) -> Bool](./array/istriviallyidentical%28to%29.md)
-  Returns a boolean value indicating whether this array is identical to `other`.
 - [func makeSamples<T>(Prompt, targetCount: Int, sessionProvider: (() -> LanguageModelSession)?, validator: ((ModelSample<T>) async throws -> Bool)?) -> some AsyncSequence<ModelSample<T>, any Error>
 ](./array/makesamples%28_,targetcount,sessionprovider,validator%29-5j7t0.md)
   Generates synthetic data based on this dataset and returns a stream of new samples.
@@ -656,17 +659,11 @@ When the destination array’s element type is a nonclass type that bridges to a
 
 ## See Also
 
-### Standard Library
-- [struct Int](./int.md)
-  A signed integer value type.
-- [struct Double](./double.md)
-  A double-precision (64-bit), floating-point value type.
-- [struct String](./string.md)
-  A Unicode string value that is a collection of characters.
+### Arrays and Dictionaries
 - [struct Dictionary](./dictionary.md)
   A collection whose elements are key-value pairs.
-- [Swift Standard Library](./swift-standard-library.md)
-  Solve complex problems and write high-performance, readable code.
+- [struct InlineArray](./inlinearray.md)
+  A fixed-size array.
 
 
 ---

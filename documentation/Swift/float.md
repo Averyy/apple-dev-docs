@@ -211,6 +211,8 @@ struct Float
 - [init(from: any Decoder) throws](./float/init%28from%29.md)
   Creates a new instance by decoding from the given decoder.
 ### Creating a Range
+- [static func ..< (Self, Self) -> Range<Self>](./float/dotdotop%28_,_%29.md)
+  Returns a half-open range that contains its lower bound but not its upper bound.
 - [static func ... (Self, Self) -> ClosedRange<Self>](./float/dotdotdot%28_,_%29.md)
   Returns a closed range that contains both of its bounds.
 ### Describing a Float

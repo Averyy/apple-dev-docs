@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+This is called when the MTRDevice object detects a change in the device configuration.
+
 **Availability**:
 - iOS 17.6+
 - iPadOS 17.6+
@@ -22,6 +24,10 @@ optional func deviceConfigurationChanged(_ device: MTRDevice)
 ```objc
 - (void) deviceConfigurationChanged:(MTRDevice *) device;
 ```
+
+## Discussion
+
+Device configuration is the set of functionality implemented by the device.
 
 
 ---

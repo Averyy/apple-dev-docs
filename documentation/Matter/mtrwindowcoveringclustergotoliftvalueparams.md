@@ -28,7 +28,9 @@ class MTRWindowCoveringClusterGoToLiftValueParams
 ### Instance Properties
 - [var liftValue: NSNumber](./mtrwindowcoveringclustergotoliftvalueparams/liftvalue.md)
 - [var serverSideProcessingTimeout: NSNumber?](./mtrwindowcoveringclustergotoliftvalueparams/serversideprocessingtimeout.md)
+  Controls how much time, in seconds, we will allow for the server to process the command.
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrwindowcoveringclustergotoliftvalueparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 
 ## Relationships
 

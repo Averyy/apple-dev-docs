@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+Base for all MTRBaseCluster* types.
+
 **Availability**:
 - iOS 17.4+
 - iPadOS 17.4+

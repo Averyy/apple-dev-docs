@@ -25,6 +25,12 @@ var staticLinkingDescriptor: MTL4StaticLinkingDescriptor? { get set }
 @property (nonatomic, copy, nullable) MTL4StaticLinkingDescriptor * staticLinkingDescriptor;
 ```
 
+## See Also
+
+### Linking functions to the pipeline
+- [var supportBinaryLinking: Bool](./supportbinarylinking.md)
+  A boolean value indicating whether the compute pipeline supports linking binary functions.
+
 
 ---
 

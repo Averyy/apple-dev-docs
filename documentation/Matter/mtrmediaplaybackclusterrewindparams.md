@@ -27,7 +27,9 @@ class MTRMediaPlaybackClusterRewindParams
 
 ### Instance Properties
 - [var serverSideProcessingTimeout: NSNumber?](./mtrmediaplaybackclusterrewindparams/serversideprocessingtimeout.md)
+  Controls how much time, in seconds, we will allow for the server to process the command.
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrmediaplaybackclusterrewindparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 - [var audioAdvanceUnmuted: NSNumber?](./mtrmediaplaybackclusterrewindparams/audioadvanceunmuted.md)
 
 ## Relationships

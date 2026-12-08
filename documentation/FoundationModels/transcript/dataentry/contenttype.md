@@ -25,6 +25,14 @@ var contentType: UTType
 
 Packages that ship data entry payloads should declare a dedicated `UTType` conforming to `.data` (or a more specific format like `.json`) and expose it as a static extension member so consumers can match on it directly.
 
+## See Also
+
+### Inspecting a data entry
+- [var content: Data](./content.md)
+  A raw binary representation of the entry.
+- [var metadata: GeneratedContent](./metadata.md)
+  Metadata pertinent to this entry.
+
 
 ---
 

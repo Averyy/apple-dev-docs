@@ -40,6 +40,7 @@ By implementing this delegate method, the client opts out of automatic spooling,
 ## Parameters
 
 - `connection`: The NSURLConnection that is requesting a new body stream.
+- `request`: The request for a new body stream.
 
 ## See Also
 

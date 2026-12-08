@@ -5,7 +5,7 @@
 **Role**: Instance Method  
 **Required**: Yes
 
-Called when a `TransportMessage` arrives from the accessory’s transport extension on the inbound channel.
+Notifies the handler when your transport extension sends a message.
 
 **Availability**:
 - iOS 27.0+
@@ -18,11 +18,11 @@ func handleAccessorySensorMessage(_ message: TransportMessage)
 
 ## Discussion
 
-Use this to receive control-plane payloads from your `AccessoryTransportExtension` (e.g. configuration acknowledgements, vendor-specific messages). For raw IMU sample delivery, the extension should call `Session.sendDataToAudioExtension(_:)` directly.
+Use this method to handle messages from your transport extension other than sensor data, such as configuration acknowledgements or vendor-specific messages.
 
 ## Parameters
 
-- `message`: The transport-layer message as delivered by `DeviceAccess`.
+- `message`: The message that your transport extension sends.
 
 
 ---

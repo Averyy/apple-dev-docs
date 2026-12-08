@@ -17,7 +17,7 @@ object AuditSummaryResponse
 
 ## Discussion
 
-The `AuditSummaryResponse` object is the response envelope returned by `POST /v1/change-history/query` ([`Query Change History`](./query-audit-summary-_-grouped-by-transaction.md)). The `result` array contains one `AuditSummary` row per unique (`userType`, `modifiedBy`, `transactionId`, `eventType`, `entityType`) combination matching the query filters.
+The `AuditSummaryResponse` object is the response envelope returned by `POST /v1/change-history/query` ([`Query Change History`](./query-audit-summary-grouped-by-transaction.md)). The `result` array contains one `AuditSummary` row per unique (`userType`, `modifiedBy`, `transactionId`, `eventType`, `entityType`) combination matching the query filters.
 
 Use `pagination` to navigate large result sets.
 
@@ -25,7 +25,6 @@ Use `pagination` to navigate large result sets.
 
 ```json
 {
-  "dataType": "AuditSummary",
   "result": [
     {
       "transactionId": "txn_abc123def456",
@@ -65,7 +64,7 @@ Use `pagination` to navigate large result sets.
 ## See Also
 
 - [object ActivityDetail](./activitydetail.md)
-  A group of field-level changes that occurred within a single activity context in a change details record.
+  A group of field-level changes that occurred within a single activity context.
 - [object AuditSummary](./auditsummary.md)
   One row in the query change history response, grouping a single actor’s entity changes in one transaction by entity type and event type.
 - [object BaseAuditResponse](./baseauditresponse.md)

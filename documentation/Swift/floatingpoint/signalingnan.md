@@ -30,6 +30,20 @@ Operations on types conforming to the `FloatingPoint` protocol should support th
 
 Other than these signaling operations, a signaling NaN behaves in the same manner as a quiet NaN.
 
+## See Also
+
+### Accessing numeric constants
+- [static var infinity: Self](./infinity.md)
+  Positive infinity.
+- [static var nan: Self](./nan.md)
+  A quiet NaN (“not a number”).
+- [static var pi: Self](./pi.md)
+  The mathematical constant pi (π), approximately equal to 3.14159.
+- [static var radix: Int](./radix.md)
+  The radix, or base of exponentiation, for a floating-point type.
+- [static var ulpOfOne: Self](./ulpofone.md)
+  The unit in the last place of 1.0.
+
 
 ---
 

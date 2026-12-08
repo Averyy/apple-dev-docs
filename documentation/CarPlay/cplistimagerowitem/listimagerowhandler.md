@@ -21,6 +21,10 @@ var listImageRowHandler: ((CPListImageRowItem, Int, @escaping () -> Void) -> Voi
 @property (nonatomic, copy, nullable) void (^listImageRowHandler)(CPListImageRowItem *item, NSInteger index, dispatch_block_t completionBlock);
 ```
 
+## Mentions
+
+- [Creating a list-based interface for your CarPlay app](../creating-a-list-based-interface-for-your-carplay-app.md)
+
 ## Discussion
 
 After creating a `CPListImageRowItem`, set the value of this property to the closure you want CarPlay to run when someone interacts with one of the row’s elements. Define your closure to return no value and receive the following parameters:

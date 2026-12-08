@@ -40,6 +40,10 @@ Returns a copy of the configuration object passed to [`init(configuration:)`](./
   The workout session’s current state.
 - [var type: HKWorkoutSessionType](./type.md)
   A value that indicates whether the session is a primary session or a mirrored session.
+- [var activityType: HKWorkoutActivityType](./activitytype.md)
+  The workout activity performed during this session.
+- [var locationType: HKWorkoutSessionLocationType](./locationtype.md)
+  A value that indicates whether the workout session occurred indoors or outdoors.
 
 
 ---

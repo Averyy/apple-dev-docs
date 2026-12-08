@@ -126,11 +126,13 @@ Your evaluation suite catches these trade-offs and lets you refine the approach 
 
 ## See Also
 
-### Performance and evaluation
-- [Evaluating language model responses](../Evaluations/evaluating-language-model-responses.md)
-  Build an evaluation that runs your intelligence-powered feature against samples and scores each response.
+### Quality and performance
+- [Optimizing key-value caching in language model sessions](./optimizing-key-value-caching-in-language-model-sessions.md)
+  Prevent repeated token processing by preserving the cached state across turns.
 - [Analyzing the runtime performance of your Foundation Models app](./analyzing-the-runtime-performance-of-your-foundation-models-app.md)
   Measure how prompts, responses, and tool calls affect token consumption and response times in Instruments.
+- [Evaluating language model responses](../Evaluations/evaluating-language-model-responses.md)
+  Build an evaluation that runs your intelligence-powered feature against samples and scores each response.
 
 
 ---

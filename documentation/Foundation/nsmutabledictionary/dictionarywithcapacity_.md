@@ -49,6 +49,8 @@ Mutable dictionaries allocate additional memory as needed, so `numItems` simply 
   Creates a dictionary using the keys and values found in a file specified by a given path.
 - [+ dictionaryWithObjects:forKeys:count:](../nsdictionary/dictionarywithobjects_forkeys_count_.md)
   Creates a dictionary containing a specified number of objects from a C array.
+- [+ dictionaryWithContentsOfURL:](../nsdictionary/dictionarywithcontentsofurl_.md)
+  Creates a dictionary using the keys and values found in a resource specified by a given URL.
 ### Creating and Initializing a Mutable Dictionary
 - [init(capacity: Int)](./init%28capacity%29.md)
   Initializes a newly allocated mutable dictionary, allocating enough memory to hold `numItems` entries.

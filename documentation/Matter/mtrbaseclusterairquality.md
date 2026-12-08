@@ -27,6 +27,7 @@ class MTRBaseClusterAirQuality
 
 ### Initializers
 - [init?(device: MTRBaseDevice, endpointID: NSNumber, queue: dispatch_queue_t)](./mtrbaseclusterairquality/init%28device,endpointid,queue%29.md)
+  For all instance methods (reads, writes, commands) that take a completion, the completion will be called on the provided queue.
 ### Instance Methods
 - [func readAttributeAcceptedCommandList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterairquality/readattributeacceptedcommandlist%28completion%29.md)
 - [func readAttributeAirQuality(completion: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusterairquality/readattributeairquality%28completion%29.md)

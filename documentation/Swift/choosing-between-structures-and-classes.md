@@ -62,7 +62,7 @@ If you’re building an inheritance relationship from scratch, prefer protocol i
 
 ## See Also
 
-### Data Modeling
+### Data modeling
 - [Adopting Common Protocols](./adopting-common-protocols.md)
   Make your custom types easier to use by ensuring that they conform to Swift protocols.
 

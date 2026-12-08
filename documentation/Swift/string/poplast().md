@@ -58,12 +58,14 @@ Calling this method may invalidate all saved indices of this collection. Do not 
   Removes the elements in the specified subrange from the collection.
 - [func removeSubrange<R>(R)](./removesubrange%28_%29-9twng.md)
   Removes the elements in the specified subrange from the collection.
+- [func filter<E>((Self.Element) throws(E) -> Bool) throws(E) -> Self](./filter%28_%29-66nw7.md)
+  Returns a new collection of the same type containing, in order, the elements of the original collection that satisfy the given predicate.
+- [func filter<E>((Self.Element) throws(E) -> Bool) throws(E) -> [Self.Element]](./filter%28_%29-7pg66.md)
+  Returns an array containing, in order, the elements of the sequence that satisfy the given predicate.
 - [func drop(while: (Self.Element) throws -> Bool) rethrows -> Self.SubSequence](./drop%28while%29.md)
   Returns a subsequence by skipping elements while `predicate` returns `true` and returning the remaining elements.
 - [func dropFirst(Int) -> Self.SubSequence](./dropfirst%28_%29.md)
   Returns a subsequence containing all but the given number of initial elements.
-- [func dropLast(Int) -> Self.SubSequence](./droplast%28_%29.md)
-  Returns a subsequence containing all but the specified number of final elements.
 
 
 ---

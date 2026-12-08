@@ -32,6 +32,7 @@ class MTRDoorLockClusterGetYearDayScheduleResponseParams
 - [var localStartTime: NSNumber?](./mtrdoorlockclustergetyeardayscheduleresponseparams/localstarttime.md)
 - [var status: NSNumber](./mtrdoorlockclustergetyeardayscheduleresponseparams/status.md)
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrdoorlockclustergetyeardayscheduleresponseparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 - [var userIndex: NSNumber](./mtrdoorlockclustergetyeardayscheduleresponseparams/userindex.md)
 - [var yearDayIndex: NSNumber](./mtrdoorlockclustergetyeardayscheduleresponseparams/yeardayindex.md)
 

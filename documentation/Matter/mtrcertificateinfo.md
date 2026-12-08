@@ -27,12 +27,15 @@ class MTRCertificateInfo
 
 ### Initializers
 - [init?(tlvBytes: Data)](./mtrcertificateinfo/init%28tlvbytes%29-56yg9.md)
+  Initializes the receiver with an operational certificate in Matter TLV format.
 - [init?(TLVBytes: Data)](./mtrcertificateinfo/init%28tlvbytes%29-9fmvz.md)
 ### Instance Properties
 - [var issuer: MTRDistinguishedNameInfo](./mtrcertificateinfo/issuer.md)
+  The Distinguished Name of the issuer of the certificate.
 - [var notAfter: Date](./mtrcertificateinfo/notafter.md)
 - [var notBefore: Date](./mtrcertificateinfo/notbefore.md)
 - [var subject: MTRDistinguishedNameInfo](./mtrcertificateinfo/subject.md)
+  The Distinguished Name of the entity represented by the certificate.
 - [var publicKeyData: Data?](./mtrcertificateinfo/publickeydata.md)
   Public key data for this certificate
 

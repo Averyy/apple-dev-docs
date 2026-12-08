@@ -7,9 +7,9 @@
 Presents the Apple-owned multi-seat invitation sheet from a view controller, so a subscriber can invite others to join their subscription.
 
 **Availability**:
-- iOS 27.3+ (Beta)
-- iPadOS 27.3+ (Beta)
-- Mac Catalyst 27.3+ (Beta)
+- iOS 27.3+
+- iPadOS 27.3+
+- Mac Catalyst 27.3+
 
 ## Declaration
 

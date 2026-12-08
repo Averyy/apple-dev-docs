@@ -4,7 +4,7 @@
 **Kind**: class  
 **Role**: Class
 
-An event that occurs when the MapKit JS library is loaded or fails loading.
+An event that occurs when the requested libraries finish loading or fail to load.
 
 **Availability**:
 - MapKit JS 5.75+
@@ -19,7 +19,7 @@ class MapKitLibraryLoadEvent extends Event
 
 ### Instance Properties
 - [libraries](./mapkitlibraryloadevent/libraries.md)
-  The libraries that the framework loaded or failed to load.
+  The list of libraries requested in the load that triggered this event.
 
 ## Relationships
 

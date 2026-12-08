@@ -38,6 +38,16 @@ if 0..<10 ~= chosenNumber {
 - `pattern`: A range.
 - `value`: A value to match against `pattern`.
 
+## See Also
+
+### Checking for Containment
+- [func contains(Bound) -> Bool](./contains%28_%29-9hh5n.md)
+  Returns a Boolean value indicating whether the given element is contained within the range.
+- [func contains(ClosedRange<Bound>) -> Bool](./contains%28_%29-822cl.md)
+  Returns a Boolean value indicating whether the given closed range is contained within this closed range.
+- [func contains(Range<Bound>) -> Bool](./contains%28_%29-29358.md)
+  Returns a Boolean value indicating whether the given range is contained within this closed range.
+
 
 ---
 

@@ -15,6 +15,12 @@ A Boolean value that indicates whether the device can peform RCS operations at t
 let isViable: Bool
 ```
 
+## See Also
+
+### Accessing notification properties
+- [let cellularServiceID: CellularServiceID](./cellularserviceid.md)
+  The cellular service identifier associated with this notification.
+
 
 ---
 

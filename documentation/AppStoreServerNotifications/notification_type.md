@@ -20,7 +20,7 @@ string notification_type
 ## Possible Values
 
 - `CANCEL`: Indicates that Apple Support canceled the auto-renewable subscription and the customer received a refund as of the timestamp in `cancellation_date_ms`.
-- `CONSUMPTION_REQUEST`: Indicates that the customer initiated a refund request for a consumable in-app purchase, and the App Store is requesting that you provide consumption data. For more information, see [`Send Consumption Information`](../AppStoreServerAPI/send-consumption-information.md).
+- `CONSUMPTION_REQUEST`: Indicates that the customer initiated a refund request for any product type (consumable, non-consumable, non-renewing subscription, or auto-renewable subscription), and the App Store is requesting that you provide consumption data. For more information, see [`Send Consumption Information`](../AppStoreServerAPI/send-consumption-information.md).
 - `DID_CHANGE_RENEWAL_PREF`: Indicates that the customer made a change in their subscription plan that takes effect at the next renewal. The currently active plan isn’t affected. Check the `auto_renew_product_id field` in [`unified_receipt.Pending_renewal_info`](./unified_receipt/pending_renewal_info-data.dictionary.md) to retrieve the product identifier for the product the customer’s subscription renews.
 - `DID_CHANGE_RENEWAL_STATUS`: Indicates a change in the subscription renewal status. In the JSON response, check `auto_renew_status_change_date_ms` to retrieve the date and time of the last status update. Check `auto_renew_status` to get the current renewal status.
 - `DID_FAIL_TO_RENEW`: Indicates a subscription that failed to renew due to a billing issue. Check `is_in_billing_retry_period` to retrieve the current retry status of the subscription. Check `grace_period_expires_date` to get the new service expiration date if the subscription is in a billing grace period.
@@ -66,7 +66,7 @@ When events occur that affect the customer’s product and subscription life-cyc
 | You’ve increased the price of an auto-renewable subscription and the price increase requires customer consent before the subscription auto-renews | `PRICE_INCREASE_CONSENT` |
 | Subscription successfully auto-renewed | `DID_RENEW` |
 | A purchaser disabled Family Sharing for a product, the purchaser (or family member) left the family group, or the purchaser asked for and received a refund | `REVOKE` |
-| The customer initiated a refund request for a consumable in-app purchase | `CONSUMPTION_REQUEST` |
+| The customer initiated a refund request for any product type (consumable, non-consumable, non-renewing subscription, or auto-renewable subscription) | `CONSUMPTION_REQUEST` |
 
 ### Receive notifications for the purchaser and family members
 
@@ -88,7 +88,7 @@ The following table identifies the notifications you receive for the purchaser a
 | `REVOKE` | NO | YES |
 | `RENEWAL` (Deprecated) | N/A | N/A |
 
-The `CONSUMPTION_REQUEST` notification applies to consumable in-app purchases, which aren’t eligible for Family Sharing.
+The `CONSUMPTION_REQUEST` notification applies to any product type (consumable, non-consumable, non-renewing subscription, or auto-renewable subscription). The App Store sends it only for the purchaser who initiates the refund request.
 
 ### Test notification events with sandbox
 

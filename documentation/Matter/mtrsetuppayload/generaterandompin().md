@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Type Method
 
+Generate a random Matter-valid setup PIN.
+
 **Availability**:
 - iOS 16.1+ - Deprecated in 18.4
 - iPadOS 16.1+ - Deprecated in 18.4

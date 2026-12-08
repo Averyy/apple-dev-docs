@@ -25,6 +25,12 @@ final var description: String { get }
 
 This property provides a comprehensive description including the class name, object identifier, underlying progress manager details, and various progress metrics and properties.
 
+## See Also
+
+### Describing the progress reporter
+- [var debugDescription: String](./debugdescription.md)
+  A textual representation of the progress reporter suitable for debugging.
+
 
 ---
 

@@ -5,6 +5,8 @@
 **Role**: Instance Method  
 **Required**: Yes
 
+Handles a report received by a device controller
+
 **Availability**:
 - iOS 16.0+
 - iPadOS 16.0+

@@ -57,6 +57,8 @@ struct PHPickerFilter
 ### Type Properties
 - [static let landscapeAspectRatio: PHPickerFilter](./phpickerfilter-swift.struct/landscapeaspectratio.md)
   The filter for media with a landscape aspect ratio.
+- [static let portraitAspectRatio: PHPickerFilter](./phpickerfilter-swift.struct/portraitaspectratio.md)
+  The filter for media with a portrait aspect ratio.
 - [static let spatialMedia: PHPickerFilter](./phpickerfilter-swift.struct/spatialmedia.md)
 
 ## Relationships

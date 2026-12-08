@@ -4,6 +4,8 @@
 **Kind**: property  
 **Role**: Instance Property
 
+Sets the data version for the Write Request for the interaction.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -23,6 +25,10 @@ var dataVersion: NSNumber? { get set }
 ```objc
 @property (nonatomic, copy, nullable) NSNumber * dataVersion;
 ```
+
+## Discussion
+
+If not nil, the write will only succeed if the current data version of the cluster matches the provided data version.
 
 
 ---

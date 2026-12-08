@@ -32,6 +32,14 @@ This property sets the contention relief only for functions with a `contention_r
 
 The default value is [`MTLContentionRelief.automatic`](../mtlcontentionrelief/automatic.md).
 
+## See Also
+
+### Configuring compute pass progress settings
+- [var forwardProgressUsage: MTLForwardProgressUsage](./forwardprogressusage.md)
+  A scheduling strategy for code that blocks across SIMD groups.
+- [var optimizeForPersistentKernel: Bool](./optimizeforpersistentkernel.md)
+  A Boolean value that indicates whether Metal tunes the pipeline for persistent threads.
+
 
 ---
 

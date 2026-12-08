@@ -102,7 +102,7 @@
     },
     "https://developer.apple.com/documentation/mapkitjs/addressfilter/excludingallcategories": {
       "file_path": "documentation/MapKitJS/addressfilter/excludingallcategories.md",
-      "hash": "0aa3fb8d63ec5c10996eb85ffb8da436d1057354523deda44685212cacec86fd"
+      "hash": "dcf1be227dc87f5ca388effac81f8ea3bb34a24bacf4a1a9031a0d2f9a25002a"
     },
     "https://developer.apple.com/documentation/mapkitjs/addressfilter/includescategory": {
       "file_path": "documentation/MapKitJS/addressfilter/includescategory.md",
@@ -114,7 +114,7 @@
     },
     "https://developer.apple.com/documentation/mapkitjs/addressfilter/includingallcategories": {
       "file_path": "documentation/MapKitJS/addressfilter/includingallcategories.md",
-      "hash": "115f7e9b6f896cc76b88bcbbd2a191c938ee7cf2b3fffc86e8f64eff2cd5f3f7"
+      "hash": "0bedff8309ec519af04174d6e69431dd3e45e82f87bf1400c80ff51b6c5feb3c"
     },
     "https://developer.apple.com/documentation/mapkitjs/annotation": {
       "file_path": "documentation/MapKitJS/annotation.md",
@@ -162,7 +162,7 @@
     },
     "https://developer.apple.com/documentation/mapkitjs/annotation/collisionmode-data.var": {
       "file_path": "documentation/MapKitJS/annotation/collisionmode-data.var.md",
-      "hash": "3384576f6cd736cc32cf2939f75542ee855f461a6e0335c82b38b82001e245e6"
+      "hash": "d30dc64df8ccf0c2b42ba9ea57983a85d2daaa6aa5a6e6b76db4eb6303cb5fb0"
     },
     "https://developer.apple.com/documentation/mapkitjs/annotation/coordinate": {
       "file_path": "documentation/MapKitJS/annotation/coordinate.md",
@@ -178,7 +178,7 @@
     },
     "https://developer.apple.com/documentation/mapkitjs/annotation/displaypriority-data.var": {
       "file_path": "documentation/MapKitJS/annotation/displaypriority-data.var.md",
-      "hash": "f932384ea7ea4ab178a06196b7f98fc245725b97cf04cba97c0b750cc6f9da1d"
+      "hash": "b6e8cee058099d1b9b45e5dbea0dccb2b75939c3e409aea90d013c09bb40f5c9"
     },
     "https://developer.apple.com/documentation/mapkitjs/annotation/draggable": {
       "file_path": "documentation/MapKitJS/annotation/draggable.md",
@@ -806,7 +806,7 @@
     },
     "https://developer.apple.com/documentation/mapkitjs/directions/transport": {
       "file_path": "documentation/MapKitJS/directions/transport.md",
-      "hash": "0ffe36ed3964458092d92e245b39751350b456797c73b11a669cf36a35764c38"
+      "hash": "83c277e95679390b6b4bce8ee6cbd40de323054becb0632f61340f791c3ea597"
     },
     "https://developer.apple.com/documentation/mapkitjs/directionsconstructoroptions": {
       "file_path": "documentation/MapKitJS/directionsconstructoroptions.md",
@@ -998,7 +998,7 @@
     },
     "https://developer.apple.com/documentation/mapkitjs/geocoder/reverselookup": {
       "file_path": "documentation/MapKitJS/geocoder/reverselookup.md",
-      "hash": "51aa456c40b8c762cd32421b995e82259d2f1cec8158719d1a67558d760414fd"
+      "hash": "a361f9c8202f198060f58393d2d1ff03cb5737c6b15faa93f5c6001494f6b020"
     },
     "https://developer.apple.com/documentation/mapkitjs/geocoder/reverselookup1": {
       "file_path": "documentation/MapKitJS/geocoder/reverselookup1.md",
@@ -1006,27 +1006,27 @@
     },
     "https://developer.apple.com/documentation/mapkitjs/geocoderlookupoptions": {
       "file_path": "documentation/MapKitJS/geocoderlookupoptions.md",
-      "hash": "f1e5fa45e4cae8729a7eaf8e06c68670c7e1f033e6245580e6edf25322a4071a"
+      "hash": "a96f7c2196ae6bc56fcfed055787d474f2d207244c243ae2f204acf24656e111"
     },
     "https://developer.apple.com/documentation/mapkitjs/geocoderlookupoptions/coordinate": {
       "file_path": "documentation/MapKitJS/geocoderlookupoptions/coordinate.md",
-      "hash": "62dc85db057be360450c0c6ad9503c6b57bf3a2211736c76608be695c27521a9"
+      "hash": "829f3f85e52f768d645a14aa97877bf3756eedd5b89c965923f6641371b8de76"
     },
     "https://developer.apple.com/documentation/mapkitjs/geocoderlookupoptions/language": {
       "file_path": "documentation/MapKitJS/geocoderlookupoptions/language.md",
-      "hash": "d8ff34afed0c361528757f690fd4f956278c9da749a3e833a244f77ace7f249a"
+      "hash": "820d8a22b8046b1a1e23650c056fd3d74c7bd930dc8b7e43522d70a1142b779a"
     },
     "https://developer.apple.com/documentation/mapkitjs/geocoderlookupoptions/limittocountries": {
       "file_path": "documentation/MapKitJS/geocoderlookupoptions/limittocountries.md",
-      "hash": "8059df689edc06d13160e4dfa30b7452ee0f17787db4f8e2b860ddb85615fe31"
+      "hash": "0e5672669a3525116b4a01ab820cfa21c7322685b291eb02e37656d0698390df"
     },
     "https://developer.apple.com/documentation/mapkitjs/geocoderlookupoptions/region": {
       "file_path": "documentation/MapKitJS/geocoderlookupoptions/region.md",
-      "hash": "d56b84bd53efaad6d26f1bcfd1dfe83f44d2ee6fd21a7970e9429c4e24775966"
+      "hash": "4934ade5c59eaf05724477469702e23da12441babb3a0b58c6cf7b7116752bce"
     },
     "https://developer.apple.com/documentation/mapkitjs/geocoderlookupoptions/signal": {
       "file_path": "documentation/MapKitJS/geocoderlookupoptions/signal.md",
-      "hash": "f5e1db9e74ad78982c4dcdf46a9855b50a5f299807a45cf54c6c1247943f85b4"
+      "hash": "0484737277ddb5f1dfb6d872f050bfdafadd35ecc6a6cb8663df217dc078f333"
     },
     "https://developer.apple.com/documentation/mapkitjs/geocoderresponse": {
       "file_path": "documentation/MapKitJS/geocoderresponse.md",
@@ -1110,7 +1110,7 @@
     },
     "https://developer.apple.com/documentation/mapkitjs/handling-initialization-events": {
       "file_path": "documentation/MapKitJS/handling-initialization-events.md",
-      "hash": "1ae4c1c3b9a877db52b05a52b994676ed1bee9e7f9263f4bef3def3ce486864d"
+      "hash": "6719044fb7d4de970f8f74978ffdee25eb980351832d61145e93a357a93fb4c0"
     },
     "https://developer.apple.com/documentation/mapkitjs/handling-map-events": {
       "file_path": "documentation/MapKitJS/handling-map-events.md",
@@ -1354,7 +1354,7 @@
     },
     "https://developer.apple.com/documentation/mapkitjs/map/additems": {
       "file_path": "documentation/MapKitJS/map/additems.md",
-      "hash": "fb95f7eb6c666de072d99527f975ccc805ffc25487c40efd5c09907c0130442f"
+      "hash": "40ddc6fe8cf6f9bac034790435d6e8853ad6da88478b38243fa0c344b4563458"
     },
     "https://developer.apple.com/documentation/mapkitjs/map/addoverlay": {
       "file_path": "documentation/MapKitJS/map/addoverlay.md",
@@ -1410,7 +1410,7 @@
     },
     "https://developer.apple.com/documentation/mapkitjs/map/colorschemes": {
       "file_path": "documentation/MapKitJS/map/colorschemes.md",
-      "hash": "4b7e353afab725db657a55e952151e00b9dbd73d11f9776ec1df9624fc178da2"
+      "hash": "f634c319de1042ce5a7395789d878503da0e1dd6fa9361c72363d71bdb013dbb"
     },
     "https://developer.apple.com/documentation/mapkitjs/map/convertcoordinatetopointonpage": {
       "file_path": "documentation/MapKitJS/map/convertcoordinatetopointonpage.md",
@@ -1430,7 +1430,7 @@
     },
     "https://developer.apple.com/documentation/mapkitjs/map/distances-data.var": {
       "file_path": "documentation/MapKitJS/map/distances-data.var.md",
-      "hash": "50bb22e4ec6402a227535ecd85626378dcaf4d0098806f4f18a97b0357784555"
+      "hash": "eccfd8e941c1d101cc088d4991f0f643d5cdf8b034291bce26e3ade09ca34101"
     },
     "https://developer.apple.com/documentation/mapkitjs/map/element": {
       "file_path": "documentation/MapKitJS/map/element.md",
@@ -1454,7 +1454,7 @@
     },
     "https://developer.apple.com/documentation/mapkitjs/map/loadpriorities": {
       "file_path": "documentation/MapKitJS/map/loadpriorities.md",
-      "hash": "30fb447a26df4895b3e1943b8c1848951faf592583bbcdfc166456d632f5d08e"
+      "hash": "479926e81781eb78c14e0e040d0dadc145c82709df55dc14dfaa8c8088b2cbac"
     },
     "https://developer.apple.com/documentation/mapkitjs/map/loadpriority": {
       "file_path": "documentation/MapKitJS/map/loadpriority.md",
@@ -1470,7 +1470,7 @@
     },
     "https://developer.apple.com/documentation/mapkitjs/map/maptypes": {
       "file_path": "documentation/MapKitJS/map/maptypes.md",
-      "hash": "5682241b18d53a7a8a25ae40436168d9516c33e52aace4e0e20f8b796b6a33b2"
+      "hash": "76ffc0aa5a5c4ca2bad1c40a84bbbe79ac5fa2f008771bf5e09721c8a58e566e"
     },
     "https://developer.apple.com/documentation/mapkitjs/map/overlays": {
       "file_path": "documentation/MapKitJS/map/overlays.md",
@@ -1502,7 +1502,7 @@
     },
     "https://developer.apple.com/documentation/mapkitjs/map/removeitems": {
       "file_path": "documentation/MapKitJS/map/removeitems.md",
-      "hash": "1c677abbe1ef54da7cce3e56b63a70170a84363278aaf5915b3bdb75690e5d32"
+      "hash": "a559b9e733e5ae67f2604121a755a1a48a36306e2782a874733d86a20b936d61"
     },
     "https://developer.apple.com/documentation/mapkitjs/map/removeoverlay": {
       "file_path": "documentation/MapKitJS/map/removeoverlay.md",
@@ -1570,7 +1570,7 @@
     },
     "https://developer.apple.com/documentation/mapkitjs/map/showitems": {
       "file_path": "documentation/MapKitJS/map/showitems.md",
-      "hash": "97fe467426444afa313101158089a6f5478e75e92e3cba412c9087aac5c94e88"
+      "hash": "07d74694d28a16036368c08753fcf10a886c941b6f5ab77cf2bac6342c655736"
     },
     "https://developer.apple.com/documentation/mapkitjs/map/showscompass": {
       "file_path": "documentation/MapKitJS/map/showscompass.md",
@@ -1982,7 +1982,7 @@
     },
     "https://developer.apple.com/documentation/mapkitjs/mapkit/load": {
       "file_path": "documentation/MapKitJS/mapkit/load.md",
-      "hash": "b29315b27cc530c2b62da6f12fb4bea1db6e011089cc19c39be7e5b3a04cdd36"
+      "hash": "968ed1989b5d86962a1abdc03e1ba81c34f0a10d3f36b3711fc9296dc047283d"
     },
     "https://developer.apple.com/documentation/mapkitjs/mapkit/loadedlibraries": {
       "file_path": "documentation/MapKitJS/mapkit/loadedlibraries.md",
@@ -2122,7 +2122,7 @@
     },
     "https://developer.apple.com/documentation/mapkitjs/mapkitconfigurationchangeevent": {
       "file_path": "documentation/MapKitJS/mapkitconfigurationchangeevent.md",
-      "hash": "951012e4fa7c641fdace166efef533f16f93f36d7f2cb1398380ba5a98c0f529"
+      "hash": "df39ca6c3ce2eb25e5838cb323cc085a612446fbd661984e6691515418f6b6cc"
     },
     "https://developer.apple.com/documentation/mapkitjs/mapkitconfigurationchangeevent/status": {
       "file_path": "documentation/MapKitJS/mapkitconfigurationchangeevent/status.md",
@@ -2130,7 +2130,7 @@
     },
     "https://developer.apple.com/documentation/mapkitjs/mapkitconfigurationerrorevent": {
       "file_path": "documentation/MapKitJS/mapkitconfigurationerrorevent.md",
-      "hash": "4faef5bc984359dac0d39f547b4c00872f6a59b762c01537dbe0dd0ccae9622c"
+      "hash": "7403aa4c1fc962c01282ab344520bb6606f5cb3dcc4628130a1ec21d0010e3df"
     },
     "https://developer.apple.com/documentation/mapkitjs/mapkitconfigurationerrorevent/message": {
       "file_path": "documentation/MapKitJS/mapkitconfigurationerrorevent/message.md",
@@ -2202,15 +2202,15 @@
     },
     "https://developer.apple.com/documentation/mapkitjs/mapkitlibraryloadevent": {
       "file_path": "documentation/MapKitJS/mapkitlibraryloadevent.md",
-      "hash": "1216c73863eaaf8fed9367b719f16703978876e852ea65bdc7a76d395446c6f8"
+      "hash": "bcba032bc08f5bc988aed503e6555a72dde19aaa932f966e9eb18f640f147a82"
     },
     "https://developer.apple.com/documentation/mapkitjs/mapkitlibraryloadevent/libraries": {
       "file_path": "documentation/MapKitJS/mapkitlibraryloadevent/libraries.md",
-      "hash": "b4a3f4004ba195e5394dcc523ac56976b29592fb74a74677a3132c6e6fddf6a3"
+      "hash": "32106c856c4eb1c0947e03205c671eaa99a83cf940c11e6df370eff05dad531c"
     },
     "https://developer.apple.com/documentation/mapkitjs/maploadpriority": {
       "file_path": "documentation/MapKitJS/maploadpriority.md",
-      "hash": "3540a1c2ea881db88932717f1a9330d3bc52002df1fb341d70e5298245fff636"
+      "hash": "560ab78302301367ff4994b89a5b93c5bb289d35c9142dff7eab8defd993d132"
     },
     "https://developer.apple.com/documentation/mapkitjs/maploadpriority/landcover": {
       "file_path": "documentation/MapKitJS/maploadpriority/landcover.md",
@@ -2822,7 +2822,7 @@
     },
     "https://developer.apple.com/documentation/mapkitjs/placedetail/colorschemes": {
       "file_path": "documentation/MapKitJS/placedetail/colorschemes.md",
-      "hash": "1b5d241627d609c830456ddcf6c1bc9b3179aec836d51bdbb342b428f649a427"
+      "hash": "d93ad526bf24ab06469aeab2ba9d94baf15863af71b203df0043a405b8d83362"
     },
     "https://developer.apple.com/documentation/mapkitjs/placedetail/destroy": {
       "file_path": "documentation/MapKitJS/placedetail/destroy.md",
@@ -3246,7 +3246,7 @@
     },
     "https://developer.apple.com/documentation/mapkitjs/pointofinterestfilter/excludingallcategories": {
       "file_path": "documentation/MapKitJS/pointofinterestfilter/excludingallcategories.md",
-      "hash": "8db937d0d102a3c2dd3721598211eb7ec8b4eaa8c004072db13fc25fcb60de41"
+      "hash": "3055f1b41c91c99c0a883eb616c3af0c52fc3e38788a20cb6c1124196dbc2a92"
     },
     "https://developer.apple.com/documentation/mapkitjs/pointofinterestfilter/includescategory": {
       "file_path": "documentation/MapKitJS/pointofinterestfilter/includescategory.md",
@@ -3258,7 +3258,7 @@
     },
     "https://developer.apple.com/documentation/mapkitjs/pointofinterestfilter/includingallcategories": {
       "file_path": "documentation/MapKitJS/pointofinterestfilter/includingallcategories.md",
-      "hash": "56d50519348a0495ef2178bff4305f98c7510203f12cb5ae89b9739be8d50112"
+      "hash": "93de2cd3ecef7d3573facab8ec7491b207da9d6b50ab54d31f53b8aaf84c3146"
     },
     "https://developer.apple.com/documentation/mapkitjs/pointsofinterestsearch": {
       "file_path": "documentation/MapKitJS/pointsofinterestsearch.md",
@@ -3382,7 +3382,7 @@
     },
     "https://developer.apple.com/documentation/mapkitjs/regionpriority": {
       "file_path": "documentation/MapKitJS/regionpriority.md",
-      "hash": "dbc9e82b6bf656688fca0833465a769b3ba6adffb6273f24ae42cdfb79e51093"
+      "hash": "05d8e910c399547eb3172a046fb3d0d654676d6cadd1d14057d0fdb66bcd3bb1"
     },
     "https://developer.apple.com/documentation/mapkitjs/regionpriority/default": {
       "file_path": "documentation/MapKitJS/regionpriority/default.md",
@@ -3458,7 +3458,7 @@
     },
     "https://developer.apple.com/documentation/mapkitjs/search": {
       "file_path": "documentation/MapKitJS/search.md",
-      "hash": "a0d89a287820be7ed0eaf4ba6aa839b1234455f56443129a16d1c1ded344492d"
+      "hash": "ee3f76f5ac8a6a7c801f299cc3dfdbb039859a28d420e1c43bc29e5790c25ff8"
     },
     "https://developer.apple.com/documentation/mapkitjs/search/addressfilter": {
       "file_path": "documentation/MapKitJS/search/addressfilter.md",
@@ -3494,7 +3494,7 @@
     },
     "https://developer.apple.com/documentation/mapkitjs/search/limittocountries": {
       "file_path": "documentation/MapKitJS/search/limittocountries.md",
-      "hash": "d87de9a7735b7a8e3c87306124c13b59c22c163c62f1a07719830690b7d2ee4a"
+      "hash": "65ef26de875e4f7559a73bc2a7eb47119a83198c042f49804e03c4831519e7b3"
     },
     "https://developer.apple.com/documentation/mapkitjs/search/pointofinterestfilter": {
       "file_path": "documentation/MapKitJS/search/pointofinterestfilter.md",
@@ -3510,7 +3510,7 @@
     },
     "https://developer.apple.com/documentation/mapkitjs/search/regionpriority-data.var": {
       "file_path": "documentation/MapKitJS/search/regionpriority-data.var.md",
-      "hash": "0f76f0dd81f2ea247f6d6d1d982f19e826790ca87b452c1cbf493f531da0fe90"
+      "hash": "de543e16de7121d34153bf9c2269a5ca4b85237d08a858830f5e238f9a36f616"
     },
     "https://developer.apple.com/documentation/mapkitjs/search/search": {
       "file_path": "documentation/MapKitJS/search/search.md",
@@ -3526,11 +3526,11 @@
     },
     "https://developer.apple.com/documentation/mapkitjs/searchautocompleteoptions": {
       "file_path": "documentation/MapKitJS/searchautocompleteoptions.md",
-      "hash": "0b45d5a50f2e8adfafe499177f7e2b822eb60eaddc98633e134b91c0c13363af"
+      "hash": "92087d452e6f27b5ba14c4ad34ea979312fd0c894db9357dd8187b2adf4c3fe8"
     },
     "https://developer.apple.com/documentation/mapkitjs/searchautocompleteoptions/includequeries": {
       "file_path": "documentation/MapKitJS/searchautocompleteoptions/includequeries.md",
-      "hash": "03f09e050c1a0e4d45f119c63f7b91648a06fb13590c3d05b5ca3709e7016aa8"
+      "hash": "da3fb13b1bf83024bd76877a3972da0df7888ccb632e9c7de64b7be376ae6a5f"
     },
     "https://developer.apple.com/documentation/mapkitjs/searchautocompleteresponse": {
       "file_path": "documentation/MapKitJS/searchautocompleteresponse.md",
@@ -3610,7 +3610,7 @@
     },
     "https://developer.apple.com/documentation/mapkitjs/searchconstructoroptions": {
       "file_path": "documentation/MapKitJS/searchconstructoroptions.md",
-      "hash": "54a460a23b5d461a93a341ac09b7ff1524822baa64e5babef7937828e876ff3b"
+      "hash": "6f70b28ab41089defebf29fd2e4a8e2f3a53c698dd20ca4ac61b06ea595e1819"
     },
     "https://developer.apple.com/documentation/mapkitjs/searchconstructoroptions/addressfilter": {
       "file_path": "documentation/MapKitJS/searchconstructoroptions/addressfilter.md",
@@ -3626,7 +3626,7 @@
     },
     "https://developer.apple.com/documentation/mapkitjs/searchconstructoroptions/includephysicalfeatures": {
       "file_path": "documentation/MapKitJS/searchconstructoroptions/includephysicalfeatures.md",
-      "hash": "19fcb4f4c8a0ed865398b45ba0b6efdf0774d25fa7683878985830c03852f56f"
+      "hash": "2551e51b8dbc51df51350b5c106339eb8c7bc210f03db1464d28bd77a585881e"
     },
     "https://developer.apple.com/documentation/mapkitjs/searchconstructoroptions/includepointsofinterest": {
       "file_path": "documentation/MapKitJS/searchconstructoroptions/includepointsofinterest.md",
@@ -3634,7 +3634,7 @@
     },
     "https://developer.apple.com/documentation/mapkitjs/searchconstructoroptions/includequeries": {
       "file_path": "documentation/MapKitJS/searchconstructoroptions/includequeries.md",
-      "hash": "791f7335318bfa25c0209138e5ca44e37cd61934f5ea0c22671e1147e8263f2f"
+      "hash": "0e0dceac5e2a73b4a6ef7397cf3c8084c9afd5b598d0653c965accf9eb20e7c7"
     },
     "https://developer.apple.com/documentation/mapkitjs/searchconstructoroptions/language": {
       "file_path": "documentation/MapKitJS/searchconstructoroptions/language.md",
@@ -3642,7 +3642,7 @@
     },
     "https://developer.apple.com/documentation/mapkitjs/searchconstructoroptions/limittocountries": {
       "file_path": "documentation/MapKitJS/searchconstructoroptions/limittocountries.md",
-      "hash": "cfd063f0ebfd56c899f7a0320552221f5f2a45faf1d33d898b13f72429cb8b6c"
+      "hash": "46effb9d4b9f8e9549f617a19de3918f0d64d014962d5707f8866d1693169ba3"
     },
     "https://developer.apple.com/documentation/mapkitjs/searchconstructoroptions/pointofinterestfilter": {
       "file_path": "documentation/MapKitJS/searchconstructoroptions/pointofinterestfilter.md",
@@ -3654,15 +3654,15 @@
     },
     "https://developer.apple.com/documentation/mapkitjs/searchconstructoroptions/regionpriority": {
       "file_path": "documentation/MapKitJS/searchconstructoroptions/regionpriority.md",
-      "hash": "cc05a100b6ad0c86bbfaae011ac3bab3a58b89581cd679a394d4d09a32953f9f"
+      "hash": "59df0fd16b9d90d0739aa17da2841d9886b7161ad74ecc8494873187d1ddcb16"
     },
     "https://developer.apple.com/documentation/mapkitjs/searchdelegate": {
       "file_path": "documentation/MapKitJS/searchdelegate.md",
-      "hash": "f9ca2e47a1b1cd53eab9e95312c2172e34839ec157fa05dd4022e117e5b91e37"
+      "hash": "de9dd273f6f45485937809499942f54551c814e6a22a1d7e84d3137324736bc6"
     },
     "https://developer.apple.com/documentation/mapkitjs/searchoptions": {
       "file_path": "documentation/MapKitJS/searchoptions.md",
-      "hash": "4b8548b31649002427553d7c0059ba6f137b0d4c191ea97ef9014212f761837f"
+      "hash": "1a578b3bc2a04564dc643cc7f9842f8a8d216f2fa2d8589b0ec023595e85cce0"
     },
     "https://developer.apple.com/documentation/mapkitjs/searchoptions/addressfilter": {
       "file_path": "documentation/MapKitJS/searchoptions/addressfilter.md",
@@ -3678,11 +3678,11 @@
     },
     "https://developer.apple.com/documentation/mapkitjs/searchoptions/includephysicalfeatures": {
       "file_path": "documentation/MapKitJS/searchoptions/includephysicalfeatures.md",
-      "hash": "5883c69490ee5ad76e3c10fa32fb87ee663abd908e3e7c008d91d7798f306c02"
+      "hash": "9cccb70c3abc3ca332872aa9cbedf4bc730fdbd639d48fad7f7caa97c158fcf8"
     },
     "https://developer.apple.com/documentation/mapkitjs/searchoptions/includepointsofinterest": {
       "file_path": "documentation/MapKitJS/searchoptions/includepointsofinterest.md",
-      "hash": "339af8346a3252218183ce722616f83196313430d7c4d93477b4d3a507c7f3ff"
+      "hash": "4edf84481db30c96140c559e0e23372288f07846af967565fd9c9bca2e6b2d4f"
     },
     "https://developer.apple.com/documentation/mapkitjs/searchoptions/language": {
       "file_path": "documentation/MapKitJS/searchoptions/language.md",
@@ -3690,7 +3690,7 @@
     },
     "https://developer.apple.com/documentation/mapkitjs/searchoptions/limittocountries": {
       "file_path": "documentation/MapKitJS/searchoptions/limittocountries.md",
-      "hash": "de67f330207bce8c4a02b88006522f1d8564179b777a6e0c464b1c8aa7db7190"
+      "hash": "b436cae75e4f199f8dcfd280b0a19a62ea4b07ecd32216a9b23106c26709501e"
     },
     "https://developer.apple.com/documentation/mapkitjs/searchoptions/pointofinterestfilter": {
       "file_path": "documentation/MapKitJS/searchoptions/pointofinterestfilter.md",
@@ -3702,11 +3702,11 @@
     },
     "https://developer.apple.com/documentation/mapkitjs/searchoptions/regionpriority": {
       "file_path": "documentation/MapKitJS/searchoptions/regionpriority.md",
-      "hash": "1cf87f9bddf9f2742ccf5679d8dbe229cc6ffe3cb0a00386e7fe0281a195801a"
+      "hash": "ee1d48b5588eb3caf9a1f22285b1f1a1192222772777b1adb042343ede02f43c"
     },
     "https://developer.apple.com/documentation/mapkitjs/searchoptions/signal": {
       "file_path": "documentation/MapKitJS/searchoptions/signal.md",
-      "hash": "aaeb8a1aeeec83fc00ccbe0af3e6ec91290fda21ca3e5369b63ae295c71f9d69"
+      "hash": "81c4373580a893e4b8733b0192e2d0b0db7832a636364b2426d916cbcd45ed6b"
     },
     "https://developer.apple.com/documentation/mapkitjs/searchresponse": {
       "file_path": "documentation/MapKitJS/searchresponse.md",
@@ -4094,7 +4094,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/addressfilter/excludingallcategories.json": {
       "file_path": "documentation/MapKitJS/addressfilter/excludingallcategories.md",
-      "hash": "0aa3fb8d63ec5c10996eb85ffb8da436d1057354523deda44685212cacec86fd"
+      "hash": "dcf1be227dc87f5ca388effac81f8ea3bb34a24bacf4a1a9031a0d2f9a25002a"
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/addressfilter/includescategory.json": {
       "file_path": "documentation/MapKitJS/addressfilter/includescategory.md",
@@ -4106,7 +4106,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/addressfilter/includingallcategories.json": {
       "file_path": "documentation/MapKitJS/addressfilter/includingallcategories.md",
-      "hash": "115f7e9b6f896cc76b88bcbbd2a191c938ee7cf2b3fffc86e8f64eff2cd5f3f7"
+      "hash": "0bedff8309ec519af04174d6e69431dd3e45e82f87bf1400c80ff51b6c5feb3c"
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/annotation.json": {
       "file_path": "documentation/MapKitJS/annotation.md",
@@ -4154,7 +4154,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/annotation/collisionmode-data.var.json": {
       "file_path": "documentation/MapKitJS/annotation/collisionmode-data.var.md",
-      "hash": "3384576f6cd736cc32cf2939f75542ee855f461a6e0335c82b38b82001e245e6"
+      "hash": "d30dc64df8ccf0c2b42ba9ea57983a85d2daaa6aa5a6e6b76db4eb6303cb5fb0"
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/annotation/coordinate.json": {
       "file_path": "documentation/MapKitJS/annotation/coordinate.md",
@@ -4170,7 +4170,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/annotation/displaypriority-data.var.json": {
       "file_path": "documentation/MapKitJS/annotation/displaypriority-data.var.md",
-      "hash": "f932384ea7ea4ab178a06196b7f98fc245725b97cf04cba97c0b750cc6f9da1d"
+      "hash": "b6e8cee058099d1b9b45e5dbea0dccb2b75939c3e409aea90d013c09bb40f5c9"
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/annotation/draggable.json": {
       "file_path": "documentation/MapKitJS/annotation/draggable.md",
@@ -4798,7 +4798,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/directions/transport.json": {
       "file_path": "documentation/MapKitJS/directions/transport.md",
-      "hash": "0ffe36ed3964458092d92e245b39751350b456797c73b11a669cf36a35764c38"
+      "hash": "83c277e95679390b6b4bce8ee6cbd40de323054becb0632f61340f791c3ea597"
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/directionsconstructoroptions.json": {
       "file_path": "documentation/MapKitJS/directionsconstructoroptions.md",
@@ -4990,7 +4990,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/geocoder/reverselookup.json": {
       "file_path": "documentation/MapKitJS/geocoder/reverselookup.md",
-      "hash": "51aa456c40b8c762cd32421b995e82259d2f1cec8158719d1a67558d760414fd"
+      "hash": "a361f9c8202f198060f58393d2d1ff03cb5737c6b15faa93f5c6001494f6b020"
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/geocoder/reverselookup1.json": {
       "file_path": "documentation/MapKitJS/geocoder/reverselookup1.md",
@@ -4998,27 +4998,27 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/geocoderlookupoptions.json": {
       "file_path": "documentation/MapKitJS/geocoderlookupoptions.md",
-      "hash": "f1e5fa45e4cae8729a7eaf8e06c68670c7e1f033e6245580e6edf25322a4071a"
+      "hash": "a96f7c2196ae6bc56fcfed055787d474f2d207244c243ae2f204acf24656e111"
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/geocoderlookupoptions/coordinate.json": {
       "file_path": "documentation/MapKitJS/geocoderlookupoptions/coordinate.md",
-      "hash": "62dc85db057be360450c0c6ad9503c6b57bf3a2211736c76608be695c27521a9"
+      "hash": "829f3f85e52f768d645a14aa97877bf3756eedd5b89c965923f6641371b8de76"
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/geocoderlookupoptions/language.json": {
       "file_path": "documentation/MapKitJS/geocoderlookupoptions/language.md",
-      "hash": "d8ff34afed0c361528757f690fd4f956278c9da749a3e833a244f77ace7f249a"
+      "hash": "820d8a22b8046b1a1e23650c056fd3d74c7bd930dc8b7e43522d70a1142b779a"
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/geocoderlookupoptions/limittocountries.json": {
       "file_path": "documentation/MapKitJS/geocoderlookupoptions/limittocountries.md",
-      "hash": "8059df689edc06d13160e4dfa30b7452ee0f17787db4f8e2b860ddb85615fe31"
+      "hash": "0e5672669a3525116b4a01ab820cfa21c7322685b291eb02e37656d0698390df"
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/geocoderlookupoptions/region.json": {
       "file_path": "documentation/MapKitJS/geocoderlookupoptions/region.md",
-      "hash": "d56b84bd53efaad6d26f1bcfd1dfe83f44d2ee6fd21a7970e9429c4e24775966"
+      "hash": "4934ade5c59eaf05724477469702e23da12441babb3a0b58c6cf7b7116752bce"
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/geocoderlookupoptions/signal.json": {
       "file_path": "documentation/MapKitJS/geocoderlookupoptions/signal.md",
-      "hash": "f5e1db9e74ad78982c4dcdf46a9855b50a5f299807a45cf54c6c1247943f85b4"
+      "hash": "0484737277ddb5f1dfb6d872f050bfdafadd35ecc6a6cb8663df217dc078f333"
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/geocoderresponse.json": {
       "file_path": "documentation/MapKitJS/geocoderresponse.md",
@@ -5102,7 +5102,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/handling-initialization-events.json": {
       "file_path": "documentation/MapKitJS/handling-initialization-events.md",
-      "hash": "1ae4c1c3b9a877db52b05a52b994676ed1bee9e7f9263f4bef3def3ce486864d"
+      "hash": "6719044fb7d4de970f8f74978ffdee25eb980351832d61145e93a357a93fb4c0"
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/handling-map-events.json": {
       "file_path": "documentation/MapKitJS/handling-map-events.md",
@@ -5346,7 +5346,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/map/additems.json": {
       "file_path": "documentation/MapKitJS/map/additems.md",
-      "hash": "fb95f7eb6c666de072d99527f975ccc805ffc25487c40efd5c09907c0130442f"
+      "hash": "40ddc6fe8cf6f9bac034790435d6e8853ad6da88478b38243fa0c344b4563458"
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/map/addoverlay.json": {
       "file_path": "documentation/MapKitJS/map/addoverlay.md",
@@ -5402,7 +5402,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/map/colorschemes.json": {
       "file_path": "documentation/MapKitJS/map/colorschemes.md",
-      "hash": "4b7e353afab725db657a55e952151e00b9dbd73d11f9776ec1df9624fc178da2"
+      "hash": "f634c319de1042ce5a7395789d878503da0e1dd6fa9361c72363d71bdb013dbb"
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/map/convertcoordinatetopointonpage.json": {
       "file_path": "documentation/MapKitJS/map/convertcoordinatetopointonpage.md",
@@ -5422,7 +5422,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/map/distances-data.var.json": {
       "file_path": "documentation/MapKitJS/map/distances-data.var.md",
-      "hash": "50bb22e4ec6402a227535ecd85626378dcaf4d0098806f4f18a97b0357784555"
+      "hash": "eccfd8e941c1d101cc088d4991f0f643d5cdf8b034291bce26e3ade09ca34101"
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/map/element.json": {
       "file_path": "documentation/MapKitJS/map/element.md",
@@ -5446,7 +5446,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/map/loadpriorities.json": {
       "file_path": "documentation/MapKitJS/map/loadpriorities.md",
-      "hash": "30fb447a26df4895b3e1943b8c1848951faf592583bbcdfc166456d632f5d08e"
+      "hash": "479926e81781eb78c14e0e040d0dadc145c82709df55dc14dfaa8c8088b2cbac"
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/map/loadpriority.json": {
       "file_path": "documentation/MapKitJS/map/loadpriority.md",
@@ -5462,7 +5462,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/map/maptypes.json": {
       "file_path": "documentation/MapKitJS/map/maptypes.md",
-      "hash": "5682241b18d53a7a8a25ae40436168d9516c33e52aace4e0e20f8b796b6a33b2"
+      "hash": "76ffc0aa5a5c4ca2bad1c40a84bbbe79ac5fa2f008771bf5e09721c8a58e566e"
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/map/overlays.json": {
       "file_path": "documentation/MapKitJS/map/overlays.md",
@@ -5494,7 +5494,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/map/removeitems.json": {
       "file_path": "documentation/MapKitJS/map/removeitems.md",
-      "hash": "1c677abbe1ef54da7cce3e56b63a70170a84363278aaf5915b3bdb75690e5d32"
+      "hash": "a559b9e733e5ae67f2604121a755a1a48a36306e2782a874733d86a20b936d61"
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/map/removeoverlay.json": {
       "file_path": "documentation/MapKitJS/map/removeoverlay.md",
@@ -5562,7 +5562,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/map/showitems.json": {
       "file_path": "documentation/MapKitJS/map/showitems.md",
-      "hash": "97fe467426444afa313101158089a6f5478e75e92e3cba412c9087aac5c94e88"
+      "hash": "07d74694d28a16036368c08753fcf10a886c941b6f5ab77cf2bac6342c655736"
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/map/showscompass.json": {
       "file_path": "documentation/MapKitJS/map/showscompass.md",
@@ -5974,7 +5974,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/mapkit/load.json": {
       "file_path": "documentation/MapKitJS/mapkit/load.md",
-      "hash": "b29315b27cc530c2b62da6f12fb4bea1db6e011089cc19c39be7e5b3a04cdd36"
+      "hash": "968ed1989b5d86962a1abdc03e1ba81c34f0a10d3f36b3711fc9296dc047283d"
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/mapkit/loadedlibraries.json": {
       "file_path": "documentation/MapKitJS/mapkit/loadedlibraries.md",
@@ -6114,7 +6114,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/mapkitconfigurationchangeevent.json": {
       "file_path": "documentation/MapKitJS/mapkitconfigurationchangeevent.md",
-      "hash": "951012e4fa7c641fdace166efef533f16f93f36d7f2cb1398380ba5a98c0f529"
+      "hash": "df39ca6c3ce2eb25e5838cb323cc085a612446fbd661984e6691515418f6b6cc"
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/mapkitconfigurationchangeevent/status.json": {
       "file_path": "documentation/MapKitJS/mapkitconfigurationchangeevent/status.md",
@@ -6122,7 +6122,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/mapkitconfigurationerrorevent.json": {
       "file_path": "documentation/MapKitJS/mapkitconfigurationerrorevent.md",
-      "hash": "4faef5bc984359dac0d39f547b4c00872f6a59b762c01537dbe0dd0ccae9622c"
+      "hash": "7403aa4c1fc962c01282ab344520bb6606f5cb3dcc4628130a1ec21d0010e3df"
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/mapkitconfigurationerrorevent/message.json": {
       "file_path": "documentation/MapKitJS/mapkitconfigurationerrorevent/message.md",
@@ -6194,15 +6194,15 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/mapkitlibraryloadevent.json": {
       "file_path": "documentation/MapKitJS/mapkitlibraryloadevent.md",
-      "hash": "1216c73863eaaf8fed9367b719f16703978876e852ea65bdc7a76d395446c6f8"
+      "hash": "bcba032bc08f5bc988aed503e6555a72dde19aaa932f966e9eb18f640f147a82"
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/mapkitlibraryloadevent/libraries.json": {
       "file_path": "documentation/MapKitJS/mapkitlibraryloadevent/libraries.md",
-      "hash": "b4a3f4004ba195e5394dcc523ac56976b29592fb74a74677a3132c6e6fddf6a3"
+      "hash": "32106c856c4eb1c0947e03205c671eaa99a83cf940c11e6df370eff05dad531c"
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/maploadpriority.json": {
       "file_path": "documentation/MapKitJS/maploadpriority.md",
-      "hash": "3540a1c2ea881db88932717f1a9330d3bc52002df1fb341d70e5298245fff636"
+      "hash": "560ab78302301367ff4994b89a5b93c5bb289d35c9142dff7eab8defd993d132"
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/maploadpriority/landcover.json": {
       "file_path": "documentation/MapKitJS/maploadpriority/landcover.md",
@@ -6814,7 +6814,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/placedetail/colorschemes.json": {
       "file_path": "documentation/MapKitJS/placedetail/colorschemes.md",
-      "hash": "1b5d241627d609c830456ddcf6c1bc9b3179aec836d51bdbb342b428f649a427"
+      "hash": "d93ad526bf24ab06469aeab2ba9d94baf15863af71b203df0043a405b8d83362"
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/placedetail/destroy.json": {
       "file_path": "documentation/MapKitJS/placedetail/destroy.md",
@@ -7238,7 +7238,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/pointofinterestfilter/excludingallcategories.json": {
       "file_path": "documentation/MapKitJS/pointofinterestfilter/excludingallcategories.md",
-      "hash": "8db937d0d102a3c2dd3721598211eb7ec8b4eaa8c004072db13fc25fcb60de41"
+      "hash": "3055f1b41c91c99c0a883eb616c3af0c52fc3e38788a20cb6c1124196dbc2a92"
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/pointofinterestfilter/includescategory.json": {
       "file_path": "documentation/MapKitJS/pointofinterestfilter/includescategory.md",
@@ -7250,7 +7250,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/pointofinterestfilter/includingallcategories.json": {
       "file_path": "documentation/MapKitJS/pointofinterestfilter/includingallcategories.md",
-      "hash": "56d50519348a0495ef2178bff4305f98c7510203f12cb5ae89b9739be8d50112"
+      "hash": "93de2cd3ecef7d3573facab8ec7491b207da9d6b50ab54d31f53b8aaf84c3146"
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/pointsofinterestsearch.json": {
       "file_path": "documentation/MapKitJS/pointsofinterestsearch.md",
@@ -7374,7 +7374,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/regionpriority.json": {
       "file_path": "documentation/MapKitJS/regionpriority.md",
-      "hash": "dbc9e82b6bf656688fca0833465a769b3ba6adffb6273f24ae42cdfb79e51093"
+      "hash": "05d8e910c399547eb3172a046fb3d0d654676d6cadd1d14057d0fdb66bcd3bb1"
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/regionpriority/default.json": {
       "file_path": "documentation/MapKitJS/regionpriority/default.md",
@@ -7450,7 +7450,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/search.json": {
       "file_path": "documentation/MapKitJS/search.md",
-      "hash": "a0d89a287820be7ed0eaf4ba6aa839b1234455f56443129a16d1c1ded344492d"
+      "hash": "ee3f76f5ac8a6a7c801f299cc3dfdbb039859a28d420e1c43bc29e5790c25ff8"
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/search/addressfilter.json": {
       "file_path": "documentation/MapKitJS/search/addressfilter.md",
@@ -7486,7 +7486,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/search/limittocountries.json": {
       "file_path": "documentation/MapKitJS/search/limittocountries.md",
-      "hash": "d87de9a7735b7a8e3c87306124c13b59c22c163c62f1a07719830690b7d2ee4a"
+      "hash": "65ef26de875e4f7559a73bc2a7eb47119a83198c042f49804e03c4831519e7b3"
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/search/pointofinterestfilter.json": {
       "file_path": "documentation/MapKitJS/search/pointofinterestfilter.md",
@@ -7502,7 +7502,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/search/regionpriority-data.var.json": {
       "file_path": "documentation/MapKitJS/search/regionpriority-data.var.md",
-      "hash": "0f76f0dd81f2ea247f6d6d1d982f19e826790ca87b452c1cbf493f531da0fe90"
+      "hash": "de543e16de7121d34153bf9c2269a5ca4b85237d08a858830f5e238f9a36f616"
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/search/search.json": {
       "file_path": "documentation/MapKitJS/search/search.md",
@@ -7518,11 +7518,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/searchautocompleteoptions.json": {
       "file_path": "documentation/MapKitJS/searchautocompleteoptions.md",
-      "hash": "0b45d5a50f2e8adfafe499177f7e2b822eb60eaddc98633e134b91c0c13363af"
+      "hash": "92087d452e6f27b5ba14c4ad34ea979312fd0c894db9357dd8187b2adf4c3fe8"
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/searchautocompleteoptions/includequeries.json": {
       "file_path": "documentation/MapKitJS/searchautocompleteoptions/includequeries.md",
-      "hash": "03f09e050c1a0e4d45f119c63f7b91648a06fb13590c3d05b5ca3709e7016aa8"
+      "hash": "da3fb13b1bf83024bd76877a3972da0df7888ccb632e9c7de64b7be376ae6a5f"
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/searchautocompleteresponse.json": {
       "file_path": "documentation/MapKitJS/searchautocompleteresponse.md",
@@ -7602,7 +7602,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/searchconstructoroptions.json": {
       "file_path": "documentation/MapKitJS/searchconstructoroptions.md",
-      "hash": "54a460a23b5d461a93a341ac09b7ff1524822baa64e5babef7937828e876ff3b"
+      "hash": "6f70b28ab41089defebf29fd2e4a8e2f3a53c698dd20ca4ac61b06ea595e1819"
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/searchconstructoroptions/addressfilter.json": {
       "file_path": "documentation/MapKitJS/searchconstructoroptions/addressfilter.md",
@@ -7618,7 +7618,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/searchconstructoroptions/includephysicalfeatures.json": {
       "file_path": "documentation/MapKitJS/searchconstructoroptions/includephysicalfeatures.md",
-      "hash": "19fcb4f4c8a0ed865398b45ba0b6efdf0774d25fa7683878985830c03852f56f"
+      "hash": "2551e51b8dbc51df51350b5c106339eb8c7bc210f03db1464d28bd77a585881e"
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/searchconstructoroptions/includepointsofinterest.json": {
       "file_path": "documentation/MapKitJS/searchconstructoroptions/includepointsofinterest.md",
@@ -7626,7 +7626,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/searchconstructoroptions/includequeries.json": {
       "file_path": "documentation/MapKitJS/searchconstructoroptions/includequeries.md",
-      "hash": "791f7335318bfa25c0209138e5ca44e37cd61934f5ea0c22671e1147e8263f2f"
+      "hash": "0e0dceac5e2a73b4a6ef7397cf3c8084c9afd5b598d0653c965accf9eb20e7c7"
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/searchconstructoroptions/language.json": {
       "file_path": "documentation/MapKitJS/searchconstructoroptions/language.md",
@@ -7634,7 +7634,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/searchconstructoroptions/limittocountries.json": {
       "file_path": "documentation/MapKitJS/searchconstructoroptions/limittocountries.md",
-      "hash": "cfd063f0ebfd56c899f7a0320552221f5f2a45faf1d33d898b13f72429cb8b6c"
+      "hash": "46effb9d4b9f8e9549f617a19de3918f0d64d014962d5707f8866d1693169ba3"
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/searchconstructoroptions/pointofinterestfilter.json": {
       "file_path": "documentation/MapKitJS/searchconstructoroptions/pointofinterestfilter.md",
@@ -7646,15 +7646,15 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/searchconstructoroptions/regionpriority.json": {
       "file_path": "documentation/MapKitJS/searchconstructoroptions/regionpriority.md",
-      "hash": "cc05a100b6ad0c86bbfaae011ac3bab3a58b89581cd679a394d4d09a32953f9f"
+      "hash": "59df0fd16b9d90d0739aa17da2841d9886b7161ad74ecc8494873187d1ddcb16"
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/searchdelegate.json": {
       "file_path": "documentation/MapKitJS/searchdelegate.md",
-      "hash": "f9ca2e47a1b1cd53eab9e95312c2172e34839ec157fa05dd4022e117e5b91e37"
+      "hash": "de9dd273f6f45485937809499942f54551c814e6a22a1d7e84d3137324736bc6"
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/searchoptions.json": {
       "file_path": "documentation/MapKitJS/searchoptions.md",
-      "hash": "4b8548b31649002427553d7c0059ba6f137b0d4c191ea97ef9014212f761837f"
+      "hash": "1a578b3bc2a04564dc643cc7f9842f8a8d216f2fa2d8589b0ec023595e85cce0"
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/searchoptions/addressfilter.json": {
       "file_path": "documentation/MapKitJS/searchoptions/addressfilter.md",
@@ -7670,11 +7670,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/searchoptions/includephysicalfeatures.json": {
       "file_path": "documentation/MapKitJS/searchoptions/includephysicalfeatures.md",
-      "hash": "5883c69490ee5ad76e3c10fa32fb87ee663abd908e3e7c008d91d7798f306c02"
+      "hash": "9cccb70c3abc3ca332872aa9cbedf4bc730fdbd639d48fad7f7caa97c158fcf8"
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/searchoptions/includepointsofinterest.json": {
       "file_path": "documentation/MapKitJS/searchoptions/includepointsofinterest.md",
-      "hash": "339af8346a3252218183ce722616f83196313430d7c4d93477b4d3a507c7f3ff"
+      "hash": "4edf84481db30c96140c559e0e23372288f07846af967565fd9c9bca2e6b2d4f"
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/searchoptions/language.json": {
       "file_path": "documentation/MapKitJS/searchoptions/language.md",
@@ -7682,7 +7682,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/searchoptions/limittocountries.json": {
       "file_path": "documentation/MapKitJS/searchoptions/limittocountries.md",
-      "hash": "de67f330207bce8c4a02b88006522f1d8564179b777a6e0c464b1c8aa7db7190"
+      "hash": "b436cae75e4f199f8dcfd280b0a19a62ea4b07ecd32216a9b23106c26709501e"
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/searchoptions/pointofinterestfilter.json": {
       "file_path": "documentation/MapKitJS/searchoptions/pointofinterestfilter.md",
@@ -7694,11 +7694,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/searchoptions/regionpriority.json": {
       "file_path": "documentation/MapKitJS/searchoptions/regionpriority.md",
-      "hash": "1cf87f9bddf9f2742ccf5679d8dbe229cc6ffe3cb0a00386e7fe0281a195801a"
+      "hash": "ee1d48b5588eb3caf9a1f22285b1f1a1192222772777b1adb042343ede02f43c"
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/searchoptions/signal.json": {
       "file_path": "documentation/MapKitJS/searchoptions/signal.md",
-      "hash": "aaeb8a1aeeec83fc00ccbe0af3e6ec91290fda21ca3e5369b63ae295c71f9d69"
+      "hash": "81c4373580a893e4b8733b0192e2d0b0db7832a636364b2426d916cbcd45ed6b"
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkitjs/searchresponse.json": {
       "file_path": "documentation/MapKitJS/searchresponse.md",

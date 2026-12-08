@@ -28,13 +28,17 @@ class MTRDeviceControllerParameters
 ### Instance Properties
 - [var certificationDeclarationCertificates: [Data]?](./mtrdevicecontrollerparameters/certificationdeclarationcertificates.md)
 - [var concurrentSubscriptionEstablishmentsAllowedOnThread: Int](./mtrdevicecontrollerparameters/concurrentsubscriptionestablishmentsallowedonthread.md)
+  Sets the maximum simultaneous subscription establishments that can be happening at one time for devices on Thread. This defaults to a large number.
 - [var productAttestationAuthorityCertificates: [Data]?](./mtrdevicecontrollerparameters/productattestationauthoritycertificates.md)
 - [var shouldAdvertiseOperational: Bool](./mtrdevicecontrollerparameters/shouldadvertiseoperational.md)
+  Whether the controller should advertise its operational identity.  Defaults to NO.
 - [var storageBehaviorConfiguration: MTRDeviceStorageBehaviorConfiguration?](./mtrdevicecontrollerparameters/storagebehaviorconfiguration.md)
   Sets the storage behavior configuration - see MTRDeviceStorageBehaviorConfiguration.h for details
 ### Instance Methods
 - [func setOTAProviderDelegate(any MTROTAProviderDelegate, queue: dispatch_queue_t)](./mtrdevicecontrollerparameters/setotaproviderdelegate%28_,queue%29.md)
+  Set an MTROTAProviderDelegate to call (on the provided queue).  Only needs to be called if this controller should be able to handle OTA for devices.
 - [func setOperationalCertificateIssuer(any MTROperationalCertificateIssuer, queue: dispatch_queue_t)](./mtrdevicecontrollerparameters/setoperationalcertificateissuer%28_,queue%29.md)
+  Set an MTROperationalCertificateIssuer to call (on the provided queue) when operational certificates need to be provided during commissioning.
 
 ## Relationships
 

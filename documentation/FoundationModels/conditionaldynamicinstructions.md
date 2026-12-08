@@ -39,10 +39,10 @@ struct ConditionalDynamicInstructions<TrueContent, FalseContent> where TrueConte
 ### Building dynamic instructions
 - [struct DynamicInstructionsBuilder](./dynamicinstructionsbuilder.md)
   A result builder that combines tools and other content into dynamic instructions.
-- [struct EmptyDynamicInstructions](./emptydynamicinstructions.md)
-  An empty dynamic instructions type.
 - [struct AnyDynamicInstructions](./anydynamicinstructions.md)
   A dynamic instructions type that’s type-erased.
+- [struct EmptyDynamicInstructions](./emptydynamicinstructions.md)
+  An empty dynamic instructions type.
 - [struct TupleDynamicInstructions](./tupledynamicinstructions.md)
   A dynamic instructions type that represents a tuple.
 

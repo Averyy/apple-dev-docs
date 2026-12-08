@@ -13,7 +13,7 @@ Converts a geographic coordinate to an address.
 
 ```
 reverseLookup(
-    coordinate: Coordinate,
+    coordinate: CoordinateData,
     options?: GeocoderReverseLookupOptions,
 ): Promise<GeocoderResponse>;
 ```

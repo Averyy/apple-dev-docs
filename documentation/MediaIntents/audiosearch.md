@@ -23,7 +23,7 @@ struct AudioSearch
 
 ## Mentions
 
-- [Responding to audio search and playback requests](./responding-to-audio-search-and-playback-requests.md)
+- [Responding to media search and playback requests](./responding-to-media-search-and-playback-requests.md)
 
 ## Overview
 
@@ -33,21 +33,19 @@ The `AudioSearch` structure captures a person’s audio search and playback requ
 
 Use `AudioSearch` in your [`IntentValueQuery`](../AppIntents/intentvaluequery.md) implementation to find matching audio content in your app’s media catalog.
 
-For more information about allowing people to find audio content in your app with Apple Intelligence and Siri, see [Responding to audio search and playback requests](./responding-to-audio-search-and-playback-requests.md).
+For more information about allowing people to find audio content in your app with Apple Intelligence and Siri, see https://developer.apple.com/documentation/mediaintents/responding-to-audio-search-and-playback-requests.
 
 ## Topics
 
-### Describing result criteria
+### Describing audio search results
+- [init(criteria: AudioSearch.Criteria)](./audiosearch/init%28criteria%29.md)
+  Creates an audio search with a person’s search criteria.
 - [var criteria: AudioSearch.Criteria](./audiosearch/criteria-swift.property.md)
   The search criteria for the audio request.
 - [AudioSearch.Criteria](./audiosearch/criteria-swift.enum.md)
   The metadata and classification of a person’s audio search that the system provides.
-### Providing default implementations
-- [init(criteria: AudioSearch.Criteria, spotlightSearchResults: [Never])](./audiosearch/init%28criteria,spotlightsearchresults%29.md)
 - [static let defaultResolverSpecification: EmptyResolverSpecification<AudioSearch>](./audiosearch/defaultresolverspecification.md)
-### Initializers
-- [init(criteria: AudioSearch.Criteria)](./audiosearch/init%28criteria%29.md)
-  Creates an audio search with a person’s search criteria.
+- [init(criteria: AudioSearch.Criteria, spotlightSearchResults: [Never])](./audiosearch/init%28criteria,spotlightsearchresults%29.md)
 ### Type Aliases
 - [AudioSearch.Specification](./audiosearch/specification.md)
 - [AudioSearch.UnwrappedType](./audiosearch/unwrappedtype.md)
@@ -74,9 +72,11 @@ For more information about allowing people to find audio content in your app wit
 
 ## See Also
 
-### Essentials
-- [Responding to audio search and playback requests](./responding-to-audio-search-and-playback-requests.md)
-  Provide results for audio playback requests that people make by using Siri.
+### Audio and video search results
+- [Responding to media search and playback requests](./responding-to-media-search-and-playback-requests.md)
+  Provide results for audio or video playback requests that people make by using Siri.
+- [struct VideoSearch](./videosearch.md)
+  Results and metadata for a person’s video search and playback request with Siri.
 
 
 ---

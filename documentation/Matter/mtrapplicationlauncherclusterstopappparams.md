@@ -28,7 +28,9 @@ class MTRApplicationLauncherClusterStopAppParams
 ### Instance Properties
 - [var application: MTRApplicationLauncherClusterApplicationStruct?](./mtrapplicationlauncherclusterstopappparams/application.md)
 - [var serverSideProcessingTimeout: NSNumber?](./mtrapplicationlauncherclusterstopappparams/serversideprocessingtimeout.md)
+  Controls how much time, in seconds, we will allow for the server to process the command.
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrapplicationlauncherclusterstopappparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 
 ## Relationships
 

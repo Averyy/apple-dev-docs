@@ -4,14 +4,16 @@
 **Kind**: httpRequest  
 **Role**: Web Service Endpoint
 
-Retrieve field-level before and after values for a single entity change by its detail ID.
+Retrieve field-level before and after values for a single entity change.
 
 **Availability**:
 - Apple Ads Platform API 1.0+
 
 ## Discussion
 
-This endpoint returns the complete field-level change record for a single entity within a transaction. The response contains a `details` array of [`ActivityDetail`](./activitydetail.md) objects, each holding a `changes` array of field change objects. Each change object captures the `field` name, `oldValues`, and `newValues` as string arrays. To page through a large `changes` array, use `limit` and `offset`.
+This endpoint returns the complete field-level change record for a single entity within a transaction. The response contains a `details` array of [`ActivityDetail`](./activitydetail.md) objects, each holding a `changes` array of field change objects. Each change object captures the `field` name, `oldValues`, and `newValues` as string arrays. To page through a large `changes` array, use `limit` and `offset`. This differs from the `offset` and `pageSize` paging that [`Query Change History`](./query-audit-summary-grouped-by-transaction.md) uses. See [`Pagination`](./pagination.md).
+
+This endpoint is ad account scoped, so every request requires the `X-AP-Context` header with your `adAccountId`. See [Managing Ad Accounts and API Access](./access-overview.md). The `field` names in each change are API field names. To look up what a field means, see the data object for the entity type in the `detailId`, such as [`Campaign`](./campaign.md), [`AdGroup`](./adgroup.md), [`Keyword`](./keyword.md), or [`Ad`](./ad.md).
 
 What populates `oldValues` and `newValues` depends on the event type that produced the change.
 
@@ -19,7 +21,7 @@ What populates `oldValues` and `newValues` depends on the event type that produc
 | --- | --- | --- |
 | `CREATE` | Empty array | Set to values at creation |
 | `UPDATE` | Previous field value | Updated field value |
-| `DELETE` | Last known value | Typically empty [], but may contain system-managed values (for example, deletion flag, status, transaction ID) set at delete time |
+| `DELETE` | Previous field value | Updated field value, such as `deleted` set to `true` |
 
 ## Payload Examples
 
@@ -37,7 +39,6 @@ GET /v1/change-history/Campaign.444555666.txn_abc123def456
 
 ```json
 {
- "dataType": "ChangeDetail",
  "pagination": {
    "offset": 0,
    "pageSize": 1,
@@ -100,7 +101,6 @@ GET /v1/change-history/AdGroup.888999333.txn_def789ghi012
 
 ```json
 {
- "dataType": "ChangeDetail",
  "pagination": {
    "offset": 0,
    "pageSize": 1,
@@ -164,7 +164,7 @@ GET /v1/change-history/AdGroup.888999333.txn_def789ghi012
 
 ### Request
 
-Retrieve field-level details for a deleted keyword. The `newValues` field is empty for all fields on `DELETE` events.
+Retrieve field-level details for a deleted keyword. Deletion is a soft delete, so the `deleted` flag changes from `false` to `true`.
 
 ```
 GET /v1/change-history/Keyword.777888999.txn_jkl345mno678
@@ -174,7 +174,6 @@ GET /v1/change-history/Keyword.777888999.txn_jkl345mno678
 
 ```json
 {
- "dataType": "ChangeDetail",
  "pagination": {
    "offset": 0,
    "pageSize": 1,
@@ -191,6 +190,10 @@ GET /v1/change-history/Keyword.777888999.txn_jkl345mno678
      "userType": "CUSTOMER_API",
      "modifiedBy": "98765432",
      "entityMetaData": {
+       "text": "fitness tracker",
+       "matchType": "BROAD",
+       "status": "ENABLED",
+       "deleted": "true",
        "adGroupId": "888999111",
        "campaignId": "444555666"
      },
@@ -199,25 +202,22 @@ GET /v1/change-history/Keyword.777888999.txn_jkl345mno678
          "transactionId": "txn_jkl345mno678",
          "changes": [
            {
-             "field": "text",
+             "field": "deleted",
              "oldValues": [
-               "fitness tracker"
+               "false"
              ],
-             "newValues": []
+             "newValues": [
+               "true"
+             ]
            },
            {
-             "field": "matchType",
+             "field": "modificationTime",
              "oldValues": [
-               "BROAD"
+               "2025-03-04T16:20:00.000"
              ],
-             "newValues": []
-           },
-           {
-             "field": "status",
-             "oldValues": [
-               "ENABLED"
-             ],
-             "newValues": []
+             "newValues": [
+               "2025-03-05T11:00:00.000"
+             ]
            }
          ]
        }
@@ -254,15 +254,15 @@ GET /v1/change-history/Keyword.777888999.txn_jkl345mno678
 
 - `200` OK (`ChangeDetailsResponse`, `application/json`): Successful operation. Returns [`ChangeDetailsResponse`](./changedetailsresponse.md) (`result`: array of [`ChangeDetails`](./changedetails.md)).
 - `400` Bad Request (`Error`, `application/json`): Bad Request. Returns [`ErrorMessage`](./errormessage.md).
-- `401` Unauthorized (`Error`, `application/json`): Unauthorized.
-- `403` Forbidden (`Error`, `application/json`): Forbidden.
+- `401` Unauthorized (`Error`, `application/json`): Unauthorized. See [Managing Ad Accounts and API Access](./access-overview.md) for how to obtain and send a bearer token.
+- `403` Forbidden (`Error`, `application/json`): Forbidden. Check the `X-AP-Context` header and your role. See [Managing Ad Accounts and API Access](./access-overview.md).
 - `404` Not Found (`Error`, `application/json`): Not Found. Returns [`ErrorMessage`](./errormessage.md).
-- `429` Too Many Requests (`Error`, `application/json`): Rate Limit Exceeded. Returns [`ErrorMessage`](./errormessage.md).
+- `429` Too Many Requests (`Error`, `application/json`): Rate Limit Exceeded. Returns [`ErrorMessage`](./errormessage.md). See [Applying Rate Limits](./rate-limits.md) for the headers and backoff strategy.
 - `500` Internal Server Error (`Error`, `application/json`): Internal Server Error. Returns [`ErrorMessage`](./errormessage.md).
 
 ## See Also
 
-- [Query Change History](./query-audit-summary-_-grouped-by-transaction.md)
+- [Query Change History](./query-audit-summary-grouped-by-transaction.md)
   Query audit summaries grouped by transaction across a specified time range.
 
 

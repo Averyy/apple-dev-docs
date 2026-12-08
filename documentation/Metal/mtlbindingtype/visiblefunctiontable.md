@@ -4,6 +4,8 @@
 **Kind**: case  
 **Role**: Case
 
+A binding point for a visible function table.
+
 **Availability**:
 - iOS 14.0+
 - iPadOS 14.0+
@@ -21,6 +23,12 @@ case visibleFunctionTable
 ```c
 MTLBindingTypeVisibleFunctionTable
 ```
+
+## See Also
+
+### Function table bindings
+- [MTLBindingType.intersectionFunctionTable](./intersectionfunctiontable.md)
+  A binding point for an intersection function table.
 
 
 ---

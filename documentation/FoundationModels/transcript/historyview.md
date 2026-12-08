@@ -23,17 +23,16 @@ struct HistoryView
 
 ## Topics
 
-### Instance Methods
+### Modifying history
 - [func append(Transcript.Entry)](./historyview/append%28_%29.md)
   Adds an entry to the end of the history view.
 - [func append(contentsOf: some Sequence<Transcript.Entry>)](./historyview/append%28contentsof%29.md)
   Adds the entries of a sequence to the end of the history view.
-### Subscripts
-- [subscript(_:)](./historyview/subscript%28_%29.md)
-  Accesses the subsequence of entries within the specified bounds.
-### Type Aliases
 - [Transcript.HistoryView.Element](./historyview/element.md)
   The type of entry the view contains.
+### Accessing a range of history
+- [subscript(_:)](./historyview/subscript%28_%29.md)
+  Accesses the subsequence of entries within the specified bounds.
 - [Transcript.HistoryView.SubSequence](./historyview/subsequence.md)
   The type that represents a contiguous subrange of the view’s entries.
 ### Default Implementations
@@ -57,9 +56,9 @@ struct HistoryView
 
 ## See Also
 
-### Accessing the transcript history
-- [var history: Transcript.HistoryView](./history.md)
-  The transcript entries excluding the leading instructions entry, if present.
+### Transcript
+- [struct Transcript](../transcript.md)
+  A linear history of entries that reflect an interaction with a session.
 
 
 ---

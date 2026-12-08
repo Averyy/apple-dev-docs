@@ -27,6 +27,7 @@ class MTRClusterValveConfigurationAndControl
 
 ### Initializers
 - [init?(device: MTRDevice, endpointID: NSNumber, queue: dispatch_queue_t)](./mtrclustervalveconfigurationandcontrol/init%28device,endpointid,queue%29.md)
+  For all instance methods that take a completion (i.e. command invocations), the completion will be called on the provided queue.
 ### Instance Methods
 - [func close(with: MTRValveConfigurationAndControlClusterCloseParams?, expectedValues: [[String : Any]]?, expectedValueInterval: NSNumber?, completion: ((any Error)?) -> Void)](./mtrclustervalveconfigurationandcontrol/close%28with,expectedvalues,expectedvalueinterval,completion%29.md)
 - [func close(withExpectedValues: [[String : Any]]?, expectedValueInterval: NSNumber?, completion: ((any Error)?) -> Void)](./mtrclustervalveconfigurationandcontrol/close%28withexpectedvalues,expectedvalueinterval,completion%29.md)

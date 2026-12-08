@@ -33,6 +33,8 @@ convenience init(aimeURL: URL, device: (any MTLDevice)? = nil) async throws
 ### Creating a venue descriptor
 - [init(device: (any MTLDevice)?)](./init%28device%29.md)
   Creates an empty venue descriptor instance.
+- [init(aimeData: Data, device: (any MTLDevice)?) async throws](./init%28aimedata,device%29.md)
+  Creates a venue descriptor instance from memory.
 
 
 ---

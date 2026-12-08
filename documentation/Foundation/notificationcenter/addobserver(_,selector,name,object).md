@@ -29,7 +29,7 @@ func addObserver(_ observer: Any, selector aSelector: Selector, name aName: NSNo
 
 Unregister an observer to stop receiving notifications.
 
-To unregister an observer, use `NotificationCenter/removeObserver(_:)` or [`removeObserver(_:name:object:)`](./removeobserver%28_,name,object%29.md) with the most specific detail possible. For example, if you used a name and object to register the observer, use the name and object to remove it.
+To unregister an observer, use [`removeObserver(_:)`](./removeobserver%28_%29-2yciv.md) or [`removeObserver(_:name:object:)`](./removeobserver%28_,name,object%29.md) with the most specific detail possible. For example, if you used a name and object to register the observer, use the name and object to remove it.
 
 If your app targets iOS 9.0 and later or macOS 10.11 and later, you do not need to unregister an observer that you created with this function. If you forget or are unable to remove an observer, the system cleans up the next time it would have posted to it.
 

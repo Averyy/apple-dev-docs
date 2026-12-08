@@ -7,7 +7,13 @@
 The legacy import/export parameter structure.
 
 **Availability**:
-- macOS 10.0+
+- iOS 2.0+
+- iPadOS 2.0+
+- Mac Catalyst 13.0+
+- macOS 10.0+ - Deprecated in 10.0
+- tvOS 9.0+
+- visionOS 1.0+
+- watchOS 2.0+
 
 > **Deprecated**: This structure is passed in the `keyParams` parameter as input to the deprecated [`SecKeychainItemExport`](./seckeychainitemexport.md) and [`SecKeychainItemImport`](./seckeychainitemimport.md) functions. Use [`SecItemExport(_:_:_:_:_:)`](./secitemexport%28_,_,_,_,_%29.md) and [`SecItemImport(_:_:_:_:_:_:_:_:)`](./secitemimport%28_,_,_,_,_,_,_,_%29.md) instead. The newer functions rely on the similar but distinct [`SecItemImportExportKeyParameters`](./secitemimportexportkeyparameters.md) structure as input rather than the structure defined here.
 

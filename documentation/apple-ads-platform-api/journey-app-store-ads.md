@@ -292,7 +292,7 @@ POST /v1/reports/apps/campaigns/query
 }
 ```
 
-Search term reports show the actual queries that triggered your ads, so you can use them to discover new keyword opportunities and build out your [Managing Keywords and Negative Keywords](./keywords-and-negative-keywords.md) list. To understand which keywords and creatives are driving results, drill deeper with [`Ad Groups Report`](./get-app-ad-group-reports.md), [`Keywords Report`](./get-app-keyword-reports.md), and [`Search Terms Report`](./get-app-search-term-reports.md). Standard search term reports hide terms with fewer than 10 impressions for an ad group on a day. To see those terms, use [`Low Volume Search Term Query`](./query-app-low-volume-search-term-data.md).
+Search term reports show the actual queries that triggered your ads, so you can use them to discover new keyword opportunities and build out your [Managing Keywords and Negative Keywords](./keywords-and-negative-keywords.md) list. To understand which keywords and creatives are driving results, drill deeper with [`Ad Groups Report`](./get-app-ad-group-reports.md), [`Keywords Report`](./get-app-keyword-reports.md), and [`Search Terms Report`](./get-app-search-term-reports.md). Search term reports require `timeZone: "ORTZ"`, and `UTC` isn’t supported. Standard search term reports hide terms with fewer than 10 impressions for an ad group on a day. To see those terms, use [`Low Volume Search Term Query`](./query-app-low-volume-search-term-data.md).
 
 ## Optimize Your Campaigns
 
@@ -302,6 +302,7 @@ With a campaign running and data flowing, you’re ready to optimize in the foll
 - To understand how often your ads win auctions versus competitors, use [`Impression Share Query`](./query-app-impression-share-data.md).
 - To identify trending search terms in your category, use [`Search Term Popularity Query`](./query-app-search-term-popularity-data.md).
 - To find queries that trigger your ads but fall below the standard reporting threshold, use [`Low Volume Search Term Query`](./query-app-low-volume-search-term-data.md).
+- To audit who changed a campaign, ad group, keyword, or ad and when, use [`Query Change History`](./query-audit-summary-grouped-by-transaction.md). Then use [`Get Change History Detail`](./get-change-details-by-detailid.md) for the before and after values. See [Change History Endpoints](./change-history-endpoints.md).
 - Scale keyword changes with [`Bulk Update Keywords`](./post-keywords-bulk-update.md), and scale removals with [`Bulk Delete Keywords`](./post-keywords-bulk-delete.md). To remove a single keyword, use [`Delete a Keyword`](./delete-keywords-_id_.md) instead. When looping over many campaigns or ad groups, watch the rate-limit headers described in [Applying Rate Limits](./rate-limits.md) and back off before hitting a `429`.
 
 ## See Also

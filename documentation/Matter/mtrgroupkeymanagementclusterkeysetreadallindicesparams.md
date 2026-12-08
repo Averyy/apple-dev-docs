@@ -27,8 +27,11 @@ class MTRGroupKeyManagementClusterKeySetReadAllIndicesParams
 
 ### Instance Properties
 - [var groupKeySetIDs: [Any]](./mtrgroupkeymanagementclusterkeysetreadallindicesparams/groupkeysetids.md)
+  This command used to incorrectly have a groupKeySetIDs field.
 - [var serverSideProcessingTimeout: NSNumber?](./mtrgroupkeymanagementclusterkeysetreadallindicesparams/serversideprocessingtimeout.md)
+  Controls how much time, in seconds, we will allow for the server to process the command.
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrgroupkeymanagementclusterkeysetreadallindicesparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 
 ## Relationships
 

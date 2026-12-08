@@ -37,11 +37,11 @@ struct UseCase
 
 ## See Also
 
-### Creating a model for a use case
+### Accessing the model
+- [static var `default`: SystemLanguageModel](./default.md)
+  The base version of the model.
 - [convenience init(useCase: SystemLanguageModel.UseCase, guardrails: SystemLanguageModel.Guardrails)](./init%28usecase,guardrails%29.md)
   Creates a system language model instance for a specific use case.
-- [SystemLanguageModel.Guardrails](./guardrails.md)
-  A set of controls that flag sensitive content from model input and output.
 
 
 ---

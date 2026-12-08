@@ -22,6 +22,10 @@ var handler: ((any CPSelectableListItem, @escaping () -> Void) -> Void)? { get s
 @property (nonatomic, copy, nullable) void (^handler)(id<CPSelectableListItem>item, dispatch_block_t completionBlock);
 ```
 
+## Mentions
+
+- [Creating a list-based interface for your CarPlay app](../creating-a-list-based-interface-for-your-carplay-app.md)
+
 ## Discussion
 
 After creating an item, set the value of this property to the closure you want CarPlay to run when someone interacts with it. Define your closure to return no value and receive the following parameters:

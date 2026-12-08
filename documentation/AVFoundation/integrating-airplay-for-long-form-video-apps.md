@@ -2,15 +2,15 @@
 
 **Framework**: AVFoundation  
 **Role**: Sample Code  
-**Download**: [IntegratingAirPlayForLongFormVideoApps.zip](https://docs-assets.developer.apple.com/published/a687ba227f31/IntegratingAirPlayForLongFormVideoApps.zip)
+**Download**: [IntegratingAirPlayForLongFormVideoApps.zip](https://docs-assets.developer.apple.com/published/1e0dbb8a4424/IntegratingAirPlayForLongFormVideoApps.zip)
 
 Integrate AirPlay features and implement a dedicated external playback experience by preparing the routing system for long-form video playback.
 
 **Availability**:
-- iOS 13.0+
-- iPadOS 13.0+
-- Mac Catalyst 13.0+
-- Xcode 11.0+
+- iOS 17.0+
+- iPadOS 17.0+
+- Mac Catalyst 17.0+
+- Xcode 27.0+
 
 ## Overview
 

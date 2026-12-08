@@ -19,6 +19,13 @@
 typealias SessionBinding = LanguageModelSession.SessionBinding
 ```
 
+## See Also
+
+### Accessing session state
+- [DynamicInstructions.SessionProperty](./sessionproperty.md)
+  A property wrapper that provides access to a session property within dynamic instructions.
+- [DynamicInstructions.SessionState](./sessionstate.md)
+
 
 ---
 

@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Type Method
 
+Returns a serialized read parameter object to send over XPC
+
 **Availability**:
 - iOS 16.0+
 - iPadOS 16.0+

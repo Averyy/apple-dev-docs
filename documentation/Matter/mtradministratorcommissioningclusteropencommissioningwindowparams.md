@@ -33,7 +33,9 @@ class MTRAdministratorCommissioningClusterOpenCommissioningWindowParams
 - [var pakeVerifier: Data](./mtradministratorcommissioningclusteropencommissioningwindowparams/pakeverifier.md)
 - [var salt: Data](./mtradministratorcommissioningclusteropencommissioningwindowparams/salt.md)
 - [var serverSideProcessingTimeout: NSNumber?](./mtradministratorcommissioningclusteropencommissioningwindowparams/serversideprocessingtimeout.md)
+  Controls how much time, in seconds, we will allow for the server to process the command.
 - [var timedInvokeTimeoutMs: NSNumber?](./mtradministratorcommissioningclusteropencommissioningwindowparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 
 ## Relationships
 

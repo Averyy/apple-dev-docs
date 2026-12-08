@@ -25,6 +25,8 @@ When `systemStatus` is `NOT_RUNNING`, inspect `systemStatusReasons` for the caus
 
 Fields you can filter and sort on when querying ads are listed in [`Query Ads`](./post-ads-query.md).
 
+To review who changed this object and when, query [`Query Change History`](./query-audit-summary-grouped-by-transaction.md) with `entityType` set to `Ad`.
+
 ### Example
 
 ```json
@@ -70,7 +72,7 @@ Fields you can filter and sort on when querying ads are listed in [`Query Ads`](
 - `adGroupId` (int64): The identifier of the ad group this ad belongs to. Immutable after creation.
 - `creativeId` (int64): The unique identifier of the ad creative this ad was created from. Immutable after creation.
 - `systemStatus` (Ad.SystemStatus): System-computed serving status of the ad. See [`AdSystemStatus`](./adsystemstatus.md). Read-only.
-- `systemStatusReasons` ([Ad.SystemStatusReasons]): Reasons for the current system status. Populated when the ad is not serving. Possible values: `AD_APPROVAL_CREATIVE_DOC_EXPIRED`, `AD_APPROVAL_CREATIVE_DOC_NOT_SUBMITTED`, `AD_APPROVAL_CREATIVE_DOC_PENDING`, `AD_APPROVAL_CREATIVE_DOC_REJECTED`, `AD_APPROVAL_PENDING`, `AD_APPROVAL_REJECTED`, `CREATIVE_INVALID`, `CREATIVE_LOCALE_INCOMPATIBLE`, `CREATIVE_PENDING`, `CREATIVE_SET_INVALID`, `CREATIVE_SET_UNSUPPORTED`, `DELETED_BY_USER`, `PAUSED_BY_SYSTEM`, `PAUSED_BY_USER`, `PROCESSING`, `PRODUCT_PAGE_DELETED`, `PRODUCT_PAGE_HIDDEN`, `PRODUCT_PAGE_INCOMPATIBLE`, `PRODUCT_PAGE_INSUFFICIENT_ASSETS`, `PRODUCT_PAGE_UNAVAILABLE`. Read-only.
+- `systemStatusReasons` ([Ad.SystemStatusReasons]): Reasons for the current system status. Populated when the ad is not serving. Possible values: `AD_APPROVAL_CREATIVE_DOC_EXPIRED`, `AD_APPROVAL_CREATIVE_DOC_NOT_SUBMITTED`, `AD_APPROVAL_CREATIVE_DOC_PENDING`, `AD_APPROVAL_CREATIVE_DOC_REJECTED`, `AD_APPROVAL_PENDING`, `AD_APPROVAL_REJECTED`, `CREATIVE_INVALID`, `CREATIVE_PENDING`, `CREATIVE_SET_INVALID`, `CREATIVE_SET_UNSUPPORTED`, `DELETED_BY_USER`, `PAUSED_BY_SYSTEM`, `PAUSED_BY_USER`, `PROCESSING`, `PRODUCT_PAGE_DELETED`, `PRODUCT_PAGE_HIDDEN`, `PRODUCT_PAGE_INCOMPATIBLE`, `PRODUCT_PAGE_INSUFFICIENT_ASSETS`, `PRODUCT_PAGE_UNAVAILABLE`. Read-only.
 - `systemStatusLimitingReasons` ([Ad.SystemStatusLimitingReasons]): System status limited reasons for the ad. Possible values: `CREATIVE_POLICY_ISSUES`. Read-only.
 - `creationTime` (date-time): Timestamp when the ad was created. Read-only.
 - `modificationTime` (date-time): Timestamp of the last modification to the ad. Read-only.

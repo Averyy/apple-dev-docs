@@ -27,6 +27,7 @@ See [`QueryFilterOperator`](./queryfilteroperator.md) for the full set of suppor
 | `status` | string (enum) | `EQUALS`, `IN` | Yes | Advertiser-configurable status. See [`AdGroupStatus`](./adgroupstatus.md). |
 | `startTime` | string (ISO 8601) | `LESS_THAN`, `GREATER_THAN` | Yes | Ad group schedule start time. |
 | `endTime` | string (ISO 8601) | `LESS_THAN`, `GREATER_THAN` | Yes | Ad group schedule end time. |
+| `modificationTime` | string (ISO 8601) | `EQUALS`, `NOT_EQUALS`, `GREATER_THAN`, `GREATER_THAN_OR_EQUAL_TO`, `LESS_THAN`, `LESS_THAN_OR_EQUAL_TO` |  | Timestamp of the last modification to the ad group. |
 | `deleted` | boolean | `EQUALS` | Yes | Whether the ad group has been deleted. |
 
 The request body is a [`QueryRequest`](./queryrequest.md) composed of [`QueryFilter`](./queryfilter.md) conditions and [`QuerySort`](./querysort.md) directives ([`QuerySortOrder`](./querysortorder.md)), controlled by [`QueryPagination`](./querypagination.md).

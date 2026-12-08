@@ -82,7 +82,7 @@
     },
     "https://developer.apple.com/documentation/technologyoverviews/data-management": {
       "file_path": "documentation/TechnologyOverviews/data-management.md",
-      "hash": "c781f7e9c1a06a74e5fb2ba85191b2fcd6b564d92adb141503d5d2d97a85d4ad"
+      "hash": "b25ab883652712ffe20e6fa1f9697cbbc7b0b13b7ac3b719798809845540efa5"
     },
     "https://developer.apple.com/documentation/technologyoverviews/development-process": {
       "file_path": "documentation/TechnologyOverviews/development-process.md",
@@ -170,7 +170,7 @@
     },
     "https://developer.apple.com/documentation/technologyoverviews/standard-data-types-and-processes": {
       "file_path": "documentation/TechnologyOverviews/standard-data-types-and-processes.md",
-      "hash": "3f762530de8c584d779476a167a05d122606d4f00dce87d2c0f434cc9f8335a2"
+      "hash": "2ae741fc54067ccd60500d014bfdc23ca18c3555c9cfe5582d318905dd745c8a"
     },
     "https://developer.apple.com/documentation/technologyoverviews/streaming": {
       "file_path": "documentation/TechnologyOverviews/streaming.md",
@@ -282,7 +282,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/technologyoverviews/data-management.json": {
       "file_path": "documentation/TechnologyOverviews/data-management.md",
-      "hash": "c781f7e9c1a06a74e5fb2ba85191b2fcd6b564d92adb141503d5d2d97a85d4ad"
+      "hash": "b25ab883652712ffe20e6fa1f9697cbbc7b0b13b7ac3b719798809845540efa5"
     },
     "https://developer.apple.com/tutorials/data/documentation/technologyoverviews/development-process.json": {
       "file_path": "documentation/TechnologyOverviews/development-process.md",
@@ -370,7 +370,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/technologyoverviews/standard-data-types-and-processes.json": {
       "file_path": "documentation/TechnologyOverviews/standard-data-types-and-processes.md",
-      "hash": "3f762530de8c584d779476a167a05d122606d4f00dce87d2c0f434cc9f8335a2"
+      "hash": "2ae741fc54067ccd60500d014bfdc23ca18c3555c9cfe5582d318905dd745c8a"
     },
     "https://developer.apple.com/tutorials/data/documentation/technologyoverviews/streaming.json": {
       "file_path": "documentation/TechnologyOverviews/streaming.md",

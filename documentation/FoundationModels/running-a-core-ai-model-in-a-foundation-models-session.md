@@ -113,19 +113,17 @@ Core AI selects an inference engine for the device automatically, running the mo
 
 ## See Also
 
-### Custom language model provider
-- [Optimizing key-value caching in language model sessions](./optimizing-key-value-caching-in-language-model-sessions.md)
-  Prevent repeated token processing by preserving the cached state across turns.
+### Custom language models
 - [protocol LanguageModel](./languagemodel.md)
   A protocol that you use to interface with a model.
 - [struct LanguageModelCapabilities](./languagemodelcapabilities.md)
   A set of capabilities that a language model provides.
+- [protocol DataAttachmentRepresentable](./dataattachmentrepresentable.md)
+  A type that you use as the content of a data attachment.
+- [protocol DataEntryRepresentable](./dataentryrepresentable.md)
+  A type that a model can produce and represent as a top-level transcript entry.
 - [protocol LanguageModelExecutor](./languagemodelexecutor.md)
   A protocol that defines the interface for responding to session requests.
-- [struct LanguageModelExecutorGenerationChannel](./languagemodelexecutorgenerationchannel.md)
-  A type you use to send model output deltas and updates to the framework.
-- [struct LanguageModelExecutorGenerationRequest](./languagemodelexecutorgenerationrequest.md)
-  A type that contains the details for a generation request.
 
 
 ---

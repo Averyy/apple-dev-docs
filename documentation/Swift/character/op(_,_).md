@@ -30,6 +30,20 @@ This function is the only requirement of the `Comparable` protocol. The remainde
 - `lhs`: A value to compare.
 - `rhs`: Another value to compare.
 
+## See Also
+
+### Comparing Characters
+- [static func == (Character, Character) -> Bool](./eqeq%28_,_%29.md)
+  Returns a Boolean value indicating whether two values are equal.
+- [static func != (borrowing Self, borrowing Self) -> Bool](./noteq%28_,_%29.md)
+  Returns a Boolean value indicating whether two values are not equal.
+- [static func <= (borrowing Self, borrowing Self) -> Bool](./opeq%28_,_%29-5i1qb.md)
+  Returns a Boolean value indicating whether the value of the first argument is less than or equal to that of the second argument.
+- [static func > (borrowing Self, borrowing Self) -> Bool](./op%28_,_%29-3izqe.md)
+  Returns a Boolean value indicating whether the value of the first argument is greater than that of the second argument.
+- [static func >= (borrowing Self, borrowing Self) -> Bool](./opeq%28_,_%29-5nvyz.md)
+  Returns a Boolean value indicating whether the value of the first argument is greater than or equal to that of the second argument.
+
 
 ---
 

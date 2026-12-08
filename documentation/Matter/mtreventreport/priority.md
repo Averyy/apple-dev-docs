@@ -4,6 +4,8 @@
 **Kind**: property  
 **Role**: Instance Property
 
+priority will only have a useful value if “error” is nil.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

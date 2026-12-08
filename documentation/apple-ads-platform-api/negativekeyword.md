@@ -27,6 +27,8 @@ Pausing a negative keyword (`status: PAUSED`) temporarily re-enables traffic fro
 
 You can use fields marked **Filterable** in the dictionary keys as filter criteria in query endpoint requests. See [Calling the Apple Ads Platform API](./calling-apple-ads-platform-api.md) for details on constructing queries.
 
+To review who changed this object and when, query [`Query Change History`](./query-audit-summary-grouped-by-transaction.md) with `entityType` set to `NegativeKeyword`.
+
 ### Example
 
 ```json

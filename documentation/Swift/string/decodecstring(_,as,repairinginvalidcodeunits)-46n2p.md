@@ -78,6 +78,10 @@ invalidUTF8.withUnsafeBufferPointer { ptr in
   Produces a string by copying the null-terminated bytes in a given C array, interpreted according to a given encoding.
 - [init<Encoding>(decodingCString: [Encoding.CodeUnit], as: Encoding.Type)](./init%28decodingcstring,as%29-8way7.md)
   Creates a new string by copying the null-terminated sequence of code units referenced by the given array.
+- [init(cString: [UInt8])](./init%28cstring%29-472zs.md)
+  Creates a new string by copying the null-terminated UTF-8 data referenced by the given array.
+- [init(cString: [CChar])](./init%28cstring%29-54awj.md)
+  Creates a new string by copying the null-terminated UTF-8 data referenced by the given array.
 
 
 ---

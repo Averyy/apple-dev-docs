@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Type Method
 
+Returns an NSXPCInterface configured for MTRDeviceControllerServerProtocol.
+
 **Availability**:
 - iOS 16.5+
 - iPadOS 16.5+

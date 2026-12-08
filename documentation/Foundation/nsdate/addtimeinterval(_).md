@@ -37,6 +37,8 @@ A new [`NSDate`](../nsdate.md) object that is set to `seconds` seconds relative 
 ## See Also
 
 ### Related Documentation
+- [convenience init(timeInterval: TimeInterval, since: Date)](./init%28timeinterval,since%29.md)
+  Returns a date object initialized relative to another given date by a given number of seconds.
 - [func addingTimeInterval(TimeInterval) -> Self](./addingtimeinterval%28_%29.md)
   Returns a new date object that is set to a given number of seconds relative to the receiver.
 - [func timeIntervalSince(Date) -> TimeInterval](./timeintervalsince%28_%29.md)

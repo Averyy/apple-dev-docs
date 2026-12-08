@@ -34,6 +34,7 @@ class MTRDoorLockClusterGetHolidayScheduleResponseParams
 - [var operatingMode: NSNumber?](./mtrdoorlockclustergetholidayscheduleresponseparams/operatingmode.md)
 - [var status: NSNumber](./mtrdoorlockclustergetholidayscheduleresponseparams/status.md)
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrdoorlockclustergetholidayscheduleresponseparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 
 ## Relationships
 

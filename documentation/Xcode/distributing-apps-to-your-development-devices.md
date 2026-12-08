@@ -19,7 +19,7 @@ Xcode can manage the certificates, identifiers, and profiles for you.
 
 First, use Device Hub to pair your physical devices with your Mac, either wirelessly or with a cable. For more information, see [Managing your simulated and physical devices in Device Hub](./managing-your-simulated-and-physical-devices-in-device-hub.md).
 
-The first time you run your app on a physical device, set up code signing in the Signing & Capabilities pane of the project editor. For more information, see doc:running-your-app-on-simulated-or-physical-devices#set-up-cod-signing-for-physical-devices.
+The first time you run your app on a physical device, set up code signing in the Signing & Capabilities pane of the project editor. For more information, see [Set up code signing for physical devices](./running-your-app-on-simulated-or-physical-devices.md#Set-up-code-signing-for-physical-devices).
 
 To register devices using Xcode, toggle on “Automatically manage signing” under Signing. For each device, choose it as the run destination, click the Register Device button under Signing or in the popover if it appears, and click Run. Xcode registers and adds the device to the provisioning profile.
 

@@ -59,6 +59,8 @@ NSArray *stringsArray = [NSArray arrayWithObjects:strings count:2];
   Creates and returns an array containing the objects in another given array.
 - [+ arrayWithContentsOfFile:](./arraywithcontentsoffile_.md)
   Creates and returns an array containing the contents of the file specified by a given path.
+- [+ arrayWithContentsOfURL:](./arraywithcontentsofurl_.md)
+  Creates and returns an array containing the contents specified by a given URL.
 - [+ arrayWithObjects:](./arraywithobjects_.md)
   Creates and returns an array containing the objects in the argument list.
 ### Related Documentation

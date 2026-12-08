@@ -50,6 +50,10 @@ This is identical to `init(cString: UnsafePointer<CChar>)` but operates on an un
   Creates a new string by copying the null-terminated sequence of code units referenced by the given array.
 - [static func decodeCString<Encoding>(UnsafePointer<Encoding.CodeUnit>?, as: Encoding.Type, repairingInvalidCodeUnits: Bool) -> (result: String, repairsMade: Bool)?](./decodecstring%28_,as,repairinginvalidcodeunits%29-46n2p.md)
   Creates a new string by copying the null-terminated data referenced by the given pointer using the specified encoding.
+- [init(cString: [UInt8])](./init%28cstring%29-472zs.md)
+  Creates a new string by copying the null-terminated UTF-8 data referenced by the given array.
+- [init(cString: [CChar])](./init%28cstring%29-54awj.md)
+  Creates a new string by copying the null-terminated UTF-8 data referenced by the given array.
 
 
 ---

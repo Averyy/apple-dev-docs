@@ -45,9 +45,13 @@ struct Shop {
 
 ## See Also
 
-### Getting the maximum value
-- [static maximum(_:)](./maximum%28_%29.md)
-  Enforces a maximum value.
+### Constraining array generation
+- [static func element<Element>(GenerationGuide<Element>) -> GenerationGuide<[Element]>](./element%28_%29.md)
+  Enforces a guide on the elements within the array.
+- [static count(_:)](./count%28_%29.md)
+  Enforces that the array has exactly a certain number of elements.
+- [static func minimumCount<Element>(Int) -> GenerationGuide<[Element]>](./minimumcount%28_%29.md)
+  Enforces a minimum number of elements in the array.
 
 
 ---

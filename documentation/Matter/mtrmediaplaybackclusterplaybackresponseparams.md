@@ -31,6 +31,7 @@ class MTRMediaPlaybackClusterPlaybackResponseParams
 - [var data: String?](./mtrmediaplaybackclusterplaybackresponseparams/data.md)
 - [var status: NSNumber](./mtrmediaplaybackclusterplaybackresponseparams/status.md)
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrmediaplaybackclusterplaybackresponseparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 
 ## Relationships
 

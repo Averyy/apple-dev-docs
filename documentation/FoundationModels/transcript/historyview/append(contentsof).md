@@ -25,6 +25,14 @@ mutating func append(contentsOf newElements: some Sequence<Transcript.Entry>)
 
 - `newElements`: The entries to append, in order.
 
+## See Also
+
+### Modifying history
+- [func append(Transcript.Entry)](./append%28_%29.md)
+  Adds an entry to the end of the history view.
+- [Transcript.HistoryView.Element](./element.md)
+  The type of entry the view contains.
+
 
 ---
 

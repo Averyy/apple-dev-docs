@@ -2,15 +2,15 @@
 
 **Framework**: Core Haptics  
 **Role**: Sample Code  
-**Download**: [UpdatingContinuousAndTransientHapticParametersInRealTime.zip](https://docs-assets.developer.apple.com/published/b45ba5211f73/UpdatingContinuousAndTransientHapticParametersInRealTime.zip)
+**Download**: [UpdatingContinuousAndTransientHapticParametersInRealTime.zip](https://docs-assets.developer.apple.com/published/d7cbfb85ef49/UpdatingContinuousAndTransientHapticParametersInRealTime.zip)
 
 Generate continuous and transient haptic patterns in response to user touch.
 
 **Availability**:
-- iOS 13.0+
-- iPadOS 13.0+
-- Mac Catalyst 13.0+
-- Xcode 12.0+
+- iOS 17.0+
+- iPadOS 17.0+
+- Mac Catalyst 17.0+
+- Xcode 27.0+
 
 ## Overview
 
@@ -18,7 +18,7 @@ This sample, HapticPalette, defines a two-dimensional touch area, where the x-ax
 
 ![A screenshot of the HapticPalette interface, showing a labeled circle and the meaning of coordinate axes controlling intensity and sharpness.](https://developer.apple.com/tutorials/images/com.apple.corehaptics/HapticPaletteAxes@2x.png)
 
-> **Note**: HapticPalette requires Xcode 11 or later. Simulator doesn’t support a haptic interface, so build and run this sample on an iPhone 8, 8 Plus, X, XR, XS, or XS Max running iOS 13 or later.
+> **Note**: HapticPalette requires Xcode 27 or later. Simulator doesn’t support a haptic interface, so build and run this sample on an iPhone running iOS 17 or later.
 
 ### Configure the App to Play Haptics
 

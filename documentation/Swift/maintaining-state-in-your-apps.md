@@ -47,7 +47,7 @@ Using this approach is prone to mistakes for a few reasons, in ways that can lea
 
 ## See Also
 
-### Data Flow and Control Flow
+### Data flow and control flow
 - [Preventing Timing Problems When Using Closures](./preventing-timing-problems-when-using-closures.md)
   Understand how different API calls to your closures can affect your app.
 

@@ -26,9 +26,13 @@
 
 ## See Also
 
-### Structured output
+### Guided generation
 - [Generating Swift data structures with guided generation](./generating-swift-data-structures-with-guided-generation.md)
   Create robust apps by describing output you want programmatically.
+- [Adding intelligent app features with generative models](./adding-intelligent-app-features-with-generative-models.md)
+  Build robust apps with guided generation and tool calling by adopting the Foundation Models framework.
+- [Generate dynamic game content with guided generation and tools](./generate-dynamic-game-content-with-guided-generation-and-tools.md)
+  Make gameplay more lively with AI generated dialog and encounters personalized to the player.
 - [macro Guide(description: String)](./guide%28description%29.md)
 - [protocol Generable](./generable.md)
   A type that the model uses when responding to prompts.
@@ -38,10 +42,6 @@
   The dynamic counterpart to the generation schema type that you use to construct schemas at runtime.
 - [struct GeneratedContent](./generatedcontent.md)
   A type that represents structured, generated content.
-- [protocol ConvertibleToGeneratedContent](./convertibletogeneratedcontent.md)
-  A type that can be converted to generated content.
-- [protocol ConvertibleFromGeneratedContent](./convertiblefromgeneratedcontent.md)
-  A type that can be initialized from generated content.
 
 
 ---

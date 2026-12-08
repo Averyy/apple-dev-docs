@@ -26,6 +26,16 @@ final func assign(count: Int, to progress: Progress)
 - `count`: Number of units delegated from `self`’s `totalCount`.
 - `progress`: `Progress` which receives the delegated `count`.
 
+## See Also
+
+### Working with other progress reporters
+- [func subprogress(assigningCount: Int) -> Subprogress](./subprogress%28assigningcount%29.md)
+  Returns a `Subprogress` representing a portion of `self` which can be passed to any method that reports progress.
+- [struct Subprogress](../subprogress.md)
+  Subprogress is used to establish parent-child relationship between two instances of `ProgressManager`.
+- [func assign(count: Int, to: ProgressReporter)](./assign%28count,to%29-98a77.md)
+  Adds a `ProgressReporter` as a child, with its progress representing a portion of `self`’s progress.
+
 
 ---
 

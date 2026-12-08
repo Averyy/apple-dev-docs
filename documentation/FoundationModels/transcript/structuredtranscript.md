@@ -19,6 +19,12 @@ A structured representation of this transcript, with tool calls, outputs, and re
 var structuredTranscript: StructuredTranscript { get }
 ```
 
+## See Also
+
+### Inspecting a transcript
+- [Transcript.Entry](./entry.md)
+  An entry in a transcript.
+
 
 ---
 

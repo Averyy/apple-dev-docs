@@ -42,6 +42,7 @@ See [Creating threads and threadgroups](../creating-threads-and-threadgroups.md)
   The number of threads that the GPU executes simultaneously.
 - [var staticThreadgroupMemoryLength: Int](./staticthreadgroupmemorylength.md)
   The length, in bytes, of statically allocated threadgroup memory.
+- [var requiredThreadsPerThreadgroup: MTLSize](./requiredthreadsperthreadgroup.md)
 
 
 ---

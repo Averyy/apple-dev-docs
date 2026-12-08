@@ -23,7 +23,7 @@ Configure the contents of your app’s Services menu.
 
 ### App Services
 - [class NSSharingService](./nssharingservice.md)
-  An object that facilitates the sharing of content with social media services, or with apps like Mail or Safari.
+  An object that shares content with system services, apps like Mail or Safari, or custom services that you define.
 - [class NSSharingServicePicker](./nssharingservicepicker.md)
   A list of sharing services that the user can choose from.
 - [protocol NSPreviewRepresentableActivityItem](./nspreviewrepresentableactivityitem.md)

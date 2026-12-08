@@ -7,8 +7,13 @@
 Represents a 16-byte Apple File Protocol server signature block.
 
 **Availability**:
-- Mac Catalyst 13.0+
+- iOS 2.0+
+- iPadOS 2.0+
+- Mac Catalyst 13.0+ - Deprecated in 13.0
 - macOS 10.0+
+- tvOS 9.0+
+- visionOS 1.0+
+- watchOS 2.0+
 
 > **Deprecated**: Use internet password items instead of AppleShare password items.
 
@@ -23,8 +28,6 @@ typedef UInt8[16] SecAFPServerSignature;
 ```
 
 ## Discussion
-
-> ❗ **Important**:  This type is deprecated. Use internet password items instead of AppleShare password items.
 
 This type represents a 16-byte Apple File Protocol server signature block. You can use a value of this type with the keychain item attribute constant [`SecItemAttr.signatureItemAttr`](./secitemattr/signatureitemattr.md) to specify an Apple File Protocol server signature.
 

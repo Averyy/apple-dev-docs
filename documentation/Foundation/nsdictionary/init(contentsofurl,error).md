@@ -39,6 +39,8 @@ In Swift, this initializer throws if there is an error loading the URL, or if th
 ## See Also
 
 ### Creating a Dictionary from an External Source
+- [convenience init?(contentsOf: URL)](./init%28contentsof%29.md)
+  Initializes a newly allocated dictionary using the keys and values found at a given URL.
 - [convenience init?(contentsOfFile: String)](./init%28contentsoffile%29.md)
   Initializes a newly allocated dictionary using the keys and values found in a file at a given path.
 

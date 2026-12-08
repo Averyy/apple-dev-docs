@@ -5,6 +5,8 @@
 **Role**: Instance Property  
 **Required**: Yes
 
+The kind of resource that the binding describes.
+
 **Availability**:
 - iOS 16.0+
 - iPadOS 16.0+
@@ -22,6 +24,18 @@ var type: MTLBindingType { get }
 ```objc
 @property (readonly) MTLBindingType type;
 ```
+
+## Discussion
+
+Check this value before you cast the binding to a more specific protocol, such as [`MTLBufferBinding`](../mtlbufferbinding.md).
+
+## See Also
+
+### Identifying the binding
+- [var name: String](./name.md)
+  The name that identifies the resource.
+- [var index: Int](./index.md)
+  The index that identifies where the resource binds.
 
 
 ---

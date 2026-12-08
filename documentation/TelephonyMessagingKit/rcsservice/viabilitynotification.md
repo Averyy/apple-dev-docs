@@ -17,7 +17,7 @@ struct ViabilityNotification
 
 ## Topics
 
-### Instance Properties
+### Accessing notification properties
 - [let cellularServiceID: CellularServiceID](./viabilitynotification/cellularserviceid.md)
   The cellular service identifier associated with this notification.
 - [let isViable: Bool](./viabilitynotification/isviable.md)

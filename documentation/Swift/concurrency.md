@@ -37,6 +37,30 @@ Perform asynchronous and parallel operations.
   Starts a new scope that can contain a dynamic number of child tasks.
 - [struct UnsafeCurrentTask](./unsafecurrenttask.md)
   An unsafe reference to the current task.
+### Task-Local Storage
+- [class TaskLocal](./tasklocal.md)
+  Wrapper type that defines a task-local value key.
+- [macro TaskLocal()](./tasklocal%28%29.md)
+  Macro that introduces a [`TaskLocal`](./tasklocal.md) binding.
+### Task Cancellation
+- [static var isCancelled: Bool](./task/iscancelled-swift.type.property.md)
+  A Boolean value that indicates whether the task should stop executing.
+- [func cancel()](./task/cancel%28%29.md)
+  Cancels this task.
+- [static func checkCancellation() throws](./task/checkcancellation%28%29.md)
+  Throws an error if the task was canceled.
+- [struct CancellationError](./cancellationerror.md)
+  An error that indicates a task was canceled.
+- [func withTaskCancellationHandler<Return, Failure>(operation: nonisolated(nonsending) () async throws(Failure) -> Return, onCancel: sending () -> Void) async throws(Failure) -> Return](./withtaskcancellationhandler%28operation,oncancel%29.md)
+  Execute an operation with a cancellation handler that’s immediately invoked if the current task is canceled.
+- [func withTaskCancellationHandler<T>(operation: () async throws -> T, onCancel: () -> Void, isolation: isolated (any Actor)?) async rethrows -> T](./withtaskcancellationhandler%28operation,oncancel,isolation%29.md)
+  Execute an operation with a cancellation handler that’s immediately invoked if the current task is canceled.
+- [func withTaskCancellationShield<Value, Failure>(operation: nonisolated(nonsending) () async throws(Failure) -> Value) async throws(Failure) -> Value](./withtaskcancellationshield%28operation%29-8zlgh.md)
+  Enters a scope in which a task cancellation shield is active.
+- [func withTaskCancellationShield<Value, Failure>(operation: () throws(Failure) -> Value) throws(Failure) -> Value](./withtaskcancellationshield%28operation%29-2lzl8.md)
+  Enters a scope in which a task cancellation shield is active.
+- [static var hasActiveCancellationShield: Bool](./task/hasactivecancellationshield.md)
+  Checks if the current task is executing in a scope with a task cancellation shield activated by the `withTaskCancellationShield(operation:)-(()->Value)` function.
 ### Asynchronous Sequences
 - [protocol AsyncSequence](./asyncsequence.md)
   A type that provides asynchronous, sequential, iterated access to its elements.
@@ -78,11 +102,6 @@ Perform asynchronous and parallel operations.
   A type whose metatype can be shared across arbitrary isolation domains without introducing a risk of data races.
 - [macro isolation<T>() -> T](./isolation%28%29.md)
   Produce a reference to the actor to which the enclosing code is isolated, or `nil` if the code is nonisolated.
-### Task-Local Storage
-- [class TaskLocal](./tasklocal.md)
-  Wrapper type that defines a task-local value key.
-- [macro TaskLocal()](./tasklocal%28%29.md)
-  Macro that introduces a [`TaskLocal`](./tasklocal.md) binding.
 ### Executors
 - [protocol Executor](./executor.md)
   A service that can execute jobs.
@@ -126,7 +145,7 @@ Perform asynchronous and parallel operations.
 
 ## See Also
 
-### Programming Tasks
+### Programming tasks
 - [Input and Output](./input-and-output.md)
   Print values to the console, read from and write to text streams, and use command line arguments.
 - [Debugging and Reflection](./debugging-and-reflection.md)

@@ -27,7 +27,9 @@ class MTRWiFiNetworkDiagnosticsClusterResetCountsParams
 
 ### Instance Properties
 - [var serverSideProcessingTimeout: NSNumber?](./mtrwifinetworkdiagnosticsclusterresetcountsparams/serversideprocessingtimeout.md)
+  Controls how much time, in seconds, we will allow for the server to process the command.
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrwifinetworkdiagnosticsclusterresetcountsparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 
 ## Relationships
 

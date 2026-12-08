@@ -29,7 +29,9 @@ class MTRActionsClusterInstantActionParams
 - [var actionID: NSNumber](./mtractionsclusterinstantactionparams/actionid.md)
 - [var invokeID: NSNumber?](./mtractionsclusterinstantactionparams/invokeid.md)
 - [var serverSideProcessingTimeout: NSNumber?](./mtractionsclusterinstantactionparams/serversideprocessingtimeout.md)
+  Controls how much time, in seconds, we will allow for the server to process the command.
 - [var timedInvokeTimeoutMs: NSNumber?](./mtractionsclusterinstantactionparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 
 ## Relationships
 

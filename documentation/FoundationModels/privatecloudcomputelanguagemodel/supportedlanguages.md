@@ -27,7 +27,9 @@ To check if a given locale is considered supported by the model, use [`supportsL
 
 ## See Also
 
-### Handling language and locales
+### Inspecting model capabilities
+- [var contextSize: Int](./contextsize.md)
+  The maximum context size in tokens supported by the model.
 - [func supportsLocale(Locale) async throws -> Bool](./supportslocale%28_%29.md)
   Returns a Boolean value that indicates whether the given locale is supported by the model.
 

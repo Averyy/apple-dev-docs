@@ -29,9 +29,11 @@ class MTRLevelControlClusterStepWithOnOffParams
 - [var optionsMask: NSNumber](./mtrlevelcontrolclusterstepwithonoffparams/optionsmask.md)
 - [var optionsOverride: NSNumber](./mtrlevelcontrolclusterstepwithonoffparams/optionsoverride.md)
 - [var serverSideProcessingTimeout: NSNumber?](./mtrlevelcontrolclusterstepwithonoffparams/serversideprocessingtimeout.md)
+  Controls how much time, in seconds, we will allow for the server to process the command.
 - [var stepMode: NSNumber](./mtrlevelcontrolclusterstepwithonoffparams/stepmode.md)
 - [var stepSize: NSNumber](./mtrlevelcontrolclusterstepwithonoffparams/stepsize.md)
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrlevelcontrolclusterstepwithonoffparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 - [var transitionTime: NSNumber?](./mtrlevelcontrolclusterstepwithonoffparams/transitiontime.md)
 
 ## Relationships

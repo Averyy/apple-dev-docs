@@ -25,6 +25,12 @@ final var debugDescription: String { get }
 
 This property returns the same value as `description`, providing detailed information about the progress reporter’s state for debugging purposes.
 
+## See Also
+
+### Describing the progress reporter
+- [var description: String](./description.md)
+  A textual representation of the progress reporter.
+
 
 ---
 

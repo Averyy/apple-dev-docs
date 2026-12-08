@@ -23,6 +23,12 @@ init(from decoder: any Decoder) throws
 
 - `decoder`: The decoder that contains a command to parse.
 
+## See Also
+
+### Initializers
+- [init(id: Int, time: CMTime, duration: CMTime, direction: FadeEnvironmentCommand.FadeDirection, opacity: Float, offset: CMTime?)](./init%28id,time,duration,direction,opacity,offset%29.md)
+  Creates a fade environment command instance.
+
 
 ---
 

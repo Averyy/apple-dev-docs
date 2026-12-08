@@ -31,14 +31,18 @@ For a list of possible session states, see [`HKWorkoutSessionState`](../hkworkou
 ## See Also
 
 ### Accessing session data
+- [var workoutConfiguration: HKWorkoutConfiguration](./workoutconfiguration.md)
+  The configuration object that describes this workout.
 - [var endDate: Date?](./enddate.md)
   The ending time and date for this workout session.
 - [var startDate: Date?](./startdate.md)
   The starting time and date for this workout session.
 - [var type: HKWorkoutSessionType](./type.md)
   A value that indicates whether the session is a primary session or a mirrored session.
-- [var workoutConfiguration: HKWorkoutConfiguration](./workoutconfiguration.md)
-  The configuration object that describes this workout.
+- [var activityType: HKWorkoutActivityType](./activitytype.md)
+  The workout activity performed during this session.
+- [var locationType: HKWorkoutSessionLocationType](./locationtype.md)
+  A value that indicates whether the workout session occurred indoors or outdoors.
 
 
 ---

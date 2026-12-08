@@ -36,9 +36,6 @@ This method can be used to validate a custom user interface such as a dedicated 
 ### Related Documentation
 - [func perform(withItems: [Any])](./perform%28withitems%29.md)
   Manually performs the service on the provided items.
-### Querying Service Availability
-- [class func sharingServices(forItems: [Any]) -> [NSSharingService]](./sharingservices%28foritems%29.md)
-  Returns a list of sharing services which could share all the provided items together.
 
 
 ---

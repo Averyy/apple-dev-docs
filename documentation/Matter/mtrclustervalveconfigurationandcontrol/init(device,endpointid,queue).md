@@ -4,6 +4,8 @@
 **Kind**: init  
 **Role**: Initializer
 
+For all instance methods that take a completion (i.e. command invocations), the completion will be called on the provided queue.
+
 **Availability**:
 - iOS 17.6+
 - iPadOS 17.6+

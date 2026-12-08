@@ -4,6 +4,8 @@
 **Kind**: init  
 **Role**: Initializer
 
+Grant access at the provided level to a specific node on the fabric.  The provided nodeID must be an operational node identifier.
+
 **Availability**:
 - iOS 17.6+
 - iPadOS 17.6+

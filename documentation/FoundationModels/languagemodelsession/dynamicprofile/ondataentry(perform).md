@@ -7,13 +7,13 @@
 Runs an action whenever this dynamic profile produces a data entry.
 
 **Availability**:
-- iOS 27.3+ (Beta)
-- iPadOS 27.3+ (Beta)
-- Mac Catalyst 27.3+ (Beta)
-- macOS 27.3+ (Beta)
-- tvOS 27.3+ (Beta)
-- visionOS 27.3+ (Beta)
-- watchOS 27.3+ (Beta)
+- iOS 27.3+
+- iPadOS 27.3+
+- Mac Catalyst 27.3+
+- macOS 27.3+
+- tvOS 27.3+
+- visionOS 27.3+
+- watchOS 27.3+
 
 ## Declaration
 
@@ -35,6 +35,24 @@ Data entries are only produced by models that accept the entry’s content type 
 When the `onDataEntry` closure throws an error, the caller’s `respond` or `response` propagates that error.
 
 Use this to observe or log the custom data the model produces as it works toward a response.
+
+## See Also
+
+### Responding to events
+- [func onActivate(perform: sending () async -> Void) -> some LanguageModelSession.DynamicProfile](./onactivate%28perform%29.md)
+  Runs an action when this dynamic profile becomes active.
+- [func onDeactivate(perform: sending () async -> Void) -> some LanguageModelSession.DynamicProfile](./ondeactivate%28perform%29.md)
+  Runs an action when this dynamic profile becomes inactive.
+- [func onPrompt(perform:)](./onprompt%28perform%29.md)
+  Runs an action before the model is invoked for this dynamic profile.
+- [func onReasoning(perform:)](./onreasoning%28perform%29.md)
+  Runs an action whenever this dynamic profile produces reasoning.
+- [func onResponse(perform:)](./onresponse%28perform%29.md)
+  Runs an action after this dynamic profile produces a response.
+- [func onToolCall(perform:)](./ontoolcall%28perform%29.md)
+  Runs an action whenever a tool is called within this dynamic profile.
+- [func onToolOutput(perform:)](./ontooloutput%28perform%29.md)
+  Runs an action whenever a tool call output is received within this dynamic profile.
 
 
 ---

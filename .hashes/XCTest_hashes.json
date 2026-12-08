@@ -2,7 +2,7 @@
   "hashes": {
     "https://developer.apple.com/documentation/XCTest": {
       "file_path": "documentation/XCTest/XCTest.md",
-      "hash": "75cc1cb4a3ebac5235c31629086465605338cd2bdae618d3f8de5d6b8a0fc347"
+      "hash": "4a10ab4ac9dab898e3275c990603387b773330d2f25c58e751a475f579917148"
     },
     "https://developer.apple.com/documentation/xctest/activities-and-attachments": {
       "file_path": "documentation/XCTest/activities-and-attachments.md",
@@ -2010,7 +2010,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/XCTest.json": {
       "file_path": "documentation/XCTest/XCTest.md",
-      "hash": "75cc1cb4a3ebac5235c31629086465605338cd2bdae618d3f8de5d6b8a0fc347"
+      "hash": "4a10ab4ac9dab898e3275c990603387b773330d2f25c58e751a475f579917148"
     },
     "https://developer.apple.com/tutorials/data/documentation/xctest/activities-and-attachments.json": {
       "file_path": "documentation/XCTest/activities-and-attachments.md",

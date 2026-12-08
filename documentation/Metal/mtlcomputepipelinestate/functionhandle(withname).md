@@ -33,6 +33,14 @@ A function handle corresponding to the function if the name matches a function i
 
 - `name`: A string representing the name of the function.
 
+## See Also
+
+### Creating function handles
+- [func functionHandle(function: any MTLFunction) -> (any MTLFunctionHandle)?](./functionhandle%28function%29-7d523.md)
+  Creates a function handle for a visible function.
+- [func functionHandle(function: any MTL4BinaryFunction) -> (any MTLFunctionHandle)?](./functionhandle%28function%29-8spaa.md)
+  Gets the function handle for a function this pipeline links at the binary level.
+
 
 ---
 

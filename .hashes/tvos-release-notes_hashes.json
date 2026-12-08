@@ -2,7 +2,7 @@
   "hashes": {
     "https://developer.apple.com/documentation/tvos-release-notes": {
       "file_path": "documentation/tvos-release-notes/tvos-release-notes.md",
-      "hash": "69195ed536b2ab81ff876e21e11cf5082a2d5a10c291f37c9a1659ef1695ff07"
+      "hash": "bb23727a723733ca57eaab75c327914ccb00c8443dbbc3399852fa2e43f3c625"
     },
     "https://developer.apple.com/documentation/tvos-release-notes/apple-tv-software-7_3-release-notes": {
       "file_path": "documentation/tvos-release-notes/apple-tv-software-7_3-release-notes.md",
@@ -230,19 +230,19 @@
     },
     "https://developer.apple.com/documentation/tvos-release-notes/tvos-27-release-notes": {
       "file_path": "documentation/tvos-release-notes/tvos-27-release-notes.md",
-      "hash": "fc417949eb37eb93a2a8084869ae82d6766f5a4ce01ec443b49b87691e868f74"
+      "hash": "7eac62ce547f3e13fdb7ba08d38604305893e0859e62f8d668269eac38646ccd"
     },
     "https://developer.apple.com/documentation/tvos-release-notes/tvos-27_2-release-notes": {
       "file_path": "documentation/tvos-release-notes/tvos-27_2-release-notes.md",
-      "hash": "17d4bcbe4ad16511adb533bf25b2f0e96b1e7631386c339ef20ca80cf926c0c8"
+      "hash": "6b6c4f36d6a7fc83d48b6512fbc88639264a3d03bc98665c5dca522dbbf92efe"
     },
     "https://developer.apple.com/documentation/tvos-release-notes/tvos-27_3-release-notes": {
       "file_path": "documentation/tvos-release-notes/tvos-27_3-release-notes.md",
-      "hash": "24430dac0e752e70b2df667e98dd5b3d18fadbfb299a878d19af1c5e67a964cf"
+      "hash": "2d6e0b8c0e10042a1fb813c6597f577becadd27ef07e477cfca407ebdca18684"
     },
     "https://developer.apple.com/tutorials/data/documentation/tvos-release-notes.json": {
       "file_path": "documentation/tvos-release-notes/tvos-release-notes.md",
-      "hash": "69195ed536b2ab81ff876e21e11cf5082a2d5a10c291f37c9a1659ef1695ff07"
+      "hash": "bb23727a723733ca57eaab75c327914ccb00c8443dbbc3399852fa2e43f3c625"
     },
     "https://developer.apple.com/tutorials/data/documentation/tvos-release-notes/apple-tv-software-7_3-release-notes.json": {
       "file_path": "documentation/tvos-release-notes/apple-tv-software-7_3-release-notes.md",
@@ -470,15 +470,15 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/tvos-release-notes/tvos-27-release-notes.json": {
       "file_path": "documentation/tvos-release-notes/tvos-27-release-notes.md",
-      "hash": "fc417949eb37eb93a2a8084869ae82d6766f5a4ce01ec443b49b87691e868f74"
+      "hash": "7eac62ce547f3e13fdb7ba08d38604305893e0859e62f8d668269eac38646ccd"
     },
     "https://developer.apple.com/tutorials/data/documentation/tvos-release-notes/tvos-27_2-release-notes.json": {
       "file_path": "documentation/tvos-release-notes/tvos-27_2-release-notes.md",
-      "hash": "17d4bcbe4ad16511adb533bf25b2f0e96b1e7631386c339ef20ca80cf926c0c8"
+      "hash": "6b6c4f36d6a7fc83d48b6512fbc88639264a3d03bc98665c5dca522dbbf92efe"
     },
     "https://developer.apple.com/tutorials/data/documentation/tvos-release-notes/tvos-27_3-release-notes.json": {
       "file_path": "documentation/tvos-release-notes/tvos-27_3-release-notes.md",
-      "hash": "24430dac0e752e70b2df667e98dd5b3d18fadbfb299a878d19af1c5e67a964cf"
+      "hash": "2d6e0b8c0e10042a1fb813c6597f577becadd27ef07e477cfca407ebdca18684"
     }
   },
   "metadata": {

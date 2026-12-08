@@ -52,16 +52,16 @@ let defaultFormatStyle = PersonNameComponents.FormatStyle(locale: Locale(identif
 print(tlc.formatted(defaultFormatStyle)) // Thomas Clark
 ```
 
-The default value is `medium`.
+The default value is [`PersonNameComponents.FormatStyle.Style.medium`](./style-swift.enum/medium.md).
 
 ### Styles
 
 You can configure `PersonNameComponents.FormatStyle` to format names in the following styles:
 
-- **`medium`**: The minimally necessary features for differentiation in a casual setting.
-- **`short`**: Relies on user preferences and language defaults to display shortened form appropriate in space-constrained settings.
-- **`long`**: The fully-qualified name complete with all known components.
-- **`abbreviated`**: The maximally abbreviated form of a name.
+- **[`PersonNameComponents.FormatStyle.Style.medium`](./style-swift.enum/medium.md)**: The minimally necessary features for differentiation in a casual setting.
+- **[`PersonNameComponents.FormatStyle.Style.short`](./style-swift.enum/short.md)**: Relies on user preferences and language defaults to display shortened form appropriate in space-constrained settings.
+- **[`PersonNameComponents.FormatStyle.Style.long`](./style-swift.enum/long.md)**: The fully-qualified name complete with all known components.
+- **[`PersonNameComponents.FormatStyle.Style.abbreviated`](./style-swift.enum/abbreviated.md)**: The maximally abbreviated form of a name.
 
 The following table demonstrates the style for various names and locales.
 

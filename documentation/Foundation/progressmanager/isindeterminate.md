@@ -21,6 +21,18 @@ The state of initialization of `totalCount`. If `totalCount` is `nil`, the value
 final var isIndeterminate: Bool { get }
 ```
 
+## See Also
+
+### Inspecting progress
+- [var totalCount: Int?](./totalcount.md)
+  The total units of work.
+- [var completedCount: Int](./completedcount.md)
+  The completed units of work.
+- [var fractionCompleted: Double](./fractioncompleted.md)
+  The proportion of work completed. This takes into account the fraction completed in its children instances if children are present. If `self` is indeterminate, the value will be 0.0.
+- [var isFinished: Bool](./isfinished.md)
+  The state of completion of work. If `completedCount` >= `totalCount`, the value will be `true`.
+
 
 ---
 

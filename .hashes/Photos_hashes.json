@@ -358,7 +358,7 @@
     },
     "https://developer.apple.com/documentation/photos/phassetchangerequest": {
       "file_path": "documentation/Photos/phassetchangerequest.md",
-      "hash": "4645dbe77deca8227fcde12b766a07de01ef90d97d914bf55a32df77d2d9e70b"
+      "hash": "4e65b328107592425519e1d5e00b799980953be8c950e189267f7ef50c121bce"
     },
     "https://developer.apple.com/documentation/photos/phassetchangerequest/addkeyword(_:)": {
       "file_path": "documentation/Photos/phassetchangerequest/addkeyword(_).md",
@@ -438,7 +438,7 @@
     },
     "https://developer.apple.com/documentation/photos/phassetchangerequest/timezone": {
       "file_path": "documentation/Photos/phassetchangerequest/timezone.md",
-      "hash": "445713abb4ae7a0516c3521fd022ecc8969115deead2eaef1749d5b838dd04b8"
+      "hash": "8a24e241b07eaccb599df8c11cff57ca8ec20f8a1f31d3f6ac0c9888fe41e4e1"
     },
     "https://developer.apple.com/documentation/photos/phassetcollection": {
       "file_path": "documentation/Photos/phassetcollection.md",
@@ -734,7 +734,7 @@
     },
     "https://developer.apple.com/documentation/photos/phasseteditoperation": {
       "file_path": "documentation/Photos/phasseteditoperation.md",
-      "hash": "ab8c06733a512bb0ddc684eaefc3b398e9aa4a3462e7c3ec88b80c92ab4d685f"
+      "hash": "b1f1b18d2e0c9ed2212f81881c7288e8229dbcf119b5ed412faaba457f8c3f44"
     },
     "https://developer.apple.com/documentation/photos/phasseteditoperation/content": {
       "file_path": "documentation/Photos/phasseteditoperation/content.md",
@@ -754,11 +754,11 @@
     },
     "https://developer.apple.com/documentation/photos/phasseteditoperation/setlivephotovideoplaybackenabled": {
       "file_path": "documentation/Photos/phasseteditoperation/setlivephotovideoplaybackenabled.md",
-      "hash": "ac6fb378f874714202d30bc35072c7ea9279db7fba4018a0de63060c37f08319"
+      "hash": "10e8dbd2b63f0105b3c7bb2b6feb55ed9044e052a284c68ee0138757a6875b1e"
     },
     "https://developer.apple.com/documentation/photos/phassetextendedmetadata": {
       "file_path": "documentation/Photos/phassetextendedmetadata.md",
-      "hash": "b7007b69d38715277f9b81522d6b2ed5362dbf4ffa8993cd54618ffec03310b6"
+      "hash": "f6d77cce0aac17a20613d125b186703e207af69937c2d712c3c7bdb3bf245c15"
     },
     "https://developer.apple.com/documentation/photos/phassetextendedmetadata/caption": {
       "file_path": "documentation/Photos/phassetextendedmetadata/caption.md",
@@ -774,7 +774,7 @@
     },
     "https://developer.apple.com/documentation/photos/phassetextendedmetadata/timezone": {
       "file_path": "documentation/Photos/phassetextendedmetadata/timezone.md",
-      "hash": "51f87454a9349f9821ff459842b6bb67aef2177ac79e059dbb8cfd32fa690478"
+      "hash": "17d85b56133500f68d9ff1d66b81c10cc5be66f9156a285cb50632d5c5d0ea8a"
     },
     "https://developer.apple.com/documentation/photos/phassetimageprogresshandler": {
       "file_path": "documentation/Photos/phassetimageprogresshandler.md",
@@ -3254,7 +3254,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/photos/phassetchangerequest.json": {
       "file_path": "documentation/Photos/phassetchangerequest.md",
-      "hash": "4645dbe77deca8227fcde12b766a07de01ef90d97d914bf55a32df77d2d9e70b"
+      "hash": "4e65b328107592425519e1d5e00b799980953be8c950e189267f7ef50c121bce"
     },
     "https://developer.apple.com/tutorials/data/documentation/photos/phassetchangerequest/addkeyword(_:).json": {
       "file_path": "documentation/Photos/phassetchangerequest/addkeyword(_).md",
@@ -3334,7 +3334,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/photos/phassetchangerequest/timezone.json": {
       "file_path": "documentation/Photos/phassetchangerequest/timezone.md",
-      "hash": "445713abb4ae7a0516c3521fd022ecc8969115deead2eaef1749d5b838dd04b8"
+      "hash": "8a24e241b07eaccb599df8c11cff57ca8ec20f8a1f31d3f6ac0c9888fe41e4e1"
     },
     "https://developer.apple.com/tutorials/data/documentation/photos/phassetcollection.json": {
       "file_path": "documentation/Photos/phassetcollection.md",
@@ -3630,7 +3630,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/photos/phasseteditoperation.json": {
       "file_path": "documentation/Photos/phasseteditoperation.md",
-      "hash": "ab8c06733a512bb0ddc684eaefc3b398e9aa4a3462e7c3ec88b80c92ab4d685f"
+      "hash": "b1f1b18d2e0c9ed2212f81881c7288e8229dbcf119b5ed412faaba457f8c3f44"
     },
     "https://developer.apple.com/tutorials/data/documentation/photos/phasseteditoperation/content.json": {
       "file_path": "documentation/Photos/phasseteditoperation/content.md",
@@ -3650,11 +3650,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/photos/phasseteditoperation/setlivephotovideoplaybackenabled.json": {
       "file_path": "documentation/Photos/phasseteditoperation/setlivephotovideoplaybackenabled.md",
-      "hash": "ac6fb378f874714202d30bc35072c7ea9279db7fba4018a0de63060c37f08319"
+      "hash": "10e8dbd2b63f0105b3c7bb2b6feb55ed9044e052a284c68ee0138757a6875b1e"
     },
     "https://developer.apple.com/tutorials/data/documentation/photos/phassetextendedmetadata.json": {
       "file_path": "documentation/Photos/phassetextendedmetadata.md",
-      "hash": "b7007b69d38715277f9b81522d6b2ed5362dbf4ffa8993cd54618ffec03310b6"
+      "hash": "f6d77cce0aac17a20613d125b186703e207af69937c2d712c3c7bdb3bf245c15"
     },
     "https://developer.apple.com/tutorials/data/documentation/photos/phassetextendedmetadata/caption.json": {
       "file_path": "documentation/Photos/phassetextendedmetadata/caption.md",
@@ -3670,7 +3670,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/photos/phassetextendedmetadata/timezone.json": {
       "file_path": "documentation/Photos/phassetextendedmetadata/timezone.md",
-      "hash": "51f87454a9349f9821ff459842b6bb67aef2177ac79e059dbb8cfd32fa690478"
+      "hash": "17d85b56133500f68d9ff1d66b81c10cc5be66f9156a285cb50632d5c5d0ea8a"
     },
     "https://developer.apple.com/tutorials/data/documentation/photos/phassetimageprogresshandler.json": {
       "file_path": "documentation/Photos/phassetimageprogresshandler.md",

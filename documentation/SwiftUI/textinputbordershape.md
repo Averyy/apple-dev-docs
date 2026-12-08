@@ -30,6 +30,9 @@ struct TextInputBorderShape
   A capsule shape.
 - [static var roundedRectangle: TextInputBorderShape](./textinputbordershape/roundedrectangle.md)
   A rounded rectangle shape.
+### Resolving the shape from the environment
+- [static var textInputBorder: TextInputBorderShape](./shape/textinputborder.md)
+  A shape that defers to the environment to determine the resolved text input border shape.
 
 ## Relationships
 

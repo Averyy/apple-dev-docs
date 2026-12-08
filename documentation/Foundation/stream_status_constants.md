@@ -29,7 +29,7 @@ These constants indicate the current status of a stream. They are returned by [`
 
 ### Constants
 - [Stream.Status](./stream/status.md)
-  The type declared for the constants listed in doc:stream/stream_status_constants.
+  The type declared for the constants listed in [Stream Status Constants](./stream_status_constants.md).
 - [Stream.Event](./stream/event.md)
   Describes the constants that may be sent to the delegate as a bit field in the second parameter of [`stream(_:handle:)`](./streamdelegate/stream%28_,handle%29.md) to specify the kind of stream event.
 - [struct StreamNetworkServiceTypeValue](./streamnetworkservicetypevalue.md)

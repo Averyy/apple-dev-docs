@@ -35,7 +35,9 @@ Specify `com.apple.configuration.webcontent-filter.plugin` as the declaration ty
 | Allowed in user scope | N/A |
 | Apply | Multiple configurations are applied separately |
 
-### Configuration example
+### Configuration examples
+
+**Plugin bundle**:
 
 This configuration sets up a web content filter using a Network Extension plugin bundle.
 
@@ -49,6 +51,29 @@ This configuration sets up a web content filter using a Network Extension plugin
         "PluginBundleID": "com.example.contentfilter",
         "ServerAddress": "filter.example.com",
         "ContentFilterUUID": "A1B2C3D4-E5F6-7890-ABCD-EF1234567890"
+    }
+}
+```
+
+**Socket filter in macOS**:
+
+This configuration enables socket filtering, identifying the data provider by its bundle ID and designated requirement.
+
+```json
+{
+    "Type": "com.apple.configuration.webcontent-filter.plugin",
+    "Identifier": "7C1D2E3F-4A5B-4C6D-8E9F-0A1B2C3D4E5F",
+    "ServerToken": "9B8A7C6D-5E4F-4A3B-9C2D-1E0F9A8B7C6D",
+    "Payload": {
+        "VisibleName": "Content Filter (System Extension)",
+        "PluginBundleID": "com.example.contentfilter",
+        "ContentFilterUUID": "A1B2C3D4-E5F6-7890-ABCD-EF1234567890",
+        "Filter": {
+            "Sockets": {
+                "Enabled": true,
+                "ProviderComposedIdentifier": "com.example.contentfilter.dataprovider {identifier \"com.example.contentfilter.dataprovider\" and anchor apple generic and certificate leaf[subject.OU] = \"ABCDE12345\"}"
+            }
+        }
     }
 }
 ```
@@ -103,12 +128,12 @@ This configuration sets up a web content filter using a Network Extension plugin
   The declaration to configure app settings.
 - [object AudioAccessorySettings](./audioaccessorysettings.md)
   The declaration to configure audio accessory settings.
+- [object BatterySettings](./batterysettings.md)
+  The declaration to configure battery settings.
 - [object ContentCaching](./contentcaching.md)
   The declaration to configure the Content Caching service.
 - [object DiskManagementSettings](./diskmanagementsettings.md)
   The declaration to configure disk management settings on the device.
-- [object ExtensibleSSO](./extensiblesso.md)
-  The declaration to configure Extensible Single Sign-On.
 
 
 ---

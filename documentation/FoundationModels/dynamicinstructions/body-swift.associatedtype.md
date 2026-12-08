@@ -29,8 +29,7 @@ associatedtype Body : DynamicInstructions
   The content of the dynamic instructions.
 - [DynamicInstructions.ForEach](./foreach.md)
   A shorthand for producing content for each element of a collection.
-- [DynamicInstructions.SessionProperty](./sessionproperty.md)
-  A property wrapper that provides access to a session property within dynamic instructions.
+- [DynamicInstructions.Group](./group.md)
 
 
 ---

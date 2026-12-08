@@ -39,13 +39,13 @@ The bounds of the line as specified by the type and options, such that the coord
 ### Related Documentation
 - [struct CTLineBoundsOptions](./ctlineboundsoptions.md)
   Options for getting the bounds of a line of text.
-### Measuring the Glyph Run
-- [func CTRunGetTypographicBounds(CTRun, CFRange, UnsafeMutablePointer<CGFloat>?, UnsafeMutablePointer<CGFloat>?, UnsafeMutablePointer<CGFloat>?) -> Double](./ctrungettypographicbounds%28_,_,_,_,_%29.md)
-  Gets the typographic bounds of the run.
-- [func CTRunGetImageBounds(CTRun, CGContext?, CFRange) -> CGRect](./ctrungetimagebounds%28_,_,_%29.md)
-  Calculates the image bounds for a glyph range.
-- [func CTRunGetBaseAdvancesAndOrigins(CTRun, CFRange, UnsafeMutablePointer<CGSize>?, UnsafeMutablePointer<CGPoint>?)](./ctrungetbaseadvancesandorigins%28_,_,_,_%29.md)
-  Copies a range of base advances and origins into user-provided buffers.
+### Measuring Lines
+- [func CTLineGetImageBounds(CTLine, CGContext?) -> CGRect](./ctlinegetimagebounds%28_,_%29.md)
+  Calculates the image bounds for a line.
+- [func CTLineGetTypographicBounds(CTLine, UnsafeMutablePointer<CGFloat>?, UnsafeMutablePointer<CGFloat>?, UnsafeMutablePointer<CGFloat>?) -> Double](./ctlinegettypographicbounds%28_,_,_,_%29.md)
+  Calculates the typographic bounds of a line.
+- [func CTLineGetTrailingWhitespaceWidth(CTLine) -> Double](./ctlinegettrailingwhitespacewidth%28_%29.md)
+  Returns the trailing whitespace width for a line.
 
 
 ---

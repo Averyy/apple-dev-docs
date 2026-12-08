@@ -33,6 +33,8 @@ static func response(entryID: String? = nil, action: LanguageModelExecutorGenera
   A tool-calls event addressed to a transcript entry.
 - [static func reasoning(entryID: String?, action: LanguageModelExecutorGenerationChannel.Reasoning.Action) -> LanguageModelExecutorGenerationChannel.Event](./reasoning%28entryid,action%29.md)
   A reasoning event addressed to a transcript entry.
+- [static func data(entryID: String?, action: LanguageModelExecutorGenerationChannel.DataEntry.Action) -> LanguageModelExecutorGenerationChannel.Event](./data%28entryid,action%29.md)
+  A data-entry event addressed to a transcript entry.
 
 
 ---

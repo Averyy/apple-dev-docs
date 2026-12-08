@@ -121,6 +121,10 @@ This configuration sets various privacy permission defaults for several apps.
                     "Microphone": "Allow",
                     "Location": "WhileUsing",
                     "LocationAccuracy": "Precise"
+                },
+                "com.example.finance {identifier \"com.example.finance\" and anchor apple generic and certificate leaf[subject.OU] = \"ABCDE12345\" and (certificate 1[field.1.2.840.113635.100.6.2.6] exists or info[CFBundleShortVersionString] >= \"2.0\")}": {
+                    "OrganizationJustification": "This app scans receipts and checks for \"approved\" vendors.",
+                    "Camera": "Allow"
                 }
             }
         }
@@ -433,14 +437,14 @@ This configuration prevents all WebClips from running on macOS.
   The declaration to configure a managed app.
 - [object AudioAccessorySettings](./audioaccessorysettings.md)
   The declaration to configure audio accessory settings.
+- [object BatterySettings](./batterysettings.md)
+  The declaration to configure battery settings.
 - [object ContentCaching](./contentcaching.md)
   The declaration to configure the Content Caching service.
 - [object DiskManagementSettings](./diskmanagementsettings.md)
   The declaration to configure disk management settings on the device.
 - [object ExtensibleSSO](./extensiblesso.md)
   The declaration to configure Extensible Single Sign-On.
-- [object ExternalIntelligenceSettings](./externalintelligencesettings.md)
-  The declaration to configure External Intelligence Integrations settings.
 
 
 ---

@@ -4,6 +4,8 @@
 **Kind**: property  
 **Role**: Instance Property
 
+The nonce to use when requesting a CSR for the node’s operational certificate.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -22,6 +24,12 @@ var csrNonce: Data? { get set }
 ```objc
 @property (nonatomic, copy, nullable) NSData * csrNonce;
 ```
+
+## Discussion
+
+If nil, a random nonce will be generated automatically.
+
+If not nil, must be 32 bytes of data.
 
 
 ---

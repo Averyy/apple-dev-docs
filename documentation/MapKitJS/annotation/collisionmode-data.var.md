@@ -9,7 +9,7 @@ A static property that allows you to access the annotation’s collision mode en
 **Availability**:
 - MapKit JS 5.0+ - Deprecated in 6.0
 
-> **Deprecated**: Please use mapkit.AnnotationCollisionMode instead.
+> **Deprecated**: Use [`AnnotationCollisionMode`](../mapkit/annotationcollisionmode.md) instead.
 
 ## Declaration
 

@@ -64,6 +64,9 @@ A failure can occur when the system attempts to retrieve the data. For example, 
   Attempts to load an instance of the type you specify from the item provider.
 - [func loadTransferable<T>(type: T.Type, completionHandler: (Result<T?, any Error>) -> Void) -> Progress](./photospickeritem/loadtransferable%28type,completionhandler%29.md)
   Attempts to load an instance of the type you specify from the item provider, with a completion handler.
+### Instance Methods
+- [func requestThumbnailImageURL(preferredSize: PHPickerThumbnailSize, resultHandler: (Result<URL, any Error>) -> Void)](./photospickeritem/requestthumbnailimageurl%28preferredsize,resulthandler%29.md)
+  Returns a thumbnail using the provided `PHPickerThumbnailSize`.
 
 ## Relationships
 

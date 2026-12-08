@@ -24,16 +24,14 @@ func value<Value>(_ type: Value.Type = Value.self) throws -> Value where Value :
 ## See Also
 
 ### Accessing the content
+- [var generatedContent: GeneratedContent](./generatedcontent.md)
+  A representation of this instance.
 - [var kind: GeneratedContent.Kind](./kind-swift.property.md)
   The representation of the generated content.
 - [GeneratedContent.Kind](./kind-swift.enum.md)
   A representation of the different types of content that can be stored in generated content.
 - [func value(_:forProperty:)](./value%28_,forproperty%29.md)
   Reads a concrete generable type from a named property.
-- [var isComplete: Bool](./iscomplete.md)
-  A Boolean value that indicates whether the generated content is complete.
-- [var generatedContent: GeneratedContent](./generatedcontent.md)
-  A representation of this instance.
 - [var jsonString: String](./jsonstring.md)
   A JSON string representation of the generated content.
 - [var debugDescription: String](./debugdescription.md)

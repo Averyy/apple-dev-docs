@@ -22,6 +22,10 @@ class CPInformationTemplate
 @interface CPInformationTemplate : CPTemplate
 ```
 
+## Mentions
+
+- [Configuring your app’s navigation bar content](./configuring-your-apps-navigation-bar-content.md)
+
 ## Overview
 
 An information template displays a list of items, and up to three actions the user can perform.

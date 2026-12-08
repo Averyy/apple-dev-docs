@@ -21,6 +21,20 @@ The element type of a dictionary: a tuple containing an individual key-value pai
 typealias Element = (key: Key, value: Value)
 ```
 
+## See Also
+
+### Supporting Types
+- [Dictionary.Keys](./keys-swift.struct.md)
+  A view of a dictionary’s keys.
+- [Dictionary.Values](./values-swift.struct.md)
+  A view of a dictionary’s values.
+- [Dictionary.Index](./index.md)
+  The position of a key-value pair in a dictionary.
+- [Dictionary.Indices](./indices.md)
+  A type that represents the indices that are valid for subscripting the collection, in ascending order.
+- [Dictionary.Iterator](./iterator.md)
+  An iterator over the members of a `Dictionary<Key, Value>`.
+
 
 ---
 

@@ -35,6 +35,14 @@ enum EdgeTreatment
 - [Sendable](../../Swift/sendable.md)
 - [SendableMetatype](../../Swift/sendablemetatype.md)
 
+## See Also
+
+### Enumerations
+- [ImmersiveDynamicMask.ControlPointInterpolation](./controlpointinterpolation-swift.enum.md)
+  A value that represents the interpolation method used while processing the control points.
+- [ImmersiveDynamicMask.StereoRelation](./stereorelation-swift.enum.md)
+  A value that determines how the left mask relates to the right, or vice versa.
+
 
 ---
 

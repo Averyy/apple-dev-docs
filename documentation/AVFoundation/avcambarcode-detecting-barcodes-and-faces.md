@@ -2,7 +2,7 @@
 
 **Framework**: AVFoundation  
 **Role**: Sample Code  
-**Download**: [AVCamBarcodeDetectingBarcodesAndFaces.zip](https://docs-assets.developer.apple.com/published/306f40997d58/AVCamBarcodeDetectingBarcodesAndFaces.zip)
+**Download**: [AVCamBarcodeDetectingBarcodesAndFaces.zip](https://docs-assets.developer.apple.com/published/a0ea587878c2/AVCamBarcodeDetectingBarcodesAndFaces.zip)
 
 Identify machine readable codes or faces by using the camera.
 
@@ -10,7 +10,7 @@ Identify machine readable codes or faces by using the camera.
 - iOS 15.0+
 - iPadOS 15.0+
 - Mac Catalyst 15.0+
-- Xcode 16.0+
+- Xcode 27.0+
 
 ## Overview
 

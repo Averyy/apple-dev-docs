@@ -7,11 +7,11 @@
 An intent schema that removes a piece of video content from a person’s watchlist in the TV app.
 
 **Availability**:
-- iOS 27.3+ (Beta)
-- iPadOS 27.3+ (Beta)
-- Mac Catalyst 27.3+ (Beta)
-- tvOS 27.3+ (Beta)
-- visionOS 27.3+ (Beta)
+- iOS 27.3+
+- iPadOS 27.3+
+- Mac Catalyst 27.3+
+- tvOS 27.3+
+- visionOS 27.3+
 
 ## Declaration
 

@@ -57,6 +57,8 @@ let redCase = colorEnum.makeCase("red") // Matches `Color.red`.
 - [Encodable](../Swift/encodable.md)
 - [Equatable](../Swift/equatable.md)
 - [Escapable](../Swift/escapable.md)
+- [IntentValueExpectation](./intentvalueexpectation.md)
+- [ResolvableIntentValueExpectation](./resolvableintentvalueexpectation.md)
 - [Sendable](../Swift/sendable.md)
 - [SendableMetatype](../Swift/sendablemetatype.md)
 

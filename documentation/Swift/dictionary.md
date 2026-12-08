@@ -194,9 +194,19 @@ Bridging from `NSDictionary` to `Dictionary` first calls the `copy(with:)` metho
   Returns a random element of the collection.
 - [func randomElement<T>(using: inout T) -> Self.Element?](./dictionary/randomelement%28using%29.md)
   Returns a random element of the collection, using the given generator as a source for randomness.
+- [var indices: DefaultIndices<Self>](./dictionary/indices-swift.property.md)
+  The indices that are valid for subscripting the collection, in ascending order.
 ### Adding Keys and Values
 - [func updateValue(Value, forKey: Key) -> Value?](./dictionary/updatevalue%28_,forkey%29.md)
   Updates the value stored in the dictionary for the given key, or adds a new key-value pair if the key does not exist.
+- [func merge<S, E>(S, uniquingKeysWith: (Value, Value) throws(E) -> Value) throws(E)](./dictionary/merge%28_,uniquingkeyswith%29-84ffe.md)
+  Merges the key-value pairs in the given sequence into the dictionary, using a combining closure to determine the value for any duplicate keys.
+- [func merge<E>([Key : Value], uniquingKeysWith: (Value, Value) throws(E) -> Value) throws(E)](./dictionary/merge%28_,uniquingkeyswith%29-1u8be.md)
+  Merges the given dictionary into this dictionary, using a combining closure to determine the value for any duplicate keys.
+- [func merging<S, E>(S, uniquingKeysWith: (Value, Value) throws(E) -> Value) throws(E) -> [Key : Value]](./dictionary/merging%28_,uniquingkeyswith%29-6cztu.md)
+  Creates a dictionary by merging key-value pairs in a sequence into the dictionary, using a combining closure to determine the value for duplicate keys.
+- [func merging<E>([Key : Value], uniquingKeysWith: (Value, Value) throws(E) -> Value) throws(E) -> [Key : Value]](./dictionary/merging%28_,uniquingkeyswith%29-4vrqz.md)
+  Creates a dictionary by merging the given dictionary into this dictionary, using a combining closure to determine the value for duplicate keys.
 - [func reserveCapacity(Int)](./dictionary/reservecapacity%28_%29.md)
   Reserves enough space to store the specified number of key-value pairs.
 ### Removing Keys and Values
@@ -213,6 +223,8 @@ Bridging from `NSDictionary` to `Dictionary` first calls the `copy(with:)` metho
   Returns a Boolean value indicating whether two values are equal.
 - [static func != (borrowing Self, borrowing Self) -> Bool](./dictionary/noteq%28_,_%29.md)
   Returns a Boolean value indicating whether two values are not equal.
+- [func isTriviallyIdentical(to: Dictionary<Key, Value>) -> Bool](./dictionary/istriviallyidentical%28to%29.md)
+  Returns a boolean value indicating whether this dictionary is identical to `other`.
 ### Iterating over Keys and Values
 - [func forEach((Self.Element) throws -> Void) rethrows](./dictionary/foreach%28_%29.md)
   Calls the given closure on each element in the sequence in the same order as a `for`-`in` loop.
@@ -292,6 +304,10 @@ Bridging from `NSDictionary` to `Dictionary` first calls the `copy(with:)` metho
   A type that represents the indices that are valid for subscripting the collection, in ascending order.
 - [Dictionary.Iterator](./dictionary/iterator.md)
   An iterator over the members of a `Dictionary<Key, Value>`.
+- [Dictionary.Element](./dictionary/element.md)
+  The element type of a dictionary: a tuple containing an individual key-value pair.
+### Converting Between Dictionaries and Create ML Types
+- [init?(from: MLDataValue.DictionaryType)](./dictionary/init%28from%29-5zhfu.md)
 ### Creating a Dictionary from an Attribute Container
 - [init<S>(AttributeContainer, including: S.Type) throws](./dictionary/init%28_,including%29-7afz2.md)
 - [init<S>(AttributeContainer, including: KeyPath<AttributeScopes, S.Type>) throws](./dictionary/init%28_,including%29-8ls7v.md)
@@ -301,20 +317,6 @@ Bridging from `NSDictionary` to `Dictionary` first calls the `copy(with:)` metho
   Creates a dictionary initialized with a dictionary literal.
 - [var hashValue: Int](./dictionary/hashvalue.md)
   The hash value.
-### Instance Methods
-- [func isTriviallyIdentical(to: Dictionary<Key, Value>) -> Bool](./dictionary/istriviallyidentical%28to%29.md)
-  Returns a boolean value indicating whether this dictionary is identical to `other`.
-- [func merge<E>([Key : Value], uniquingKeysWith: (Value, Value) throws(E) -> Value) throws(E)](./dictionary/merge%28_,uniquingkeyswith%29-1u8be.md)
-  Merges the given dictionary into this dictionary, using a combining closure to determine the value for any duplicate keys.
-- [func merge<S, E>(S, uniquingKeysWith: (Value, Value) throws(E) -> Value) throws(E)](./dictionary/merge%28_,uniquingkeyswith%29-84ffe.md)
-  Merges the key-value pairs in the given sequence into the dictionary, using a combining closure to determine the value for any duplicate keys.
-- [func merging<E>([Key : Value], uniquingKeysWith: (Value, Value) throws(E) -> Value) throws(E) -> [Key : Value]](./dictionary/merging%28_,uniquingkeyswith%29-4vrqz.md)
-  Creates a dictionary by merging the given dictionary into this dictionary, using a combining closure to determine the value for duplicate keys.
-- [func merging<S, E>(S, uniquingKeysWith: (Value, Value) throws(E) -> Value) throws(E) -> [Key : Value]](./dictionary/merging%28_,uniquingkeyswith%29-6cztu.md)
-  Creates a dictionary by merging key-value pairs in a sequence into the dictionary, using a combining closure to determine the value for duplicate keys.
-### Type Aliases
-- [Dictionary.Element](./dictionary/element.md)
-  The element type of a dictionary: a tuple containing an individual key-value pair.
 ### Default Implementations
 - [Collection Implementations](./dictionary/collection-implementations.md)
 - [CustomDebugStringConvertible Implementations](./dictionary/customdebugstringconvertible-implementations.md)
@@ -350,17 +352,11 @@ Bridging from `NSDictionary` to `Dictionary` first calls the `copy(with:)` metho
 
 ## See Also
 
-### Standard Library
-- [struct Int](./int.md)
-  A signed integer value type.
-- [struct Double](./double.md)
-  A double-precision (64-bit), floating-point value type.
-- [struct String](./string.md)
-  A Unicode string value that is a collection of characters.
+### Arrays and Dictionaries
 - [struct Array](./array.md)
   An ordered, random-access collection.
-- [Swift Standard Library](./swift-standard-library.md)
-  Solve complex problems and write high-performance, readable code.
+- [struct InlineArray](./inlinearray.md)
+  A fixed-size array.
 
 
 ---

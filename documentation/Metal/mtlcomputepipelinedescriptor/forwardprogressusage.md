@@ -30,6 +30,14 @@ Metal resolves scheduling automatically when either this value is [`MTLForwardPr
 
 The default value is [`MTLForwardProgressUsage.automatic`](../mtlforwardprogressusage/automatic.md).
 
+## See Also
+
+### Configuring compute pass progress settings
+- [var contentionRelief: MTLContentionRelief](./contentionrelief.md)
+  A contention relief strategy the compiler applies to the pipeline.
+- [var optimizeForPersistentKernel: Bool](./optimizeforpersistentkernel.md)
+  A Boolean value that indicates whether Metal tunes the pipeline for persistent threads.
+
 
 ---
 

@@ -29,9 +29,11 @@ class MTRColorControlClusterStepSaturationParams
 - [var optionsMask: NSNumber](./mtrcolorcontrolclusterstepsaturationparams/optionsmask.md)
 - [var optionsOverride: NSNumber](./mtrcolorcontrolclusterstepsaturationparams/optionsoverride.md)
 - [var serverSideProcessingTimeout: NSNumber?](./mtrcolorcontrolclusterstepsaturationparams/serversideprocessingtimeout.md)
+  Controls how much time, in seconds, we will allow for the server to process the command.
 - [var stepMode: NSNumber](./mtrcolorcontrolclusterstepsaturationparams/stepmode.md)
 - [var stepSize: NSNumber](./mtrcolorcontrolclusterstepsaturationparams/stepsize.md)
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrcolorcontrolclusterstepsaturationparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 - [var transitionTime: NSNumber](./mtrcolorcontrolclusterstepsaturationparams/transitiontime.md)
 
 ## Relationships

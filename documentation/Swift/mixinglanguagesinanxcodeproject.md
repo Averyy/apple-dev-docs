@@ -20,7 +20,7 @@ Before you run the sample code project in Xcode, ensure you’re using macOS 14.
 
 ## See Also
 
-### Language Interoperability with C++
+### Language interoperability with C++
 - [Calling APIs Across Language Boundaries](./callingapisacrosslanguageboundaries.md)
   Use a variety of C++ APIs in Swift – and vice-versa – across multiple targets and frameworks in an Xcode project.
 

@@ -590,19 +590,19 @@
     },
     "https://developer.apple.com/documentation/livecommunicationkit/liveassistancerequesterpresenceobserving": {
       "file_path": "documentation/LiveCommunicationKit/liveassistancerequesterpresenceobserving.md",
-      "hash": "f3d5c7e0bb53ab4521c37fb1231efeddd849732f7529ce93ba639bd2860438dc"
+      "hash": "acf4ce0abf744f60f366fcd8d8779a81609e05f1118ad2fa36d774fd10d5b9d4"
     },
     "https://developer.apple.com/documentation/livecommunicationkit/liveassistancerequesterpresenceobserving/requestcalldidend(_:)": {
       "file_path": "documentation/LiveCommunicationKit/liveassistancerequesterpresenceobserving/requestcalldidend(_).md",
-      "hash": "ae41e2a446f9adb1fb3a295bc4a3aa559ac48df3d3b1685c791a273e3ea86416"
+      "hash": "36984483934f331d98eae91498ac6c697f91f08e9fe5cb4e4b39808aa84d4c7c"
     },
     "https://developer.apple.com/documentation/livecommunicationkit/liveassistancerequesterpresenceobserving/requesterdidleave(_:)": {
       "file_path": "documentation/LiveCommunicationKit/liveassistancerequesterpresenceobserving/requesterdidleave(_).md",
-      "hash": "4cd6c64efb099e6905e1b8dc39a7ffe4682abf1e6e5b0652d867a6fd3ed27335"
+      "hash": "db6afed3e8fcdbb1e210f2025e1878642c721e010b7a5fae9b097f198181c965"
     },
     "https://developer.apple.com/documentation/livecommunicationkit/liveassistancerequesterpresenceobserving/requesterdidrejoin(_:)": {
       "file_path": "documentation/LiveCommunicationKit/liveassistancerequesterpresenceobserving/requesterdidrejoin(_).md",
-      "hash": "af594a8f51575797d4b39456ba3c7fe4e6864ed6825d02c895afface74072a8b"
+      "hash": "17259aeaf1c6b8caf4db3782b2abb9a417bc009de6e2ad08c89d7bcb459c9d7b"
     },
     "https://developer.apple.com/documentation/livecommunicationkit/liveassistancerequesterror": {
       "file_path": "documentation/LiveCommunicationKit/liveassistancerequesterror.md",
@@ -1374,19 +1374,19 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/livecommunicationkit/liveassistancerequesterpresenceobserving.json": {
       "file_path": "documentation/LiveCommunicationKit/liveassistancerequesterpresenceobserving.md",
-      "hash": "f3d5c7e0bb53ab4521c37fb1231efeddd849732f7529ce93ba639bd2860438dc"
+      "hash": "acf4ce0abf744f60f366fcd8d8779a81609e05f1118ad2fa36d774fd10d5b9d4"
     },
     "https://developer.apple.com/tutorials/data/documentation/livecommunicationkit/liveassistancerequesterpresenceobserving/requestcalldidend(_:).json": {
       "file_path": "documentation/LiveCommunicationKit/liveassistancerequesterpresenceobserving/requestcalldidend(_).md",
-      "hash": "ae41e2a446f9adb1fb3a295bc4a3aa559ac48df3d3b1685c791a273e3ea86416"
+      "hash": "36984483934f331d98eae91498ac6c697f91f08e9fe5cb4e4b39808aa84d4c7c"
     },
     "https://developer.apple.com/tutorials/data/documentation/livecommunicationkit/liveassistancerequesterpresenceobserving/requesterdidleave(_:).json": {
       "file_path": "documentation/LiveCommunicationKit/liveassistancerequesterpresenceobserving/requesterdidleave(_).md",
-      "hash": "4cd6c64efb099e6905e1b8dc39a7ffe4682abf1e6e5b0652d867a6fd3ed27335"
+      "hash": "db6afed3e8fcdbb1e210f2025e1878642c721e010b7a5fae9b097f198181c965"
     },
     "https://developer.apple.com/tutorials/data/documentation/livecommunicationkit/liveassistancerequesterpresenceobserving/requesterdidrejoin(_:).json": {
       "file_path": "documentation/LiveCommunicationKit/liveassistancerequesterpresenceobserving/requesterdidrejoin(_).md",
-      "hash": "af594a8f51575797d4b39456ba3c7fe4e6864ed6825d02c895afface74072a8b"
+      "hash": "17259aeaf1c6b8caf4db3782b2abb9a417bc009de6e2ad08c89d7bcb459c9d7b"
     },
     "https://developer.apple.com/tutorials/data/documentation/livecommunicationkit/liveassistancerequesterror.json": {
       "file_path": "documentation/LiveCommunicationKit/liveassistancerequesterror.md",

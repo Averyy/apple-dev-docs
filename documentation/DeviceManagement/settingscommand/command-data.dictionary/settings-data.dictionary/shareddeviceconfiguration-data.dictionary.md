@@ -20,6 +20,8 @@ object SettingsCommand.Command.Settings.SharedDeviceConfiguration
 ## Topics
 
 ### Objects
+- [object SettingsCommand.Command.Settings.SharedDeviceConfiguration.AuthenticatedTemporarySession](./shareddeviceconfiguration-data.dictionary/authenticatedtemporarysession-data.dictionary.md)
+  A dictionary that contains settings for the Authenticated Guest Mode. When turned on, a user can log in with their Managed Apple Account during a temporary session. The system removes the session data when the user logs out.
 - [object SettingsCommand.Command.Settings.SharedDeviceConfiguration.AwaitUserConfiguration](./shareddeviceconfiguration-data.dictionary/awaituserconfiguration-data.dictionary.md)
   Enables the user configuration Setup Assistant workflow.
 - [object SettingsCommand.Command.Settings.SharedDeviceConfiguration.PasscodePolicy](./shareddeviceconfiguration-data.dictionary/passcodepolicy-data.dictionary.md)
@@ -27,6 +29,9 @@ object SettingsCommand.Command.Settings.SharedDeviceConfiguration
 
 ## Properties
 
+- `AuthenticatedTemporarySession` (SettingsCommand.Command.Settings.SharedDeviceConfiguration.AuthenticatedTemporarySession): A dictionary that contains settings for the Authenticated Guest Mode. When turned on, a user can log in with their Managed Apple Account during a temporary session. The system removes the session data when the user logs out.
+
+  Available: iOS 27.3+ | iPadOS 27.3+
 - `AwaitUserConfiguration` (SettingsCommand.Command.Settings.SharedDeviceConfiguration.AwaitUserConfiguration): If enabled, the Shared iPad device enters Setup Assistant after the user triggers a login. The MDM server has a chance to configure the device and user. After configuration, the server needs to send a [`User Configured`](../../../user-configured-command.md) command to the user channel to unblock the login. This feature requires the device to have network access during the login process.
 
   Available: iOS 17+ | iPadOS 17+

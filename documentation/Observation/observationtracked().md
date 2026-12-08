@@ -26,6 +26,12 @@ Synthesizes a property for accessors.
 
 The [Observation](./Observation.md) module uses this macro. Its use outside of the framework isn’t necessary.
 
+## See Also
+
+### Fine-tuning
+- [macro ObservationIgnored()](./observationignored%28%29.md)
+  Disables observation tracking of a property.
+
 
 ---
 

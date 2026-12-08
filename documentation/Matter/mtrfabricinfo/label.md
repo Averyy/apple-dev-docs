@@ -4,6 +4,8 @@
 **Kind**: property  
 **Role**: Instance Property
 
+The string label for the fabric.  May be empty.
+
 **Availability**:
 - iOS 16.5+
 - iPadOS 16.5+

@@ -11,6 +11,12 @@ Manage your app’s work and how it interacts with system services like Handoff 
 - [class UndoManager](./undomanager.md)
   A general-purpose recorder of operations that enables undo and redo.
 ### Progress
+- [class ProgressManager](./progressmanager.md)
+  An object that conveys ongoing progress to the user for a specified task.
+- [struct Subprogress](./subprogress.md)
+  Subprogress is used to establish parent-child relationship between two instances of `ProgressManager`.
+- [class ProgressReporter](./progressreporter.md)
+  ProgressReporter is a wrapper for ProgressManager that carries information about ProgressManager.
 - [protocol ProgressReporting](./progressreporting.md)
   An interface for objects that report progress using a single progress instance.
 - [class Progress](./progress.md)

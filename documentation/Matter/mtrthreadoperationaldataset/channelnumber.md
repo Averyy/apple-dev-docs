@@ -4,6 +4,8 @@
 **Kind**: property  
 **Role**: Instance Property
 
+The Thread network channel.  Always an unsigned 16-bit integer.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+

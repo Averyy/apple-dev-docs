@@ -19,6 +19,14 @@
 static var errorDomain: String { get }
 ```
 
+## See Also
+
+### Inspecting an error
+- [SHError.Code](./code.md)
+  Codes for the errors that Shazam produces.
+- [Error Constants](../error-constants.md)
+  Error code constants for framework operations.
+
 
 ---
 

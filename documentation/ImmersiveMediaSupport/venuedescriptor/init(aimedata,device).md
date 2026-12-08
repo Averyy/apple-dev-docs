@@ -24,6 +24,14 @@ init(aimeData: Data, device: (any MTLDevice)? = nil) async throws
 - `aimeData`: The Data that contains the venue descriptor to parse.
 - `device`: The Metal device to use when loading calibration meshes into memory.
 
+## See Also
+
+### Creating a venue descriptor
+- [init(device: (any MTLDevice)?)](./init%28device%29.md)
+  Creates an empty venue descriptor instance.
+- [convenience init(aimeURL: URL, device: (any MTLDevice)?) async throws](./init%28aimeurl,device%29.md)
+  Creates a venue descriptor instance from an AIME file.
+
 
 ---
 

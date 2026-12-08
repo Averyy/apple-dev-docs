@@ -28,8 +28,10 @@ class MTRTargetNavigatorClusterNavigateTargetParams
 ### Instance Properties
 - [var data: String?](./mtrtargetnavigatorclusternavigatetargetparams/data.md)
 - [var serverSideProcessingTimeout: NSNumber?](./mtrtargetnavigatorclusternavigatetargetparams/serversideprocessingtimeout.md)
+  Controls how much time, in seconds, we will allow for the server to process the command.
 - [var target: NSNumber](./mtrtargetnavigatorclusternavigatetargetparams/target.md)
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrtargetnavigatorclusternavigatetargetparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 
 ## Relationships
 

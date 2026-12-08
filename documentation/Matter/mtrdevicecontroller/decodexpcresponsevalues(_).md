@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Type Method
 
+Returns a decoded values object from a values object received from XPC for read, write and command interactions
+
 **Availability**:
 - iOS 16.0+
 - iPadOS 16.0+

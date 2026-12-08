@@ -113,6 +113,8 @@ You typically see `RegexComponentBuilder` as a parameter attribute for `Regex`- 
 ## See Also
 
 ### Builders
+- [protocol RegexComponent](../Swift/regexcomponent.md)
+  A type that represents a regular expression.
 - [struct AlternationBuilder](./alternationbuilder.md)
   A custom parameter attribute that constructs regular expression alternations from closures.
 

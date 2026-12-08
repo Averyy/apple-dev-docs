@@ -1,4 +1,4 @@
-# AssetsLibrary Constants
+# AssetsLibrary constants
 
 **Framework**: Assets Library  
 **Role**: API Collection
@@ -49,13 +49,13 @@
 - [ALAssetsLibraryErrorDomain](./alassetslibraryerrordomain.md)
   Constant used by [`NSError`](../Foundation/nserror.md) to distinguish errors belonging to the AssetsLibrary domain.
 - [ALErrorInvalidProperty](./alerrorinvalidproperty.md)
-  Value returned by `ALAsset/value(forProperty:)` if the property you tried to access is invalid.
+  Value returned by [`valueForProperty:`](./alasset/valueforproperty_.md) if the property you tried to access is invalid.
 
 ## See Also
 
 ### Reference
-- [AssetsLibrary Enumerations](./assetslibrary-enumerations.md)
-- [AssetsLibrary Data Types](./assetslibrary-data-types.md)
+- [AssetsLibrary enumerations](./assetslibrary-enumerations.md)
+- [AssetsLibrary data types](./assetslibrary-data-types.md)
 
 
 ---

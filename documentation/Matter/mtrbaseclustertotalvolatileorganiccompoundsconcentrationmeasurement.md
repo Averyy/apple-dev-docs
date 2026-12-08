@@ -27,6 +27,7 @@ class MTRBaseClusterTotalVolatileOrganicCompoundsConcentrationMeasurement
 
 ### Initializers
 - [init?(device: MTRBaseDevice, endpointID: NSNumber, queue: dispatch_queue_t)](./mtrbaseclustertotalvolatileorganiccompoundsconcentrationmeasurement/init%28device,endpointid,queue%29.md)
+  For all instance methods (reads, writes, commands) that take a completion, the completion will be called on the provided queue.
 ### Instance Methods
 - [func readAttributeAcceptedCommandList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclustertotalvolatileorganiccompoundsconcentrationmeasurement/readattributeacceptedcommandlist%28completion%29.md)
 - [func readAttributeAttributeList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclustertotalvolatileorganiccompoundsconcentrationmeasurement/readattributeattributelist%28completion%29.md)

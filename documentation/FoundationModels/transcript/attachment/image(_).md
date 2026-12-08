@@ -21,6 +21,12 @@ An attached image.
 case image(Transcript.ImageAttachment)
 ```
 
+## See Also
+
+### Multimedia attachments
+- [case data(Transcript.DataAttachment)](./data%28_%29.md)
+  An attached data payload identified by a content type identifier.
+
 
 ---
 

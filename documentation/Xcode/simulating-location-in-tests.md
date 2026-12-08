@@ -45,12 +45,15 @@ When testing your app’s location-handling logic, you don’t need to use [`CLL
 In your UI automation tests, update the simulated device location by setting the shared [`XCUIDevice`](../XCUIAutomation/xcuidevice.md) location to an instance of [`XCUILocation`](../XCUIAutomation/xcuilocation.md).
 
 ```swift
-import XCTest
+import Testing
+import XCUIAutomation
 import CoreLocation
 
-final class SampleAppTests: XCTestCase {
+@MainActor
+struct SampleAppTests {
 
-  func testExample() throws {
+  @Test
+  func example() {
     XCUIDevice.shared.location = XCUILocation(location: CLLocation(latitude: 37.334886, longitude: -122.008988))
 	// Launch your app and run the test.
   }

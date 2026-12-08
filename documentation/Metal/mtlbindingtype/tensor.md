@@ -24,6 +24,12 @@ case tensor
 MTLBindingTypeTensor
 ```
 
+## See Also
+
+### Mesh and machine-learning bindings
+- [MTLBindingType.objectPayload](./objectpayload.md)
+  A binding point for an object payload.
+
 
 ---
 

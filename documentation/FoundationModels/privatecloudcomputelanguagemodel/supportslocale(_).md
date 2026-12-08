@@ -27,7 +27,9 @@ Use this method over [`supportedLanguages`](./supportedlanguages.md) to check wh
 
 ## See Also
 
-### Handling language and locales
+### Inspecting model capabilities
+- [var contextSize: Int](./contextsize.md)
+  The maximum context size in tokens supported by the model.
 - [var supportedLanguages: Set<Locale.Language>](./supportedlanguages.md)
   Languages that the model supports.
 

@@ -46,6 +46,8 @@ Create attributed strings from existing content or raw text and apply the initia
   Creates an attributed string from Microsoft Word format data in the specified data object.
 - [init(URL: URL, options: [NSAttributedString.DocumentReadingOptionKey : Any], documentAttributes: AutoreleasingUnsafeMutablePointer<NSDictionary?>?) throws](./nsattributedstring/init%28url,options,documentattributes%29.md)
   Creates an attributed string from the contents of the specified URL.
+- [Document reading option keys](./document-reading-option-keys.md)
+  Keys for constructing an attributed string from data on disk.
 ### Creating from HTML
 - [class func loadFromHTML(request: URLRequest, options: [NSAttributedString.DocumentReadingOptionKey : Any], completionHandler: (NSAttributedString?, [NSAttributedString.DocumentAttributeKey : Any]?, (any Error)?) -> Void)](./nsattributedstring/loadfromhtml%28request,options,completionhandler%29.md)
   Creates an attributed string by converting the contents of the specified HTML URL request.

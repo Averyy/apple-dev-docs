@@ -50,7 +50,7 @@ The structure of UIKit apps is based on the Model-View-Controller (MVC) design p
 
 ### Build and organize your app with UIKit objects
 
-The UIKit and Foundation frameworks provide many of the basic types that you use to define your app’s model objects. UIKit provides a [`UIDocument`](./uidocument.md) object for organizing the data structures that belong in a disk-based file. The Foundation framework defines basic objects representing strings, numbers, arrays, and other data types. The [Swift Standard Library](../Swift/swift-standard-library.md) provides many of the same types available in the Foundation framework.
+The UIKit and Foundation frameworks provide many of the basic types that you use to define your app’s model objects. UIKit provides a [`UIDocument`](./uidocument.md) object for organizing the data structures that belong in a disk-based file. The Foundation framework defines basic objects representing strings, numbers, arrays, and other data types. The https://developer.apple.com/documentation/swift/swift-standard-library provides many of the same types available in the Foundation framework.
 
 UIKit provides controller objects to help you organize and move between your views. [`UIViewController`](./uiviewcontroller.md) is the basic controller object you subclass to manage and display a view. Implement common user interface designs with controllers like [`UINavigationController`](./uinavigationcontroller.md), [`UISplitViewController`](./uisplitviewcontroller.md), and [`UITabBarController`](./uitabbarcontroller.md). For more information, see [View controllers](./view-controllers.md).
 

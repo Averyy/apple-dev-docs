@@ -4,6 +4,8 @@
 **Kind**: func  
 **Role**: Function
 
+Resolve Matter attribute IDs into a descriptive string.
+
 **Availability**:
 - iOS 17.6+
 - iPadOS 17.6+
@@ -22,6 +24,10 @@ func MTRAttributeNameForID(_ clusterID: MTRClusterIDType, _ attributeID: MTRAttr
 ```c
 extern NSString *MTRAttributeNameForID(MTRClusterIDType clusterID, MTRAttributeIDType attributeID);
 ```
+
+## Discussion
+
+For unknown IDs, a string ‘<Unknown clusterID %d>’ (if the cluster ID is not known) or ‘<Unknown attributeID %d>’ (if the cluster ID is known but the attribute ID is not known) will be returned.
 
 
 ---

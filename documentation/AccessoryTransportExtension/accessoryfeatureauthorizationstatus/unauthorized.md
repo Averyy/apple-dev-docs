@@ -7,7 +7,7 @@
 A value that indicates your extension hasn’t authorized the feature.
 
 **Availability**:
-- iOS 27.3+ (Beta)
+- iOS 27.3+
 
 ## Declaration
 

@@ -34,10 +34,10 @@ You can use `@SessionState` as a property wrapper:
 
 ## Topics
 
-### Initializers
+### Creating session state
 - [init(wrappedValue: @autoclosure () -> Value)](./sessionstate/init%28wrappedvalue%29.md)
   Creates a session state with a closure providing the initial value.
-### Instance Properties
+### Getting the value
 - [var projectedValue: LanguageModelSession.SessionBinding<Value>](./sessionstate/projectedvalue.md)
   A binding to this state for passing to child components.
 - [var wrappedValue: Value](./sessionstate/wrappedvalue.md)
@@ -48,6 +48,19 @@ You can use `@SessionState` as a property wrapper:
 ### Conforms To
 - [Sendable](../../Swift/sendable.md)
 - [SendableMetatype](../../Swift/sendablemetatype.md)
+
+## See Also
+
+### Accessing session state
+- [LanguageModelSession.SessionProperty](./sessionproperty.md)
+  A property wrapper that provides access to properties from within profiles, dynamic instructions, and tools.
+- [LanguageModelSession.SessionBinding](./sessionbinding.md)
+  A property wrapper type that provides a binding to session state from a parent scope.
+- [class SessionPropertyValues](../sessionpropertyvalues.md)
+  A container for property values.
+- [protocol SessionPropertyKey](../sessionpropertykey.md)
+  A protocol for defining a custom session property key.
+- [macro SessionPropertyEntry()](../sessionpropertyentry%28%29.md)
 
 
 ---

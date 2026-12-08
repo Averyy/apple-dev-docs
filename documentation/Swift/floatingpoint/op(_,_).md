@@ -42,6 +42,18 @@ The `/` operator implements the division operation defined by the [IEEE 754 spec
 - `lhs`: The value to divide.
 - `rhs`: The value to divide `lhs` by.
 
+## See Also
+
+### Performing arithmetic
+- [static func + (Self, Self) -> Self](./plus%28_,_%29.md)
+  Adds two values and produces their sum, rounded to a representable value.
+- [static func - (Self, Self) -> Self](./minus%28_,_%29.md)
+  Subtracts one value from another and produces their difference, rounded to a representable value.
+- [static func - (Self) -> Self](./minus%28_%29.md)
+  Calculates the additive inverse of a value.
+- [static func * (Self, Self) -> Self](./star%28_,_%29.md)
+  Multiplies two values and produces their product, rounding to a representable value.
+
 
 ---
 

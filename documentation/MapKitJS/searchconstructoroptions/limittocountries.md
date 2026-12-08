@@ -4,7 +4,7 @@
 **Kind**: property  
 **Role**: Interface Property
 
-A string that constrains search results to within the provided countries.
+A string that constrains search results to within the provided countries or regions.
 
 **Availability**:
 - MapKit JS 5.49+

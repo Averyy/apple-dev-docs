@@ -5,7 +5,7 @@
 **Role**: Instance Method  
 **Required**: Yes
 
-Called when the user-facing Head Tracking state for this accessory changes (e.g. via Settings or Control Center).
+Notifies the handler when someone adjusts the system Head Tracking setting for the accessory.
 
 **Availability**:
 - iOS 27.0+
@@ -18,11 +18,13 @@ func headTrackingStateDidChange(isActive: Bool)
 
 ## Discussion
 
-Implementations should start or stop sampling the accessory’s IMU based on the new state.
+A person adjusts the system Head Tracking setting in Settings or Control Center.
+
+When `true`, sample the accessory’s head-tracking sensor and forward the samples through [`sendDataToAudioExtension(_:)`](../session/senddatatoaudioextension%28_%29.md). When `false`, stop sampling.
 
 ## Parameters
 
-- `isActive`: `true` when head tracking is enabled and the extension should stream IMU samples via `Session.sendDataToAudioExtension(_:)`; `false` when head tracking is disabled and the extension should stop sampling.
+- `isActive`: A value that indicates whether the system Head Tracking setting is on.
 
 
 ---

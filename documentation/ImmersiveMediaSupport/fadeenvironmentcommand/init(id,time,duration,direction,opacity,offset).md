@@ -28,6 +28,12 @@ init(id: Int, time: CMTime, duration: CMTime, direction: FadeEnvironmentCommand.
 - `opacity`: The fade opacity.
 - `offset`: The offset from the start time of this command.
 
+## See Also
+
+### Initializers
+- [init(from: any Decoder) throws](./init%28from%29.md)
+  Creates a `FadeEnvironmentCommand` instance from the specified decoder.
+
 
 ---
 

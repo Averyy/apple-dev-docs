@@ -35,7 +35,9 @@ class MTRServerEndpoint
 ### Instance Methods
 - [func addAccessGrant(MTRAccessGrant)](./mtrserverendpoint/addaccessgrant%28_%29.md)
 - [func addServerCluster(MTRServerCluster) -> Bool](./mtrserverendpoint/addservercluster%28_%29.md)
+  Add a server cluster to the endpoint.  This can only be done before the endpoint has been added to a controller.
 - [func removeAccessGrant(MTRAccessGrant)](./mtrserverendpoint/removeaccessgrant%28_%29.md)
+  Remove an access grant from the endpoint.
 
 ## Relationships
 

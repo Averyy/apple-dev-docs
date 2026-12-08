@@ -35,7 +35,7 @@ When writing, the new value replaces all entries except the leading instructions
 
 ## See Also
 
-### Accessing the transcript history
+### Modifying a transcript
 - [Transcript.HistoryView](./historyview.md)
   A mutable view into the conversational entries of a transcript.
 

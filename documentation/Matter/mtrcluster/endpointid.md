@@ -4,6 +4,8 @@
 **Kind**: property  
 **Role**: Instance Property
 
+The endpoint this cluster lives on.
+
 **Availability**:
 - iOS 17.4+
 - iPadOS 17.4+

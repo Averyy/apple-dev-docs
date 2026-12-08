@@ -73,6 +73,8 @@ struct Encoding
   A type that can represent a string as a collection of characters.
 - [String.Index](./index.md)
   A position of a character or code unit in a string.
+- [typealias CharacterView](./characterview.md)
+  A view of a string’s contents as a collection of characters.
 - [String.UnicodeScalarView](./unicodescalarview.md)
   A view of a string’s contents as a collection of Unicode scalar values.
 - [String.UTF16View](./utf16view.md)
@@ -81,6 +83,7 @@ struct Encoding
   A view of a string’s contents as a collection of UTF-8 code units.
 - [String.Iterator](./iterator.md)
   A type that provides the collection’s iteration interface and encapsulates its iteration state.
+- [typealias Output](./output.md)
 
 
 ---

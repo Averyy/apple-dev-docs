@@ -34,16 +34,16 @@ Your companion app pairs the accessory using [AccessorySetupKit](../AccessorySet
   A set of capabilities that an audio accessory supports.
 - [AccessoryControlDevice.Configuration](./accessorycontroldevice/configuration-swift.struct.md)
   The configuration for an accessory.
+### Spatial Audio
+- [class AudioAccessoryHeadTracking](./audioaccessoryheadtracking.md)
+  A class that forwards head-tracking sensor data from your audio accessory to the system’s Spatial Audio renderer.
+- [struct AccessorySensorUpdates](./accessorysensorupdates.md)
+  An asynchronous sequence of raw head-tracking sensor frames from a connected audio accessory.
 ### Errors
 - [AccessoryControlDevice.Error](./accessorycontroldevice/error.md)
   An error that occurs during audio accessory configuration operations.
-### Classes
-- [class AudioAccessoryHeadTracking](./audioaccessoryheadtracking.md)
-### Structures
-- [struct AccessorySensorUpdates](./accessorysensorupdates.md)
-  Subscribes to a stream of raw sensor data packets from a connected accessory.
-### Enumerations
 - [enum AudioAccessoryError](./audioaccessoryerror.md)
+  An error that occurs when the system can’t forward a frame of head-tracking sensor data to the Spatial Audio renderer.
 
 
 ---

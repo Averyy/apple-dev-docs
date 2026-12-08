@@ -2,7 +2,7 @@
   "hashes": {
     "https://developer.apple.com/documentation/AssetsLibrary": {
       "file_path": "documentation/AssetsLibrary/AssetsLibrary.md",
-      "hash": "d6096267bb65131890b837f3578fe1e4abc90df5c7204dad44d7fcde76d3f62c"
+      "hash": "61cedbd2f25bb153b2d44a65bf37692990b2353c42819eb3213bbf9d45924229"
     },
     "https://developer.apple.com/documentation/assetslibrary/al_deprecated": {
       "file_path": "documentation/AssetsLibrary/al_deprecated.md",
@@ -10,51 +10,51 @@
     },
     "https://developer.apple.com/documentation/assetslibrary/alasset": {
       "file_path": "documentation/AssetsLibrary/alasset.md",
-      "hash": "72deb4428c30ccd5a42874a87132821804f3190b96f408a375dedbb8a506b772"
+      "hash": "0d8e18abb7029d2ee7088174c3791c446c75b807597182a1ad7c8a59128a4711"
     },
     "https://developer.apple.com/documentation/assetslibrary/alasset/aspectratiothumbnail": {
       "file_path": "documentation/AssetsLibrary/alasset/aspectratiothumbnail.md",
-      "hash": "e921498afea12fa3f2a4bf5c7bb5bf996de77745203244b5c45e8e377032cb75"
+      "hash": "8db1614b5631614407a18d080613d03c5099b95eab00db207242ad5be160daad"
     },
     "https://developer.apple.com/documentation/assetslibrary/alasset/defaultrepresentation": {
       "file_path": "documentation/AssetsLibrary/alasset/defaultrepresentation.md",
-      "hash": "dc0f6f40aaf14ea884b6862b4946428a0d49f5cf56029d5701702334c54c78ee"
+      "hash": "845b9424cf7415e11966c43a0178a3b7469a319d89e3235ce0c16d68ed114970"
     },
     "https://developer.apple.com/documentation/assetslibrary/alasset/editable": {
       "file_path": "documentation/AssetsLibrary/alasset/editable.md",
-      "hash": "905b7bf873b885f77e994d868b4e826277ac69f7650cbefd8cfd75acbce50c29"
+      "hash": "95f053f1f3766d0c197c4d8c22151b42af6987550511f27c435b35e0a3f4597b"
     },
     "https://developer.apple.com/documentation/assetslibrary/alasset/originalasset": {
       "file_path": "documentation/AssetsLibrary/alasset/originalasset.md",
-      "hash": "c7d3aa3d8294fef304c5b6c6b810f2a0375201c2655cc9e5f06205ba42a7cbc6"
+      "hash": "468c1b2ce46031043a7628270e283a3cd340e4a74c27c742271afcc9f2956da3"
     },
     "https://developer.apple.com/documentation/assetslibrary/alasset/representationforuti:": {
       "file_path": "documentation/AssetsLibrary/alasset/representationforuti_.md",
-      "hash": "fe3a4026ff5cb76b3e48f568bee8a79b73b2f9d34e9493b48e6f3809611e7ca7"
+      "hash": "59d4eb0a5fb763f78a17f9e283d9b0091c931d7ab0d3631c4c8de12d17f9c28d"
     },
     "https://developer.apple.com/documentation/assetslibrary/alasset/setimagedata:metadata:completionblock:": {
       "file_path": "documentation/AssetsLibrary/alasset/setimagedata_metadata_completionblock_.md",
-      "hash": "1b398f3ec679478bff1763bdfc350b3489e14cefd291db56e0078510c6f817eb"
+      "hash": "05d451488de9b9fa5d3ee3a766069c2e94d0465dcf451b0fdff6c18015857a34"
     },
     "https://developer.apple.com/documentation/assetslibrary/alasset/setvideoatpath:completionblock:": {
       "file_path": "documentation/AssetsLibrary/alasset/setvideoatpath_completionblock_.md",
-      "hash": "b93649fbd712651863a3e929f4f53fddb32b8e5d0b8b4872732fd69e8c9230f4"
+      "hash": "0c929c1f3e3c088d48f06c95539be565a9aa513809ca032a1cc30dc39058fc04"
     },
     "https://developer.apple.com/documentation/assetslibrary/alasset/thumbnail": {
       "file_path": "documentation/AssetsLibrary/alasset/thumbnail.md",
-      "hash": "8a1728dd9f4a7d93db9bd3a139b04c10c47e4b4b95d20f455e716ea582e7c42b"
+      "hash": "1a439698727a8d142ec186705ee7f15cb48380f8c42408798e2d8fe2923ae3a7"
     },
     "https://developer.apple.com/documentation/assetslibrary/alasset/valueforproperty:": {
       "file_path": "documentation/AssetsLibrary/alasset/valueforproperty_.md",
-      "hash": "f490b53e6b26c88261569b2c8a326b8bd433d181c4d12e8ea4b14250cbe1d259"
+      "hash": "03d9a898ae8eac9594b29d45db43af6cbb83d218f8777831c839452a26e04a18"
     },
     "https://developer.apple.com/documentation/assetslibrary/alasset/writemodifiedimagedatatosavedphotosalbum:metadata:completionblock:": {
       "file_path": "documentation/AssetsLibrary/alasset/writemodifiedimagedatatosavedphotosalbum_metadata_completionblock_.md",
-      "hash": "91b15a75c15eb6d0ed3b0086bffe51bb490a144a85fc27f0d5d19d77e4844fa5"
+      "hash": "3ab1500f900f1f84158a9535373092b5baab02de80dc1fcfda56df6f33bff018"
     },
     "https://developer.apple.com/documentation/assetslibrary/alasset/writemodifiedvideoatpathtosavedphotosalbum:completionblock:": {
       "file_path": "documentation/AssetsLibrary/alasset/writemodifiedvideoatpathtosavedphotosalbum_completionblock_.md",
-      "hash": "070f1c88d0a7844c86a3312cd7e2cd1ed540b3998b4a101e02ce40d695f8052c"
+      "hash": "aaa5cc04b55f46c95b9afdd2528eff7e09cedd9fd5ad1576a68996116627b389"
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetlibrarydeletedassetgroupskey": {
       "file_path": "documentation/AssetsLibrary/alassetlibrarydeletedassetgroupskey.md",
@@ -74,39 +74,39 @@
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetorientation": {
       "file_path": "documentation/AssetsLibrary/alassetorientation.md",
-      "hash": "2b2da7ab2d9c0b70ee22e963372d468562329e2075eeadde299826e68dc616a2"
+      "hash": "030c95d85f9749c4cf0c1b101eb1dd7fe09f1fec4166c07c517b69c901904f87"
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetorientation/alassetorientationdown": {
       "file_path": "documentation/AssetsLibrary/alassetorientation/alassetorientationdown.md",
-      "hash": "bbf7274b70db228e45c50842f8be282766054163e092ca4c76f3f4420bfb8c5d"
+      "hash": "64ebfa98c24b6d37189f6a4844e3967a6316e836391694b676944e5acc050756"
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetorientation/alassetorientationdownmirrored": {
       "file_path": "documentation/AssetsLibrary/alassetorientation/alassetorientationdownmirrored.md",
-      "hash": "07d1f79e94e5f6dfeab4c96121900b830e70a7cc74e00c129d137ed48d6578a7"
+      "hash": "380ef7803a5c5ed3fe911061a37d814755c512ef6b6638dab37c0ec59063eca5"
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetorientation/alassetorientationleft": {
       "file_path": "documentation/AssetsLibrary/alassetorientation/alassetorientationleft.md",
-      "hash": "1868c8e78aaa1e900b51695cff0d6f6d2949641a1e8f6f8b5dc01f1b1709fd04"
+      "hash": "775f61de1bae0f5df3646c17fab553fd73845e7d5ea43915095d388a3d87eeb9"
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetorientation/alassetorientationleftmirrored": {
       "file_path": "documentation/AssetsLibrary/alassetorientation/alassetorientationleftmirrored.md",
-      "hash": "13629e16c90208cbc8fd21d04788ea1213b921a450c3485de274ba612ae19239"
+      "hash": "18f4b834566af103989f21029da19907e3db75462aad9b19baded371139ec566"
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetorientation/alassetorientationright": {
       "file_path": "documentation/AssetsLibrary/alassetorientation/alassetorientationright.md",
-      "hash": "d733f1dbd00084d8e0e97a1f96780b46cc88755a561e4b56120cfc5f1aa48b7b"
+      "hash": "1f43cb84a63953207bfbdc4b7e1539be06744864bebc4fd90e4602421595bf0b"
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetorientation/alassetorientationrightmirrored": {
       "file_path": "documentation/AssetsLibrary/alassetorientation/alassetorientationrightmirrored.md",
-      "hash": "fea775893cccd91cdcbedce3c833833c43ff2a44a43e3b69fd72142dc634183f"
+      "hash": "02f2493dcc5753a15dd554a0f4eec909bddbd0b2fc4a4e75ff8f612792d34963"
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetorientation/alassetorientationup": {
       "file_path": "documentation/AssetsLibrary/alassetorientation/alassetorientationup.md",
-      "hash": "102eede0cade83619966d7db793d63c3f067845aae3b887afc7f16366ef7fec6"
+      "hash": "003910e653c1153e49bf0268ece989192d198e85e3d52e721921fcf26b96505c"
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetorientation/alassetorientationupmirrored": {
       "file_path": "documentation/AssetsLibrary/alassetorientation/alassetorientationupmirrored.md",
-      "hash": "91f495a7e9c09b507c3d8baa192e3ccc7026df5ea3c8447a330048f095de9f4d"
+      "hash": "52bed616c09bce0481e140ec67f82d0f1be13b2344d235592f3fb6b20c6e2d0f"
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetpropertyasseturl": {
       "file_path": "documentation/AssetsLibrary/alassetpropertyasseturl.md",
@@ -118,7 +118,7 @@
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetpropertyduration": {
       "file_path": "documentation/AssetsLibrary/alassetpropertyduration.md",
-      "hash": "03d55ba006a9e80ad498e062db7c610a2aa8b6ab161bfe53e9c668d86332b878"
+      "hash": "38ae04f72f0b35c0c7358c8fb0400f017120d97ebd583b6981577e3bdf0da713"
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetpropertylocation": {
       "file_path": "documentation/AssetsLibrary/alassetpropertylocation.md",
@@ -134,7 +134,7 @@
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetpropertytype": {
       "file_path": "documentation/AssetsLibrary/alassetpropertytype.md",
-      "hash": "7e3f5c9687d9a49df9d357c637dc4b14353df940f44312dd879d78f927d82a09"
+      "hash": "7bd4ab4eb3169375b72129367c3f61aed27d8f4b9b11af903693b5fae82143ea"
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetpropertyurls": {
       "file_path": "documentation/AssetsLibrary/alassetpropertyurls.md",
@@ -142,111 +142,111 @@
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetrepresentation": {
       "file_path": "documentation/AssetsLibrary/alassetrepresentation.md",
-      "hash": "2b6d0d00821ef9be593dd30bf748c63d16319483c87a59742ea9bbbcbc966b30"
+      "hash": "003edd66f715bbd0ccd0b16e9775b21389513d78502b9b8cdc7421b352254150"
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetrepresentation/cgimagewithoptions:": {
       "file_path": "documentation/AssetsLibrary/alassetrepresentation/cgimagewithoptions_.md",
-      "hash": "a4019682aeec0731f40246e8903c466aca3ece0857a10d5b2d1c9c9eaeafe0a0"
+      "hash": "571388bc10e10d1289f4d741ea2e40d8c59de3075de86069f7eb5373aec3c7a9"
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetrepresentation/dimensions": {
       "file_path": "documentation/AssetsLibrary/alassetrepresentation/dimensions.md",
-      "hash": "66da4ccd291d894edcd3a81ce6e227e48fcf7d9e6cb08f39a5e621bab5126c1e"
+      "hash": "07be911e060d282b4df810acff226619f688a0eb88c1e4c9d5837eb3fabfd874"
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetrepresentation/filename": {
       "file_path": "documentation/AssetsLibrary/alassetrepresentation/filename.md",
-      "hash": "2a593c45f58e42786b62d587916bb50b1aed542d8838b9db63bd53d15601d6ce"
+      "hash": "1b12c3d6e0ee853deda07fddcabd0fb4830f62ab8ee6aa79e0213f26350cb555"
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetrepresentation/fullresolutionimage": {
       "file_path": "documentation/AssetsLibrary/alassetrepresentation/fullresolutionimage.md",
-      "hash": "f70a675835a56d174048f1c22fa1175f7c1dc94cd3272a48445b67f7157142b6"
+      "hash": "d4bc61def88a9effbb307a4f07e1fad0ead06843fb23a54896ea2d65fa9bd7ff"
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetrepresentation/fullscreenimage": {
       "file_path": "documentation/AssetsLibrary/alassetrepresentation/fullscreenimage.md",
-      "hash": "ce11d8b25306bb304179274e50d592da94ffdf4f34798cbbf1baf954c2adf989"
+      "hash": "858205861f2ae72ed983e19168a39b5fc6df499a216c50af9ab15fbc2d833b78"
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetrepresentation/getbytes:fromoffset:length:error:": {
       "file_path": "documentation/AssetsLibrary/alassetrepresentation/getbytes_fromoffset_length_error_.md",
-      "hash": "e1bd04be33e8dcbf26f3d019258d82a1e4e5ae2757d496fa2bbb3dd978b720f2"
+      "hash": "e26ab51e74a06114f890127721fecb3cbb27b81f2c00d4ad40608ab081cd44f0"
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetrepresentation/metadata": {
       "file_path": "documentation/AssetsLibrary/alassetrepresentation/metadata.md",
-      "hash": "523b0b67036ce2f21b2f1bed4314406e973b9f567f94ea37474251c7314a3246"
+      "hash": "78a7e81efdb740cbac6e94b2c2a2ef653e36cad3b82a0d00ab2c613c50fe6925"
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetrepresentation/orientation": {
       "file_path": "documentation/AssetsLibrary/alassetrepresentation/orientation.md",
-      "hash": "3fcbca495fb8d0455d51fe73b84df36c59fd2db17f45c13062d415f56e064593"
+      "hash": "24f70e05333b215058f4048688647066947c37140487daeea27d25795f5244dc"
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetrepresentation/scale": {
       "file_path": "documentation/AssetsLibrary/alassetrepresentation/scale.md",
-      "hash": "010b77ae6393440045b7e3d15739f40172dc625041e6870edbdbc6c4dc488dc4"
+      "hash": "880739f5dec47945cef51f74736153fd4aeb9002c95e29b72f4f2ad005bf4876"
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetrepresentation/size": {
       "file_path": "documentation/AssetsLibrary/alassetrepresentation/size.md",
-      "hash": "31049e1caadec8055be1bec162c46b82a0ad40717924f7aef355949d543d2333"
+      "hash": "005869d0512e6f1b23587046c7f95cf04f24e9b17570287e2b88830b5a77adf0"
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetrepresentation/url": {
       "file_path": "documentation/AssetsLibrary/alassetrepresentation/url.md",
-      "hash": "a91e532f88b2a5319c5fb799b2b1ccf45392256263e357482a69a9ff17e24c69"
+      "hash": "a4ae709600ed00bc8d4d1f442bff7935623be8807502560b00295ce3090cdef3"
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetrepresentation/uti": {
       "file_path": "documentation/AssetsLibrary/alassetrepresentation/uti.md",
-      "hash": "21744206458b03245341a4408e0af595f02a41ae038c52433a3dc447d4e71d13"
+      "hash": "f84491c14dccd6575ebf2230353efcf9915cdef016adcadecf5c4176942055d6"
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetsfilter": {
       "file_path": "documentation/AssetsLibrary/alassetsfilter.md",
-      "hash": "7613cb7c4fbbc8d4ab2bdbfad2c215a30b7e572bc8aa575be41ee2e8a7043fec"
+      "hash": "9e3e1bead1c90859c2fc6a4390a02de8d46540409d6a594bd1a3cac3aff0f721"
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetsfilter/allassets": {
       "file_path": "documentation/AssetsLibrary/alassetsfilter/allassets.md",
-      "hash": "8d2434289495b4a2849c3930c1477c8407f01040b7953c289692125a7dfd6941"
+      "hash": "9675ecd0ae497a8b73e84dd5dfd3e426069211e25f60e27b90d2c8e30ce937e0"
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetsfilter/allphotos": {
       "file_path": "documentation/AssetsLibrary/alassetsfilter/allphotos.md",
-      "hash": "95a67dfdfded94bce55f715ed269f80e5b5e5768f41cb3067a81a83be37ba0f4"
+      "hash": "9bd1ba0caaa61e282ecbdc607d2ee47a7be066de9fbeb4039231be3db45b2ff9"
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetsfilter/allvideos": {
       "file_path": "documentation/AssetsLibrary/alassetsfilter/allvideos.md",
-      "hash": "c408e5952fc4fb455d4ecdd8a1cec692340f844cb6e561f068d0fd77faf2f5f5"
+      "hash": "f1edeb334642e9ecf65681a9ffe2745730c7b89901c654eedf54386dd084d5b3"
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetsgroup": {
       "file_path": "documentation/AssetsLibrary/alassetsgroup.md",
-      "hash": "db6a9ee7f33cf4ecada4e83d37366f1c949103a5b2dddcac5de914bf4986a3d1"
+      "hash": "f93cc09b68c871dafa7da5f89871b7470cc5665159d1c7b103e2008e00b1d649"
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetsgroup/addasset:": {
       "file_path": "documentation/AssetsLibrary/alassetsgroup/addasset_.md",
-      "hash": "0d1821c56be48bae5d362d77ea1e3c4580d47ec289526f11149f18eca5c32b7f"
+      "hash": "886056ba531b360ca9c175891bba4e977c2efad13ca7284ae2b77e4eaf4423af"
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetsgroup/editable": {
       "file_path": "documentation/AssetsLibrary/alassetsgroup/editable.md",
-      "hash": "4d70c5715d7f90fbe74cfb794a24199321165c48b30437c58dc1c0db43da3816"
+      "hash": "6a3e0074abe8f351b5ec52df7bd72d4ecfbb36dfc0d00526ac96c34ad15cdefd"
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetsgroup/enumerateassetsatindexes:options:usingblock:": {
       "file_path": "documentation/AssetsLibrary/alassetsgroup/enumerateassetsatindexes_options_usingblock_.md",
-      "hash": "cf52b4b1a7c34fc706409fdb0501efd35f0898579ef72bd67064a318dd4ca08b"
+      "hash": "ad6423587375c0549f4c1a7905caea5f6543c1f9851619544cf1c7b048f7102a"
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetsgroup/enumerateassetsusingblock:": {
       "file_path": "documentation/AssetsLibrary/alassetsgroup/enumerateassetsusingblock_.md",
-      "hash": "f1a22246f9ec2d5e742edbfcf1429cdf02002d8e9565555bb2dd1e688189268b"
+      "hash": "fac736b97f1a0a2f93304e83311e8d7105faafda14fa2a8f16c49622050abb25"
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetsgroup/enumerateassetswithoptions:usingblock:": {
       "file_path": "documentation/AssetsLibrary/alassetsgroup/enumerateassetswithoptions_usingblock_.md",
-      "hash": "edbb18bb266dacb2fbe10a0584a26bf0bd93dded47a9b34a80d14f5d1c7fdc38"
+      "hash": "dc3b5e23d9dec9f5d1f756fd425774a2cb0ba9262556254d586278534a21ac09"
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetsgroup/numberofassets": {
       "file_path": "documentation/AssetsLibrary/alassetsgroup/numberofassets.md",
-      "hash": "cc0d0bc7fa46e80b3d77a736e4b293ebcf25be75f5ed3bd22fbbc3eac4856810"
+      "hash": "4cca664ef3b9a5896181fd15d51bda7297f0862c51a0b40b68a7fa5da5f66da6"
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetsgroup/posterimage": {
       "file_path": "documentation/AssetsLibrary/alassetsgroup/posterimage.md",
-      "hash": "19a70868b8c8cf1cc799a1a388b0a24aeaa4f7ee10592f7a369e61b3e7ec512a"
+      "hash": "1ec9f013e89a528bd32f9b559782c47dae068e8c63a2af7375d0c259880389bf"
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetsgroup/setassetsfilter:": {
       "file_path": "documentation/AssetsLibrary/alassetsgroup/setassetsfilter_.md",
-      "hash": "8fa55031e9732bb085644168be6879f057b578e51f095542480290d046b863fa"
+      "hash": "0e63e38bc3c2ae25b8522cbb729c13a349b0e0ab8114566188b3d53b15efdebe"
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetsgroup/valueforproperty:": {
       "file_path": "documentation/AssetsLibrary/alassetsgroup/valueforproperty_.md",
-      "hash": "1fc7ac7f5b7856ea73a69b3b78cc95c68df7671350d56252b4ad7ec474163748"
+      "hash": "e42067ef8539ddf8edc840f5d354a2c7ce55a872c0130b90dfe9f87303959d03"
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetsgroupalbum": {
       "file_path": "documentation/AssetsLibrary/alassetsgroupalbum.md",
@@ -258,7 +258,7 @@
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetsgroupenumerationresultsblock": {
       "file_path": "documentation/AssetsLibrary/alassetsgroupenumerationresultsblock.md",
-      "hash": "1c40b25ebbd2f87eb38469ec7490fb168a075c9dada0341e4f85bfed4d3ba0e8"
+      "hash": "5c2823e6970e49ab93205b3e172de36dcb46f57c4e422146514784515779b3f4"
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetsgroupevent": {
       "file_path": "documentation/AssetsLibrary/alassetsgroupevent.md",
@@ -298,79 +298,79 @@
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetsgrouptype": {
       "file_path": "documentation/AssetsLibrary/alassetsgrouptype.md",
-      "hash": "1aa94ed04138e60678e2145bfcd4723261f00a0c317d890b4f35d6ecb66b5943"
+      "hash": "2576d03a757fc87503945ea049091128b86fdcd090e329246bf5ff44b4753161"
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetslibrary": {
       "file_path": "documentation/AssetsLibrary/alassetslibrary.md",
-      "hash": "fcb305841696c5af61f32ec78427ee8410109407d0dd803e8b8e0f3e875f7794"
+      "hash": "9a3f539ec338f75bed86629bd1058f1f360565dbc15833e974308d4ac04ea3b9"
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetslibrary/addassetsgroupalbumwithname:resultblock:failureblock:": {
       "file_path": "documentation/AssetsLibrary/alassetslibrary/addassetsgroupalbumwithname_resultblock_failureblock_.md",
-      "hash": "7be70d5864850df437fda4777a0ccaabde09ae03b163ba4a78af4485e84d75d3"
+      "hash": "28e3295ca533b56f54bd3d9925fd3b165e6ba5d20881aec023cc36beac44036c"
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetslibrary/assetforurl:resultblock:failureblock:": {
       "file_path": "documentation/AssetsLibrary/alassetslibrary/assetforurl_resultblock_failureblock_.md",
-      "hash": "1c4cf624a3bcef6f6bf48a7e9339dfd01b6a0f5a23250ae6540426e6b5af33fe"
+      "hash": "6089f09ad65e95f215bdb9a2265920c6c83c7eeeadbd62996c7eab5e5b32bbaa"
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetslibrary/authorizationstatus": {
       "file_path": "documentation/AssetsLibrary/alassetslibrary/authorizationstatus.md",
-      "hash": "ff733092891684838e843bb386ad555ebc399f59a5931e0efae8ddd9a463fc9b"
+      "hash": "a787d122a1853ac6abdc4ef7058c77779b2607c63755318ffe7f10ec79ad0231"
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetslibrary/disablesharedphotostreamssupport": {
       "file_path": "documentation/AssetsLibrary/alassetslibrary/disablesharedphotostreamssupport.md",
-      "hash": "538098a645300e3259cdb0124eafaee0a001343d9116ad7fca3bc9f719813c23"
+      "hash": "ecd9b064e4edd527bfbf25b63941eec62caa72d755a1bcb71157b979acbd3208"
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetslibrary/enumerategroupswithtypes:usingblock:failureblock:": {
       "file_path": "documentation/AssetsLibrary/alassetslibrary/enumerategroupswithtypes_usingblock_failureblock_.md",
-      "hash": "23491dadd82045ea895dfd518cff0d90d13eb74ab1e29641326c46affc03d17e"
+      "hash": "a4e0dfb0455622a6ece3cd5bd14a4081ec91bd5cf62871fb97523cf144d590fe"
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetslibrary/groupforurl:resultblock:failureblock:": {
       "file_path": "documentation/AssetsLibrary/alassetslibrary/groupforurl_resultblock_failureblock_.md",
-      "hash": "38231007adae7dd28bb7d7e6e42e1250010a4e16c34b3cf24bbb7ef7054b8c0c"
+      "hash": "b7f27d61c2158d2609cb10750f775c7d7bc84cd3cd5f11b55aed7f7ee7ef2073"
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetslibrary/videoatpathiscompatiblewithsavedphotosalbum:": {
       "file_path": "documentation/AssetsLibrary/alassetslibrary/videoatpathiscompatiblewithsavedphotosalbum_.md",
-      "hash": "9d9195173996e877ff68dd0620e8962c097ce8a73810cc7cd5919e308e686267"
+      "hash": "dcdad6082525f7d5dd8c0ad059ef23a0edd4ac5b2d6fe97e8801af5ec2e5b446"
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetslibrary/writeimagedatatosavedphotosalbum:metadata:completionblock:": {
       "file_path": "documentation/AssetsLibrary/alassetslibrary/writeimagedatatosavedphotosalbum_metadata_completionblock_.md",
-      "hash": "0784a8a9d8c672aadd3e2138025d291dd9b6d362562febf2ef056a65db4bf055"
+      "hash": "35636b0da7b3e265aa998f7521e3fff828d65fd7ebd38046d0a7ef269a75f9b9"
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetslibrary/writeimagetosavedphotosalbum:metadata:completionblock:": {
       "file_path": "documentation/AssetsLibrary/alassetslibrary/writeimagetosavedphotosalbum_metadata_completionblock_.md",
-      "hash": "314ac6d35f0d34bdf9ec2f2c0434b59ff0a2d19f3efcbfc24827b23f206b0dca"
+      "hash": "ef2bc702c7aa0dacf8558f3cc1b1041a25ca1e6d1f83328bcf6e39f96cc0a5e9"
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetslibrary/writeimagetosavedphotosalbum:orientation:completionblock:": {
       "file_path": "documentation/AssetsLibrary/alassetslibrary/writeimagetosavedphotosalbum_orientation_completionblock_.md",
-      "hash": "2dc644878309c3a94955b4f887e7311178b89991613e0ec1af08b37750091d75"
+      "hash": "d342778410505e25b0e67953e8903d0185aab573c2379b1b47f32546a37e4417"
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetslibrary/writevideoatpathtosavedphotosalbum:completionblock:": {
       "file_path": "documentation/AssetsLibrary/alassetslibrary/writevideoatpathtosavedphotosalbum_completionblock_.md",
-      "hash": "cd4f9f7253ea7eb491c07e88ad587106a292823a985188dc4ba13f01fb3a5e61"
+      "hash": "979f897dc8808cd37e570bed6913f9127774cd0aa0fa8ac2cd128b5bc1d24847"
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetslibraryaccessfailureblock": {
       "file_path": "documentation/AssetsLibrary/alassetslibraryaccessfailureblock.md",
-      "hash": "0acef731f6bb0e3dcd0ac0e1e835e0424177ea282e6783a4bbd5e27efbccf405"
+      "hash": "30d304a9fe77a7cda91c08003aa3cf30f7da6a35cc44c74bb71021b2bfba2dc7"
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetslibraryaccessgloballydeniederror": {
       "file_path": "documentation/AssetsLibrary/alassetslibraryaccessgloballydeniederror.md",
-      "hash": "29ba7746721e063a76a73e64663f856a163dbaac789436cf633f27b164da7212"
+      "hash": "7c79cdecd19e5965f901f7dfbdd38fa8b53cbfbf1ec367fb8b05c8ef101873fe"
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetslibraryaccessuserdeniederror": {
       "file_path": "documentation/AssetsLibrary/alassetslibraryaccessuserdeniederror.md",
-      "hash": "4100609fbfa2595b1c30e43f97dd7000284166562c0e0d2a05e92de1df4cd6df"
+      "hash": "0e4753a647b88445d7e15d522ca861280d85cd703554d8bf06753ee4d75256ad"
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetslibraryassetforurlresultblock": {
       "file_path": "documentation/AssetsLibrary/alassetslibraryassetforurlresultblock.md",
-      "hash": "61e4ab842896118eb1a8e5ecd797b7575ad4e7f139a94461635fea7f25e1169c"
+      "hash": "4bc7acaa3470252b7aec39161b66e5153f9df9a2af35b1eae3f86bc278708bf9"
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetslibrarychangednotification": {
       "file_path": "documentation/AssetsLibrary/alassetslibrarychangednotification.md",
-      "hash": "bcadd2b5b00f804fe904632ac06e504df0e68e90a971285216d5a416ccfc1a75"
+      "hash": "d2cb402f4d8589c4c67b6c35d18aeb27508f6295bf693a5a59445435f068bf6b"
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetslibrarydataunavailableerror": {
       "file_path": "documentation/AssetsLibrary/alassetslibrarydataunavailableerror.md",
-      "hash": "c83862a2f19cb36ff2b3dd3adf7e5cb50cde4b7da12f34d1a14032b53330d28a"
+      "hash": "0b5f64f7de4e8791634330c796fd01e62a8b8a79c221f54377b8415a8992b14b"
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetslibraryerrordomain": {
       "file_path": "documentation/AssetsLibrary/alassetslibraryerrordomain.md",
@@ -378,11 +378,11 @@
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetslibrarygroupresultblock": {
       "file_path": "documentation/AssetsLibrary/alassetslibrarygroupresultblock.md",
-      "hash": "51747a8648939a0e2ba8422083391928f2965a0de19f0c64948dd91bab4eb482"
+      "hash": "7acf46113deec37c923cdc6868106d62a887c916f0baaeee05def03aa7ce3dbc"
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetslibrarygroupsenumerationresultsblock": {
       "file_path": "documentation/AssetsLibrary/alassetslibrarygroupsenumerationresultsblock.md",
-      "hash": "130121a3633654a4293ab87b3e9584188e53a4fa7cfcd854285bbae4a59812d0"
+      "hash": "6d22a21c1844c8396c7bdcb7f01f0dbc5faf8f2466f36acb3dffaf79cb994d9c"
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetslibraryunknownerror": {
       "file_path": "documentation/AssetsLibrary/alassetslibraryunknownerror.md",
@@ -390,35 +390,35 @@
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetslibrarywritebusyerror": {
       "file_path": "documentation/AssetsLibrary/alassetslibrarywritebusyerror.md",
-      "hash": "3586887fa1a61ddc01957898fdfabaeb572a993114f99ca1fbcffecd5c45480a"
+      "hash": "0f599c75b720371c85d72c23ab7ddce0e680a8070c014d4c785f0df8d5bee526"
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetslibrarywritedataencodingerror": {
       "file_path": "documentation/AssetsLibrary/alassetslibrarywritedataencodingerror.md",
-      "hash": "5fe0b2aa539370e7dcc206e2d60d6a7f41fabd8ee8ba2a288df4458ea6e787bf"
+      "hash": "6eb939c9a73a42038ba36db9f185c556802442d5527992f2ff54c5311df39477"
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetslibrarywritediskspaceerror": {
       "file_path": "documentation/AssetsLibrary/alassetslibrarywritediskspaceerror.md",
-      "hash": "2cc4509c848b3e45b8ef3df7d28354757de8ee417eca752985cb6dbdc68ac734"
+      "hash": "5a6904e5a595db639e3eea2fc13dacf3d67ad675137d5b8bed9af58a9d817cb8"
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetslibrarywritefailederror": {
       "file_path": "documentation/AssetsLibrary/alassetslibrarywritefailederror.md",
-      "hash": "bbb1dd3fb15e90f033e43c51b41332515ea7ad8658d0c1536158dc332b2efc9c"
+      "hash": "ccda09bf976d31cae9acb1c3cc51cd10f811ad9db79c8cdd8461bc8b64f3c1a6"
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetslibrarywriteimagecompletionblock": {
       "file_path": "documentation/AssetsLibrary/alassetslibrarywriteimagecompletionblock.md",
-      "hash": "dca723f96c169baaa572bc512e2403f0947ab71a1d93a3f1782bfb87de1e4af4"
+      "hash": "53a127b180fa664c6fc0c7862ac94f24c723f9968420973e7036dada325c33c5"
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetslibrarywriteincompatibledataerror": {
       "file_path": "documentation/AssetsLibrary/alassetslibrarywriteincompatibledataerror.md",
-      "hash": "c2c2e64b8b3b56682921aad0d4a3551999cbce6e9b25f781cb1530a1d6a8f7ea"
+      "hash": "10b04b166f455b5de28895f7e9601e440563da8f9100df1b813e7bc5b0b7b0bd"
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetslibrarywriteinvaliddataerror": {
       "file_path": "documentation/AssetsLibrary/alassetslibrarywriteinvaliddataerror.md",
-      "hash": "535d5244ed7add323082e71f250e937f0c975edeb2db65aa17c7ad15bc719de3"
+      "hash": "5e79f88c3c5a5e34ec87eeb9635be22ce8531822ad01a4553fd8f157080366a3"
     },
     "https://developer.apple.com/documentation/assetslibrary/alassetslibrarywritevideocompletionblock": {
       "file_path": "documentation/AssetsLibrary/alassetslibrarywritevideocompletionblock.md",
-      "hash": "db925acc8771639fd946b7b819fe92718cecb4102433c23af011c06e0e56ec72"
+      "hash": "d4579c0a33467ab45f3eff99f01dbb5b4af13af73b5e20dd08e9a1d5d57de3a4"
     },
     "https://developer.apple.com/documentation/assetslibrary/alassettypephoto": {
       "file_path": "documentation/AssetsLibrary/alassettypephoto.md",
@@ -434,75 +434,75 @@
     },
     "https://developer.apple.com/documentation/assetslibrary/alauthorizationstatus": {
       "file_path": "documentation/AssetsLibrary/alauthorizationstatus.md",
-      "hash": "7c9a5a44d005aa7d89f3b8036acbe8c55b0f81e811cfdf646a2dc81603147809"
+      "hash": "4c624636661ebdc6ccded3f3ef1b0ec462c20003179afe919887075b9e5839b3"
     },
     "https://developer.apple.com/documentation/assetslibrary/alauthorizationstatus/alauthorizationstatusauthorized": {
       "file_path": "documentation/AssetsLibrary/alauthorizationstatus/alauthorizationstatusauthorized.md",
-      "hash": "d54441c3d5dae3326f523461cf59a811e1b853d391420b548827c8196f4b38b9"
+      "hash": "734a23eb51201d7006d399063875a90b896ea3f005c663cba6c3818cbf1c9541"
     },
     "https://developer.apple.com/documentation/assetslibrary/alauthorizationstatus/alauthorizationstatusdenied": {
       "file_path": "documentation/AssetsLibrary/alauthorizationstatus/alauthorizationstatusdenied.md",
-      "hash": "54b9a724b8cd43c597c435fe2675f5e435be8928323510d1692d67f6a99441f3"
+      "hash": "f90797475d0d7cb8ad1ba4fe85bbde7d556bf36853f65561111a6f69b36d0a12"
     },
     "https://developer.apple.com/documentation/assetslibrary/alauthorizationstatus/alauthorizationstatusnotdetermined": {
       "file_path": "documentation/AssetsLibrary/alauthorizationstatus/alauthorizationstatusnotdetermined.md",
-      "hash": "7b73a07d16e55e6c3fde0f08c28588731a804ffb38c3912900843bfb00cdc278"
+      "hash": "8071f091903f08b18f5b6b2f6f500ccd85a8c5c3467db18d30dcb3f2bc3ab629"
     },
     "https://developer.apple.com/documentation/assetslibrary/alauthorizationstatus/alauthorizationstatusrestricted": {
       "file_path": "documentation/AssetsLibrary/alauthorizationstatus/alauthorizationstatusrestricted.md",
-      "hash": "7efbdf30a5999ec72096c0867456c3d017c30820e02ee1ac391c0167b020463c"
+      "hash": "3d9fad73f194ad37b1a979982645ab31be520b194ebbdceab0570a5f734fa0e0"
     },
     "https://developer.apple.com/documentation/assetslibrary/alerrorinvalidproperty": {
       "file_path": "documentation/AssetsLibrary/alerrorinvalidproperty.md",
-      "hash": "426769679154f3aebbe9c9dfffc1dc4632ed028cf45f37bf8b1bb169e9db3d91"
+      "hash": "8270c9feac5900f1e8b3375a56419124700c3febdc25d195a6ac6351133c4242"
     },
     "https://developer.apple.com/documentation/assetslibrary/asset-types": {
       "file_path": "documentation/AssetsLibrary/asset-types.md",
-      "hash": "ebd433316efe2247f4f6005ab96166bc3ec1f503980d4dedd9676e42ea16c7dc"
+      "hash": "f942204d5dff2949a675cd63777815c207a0daec1b60ba51c190bded688c04a4"
     },
     "https://developer.apple.com/documentation/assetslibrary/assetslibrary-constants": {
       "file_path": "documentation/AssetsLibrary/assetslibrary-constants.md",
-      "hash": "98c27d7503b64b1ae2e458d316b32d2ccc527d1f83bacc01eaa57c28ff3ec6f8"
+      "hash": "bf8fb02588768a689aeab2277188aa3d98761b33dfae783f770a346e36601125"
     },
     "https://developer.apple.com/documentation/assetslibrary/assetslibrary-data-types": {
       "file_path": "documentation/AssetsLibrary/assetslibrary-data-types.md",
-      "hash": "14f098d4aa5384423c072dfec31cd8992cb60ed1ed624e2ab00e10eed980e8c4"
+      "hash": "3715189495de2f998c6344122948834022bedec032575e05ea62a0937212a9de"
     },
     "https://developer.apple.com/documentation/assetslibrary/assetslibrary-enumerations": {
       "file_path": "documentation/AssetsLibrary/assetslibrary-enumerations.md",
-      "hash": "cdcb92a03563e9604cee38efd062b32f2209e0ccd5140094f1712e63a88e9f17"
+      "hash": "f5352d319aef62079b77fcbad8ac820e258e55b87f85d57efb61651fed94888b"
     },
     "https://developer.apple.com/documentation/assetslibrary/error-codes": {
       "file_path": "documentation/AssetsLibrary/error-codes.md",
-      "hash": "d06bdab70e54cb46ceff11fb47efb26633a8610fe9ac751e2a9d283c5aa6bb05"
+      "hash": "257b9e24282b363585e0419b3733b738caac308701743dff7f904fdbdef10ecc"
     },
     "https://developer.apple.com/documentation/assetslibrary/error-domain": {
       "file_path": "documentation/AssetsLibrary/error-domain.md",
-      "hash": "583d81f421720dccd0507776f9e0f912156c2d10c0f9d84bc40f655900233f42"
+      "hash": "4ee7f9c5db19cdc3eb6f0b0648fe3af1da0c4d8ac6c256f355c53542cb315842"
     },
     "https://developer.apple.com/documentation/assetslibrary/group-property-names": {
       "file_path": "documentation/AssetsLibrary/group-property-names.md",
-      "hash": "8f2a7c4b6c0c9b41b77f108e0d5b0e7f94cb464d25488b07b5bad3535f4f5904"
+      "hash": "abbce1352acab97b88ee5b52502938effbe67decb1c96ecc94c43f21cae3a8cf"
     },
     "https://developer.apple.com/documentation/assetslibrary/invalid-property-value": {
       "file_path": "documentation/AssetsLibrary/invalid-property-value.md",
-      "hash": "c24b4bdaee26af066d4d2a74387ed4065a9635e28a194bf9f3f1d96ed43615c5"
+      "hash": "b03e2e1154113fce6003cc1f969ee25ac6dcb631ed1fbd6291c910277ad24100"
     },
     "https://developer.apple.com/documentation/assetslibrary/notification-keys": {
       "file_path": "documentation/AssetsLibrary/notification-keys.md",
-      "hash": "7b06627d1c42b6ee22d1fc070888a8045658f4e1ef4529f386457fc7772c0c3d"
+      "hash": "e53f90dd609907f790c5b6a2b30f9fc816d93998c909a6f28369c63761f363e2"
     },
     "https://developer.apple.com/documentation/assetslibrary/property-keys": {
       "file_path": "documentation/AssetsLibrary/property-keys.md",
-      "hash": "a99d0545deb378afed1ea103f7f74b27288d0c2741bdb4a5b7ff08aa64c086f0"
+      "hash": "2a109b23cd174d6bc2bd6cbb1760d065fbfb5d076f1ebe115cfcac35858abb7f"
     },
     "https://developer.apple.com/documentation/assetslibrary/types-of-asset": {
       "file_path": "documentation/AssetsLibrary/types-of-asset.md",
-      "hash": "5697112048673262dc90d59ff0cccffdf77209452fba1adfb437e3d98b08e4ab"
+      "hash": "cc18593a07009ba66ba25d1839c61fd4c2ff52b9314d7e8eef86594776f5bb21"
     },
     "https://developer.apple.com/tutorials/data/documentation/AssetsLibrary.json": {
       "file_path": "documentation/AssetsLibrary/AssetsLibrary.md",
-      "hash": "d6096267bb65131890b837f3578fe1e4abc90df5c7204dad44d7fcde76d3f62c"
+      "hash": "61cedbd2f25bb153b2d44a65bf37692990b2353c42819eb3213bbf9d45924229"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/al_deprecated.json": {
       "file_path": "documentation/AssetsLibrary/al_deprecated.md",
@@ -510,51 +510,51 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alasset.json": {
       "file_path": "documentation/AssetsLibrary/alasset.md",
-      "hash": "72deb4428c30ccd5a42874a87132821804f3190b96f408a375dedbb8a506b772"
+      "hash": "0d8e18abb7029d2ee7088174c3791c446c75b807597182a1ad7c8a59128a4711"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alasset/aspectratiothumbnail.json": {
       "file_path": "documentation/AssetsLibrary/alasset/aspectratiothumbnail.md",
-      "hash": "e921498afea12fa3f2a4bf5c7bb5bf996de77745203244b5c45e8e377032cb75"
+      "hash": "8db1614b5631614407a18d080613d03c5099b95eab00db207242ad5be160daad"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alasset/defaultrepresentation.json": {
       "file_path": "documentation/AssetsLibrary/alasset/defaultrepresentation.md",
-      "hash": "dc0f6f40aaf14ea884b6862b4946428a0d49f5cf56029d5701702334c54c78ee"
+      "hash": "845b9424cf7415e11966c43a0178a3b7469a319d89e3235ce0c16d68ed114970"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alasset/editable.json": {
       "file_path": "documentation/AssetsLibrary/alasset/editable.md",
-      "hash": "905b7bf873b885f77e994d868b4e826277ac69f7650cbefd8cfd75acbce50c29"
+      "hash": "95f053f1f3766d0c197c4d8c22151b42af6987550511f27c435b35e0a3f4597b"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alasset/originalasset.json": {
       "file_path": "documentation/AssetsLibrary/alasset/originalasset.md",
-      "hash": "c7d3aa3d8294fef304c5b6c6b810f2a0375201c2655cc9e5f06205ba42a7cbc6"
+      "hash": "468c1b2ce46031043a7628270e283a3cd340e4a74c27c742271afcc9f2956da3"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alasset/representationforuti:.json": {
       "file_path": "documentation/AssetsLibrary/alasset/representationforuti_.md",
-      "hash": "fe3a4026ff5cb76b3e48f568bee8a79b73b2f9d34e9493b48e6f3809611e7ca7"
+      "hash": "59d4eb0a5fb763f78a17f9e283d9b0091c931d7ab0d3631c4c8de12d17f9c28d"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alasset/setimagedata:metadata:completionblock:.json": {
       "file_path": "documentation/AssetsLibrary/alasset/setimagedata_metadata_completionblock_.md",
-      "hash": "1b398f3ec679478bff1763bdfc350b3489e14cefd291db56e0078510c6f817eb"
+      "hash": "05d451488de9b9fa5d3ee3a766069c2e94d0465dcf451b0fdff6c18015857a34"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alasset/setvideoatpath:completionblock:.json": {
       "file_path": "documentation/AssetsLibrary/alasset/setvideoatpath_completionblock_.md",
-      "hash": "b93649fbd712651863a3e929f4f53fddb32b8e5d0b8b4872732fd69e8c9230f4"
+      "hash": "0c929c1f3e3c088d48f06c95539be565a9aa513809ca032a1cc30dc39058fc04"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alasset/thumbnail.json": {
       "file_path": "documentation/AssetsLibrary/alasset/thumbnail.md",
-      "hash": "8a1728dd9f4a7d93db9bd3a139b04c10c47e4b4b95d20f455e716ea582e7c42b"
+      "hash": "1a439698727a8d142ec186705ee7f15cb48380f8c42408798e2d8fe2923ae3a7"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alasset/valueforproperty:.json": {
       "file_path": "documentation/AssetsLibrary/alasset/valueforproperty_.md",
-      "hash": "f490b53e6b26c88261569b2c8a326b8bd433d181c4d12e8ea4b14250cbe1d259"
+      "hash": "03d9a898ae8eac9594b29d45db43af6cbb83d218f8777831c839452a26e04a18"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alasset/writemodifiedimagedatatosavedphotosalbum:metadata:completionblock:.json": {
       "file_path": "documentation/AssetsLibrary/alasset/writemodifiedimagedatatosavedphotosalbum_metadata_completionblock_.md",
-      "hash": "91b15a75c15eb6d0ed3b0086bffe51bb490a144a85fc27f0d5d19d77e4844fa5"
+      "hash": "3ab1500f900f1f84158a9535373092b5baab02de80dc1fcfda56df6f33bff018"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alasset/writemodifiedvideoatpathtosavedphotosalbum:completionblock:.json": {
       "file_path": "documentation/AssetsLibrary/alasset/writemodifiedvideoatpathtosavedphotosalbum_completionblock_.md",
-      "hash": "070f1c88d0a7844c86a3312cd7e2cd1ed540b3998b4a101e02ce40d695f8052c"
+      "hash": "aaa5cc04b55f46c95b9afdd2528eff7e09cedd9fd5ad1576a68996116627b389"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetlibrarydeletedassetgroupskey.json": {
       "file_path": "documentation/AssetsLibrary/alassetlibrarydeletedassetgroupskey.md",
@@ -574,39 +574,39 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetorientation.json": {
       "file_path": "documentation/AssetsLibrary/alassetorientation.md",
-      "hash": "2b2da7ab2d9c0b70ee22e963372d468562329e2075eeadde299826e68dc616a2"
+      "hash": "030c95d85f9749c4cf0c1b101eb1dd7fe09f1fec4166c07c517b69c901904f87"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetorientation/alassetorientationdown.json": {
       "file_path": "documentation/AssetsLibrary/alassetorientation/alassetorientationdown.md",
-      "hash": "bbf7274b70db228e45c50842f8be282766054163e092ca4c76f3f4420bfb8c5d"
+      "hash": "64ebfa98c24b6d37189f6a4844e3967a6316e836391694b676944e5acc050756"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetorientation/alassetorientationdownmirrored.json": {
       "file_path": "documentation/AssetsLibrary/alassetorientation/alassetorientationdownmirrored.md",
-      "hash": "07d1f79e94e5f6dfeab4c96121900b830e70a7cc74e00c129d137ed48d6578a7"
+      "hash": "380ef7803a5c5ed3fe911061a37d814755c512ef6b6638dab37c0ec59063eca5"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetorientation/alassetorientationleft.json": {
       "file_path": "documentation/AssetsLibrary/alassetorientation/alassetorientationleft.md",
-      "hash": "1868c8e78aaa1e900b51695cff0d6f6d2949641a1e8f6f8b5dc01f1b1709fd04"
+      "hash": "775f61de1bae0f5df3646c17fab553fd73845e7d5ea43915095d388a3d87eeb9"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetorientation/alassetorientationleftmirrored.json": {
       "file_path": "documentation/AssetsLibrary/alassetorientation/alassetorientationleftmirrored.md",
-      "hash": "13629e16c90208cbc8fd21d04788ea1213b921a450c3485de274ba612ae19239"
+      "hash": "18f4b834566af103989f21029da19907e3db75462aad9b19baded371139ec566"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetorientation/alassetorientationright.json": {
       "file_path": "documentation/AssetsLibrary/alassetorientation/alassetorientationright.md",
-      "hash": "d733f1dbd00084d8e0e97a1f96780b46cc88755a561e4b56120cfc5f1aa48b7b"
+      "hash": "1f43cb84a63953207bfbdc4b7e1539be06744864bebc4fd90e4602421595bf0b"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetorientation/alassetorientationrightmirrored.json": {
       "file_path": "documentation/AssetsLibrary/alassetorientation/alassetorientationrightmirrored.md",
-      "hash": "fea775893cccd91cdcbedce3c833833c43ff2a44a43e3b69fd72142dc634183f"
+      "hash": "02f2493dcc5753a15dd554a0f4eec909bddbd0b2fc4a4e75ff8f612792d34963"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetorientation/alassetorientationup.json": {
       "file_path": "documentation/AssetsLibrary/alassetorientation/alassetorientationup.md",
-      "hash": "102eede0cade83619966d7db793d63c3f067845aae3b887afc7f16366ef7fec6"
+      "hash": "003910e653c1153e49bf0268ece989192d198e85e3d52e721921fcf26b96505c"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetorientation/alassetorientationupmirrored.json": {
       "file_path": "documentation/AssetsLibrary/alassetorientation/alassetorientationupmirrored.md",
-      "hash": "91f495a7e9c09b507c3d8baa192e3ccc7026df5ea3c8447a330048f095de9f4d"
+      "hash": "52bed616c09bce0481e140ec67f82d0f1be13b2344d235592f3fb6b20c6e2d0f"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetpropertyasseturl.json": {
       "file_path": "documentation/AssetsLibrary/alassetpropertyasseturl.md",
@@ -618,7 +618,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetpropertyduration.json": {
       "file_path": "documentation/AssetsLibrary/alassetpropertyduration.md",
-      "hash": "03d55ba006a9e80ad498e062db7c610a2aa8b6ab161bfe53e9c668d86332b878"
+      "hash": "38ae04f72f0b35c0c7358c8fb0400f017120d97ebd583b6981577e3bdf0da713"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetpropertylocation.json": {
       "file_path": "documentation/AssetsLibrary/alassetpropertylocation.md",
@@ -634,7 +634,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetpropertytype.json": {
       "file_path": "documentation/AssetsLibrary/alassetpropertytype.md",
-      "hash": "7e3f5c9687d9a49df9d357c637dc4b14353df940f44312dd879d78f927d82a09"
+      "hash": "7bd4ab4eb3169375b72129367c3f61aed27d8f4b9b11af903693b5fae82143ea"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetpropertyurls.json": {
       "file_path": "documentation/AssetsLibrary/alassetpropertyurls.md",
@@ -642,111 +642,111 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetrepresentation.json": {
       "file_path": "documentation/AssetsLibrary/alassetrepresentation.md",
-      "hash": "2b6d0d00821ef9be593dd30bf748c63d16319483c87a59742ea9bbbcbc966b30"
+      "hash": "003edd66f715bbd0ccd0b16e9775b21389513d78502b9b8cdc7421b352254150"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetrepresentation/cgimagewithoptions:.json": {
       "file_path": "documentation/AssetsLibrary/alassetrepresentation/cgimagewithoptions_.md",
-      "hash": "a4019682aeec0731f40246e8903c466aca3ece0857a10d5b2d1c9c9eaeafe0a0"
+      "hash": "571388bc10e10d1289f4d741ea2e40d8c59de3075de86069f7eb5373aec3c7a9"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetrepresentation/dimensions.json": {
       "file_path": "documentation/AssetsLibrary/alassetrepresentation/dimensions.md",
-      "hash": "66da4ccd291d894edcd3a81ce6e227e48fcf7d9e6cb08f39a5e621bab5126c1e"
+      "hash": "07be911e060d282b4df810acff226619f688a0eb88c1e4c9d5837eb3fabfd874"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetrepresentation/filename.json": {
       "file_path": "documentation/AssetsLibrary/alassetrepresentation/filename.md",
-      "hash": "2a593c45f58e42786b62d587916bb50b1aed542d8838b9db63bd53d15601d6ce"
+      "hash": "1b12c3d6e0ee853deda07fddcabd0fb4830f62ab8ee6aa79e0213f26350cb555"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetrepresentation/fullresolutionimage.json": {
       "file_path": "documentation/AssetsLibrary/alassetrepresentation/fullresolutionimage.md",
-      "hash": "f70a675835a56d174048f1c22fa1175f7c1dc94cd3272a48445b67f7157142b6"
+      "hash": "d4bc61def88a9effbb307a4f07e1fad0ead06843fb23a54896ea2d65fa9bd7ff"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetrepresentation/fullscreenimage.json": {
       "file_path": "documentation/AssetsLibrary/alassetrepresentation/fullscreenimage.md",
-      "hash": "ce11d8b25306bb304179274e50d592da94ffdf4f34798cbbf1baf954c2adf989"
+      "hash": "858205861f2ae72ed983e19168a39b5fc6df499a216c50af9ab15fbc2d833b78"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetrepresentation/getbytes:fromoffset:length:error:.json": {
       "file_path": "documentation/AssetsLibrary/alassetrepresentation/getbytes_fromoffset_length_error_.md",
-      "hash": "e1bd04be33e8dcbf26f3d019258d82a1e4e5ae2757d496fa2bbb3dd978b720f2"
+      "hash": "e26ab51e74a06114f890127721fecb3cbb27b81f2c00d4ad40608ab081cd44f0"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetrepresentation/metadata.json": {
       "file_path": "documentation/AssetsLibrary/alassetrepresentation/metadata.md",
-      "hash": "523b0b67036ce2f21b2f1bed4314406e973b9f567f94ea37474251c7314a3246"
+      "hash": "78a7e81efdb740cbac6e94b2c2a2ef653e36cad3b82a0d00ab2c613c50fe6925"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetrepresentation/orientation.json": {
       "file_path": "documentation/AssetsLibrary/alassetrepresentation/orientation.md",
-      "hash": "3fcbca495fb8d0455d51fe73b84df36c59fd2db17f45c13062d415f56e064593"
+      "hash": "24f70e05333b215058f4048688647066947c37140487daeea27d25795f5244dc"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetrepresentation/scale.json": {
       "file_path": "documentation/AssetsLibrary/alassetrepresentation/scale.md",
-      "hash": "010b77ae6393440045b7e3d15739f40172dc625041e6870edbdbc6c4dc488dc4"
+      "hash": "880739f5dec47945cef51f74736153fd4aeb9002c95e29b72f4f2ad005bf4876"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetrepresentation/size.json": {
       "file_path": "documentation/AssetsLibrary/alassetrepresentation/size.md",
-      "hash": "31049e1caadec8055be1bec162c46b82a0ad40717924f7aef355949d543d2333"
+      "hash": "005869d0512e6f1b23587046c7f95cf04f24e9b17570287e2b88830b5a77adf0"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetrepresentation/url.json": {
       "file_path": "documentation/AssetsLibrary/alassetrepresentation/url.md",
-      "hash": "a91e532f88b2a5319c5fb799b2b1ccf45392256263e357482a69a9ff17e24c69"
+      "hash": "a4ae709600ed00bc8d4d1f442bff7935623be8807502560b00295ce3090cdef3"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetrepresentation/uti.json": {
       "file_path": "documentation/AssetsLibrary/alassetrepresentation/uti.md",
-      "hash": "21744206458b03245341a4408e0af595f02a41ae038c52433a3dc447d4e71d13"
+      "hash": "f84491c14dccd6575ebf2230353efcf9915cdef016adcadecf5c4176942055d6"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetsfilter.json": {
       "file_path": "documentation/AssetsLibrary/alassetsfilter.md",
-      "hash": "7613cb7c4fbbc8d4ab2bdbfad2c215a30b7e572bc8aa575be41ee2e8a7043fec"
+      "hash": "9e3e1bead1c90859c2fc6a4390a02de8d46540409d6a594bd1a3cac3aff0f721"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetsfilter/allassets.json": {
       "file_path": "documentation/AssetsLibrary/alassetsfilter/allassets.md",
-      "hash": "8d2434289495b4a2849c3930c1477c8407f01040b7953c289692125a7dfd6941"
+      "hash": "9675ecd0ae497a8b73e84dd5dfd3e426069211e25f60e27b90d2c8e30ce937e0"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetsfilter/allphotos.json": {
       "file_path": "documentation/AssetsLibrary/alassetsfilter/allphotos.md",
-      "hash": "95a67dfdfded94bce55f715ed269f80e5b5e5768f41cb3067a81a83be37ba0f4"
+      "hash": "9bd1ba0caaa61e282ecbdc607d2ee47a7be066de9fbeb4039231be3db45b2ff9"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetsfilter/allvideos.json": {
       "file_path": "documentation/AssetsLibrary/alassetsfilter/allvideos.md",
-      "hash": "c408e5952fc4fb455d4ecdd8a1cec692340f844cb6e561f068d0fd77faf2f5f5"
+      "hash": "f1edeb334642e9ecf65681a9ffe2745730c7b89901c654eedf54386dd084d5b3"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetsgroup.json": {
       "file_path": "documentation/AssetsLibrary/alassetsgroup.md",
-      "hash": "db6a9ee7f33cf4ecada4e83d37366f1c949103a5b2dddcac5de914bf4986a3d1"
+      "hash": "f93cc09b68c871dafa7da5f89871b7470cc5665159d1c7b103e2008e00b1d649"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetsgroup/addasset:.json": {
       "file_path": "documentation/AssetsLibrary/alassetsgroup/addasset_.md",
-      "hash": "0d1821c56be48bae5d362d77ea1e3c4580d47ec289526f11149f18eca5c32b7f"
+      "hash": "886056ba531b360ca9c175891bba4e977c2efad13ca7284ae2b77e4eaf4423af"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetsgroup/editable.json": {
       "file_path": "documentation/AssetsLibrary/alassetsgroup/editable.md",
-      "hash": "4d70c5715d7f90fbe74cfb794a24199321165c48b30437c58dc1c0db43da3816"
+      "hash": "6a3e0074abe8f351b5ec52df7bd72d4ecfbb36dfc0d00526ac96c34ad15cdefd"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetsgroup/enumerateassetsatindexes:options:usingblock:.json": {
       "file_path": "documentation/AssetsLibrary/alassetsgroup/enumerateassetsatindexes_options_usingblock_.md",
-      "hash": "cf52b4b1a7c34fc706409fdb0501efd35f0898579ef72bd67064a318dd4ca08b"
+      "hash": "ad6423587375c0549f4c1a7905caea5f6543c1f9851619544cf1c7b048f7102a"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetsgroup/enumerateassetsusingblock:.json": {
       "file_path": "documentation/AssetsLibrary/alassetsgroup/enumerateassetsusingblock_.md",
-      "hash": "f1a22246f9ec2d5e742edbfcf1429cdf02002d8e9565555bb2dd1e688189268b"
+      "hash": "fac736b97f1a0a2f93304e83311e8d7105faafda14fa2a8f16c49622050abb25"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetsgroup/enumerateassetswithoptions:usingblock:.json": {
       "file_path": "documentation/AssetsLibrary/alassetsgroup/enumerateassetswithoptions_usingblock_.md",
-      "hash": "edbb18bb266dacb2fbe10a0584a26bf0bd93dded47a9b34a80d14f5d1c7fdc38"
+      "hash": "dc3b5e23d9dec9f5d1f756fd425774a2cb0ba9262556254d586278534a21ac09"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetsgroup/numberofassets.json": {
       "file_path": "documentation/AssetsLibrary/alassetsgroup/numberofassets.md",
-      "hash": "cc0d0bc7fa46e80b3d77a736e4b293ebcf25be75f5ed3bd22fbbc3eac4856810"
+      "hash": "4cca664ef3b9a5896181fd15d51bda7297f0862c51a0b40b68a7fa5da5f66da6"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetsgroup/posterimage.json": {
       "file_path": "documentation/AssetsLibrary/alassetsgroup/posterimage.md",
-      "hash": "19a70868b8c8cf1cc799a1a388b0a24aeaa4f7ee10592f7a369e61b3e7ec512a"
+      "hash": "1ec9f013e89a528bd32f9b559782c47dae068e8c63a2af7375d0c259880389bf"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetsgroup/setassetsfilter:.json": {
       "file_path": "documentation/AssetsLibrary/alassetsgroup/setassetsfilter_.md",
-      "hash": "8fa55031e9732bb085644168be6879f057b578e51f095542480290d046b863fa"
+      "hash": "0e63e38bc3c2ae25b8522cbb729c13a349b0e0ab8114566188b3d53b15efdebe"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetsgroup/valueforproperty:.json": {
       "file_path": "documentation/AssetsLibrary/alassetsgroup/valueforproperty_.md",
-      "hash": "1fc7ac7f5b7856ea73a69b3b78cc95c68df7671350d56252b4ad7ec474163748"
+      "hash": "e42067ef8539ddf8edc840f5d354a2c7ce55a872c0130b90dfe9f87303959d03"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetsgroupalbum.json": {
       "file_path": "documentation/AssetsLibrary/alassetsgroupalbum.md",
@@ -758,7 +758,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetsgroupenumerationresultsblock.json": {
       "file_path": "documentation/AssetsLibrary/alassetsgroupenumerationresultsblock.md",
-      "hash": "1c40b25ebbd2f87eb38469ec7490fb168a075c9dada0341e4f85bfed4d3ba0e8"
+      "hash": "5c2823e6970e49ab93205b3e172de36dcb46f57c4e422146514784515779b3f4"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetsgroupevent.json": {
       "file_path": "documentation/AssetsLibrary/alassetsgroupevent.md",
@@ -798,79 +798,79 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetsgrouptype.json": {
       "file_path": "documentation/AssetsLibrary/alassetsgrouptype.md",
-      "hash": "1aa94ed04138e60678e2145bfcd4723261f00a0c317d890b4f35d6ecb66b5943"
+      "hash": "2576d03a757fc87503945ea049091128b86fdcd090e329246bf5ff44b4753161"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetslibrary.json": {
       "file_path": "documentation/AssetsLibrary/alassetslibrary.md",
-      "hash": "fcb305841696c5af61f32ec78427ee8410109407d0dd803e8b8e0f3e875f7794"
+      "hash": "9a3f539ec338f75bed86629bd1058f1f360565dbc15833e974308d4ac04ea3b9"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetslibrary/addassetsgroupalbumwithname:resultblock:failureblock:.json": {
       "file_path": "documentation/AssetsLibrary/alassetslibrary/addassetsgroupalbumwithname_resultblock_failureblock_.md",
-      "hash": "7be70d5864850df437fda4777a0ccaabde09ae03b163ba4a78af4485e84d75d3"
+      "hash": "28e3295ca533b56f54bd3d9925fd3b165e6ba5d20881aec023cc36beac44036c"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetslibrary/assetforurl:resultblock:failureblock:.json": {
       "file_path": "documentation/AssetsLibrary/alassetslibrary/assetforurl_resultblock_failureblock_.md",
-      "hash": "1c4cf624a3bcef6f6bf48a7e9339dfd01b6a0f5a23250ae6540426e6b5af33fe"
+      "hash": "6089f09ad65e95f215bdb9a2265920c6c83c7eeeadbd62996c7eab5e5b32bbaa"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetslibrary/authorizationstatus.json": {
       "file_path": "documentation/AssetsLibrary/alassetslibrary/authorizationstatus.md",
-      "hash": "ff733092891684838e843bb386ad555ebc399f59a5931e0efae8ddd9a463fc9b"
+      "hash": "a787d122a1853ac6abdc4ef7058c77779b2607c63755318ffe7f10ec79ad0231"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetslibrary/disablesharedphotostreamssupport.json": {
       "file_path": "documentation/AssetsLibrary/alassetslibrary/disablesharedphotostreamssupport.md",
-      "hash": "538098a645300e3259cdb0124eafaee0a001343d9116ad7fca3bc9f719813c23"
+      "hash": "ecd9b064e4edd527bfbf25b63941eec62caa72d755a1bcb71157b979acbd3208"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetslibrary/enumerategroupswithtypes:usingblock:failureblock:.json": {
       "file_path": "documentation/AssetsLibrary/alassetslibrary/enumerategroupswithtypes_usingblock_failureblock_.md",
-      "hash": "23491dadd82045ea895dfd518cff0d90d13eb74ab1e29641326c46affc03d17e"
+      "hash": "a4e0dfb0455622a6ece3cd5bd14a4081ec91bd5cf62871fb97523cf144d590fe"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetslibrary/groupforurl:resultblock:failureblock:.json": {
       "file_path": "documentation/AssetsLibrary/alassetslibrary/groupforurl_resultblock_failureblock_.md",
-      "hash": "38231007adae7dd28bb7d7e6e42e1250010a4e16c34b3cf24bbb7ef7054b8c0c"
+      "hash": "b7f27d61c2158d2609cb10750f775c7d7bc84cd3cd5f11b55aed7f7ee7ef2073"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetslibrary/videoatpathiscompatiblewithsavedphotosalbum:.json": {
       "file_path": "documentation/AssetsLibrary/alassetslibrary/videoatpathiscompatiblewithsavedphotosalbum_.md",
-      "hash": "9d9195173996e877ff68dd0620e8962c097ce8a73810cc7cd5919e308e686267"
+      "hash": "dcdad6082525f7d5dd8c0ad059ef23a0edd4ac5b2d6fe97e8801af5ec2e5b446"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetslibrary/writeimagedatatosavedphotosalbum:metadata:completionblock:.json": {
       "file_path": "documentation/AssetsLibrary/alassetslibrary/writeimagedatatosavedphotosalbum_metadata_completionblock_.md",
-      "hash": "0784a8a9d8c672aadd3e2138025d291dd9b6d362562febf2ef056a65db4bf055"
+      "hash": "35636b0da7b3e265aa998f7521e3fff828d65fd7ebd38046d0a7ef269a75f9b9"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetslibrary/writeimagetosavedphotosalbum:metadata:completionblock:.json": {
       "file_path": "documentation/AssetsLibrary/alassetslibrary/writeimagetosavedphotosalbum_metadata_completionblock_.md",
-      "hash": "314ac6d35f0d34bdf9ec2f2c0434b59ff0a2d19f3efcbfc24827b23f206b0dca"
+      "hash": "ef2bc702c7aa0dacf8558f3cc1b1041a25ca1e6d1f83328bcf6e39f96cc0a5e9"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetslibrary/writeimagetosavedphotosalbum:orientation:completionblock:.json": {
       "file_path": "documentation/AssetsLibrary/alassetslibrary/writeimagetosavedphotosalbum_orientation_completionblock_.md",
-      "hash": "2dc644878309c3a94955b4f887e7311178b89991613e0ec1af08b37750091d75"
+      "hash": "d342778410505e25b0e67953e8903d0185aab573c2379b1b47f32546a37e4417"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetslibrary/writevideoatpathtosavedphotosalbum:completionblock:.json": {
       "file_path": "documentation/AssetsLibrary/alassetslibrary/writevideoatpathtosavedphotosalbum_completionblock_.md",
-      "hash": "cd4f9f7253ea7eb491c07e88ad587106a292823a985188dc4ba13f01fb3a5e61"
+      "hash": "979f897dc8808cd37e570bed6913f9127774cd0aa0fa8ac2cd128b5bc1d24847"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetslibraryaccessfailureblock.json": {
       "file_path": "documentation/AssetsLibrary/alassetslibraryaccessfailureblock.md",
-      "hash": "0acef731f6bb0e3dcd0ac0e1e835e0424177ea282e6783a4bbd5e27efbccf405"
+      "hash": "30d304a9fe77a7cda91c08003aa3cf30f7da6a35cc44c74bb71021b2bfba2dc7"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetslibraryaccessgloballydeniederror.json": {
       "file_path": "documentation/AssetsLibrary/alassetslibraryaccessgloballydeniederror.md",
-      "hash": "29ba7746721e063a76a73e64663f856a163dbaac789436cf633f27b164da7212"
+      "hash": "7c79cdecd19e5965f901f7dfbdd38fa8b53cbfbf1ec367fb8b05c8ef101873fe"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetslibraryaccessuserdeniederror.json": {
       "file_path": "documentation/AssetsLibrary/alassetslibraryaccessuserdeniederror.md",
-      "hash": "4100609fbfa2595b1c30e43f97dd7000284166562c0e0d2a05e92de1df4cd6df"
+      "hash": "0e4753a647b88445d7e15d522ca861280d85cd703554d8bf06753ee4d75256ad"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetslibraryassetforurlresultblock.json": {
       "file_path": "documentation/AssetsLibrary/alassetslibraryassetforurlresultblock.md",
-      "hash": "61e4ab842896118eb1a8e5ecd797b7575ad4e7f139a94461635fea7f25e1169c"
+      "hash": "4bc7acaa3470252b7aec39161b66e5153f9df9a2af35b1eae3f86bc278708bf9"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetslibrarychangednotification.json": {
       "file_path": "documentation/AssetsLibrary/alassetslibrarychangednotification.md",
-      "hash": "bcadd2b5b00f804fe904632ac06e504df0e68e90a971285216d5a416ccfc1a75"
+      "hash": "d2cb402f4d8589c4c67b6c35d18aeb27508f6295bf693a5a59445435f068bf6b"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetslibrarydataunavailableerror.json": {
       "file_path": "documentation/AssetsLibrary/alassetslibrarydataunavailableerror.md",
-      "hash": "c83862a2f19cb36ff2b3dd3adf7e5cb50cde4b7da12f34d1a14032b53330d28a"
+      "hash": "0b5f64f7de4e8791634330c796fd01e62a8b8a79c221f54377b8415a8992b14b"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetslibraryerrordomain.json": {
       "file_path": "documentation/AssetsLibrary/alassetslibraryerrordomain.md",
@@ -878,11 +878,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetslibrarygroupresultblock.json": {
       "file_path": "documentation/AssetsLibrary/alassetslibrarygroupresultblock.md",
-      "hash": "51747a8648939a0e2ba8422083391928f2965a0de19f0c64948dd91bab4eb482"
+      "hash": "7acf46113deec37c923cdc6868106d62a887c916f0baaeee05def03aa7ce3dbc"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetslibrarygroupsenumerationresultsblock.json": {
       "file_path": "documentation/AssetsLibrary/alassetslibrarygroupsenumerationresultsblock.md",
-      "hash": "130121a3633654a4293ab87b3e9584188e53a4fa7cfcd854285bbae4a59812d0"
+      "hash": "6d22a21c1844c8396c7bdcb7f01f0dbc5faf8f2466f36acb3dffaf79cb994d9c"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetslibraryunknownerror.json": {
       "file_path": "documentation/AssetsLibrary/alassetslibraryunknownerror.md",
@@ -890,35 +890,35 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetslibrarywritebusyerror.json": {
       "file_path": "documentation/AssetsLibrary/alassetslibrarywritebusyerror.md",
-      "hash": "3586887fa1a61ddc01957898fdfabaeb572a993114f99ca1fbcffecd5c45480a"
+      "hash": "0f599c75b720371c85d72c23ab7ddce0e680a8070c014d4c785f0df8d5bee526"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetslibrarywritedataencodingerror.json": {
       "file_path": "documentation/AssetsLibrary/alassetslibrarywritedataencodingerror.md",
-      "hash": "5fe0b2aa539370e7dcc206e2d60d6a7f41fabd8ee8ba2a288df4458ea6e787bf"
+      "hash": "6eb939c9a73a42038ba36db9f185c556802442d5527992f2ff54c5311df39477"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetslibrarywritediskspaceerror.json": {
       "file_path": "documentation/AssetsLibrary/alassetslibrarywritediskspaceerror.md",
-      "hash": "2cc4509c848b3e45b8ef3df7d28354757de8ee417eca752985cb6dbdc68ac734"
+      "hash": "5a6904e5a595db639e3eea2fc13dacf3d67ad675137d5b8bed9af58a9d817cb8"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetslibrarywritefailederror.json": {
       "file_path": "documentation/AssetsLibrary/alassetslibrarywritefailederror.md",
-      "hash": "bbb1dd3fb15e90f033e43c51b41332515ea7ad8658d0c1536158dc332b2efc9c"
+      "hash": "ccda09bf976d31cae9acb1c3cc51cd10f811ad9db79c8cdd8461bc8b64f3c1a6"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetslibrarywriteimagecompletionblock.json": {
       "file_path": "documentation/AssetsLibrary/alassetslibrarywriteimagecompletionblock.md",
-      "hash": "dca723f96c169baaa572bc512e2403f0947ab71a1d93a3f1782bfb87de1e4af4"
+      "hash": "53a127b180fa664c6fc0c7862ac94f24c723f9968420973e7036dada325c33c5"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetslibrarywriteincompatibledataerror.json": {
       "file_path": "documentation/AssetsLibrary/alassetslibrarywriteincompatibledataerror.md",
-      "hash": "c2c2e64b8b3b56682921aad0d4a3551999cbce6e9b25f781cb1530a1d6a8f7ea"
+      "hash": "10b04b166f455b5de28895f7e9601e440563da8f9100df1b813e7bc5b0b7b0bd"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetslibrarywriteinvaliddataerror.json": {
       "file_path": "documentation/AssetsLibrary/alassetslibrarywriteinvaliddataerror.md",
-      "hash": "535d5244ed7add323082e71f250e937f0c975edeb2db65aa17c7ad15bc719de3"
+      "hash": "5e79f88c3c5a5e34ec87eeb9635be22ce8531822ad01a4553fd8f157080366a3"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassetslibrarywritevideocompletionblock.json": {
       "file_path": "documentation/AssetsLibrary/alassetslibrarywritevideocompletionblock.md",
-      "hash": "db925acc8771639fd946b7b819fe92718cecb4102433c23af011c06e0e56ec72"
+      "hash": "d4579c0a33467ab45f3eff99f01dbb5b4af13af73b5e20dd08e9a1d5d57de3a4"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alassettypephoto.json": {
       "file_path": "documentation/AssetsLibrary/alassettypephoto.md",
@@ -934,71 +934,71 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alauthorizationstatus.json": {
       "file_path": "documentation/AssetsLibrary/alauthorizationstatus.md",
-      "hash": "7c9a5a44d005aa7d89f3b8036acbe8c55b0f81e811cfdf646a2dc81603147809"
+      "hash": "4c624636661ebdc6ccded3f3ef1b0ec462c20003179afe919887075b9e5839b3"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alauthorizationstatus/alauthorizationstatusauthorized.json": {
       "file_path": "documentation/AssetsLibrary/alauthorizationstatus/alauthorizationstatusauthorized.md",
-      "hash": "d54441c3d5dae3326f523461cf59a811e1b853d391420b548827c8196f4b38b9"
+      "hash": "734a23eb51201d7006d399063875a90b896ea3f005c663cba6c3818cbf1c9541"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alauthorizationstatus/alauthorizationstatusdenied.json": {
       "file_path": "documentation/AssetsLibrary/alauthorizationstatus/alauthorizationstatusdenied.md",
-      "hash": "54b9a724b8cd43c597c435fe2675f5e435be8928323510d1692d67f6a99441f3"
+      "hash": "f90797475d0d7cb8ad1ba4fe85bbde7d556bf36853f65561111a6f69b36d0a12"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alauthorizationstatus/alauthorizationstatusnotdetermined.json": {
       "file_path": "documentation/AssetsLibrary/alauthorizationstatus/alauthorizationstatusnotdetermined.md",
-      "hash": "7b73a07d16e55e6c3fde0f08c28588731a804ffb38c3912900843bfb00cdc278"
+      "hash": "8071f091903f08b18f5b6b2f6f500ccd85a8c5c3467db18d30dcb3f2bc3ab629"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alauthorizationstatus/alauthorizationstatusrestricted.json": {
       "file_path": "documentation/AssetsLibrary/alauthorizationstatus/alauthorizationstatusrestricted.md",
-      "hash": "7efbdf30a5999ec72096c0867456c3d017c30820e02ee1ac391c0167b020463c"
+      "hash": "3d9fad73f194ad37b1a979982645ab31be520b194ebbdceab0570a5f734fa0e0"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/alerrorinvalidproperty.json": {
       "file_path": "documentation/AssetsLibrary/alerrorinvalidproperty.md",
-      "hash": "426769679154f3aebbe9c9dfffc1dc4632ed028cf45f37bf8b1bb169e9db3d91"
+      "hash": "8270c9feac5900f1e8b3375a56419124700c3febdc25d195a6ac6351133c4242"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/asset-types.json": {
       "file_path": "documentation/AssetsLibrary/asset-types.md",
-      "hash": "ebd433316efe2247f4f6005ab96166bc3ec1f503980d4dedd9676e42ea16c7dc"
+      "hash": "f942204d5dff2949a675cd63777815c207a0daec1b60ba51c190bded688c04a4"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/assetslibrary-constants.json": {
       "file_path": "documentation/AssetsLibrary/assetslibrary-constants.md",
-      "hash": "98c27d7503b64b1ae2e458d316b32d2ccc527d1f83bacc01eaa57c28ff3ec6f8"
+      "hash": "bf8fb02588768a689aeab2277188aa3d98761b33dfae783f770a346e36601125"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/assetslibrary-data-types.json": {
       "file_path": "documentation/AssetsLibrary/assetslibrary-data-types.md",
-      "hash": "14f098d4aa5384423c072dfec31cd8992cb60ed1ed624e2ab00e10eed980e8c4"
+      "hash": "3715189495de2f998c6344122948834022bedec032575e05ea62a0937212a9de"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/assetslibrary-enumerations.json": {
       "file_path": "documentation/AssetsLibrary/assetslibrary-enumerations.md",
-      "hash": "cdcb92a03563e9604cee38efd062b32f2209e0ccd5140094f1712e63a88e9f17"
+      "hash": "f5352d319aef62079b77fcbad8ac820e258e55b87f85d57efb61651fed94888b"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/error-codes.json": {
       "file_path": "documentation/AssetsLibrary/error-codes.md",
-      "hash": "d06bdab70e54cb46ceff11fb47efb26633a8610fe9ac751e2a9d283c5aa6bb05"
+      "hash": "257b9e24282b363585e0419b3733b738caac308701743dff7f904fdbdef10ecc"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/error-domain.json": {
       "file_path": "documentation/AssetsLibrary/error-domain.md",
-      "hash": "583d81f421720dccd0507776f9e0f912156c2d10c0f9d84bc40f655900233f42"
+      "hash": "4ee7f9c5db19cdc3eb6f0b0648fe3af1da0c4d8ac6c256f355c53542cb315842"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/group-property-names.json": {
       "file_path": "documentation/AssetsLibrary/group-property-names.md",
-      "hash": "8f2a7c4b6c0c9b41b77f108e0d5b0e7f94cb464d25488b07b5bad3535f4f5904"
+      "hash": "abbce1352acab97b88ee5b52502938effbe67decb1c96ecc94c43f21cae3a8cf"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/invalid-property-value.json": {
       "file_path": "documentation/AssetsLibrary/invalid-property-value.md",
-      "hash": "c24b4bdaee26af066d4d2a74387ed4065a9635e28a194bf9f3f1d96ed43615c5"
+      "hash": "b03e2e1154113fce6003cc1f969ee25ac6dcb631ed1fbd6291c910277ad24100"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/notification-keys.json": {
       "file_path": "documentation/AssetsLibrary/notification-keys.md",
-      "hash": "7b06627d1c42b6ee22d1fc070888a8045658f4e1ef4529f386457fc7772c0c3d"
+      "hash": "e53f90dd609907f790c5b6a2b30f9fc816d93998c909a6f28369c63761f363e2"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/property-keys.json": {
       "file_path": "documentation/AssetsLibrary/property-keys.md",
-      "hash": "a99d0545deb378afed1ea103f7f74b27288d0c2741bdb4a5b7ff08aa64c086f0"
+      "hash": "2a109b23cd174d6bc2bd6cbb1760d065fbfb5d076f1ebe115cfcac35858abb7f"
     },
     "https://developer.apple.com/tutorials/data/documentation/assetslibrary/types-of-asset.json": {
       "file_path": "documentation/AssetsLibrary/types-of-asset.md",
-      "hash": "5697112048673262dc90d59ff0cccffdf77209452fba1adfb437e3d98b08e4ab"
+      "hash": "cc18593a07009ba66ba25d1839c61fd4c2ff52b9314d7e8eef86594776f5bb21"
     }
   },
   "metadata": {

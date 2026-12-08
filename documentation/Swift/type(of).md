@@ -114,6 +114,10 @@ betterPrintGenericInfo(stringAsP)
   A representation of the substructure and display style of an instance of any type.
 - [struct ObjectIdentifier](./objectidentifier.md)
   A unique identifier for a class instance, actor instance, or metatype.
+- [func == ((), ()) -> Bool](./eqeq%28_,_%29-958in.md)
+  Returns a Boolean value indicating whether the corresponding components of two tuples are equal.
+- [func != ((), ()) -> Bool](./noteq%28_,_%29-18co7.md)
+  Returns a Boolean value indicating whether any corresponding components of the two tuples are not equal.
 
 
 ---

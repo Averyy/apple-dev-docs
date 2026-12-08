@@ -23,7 +23,9 @@ case int
 
 ## Discussion
 
-To insert a signed int into a placeholder, use the syntax `\(placeholder: .int)`
+To insert a signed integer into a placeholder, use the syntax `\(placeholder: .int)`.
+
+The various `String(localized:)` initializers apply a locale-appropriate `FormatStyle` to the numeric value, based on the `locale:` parameter or the `LocalizedStringResource`.
 
 ## See Also
 

@@ -26,7 +26,7 @@ final var availability: PrivateCloudComputeLanguageModel.Availability { get }
 
 ## See Also
 
-### Inspecting the availability
+### Checking model availability
 - [var isAvailable: Bool](./isavailable.md)
   A Boolean value that indicates whether the system is entirely ready.
 - [PrivateCloudComputeLanguageModel.Availability](./availability-swift.enum.md)

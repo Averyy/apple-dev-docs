@@ -7,7 +7,7 @@
 A toolbar button that presents collaboration content and options.
 
 **Availability**:
-- macOS 27.3+ (Beta)
+- macOS 27.3+
 
 ## Declaration
 

@@ -7,8 +7,8 @@
 A scene that indicates support for the request type defined in ISO 18013.
 
 **Availability**:
-- iOS 27.3+ (Beta)
-- iPadOS 27.3+ (Beta)
+- iOS 27.3+
+- iPadOS 27.3+
 - Mac Catalyst
 
 ## Declaration

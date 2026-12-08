@@ -30,6 +30,7 @@ class MTROperationalCredentialsClusterCertificateChainResponseParams
 ### Instance Properties
 - [var certificate: Data](./mtroperationalcredentialsclustercertificatechainresponseparams/certificate.md)
 - [var timedInvokeTimeoutMs: NSNumber?](./mtroperationalcredentialsclustercertificatechainresponseparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 
 ## Relationships
 

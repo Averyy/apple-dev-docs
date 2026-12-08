@@ -30,7 +30,7 @@ associatedtype PartiallyGenerated : ConvertibleFromGeneratedContent = Self
 
 ## See Also
 
-### Converting to partially generated
+### Streaming partial results
 - [func asPartiallyGenerated() -> Self.PartiallyGenerated](./aspartiallygenerated%28%29.md)
   Returns the partially generated representation of the current instance.
 

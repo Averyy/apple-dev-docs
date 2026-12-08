@@ -33,6 +33,14 @@ A function handle corresponding to the function if the binary function matches a
 
 - `function`: A binary function object representing the function binary to find.
 
+## See Also
+
+### Creating function handles
+- [func functionHandle(function: any MTLFunction) -> (any MTLFunctionHandle)?](./functionhandle%28function%29-7d523.md)
+  Creates a function handle for a visible function.
+- [func functionHandle(withName: String) -> (any MTLFunctionHandle)?](./functionhandle%28withname%29.md)
+  Gets the function handle for a function this pipeline links at the Metal IR level by name.
+
 
 ---
 

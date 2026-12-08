@@ -21,6 +21,12 @@ The wrapped value of this property wrapper.
 var wrappedValue: Value { get nonmutating set }
 ```
 
+## See Also
+
+### Accessing the value
+- [class SessionPropertyValues](../../sessionpropertyvalues.md)
+  A container for property values.
+
 
 ---
 

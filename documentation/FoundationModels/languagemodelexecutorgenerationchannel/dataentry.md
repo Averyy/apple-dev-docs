@@ -44,6 +44,26 @@ A [`LanguageModelExecutorGenerationChannel.DataEntry`](./dataentry.md) event car
 - [Sendable](../../Swift/sendable.md)
 - [SendableMetatype](../../Swift/sendablemetatype.md)
 
+## See Also
+
+### Accessing the event types
+- [LanguageModelExecutorGenerationChannel.Metadata](./metadata.md)
+  Snapshot of an entry’s metadata dictionary.
+- [LanguageModelExecutorGenerationChannel.Reasoning](./reasoning.md)
+  A reasoning event.
+- [LanguageModelExecutorGenerationChannel.ReasoningSignature](./reasoningsignature.md)
+  Payload for a reasoning entry’s signature update.
+- [LanguageModelExecutorGenerationChannel.TextFragment](./textfragment.md)
+  Text appended to a streaming entry’s current text segment.
+- [LanguageModelExecutorGenerationChannel.TextSegmentReplacement](./textsegmentreplacement.md)
+  A replacement for a streaming entry’s current text segment.
+- [LanguageModelExecutorGenerationChannel.Response](./response.md)
+  A model-generated response event: text, segment replacements, citations, advisories, custom segments, metadata, or usage.
+- [LanguageModelExecutorGenerationChannel.ToolCalls](./toolcalls.md)
+  A tool-call lifecycle event, including per-call argument streaming, reasoning, metadata, usage, or retraction.
+- [LanguageModelExecutorGenerationChannel.Usage](./usage.md)
+  Snapshot of an entry’s token totals.
+
 
 ---
 

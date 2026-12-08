@@ -4,7 +4,7 @@
 **Kind**: var  
 **Role**: Global Variable
 
-Value returned by `ALAsset/value(forProperty:)` if the property you tried to access is invalid.
+Value returned by [`valueForProperty:`](./alasset/valueforproperty_.md) if the property you tried to access is invalid.
 
 ## Declaration
 

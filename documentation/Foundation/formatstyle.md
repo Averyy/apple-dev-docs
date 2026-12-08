@@ -165,6 +165,8 @@ You can use a [`ParseStrategy`](./parsestrategy.md) one of two ways:
   A style for formatting a date and time.
 - [struct FormatStyle](./date/formatstyle.md)
   A structure that creates a locale-appropriate string representation of a date instance and converts strings of dates and times into date instances.
+- [static var iso8601: Date.ISO8601FormatStyle](./formatstyle/iso8601-773rn.md)
+  A style for formatting a date in accordance with the ISO-8601 standard.
 - [struct ISO8601FormatStyle](./date/iso8601formatstyle.md)
   A type that converts between dates and their ISO-8601 string representations.
 - [static func verbatim(Date.FormatString, locale: Locale?, timeZone: TimeZone, calendar: Calendar) -> Date.VerbatimFormatStyle](./formatstyle/verbatim%28_,locale,timezone,calendar%29.md)
@@ -237,7 +239,6 @@ You can use a [`ParseStrategy`](./parsestrategy.md) one of two ways:
 - [static var http: Date.HTTPFormatStyle](./formatstyle/http-5jh9g.md)
 - [static var http: DateComponents.HTTPFormatStyle](./formatstyle/http-9pwm2.md)
 - [static var iso8601: DateComponents.ISO8601FormatStyle](./formatstyle/iso8601-4smgu.md)
-- [static var iso8601: Date.ISO8601FormatStyle](./formatstyle/iso8601-773rn.md)
 ### Type Methods
 - [static func offset(to: Date, allowedFields: Set<Date.ComponentsFormatStyle.Field>, maxFieldCount: Int, sign: NumberFormatStyleConfiguration.SignDisplayStrategy) -> SystemFormatStyle.DateOffset](./formatstyle/offset%28to,allowedfields,maxfieldcount,sign%29.md)
 - [static func reference(to: Date, allowedFields: Set<Date.RelativeFormatStyle.Field>, maxFieldCount: Int, thresholdField: Date.RelativeFormatStyle.Field) -> SystemFormatStyle.DateReference](./formatstyle/reference%28to,allowedfields,maxfieldcount,thresholdfield%29.md)

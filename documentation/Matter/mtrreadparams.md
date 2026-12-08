@@ -28,8 +28,10 @@ class MTRReadParams
 ### Instance Properties
 - [var fabricFiltered: NSNumber?](./mtrreadparams/fabricfiltered.md)
 - [var minEventNumber: NSNumber?](./mtrreadparams/mineventnumber.md)
+  Sets a filter for which events will be reported in the read/subscribe interaction.
 - [var shouldAssumeUnknownAttributesReportable: Bool](./mtrreadparams/shouldassumeunknownattributesreportable.md)
 - [var shouldFilterByFabric: Bool](./mtrreadparams/shouldfilterbyfabric.md)
+  Whether the read/subscribe is fabric-filtered. The default is YES.
 ### Initializers
 - [init?(coder: NSCoder)](./mtrreadparams/init%28coder%29.md)
 

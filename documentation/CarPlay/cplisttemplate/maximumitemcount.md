@@ -21,6 +21,10 @@ class var maximumItemCount: Int { get }
 @property (class, nonatomic, readonly) NSUInteger maximumItemCount;
 ```
 
+## Mentions
+
+- [Creating a list-based interface for your CarPlay app](../creating-a-list-based-interface-for-your-carplay-app.md)
+
 ## Discussion
 
 When building your content, use this value to determine the maximum number of items to create. A vehicle can provide a specific value for this property to accommodate any user interface limits. You can determine if vehicle-specific limits are in place using the [`limitedUserInterfaces`](../cpsessionconfiguration/limiteduserinterfaces.md) property of [`CPSessionConfiguration`](../cpsessionconfiguration.md). Even without vehicle-specific limits, different app types support different limits on the amount of information to display.

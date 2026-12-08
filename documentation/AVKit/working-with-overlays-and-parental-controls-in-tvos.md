@@ -2,13 +2,13 @@
 
 **Framework**: AVKit  
 **Role**: Sample Code  
-**Download**: [WorkingWithOverlaysAndParentalControlsInTvOS.zip](https://docs-assets.developer.apple.com/published/1dd35d609d9b/WorkingWithOverlaysAndParentalControlsInTvOS.zip)
+**Download**: [WorkingWithOverlaysAndParentalControlsInTvOS.zip](https://docs-assets.developer.apple.com/published/693323cb2e51/WorkingWithOverlaysAndParentalControlsInTvOS.zip)
 
 Add interactive overlays, parental controls, and livestream channel flipping using a player view controller.
 
 **Availability**:
-- tvOS 13.0+
-- Xcode 15.3+
+- tvOS 17.0+
+- Xcode 27.0+
 
 ## Overview
 

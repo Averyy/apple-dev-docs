@@ -9,7 +9,7 @@ A static property that allows you to access region priority enumeration.
 **Availability**:
 - MapKit JS 5.78.1+ - Deprecated in 6.0
 
-> **Deprecated**: Please use mapkit.RegionPriority instead.
+> **Deprecated**: Use [`RegionPriority`](../mapkit/regionpriority.md) instead.
 
 ## Declaration
 

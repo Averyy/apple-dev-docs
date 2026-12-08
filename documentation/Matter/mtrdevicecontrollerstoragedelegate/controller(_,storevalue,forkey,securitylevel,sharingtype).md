@@ -5,6 +5,8 @@
 **Role**: Instance Method  
 **Required**: Yes
 
+Store a value for the given key.  Returns whether the store succeeded.
+
 **Availability**:
 - iOS 17.6+
 - iPadOS 17.6+

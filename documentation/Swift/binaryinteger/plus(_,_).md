@@ -69,6 +69,8 @@ x &+ 120                // -115
   Multiplies two values and produces their product.
 - [static func / (Self, Self) -> Self](./op%28_,_%29-8zc6l.md)
   Returns the quotient of dividing the first value by the second.
+- [static func % (Self, Self) -> Self](./op%28_,_%29-30ngi.md)
+  Returns the remainder of dividing the first value by the second.
 
 
 ---

@@ -23,7 +23,7 @@ var presentation: Date.RelativeFormatStyle.Presentation
 
 ## Discussion
 
-Express relative date formats in either `numeric` or `named` styles. For example:
+Express relative date formats in either [`numeric`](./presentation-swift.struct/numeric.md) or [`named`](./presentation-swift.struct/named.md) styles. For example:
 
 ```swift
 if let past = Calendar.current.date(byAdding: .day, value: -7, to: Date()) {

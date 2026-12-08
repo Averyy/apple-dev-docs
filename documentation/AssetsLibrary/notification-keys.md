@@ -1,4 +1,4 @@
-# Notification Keys
+# Notification keys
 
 **Framework**: Assets Library  
 **Role**: API Collection
@@ -26,24 +26,24 @@ Assets and asset groups that have no strong references are omitted from the noti
 ## See Also
 
 ### Constants
-- [Types of Asset](./types-of-asset.md)
+- [Types of asset](./types-of-asset.md)
   Constants to identify types of asset.
-- [Error Domain](./error-domain.md)
+- [Error domain](./error-domain.md)
   Constant for the AssetsLibrary domain.
-- [Error Codes](./error-codes.md)
+- [Error codes](./error-codes.md)
   AssetsLibrary-related error codes
 - [ALAssetsGroupType](./alassetsgrouptype.md)
   A bitfield to identify types of asset.
 - [ALAssetOrientation](./alassetorientation.md)
   Constants to indicate the orientation of an asset.
 - [ALAssetsLibraryGroupsEnumerationResultsBlock](./alassetslibrarygroupsenumerationresultsblock.md)
-  Signature for the block executed when a match is found during enumeration using `ALAssetsLibrary/enumerateGroups(withTypes:using:failureBlock:)`.
+  Signature for the block executed when a match is found during enumeration using [`enumerateGroupsWithTypes:usingBlock:failureBlock:`](./alassetslibrary/enumerategroupswithtypes_usingblock_failureblock_.md).
 - [ALAssetsLibraryAssetForURLResultBlock](./alassetslibraryassetforurlresultblock.md)
-  Signature for the block executed if the user has granted access to the caller to access the data managed by the framework in `ALAssetsLibrary/asset(for:resultBlock:failureBlock:)`.
+  Signature for the block executed if the user has granted access to the caller to access the data managed by the framework in [`assetForURL:resultBlock:failureBlock:`](./alassetslibrary/assetforurl_resultblock_failureblock_.md).
 - [ALAssetsLibraryWriteImageCompletionBlock](./alassetslibrarywriteimagecompletionblock.md)
-  Signature for the block executed when `ALAssetsLibrary/writeImage(toSavedPhotosAlbum:orientation:completionBlock:)` completes.
+  Signature for the block executed when [`writeImageToSavedPhotosAlbum:orientation:completionBlock:`](./alassetslibrary/writeimagetosavedphotosalbum_orientation_completionblock_.md) completes.
 - [ALAssetsLibraryWriteVideoCompletionBlock](./alassetslibrarywritevideocompletionblock.md)
-  Signature for the block executed when `ALAssetsLibrary/writeVideoAtPath(toSavedPhotosAlbum:completionBlock:)` completes.
+  Signature for the block executed when [`writeVideoAtPathToSavedPhotosAlbum:completionBlock:`](./alassetslibrary/writevideoatpathtosavedphotosalbum_completionblock_.md) completes.
 - [ALAssetsLibraryAccessFailureBlock](./alassetslibraryaccessfailureblock.md)
   Signature for the block executed if the user does not grant access to the caller to access the data managed by the framework.
 - [ALAssetsLibraryGroupResultBlock](./alassetslibrarygroupresultblock.md)

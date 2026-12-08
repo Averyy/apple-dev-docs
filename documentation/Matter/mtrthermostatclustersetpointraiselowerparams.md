@@ -29,7 +29,9 @@ class MTRThermostatClusterSetpointRaiseLowerParams
 - [var amount: NSNumber](./mtrthermostatclustersetpointraiselowerparams/amount.md)
 - [var mode: NSNumber](./mtrthermostatclustersetpointraiselowerparams/mode.md)
 - [var serverSideProcessingTimeout: NSNumber?](./mtrthermostatclustersetpointraiselowerparams/serversideprocessingtimeout.md)
+  Controls how much time, in seconds, we will allow for the server to process the command.
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrthermostatclustersetpointraiselowerparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 
 ## Relationships
 

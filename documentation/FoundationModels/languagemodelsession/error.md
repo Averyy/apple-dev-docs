@@ -62,7 +62,7 @@ enum Error
 
 ## See Also
 
-### Errors
+### Handling errors
 - [LanguageModelSession.ToolCallError](./toolcallerror.md)
   An error that occurs while a language model is calling a tool.
 - [LanguageModelSession.GenerationError](./generationerror.md)

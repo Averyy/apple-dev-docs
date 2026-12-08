@@ -23,6 +23,14 @@ func allowEvaluation(validator: any NSPredicateValidating) throws
 - (BOOL) allowEvaluationWithValidator:(id<NSPredicateValidating>) validator error:(NSError **) error;
 ```
 
+## See Also
+
+### Validating a predicate
+- [protocol NSPredicateValidating](../nspredicatevalidating.md)
+  A protocol that defines methods for validating predicates.
+- [func allowEvaluation()](./allowevaluation%28%29.md)
+  Forces a securely decoded predicate to allow evaluation.
+
 
 ---
 

@@ -3990,7 +3990,7 @@
     },
     "https://developer.apple.com/documentation/mapkit/mkoverlayview": {
       "file_path": "documentation/MapKit/mkoverlayview.md",
-      "hash": "8f0e2e60ab0d5459d26d36f0ef3f464417e1dd2bb9812408ff244c84121d6a6f"
+      "hash": "1ef511f31b47284930e5ec4481a29817c8eb7dc4899138f488f382b3bb86317c"
     },
     "https://developer.apple.com/documentation/mapkit/mkoverlayview/candrawmaprect:zoomscale:": {
       "file_path": "documentation/MapKit/mkoverlayview/candrawmaprect_zoomscale_.md",
@@ -9170,7 +9170,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkit/mkoverlayview.json": {
       "file_path": "documentation/MapKit/mkoverlayview.md",
-      "hash": "8f0e2e60ab0d5459d26d36f0ef3f464417e1dd2bb9812408ff244c84121d6a6f"
+      "hash": "1ef511f31b47284930e5ec4481a29817c8eb7dc4899138f488f382b3bb86317c"
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkit/mkoverlayview/candrawmaprect:zoomscale:.json": {
       "file_path": "documentation/MapKit/mkoverlayview/candrawmaprect_zoomscale_.md",

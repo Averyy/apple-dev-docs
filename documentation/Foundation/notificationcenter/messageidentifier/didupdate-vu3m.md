@@ -15,6 +15,12 @@ static var didUpdate: NotificationCenter.BaseMessageIdentifier<NSWindow.DidUpdat
 
 Available when `Self` is `NotificationCenter.BaseMessageIdentifier<NSWindow.DidUpdateMessage>`.
 
+## See Also
+
+### Identifying UIKit focus messages
+- [static var didUpdate: NotificationCenter.BaseMessageIdentifier<UIFocusSystem.DidUpdateMessage>](./didupdate-p3fm.md)
+- [static var movementDidFail: NotificationCenter.BaseMessageIdentifier<UIFocusSystem.MovementDidFailMessage>](./movementdidfail.md)
+
 
 ---
 

@@ -15,7 +15,7 @@ In the Device Hub sidebar, only the simulators that you add here or that you pre
 
 ![A screenshot of the Device Hub expanded window showing simulated and physical devices in the sidebar with the filter menu displaying, an Apple TV device in the canvas in the middle, and the settings inspector on the right.](https://developer.apple.com/tutorials/images/com.apple.Xcode/device-hub-manage-devices@2x.png)
 
-To see the status of a device, select it in the sidebar and any issues appear in the canvas on the right. If you’re currently running an app on the device or you started a simulated device, the device screen appears instead. To explore more information about a device in the inspector, click the Info button in the far right of the toolbar.
+To see the status of a device, select it in the sidebar and any issues appear in the canvas on the right. If an app is running on the device or you start a simulator, the device screen appears in the canvas instead. To explore more information about a device in the inspector, click the Info button in the far right of the toolbar.
 
 For information on running your app on devices that you manage in Device Hub, see [Running your app on simulated or physical devices](./running-your-app-on-simulated-or-physical-devices.md).
 
@@ -35,36 +35,34 @@ To remove a simulator from Device Hub, Control-click it in the sidebar and choos
 
 > ❗ **Important**: Upgrade your iPhone or iPad to iOS or iPadOS 27 or later to wirelessly pair it; otherwise, use a cable.
 
-First, ensure that the device is on the same Wi-Fi network as your Mac so that it can discover it.
+First, ensure that the device and your Mac are on the same Wi-Fi network so that your Mac can discover the device.
 
-Then click the Add Device button (+) in the toolbar and choose Pair Nearby Device… from the pop-up menu. Then choose the type of device from the buttons at the top of the sheet and follow the instructions that appear. For example, you may need to enable Developer Mode on the device before you can continue.
+Next, click the Add Device button (+) in the toolbar and choose Pair Nearby Device… from the pop-up menu. Choose the type of device from the buttons at the top of the sheet and follow the instructions that appear.
 
-For devices that you’re pairing for the first time, the Developer Mode setting may not appear on the device until you begin the pairing process in Device Hub. To pair an Apple Watch, enable Developer Mode on both the companion iPhone and the Apple Watch. For more information, see [Enabling Developer Mode on a device](./enabling-developer-mode-on-a-device.md).
+Developer Mode may not be available on a device until you initiate the pairing process for the first time. For more information, see [Enabling Developer Mode on a device](./enabling-developer-mode-on-a-device.md).
 
 For tvOS and visionOS devices, make sure that your Wi-Fi network has IPv6 enabled. Then broadcast the device to the target Mac over the local network:
 
 - In visionOS, choose Settings > General > Remote Devices.
 - In tvOS, choose Settings > Remotes and Devices > Remote App and Devices.
 
-If a dialog appears on your Mac asking you to allow it to find devices, click Allow. In the Device Hub sheet, select the device that it discovers and click Next. In the next sheet, enter the PIN that appears on your device.
+If a dialog appears on your Mac asking you to allow it to find devices, click Allow. In the Device Hub sheet, select the discovered device and click Next. In the next sheet, enter the PIN that appears on your device.
 
 ![A screenshot of the sheet that appears when you wirelessly pair a physical device with Apple TV selected and the device-specific instructions below.](https://developer.apple.com/tutorials/images/com.apple.Xcode/wirelessly-pair-device@2x.png)
 
-When the Trust This Computer dialog appears on the device, tap Trust. For an Apple Watch connected to an iPhone, tap Trust on both the iPhone and the Apple Watch. If you accidentally dismiss the trust dialog, or the device doesn’t immediately appear in Device Hub after you tap Trust, try restarting the device.
+When the Trust This Computer dialog appears on the device, tap Trust. If you accidentally dismiss the trust dialog, or the device doesn’t immediately appear in Device Hub after you tap Trust, try restarting the device.
 
-After completing the steps, the device appears in the Device Hub sidebar. If you upgrade the operating system later, you’ll need to pair the device again. To explicitly unpair a device, Control-click the device in the sidebar and choose Unpair.
+After you complete the steps, the device appears in the Device Hub sidebar. If you upgrade the operating system later, pair the device again. To unpair a device, Control-click it in the sidebar and choose Unpair.
+
+> **Note**: When pairing a watchOS device, the companion iPhone doesn’t need to be present. For earlier versions of watchOS, Xcode requires the companion iPhone to remain physically connected to your Mac to run your app on any model of Apple Watch.
 
 ## Pair devices using a cable
 
 Connect the device with an appropriate cable to your Mac. If a Trust This Computer dialog appears on the device, tap Trust.
 
-In Device Hub, select the device in the sidebar and follow the instructions in the canvas. If a Pair button appears, click it. If necessary, enable Developer Mode on the device. For more information, see [Enabling Developer Mode on a device](./enabling-developer-mode-on-a-device.md).
+In Device Hub, select the device in the sidebar and follow the instructions in the canvas. If a Pair button appears, click it. Pairing turns on access to Developer Mode on the device. For more information, see [Enabling Developer Mode on a device](./enabling-developer-mode-on-a-device.md).
 
-For Apple Watch, pair the companion iPhone first. For Apple Watch Series 5 or older, make sure that your Mac is connected to the same Bonjour-compatible Wi-Fi network as your watch. Otherwise, your Apple Watch doesn’t appear.
-
-After completing the steps, the device appears under Available in the Device Hub sidebar and a View Screen button appears in the canvas. You can disconnect the physical cable and run apps on the device through Xcode using Wi-Fi with IPv6 enabled on the same network as your Mac.
-
-> **Note**: For earlier versions of iOS, Xcode requires your iPhone to remain physically connected to your Mac to run your app on any model of Apple Watch.
+After you complete the steps, the device appears under Available in the Device Hub sidebar and a View Screen button appears in the canvas. You can disconnect the physical cable and run apps on the device through Xcode using Wi-Fi with IPv6 enabled on the same network as your Mac.
 
 ## See Also
 

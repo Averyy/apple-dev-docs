@@ -27,6 +27,8 @@ Available when `Element` is `MLDataValue`.
 ### Converting Between Arrays and Create ML Types
 - [init(MLDataColumn<Element>)](./init%28_%29-2ln1a.md)
   Constructs an Array with the elements of a DataColumn.
+- [init(from: any Decoder) throws](./init%28from%29.md)
+  Creates a new array by decoding from the given decoder.
 
 
 ---

@@ -4,6 +4,8 @@
 **Kind**: property  
 **Role**: Instance Property
 
+Return the Node ID assigned to the controller.  Will return nil if the controller is not running (and hence does not know its node id).
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+

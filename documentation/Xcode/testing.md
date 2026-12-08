@@ -8,7 +8,7 @@ Develop and run tests to detect logic failures, UI problems, and performance reg
 
 An important part of software development is testing your code. To catch issues early and deliver the highest quality products, use the frameworks and features Xcode provides to develop tests, understand code coverage, and evaluate your test results.
 
-Xcode 16 and later includes [Swift Testing](../Testing/Testing.md), a new testing framework you can use to write unit tests that takes advantage of the powerful and expressive language capabilities of Swift with output that is expressive and actionable. Xcode continues to include [XCTest](../XCTest/XCTest.md) to facilitate writing UI tests that control your app’s UI using [XCUIAutomation](../XCUIAutomation/XCUIAutomation.md). A good testing strategy combines multiple types of tests, to maximize the benefits of each.
+Xcode 16 and later includes [Swift Testing](../Testing/Testing.md), a new testing framework you can use to write unit tests that takes advantage of the powerful and expressive language capabilities of Swift with output that is expressive and actionable. You can also use Swift Testing to write UI tests that control your app’s UI using [XCUIAutomation](../XCUIAutomation/XCUIAutomation.md). Xcode continues to include [XCTest](../XCTest/XCTest.md) for existing tests and for performance tests. A good testing strategy combines multiple types of tests, to maximize the benefits of each.
 
 Aim for a “pyramid” distribution of tests, as shown in the figure below. Include a large number of fast, well-isolated unit tests to cover your app’s logic, a smaller number of integration tests to demonstrate that smaller parts connect together properly, and UI tests to assert the correct behavior of common use cases.
 

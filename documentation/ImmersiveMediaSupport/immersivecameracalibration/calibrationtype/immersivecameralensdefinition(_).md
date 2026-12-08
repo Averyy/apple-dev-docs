@@ -19,6 +19,12 @@ A value that represents a calibration type that uses coefficients to present eac
 case immersiveCameraLensDefinition(ImmersiveCameraLensDefinition)
 ```
 
+## See Also
+
+### Enumeration Cases
+- [ImmersiveCameraCalibration.CalibrationType.usdzMesh(_:)](./usdzmesh%28_%29.md)
+  A value that represents a calibration type that uses a calibration mesh containing the calibration for each lens represented as a mesh inside a USDZ file.
+
 
 ---
 

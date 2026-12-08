@@ -27,7 +27,9 @@ class MTRDoorLockClusterClearWeekDayScheduleParams
 
 ### Instance Properties
 - [var serverSideProcessingTimeout: NSNumber?](./mtrdoorlockclusterclearweekdayscheduleparams/serversideprocessingtimeout.md)
+  Controls how much time, in seconds, we will allow for the server to process the command.
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrdoorlockclusterclearweekdayscheduleparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 - [var userIndex: NSNumber](./mtrdoorlockclusterclearweekdayscheduleparams/userindex.md)
 - [var weekDayIndex: NSNumber](./mtrdoorlockclusterclearweekdayscheduleparams/weekdayindex.md)
 

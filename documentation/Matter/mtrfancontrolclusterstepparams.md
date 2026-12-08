@@ -29,7 +29,9 @@ class MTRFanControlClusterStepParams
 - [var direction: NSNumber](./mtrfancontrolclusterstepparams/direction.md)
 - [var lowestOff: NSNumber?](./mtrfancontrolclusterstepparams/lowestoff.md)
 - [var serverSideProcessingTimeout: NSNumber?](./mtrfancontrolclusterstepparams/serversideprocessingtimeout.md)
+  Controls how much time, in seconds, we will allow for the server to process the command.
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrfancontrolclusterstepparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 - [var wrap: NSNumber?](./mtrfancontrolclusterstepparams/wrap.md)
 
 ## Relationships

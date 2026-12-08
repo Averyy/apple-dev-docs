@@ -2,7 +2,7 @@
   "hashes": {
     "https://developer.apple.com/documentation/Metal": {
       "file_path": "documentation/Metal/Metal.md",
-      "hash": "7964ef8b1663c32ffba4ed320a7f09fa6380585a55375886e01f23e0c90197eb"
+      "hash": "8f7e768739797f4319fcdd597601464192bc996df42e6331bd3fe0bc87a56cfc"
     },
     "https://developer.apple.com/documentation/metal/about-synchronization-events": {
       "file_path": "documentation/Metal/about-synchronization-events.md",
@@ -22,7 +22,7 @@
     },
     "https://developer.apple.com/documentation/metal/adapting-your-game-interface-for-smaller-screens": {
       "file_path": "documentation/Metal/adapting-your-game-interface-for-smaller-screens.md",
-      "hash": "56641e5b2662e9aba0c4cce1582117daa9fb1410c9a19c85b495c1dcf7242591"
+      "hash": "54d8123e1da089271e3532cbba688e48d62545b78c5df302f100bd97e9dd6694"
     },
     "https://developer.apple.com/documentation/metal/adding-mipmap-filtering-to-samplers": {
       "file_path": "documentation/Metal/adding-mipmap-filtering-to-samplers.md",
@@ -78,7 +78,7 @@
     },
     "https://developer.apple.com/documentation/metal/choosing-a-resource-storage-mode-for-intel-and-amd-gpus": {
       "file_path": "documentation/Metal/choosing-a-resource-storage-mode-for-intel-and-amd-gpus.md",
-      "hash": "68bfb3970fb0f49097d5c88199e5cee624729e794a4d650c31963c1f47295569"
+      "hash": "7f303d62643e75b280e73f5f9b307556211453330e00d84d814bb6c429fe028b"
     },
     "https://developer.apple.com/documentation/metal/combining-blit-and-compute-operations-in-a-single-pass": {
       "file_path": "documentation/Metal/combining-blit-and-compute-operations-in-a-single-pass.md",
@@ -102,7 +102,7 @@
     },
     "https://developer.apple.com/documentation/metal/compute-passes": {
       "file_path": "documentation/Metal/compute-passes.md",
-      "hash": "2a8f610aa6653bedaca09174bfcc73811a1c5e846e9a3dce8a2dcfcf9e969918"
+      "hash": "708253a401e69fbadaf734ca99b5614e1c3578fc148ba0ad3c689862340f91ab"
     },
     "https://developer.apple.com/documentation/metal/confirming-which-counters-and-counter-sets-a-gpu-supports": {
       "file_path": "documentation/Metal/confirming-which-counters-and-counter-sets-a-gpu-supports.md",
@@ -210,7 +210,7 @@
     },
     "https://developer.apple.com/documentation/metal/developing-metal-apps-that-run-in-simulator": {
       "file_path": "documentation/Metal/developing-metal-apps-that-run-in-simulator.md",
-      "hash": "14929cfc3142275262d73ba39f969a0c39542358d02acdddb9861b32e22f90d5"
+      "hash": "0e47ca928e22d834d4dd211d03a64da867a2aedf83e0ee7bb2fd1fdc0bd8a1ea"
     },
     "https://developer.apple.com/documentation/metal/device-inspection": {
       "file_path": "documentation/Metal/device-inspection.md",
@@ -1682,31 +1682,31 @@
     },
     "https://developer.apple.com/documentation/metal/mtl4computepipelinedescriptor": {
       "file_path": "documentation/Metal/mtl4computepipelinedescriptor.md",
-      "hash": "4fa6f4aceb6ea447db6b5cb8a8f3e407502b525d44779197bc8b0799b9fab2e1"
+      "hash": "bdafc50a0e3b0c22e3128bdc3159de94b41c26c4e15dfdd76faff42d5a7c361c"
     },
     "https://developer.apple.com/documentation/metal/mtl4computepipelinedescriptor/computefunctiondescriptor": {
       "file_path": "documentation/Metal/mtl4computepipelinedescriptor/computefunctiondescriptor.md",
-      "hash": "9f5e3690660d3a5ac85889f7913bea1937626f21819297726dd1da0bd637d720"
+      "hash": "9cebcaa60f11661528adb9ed5fba2e2c5ad037f6fbdbc88b1edc2649caeeb388"
     },
     "https://developer.apple.com/documentation/metal/mtl4computepipelinedescriptor/contentionrelief": {
       "file_path": "documentation/Metal/mtl4computepipelinedescriptor/contentionrelief.md",
-      "hash": "61f5a5068d284f8f58d005088f7e5e726eb3b46e495217bc7b00fc140bff71b1"
+      "hash": "803c729a38375a27c2765fb9bb550dfd489581a1ef6cdd2c778f1dced3e9da27"
     },
     "https://developer.apple.com/documentation/metal/mtl4computepipelinedescriptor/forwardprogressusage": {
       "file_path": "documentation/Metal/mtl4computepipelinedescriptor/forwardprogressusage.md",
-      "hash": "c251162a8a8c39abd2cd685865d04ca1d31e055020627c03a9aba848c47ab468"
+      "hash": "9098fcb5c12ef2e4215533ff6bcb95608f20b5ec13ad095d7c659f331ffd0ffe"
     },
     "https://developer.apple.com/documentation/metal/mtl4computepipelinedescriptor/maxtotalthreadsperthreadgroup": {
       "file_path": "documentation/Metal/mtl4computepipelinedescriptor/maxtotalthreadsperthreadgroup.md",
-      "hash": "7e45e48758e40e98b99d4add666100c9577b09d74d93aca6d3c5d6f19fa35569"
+      "hash": "d57ed6dde497deff504f879ee322fa2586ba341ea9b8cfb944f57ab4d9e538a1"
     },
     "https://developer.apple.com/documentation/metal/mtl4computepipelinedescriptor/optimizeforpersistentkernel": {
       "file_path": "documentation/Metal/mtl4computepipelinedescriptor/optimizeforpersistentkernel.md",
-      "hash": "fa8eb641ca8ea9ac5927181debe04f060a1248e63e8976031a9a864805a06885"
+      "hash": "b476022ea3451c637c00d3639e76bcc542412745d9fd901a3dbe42bd02b9d417"
     },
     "https://developer.apple.com/documentation/metal/mtl4computepipelinedescriptor/requiredthreadsperthreadgroup": {
       "file_path": "documentation/Metal/mtl4computepipelinedescriptor/requiredthreadsperthreadgroup.md",
-      "hash": "2f06cf0d11134fc75331172975f086291b70124fd3ccb56a64ee5d7648b7a0a2"
+      "hash": "c1c7b6579b80d425d5a6a6ce1cbb4b4150c41d9bb77d40e29e44e4cb2a0ea22b"
     },
     "https://developer.apple.com/documentation/metal/mtl4computepipelinedescriptor/reset()": {
       "file_path": "documentation/Metal/mtl4computepipelinedescriptor/reset().md",
@@ -1714,11 +1714,11 @@
     },
     "https://developer.apple.com/documentation/metal/mtl4computepipelinedescriptor/staticlinkingdescriptor": {
       "file_path": "documentation/Metal/mtl4computepipelinedescriptor/staticlinkingdescriptor.md",
-      "hash": "55374e6031000b2b883fade5890e129b41b0eb21c3bf46a1d0d4e4bf27e3eeb4"
+      "hash": "513240c7c5124a7e0c54d0b7064f4a8f108edd4bc81823c2325632df0b09f696"
     },
     "https://developer.apple.com/documentation/metal/mtl4computepipelinedescriptor/supportbinarylinking": {
       "file_path": "documentation/Metal/mtl4computepipelinedescriptor/supportbinarylinking.md",
-      "hash": "a477f7a4d357972a62b2be61c4cfa9da81047b2fb09c8384efc30e33a63b8359"
+      "hash": "54486f0ae58f2a0a8b061f181e69314098222a092b03791ab4f4626c609f4288"
     },
     "https://developer.apple.com/documentation/metal/mtl4computepipelinedescriptor/supportindirectcommandbuffers": {
       "file_path": "documentation/Metal/mtl4computepipelinedescriptor/supportindirectcommandbuffers.md",
@@ -1726,7 +1726,7 @@
     },
     "https://developer.apple.com/documentation/metal/mtl4computepipelinedescriptor/threadgroupsizeismultipleofthreadexecutionwidth": {
       "file_path": "documentation/Metal/mtl4computepipelinedescriptor/threadgroupsizeismultipleofthreadexecutionwidth.md",
-      "hash": "93d5a0017e3164a6ab0e1d494065d03818eb88f852f6f118f2a9dfd9d1e4662d"
+      "hash": "82b309412d65c2894d03e28a6d71ea85b0e448fdfc70de1077b82f42201c17ea"
     },
     "https://developer.apple.com/documentation/metal/mtl4copysparsebuffermappingoperation": {
       "file_path": "documentation/Metal/mtl4copysparsebuffermappingoperation.md",
@@ -2050,7 +2050,7 @@
     },
     "https://developer.apple.com/documentation/metal/mtl4machinelearningpipelinereflection/bindings": {
       "file_path": "documentation/Metal/mtl4machinelearningpipelinereflection/bindings.md",
-      "hash": "1ef37477afc2cb92f4b24ed651c2bb822c9fe674335d8e171b222213a07f0a77"
+      "hash": "9ee2e97d9d253365d25201d4c420b79d1c6271af5639f824e944ee76eb0e6b32"
     },
     "https://developer.apple.com/documentation/metal/mtl4machinelearningpipelinestate": {
       "file_path": "documentation/Metal/mtl4machinelearningpipelinestate.md",
@@ -4370,15 +4370,15 @@
     },
     "https://developer.apple.com/documentation/metal/mtlautoreleasedargument": {
       "file_path": "documentation/Metal/mtlautoreleasedargument.md",
-      "hash": "8ff6225e2a53b280cab1cbc48d147e82396dbadc03ffd816fe2a8d8c2848817d"
+      "hash": "30bd05345ef87951753496c3f5d84bad74f48edae3782704b6e01072166648f4"
     },
     "https://developer.apple.com/documentation/metal/mtlautoreleasedcomputepipelinereflection": {
       "file_path": "documentation/Metal/mtlautoreleasedcomputepipelinereflection.md",
-      "hash": "06884f74aa2f6c573e5859c62c77033924fbc9db7fb335c98f7a9ca4f133961d"
+      "hash": "c4d2519a01315589f10c04178cb606260766407bf25e925183d545c3c98e3796"
     },
     "https://developer.apple.com/documentation/metal/mtlautoreleasedrenderpipelinereflection": {
       "file_path": "documentation/Metal/mtlautoreleasedrenderpipelinereflection.md",
-      "hash": "d64f06c0e73ebe6f0ff98aaf0ce86dc7884bd9f7f68a481896f809a9c06f01b7"
+      "hash": "b7a226e5bc3babc6368699b48c5eb7594737a6c745cb80124b74525914735fe1"
     },
     "https://developer.apple.com/documentation/metal/mtlaxisalignedboundingbox-c.struct": {
       "file_path": "documentation/Metal/mtlaxisalignedboundingbox-c.struct.md",
@@ -4534,35 +4534,35 @@
     },
     "https://developer.apple.com/documentation/metal/mtlbinding": {
       "file_path": "documentation/Metal/mtlbinding.md",
-      "hash": "6f92cc26457b74b98b07f9d69f4ac137a1f6b113972ef7c02b1c17293d7bf709"
+      "hash": "957419a55f35fdb65e48aa572aba28c6eb91b6464443f33d4292aa84866b2263"
     },
     "https://developer.apple.com/documentation/metal/mtlbinding/access": {
       "file_path": "documentation/Metal/mtlbinding/access.md",
-      "hash": "c71aacd0459a5051be2882448175b181da649fdbdfb331ae0c1995ad9ffbc756"
+      "hash": "55fde54573d857af7544e469f7fa4662aa4244d23d00e93a99e0676d88394d69"
     },
     "https://developer.apple.com/documentation/metal/mtlbinding/index": {
       "file_path": "documentation/Metal/mtlbinding/index.md",
-      "hash": "f9dcc08be2d83c34faf1c8fa284a43d06be1b5622493383054b7bcb27c3e90f0"
+      "hash": "dc33b7d4822ca82e8628f8a4bbb6f4d5fe558159368aeacfce3152806a9c1384"
     },
     "https://developer.apple.com/documentation/metal/mtlbinding/isargument": {
       "file_path": "documentation/Metal/mtlbinding/isargument.md",
-      "hash": "7c0e3e36292ed50faf77bc6ba7a3a5fcb786570292ed7d6cdcdc4738fb61c249"
+      "hash": "801e6accf1e76a065a4133292a89718c45eafd210ff3a25547f0ec9b8505af3e"
     },
     "https://developer.apple.com/documentation/metal/mtlbinding/isused": {
       "file_path": "documentation/Metal/mtlbinding/isused.md",
-      "hash": "9f399c6bf511b8a060b1665d80f72481d01c536b97f9a3f719d37a910a7ea16a"
+      "hash": "da91a465f836c7379945718c547c60e541e0dc1b6e3a952db89015fe6174deea"
     },
     "https://developer.apple.com/documentation/metal/mtlbinding/name": {
       "file_path": "documentation/Metal/mtlbinding/name.md",
-      "hash": "072e2b7c538c19fb6107efae4a5a1c70d4e1a9d94b4669ba4f4016e4c6b19238"
+      "hash": "1550be255e72cd12917ae285a24cbf34a0f86b0bcd5792755247c90b0b6e0f0e"
     },
     "https://developer.apple.com/documentation/metal/mtlbinding/type": {
       "file_path": "documentation/Metal/mtlbinding/type.md",
-      "hash": "b1a3f58e9043b25a2f3dfde8d791e4e79819d25fae903450a08e34f182d36610"
+      "hash": "eb633ef0b0743048ccdce7b27f271d6bed9a3489b96f8160071a441e9a6a5889"
     },
     "https://developer.apple.com/documentation/metal/mtlbindingaccess": {
       "file_path": "documentation/Metal/mtlbindingaccess.md",
-      "hash": "03c2be5c1be7619eff00a62e1d9e3d6240c330407f5bf2f6afea91f9895a3593"
+      "hash": "68899305a4d84bc06229cf1779d29aee51adfb63a882a2f5c29b10317be14e1b"
     },
     "https://developer.apple.com/documentation/metal/mtlbindingaccess/init(rawvalue:)": {
       "file_path": "documentation/Metal/mtlbindingaccess/init(rawvalue).md",
@@ -4582,71 +4582,71 @@
     },
     "https://developer.apple.com/documentation/metal/mtlbindingaccess/readonly": {
       "file_path": "documentation/Metal/mtlbindingaccess/readonly.md",
-      "hash": "29fc037d28fe58e48a656e5c400d9ce75d5ec6c87ef4a2fb8a5d224963ea8d74"
+      "hash": "b0efafc332fb3c3c8c585d2a5f124a91389cb6e7e79f6546caf847d93847811b"
     },
     "https://developer.apple.com/documentation/metal/mtlbindingaccess/readwrite": {
       "file_path": "documentation/Metal/mtlbindingaccess/readwrite.md",
-      "hash": "f23537116b109befb8f60496d45f5580876729051f10cfd422b0127bf077f742"
+      "hash": "99a3a3d5ce1f9572d33a6d0686dd5b22e62dd2175f448abfd6420b837a875074"
     },
     "https://developer.apple.com/documentation/metal/mtlbindingaccess/writeonly": {
       "file_path": "documentation/Metal/mtlbindingaccess/writeonly.md",
-      "hash": "b6d0682fe5790156c56e6b863c39c59c449c8fef21b3c0d7627177be270e1a47"
+      "hash": "738d81b160c25afb44d213968594a848137748c6f45bd4e7bfbd5169f55a5586"
     },
     "https://developer.apple.com/documentation/metal/mtlbindingtype": {
       "file_path": "documentation/Metal/mtlbindingtype.md",
-      "hash": "23dd28b32524856330085ad6cf1f2ab6b196183026a3ca7606ea976d1e541a51"
+      "hash": "641f8425a098a328170327d4b1a6fd0e69f2e8c53454af60c406cc897ab2cdb6"
     },
     "https://developer.apple.com/documentation/metal/mtlbindingtype/buffer": {
       "file_path": "documentation/Metal/mtlbindingtype/buffer.md",
-      "hash": "827c73fb1ef4a869773a561fd6855997125b5a4870f92b70fd8b447ff01fb553"
+      "hash": "b7f6b2416217e2b890a0b5251eece2caa3fd91893d67b29aa864880aef893de4"
     },
     "https://developer.apple.com/documentation/metal/mtlbindingtype/imageblock": {
       "file_path": "documentation/Metal/mtlbindingtype/imageblock.md",
-      "hash": "c09d87aed79e6818ab8d31dbb2e9d0e3b0d84ff10679995892f2481d7ed041f0"
+      "hash": "2c1c5e9615e7014a8fb018afcf656244d1148feb187bb778b9597e0764891012"
     },
     "https://developer.apple.com/documentation/metal/mtlbindingtype/imageblockdata": {
       "file_path": "documentation/Metal/mtlbindingtype/imageblockdata.md",
-      "hash": "09320767c70286e62c35c6c2e6eb59fcb4d98f1f26a4f6e51c23c34d8fed7404"
+      "hash": "0306d0543d84c87ac53bb0d91ac6d9955527a638854defc47186a6c4414770a7"
     },
     "https://developer.apple.com/documentation/metal/mtlbindingtype/init(rawvalue:)": {
       "file_path": "documentation/Metal/mtlbindingtype/init(rawvalue).md",
-      "hash": "4124dbcd96704d433567fd8a4e97d4eef86a8440989bc4c4032adb888f3cf89f"
+      "hash": "03bda9d770abc4f947b98f94ff4646396b2380484ec3e4e4688f53bd7058eb1e"
     },
     "https://developer.apple.com/documentation/metal/mtlbindingtype/instanceaccelerationstructure": {
       "file_path": "documentation/Metal/mtlbindingtype/instanceaccelerationstructure.md",
-      "hash": "f30277a963eaddcfba7f8a87c3e63b522e74b4adf83db6f4c08246667f3a1f89"
+      "hash": "40e241528ae41a9558a732eee814bfcd2ff613a1dc6e23d2d655d1a5e84b560e"
     },
     "https://developer.apple.com/documentation/metal/mtlbindingtype/intersectionfunctiontable": {
       "file_path": "documentation/Metal/mtlbindingtype/intersectionfunctiontable.md",
-      "hash": "cb6cf7e7b570faa9391ef27df1f69d9ef5cdab780e35aefd6c9135d211535ebb"
+      "hash": "abdf6022a779eefa522d909abaa1d526a349b31f2b8ebef8d533e87060d83938"
     },
     "https://developer.apple.com/documentation/metal/mtlbindingtype/objectpayload": {
       "file_path": "documentation/Metal/mtlbindingtype/objectpayload.md",
-      "hash": "0f45e80f6441a3a607fff938f7f67e2ce980871eec78c91c7bd0a6e55204b11f"
+      "hash": "8df1b3ea9cec85916f94ea90619e09f1c40dee6343bee0f60c24ca2a5a4e9fef"
     },
     "https://developer.apple.com/documentation/metal/mtlbindingtype/primitiveaccelerationstructure": {
       "file_path": "documentation/Metal/mtlbindingtype/primitiveaccelerationstructure.md",
-      "hash": "807c93cb15b7f3ea0bdf35ab836fd8a8a2fa234dc7705ceff3a95e0952f880a6"
+      "hash": "5d3fdaa8c309c57aa5dd01c95d3b857cf5627756e113a17afcaf15b14897958a"
     },
     "https://developer.apple.com/documentation/metal/mtlbindingtype/sampler": {
       "file_path": "documentation/Metal/mtlbindingtype/sampler.md",
-      "hash": "62490ea5244bcab63acbf3bf5b85d02c7530a69ec3c484fd0addf623aa06254e"
+      "hash": "fd82adf69dc2bf34fb12255d77dafb5c5a19a16be9ca7c11e390ccf9293937b6"
     },
     "https://developer.apple.com/documentation/metal/mtlbindingtype/tensor": {
       "file_path": "documentation/Metal/mtlbindingtype/tensor.md",
-      "hash": "02d51d6a81cc1883605bea316e7126c59b156259a7b1c6285d320d19729b20ee"
+      "hash": "687b21f6146d3b68e74c350df95bd878935fe9224a06bcd2124f1432eff1bbbf"
     },
     "https://developer.apple.com/documentation/metal/mtlbindingtype/texture": {
       "file_path": "documentation/Metal/mtlbindingtype/texture.md",
-      "hash": "a553f20a3ef07bd11ef5ddaecd637616965ed726d93653abd882c226989adeab"
+      "hash": "72f4c9b0284a35e1beeeca08ccdbade718764c9b4134707153fd393f83454898"
     },
     "https://developer.apple.com/documentation/metal/mtlbindingtype/threadgroupmemory": {
       "file_path": "documentation/Metal/mtlbindingtype/threadgroupmemory.md",
-      "hash": "6af0fe3b0de5295b9ba0eb75170764b7d4b0e0ac1cf5ef3f75fe9fb97fea6da7"
+      "hash": "4ff3727d81d914dc786adc15091d0f59a53c6c3843b811859b66e489b2388766"
     },
     "https://developer.apple.com/documentation/metal/mtlbindingtype/visiblefunctiontable": {
       "file_path": "documentation/Metal/mtlbindingtype/visiblefunctiontable.md",
-      "hash": "9b9ac38917f3a5003c91fe90a2fbae6b8c97f8364012c5ba532c7e5de5447cca"
+      "hash": "9b6f1b653906251403a46d1cacbff670486dea5692e324e3bf3f8a89fdef1e10"
     },
     "https://developer.apple.com/documentation/metal/mtlblendfactor": {
       "file_path": "documentation/Metal/mtlblendfactor.md",
@@ -5022,27 +5022,27 @@
     },
     "https://developer.apple.com/documentation/metal/mtlbufferbinding": {
       "file_path": "documentation/Metal/mtlbufferbinding.md",
-      "hash": "c683d1ee4417879da2e683cc9abace43950cef853ad08b89b7265aad33a68043"
+      "hash": "bd1fa1a48afb754dd885d35a994182b525f3d592bdf29894afc13e74cedfe010"
     },
     "https://developer.apple.com/documentation/metal/mtlbufferbinding/bufferalignment": {
       "file_path": "documentation/Metal/mtlbufferbinding/bufferalignment.md",
-      "hash": "7b85478a58aafddf5e578df2b3bf744d561b40267ab75f243f78fa908957e08b"
+      "hash": "5a82442a71bf7392deb2b090c42b79728ea001953b9f4ed23f89e266a947056f"
     },
     "https://developer.apple.com/documentation/metal/mtlbufferbinding/bufferdatasize": {
       "file_path": "documentation/Metal/mtlbufferbinding/bufferdatasize.md",
-      "hash": "30562507ddf64ba7e74f3c65ae895400a78a74fe2b7e635293c5a891ba5c05d3"
+      "hash": "1d6effdd51211293b8f81cc2a36834cdea5092e7f9c30271ee6989359eb047f7"
     },
     "https://developer.apple.com/documentation/metal/mtlbufferbinding/bufferdatatype": {
       "file_path": "documentation/Metal/mtlbufferbinding/bufferdatatype.md",
-      "hash": "0b9f95c7c403e74265c6ee9a2e11b165d2eebc64bde2de380815ebbc12272188"
+      "hash": "d02f38bb964dee2f4dbb91e3f163e024d35a6ec7e5bcbe4c14a46571067e69e9"
     },
     "https://developer.apple.com/documentation/metal/mtlbufferbinding/bufferpointertype": {
       "file_path": "documentation/Metal/mtlbufferbinding/bufferpointertype.md",
-      "hash": "29b8db21b1e63faec5405a0a5ca9a2808bd2efe9993411757f372cee5e3cc2db"
+      "hash": "8084ab72a4558ccf3aaafe110c46f9c74a499a745fa1b17da43203e092f437fb"
     },
     "https://developer.apple.com/documentation/metal/mtlbufferbinding/bufferstructtype": {
       "file_path": "documentation/Metal/mtlbufferbinding/bufferstructtype.md",
-      "hash": "c52f5fe0d1ae1d69a3985375b36588a7048eb0b82a93eaad04c7f57649af6539"
+      "hash": "e01884dd23bbf862e42fe8397f4c2e9b3555581ead7b370ed9d5c05b7bc85ffa"
     },
     "https://developer.apple.com/documentation/metal/mtlbufferlayoutdescriptor": {
       "file_path": "documentation/Metal/mtlbufferlayoutdescriptor.md",
@@ -6314,7 +6314,7 @@
     },
     "https://developer.apple.com/documentation/metal/mtlcomputepipelinedescriptor": {
       "file_path": "documentation/Metal/mtlcomputepipelinedescriptor.md",
-      "hash": "59654117c230a464a41ca79a1747e956169e3a641a78c8496345f05f1d88ccbc"
+      "hash": "ec99563c29b4e3e6cc80fc68d7aa1c439d8beb166b02979f1a650bececa32585"
     },
     "https://developer.apple.com/documentation/metal/mtlcomputepipelinedescriptor/binaryarchives": {
       "file_path": "documentation/Metal/mtlcomputepipelinedescriptor/binaryarchives.md",
@@ -6326,15 +6326,15 @@
     },
     "https://developer.apple.com/documentation/metal/mtlcomputepipelinedescriptor/computefunction": {
       "file_path": "documentation/Metal/mtlcomputepipelinedescriptor/computefunction.md",
-      "hash": "1c52669b7c98e0064d17141b43c22a687ab221fc3ff168dc151a40952968fddf"
+      "hash": "f108dc07084dcfdb24487ad5869cb0adf3dd2d34e06c99a11f6bf05a75c1595d"
     },
     "https://developer.apple.com/documentation/metal/mtlcomputepipelinedescriptor/contentionrelief": {
       "file_path": "documentation/Metal/mtlcomputepipelinedescriptor/contentionrelief.md",
-      "hash": "a678ea8324209e307bed990875a2ac5838b35bbb050c76daa4c751ee3d6cc9c0"
+      "hash": "22ba42d10192dd0167f244f5cf6a0551863957283b7a11a73a5ea8b3d6f384d1"
     },
     "https://developer.apple.com/documentation/metal/mtlcomputepipelinedescriptor/forwardprogressusage": {
       "file_path": "documentation/Metal/mtlcomputepipelinedescriptor/forwardprogressusage.md",
-      "hash": "41efcb0200ee408e7dc120fab2fc1c3580afda81ab6935c2debb213e7f96b219"
+      "hash": "2d0775ae9123560565a92cda34733fdc64afc08d0da03d6e4f9cadb435581c03"
     },
     "https://developer.apple.com/documentation/metal/mtlcomputepipelinedescriptor/insertlibraries": {
       "file_path": "documentation/Metal/mtlcomputepipelinedescriptor/insertlibraries.md",
@@ -6350,15 +6350,15 @@
     },
     "https://developer.apple.com/documentation/metal/mtlcomputepipelinedescriptor/maxcallstackdepth": {
       "file_path": "documentation/Metal/mtlcomputepipelinedescriptor/maxcallstackdepth.md",
-      "hash": "2a0dda481351fc2d69d9336a7c55759f01e2b8808911e50211c3119a510b2f06"
+      "hash": "b9b274e46ff5eb3f92c09c2f3233e5e3b64899c4b73100398baca9936c876203"
     },
     "https://developer.apple.com/documentation/metal/mtlcomputepipelinedescriptor/maxtotalthreadsperthreadgroup": {
       "file_path": "documentation/Metal/mtlcomputepipelinedescriptor/maxtotalthreadsperthreadgroup.md",
-      "hash": "14e9563a360352387a45150a3837a8bbb26cbb4805cdfa2df42aee24ecb66284"
+      "hash": "e5e4a3c9f2f794138492a95ef3e887534898498a7abf32b7d3c2176c364a73ae"
     },
     "https://developer.apple.com/documentation/metal/mtlcomputepipelinedescriptor/optimizeforpersistentkernel": {
       "file_path": "documentation/Metal/mtlcomputepipelinedescriptor/optimizeforpersistentkernel.md",
-      "hash": "80911313b8d1370a80894b73fe82952cea01b65e72312793f921c2ccf47dfbc8"
+      "hash": "df30fba985e4d400f134cab3717ce1acb0b7f60de6de18f3e839971369010f5c"
     },
     "https://developer.apple.com/documentation/metal/mtlcomputepipelinedescriptor/preloadedlibraries": {
       "file_path": "documentation/Metal/mtlcomputepipelinedescriptor/preloadedlibraries.md",
@@ -6366,7 +6366,7 @@
     },
     "https://developer.apple.com/documentation/metal/mtlcomputepipelinedescriptor/requiredthreadsperthreadgroup": {
       "file_path": "documentation/Metal/mtlcomputepipelinedescriptor/requiredthreadsperthreadgroup.md",
-      "hash": "3f92f57e7df9975430f4cc42d284fc69e14cd073273c9aaebc6a636c03e742e8"
+      "hash": "3f37684d0b9e777cdaf9ac6d12261a3b277e8a0f6f37822636f5d96fec7e7c27"
     },
     "https://developer.apple.com/documentation/metal/mtlcomputepipelinedescriptor/reset()": {
       "file_path": "documentation/Metal/mtlcomputepipelinedescriptor/reset().md",
@@ -6390,11 +6390,11 @@
     },
     "https://developer.apple.com/documentation/metal/mtlcomputepipelinedescriptor/threadgroupsizeismultipleofthreadexecutionwidth": {
       "file_path": "documentation/Metal/mtlcomputepipelinedescriptor/threadgroupsizeismultipleofthreadexecutionwidth.md",
-      "hash": "14e1e64e744eed80d9ee7fab26476bc898df21c7c0bdb2e08adef922a734cf21"
+      "hash": "4032fa7fbb07ef16df309f9469dd81c0e824ed030facd36a8c99dec5fa24d9db"
     },
     "https://developer.apple.com/documentation/metal/mtlcomputepipelinereflection": {
       "file_path": "documentation/Metal/mtlcomputepipelinereflection.md",
-      "hash": "905829869ac06eea452394f47d3cc2411ce991ca40edd9824bce80e75368f237"
+      "hash": "879237df9f3f72c753110a528a94541f4d66f80af68975c18107c3192314145c"
     },
     "https://developer.apple.com/documentation/metal/mtlcomputepipelinereflection/arguments": {
       "file_path": "documentation/Metal/mtlcomputepipelinereflection/arguments.md",
@@ -6402,11 +6402,11 @@
     },
     "https://developer.apple.com/documentation/metal/mtlcomputepipelinereflection/bindings": {
       "file_path": "documentation/Metal/mtlcomputepipelinereflection/bindings.md",
-      "hash": "0b13c3165e44f76b873c694e9c8ab28f96bf5ffd7aba808069a5e7e4536f1a8e"
+      "hash": "bdcb84c18da996e742537a6a0c3405d4c0e71a9d3d2a2d5f2750c12b3260b608"
     },
     "https://developer.apple.com/documentation/metal/mtlcomputepipelinestate": {
       "file_path": "documentation/Metal/mtlcomputepipelinestate.md",
-      "hash": "26af4ee10697171c82096dbdca1e9ce2613d9d667b587965a9ffaccf2bc1b042"
+      "hash": "c8d70a642585f562dcbfd3a255c7c1e6a995287466cfaeeda6fe053b5c89df6a"
     },
     "https://developer.apple.com/documentation/metal/mtlcomputepipelinestate/device": {
       "file_path": "documentation/Metal/mtlcomputepipelinestate/device.md",
@@ -6414,19 +6414,19 @@
     },
     "https://developer.apple.com/documentation/metal/mtlcomputepipelinestate/forwardprogressusage": {
       "file_path": "documentation/Metal/mtlcomputepipelinestate/forwardprogressusage.md",
-      "hash": "05a488e0511d466377b69438d2ae284f451d12240431105f08486433c5d3f4ec"
+      "hash": "22d337dda6a73a9eb681f0ea8aadf0cbca361e618d3a3591d94744c05245dc18"
     },
     "https://developer.apple.com/documentation/metal/mtlcomputepipelinestate/functionhandle(function:)-7d523": {
       "file_path": "documentation/Metal/mtlcomputepipelinestate/functionhandle(function)-7d523.md",
-      "hash": "a021e181e082dba4852f775e7940a8dd03b94faa2ca05dd41a7dc45e7f599af3"
+      "hash": "dadf7cdc4effd2b0187ec5d431f7940bfb7fa835d36816664e1b45ca41483a49"
     },
     "https://developer.apple.com/documentation/metal/mtlcomputepipelinestate/functionhandle(function:)-8spaa": {
       "file_path": "documentation/Metal/mtlcomputepipelinestate/functionhandle(function)-8spaa.md",
-      "hash": "0a763572aa28fef0a109842781d1431244d65f6f56190f37cd20be44c5064b16"
+      "hash": "1640e490ab84924bc52365750811c0b4b9545e953a2281a09078ecbe17eff0bc"
     },
     "https://developer.apple.com/documentation/metal/mtlcomputepipelinestate/functionhandle(withname:)": {
       "file_path": "documentation/Metal/mtlcomputepipelinestate/functionhandle(withname).md",
-      "hash": "d08bb92a79fb75455e0351e8ed605aaff00e3df6b778ed38dd5e377e97761603"
+      "hash": "39c8cd4d018c66d06b5b4f2b041d9dd7ed2059004baf41c86ffa05b41f3cdf97"
     },
     "https://developer.apple.com/documentation/metal/mtlcomputepipelinestate/gpuresourceid": {
       "file_path": "documentation/Metal/mtlcomputepipelinestate/gpuresourceid.md",
@@ -6442,11 +6442,11 @@
     },
     "https://developer.apple.com/documentation/metal/mtlcomputepipelinestate/makecomputepipelinestate(additionalbinaryfunctions:)": {
       "file_path": "documentation/Metal/mtlcomputepipelinestate/makecomputepipelinestate(additionalbinaryfunctions).md",
-      "hash": "78bd310f8d77d4ff1b7f15005362e898dd3ec596b45c5b88980b48332941251a"
+      "hash": "50aad797b7ee0b607fe4c49c6b76e8645e62294c63cc7399579790d4e64ed0f0"
     },
     "https://developer.apple.com/documentation/metal/mtlcomputepipelinestate/makecomputepipelinestatewithadditionalbinaryfunctions(functions:)": {
       "file_path": "documentation/Metal/mtlcomputepipelinestate/makecomputepipelinestatewithadditionalbinaryfunctions(functions).md",
-      "hash": "a68fd396fc6a32b431c89abd6a13fc5e4e6afd707a2229f36a315381f689b570"
+      "hash": "38ec78ac10401eae6d93eeb38c1ebf847de532be7d88239ff6550d167d259b34"
     },
     "https://developer.apple.com/documentation/metal/mtlcomputepipelinestate/makeintersectionfunctiontable(descriptor:)": {
       "file_path": "documentation/Metal/mtlcomputepipelinestate/makeintersectionfunctiontable(descriptor).md",
@@ -6458,11 +6458,11 @@
     },
     "https://developer.apple.com/documentation/metal/mtlcomputepipelinestate/maxtotalthreadsperthreadgroup": {
       "file_path": "documentation/Metal/mtlcomputepipelinestate/maxtotalthreadsperthreadgroup.md",
-      "hash": "a56735dc3dd7b37fce1bc5d3ddb6fc371bc3997d8ad7d59cecba7341a5a04c88"
+      "hash": "cfbe4d3d56b13b8d7d980d7b8296b181f623f395e708937b73993469d63a2349"
     },
     "https://developer.apple.com/documentation/metal/mtlcomputepipelinestate/recommendedpersistentthreadgroupspergrid(forthreadsperthreadgroup:)": {
       "file_path": "documentation/Metal/mtlcomputepipelinestate/recommendedpersistentthreadgroupspergrid(forthreadsperthreadgroup).md",
-      "hash": "ff3efda3434cf9c528e1fc1bc170bb7144938b11e4465021387f457589c5146f"
+      "hash": "8e56a766dd57fcf802347a3459a29fc28bd8c519940ef086a14c910dfd7be7bd"
     },
     "https://developer.apple.com/documentation/metal/mtlcomputepipelinestate/reflection": {
       "file_path": "documentation/Metal/mtlcomputepipelinestate/reflection.md",
@@ -6470,7 +6470,7 @@
     },
     "https://developer.apple.com/documentation/metal/mtlcomputepipelinestate/requiredthreadsperthreadgroup": {
       "file_path": "documentation/Metal/mtlcomputepipelinestate/requiredthreadsperthreadgroup.md",
-      "hash": "cd04c3d5992e3c72789edeeaab48cbc775fe317a9b13aa7518a023ef909209c9"
+      "hash": "dbc8ce89cfb5a7c7ac7aff37c9f5089758aa0438c3815d4b637f75def627bf6f"
     },
     "https://developer.apple.com/documentation/metal/mtlcomputepipelinestate/shadervalidation": {
       "file_path": "documentation/Metal/mtlcomputepipelinestate/shadervalidation.md",
@@ -6478,7 +6478,7 @@
     },
     "https://developer.apple.com/documentation/metal/mtlcomputepipelinestate/staticthreadgroupmemorylength": {
       "file_path": "documentation/Metal/mtlcomputepipelinestate/staticthreadgroupmemorylength.md",
-      "hash": "c9740ee23062d632ca1558ab9faa7638df986f5b9d9f31eb7b13c5e1fb279184"
+      "hash": "6b1cc4e53a5a72a24ff09bc174a8ce011a7f571d6801b8864cf4f87aa3b7bdb7"
     },
     "https://developer.apple.com/documentation/metal/mtlcomputepipelinestate/supportindirectcommandbuffers": {
       "file_path": "documentation/Metal/mtlcomputepipelinestate/supportindirectcommandbuffers.md",
@@ -6486,11 +6486,11 @@
     },
     "https://developer.apple.com/documentation/metal/mtlcomputepipelinestate/threadexecutionwidth": {
       "file_path": "documentation/Metal/mtlcomputepipelinestate/threadexecutionwidth.md",
-      "hash": "de38554f295ddc043a9399f11fb3546360eed499418bebb3e6bbe506d128dd3c"
+      "hash": "34ff104fee54b2bff2afe74915e60c039b8543a79cf8a981c37e3ca4f53c9c55"
     },
     "https://developer.apple.com/documentation/metal/mtlcontentionrelief": {
       "file_path": "documentation/Metal/mtlcontentionrelief.md",
-      "hash": "790fb8e359ab52c6db1fa4794c82ec6c35c9cfc5c5d36b3a1eb1a0ee53cf3113"
+      "hash": "98e1688edc9f1bdb3cbc3827b49f6400a8a5e7eae64b810abd779bf30c26ee85"
     },
     "https://developer.apple.com/documentation/metal/mtlcontentionrelief/automatic": {
       "file_path": "documentation/Metal/mtlcontentionrelief/automatic.md",
@@ -7438,7 +7438,7 @@
     },
     "https://developer.apple.com/documentation/metal/mtldevice/makeargumentencoder(bufferbinding:)": {
       "file_path": "documentation/Metal/mtldevice/makeargumentencoder(bufferbinding).md",
-      "hash": "1740bd9a0a9096711b45cf30daf0556474f9b70e87da4df640c0e67dd862dec3"
+      "hash": "d2733860e65ec0f3bcd907a737838da2386d66c758278d32cb683c0acaf22444"
     },
     "https://developer.apple.com/documentation/metal/mtldevice/makeargumenttable(descriptor:)": {
       "file_path": "documentation/Metal/mtldevice/makeargumenttable(descriptor).md",
@@ -8430,7 +8430,7 @@
     },
     "https://developer.apple.com/documentation/metal/mtlforwardprogressusage": {
       "file_path": "documentation/Metal/mtlforwardprogressusage.md",
-      "hash": "be0f8a79bf8d6c464018b2f7cfa1e3f26949b192724e8f181597e7c84927a073"
+      "hash": "b29ba51c1124b156c5f730d7e75e7a11dad7afff7cfbe32372c6f0d73e2dd740"
     },
     "https://developer.apple.com/documentation/metal/mtlforwardprogressusage/automatic": {
       "file_path": "documentation/Metal/mtlforwardprogressusage/automatic.md",
@@ -8682,7 +8682,7 @@
     },
     "https://developer.apple.com/documentation/metal/mtlfunctionreflection/bindings": {
       "file_path": "documentation/Metal/mtlfunctionreflection/bindings.md",
-      "hash": "b83008d07918e2458a34f8d52112ef3e3a018190cbe88cc8a39a9482d3b4fc90"
+      "hash": "c0fe2844bbed87f04c08c11698850df7f9b648f6aa335be043aa7bf4ddc05bee"
     },
     "https://developer.apple.com/documentation/metal/mtlfunctionreflection/userannotation": {
       "file_path": "documentation/Metal/mtlfunctionreflection/userannotation.md",
@@ -8878,7 +8878,7 @@
     },
     "https://developer.apple.com/documentation/metal/mtlgpufamily/metal3": {
       "file_path": "documentation/Metal/mtlgpufamily/metal3.md",
-      "hash": "aacd65ddd8380c528ed58bb89f707a02f1bdfd2c42a48a5d3936cc9f098108dc"
+      "hash": "5b5ff8651655dcd1cf84bc3cc71dacc3787da81fb0a905f240c39dcfc2628437"
     },
     "https://developer.apple.com/documentation/metal/mtlgpufamily/metal4": {
       "file_path": "documentation/Metal/mtlgpufamily/metal4.md",
@@ -10754,15 +10754,15 @@
     },
     "https://developer.apple.com/documentation/metal/mtlobjectpayloadbinding": {
       "file_path": "documentation/Metal/mtlobjectpayloadbinding.md",
-      "hash": "a88c1d1cf676bf12b438935d10e04e56cabe1ec04ea6bede736157c396eac2bd"
+      "hash": "770b300e8c90cd7004d0e08defe3b986f0d1cffa3195283d01d40bb17886ee1a"
     },
     "https://developer.apple.com/documentation/metal/mtlobjectpayloadbinding/objectpayloadalignment": {
       "file_path": "documentation/Metal/mtlobjectpayloadbinding/objectpayloadalignment.md",
-      "hash": "33acee7561a70a3cbe7c57fbf3fb5ffd296bdfc292e2bb6e587b634b4f143347"
+      "hash": "82f19d4a6aa38f63877eab4a0a84322ee5a6ba0bb6d636a7df95f361a8dff19c"
     },
     "https://developer.apple.com/documentation/metal/mtlobjectpayloadbinding/objectpayloaddatasize": {
       "file_path": "documentation/Metal/mtlobjectpayloadbinding/objectpayloaddatasize.md",
-      "hash": "d8acd04c48ee3f51b9620b10e731168272a341961d80455dd012b1148e4c131a"
+      "hash": "00f5ae2d6829d0b3190ad6450ec922e3b1dc6a1b9fb88ae30a1faab105f4ce89"
     },
     "https://developer.apple.com/documentation/metal/mtlorigin": {
       "file_path": "documentation/Metal/mtlorigin.md",
@@ -10978,7 +10978,7 @@
     },
     "https://developer.apple.com/documentation/metal/mtlpipelinebufferdescriptor": {
       "file_path": "documentation/Metal/mtlpipelinebufferdescriptor.md",
-      "hash": "958eb24f4352ade818372b36c533fbfbbfcc4bacb84c3412770e4a58bf8a4e4e"
+      "hash": "a5566416a4c438be53d0bbcd280b99b82549eb3c779dcd1725745746b8fb8ff9"
     },
     "https://developer.apple.com/documentation/metal/mtlpipelinebufferdescriptor/mutability": {
       "file_path": "documentation/Metal/mtlpipelinebufferdescriptor/mutability.md",
@@ -10986,7 +10986,7 @@
     },
     "https://developer.apple.com/documentation/metal/mtlpipelinebufferdescriptorarray": {
       "file_path": "documentation/Metal/mtlpipelinebufferdescriptorarray.md",
-      "hash": "0bef3e2b8afbfba3f670c1e4f597982e1edb3b55716e2da4fb25ead2efdac332"
+      "hash": "993748172fbb473b74d9f9da86788c0d531e9236f85ff803380ffa8f4d42ab32"
     },
     "https://developer.apple.com/documentation/metal/mtlpipelinebufferdescriptorarray/setobject:atindexedsubscript:": {
       "file_path": "documentation/Metal/mtlpipelinebufferdescriptorarray/setobject_atindexedsubscript_.md",
@@ -10998,7 +10998,7 @@
     },
     "https://developer.apple.com/documentation/metal/mtlpipelineoption": {
       "file_path": "documentation/Metal/mtlpipelineoption.md",
-      "hash": "666721fcaa5b4cc4f88e3add172b4b0e3dc034cf2a5db752463e58c7a9b875fc"
+      "hash": "68f4be9dc166469b5da08fe984f43c647e0264165d6f6062c3994fc402c9402e"
     },
     "https://developer.apple.com/documentation/metal/mtlpipelineoption/argumentinfo": {
       "file_path": "documentation/Metal/mtlpipelineoption/argumentinfo.md",
@@ -13146,7 +13146,7 @@
     },
     "https://developer.apple.com/documentation/metal/mtlrenderpipelinereflection": {
       "file_path": "documentation/Metal/mtlrenderpipelinereflection.md",
-      "hash": "abff5f76861627086de53a071fb3e2e5c14e5733ebbdb7379b10cebc13292a59"
+      "hash": "a82d0115a01896c745b21dd1ac65fcadb4e1936aa95682bd06d153ff1f528dcf"
     },
     "https://developer.apple.com/documentation/metal/mtlrenderpipelinereflection/fragmentarguments": {
       "file_path": "documentation/Metal/mtlrenderpipelinereflection/fragmentarguments.md",
@@ -13154,15 +13154,15 @@
     },
     "https://developer.apple.com/documentation/metal/mtlrenderpipelinereflection/fragmentbindings": {
       "file_path": "documentation/Metal/mtlrenderpipelinereflection/fragmentbindings.md",
-      "hash": "6a8273dbbe985c569ea2ed93db8f67c7639117784bf3843dcab0975d1c34ceef"
+      "hash": "f354e1b72a9d5f8f94069220965c97a0fc449166c1085ac532ef53e67024f743"
     },
     "https://developer.apple.com/documentation/metal/mtlrenderpipelinereflection/meshbindings": {
       "file_path": "documentation/Metal/mtlrenderpipelinereflection/meshbindings.md",
-      "hash": "c7971badaea042a02baefa8487cb239d195463aba0ab2642f0b215686396e123"
+      "hash": "867207dcdb18f51e1cb85130c7bcf047af56a4c58eda1e5ad7942a0b10364455"
     },
     "https://developer.apple.com/documentation/metal/mtlrenderpipelinereflection/objectbindings": {
       "file_path": "documentation/Metal/mtlrenderpipelinereflection/objectbindings.md",
-      "hash": "da9132575762e485b1caad6a3e2309c87c5fb21e832e39095cf8c343dbfc70a8"
+      "hash": "10affb2447e3d2b25c82194c1fec97c1b52bf34895b113a45d3cc8b9e383334a"
     },
     "https://developer.apple.com/documentation/metal/mtlrenderpipelinereflection/tilearguments": {
       "file_path": "documentation/Metal/mtlrenderpipelinereflection/tilearguments.md",
@@ -13170,7 +13170,7 @@
     },
     "https://developer.apple.com/documentation/metal/mtlrenderpipelinereflection/tilebindings": {
       "file_path": "documentation/Metal/mtlrenderpipelinereflection/tilebindings.md",
-      "hash": "bd1d2080b5bb605ff800dac5f0dfdb9b6b523a932828227337e01d2b2eb22490"
+      "hash": "ed2f260c94c4f7caf9c066ffc4deadfdae5a10163bba82ac854a4dda038937b4"
     },
     "https://developer.apple.com/documentation/metal/mtlrenderpipelinereflection/vertexarguments": {
       "file_path": "documentation/Metal/mtlrenderpipelinereflection/vertexarguments.md",
@@ -13178,7 +13178,7 @@
     },
     "https://developer.apple.com/documentation/metal/mtlrenderpipelinereflection/vertexbindings": {
       "file_path": "documentation/Metal/mtlrenderpipelinereflection/vertexbindings.md",
-      "hash": "88260f9776585c77c699514c1e20cc62cf4a05f00d3c371813aa92d3eba46492"
+      "hash": "7016938674750e23a7a66e22c153b54856fec4cc4f67f14bc75f96d2b308adad"
     },
     "https://developer.apple.com/documentation/metal/mtlrenderpipelinestate": {
       "file_path": "documentation/Metal/mtlrenderpipelinestate.md",
@@ -14110,7 +14110,7 @@
     },
     "https://developer.apple.com/documentation/metal/mtlstageinputoutputdescriptor": {
       "file_path": "documentation/Metal/mtlstageinputoutputdescriptor.md",
-      "hash": "e30178ebb75a1e67309287a657f0ea34666e40a0867a5fe77d4b99ce84fc7528"
+      "hash": "87788db7ad019c9091f3c97c26c33433b0487ad4a3a59149bc5ba03b6eaee530"
     },
     "https://developer.apple.com/documentation/metal/mtlstageinputoutputdescriptor/attributes": {
       "file_path": "documentation/Metal/mtlstageinputoutputdescriptor/attributes.md",
@@ -14370,7 +14370,7 @@
     },
     "https://developer.apple.com/documentation/metal/mtlstoragemode/managed": {
       "file_path": "documentation/Metal/mtlstoragemode/managed.md",
-      "hash": "58ec821141d3c1355424a06c8fe211229451b751f4d369ce75fc4c3e0ac53081"
+      "hash": "2cf424845fd29cb9b75ebed98c2b0867923601a3006ece39d09cf292c6465322"
     },
     "https://developer.apple.com/documentation/metal/mtlstoragemode/memoryless": {
       "file_path": "documentation/Metal/mtlstoragemode/memoryless.md",
@@ -14606,7 +14606,7 @@
     },
     "https://developer.apple.com/documentation/metal/mtltensorbinding": {
       "file_path": "documentation/Metal/mtltensorbinding.md",
-      "hash": "13bf79e7c103f2d80c1f67f0782c052589b261c5badf33c36be99d10a122ea8b"
+      "hash": "96ce61dd628402cc5a35e2e9d58159505592788a71d7bc83e483feceee6007bb"
     },
     "https://developer.apple.com/documentation/metal/mtltensorbinding/auxiliaryplanes": {
       "file_path": "documentation/Metal/mtltensorbinding/auxiliaryplanes.md",
@@ -15146,23 +15146,23 @@
     },
     "https://developer.apple.com/documentation/metal/mtltexturebinding": {
       "file_path": "documentation/Metal/mtltexturebinding.md",
-      "hash": "7d100278c102f40ac95fde2925339f585be4b0249b55eec55db16368e4d7eba1"
+      "hash": "7be361df41836d45a92ce021822f797f053bd111917707c75ab4d87911bd4714"
     },
     "https://developer.apple.com/documentation/metal/mtltexturebinding/arraylength": {
       "file_path": "documentation/Metal/mtltexturebinding/arraylength.md",
-      "hash": "54db5c9c395c6c7f7c5dd32258822e8e073c2f51b22e69a3cf6ac8c853a0e609"
+      "hash": "24ddfb152945072ccd7c75aabba71a4feefbf77b31c6d8393495a46a8251c4ec"
     },
     "https://developer.apple.com/documentation/metal/mtltexturebinding/isdepthtexture": {
       "file_path": "documentation/Metal/mtltexturebinding/isdepthtexture.md",
-      "hash": "e0804803b7b536d6d3034eb3f4c8bb8a101134cb4fb16c050e2a1d23a1a6159c"
+      "hash": "2cd1066f1691c0ab90f893c7d75c36d472a62a478b3e20de0839a2a024f10eb1"
     },
     "https://developer.apple.com/documentation/metal/mtltexturebinding/texturedatatype": {
       "file_path": "documentation/Metal/mtltexturebinding/texturedatatype.md",
-      "hash": "16d3184807b0485b74ee7f0e969252ad0b7ace59452299b60ebf19b35c83219d"
+      "hash": "fb17990196cafcac41babd1efc824ba4ae0e03612540e8a09f1d4ee36a4229e4"
     },
     "https://developer.apple.com/documentation/metal/mtltexturebinding/texturetype": {
       "file_path": "documentation/Metal/mtltexturebinding/texturetype.md",
-      "hash": "57f5597bd5a2a21402a2fcbe1760d8fbc082ffc1ca42b82f73ba7cac7eccda22"
+      "hash": "f826cc8f70ab04370162ef175e7d346db747031a599387daf7c9ba44e23624dd"
     },
     "https://developer.apple.com/documentation/metal/mtltexturecompressiontype": {
       "file_path": "documentation/Metal/mtltexturecompressiontype.md",
@@ -15506,15 +15506,15 @@
     },
     "https://developer.apple.com/documentation/metal/mtlthreadgroupbinding": {
       "file_path": "documentation/Metal/mtlthreadgroupbinding.md",
-      "hash": "7e2a76f6c799e3cd43181cc6baa871e19043f67a1754e4d61d5d7a26d530f5bd"
+      "hash": "10dee357e02aaf5259c1d1b742bd22952857b0cf4acdd2fb6bec1195de1df3a6"
     },
     "https://developer.apple.com/documentation/metal/mtlthreadgroupbinding/threadgroupmemoryalignment": {
       "file_path": "documentation/Metal/mtlthreadgroupbinding/threadgroupmemoryalignment.md",
-      "hash": "22e0d222ed6330bea87fe77ff88bb77baa67478a0414ad29e00b7b57a8c2233b"
+      "hash": "06e4beebc1126d2e0eedc857cf2201ce86ec715503599d1f45007f86acee381e"
     },
     "https://developer.apple.com/documentation/metal/mtlthreadgroupbinding/threadgroupmemorydatasize": {
       "file_path": "documentation/Metal/mtlthreadgroupbinding/threadgroupmemorydatasize.md",
-      "hash": "af9ced23dc90f2493c628fa467e71a9c39c543d3c0ad70d7e4fc5646249105c1"
+      "hash": "3f7cdec5504eb76e0e7e3c46718e8dd5107cc0da4403b6b1a1c1ca771d35dc65"
     },
     "https://developer.apple.com/documentation/metal/mtltilerenderpipelinecolorattachmentdescriptor": {
       "file_path": "documentation/Metal/mtltilerenderpipelinecolorattachmentdescriptor.md",
@@ -16078,11 +16078,11 @@
     },
     "https://developer.apple.com/documentation/metal/mtlvisibilityresultmode": {
       "file_path": "documentation/Metal/mtlvisibilityresultmode.md",
-      "hash": "920275ae07fbe7fda3caf1f4c4661fafd052846531ee76f314d50ed0199305d8"
+      "hash": "c64098e46dc9efe55d51b885c65f56e8ac507b20af94c300d7cea1364320239d"
     },
     "https://developer.apple.com/documentation/metal/mtlvisibilityresultmode/boolean": {
       "file_path": "documentation/Metal/mtlvisibilityresultmode/boolean.md",
-      "hash": "72402509b913ae489ec8417864ddb185ab7db38e3a82e725969bfcd295514595"
+      "hash": "de380ef64ecbef16b9f8d5dbda67dc0afd7b9942671e5d411714b17962324e2a"
     },
     "https://developer.apple.com/documentation/metal/mtlvisibilityresultmode/counting": {
       "file_path": "documentation/Metal/mtlvisibilityresultmode/counting.md",
@@ -16362,7 +16362,7 @@
     },
     "https://developer.apple.com/documentation/metal/shader-libraries": {
       "file_path": "documentation/Metal/shader-libraries.md",
-      "hash": "892c3a059ad36919049c1a82a966e30a2f54e9b42ee173173257da4dbecec7cd"
+      "hash": "416bb21eaf7ff2da5ca968a7a154186d758028ca2d506e18d9fc67f9844eb800"
     },
     "https://developer.apple.com/documentation/metal/shader-library-and-archive-creation": {
       "file_path": "documentation/Metal/shader-library-and-archive-creation.md",
@@ -16494,7 +16494,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/Metal.json": {
       "file_path": "documentation/Metal/Metal.md",
-      "hash": "7964ef8b1663c32ffba4ed320a7f09fa6380585a55375886e01f23e0c90197eb"
+      "hash": "8f7e768739797f4319fcdd597601464192bc996df42e6331bd3fe0bc87a56cfc"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/about-synchronization-events.json": {
       "file_path": "documentation/Metal/about-synchronization-events.md",
@@ -16514,7 +16514,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/adapting-your-game-interface-for-smaller-screens.json": {
       "file_path": "documentation/Metal/adapting-your-game-interface-for-smaller-screens.md",
-      "hash": "56641e5b2662e9aba0c4cce1582117daa9fb1410c9a19c85b495c1dcf7242591"
+      "hash": "54d8123e1da089271e3532cbba688e48d62545b78c5df302f100bd97e9dd6694"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/adding-mipmap-filtering-to-samplers.json": {
       "file_path": "documentation/Metal/adding-mipmap-filtering-to-samplers.md",
@@ -16570,7 +16570,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/choosing-a-resource-storage-mode-for-intel-and-amd-gpus.json": {
       "file_path": "documentation/Metal/choosing-a-resource-storage-mode-for-intel-and-amd-gpus.md",
-      "hash": "68bfb3970fb0f49097d5c88199e5cee624729e794a4d650c31963c1f47295569"
+      "hash": "7f303d62643e75b280e73f5f9b307556211453330e00d84d814bb6c429fe028b"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/combining-blit-and-compute-operations-in-a-single-pass.json": {
       "file_path": "documentation/Metal/combining-blit-and-compute-operations-in-a-single-pass.md",
@@ -16594,7 +16594,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/compute-passes.json": {
       "file_path": "documentation/Metal/compute-passes.md",
-      "hash": "2a8f610aa6653bedaca09174bfcc73811a1c5e846e9a3dce8a2dcfcf9e969918"
+      "hash": "708253a401e69fbadaf734ca99b5614e1c3578fc148ba0ad3c689862340f91ab"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/confirming-which-counters-and-counter-sets-a-gpu-supports.json": {
       "file_path": "documentation/Metal/confirming-which-counters-and-counter-sets-a-gpu-supports.md",
@@ -16702,7 +16702,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/developing-metal-apps-that-run-in-simulator.json": {
       "file_path": "documentation/Metal/developing-metal-apps-that-run-in-simulator.md",
-      "hash": "14929cfc3142275262d73ba39f969a0c39542358d02acdddb9861b32e22f90d5"
+      "hash": "0e47ca928e22d834d4dd211d03a64da867a2aedf83e0ee7bb2fd1fdc0bd8a1ea"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/device-inspection.json": {
       "file_path": "documentation/Metal/device-inspection.md",
@@ -18174,31 +18174,31 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtl4computepipelinedescriptor.json": {
       "file_path": "documentation/Metal/mtl4computepipelinedescriptor.md",
-      "hash": "4fa6f4aceb6ea447db6b5cb8a8f3e407502b525d44779197bc8b0799b9fab2e1"
+      "hash": "bdafc50a0e3b0c22e3128bdc3159de94b41c26c4e15dfdd76faff42d5a7c361c"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtl4computepipelinedescriptor/computefunctiondescriptor.json": {
       "file_path": "documentation/Metal/mtl4computepipelinedescriptor/computefunctiondescriptor.md",
-      "hash": "9f5e3690660d3a5ac85889f7913bea1937626f21819297726dd1da0bd637d720"
+      "hash": "9cebcaa60f11661528adb9ed5fba2e2c5ad037f6fbdbc88b1edc2649caeeb388"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtl4computepipelinedescriptor/contentionrelief.json": {
       "file_path": "documentation/Metal/mtl4computepipelinedescriptor/contentionrelief.md",
-      "hash": "61f5a5068d284f8f58d005088f7e5e726eb3b46e495217bc7b00fc140bff71b1"
+      "hash": "803c729a38375a27c2765fb9bb550dfd489581a1ef6cdd2c778f1dced3e9da27"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtl4computepipelinedescriptor/forwardprogressusage.json": {
       "file_path": "documentation/Metal/mtl4computepipelinedescriptor/forwardprogressusage.md",
-      "hash": "c251162a8a8c39abd2cd685865d04ca1d31e055020627c03a9aba848c47ab468"
+      "hash": "9098fcb5c12ef2e4215533ff6bcb95608f20b5ec13ad095d7c659f331ffd0ffe"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtl4computepipelinedescriptor/maxtotalthreadsperthreadgroup.json": {
       "file_path": "documentation/Metal/mtl4computepipelinedescriptor/maxtotalthreadsperthreadgroup.md",
-      "hash": "7e45e48758e40e98b99d4add666100c9577b09d74d93aca6d3c5d6f19fa35569"
+      "hash": "d57ed6dde497deff504f879ee322fa2586ba341ea9b8cfb944f57ab4d9e538a1"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtl4computepipelinedescriptor/optimizeforpersistentkernel.json": {
       "file_path": "documentation/Metal/mtl4computepipelinedescriptor/optimizeforpersistentkernel.md",
-      "hash": "fa8eb641ca8ea9ac5927181debe04f060a1248e63e8976031a9a864805a06885"
+      "hash": "b476022ea3451c637c00d3639e76bcc542412745d9fd901a3dbe42bd02b9d417"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtl4computepipelinedescriptor/requiredthreadsperthreadgroup.json": {
       "file_path": "documentation/Metal/mtl4computepipelinedescriptor/requiredthreadsperthreadgroup.md",
-      "hash": "2f06cf0d11134fc75331172975f086291b70124fd3ccb56a64ee5d7648b7a0a2"
+      "hash": "c1c7b6579b80d425d5a6a6ce1cbb4b4150c41d9bb77d40e29e44e4cb2a0ea22b"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtl4computepipelinedescriptor/reset().json": {
       "file_path": "documentation/Metal/mtl4computepipelinedescriptor/reset().md",
@@ -18206,11 +18206,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtl4computepipelinedescriptor/staticlinkingdescriptor.json": {
       "file_path": "documentation/Metal/mtl4computepipelinedescriptor/staticlinkingdescriptor.md",
-      "hash": "55374e6031000b2b883fade5890e129b41b0eb21c3bf46a1d0d4e4bf27e3eeb4"
+      "hash": "513240c7c5124a7e0c54d0b7064f4a8f108edd4bc81823c2325632df0b09f696"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtl4computepipelinedescriptor/supportbinarylinking.json": {
       "file_path": "documentation/Metal/mtl4computepipelinedescriptor/supportbinarylinking.md",
-      "hash": "a477f7a4d357972a62b2be61c4cfa9da81047b2fb09c8384efc30e33a63b8359"
+      "hash": "54486f0ae58f2a0a8b061f181e69314098222a092b03791ab4f4626c609f4288"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtl4computepipelinedescriptor/supportindirectcommandbuffers.json": {
       "file_path": "documentation/Metal/mtl4computepipelinedescriptor/supportindirectcommandbuffers.md",
@@ -18218,7 +18218,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtl4computepipelinedescriptor/threadgroupsizeismultipleofthreadexecutionwidth.json": {
       "file_path": "documentation/Metal/mtl4computepipelinedescriptor/threadgroupsizeismultipleofthreadexecutionwidth.md",
-      "hash": "93d5a0017e3164a6ab0e1d494065d03818eb88f852f6f118f2a9dfd9d1e4662d"
+      "hash": "82b309412d65c2894d03e28a6d71ea85b0e448fdfc70de1077b82f42201c17ea"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtl4copysparsebuffermappingoperation.json": {
       "file_path": "documentation/Metal/mtl4copysparsebuffermappingoperation.md",
@@ -18542,7 +18542,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtl4machinelearningpipelinereflection/bindings.json": {
       "file_path": "documentation/Metal/mtl4machinelearningpipelinereflection/bindings.md",
-      "hash": "1ef37477afc2cb92f4b24ed651c2bb822c9fe674335d8e171b222213a07f0a77"
+      "hash": "9ee2e97d9d253365d25201d4c420b79d1c6271af5639f824e944ee76eb0e6b32"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtl4machinelearningpipelinestate.json": {
       "file_path": "documentation/Metal/mtl4machinelearningpipelinestate.md",
@@ -20862,15 +20862,15 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlautoreleasedargument.json": {
       "file_path": "documentation/Metal/mtlautoreleasedargument.md",
-      "hash": "8ff6225e2a53b280cab1cbc48d147e82396dbadc03ffd816fe2a8d8c2848817d"
+      "hash": "30bd05345ef87951753496c3f5d84bad74f48edae3782704b6e01072166648f4"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlautoreleasedcomputepipelinereflection.json": {
       "file_path": "documentation/Metal/mtlautoreleasedcomputepipelinereflection.md",
-      "hash": "06884f74aa2f6c573e5859c62c77033924fbc9db7fb335c98f7a9ca4f133961d"
+      "hash": "c4d2519a01315589f10c04178cb606260766407bf25e925183d545c3c98e3796"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlautoreleasedrenderpipelinereflection.json": {
       "file_path": "documentation/Metal/mtlautoreleasedrenderpipelinereflection.md",
-      "hash": "d64f06c0e73ebe6f0ff98aaf0ce86dc7884bd9f7f68a481896f809a9c06f01b7"
+      "hash": "b7a226e5bc3babc6368699b48c5eb7594737a6c745cb80124b74525914735fe1"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlaxisalignedboundingbox-c.struct.json": {
       "file_path": "documentation/Metal/mtlaxisalignedboundingbox-c.struct.md",
@@ -21026,35 +21026,35 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlbinding.json": {
       "file_path": "documentation/Metal/mtlbinding.md",
-      "hash": "6f92cc26457b74b98b07f9d69f4ac137a1f6b113972ef7c02b1c17293d7bf709"
+      "hash": "957419a55f35fdb65e48aa572aba28c6eb91b6464443f33d4292aa84866b2263"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlbinding/access.json": {
       "file_path": "documentation/Metal/mtlbinding/access.md",
-      "hash": "c71aacd0459a5051be2882448175b181da649fdbdfb331ae0c1995ad9ffbc756"
+      "hash": "55fde54573d857af7544e469f7fa4662aa4244d23d00e93a99e0676d88394d69"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlbinding/index.json": {
       "file_path": "documentation/Metal/mtlbinding/index.md",
-      "hash": "f9dcc08be2d83c34faf1c8fa284a43d06be1b5622493383054b7bcb27c3e90f0"
+      "hash": "dc33b7d4822ca82e8628f8a4bbb6f4d5fe558159368aeacfce3152806a9c1384"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlbinding/isargument.json": {
       "file_path": "documentation/Metal/mtlbinding/isargument.md",
-      "hash": "7c0e3e36292ed50faf77bc6ba7a3a5fcb786570292ed7d6cdcdc4738fb61c249"
+      "hash": "801e6accf1e76a065a4133292a89718c45eafd210ff3a25547f0ec9b8505af3e"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlbinding/isused.json": {
       "file_path": "documentation/Metal/mtlbinding/isused.md",
-      "hash": "9f399c6bf511b8a060b1665d80f72481d01c536b97f9a3f719d37a910a7ea16a"
+      "hash": "da91a465f836c7379945718c547c60e541e0dc1b6e3a952db89015fe6174deea"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlbinding/name.json": {
       "file_path": "documentation/Metal/mtlbinding/name.md",
-      "hash": "072e2b7c538c19fb6107efae4a5a1c70d4e1a9d94b4669ba4f4016e4c6b19238"
+      "hash": "1550be255e72cd12917ae285a24cbf34a0f86b0bcd5792755247c90b0b6e0f0e"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlbinding/type.json": {
       "file_path": "documentation/Metal/mtlbinding/type.md",
-      "hash": "b1a3f58e9043b25a2f3dfde8d791e4e79819d25fae903450a08e34f182d36610"
+      "hash": "eb633ef0b0743048ccdce7b27f271d6bed9a3489b96f8160071a441e9a6a5889"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlbindingaccess.json": {
       "file_path": "documentation/Metal/mtlbindingaccess.md",
-      "hash": "03c2be5c1be7619eff00a62e1d9e3d6240c330407f5bf2f6afea91f9895a3593"
+      "hash": "68899305a4d84bc06229cf1779d29aee51adfb63a882a2f5c29b10317be14e1b"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlbindingaccess/init(rawvalue:).json": {
       "file_path": "documentation/Metal/mtlbindingaccess/init(rawvalue).md",
@@ -21074,71 +21074,71 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlbindingaccess/readonly.json": {
       "file_path": "documentation/Metal/mtlbindingaccess/readonly.md",
-      "hash": "29fc037d28fe58e48a656e5c400d9ce75d5ec6c87ef4a2fb8a5d224963ea8d74"
+      "hash": "b0efafc332fb3c3c8c585d2a5f124a91389cb6e7e79f6546caf847d93847811b"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlbindingaccess/readwrite.json": {
       "file_path": "documentation/Metal/mtlbindingaccess/readwrite.md",
-      "hash": "f23537116b109befb8f60496d45f5580876729051f10cfd422b0127bf077f742"
+      "hash": "99a3a3d5ce1f9572d33a6d0686dd5b22e62dd2175f448abfd6420b837a875074"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlbindingaccess/writeonly.json": {
       "file_path": "documentation/Metal/mtlbindingaccess/writeonly.md",
-      "hash": "b6d0682fe5790156c56e6b863c39c59c449c8fef21b3c0d7627177be270e1a47"
+      "hash": "738d81b160c25afb44d213968594a848137748c6f45bd4e7bfbd5169f55a5586"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlbindingtype.json": {
       "file_path": "documentation/Metal/mtlbindingtype.md",
-      "hash": "23dd28b32524856330085ad6cf1f2ab6b196183026a3ca7606ea976d1e541a51"
+      "hash": "641f8425a098a328170327d4b1a6fd0e69f2e8c53454af60c406cc897ab2cdb6"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlbindingtype/buffer.json": {
       "file_path": "documentation/Metal/mtlbindingtype/buffer.md",
-      "hash": "827c73fb1ef4a869773a561fd6855997125b5a4870f92b70fd8b447ff01fb553"
+      "hash": "b7f6b2416217e2b890a0b5251eece2caa3fd91893d67b29aa864880aef893de4"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlbindingtype/imageblock.json": {
       "file_path": "documentation/Metal/mtlbindingtype/imageblock.md",
-      "hash": "c09d87aed79e6818ab8d31dbb2e9d0e3b0d84ff10679995892f2481d7ed041f0"
+      "hash": "2c1c5e9615e7014a8fb018afcf656244d1148feb187bb778b9597e0764891012"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlbindingtype/imageblockdata.json": {
       "file_path": "documentation/Metal/mtlbindingtype/imageblockdata.md",
-      "hash": "09320767c70286e62c35c6c2e6eb59fcb4d98f1f26a4f6e51c23c34d8fed7404"
+      "hash": "0306d0543d84c87ac53bb0d91ac6d9955527a638854defc47186a6c4414770a7"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlbindingtype/init(rawvalue:).json": {
       "file_path": "documentation/Metal/mtlbindingtype/init(rawvalue).md",
-      "hash": "4124dbcd96704d433567fd8a4e97d4eef86a8440989bc4c4032adb888f3cf89f"
+      "hash": "03bda9d770abc4f947b98f94ff4646396b2380484ec3e4e4688f53bd7058eb1e"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlbindingtype/instanceaccelerationstructure.json": {
       "file_path": "documentation/Metal/mtlbindingtype/instanceaccelerationstructure.md",
-      "hash": "f30277a963eaddcfba7f8a87c3e63b522e74b4adf83db6f4c08246667f3a1f89"
+      "hash": "40e241528ae41a9558a732eee814bfcd2ff613a1dc6e23d2d655d1a5e84b560e"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlbindingtype/intersectionfunctiontable.json": {
       "file_path": "documentation/Metal/mtlbindingtype/intersectionfunctiontable.md",
-      "hash": "cb6cf7e7b570faa9391ef27df1f69d9ef5cdab780e35aefd6c9135d211535ebb"
+      "hash": "abdf6022a779eefa522d909abaa1d526a349b31f2b8ebef8d533e87060d83938"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlbindingtype/objectpayload.json": {
       "file_path": "documentation/Metal/mtlbindingtype/objectpayload.md",
-      "hash": "0f45e80f6441a3a607fff938f7f67e2ce980871eec78c91c7bd0a6e55204b11f"
+      "hash": "8df1b3ea9cec85916f94ea90619e09f1c40dee6343bee0f60c24ca2a5a4e9fef"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlbindingtype/primitiveaccelerationstructure.json": {
       "file_path": "documentation/Metal/mtlbindingtype/primitiveaccelerationstructure.md",
-      "hash": "807c93cb15b7f3ea0bdf35ab836fd8a8a2fa234dc7705ceff3a95e0952f880a6"
+      "hash": "5d3fdaa8c309c57aa5dd01c95d3b857cf5627756e113a17afcaf15b14897958a"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlbindingtype/sampler.json": {
       "file_path": "documentation/Metal/mtlbindingtype/sampler.md",
-      "hash": "62490ea5244bcab63acbf3bf5b85d02c7530a69ec3c484fd0addf623aa06254e"
+      "hash": "fd82adf69dc2bf34fb12255d77dafb5c5a19a16be9ca7c11e390ccf9293937b6"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlbindingtype/tensor.json": {
       "file_path": "documentation/Metal/mtlbindingtype/tensor.md",
-      "hash": "02d51d6a81cc1883605bea316e7126c59b156259a7b1c6285d320d19729b20ee"
+      "hash": "687b21f6146d3b68e74c350df95bd878935fe9224a06bcd2124f1432eff1bbbf"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlbindingtype/texture.json": {
       "file_path": "documentation/Metal/mtlbindingtype/texture.md",
-      "hash": "a553f20a3ef07bd11ef5ddaecd637616965ed726d93653abd882c226989adeab"
+      "hash": "72f4c9b0284a35e1beeeca08ccdbade718764c9b4134707153fd393f83454898"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlbindingtype/threadgroupmemory.json": {
       "file_path": "documentation/Metal/mtlbindingtype/threadgroupmemory.md",
-      "hash": "6af0fe3b0de5295b9ba0eb75170764b7d4b0e0ac1cf5ef3f75fe9fb97fea6da7"
+      "hash": "4ff3727d81d914dc786adc15091d0f59a53c6c3843b811859b66e489b2388766"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlbindingtype/visiblefunctiontable.json": {
       "file_path": "documentation/Metal/mtlbindingtype/visiblefunctiontable.md",
-      "hash": "9b9ac38917f3a5003c91fe90a2fbae6b8c97f8364012c5ba532c7e5de5447cca"
+      "hash": "9b6f1b653906251403a46d1cacbff670486dea5692e324e3bf3f8a89fdef1e10"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlblendfactor.json": {
       "file_path": "documentation/Metal/mtlblendfactor.md",
@@ -21514,27 +21514,27 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlbufferbinding.json": {
       "file_path": "documentation/Metal/mtlbufferbinding.md",
-      "hash": "c683d1ee4417879da2e683cc9abace43950cef853ad08b89b7265aad33a68043"
+      "hash": "bd1fa1a48afb754dd885d35a994182b525f3d592bdf29894afc13e74cedfe010"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlbufferbinding/bufferalignment.json": {
       "file_path": "documentation/Metal/mtlbufferbinding/bufferalignment.md",
-      "hash": "7b85478a58aafddf5e578df2b3bf744d561b40267ab75f243f78fa908957e08b"
+      "hash": "5a82442a71bf7392deb2b090c42b79728ea001953b9f4ed23f89e266a947056f"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlbufferbinding/bufferdatasize.json": {
       "file_path": "documentation/Metal/mtlbufferbinding/bufferdatasize.md",
-      "hash": "30562507ddf64ba7e74f3c65ae895400a78a74fe2b7e635293c5a891ba5c05d3"
+      "hash": "1d6effdd51211293b8f81cc2a36834cdea5092e7f9c30271ee6989359eb047f7"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlbufferbinding/bufferdatatype.json": {
       "file_path": "documentation/Metal/mtlbufferbinding/bufferdatatype.md",
-      "hash": "0b9f95c7c403e74265c6ee9a2e11b165d2eebc64bde2de380815ebbc12272188"
+      "hash": "d02f38bb964dee2f4dbb91e3f163e024d35a6ec7e5bcbe4c14a46571067e69e9"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlbufferbinding/bufferpointertype.json": {
       "file_path": "documentation/Metal/mtlbufferbinding/bufferpointertype.md",
-      "hash": "29b8db21b1e63faec5405a0a5ca9a2808bd2efe9993411757f372cee5e3cc2db"
+      "hash": "8084ab72a4558ccf3aaafe110c46f9c74a499a745fa1b17da43203e092f437fb"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlbufferbinding/bufferstructtype.json": {
       "file_path": "documentation/Metal/mtlbufferbinding/bufferstructtype.md",
-      "hash": "c52f5fe0d1ae1d69a3985375b36588a7048eb0b82a93eaad04c7f57649af6539"
+      "hash": "e01884dd23bbf862e42fe8397f4c2e9b3555581ead7b370ed9d5c05b7bc85ffa"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlbufferlayoutdescriptor.json": {
       "file_path": "documentation/Metal/mtlbufferlayoutdescriptor.md",
@@ -22806,7 +22806,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlcomputepipelinedescriptor.json": {
       "file_path": "documentation/Metal/mtlcomputepipelinedescriptor.md",
-      "hash": "59654117c230a464a41ca79a1747e956169e3a641a78c8496345f05f1d88ccbc"
+      "hash": "ec99563c29b4e3e6cc80fc68d7aa1c439d8beb166b02979f1a650bececa32585"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlcomputepipelinedescriptor/binaryarchives.json": {
       "file_path": "documentation/Metal/mtlcomputepipelinedescriptor/binaryarchives.md",
@@ -22818,15 +22818,15 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlcomputepipelinedescriptor/computefunction.json": {
       "file_path": "documentation/Metal/mtlcomputepipelinedescriptor/computefunction.md",
-      "hash": "1c52669b7c98e0064d17141b43c22a687ab221fc3ff168dc151a40952968fddf"
+      "hash": "f108dc07084dcfdb24487ad5869cb0adf3dd2d34e06c99a11f6bf05a75c1595d"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlcomputepipelinedescriptor/contentionrelief.json": {
       "file_path": "documentation/Metal/mtlcomputepipelinedescriptor/contentionrelief.md",
-      "hash": "a678ea8324209e307bed990875a2ac5838b35bbb050c76daa4c751ee3d6cc9c0"
+      "hash": "22ba42d10192dd0167f244f5cf6a0551863957283b7a11a73a5ea8b3d6f384d1"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlcomputepipelinedescriptor/forwardprogressusage.json": {
       "file_path": "documentation/Metal/mtlcomputepipelinedescriptor/forwardprogressusage.md",
-      "hash": "41efcb0200ee408e7dc120fab2fc1c3580afda81ab6935c2debb213e7f96b219"
+      "hash": "2d0775ae9123560565a92cda34733fdc64afc08d0da03d6e4f9cadb435581c03"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlcomputepipelinedescriptor/insertlibraries.json": {
       "file_path": "documentation/Metal/mtlcomputepipelinedescriptor/insertlibraries.md",
@@ -22842,15 +22842,15 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlcomputepipelinedescriptor/maxcallstackdepth.json": {
       "file_path": "documentation/Metal/mtlcomputepipelinedescriptor/maxcallstackdepth.md",
-      "hash": "2a0dda481351fc2d69d9336a7c55759f01e2b8808911e50211c3119a510b2f06"
+      "hash": "b9b274e46ff5eb3f92c09c2f3233e5e3b64899c4b73100398baca9936c876203"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlcomputepipelinedescriptor/maxtotalthreadsperthreadgroup.json": {
       "file_path": "documentation/Metal/mtlcomputepipelinedescriptor/maxtotalthreadsperthreadgroup.md",
-      "hash": "14e9563a360352387a45150a3837a8bbb26cbb4805cdfa2df42aee24ecb66284"
+      "hash": "e5e4a3c9f2f794138492a95ef3e887534898498a7abf32b7d3c2176c364a73ae"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlcomputepipelinedescriptor/optimizeforpersistentkernel.json": {
       "file_path": "documentation/Metal/mtlcomputepipelinedescriptor/optimizeforpersistentkernel.md",
-      "hash": "80911313b8d1370a80894b73fe82952cea01b65e72312793f921c2ccf47dfbc8"
+      "hash": "df30fba985e4d400f134cab3717ce1acb0b7f60de6de18f3e839971369010f5c"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlcomputepipelinedescriptor/preloadedlibraries.json": {
       "file_path": "documentation/Metal/mtlcomputepipelinedescriptor/preloadedlibraries.md",
@@ -22858,7 +22858,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlcomputepipelinedescriptor/requiredthreadsperthreadgroup.json": {
       "file_path": "documentation/Metal/mtlcomputepipelinedescriptor/requiredthreadsperthreadgroup.md",
-      "hash": "3f92f57e7df9975430f4cc42d284fc69e14cd073273c9aaebc6a636c03e742e8"
+      "hash": "3f37684d0b9e777cdaf9ac6d12261a3b277e8a0f6f37822636f5d96fec7e7c27"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlcomputepipelinedescriptor/reset().json": {
       "file_path": "documentation/Metal/mtlcomputepipelinedescriptor/reset().md",
@@ -22882,11 +22882,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlcomputepipelinedescriptor/threadgroupsizeismultipleofthreadexecutionwidth.json": {
       "file_path": "documentation/Metal/mtlcomputepipelinedescriptor/threadgroupsizeismultipleofthreadexecutionwidth.md",
-      "hash": "14e1e64e744eed80d9ee7fab26476bc898df21c7c0bdb2e08adef922a734cf21"
+      "hash": "4032fa7fbb07ef16df309f9469dd81c0e824ed030facd36a8c99dec5fa24d9db"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlcomputepipelinereflection.json": {
       "file_path": "documentation/Metal/mtlcomputepipelinereflection.md",
-      "hash": "905829869ac06eea452394f47d3cc2411ce991ca40edd9824bce80e75368f237"
+      "hash": "879237df9f3f72c753110a528a94541f4d66f80af68975c18107c3192314145c"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlcomputepipelinereflection/arguments.json": {
       "file_path": "documentation/Metal/mtlcomputepipelinereflection/arguments.md",
@@ -22894,11 +22894,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlcomputepipelinereflection/bindings.json": {
       "file_path": "documentation/Metal/mtlcomputepipelinereflection/bindings.md",
-      "hash": "0b13c3165e44f76b873c694e9c8ab28f96bf5ffd7aba808069a5e7e4536f1a8e"
+      "hash": "bdcb84c18da996e742537a6a0c3405d4c0e71a9d3d2a2d5f2750c12b3260b608"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlcomputepipelinestate.json": {
       "file_path": "documentation/Metal/mtlcomputepipelinestate.md",
-      "hash": "26af4ee10697171c82096dbdca1e9ce2613d9d667b587965a9ffaccf2bc1b042"
+      "hash": "c8d70a642585f562dcbfd3a255c7c1e6a995287466cfaeeda6fe053b5c89df6a"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlcomputepipelinestate/device.json": {
       "file_path": "documentation/Metal/mtlcomputepipelinestate/device.md",
@@ -22906,19 +22906,19 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlcomputepipelinestate/forwardprogressusage.json": {
       "file_path": "documentation/Metal/mtlcomputepipelinestate/forwardprogressusage.md",
-      "hash": "05a488e0511d466377b69438d2ae284f451d12240431105f08486433c5d3f4ec"
+      "hash": "22d337dda6a73a9eb681f0ea8aadf0cbca361e618d3a3591d94744c05245dc18"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlcomputepipelinestate/functionhandle(function:)-7d523.json": {
       "file_path": "documentation/Metal/mtlcomputepipelinestate/functionhandle(function)-7d523.md",
-      "hash": "a021e181e082dba4852f775e7940a8dd03b94faa2ca05dd41a7dc45e7f599af3"
+      "hash": "dadf7cdc4effd2b0187ec5d431f7940bfb7fa835d36816664e1b45ca41483a49"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlcomputepipelinestate/functionhandle(function:)-8spaa.json": {
       "file_path": "documentation/Metal/mtlcomputepipelinestate/functionhandle(function)-8spaa.md",
-      "hash": "0a763572aa28fef0a109842781d1431244d65f6f56190f37cd20be44c5064b16"
+      "hash": "1640e490ab84924bc52365750811c0b4b9545e953a2281a09078ecbe17eff0bc"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlcomputepipelinestate/functionhandle(withname:).json": {
       "file_path": "documentation/Metal/mtlcomputepipelinestate/functionhandle(withname).md",
-      "hash": "d08bb92a79fb75455e0351e8ed605aaff00e3df6b778ed38dd5e377e97761603"
+      "hash": "39c8cd4d018c66d06b5b4f2b041d9dd7ed2059004baf41c86ffa05b41f3cdf97"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlcomputepipelinestate/gpuresourceid.json": {
       "file_path": "documentation/Metal/mtlcomputepipelinestate/gpuresourceid.md",
@@ -22934,11 +22934,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlcomputepipelinestate/makecomputepipelinestate(additionalbinaryfunctions:).json": {
       "file_path": "documentation/Metal/mtlcomputepipelinestate/makecomputepipelinestate(additionalbinaryfunctions).md",
-      "hash": "78bd310f8d77d4ff1b7f15005362e898dd3ec596b45c5b88980b48332941251a"
+      "hash": "50aad797b7ee0b607fe4c49c6b76e8645e62294c63cc7399579790d4e64ed0f0"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlcomputepipelinestate/makecomputepipelinestatewithadditionalbinaryfunctions(functions:).json": {
       "file_path": "documentation/Metal/mtlcomputepipelinestate/makecomputepipelinestatewithadditionalbinaryfunctions(functions).md",
-      "hash": "a68fd396fc6a32b431c89abd6a13fc5e4e6afd707a2229f36a315381f689b570"
+      "hash": "38ec78ac10401eae6d93eeb38c1ebf847de532be7d88239ff6550d167d259b34"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlcomputepipelinestate/makeintersectionfunctiontable(descriptor:).json": {
       "file_path": "documentation/Metal/mtlcomputepipelinestate/makeintersectionfunctiontable(descriptor).md",
@@ -22950,11 +22950,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlcomputepipelinestate/maxtotalthreadsperthreadgroup.json": {
       "file_path": "documentation/Metal/mtlcomputepipelinestate/maxtotalthreadsperthreadgroup.md",
-      "hash": "a56735dc3dd7b37fce1bc5d3ddb6fc371bc3997d8ad7d59cecba7341a5a04c88"
+      "hash": "cfbe4d3d56b13b8d7d980d7b8296b181f623f395e708937b73993469d63a2349"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlcomputepipelinestate/recommendedpersistentthreadgroupspergrid(forthreadsperthreadgroup:).json": {
       "file_path": "documentation/Metal/mtlcomputepipelinestate/recommendedpersistentthreadgroupspergrid(forthreadsperthreadgroup).md",
-      "hash": "ff3efda3434cf9c528e1fc1bc170bb7144938b11e4465021387f457589c5146f"
+      "hash": "8e56a766dd57fcf802347a3459a29fc28bd8c519940ef086a14c910dfd7be7bd"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlcomputepipelinestate/reflection.json": {
       "file_path": "documentation/Metal/mtlcomputepipelinestate/reflection.md",
@@ -22962,7 +22962,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlcomputepipelinestate/requiredthreadsperthreadgroup.json": {
       "file_path": "documentation/Metal/mtlcomputepipelinestate/requiredthreadsperthreadgroup.md",
-      "hash": "cd04c3d5992e3c72789edeeaab48cbc775fe317a9b13aa7518a023ef909209c9"
+      "hash": "dbc8ce89cfb5a7c7ac7aff37c9f5089758aa0438c3815d4b637f75def627bf6f"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlcomputepipelinestate/shadervalidation.json": {
       "file_path": "documentation/Metal/mtlcomputepipelinestate/shadervalidation.md",
@@ -22970,7 +22970,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlcomputepipelinestate/staticthreadgroupmemorylength.json": {
       "file_path": "documentation/Metal/mtlcomputepipelinestate/staticthreadgroupmemorylength.md",
-      "hash": "c9740ee23062d632ca1558ab9faa7638df986f5b9d9f31eb7b13c5e1fb279184"
+      "hash": "6b1cc4e53a5a72a24ff09bc174a8ce011a7f571d6801b8864cf4f87aa3b7bdb7"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlcomputepipelinestate/supportindirectcommandbuffers.json": {
       "file_path": "documentation/Metal/mtlcomputepipelinestate/supportindirectcommandbuffers.md",
@@ -22978,11 +22978,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlcomputepipelinestate/threadexecutionwidth.json": {
       "file_path": "documentation/Metal/mtlcomputepipelinestate/threadexecutionwidth.md",
-      "hash": "de38554f295ddc043a9399f11fb3546360eed499418bebb3e6bbe506d128dd3c"
+      "hash": "34ff104fee54b2bff2afe74915e60c039b8543a79cf8a981c37e3ca4f53c9c55"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlcontentionrelief.json": {
       "file_path": "documentation/Metal/mtlcontentionrelief.md",
-      "hash": "790fb8e359ab52c6db1fa4794c82ec6c35c9cfc5c5d36b3a1eb1a0ee53cf3113"
+      "hash": "98e1688edc9f1bdb3cbc3827b49f6400a8a5e7eae64b810abd779bf30c26ee85"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlcontentionrelief/automatic.json": {
       "file_path": "documentation/Metal/mtlcontentionrelief/automatic.md",
@@ -23930,7 +23930,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtldevice/makeargumentencoder(bufferbinding:).json": {
       "file_path": "documentation/Metal/mtldevice/makeargumentencoder(bufferbinding).md",
-      "hash": "1740bd9a0a9096711b45cf30daf0556474f9b70e87da4df640c0e67dd862dec3"
+      "hash": "d2733860e65ec0f3bcd907a737838da2386d66c758278d32cb683c0acaf22444"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtldevice/makeargumenttable(descriptor:).json": {
       "file_path": "documentation/Metal/mtldevice/makeargumenttable(descriptor).md",
@@ -24922,7 +24922,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlforwardprogressusage.json": {
       "file_path": "documentation/Metal/mtlforwardprogressusage.md",
-      "hash": "be0f8a79bf8d6c464018b2f7cfa1e3f26949b192724e8f181597e7c84927a073"
+      "hash": "b29ba51c1124b156c5f730d7e75e7a11dad7afff7cfbe32372c6f0d73e2dd740"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlforwardprogressusage/automatic.json": {
       "file_path": "documentation/Metal/mtlforwardprogressusage/automatic.md",
@@ -25174,7 +25174,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlfunctionreflection/bindings.json": {
       "file_path": "documentation/Metal/mtlfunctionreflection/bindings.md",
-      "hash": "b83008d07918e2458a34f8d52112ef3e3a018190cbe88cc8a39a9482d3b4fc90"
+      "hash": "c0fe2844bbed87f04c08c11698850df7f9b648f6aa335be043aa7bf4ddc05bee"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlfunctionreflection/userannotation.json": {
       "file_path": "documentation/Metal/mtlfunctionreflection/userannotation.md",
@@ -25370,7 +25370,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlgpufamily/metal3.json": {
       "file_path": "documentation/Metal/mtlgpufamily/metal3.md",
-      "hash": "aacd65ddd8380c528ed58bb89f707a02f1bdfd2c42a48a5d3936cc9f098108dc"
+      "hash": "5b5ff8651655dcd1cf84bc3cc71dacc3787da81fb0a905f240c39dcfc2628437"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlgpufamily/metal4.json": {
       "file_path": "documentation/Metal/mtlgpufamily/metal4.md",
@@ -27246,15 +27246,15 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlobjectpayloadbinding.json": {
       "file_path": "documentation/Metal/mtlobjectpayloadbinding.md",
-      "hash": "a88c1d1cf676bf12b438935d10e04e56cabe1ec04ea6bede736157c396eac2bd"
+      "hash": "770b300e8c90cd7004d0e08defe3b986f0d1cffa3195283d01d40bb17886ee1a"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlobjectpayloadbinding/objectpayloadalignment.json": {
       "file_path": "documentation/Metal/mtlobjectpayloadbinding/objectpayloadalignment.md",
-      "hash": "33acee7561a70a3cbe7c57fbf3fb5ffd296bdfc292e2bb6e587b634b4f143347"
+      "hash": "82f19d4a6aa38f63877eab4a0a84322ee5a6ba0bb6d636a7df95f361a8dff19c"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlobjectpayloadbinding/objectpayloaddatasize.json": {
       "file_path": "documentation/Metal/mtlobjectpayloadbinding/objectpayloaddatasize.md",
-      "hash": "d8acd04c48ee3f51b9620b10e731168272a341961d80455dd012b1148e4c131a"
+      "hash": "00f5ae2d6829d0b3190ad6450ec922e3b1dc6a1b9fb88ae30a1faab105f4ce89"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlorigin.json": {
       "file_path": "documentation/Metal/mtlorigin.md",
@@ -27470,7 +27470,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlpipelinebufferdescriptor.json": {
       "file_path": "documentation/Metal/mtlpipelinebufferdescriptor.md",
-      "hash": "958eb24f4352ade818372b36c533fbfbbfcc4bacb84c3412770e4a58bf8a4e4e"
+      "hash": "a5566416a4c438be53d0bbcd280b99b82549eb3c779dcd1725745746b8fb8ff9"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlpipelinebufferdescriptor/mutability.json": {
       "file_path": "documentation/Metal/mtlpipelinebufferdescriptor/mutability.md",
@@ -27478,7 +27478,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlpipelinebufferdescriptorarray.json": {
       "file_path": "documentation/Metal/mtlpipelinebufferdescriptorarray.md",
-      "hash": "0bef3e2b8afbfba3f670c1e4f597982e1edb3b55716e2da4fb25ead2efdac332"
+      "hash": "993748172fbb473b74d9f9da86788c0d531e9236f85ff803380ffa8f4d42ab32"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlpipelinebufferdescriptorarray/setobject:atindexedsubscript:.json": {
       "file_path": "documentation/Metal/mtlpipelinebufferdescriptorarray/setobject_atindexedsubscript_.md",
@@ -27490,7 +27490,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlpipelineoption.json": {
       "file_path": "documentation/Metal/mtlpipelineoption.md",
-      "hash": "666721fcaa5b4cc4f88e3add172b4b0e3dc034cf2a5db752463e58c7a9b875fc"
+      "hash": "68f4be9dc166469b5da08fe984f43c647e0264165d6f6062c3994fc402c9402e"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlpipelineoption/argumentinfo.json": {
       "file_path": "documentation/Metal/mtlpipelineoption/argumentinfo.md",
@@ -29638,7 +29638,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlrenderpipelinereflection.json": {
       "file_path": "documentation/Metal/mtlrenderpipelinereflection.md",
-      "hash": "abff5f76861627086de53a071fb3e2e5c14e5733ebbdb7379b10cebc13292a59"
+      "hash": "a82d0115a01896c745b21dd1ac65fcadb4e1936aa95682bd06d153ff1f528dcf"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlrenderpipelinereflection/fragmentarguments.json": {
       "file_path": "documentation/Metal/mtlrenderpipelinereflection/fragmentarguments.md",
@@ -29646,15 +29646,15 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlrenderpipelinereflection/fragmentbindings.json": {
       "file_path": "documentation/Metal/mtlrenderpipelinereflection/fragmentbindings.md",
-      "hash": "6a8273dbbe985c569ea2ed93db8f67c7639117784bf3843dcab0975d1c34ceef"
+      "hash": "f354e1b72a9d5f8f94069220965c97a0fc449166c1085ac532ef53e67024f743"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlrenderpipelinereflection/meshbindings.json": {
       "file_path": "documentation/Metal/mtlrenderpipelinereflection/meshbindings.md",
-      "hash": "c7971badaea042a02baefa8487cb239d195463aba0ab2642f0b215686396e123"
+      "hash": "867207dcdb18f51e1cb85130c7bcf047af56a4c58eda1e5ad7942a0b10364455"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlrenderpipelinereflection/objectbindings.json": {
       "file_path": "documentation/Metal/mtlrenderpipelinereflection/objectbindings.md",
-      "hash": "da9132575762e485b1caad6a3e2309c87c5fb21e832e39095cf8c343dbfc70a8"
+      "hash": "10affb2447e3d2b25c82194c1fec97c1b52bf34895b113a45d3cc8b9e383334a"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlrenderpipelinereflection/tilearguments.json": {
       "file_path": "documentation/Metal/mtlrenderpipelinereflection/tilearguments.md",
@@ -29662,7 +29662,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlrenderpipelinereflection/tilebindings.json": {
       "file_path": "documentation/Metal/mtlrenderpipelinereflection/tilebindings.md",
-      "hash": "bd1d2080b5bb605ff800dac5f0dfdb9b6b523a932828227337e01d2b2eb22490"
+      "hash": "ed2f260c94c4f7caf9c066ffc4deadfdae5a10163bba82ac854a4dda038937b4"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlrenderpipelinereflection/vertexarguments.json": {
       "file_path": "documentation/Metal/mtlrenderpipelinereflection/vertexarguments.md",
@@ -29670,7 +29670,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlrenderpipelinereflection/vertexbindings.json": {
       "file_path": "documentation/Metal/mtlrenderpipelinereflection/vertexbindings.md",
-      "hash": "88260f9776585c77c699514c1e20cc62cf4a05f00d3c371813aa92d3eba46492"
+      "hash": "7016938674750e23a7a66e22c153b54856fec4cc4f67f14bc75f96d2b308adad"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlrenderpipelinestate.json": {
       "file_path": "documentation/Metal/mtlrenderpipelinestate.md",
@@ -30602,7 +30602,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlstageinputoutputdescriptor.json": {
       "file_path": "documentation/Metal/mtlstageinputoutputdescriptor.md",
-      "hash": "e30178ebb75a1e67309287a657f0ea34666e40a0867a5fe77d4b99ce84fc7528"
+      "hash": "87788db7ad019c9091f3c97c26c33433b0487ad4a3a59149bc5ba03b6eaee530"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlstageinputoutputdescriptor/attributes.json": {
       "file_path": "documentation/Metal/mtlstageinputoutputdescriptor/attributes.md",
@@ -30862,7 +30862,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlstoragemode/managed.json": {
       "file_path": "documentation/Metal/mtlstoragemode/managed.md",
-      "hash": "58ec821141d3c1355424a06c8fe211229451b751f4d369ce75fc4c3e0ac53081"
+      "hash": "2cf424845fd29cb9b75ebed98c2b0867923601a3006ece39d09cf292c6465322"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlstoragemode/memoryless.json": {
       "file_path": "documentation/Metal/mtlstoragemode/memoryless.md",
@@ -31098,7 +31098,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtltensorbinding.json": {
       "file_path": "documentation/Metal/mtltensorbinding.md",
-      "hash": "13bf79e7c103f2d80c1f67f0782c052589b261c5badf33c36be99d10a122ea8b"
+      "hash": "96ce61dd628402cc5a35e2e9d58159505592788a71d7bc83e483feceee6007bb"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtltensorbinding/auxiliaryplanes.json": {
       "file_path": "documentation/Metal/mtltensorbinding/auxiliaryplanes.md",
@@ -31638,23 +31638,23 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtltexturebinding.json": {
       "file_path": "documentation/Metal/mtltexturebinding.md",
-      "hash": "7d100278c102f40ac95fde2925339f585be4b0249b55eec55db16368e4d7eba1"
+      "hash": "7be361df41836d45a92ce021822f797f053bd111917707c75ab4d87911bd4714"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtltexturebinding/arraylength.json": {
       "file_path": "documentation/Metal/mtltexturebinding/arraylength.md",
-      "hash": "54db5c9c395c6c7f7c5dd32258822e8e073c2f51b22e69a3cf6ac8c853a0e609"
+      "hash": "24ddfb152945072ccd7c75aabba71a4feefbf77b31c6d8393495a46a8251c4ec"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtltexturebinding/isdepthtexture.json": {
       "file_path": "documentation/Metal/mtltexturebinding/isdepthtexture.md",
-      "hash": "e0804803b7b536d6d3034eb3f4c8bb8a101134cb4fb16c050e2a1d23a1a6159c"
+      "hash": "2cd1066f1691c0ab90f893c7d75c36d472a62a478b3e20de0839a2a024f10eb1"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtltexturebinding/texturedatatype.json": {
       "file_path": "documentation/Metal/mtltexturebinding/texturedatatype.md",
-      "hash": "16d3184807b0485b74ee7f0e969252ad0b7ace59452299b60ebf19b35c83219d"
+      "hash": "fb17990196cafcac41babd1efc824ba4ae0e03612540e8a09f1d4ee36a4229e4"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtltexturebinding/texturetype.json": {
       "file_path": "documentation/Metal/mtltexturebinding/texturetype.md",
-      "hash": "57f5597bd5a2a21402a2fcbe1760d8fbc082ffc1ca42b82f73ba7cac7eccda22"
+      "hash": "f826cc8f70ab04370162ef175e7d346db747031a599387daf7c9ba44e23624dd"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtltexturecompressiontype.json": {
       "file_path": "documentation/Metal/mtltexturecompressiontype.md",
@@ -31998,15 +31998,15 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlthreadgroupbinding.json": {
       "file_path": "documentation/Metal/mtlthreadgroupbinding.md",
-      "hash": "7e2a76f6c799e3cd43181cc6baa871e19043f67a1754e4d61d5d7a26d530f5bd"
+      "hash": "10dee357e02aaf5259c1d1b742bd22952857b0cf4acdd2fb6bec1195de1df3a6"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlthreadgroupbinding/threadgroupmemoryalignment.json": {
       "file_path": "documentation/Metal/mtlthreadgroupbinding/threadgroupmemoryalignment.md",
-      "hash": "22e0d222ed6330bea87fe77ff88bb77baa67478a0414ad29e00b7b57a8c2233b"
+      "hash": "06e4beebc1126d2e0eedc857cf2201ce86ec715503599d1f45007f86acee381e"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlthreadgroupbinding/threadgroupmemorydatasize.json": {
       "file_path": "documentation/Metal/mtlthreadgroupbinding/threadgroupmemorydatasize.md",
-      "hash": "af9ced23dc90f2493c628fa467e71a9c39c543d3c0ad70d7e4fc5646249105c1"
+      "hash": "3f7cdec5504eb76e0e7e3c46718e8dd5107cc0da4403b6b1a1c1ca771d35dc65"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtltilerenderpipelinecolorattachmentdescriptor.json": {
       "file_path": "documentation/Metal/mtltilerenderpipelinecolorattachmentdescriptor.md",
@@ -32570,11 +32570,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlvisibilityresultmode.json": {
       "file_path": "documentation/Metal/mtlvisibilityresultmode.md",
-      "hash": "920275ae07fbe7fda3caf1f4c4661fafd052846531ee76f314d50ed0199305d8"
+      "hash": "c64098e46dc9efe55d51b885c65f56e8ac507b20af94c300d7cea1364320239d"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlvisibilityresultmode/boolean.json": {
       "file_path": "documentation/Metal/mtlvisibilityresultmode/boolean.md",
-      "hash": "72402509b913ae489ec8417864ddb185ab7db38e3a82e725969bfcd295514595"
+      "hash": "de380ef64ecbef16b9f8d5dbda67dc0afd7b9942671e5d411714b17962324e2a"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/mtlvisibilityresultmode/counting.json": {
       "file_path": "documentation/Metal/mtlvisibilityresultmode/counting.md",
@@ -32854,7 +32854,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/shader-libraries.json": {
       "file_path": "documentation/Metal/shader-libraries.md",
-      "hash": "892c3a059ad36919049c1a82a966e30a2f54e9b42ee173173257da4dbecec7cd"
+      "hash": "416bb21eaf7ff2da5ca968a7a154186d758028ca2d506e18d9fc67f9844eb800"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/shader-library-and-archive-creation.json": {
       "file_path": "documentation/Metal/shader-library-and-archive-creation.md",

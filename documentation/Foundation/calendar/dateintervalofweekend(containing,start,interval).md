@@ -33,6 +33,7 @@ Note that a given entire day within a calendar is not necessarily all in a weeke
 
 - `date`: The date at which to start the search.
 - `start`: When the result is `true`, set
+- `interval`: Upon return, the duration of the weekend if found.
 
 ## See Also
 

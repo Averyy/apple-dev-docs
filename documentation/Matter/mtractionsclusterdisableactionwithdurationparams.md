@@ -30,7 +30,9 @@ class MTRActionsClusterDisableActionWithDurationParams
 - [var duration: NSNumber](./mtractionsclusterdisableactionwithdurationparams/duration.md)
 - [var invokeID: NSNumber?](./mtractionsclusterdisableactionwithdurationparams/invokeid.md)
 - [var serverSideProcessingTimeout: NSNumber?](./mtractionsclusterdisableactionwithdurationparams/serversideprocessingtimeout.md)
+  Controls how much time, in seconds, we will allow for the server to process the command.
 - [var timedInvokeTimeoutMs: NSNumber?](./mtractionsclusterdisableactionwithdurationparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 
 ## Relationships
 

@@ -12,7 +12,7 @@ A value that excludes all address categories.
 ## Declaration
 
 ```
-static excludingAllCategories: () => AddressFilter;
+static excludingAllCategories: AddressFilter;
 ```
 
 ## See Also

@@ -4,6 +4,8 @@
 **Kind**: case  
 **Role**: Case
 
+The binding isn’t bound to the connection’s TLS certificate.
+
 **Availability**:
 - iOS 2.0+
 - iPadOS 2.0+
@@ -22,6 +24,10 @@ case notBound
 ```c
 kSecQWACTLSBindingErrorNotBound
 ```
+
+## Discussion
+
+A valid 2-QWAC correctly signs the binding, but the binding doesn’t commit to the TLS certificate of the connection you pass in.
 
 
 ---

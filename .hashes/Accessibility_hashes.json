@@ -2,7 +2,7 @@
   "hashes": {
     "https://developer.apple.com/documentation/Accessibility": {
       "file_path": "documentation/Accessibility/Accessibility.md",
-      "hash": "dbfa0a671bead20ecddbac35b2f5182a3b3298d71358a64f029481b44534d789"
+      "hash": "9eb08361ca1d9954ed3143fe77713c20120b45de170dbf1f159363ffd9888d80"
     },
     "https://developer.apple.com/documentation/accessibility/accessibility-api": {
       "file_path": "documentation/Accessibility/accessibility-api.md",
@@ -18,7 +18,7 @@
     },
     "https://developer.apple.com/documentation/accessibility/accessibility_design_for_mac_catalyst": {
       "file_path": "documentation/Accessibility/accessibility_design_for_mac_catalyst.md",
-      "hash": "63ee540018a029405400faed77eae23a068c958dad9c7c05d8422e996f8e68f9"
+      "hash": "567e898ba431605d2d7fb5f4eea43bc1369f28e3bf693c45ad73d86681e3b574"
     },
     "https://developer.apple.com/documentation/accessibility/accessibilitynotification": {
       "file_path": "documentation/Accessibility/accessibilitynotification.md",
@@ -1262,11 +1262,11 @@
     },
     "https://developer.apple.com/documentation/accessibility/delivering_an_exceptional_accessibility_experience": {
       "file_path": "documentation/Accessibility/delivering_an_exceptional_accessibility_experience.md",
-      "hash": "bc1483bc0416977b84b9f6c3931dc9183968125098c3eb5f5fd82b2fcb82fa50"
+      "hash": "abf24560c8a90839fdfd1799c827056673bdb93de0f76ed04580c82d39496f5a"
     },
     "https://developer.apple.com/documentation/accessibility/enhancing-the-accessibility-of-your-swiftui-app": {
       "file_path": "documentation/Accessibility/enhancing-the-accessibility-of-your-swiftui-app.md",
-      "hash": "1039f60d1809728639a0e10e055f5ad0b72626276854e6d8a16fece392006d82"
+      "hash": "f61dc93cef5ca1573256830cd9721ccce39569ce2c9a1a9c346d7f04d09cb6ab"
     },
     "https://developer.apple.com/documentation/accessibility/hearing": {
       "file_path": "documentation/Accessibility/hearing.md",
@@ -1283,14 +1283,6 @@
     "https://developer.apple.com/documentation/accessibility/inspecting-the-accessibility-of-screens": {
       "file_path": "documentation/Accessibility/inspecting-the-accessibility-of-screens.md",
       "hash": "34ef3db6bd45342258283e2c77d881f98954be25c326a7947e0edb52a66ef010"
-    },
-    "https://developer.apple.com/documentation/accessibility/integrating-accessibility-into-your-app": {
-      "file_path": "documentation/Accessibility/integrating-accessibility-into-your-app.md",
-      "hash": "32738a7cae6b9759578d4bbb96443c6ca9a81103a82060c800355f6292fc7c9d"
-    },
-    "https://developer.apple.com/documentation/accessibility/integrating_accessibility_into_your_app": {
-      "file_path": "documentation/Accessibility/integrating_accessibility_into_your_app.md",
-      "hash": ""
     },
     "https://developer.apple.com/documentation/accessibility/mobility": {
       "file_path": "documentation/Accessibility/mobility.md",
@@ -1358,7 +1350,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/Accessibility.json": {
       "file_path": "documentation/Accessibility/Accessibility.md",
-      "hash": "dbfa0a671bead20ecddbac35b2f5182a3b3298d71358a64f029481b44534d789"
+      "hash": "9eb08361ca1d9954ed3143fe77713c20120b45de170dbf1f159363ffd9888d80"
     },
     "https://developer.apple.com/tutorials/data/documentation/accessibility/accessibility-api.json": {
       "file_path": "documentation/Accessibility/accessibility-api.md",
@@ -1374,7 +1366,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/accessibility/accessibility_design_for_mac_catalyst.json": {
       "file_path": "documentation/Accessibility/accessibility_design_for_mac_catalyst.md",
-      "hash": "63ee540018a029405400faed77eae23a068c958dad9c7c05d8422e996f8e68f9"
+      "hash": "567e898ba431605d2d7fb5f4eea43bc1369f28e3bf693c45ad73d86681e3b574"
     },
     "https://developer.apple.com/tutorials/data/documentation/accessibility/accessibilitynotification.json": {
       "file_path": "documentation/Accessibility/accessibilitynotification.md",
@@ -2618,11 +2610,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/accessibility/delivering_an_exceptional_accessibility_experience.json": {
       "file_path": "documentation/Accessibility/delivering_an_exceptional_accessibility_experience.md",
-      "hash": "bc1483bc0416977b84b9f6c3931dc9183968125098c3eb5f5fd82b2fcb82fa50"
+      "hash": "abf24560c8a90839fdfd1799c827056673bdb93de0f76ed04580c82d39496f5a"
     },
     "https://developer.apple.com/tutorials/data/documentation/accessibility/enhancing-the-accessibility-of-your-swiftui-app.json": {
       "file_path": "documentation/Accessibility/enhancing-the-accessibility-of-your-swiftui-app.md",
-      "hash": "1039f60d1809728639a0e10e055f5ad0b72626276854e6d8a16fece392006d82"
+      "hash": "f61dc93cef5ca1573256830cd9721ccce39569ce2c9a1a9c346d7f04d09cb6ab"
     },
     "https://developer.apple.com/tutorials/data/documentation/accessibility/hearing-device-support.json": {
       "file_path": "documentation/Accessibility/hearing-device-support.md",
@@ -2639,14 +2631,6 @@
     "https://developer.apple.com/tutorials/data/documentation/accessibility/inspecting-the-accessibility-of-screens.json": {
       "file_path": "documentation/Accessibility/inspecting-the-accessibility-of-screens.md",
       "hash": "34ef3db6bd45342258283e2c77d881f98954be25c326a7947e0edb52a66ef010"
-    },
-    "https://developer.apple.com/tutorials/data/documentation/accessibility/integrating-accessibility-into-your-app.json": {
-      "file_path": "documentation/Accessibility/integrating-accessibility-into-your-app.md",
-      "hash": "32738a7cae6b9759578d4bbb96443c6ca9a81103a82060c800355f6292fc7c9d"
-    },
-    "https://developer.apple.com/tutorials/data/documentation/accessibility/integrating_accessibility_into_your_app.json": {
-      "file_path": "documentation/Accessibility/integrating_accessibility_into_your_app.md",
-      "hash": ""
     },
     "https://developer.apple.com/tutorials/data/documentation/accessibility/mobility.json": {
       "file_path": "documentation/Accessibility/mobility.md",
@@ -2717,6 +2701,6 @@
     "render": {
       "version": 4
     },
-    "total_pages": 678
+    "total_pages": 674
   }
 }

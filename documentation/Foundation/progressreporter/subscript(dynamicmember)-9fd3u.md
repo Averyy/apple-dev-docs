@@ -29,6 +29,23 @@ This subscript provides read-write access to custom progress properties where bo
 
 - `key`: A key path to the custom double property type.
 
+## See Also
+
+### Working with progress properties
+- [subscript<P>(dynamicMember _: KeyPath<ProgressManager.Properties, P.Type>) -> Int](./subscript%28dynamicmember%29-9pcsi.md)
+  Gets or sets custom integer properties.
+- [subscript<P>(dynamicMember _: KeyPath<ProgressManager.Properties, P.Type>) -> Duration](./subscript%28dynamicmember%29-cjlx.md)
+  Gets or sets custom duration properties.
+- [subscript<P>(dynamicMember _: KeyPath<ProgressManager.Properties, P.Type>) -> UInt64](./subscript%28dynamicmember%29-45eys.md)
+  Gets or sets custom unsigned integer properties.
+- [subscript<P>(dynamicMember _: KeyPath<ProgressManager.Properties, P.Type>) -> UInt64](./subscript%28dynamicmember%29-1ubk6.md)
+  Gets or sets custom unsigned integer properties.
+- [subscript<P>(dynamicMember _: KeyPath<ProgressManager.Properties, P.Type>) -> String?](./subscript%28dynamicmember%29-114si.md)
+  Gets or sets custom string properties.
+- [subscript<P>(dynamicMember _: KeyPath<ProgressManager.Properties, P.Type>) -> URL?](./subscript%28dynamicmember%29-84opo.md)
+  Gets or sets custom URL properties.
+- [ProgressReporter.Property](./property.md)
+
 
 ---
 

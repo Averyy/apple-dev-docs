@@ -27,6 +27,9 @@ This method converts `length` * `sizeof(char)` bytes from `cString` and doesn’
 
 ## See Also
 
+### Related Documentation
+- [convenience init?(cString: UnsafePointer<CChar>, encoding: UInt)](./init%28cstring,encoding%29-20f9h.md)
+  Returns an `NSString` object initialized using the characters in a given C array, interpreted according to a given encoding.
 ### Deprecated
 - [class func string(withCString: UnsafePointer<CChar>) -> Any?](./string%28withcstring%29.md)
   Creates a new string using a given C-string.

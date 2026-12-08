@@ -11,10 +11,10 @@ When creating a new project in Xcode 16 and later, choose a Testing System from 
 
 Xcode includes two testing frameworks:
 
-- **[Swift Testing](../Testing/Testing.md)**: A newer, modern testing framework that takes advantage of the powerful and expressive language capabilities of the Swift programming language. Writing tests requires less code to maintain and provides more actionable feedback. Use it for your unit tests and integration tests that call your code directly.
-- **[XCTest](../XCTest/XCTest.md)**: A widely used and well established testing framework with support to write unit tests, integration tests, UI test and performance tests.
+- **[Swift Testing](../Testing/Testing.md)**: A newer, modern testing framework that takes advantage of the powerful and expressive language capabilities of the Swift programming language. Writing tests requires less code to maintain and provides more actionable feedback. Use it for your unit tests and integration tests that call your code directly, and for UI tests that use [XCUIAutomation](../XCUIAutomation/XCUIAutomation.md).
+- **[XCTest](../XCTest/XCTest.md)**: A widely used and well established testing framework with support to write unit tests, integration tests, UI tests, and performance tests.
 
-The options for testing system are Swift Test with XCTest UI Tests and XCTests for Unit and UI Tests. After making a selection, Xcode adds two types of test targets to your project, one for your unit tests with a name ending in “Tests” and one for your UI tests with a name ending in “UITests”. You’ll find the matching name for each of these targets in the Project navigator, along with a template file you can use to start writing your first tests. Your testing system choice impacts the primary framework Xcode includes in the file template for unit tests. Previous versions of Xcode included these targets when you enabled the Include Tests option when creating a new project and included file templates that use XCTest.
+The testing system options are Swift Testing and XCTest. After making a selection, Xcode adds two types of test targets to your project, one for your unit tests with a name ending in “Tests” and one for your UI tests with a name ending in “UITests”. Xcode also creates a folder for both of these targets in the Project navigator, each containing a template file you can use to start writing your first tests. Your testing system choice impacts the primary framework Xcode includes in the file template for unit tests. Previous versions of Xcode included these targets when you enabled the Include Tests option when creating a new project and included file templates that use XCTest.
 
 ### Add a new testing target
 
@@ -79,44 +79,42 @@ Rather than trying to cover every different condition or boundary case as with u
 
 ### Write a UI test
 
-UI tests work in a different way from unit and integration tests. The XCTest UI Test template for new files contains the common starting points for UI tests. You implement the UI tests for your app using XCTest in a subclass of [`XCTestCase`](../XCTest/xctestcase.md). Rather than executing your app’s code directly, they use the app’s user-interface controls to determine whether the user can complete a specific task using the app.
+UI tests work in a different way from unit and integration tests. The UI test template for new files contains the common starting points for UI tests. You implement the UI tests for your app using Swift Testing and [XCUIAutomation](../XCUIAutomation/XCUIAutomation.md). Rather than executing your app’s code directly, they use the app’s user-interface controls to determine whether the user can complete a specific task using the app.
 
 Create UI tests to verify that the app can accomplish a tasks in response to user interactions, and that bugs haven’t been introduced that break the behavior of UI controls. UI tests that replicate real user activities provide confidence that the app can be used for its intended task. A UI test for a document-based app might verify that the user can create a new document, edit its content, then delete the document.
 
-To create a UI test in a method on an `XCTestCase` subclass, record your interaction with the app using the Record UI Test feature in Xcode. Design UI tests to replicate the most critical workflows that would affect users if they broke, and to replay reported bugs to avoid regressions.
+To create a UI test in a function marked with `@Test`, record your interaction with the app using the Record UI Test feature in Xcode. Design UI tests to replicate the most critical workflows that would affect users if they broke, and to replay reported bugs to avoid regressions.
 
 ![Image showing the Record UI Tests button in Xcode.](https://developer.apple.com/tutorials/images/com.apple.Xcode/adding-tests-to-your-xcode-project-ui-record@2x.png)
 
 When recording a workflow that exercises the functionality you’re testing, use the test assertion functions to ensure that the final state of the UI is what you’d expect, given the actions performed during the recorded interaction.
 
 ```swift
-class MyUITests: XCTestCase {
+import Testing
+import XCUIAutomation
+
+@MainActor
+struct MyUITests {
     let app = XCUIApplication()
 
-    // MARK: - Setup and Teardown
-        
-    override func setUp() {
-        super.setUp()
-        // In UI tests, it's prudent to stop the test immediately if a failure occurs.
-        continueAfterFailure = false
-        // UI tests must launch the app that they test. Do this in setup to ensure that it the app launches for each test method.
-        XCUIApplication().launch()
+    // UI tests must launch the app that they test. Do this in init to ensure that the app launches for each test.
+    init() {
+        app.launch()
     }
 
-    override func tearDown() {
-        // Put teardown code here. The test runner calls this method after the invocation of each test method in the class.
-        super.tearDown()
-    }
-    
-    func testAddition() {
+    @Test
+    func addition() throws {
         // Perform UI actions to accomplish a task.
         // Check the expected state UI value.
-        if let value = app.<ui_type>[<ui_identifier>].value as? String {
-            XCTAssertTrue(value = /* … */, "The function didn't return the expected result")
-        }        
+        let value = try #require(app.<ui_type>[<ui_identifier>].value as? String)
+        #expect(value == /* … */, "The function didn't return the expected result")
     }
 }
 ```
+
+Most of [XCUIAutomation](../XCUIAutomation/XCUIAutomation.md) requires a main actor, so mark UI test suites or functions with `@MainActor`. Xcode runs UI tests serially. If an XCUIAutomation operation fails, for example because an element doesn’t exist, the test ends immediately and Xcode relaunches the test runner to run the remaining tests. Relaunching reinitializes global values, which can repeat their side effects.
+
+> **Note**: You can still write UI tests using XCTest in a subclass of [`XCTestCase`](../XCTest/xctestcase.md). Existing XCTest UI tests and Swift Testing tests continue to work in the same UI test bundle.
 
 Where UI tests imitate complex workflows with multiple distinct steps, use [`XCTActivity`](../XCTest/xctactivity.md) to organize and name the shared steps. Create helper methods to share implementations of activities that you use in multiple tests.
 

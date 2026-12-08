@@ -20,6 +20,13 @@
 macro Guide(key: String, description: String? = nil)
 ```
 
+## See Also
+
+### Creating a guide
+- [macro Guide(description: String)](./guide%28description%29.md)
+- [macro Guide(description:_:)](./guide%28description,_%29.md)
+- [macro Guide(key:description:_:)](./guide%28key,description,_%29.md)
+
 
 ---
 

@@ -23,6 +23,13 @@ var textureDataType: MTLDataType { get }
 @property (readonly) MTLDataType textureDataType;
 ```
 
+## See Also
+
+### Inspecting the texture
+- [var textureType: MTLTextureType](./texturetype.md)
+- [var isDepthTexture: Bool](./isdepthtexture.md)
+- [var arrayLength: Int](./arraylength.md)
+
 
 ---
 

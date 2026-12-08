@@ -5,7 +5,7 @@
 **Role**: Instance Method  
 **Required**: Yes
 
-Called when a head-tracking session has been established with the host.
+Notifies the handler that a head-tracking session starts.
 
 **Availability**:
 - iOS 27.0+
@@ -16,9 +16,19 @@ Called when a head-tracking session has been established with the host.
 func activate(for session: AudioAccessoryHeadTracking.Session)
 ```
 
+## Discussion
+
+Read the session’s [`restorationID`](../session/restorationid.md) property in this method if your extension needs to resume accessory sensor delivery after the system wakes from a previous suspension.
+
 ## Parameters
 
-- `session`: A session object identifying the active connection.
+- `session`: A reference to the session through which your handler forwards sensor data to the system’s Spatial Audio renderer.
+
+## See Also
+
+### Handling the session life cycle
+- [func invalidate()](./invalidate%28%29.md)
+  Notifies the handler when the head-tracking session ends.
 
 
 ---

@@ -56,6 +56,8 @@ struct Response
   A tool-call lifecycle event, including per-call argument streaming, reasoning, metadata, usage, or retraction.
 - [LanguageModelExecutorGenerationChannel.Usage](./usage.md)
   Snapshot of an entry’s token totals.
+- [LanguageModelExecutorGenerationChannel.DataEntry](./dataentry.md)
+  A top-level data-entry event addressed to a transcript entry.
 
 
 ---

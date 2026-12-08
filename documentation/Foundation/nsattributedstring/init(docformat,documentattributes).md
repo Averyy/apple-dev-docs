@@ -35,6 +35,8 @@ Returns an initialized attributed string object, or `nil` if the method can’t 
   Creates an attributed string from the contents of the specified data object.
 - [init(URL: URL, options: [NSAttributedString.DocumentReadingOptionKey : Any], documentAttributes: AutoreleasingUnsafeMutablePointer<NSDictionary?>?) throws](./init%28url,options,documentattributes%29.md)
   Creates an attributed string from the contents of the specified URL.
+- [Document reading option keys](../document-reading-option-keys.md)
+  Keys for constructing an attributed string from data on disk.
 
 
 ---

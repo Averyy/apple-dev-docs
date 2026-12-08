@@ -3,7 +3,11 @@
 **Framework**: Foundation  
 **Role**: API Collection
 
-Constants that specify the kind and subkind of DTD declaration represented by an `NSXMLDTDNode` object. You set the DTD-node kind using the doc:nsxmldtdnode/1806486-setdtdkind method.
+Constants that specify the kind and subkind of DTD declaration represented by an DTD node object.
+
+## Overview
+
+You set the DTD-node kind using the [`dtdKind`](./xmldtdnode/dtdkind-swift.property.md) method.
 
 ## Topics
 
@@ -53,7 +57,7 @@ Constants that specify the kind and subkind of DTD declaration represented by an
 
 ### Constants
 - [XMLDTDNode.DTDKind](./xmldtdnode/dtdkind-swift.enum.md)
-  The type defined for the constants that specify the kind and subkind of DTD declaration represented by an `NSXMLDTDNode` object. You set the DTD-node kind using the doc:nsxmldtdnode/1806486-setdtdkind method.
+  The type defined for the constants that specify the kind and subkind of DTD declaration represented by an `NSXMLDTDNode` object. You set the DTD-node kind using the [`dtdKind`](./xmldtdnode/dtdkind-swift.property.md) method.
 
 
 ---

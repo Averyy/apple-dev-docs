@@ -36,6 +36,16 @@ struct FortuneCookie {
 }
 ```
 
+## See Also
+
+### Constraining array generation
+- [static count(_:)](./count%28_%29.md)
+  Enforces that the array has exactly a certain number of elements.
+- [static func minimumCount<Element>(Int) -> GenerationGuide<[Element]>](./minimumcount%28_%29.md)
+  Enforces a minimum number of elements in the array.
+- [static func maximumCount<Element>(Int) -> GenerationGuide<[Element]>](./maximumcount%28_%29.md)
+  Enforces a maximum number of elements in the array.
+
 
 ---
 

@@ -27,7 +27,7 @@ The default value is `true`.
 - [includeQueries](../searchautocompleteoptions/includequeries.md)
   A Boolean value that indicates whether the search results include queries.
 - [limitToCountries](./limittocountries.md)
-  A string that constrains search results to within the provided countries.
+  A string that constrains search results to within the provided countries or regions.
 - [regionPriority](./regionpriority.md)
   A region priority value that controls whether results occur outside, or strictly within, the region.
 

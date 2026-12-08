@@ -39,12 +39,13 @@ For example, this test uses an element query to find the “Add Book” button, 
 
 ```swift
 @MainActor
-func testClickingAddCreatesAnUntitledBook() throws {
+@Test
+func clickingAddCreatesAnUntitledBook() {
     let app = XCUIApplication()
     app.launch()
     let list = app.windows["Reading Journal"]
     list.toolbars.children(matching: .button)["Add Book"].click()
-    XCTAssertEqual(list.outlines["Sidebar"].cells.containing(.button, identifier:"Untitled Book").count, 1)
+    #expect(list.outlines["Sidebar"].cells.containing(.button, identifier:"Untitled Book").count == 1)
 }
 ```
 

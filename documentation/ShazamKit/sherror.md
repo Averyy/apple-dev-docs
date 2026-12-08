@@ -24,12 +24,11 @@ struct SHError
 ## Topics
 
 ### Inspecting an error
+- [static var errorDomain: String](./sherror/errordomain.md)
 - [SHError.Code](./sherror/code.md)
   Codes for the errors that Shazam produces.
 - [Error Constants](./error-constants.md)
   Error code constants for framework operations.
-### Type Properties
-- [static var errorDomain: String](./sherror/errordomain.md)
 
 ## Relationships
 

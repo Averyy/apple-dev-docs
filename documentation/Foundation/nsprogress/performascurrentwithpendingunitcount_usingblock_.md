@@ -32,6 +32,8 @@ Use this function as a convenience method to wrap an existing method or block to
   Returns the progress instance, if any.
 - [func becomeCurrent(withPendingUnitCount: Int64)](../progress/becomecurrent%28withpendingunitcount%29.md)
   Sets the progress object as the current object of the current thread, and assigns the amount of work for the next suboperation progress object to perform.
+- [func addChild(Progress, withPendingUnitCount: Int64)](../progress/addchild%28_,withpendingunitcount%29-9yrs3.md)
+  Adds a process object as a suboperation of a progress tree.
 - [func resignCurrent()](../progress/resigncurrent%28%29.md)
   Restores the previous progress object to become the current progress object on the thread.
 

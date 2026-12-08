@@ -66,6 +66,8 @@ If the sequence has no elements, `nextPartialResult` is never executed and `init
   Returns the result of combining the elements of the sequence using the given closure.
 - [var lazy: LazySequence<Self>](./lazy.md)
   A sequence containing the same elements as this sequence, but on which some operations, such as `map` and `filter`, are implemented lazily.
+- [func withMutableCharacters<R>((inout String) -> R) -> R](./withmutablecharacters%28_%29.md)
+  Applies the given closure to a mutable view of the string’s characters.
 
 
 ---

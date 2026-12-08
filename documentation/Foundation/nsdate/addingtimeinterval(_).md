@@ -36,6 +36,8 @@ A new `NSDate` object that is set to `seconds` seconds relative to the receiver.
 ## See Also
 
 ### Related Documentation
+- [convenience init(timeInterval: TimeInterval, since: Date)](./init%28timeinterval,since%29.md)
+  Returns a date object initialized relative to another given date by a given number of seconds.
 - [func timeIntervalSince(Date) -> TimeInterval](./timeintervalsince%28_%29.md)
   Returns the interval between the receiver and another given date.
 

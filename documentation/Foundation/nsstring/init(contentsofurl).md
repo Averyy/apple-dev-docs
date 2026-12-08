@@ -13,7 +13,7 @@ Initializes the receiver, a newly allocated `NSString` object, by reading data f
 - visionOS 1.0+ - Deprecated in 1.0
 - watchOS 2.0+ - Deprecated in 2.0
 
-> **Deprecated**: Use `NSString/init(contentsOfURL:encoding:)-715fw` or `NSString/init(contentsOfURL:usedEncoding:)-2c72d` instead.
+> **Deprecated**: Use [`init(contentsOf:encoding:)`](./init%28contentsof,encoding%29.md) or [`init(contentsOf:usedEncoding:)`](./init%28contentsof,usedencoding%29.md) instead.
 
 ## Declaration
 
@@ -27,6 +27,11 @@ Initializes the receiver, a newly allocated `NSString` object, by reading data f
 
 ## See Also
 
+### Related Documentation
+- [convenience init(contentsOf: URL, encoding: UInt) throws](./init%28contentsof,encoding%29.md)
+  Returns an `NSString` object initialized by reading data from a given URL interpreted using a given encoding.
+- [convenience init(contentsOf: URL, usedEncoding: UnsafeMutablePointer<UInt>?) throws](./init%28contentsof,usedencoding%29.md)
+  Returns an `NSString` object initialized by reading data from a given URL and returns by reference the encoding used to interpret the data.
 ### Deprecated
 - [class func string(withCString: UnsafePointer<CChar>) -> Any?](./string%28withcstring%29.md)
   Creates a new string using a given C-string.

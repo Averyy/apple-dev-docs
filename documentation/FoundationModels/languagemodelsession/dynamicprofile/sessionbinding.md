@@ -19,6 +19,13 @@
 typealias SessionBinding = LanguageModelSession.SessionBinding
 ```
 
+## See Also
+
+### Accessing session state
+- [LanguageModelSession.DynamicProfile.SessionState](./sessionstate.md)
+- [LanguageModelSession.DynamicProfile.SessionProperty](./sessionproperty.md)
+  A property wrapper that provides access to a session property from within a dynamic profile.
+
 
 ---
 

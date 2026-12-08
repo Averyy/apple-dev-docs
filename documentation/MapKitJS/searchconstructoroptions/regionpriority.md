@@ -27,7 +27,7 @@ Use this property to filter places that exist outside the bounds of a region tha
 - [includeQueries](./includequeries.md)
   A Boolean value that indicates whether the search results include queries.
 - [limitToCountries](./limittocountries.md)
-  A string that constrains search results to within the provided countries.
+  A string that constrains search results to within the provided countries or regions.
 
 
 ---

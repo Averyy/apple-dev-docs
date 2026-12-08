@@ -16,6 +16,12 @@
 static var errorDomain: String { get }
 ```
 
+## See Also
+
+### Error characteristics
+- [let AEAssessmentErrorDomain: String](../aeassessmenterrordomain.md)
+  A constant representing the error domain that the framework uses when issuing errors.
+
 
 ---
 

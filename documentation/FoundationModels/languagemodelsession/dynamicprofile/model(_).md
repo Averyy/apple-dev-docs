@@ -38,8 +38,8 @@ func model(_ model: some LanguageModel) -> some LanguageModelSession.DynamicProf
   Sets the reasoning level.
 - [func maximumResponseTokens(Int?) -> some LanguageModelSession.DynamicProfile](./maximumresponsetokens%28_%29.md)
   Sets the maximum response tokens.
-- [func modifier<Modifier>(Modifier) -> some LanguageModelSession.DynamicProfile](./modifier%28_%29.md)
-  Applies a modifier to the dynamic profile.
+- [func toolCallingMode(GenerationOptions.ToolCallingMode?) -> some LanguageModelSession.DynamicProfile](./toolcallingmode%28_%29.md)
+  Sets the tool-calling mode.
 
 
 ---

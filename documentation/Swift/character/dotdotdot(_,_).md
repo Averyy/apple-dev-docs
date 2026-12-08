@@ -41,6 +41,10 @@ print(lowercase.contains("z"))
 ## See Also
 
 ### Creating a Range Expression
+- [static func ..< (Self, Self) -> Range<Self>](./dotdotop%28_,_%29.md)
+  Returns a half-open range that contains its lower bound but not its upper bound.
+- [static func ..< (Self) -> PartialRangeUpTo<Self>](./dotdotop%28_%29.md)
+  Returns a partial range up to, but not including, its upper bound.
 - [static func ... (Self) -> PartialRangeThrough<Self>](./dotdotdot%28_%29-4mm4x.md)
   Returns a partial range up to, and including, its upper bound.
 - [static func ... (Self) -> PartialRangeFrom<Self>](./dotdotdot%28_%29-6ct59.md)

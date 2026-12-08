@@ -7,7 +7,7 @@
 A Boolean value that indicates whether the item shows the participant count.
 
 **Availability**:
-- macOS 27.3+ (Beta)
+- macOS 27.3+
 
 ## Declaration
 

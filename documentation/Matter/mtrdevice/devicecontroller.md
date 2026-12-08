@@ -4,6 +4,8 @@
 **Kind**: property  
 **Role**: Instance Property
 
+The controller this device was created for.  May return nil if that controller has been shut down.
+
 **Availability**:
 - iOS 17.4+
 - iPadOS 17.4+

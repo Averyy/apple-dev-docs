@@ -606,7 +606,7 @@
     },
     "https://developer.apple.com/documentation/telephonymessagingkit/rcsmessage/geolocationpush": {
       "file_path": "documentation/TelephonyMessagingKit/rcsmessage/geolocationpush.md",
-      "hash": "5cdde1ce79e01e98548a4d3cdcf7fe2632ca90e1980d1ec8ef370806d4298eba"
+      "hash": "9e88a79689d9d4b8c5e2bccdc3be82a8f19923435337956fc053743db556a62b"
     },
     "https://developer.apple.com/documentation/telephonymessagingkit/rcsmessage/geolocationpush/description": {
       "file_path": "documentation/TelephonyMessagingKit/rcsmessage/geolocationpush/description.md",
@@ -2390,15 +2390,15 @@
     },
     "https://developer.apple.com/documentation/telephonymessagingkit/rcsservice/viabilitynotification": {
       "file_path": "documentation/TelephonyMessagingKit/rcsservice/viabilitynotification.md",
-      "hash": "9c30223a5eb61ff3f2233c3b1759f49cb4be5f97d40d0248ff88e776945e199c"
+      "hash": "c4a1d2f21bd0046d7f4a59e4a9db20f0c2803f1ea3f4d807622fe37c6944b8d0"
     },
     "https://developer.apple.com/documentation/telephonymessagingkit/rcsservice/viabilitynotification/cellularserviceid": {
       "file_path": "documentation/TelephonyMessagingKit/rcsservice/viabilitynotification/cellularserviceid.md",
-      "hash": "9cbe1bad4e7ce7a604008e61062f00e6b3c476b6c7478eea755a5e8ea02e3471"
+      "hash": "d5e4e28695833fcc4d65858a36d313e01ec154a0ae571f17538323ab79ad63eb"
     },
     "https://developer.apple.com/documentation/telephonymessagingkit/rcsservice/viabilitynotification/isviable": {
       "file_path": "documentation/TelephonyMessagingKit/rcsservice/viabilitynotification/isviable.md",
-      "hash": "9e74ed430e5a7787f0a8efcbeb4e898bdad820a73edf66f2e295658c65004464"
+      "hash": "8fdb0ceb4a6d0b5818d02d279c9f3cb1dc76e14ed633707df07dda098a1711a9"
     },
     "https://developer.apple.com/documentation/telephonymessagingkit/rcsservice/viabilitynotifications": {
       "file_path": "documentation/TelephonyMessagingKit/rcsservice/viabilitynotifications.md",
@@ -3230,7 +3230,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/telephonymessagingkit/rcsmessage/geolocationpush.json": {
       "file_path": "documentation/TelephonyMessagingKit/rcsmessage/geolocationpush.md",
-      "hash": "5cdde1ce79e01e98548a4d3cdcf7fe2632ca90e1980d1ec8ef370806d4298eba"
+      "hash": "9e88a79689d9d4b8c5e2bccdc3be82a8f19923435337956fc053743db556a62b"
     },
     "https://developer.apple.com/tutorials/data/documentation/telephonymessagingkit/rcsmessage/geolocationpush/description.json": {
       "file_path": "documentation/TelephonyMessagingKit/rcsmessage/geolocationpush/description.md",
@@ -5014,15 +5014,15 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/telephonymessagingkit/rcsservice/viabilitynotification.json": {
       "file_path": "documentation/TelephonyMessagingKit/rcsservice/viabilitynotification.md",
-      "hash": "9c30223a5eb61ff3f2233c3b1759f49cb4be5f97d40d0248ff88e776945e199c"
+      "hash": "c4a1d2f21bd0046d7f4a59e4a9db20f0c2803f1ea3f4d807622fe37c6944b8d0"
     },
     "https://developer.apple.com/tutorials/data/documentation/telephonymessagingkit/rcsservice/viabilitynotification/cellularserviceid.json": {
       "file_path": "documentation/TelephonyMessagingKit/rcsservice/viabilitynotification/cellularserviceid.md",
-      "hash": "9cbe1bad4e7ce7a604008e61062f00e6b3c476b6c7478eea755a5e8ea02e3471"
+      "hash": "d5e4e28695833fcc4d65858a36d313e01ec154a0ae571f17538323ab79ad63eb"
     },
     "https://developer.apple.com/tutorials/data/documentation/telephonymessagingkit/rcsservice/viabilitynotification/isviable.json": {
       "file_path": "documentation/TelephonyMessagingKit/rcsservice/viabilitynotification/isviable.md",
-      "hash": "9e74ed430e5a7787f0a8efcbeb4e898bdad820a73edf66f2e295658c65004464"
+      "hash": "8fdb0ceb4a6d0b5818d02d279c9f3cb1dc76e14ed633707df07dda098a1711a9"
     },
     "https://developer.apple.com/tutorials/data/documentation/telephonymessagingkit/rcsservice/viabilitynotifications.json": {
       "file_path": "documentation/TelephonyMessagingKit/rcsservice/viabilitynotifications.md",

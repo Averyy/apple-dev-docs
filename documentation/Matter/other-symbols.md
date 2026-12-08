@@ -112,6 +112,7 @@
 - [class MTRElectricalPowerMeasurementClusterMeasurementRangeStruct](./mtrelectricalpowermeasurementclustermeasurementrangestruct.md)
 - [class MTRFanControlClusterStepParams](./mtrfancontrolclusterstepparams.md)
 - [class MTRGenericBaseCluster](./mtrgenericbasecluster.md)
+  Base for all MTRBaseCluster* types.
 - [class MTRGenericCluster](./mtrgenericcluster.md)
 - [class MTRHEPAFilterMonitoringClusterReplacementProductStruct](./mtrhepafiltermonitoringclusterreplacementproductstruct.md)
 - [class MTRHEPAFilterMonitoringClusterResetConditionParams](./mtrhepafiltermonitoringclusterresetconditionparams.md)

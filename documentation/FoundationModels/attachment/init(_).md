@@ -27,6 +27,14 @@ Available when `Content` conforms to `DataAttachmentRepresentable`.
 
 - `content`: The content to attach.
 
+## See Also
+
+### Creating an attachment instance
+- [init(_:orientation:)](./init%28_,orientation%29.md)
+  Creates an attachment from a Core Graphics image.
+- [init(imageURL: URL, orientation: CGImagePropertyOrientation?)](./init%28imageurl,orientation%29.md)
+  Creates an attachment from a file URL pointing to an image.
+
 
 ---
 

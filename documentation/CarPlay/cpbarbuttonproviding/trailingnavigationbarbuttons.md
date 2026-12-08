@@ -22,6 +22,10 @@ var trailingNavigationBarButtons: [CPBarButton] { get set }
 @property (nonatomic, strong) NSArray<CPBarButton *> * trailingNavigationBarButtons;
 ```
 
+## Mentions
+
+- [Configuring your app’s navigation bar content](../configuring-your-apps-navigation-bar-content.md)
+
 ## Discussion
 
 Add no more than two buttons to this property. If you specify more than two buttons, CarPlay displays the first two in the array and ignores the rest. In CarPlay template implementations, the default value of this property is an empty array.

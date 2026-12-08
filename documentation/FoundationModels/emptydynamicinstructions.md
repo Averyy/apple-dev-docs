@@ -39,10 +39,10 @@ struct EmptyDynamicInstructions
 ### Building dynamic instructions
 - [struct DynamicInstructionsBuilder](./dynamicinstructionsbuilder.md)
   A result builder that combines tools and other content into dynamic instructions.
-- [struct ConditionalDynamicInstructions](./conditionaldynamicinstructions.md)
-  A dynamic instructions type that conditionally selects between two conditions.
 - [struct AnyDynamicInstructions](./anydynamicinstructions.md)
   A dynamic instructions type that’s type-erased.
+- [struct ConditionalDynamicInstructions](./conditionaldynamicinstructions.md)
+  A dynamic instructions type that conditionally selects between two conditions.
 - [struct TupleDynamicInstructions](./tupledynamicinstructions.md)
   A dynamic instructions type that represents a tuple.
 

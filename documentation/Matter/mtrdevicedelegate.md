@@ -30,8 +30,11 @@ protocol MTRDeviceDelegate : NSObjectProtocol
 - [func device(MTRDevice, receivedEventReport: [[String : Any]])](./mtrdevicedelegate/device%28_,receivedeventreport%29.md)
 - [func device(MTRDevice, stateChanged: MTRDeviceState)](./mtrdevicedelegate/device%28_,statechanged%29.md)
 - [func deviceBecameActive(MTRDevice)](./mtrdevicedelegate/devicebecameactive%28_%29.md)
+  Notifies delegate the device is currently actively communicating.
 - [func deviceCachePrimed(MTRDevice)](./mtrdevicedelegate/devicecacheprimed%28_%29.md)
+  Notifies delegate when the device attribute cache has been primed with initial configuration data of the device
 - [func deviceConfigurationChanged(MTRDevice)](./mtrdevicedelegate/deviceconfigurationchanged%28_%29.md)
+  This is called when the MTRDevice object detects a change in the device configuration.
 
 ## Relationships
 

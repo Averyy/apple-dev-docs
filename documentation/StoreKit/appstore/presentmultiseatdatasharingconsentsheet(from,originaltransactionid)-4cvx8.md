@@ -7,7 +7,7 @@
 Presents the data sharing consent sheet from a window, where a subscriber decides whether to share account-level data with you.
 
 **Availability**:
-- macOS 27.3+ (Beta)
+- macOS 27.3+
 
 ## Declaration
 

@@ -57,6 +57,7 @@ class MTRUnitTestingClusterTestComplexNullableOptionalResponseParams
 - [var optionalStructValue: MTRUnitTestingClusterSimpleStruct?](./mtrunittestingclustertestcomplexnullableoptionalresponseparams/optionalstructvalue.md)
 - [var optionalStructWasPresent: NSNumber](./mtrunittestingclustertestcomplexnullableoptionalresponseparams/optionalstructwaspresent.md)
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrunittestingclustertestcomplexnullableoptionalresponseparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 
 ## Relationships
 

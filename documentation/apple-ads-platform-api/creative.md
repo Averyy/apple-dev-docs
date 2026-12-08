@@ -34,6 +34,8 @@ The system always returns the `eligibility` field unless you exclude it with the
 
 Fields you can filter and sort on when querying ad creatives are listed in [`Query Ad Creatives`](./post-creatives-query.md).
 
+To review who changed this object and when, query [`Query Change History`](./query-audit-summary-grouped-by-transaction.md) with `entityType` set to `Creative`.
+
 ### Example
 
 ```json

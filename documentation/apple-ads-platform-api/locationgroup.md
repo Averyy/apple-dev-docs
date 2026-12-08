@@ -19,6 +19,8 @@ object LocationGroup
 
 The `LocationGroup` object is a targeting unit that bundles one or more brand locations under a named group. It only scopes which locations are in play. Creatives, bids, and budget remain set on the ad group or ad itself, not per location group.
 
+To review who changed this object and when, query [`Query Change History`](./query-audit-summary-grouped-by-transaction.md) with `entityType` set to `LocationGroup`.
+
 ### Example
 
 ```json

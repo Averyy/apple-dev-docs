@@ -42,6 +42,7 @@ The following built-in system services use managed configuration files:
 |  | /etc/zshrc |
 | com.apple.cryptoTokenKit | /etc/SmartcardLogin.plist |
 | com.apple.authorization | /Library/Security/ |
+| com.apple.smbclient | /etc/nsmb.conf |
 
 The files in the zip archive need to mirror the folder structure and configuration files that the service expects to be present starting at the root of the file system. The service uses only the files the declaration provides and ignores the ones in its default directories.
 
@@ -128,12 +129,12 @@ This configuration deploys configuration files for a system service.
   The declaration to configure app settings.
 - [object AudioAccessorySettings](./audioaccessorysettings.md)
   The declaration to configure audio accessory settings.
+- [object BatterySettings](./batterysettings.md)
+  The declaration to configure battery settings.
 - [object ContentCaching](./contentcaching.md)
   The declaration to configure the Content Caching service.
 - [object DiskManagementSettings](./diskmanagementsettings.md)
   The declaration to configure disk management settings on the device.
-- [object ExtensibleSSO](./extensiblesso.md)
-  The declaration to configure Extensible Single Sign-On.
 
 
 ---

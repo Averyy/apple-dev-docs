@@ -17,7 +17,7 @@ Boost your Metal app’s performance by upscaling lower-resolution content to sa
 
 The `MetalFX` framework integrates with [Metal](../Metal/Metal.md) to upscale a relatively low-resolution image to a higher output resolution in less time than it takes to render directly to the output resolution.
 
-![A timeline diagram that compares a traditional rendering timespan and compares it to a MetalFX upscaling timespan. The MetalFX upscaling method, which renders at a lower resolution and then upscales to the final resolution with MetalFX, takes about half the time traditional rendering, which renders directly to the higher, final resolution.](https://developer.apple.com/tutorials/images/com.apple.metalfx/media-4085441@2x.png)
+![A timeline diagram that compares a traditional rendering timespan and compares it to a MetalFX upscaling timespan. The MetalFX upscaling method, which renders at a lower resolution and then upscales to the final resolution with MetalFX, takes about half the time traditional rendering, which renders directly to the higher, final resolution.](https://developer.apple.com/tutorials/images/com.apple.metalfx/Framework-overview-1@2x.png)
 
 Use the GPU time savings to further enhance your app or game’s experience. For example, add more effects or scene details.
 

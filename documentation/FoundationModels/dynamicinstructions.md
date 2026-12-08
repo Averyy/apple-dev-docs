@@ -61,26 +61,26 @@ struct PresentationInstructions: DynamicInstructions {
   The type of dynamic instructions that represent these instructions.
 - [DynamicInstructions.ForEach](./dynamicinstructions/foreach.md)
   A shorthand for producing content for each element of a collection.
-- [DynamicInstructions.SessionProperty](./dynamicinstructions/sessionproperty.md)
-  A property wrapper that provides access to a session property within dynamic instructions.
+- [DynamicInstructions.Group](./dynamicinstructions/group.md)
 ### Building dynamic instructions
 - [struct DynamicInstructionsBuilder](./dynamicinstructionsbuilder.md)
   A result builder that combines tools and other content into dynamic instructions.
-- [struct EmptyDynamicInstructions](./emptydynamicinstructions.md)
-  An empty dynamic instructions type.
-- [struct ConditionalDynamicInstructions](./conditionaldynamicinstructions.md)
-  A dynamic instructions type that conditionally selects between two conditions.
 - [struct AnyDynamicInstructions](./anydynamicinstructions.md)
   A dynamic instructions type that’s type-erased.
+- [struct ConditionalDynamicInstructions](./conditionaldynamicinstructions.md)
+  A dynamic instructions type that conditionally selects between two conditions.
+- [struct EmptyDynamicInstructions](./emptydynamicinstructions.md)
+  An empty dynamic instructions type.
 - [struct TupleDynamicInstructions](./tupledynamicinstructions.md)
   A dynamic instructions type that represents a tuple.
-### Instance Methods
+### Responding to events
 - [func onActivate(perform: sending () async -> Void) -> some DynamicInstructions](./dynamicinstructions/onactivate%28perform%29.md)
   Runs an action when these dynamic instructions become active.
 - [func onDeactivate(perform: sending () async -> Void) -> some DynamicInstructions](./dynamicinstructions/ondeactivate%28perform%29.md)
   Runs an action when these dynamic instructions become inactive.
-### Type Aliases
-- [DynamicInstructions.Group](./dynamicinstructions/group.md)
+### Accessing session state
+- [DynamicInstructions.SessionProperty](./dynamicinstructions/sessionproperty.md)
+  A property wrapper that provides access to a session property within dynamic instructions.
 - [DynamicInstructions.SessionBinding](./dynamicinstructions/sessionbinding.md)
 - [DynamicInstructions.SessionState](./dynamicinstructions/sessionstate.md)
 
@@ -97,19 +97,13 @@ struct PresentationInstructions: DynamicInstructions {
 
 ## See Also
 
-### Dynamic profiles
+### Dynamic sessions
 - [Composing dynamic sessions with instructions and profiles](./composing-dynamic-sessions-with-instructions-and-profiles.md)
   Adapt sessions dynamically at runtime by loading instructions and tools based on the state of your app.
 - [Origami: Crafting a dynamic tutorial for Apple Intelligence](./origami-crafting-a-dynamic-tutorial-for-apple-intelligence.md)
   Build interactive experiences with Foundation Models and Private Cloud Compute using multimodal prompts.
-- [struct DynamicInstructionsForEach](./dynamicinstructionsforeach.md)
-  Dynamic instructions that produce content for each element of a collection.
 - [LanguageModelSession.DynamicProfile](./languagemodelsession/dynamicprofile.md)
   A dynamic profile that contains one or more profiles.
-- [LanguageModelSession.DynamicProfileModifier](./languagemodelsession/dynamicprofilemodifier.md)
-  A protocol for creating reusable wrappers around dynamic profile content.
-- [LanguageModelSession.Profile](./languagemodelsession/profile.md)
-  A profile that contains dynamic instructions.
 
 
 ---

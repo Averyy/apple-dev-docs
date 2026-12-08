@@ -4,6 +4,8 @@
 **Kind**: case  
 **Role**: Case
 
+A binding point for an object payload.
+
 **Availability**:
 - iOS 14.0+
 - iPadOS 14.0+
@@ -21,6 +23,12 @@ case objectPayload
 ```c
 MTLBindingTypeObjectPayload
 ```
+
+## See Also
+
+### Mesh and machine-learning bindings
+- [MTLBindingType.tensor](./tensor.md)
+  A binding point for a tensor.
 
 
 ---

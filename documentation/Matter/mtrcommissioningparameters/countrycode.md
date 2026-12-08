@@ -4,6 +4,8 @@
 **Kind**: property  
 **Role**: Instance Property
 
+The country code to provide to the device during commissioning.
+
 **Availability**:
 - iOS 17.0+
 - iPadOS 17.0+
@@ -22,6 +24,10 @@ var countryCode: String? { get set }
 ```objc
 @property (nonatomic, copy, nullable) NSString * countryCode;
 ```
+
+## Discussion
+
+If not nil, this must be a 2-character ISO 3166-1 country code, which the device can use to decide on things like radio communications bands.
 
 
 ---

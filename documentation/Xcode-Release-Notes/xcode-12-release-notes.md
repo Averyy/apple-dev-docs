@@ -171,7 +171,7 @@ Xcode 12 includes SDKs for iOS 14, iPadOS 14, tvOS 14, watchOS 7, and macOS Cata
   **Workaround**: Set “Supports Running Without iOS App Installation” in the General settings for the WatchKit App Extension’s build target.
 - On macOS 11, Xcode may crash when you click the “View Device Logs” button for a device you select in the Devices and Simulators window. (66303792)
 
-  **Workaround**: Xcode copies logs from connected mobile devices to a local directory. For information about how to manually retrieve crash and energy logs, see [Find device crash and energy logs on a Mac or Windows computer](https://help.apple.com/xcode/mac/current/#/dev0f3181c2c). To retrieve other types of logs, use the workflows described in [Acquiring crash reports and diagnostic logs](../Xcode/acquiring-crash-reports-and-diagnostic-logs.md).
+  **Workaround**: Xcode copies logs from connected mobile devices to a local directory. For information about how to manually retrieve crash and energy logs, see [Find device crash and energy logs on a Mac or Windows computer](https://help.apple.com/xcode/mac/current/#/dev0f3181c2c). To retrieve other types of logs, use the workflows described in [Diagnosing issues using crash reports and device logs](../Xcode/diagnosing-issues-using-crash-reports-and-device-logs.md).
 - On macOS 11, Xcode may crash when you open the Devices and Simulators window. (66932201, 67336055)
 
   **Workaround**: Make sure that you have trusted all mobile devices paired with the Mac, physically disconnect any devices that you don’t wish to use for development, and set “Show scroll bars” to Always in the General pane of System Preferences.

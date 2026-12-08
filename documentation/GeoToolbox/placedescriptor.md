@@ -27,6 +27,8 @@ A [`PlaceDescriptor`](./placedescriptor.md) allows you to construct a collection
 
 For example to create a [`PlaceDescriptor`](./placedescriptor.md) that describes an address with a common name use [`init(representations:commonName:supportingRepresentations:)`](./placedescriptor/init%28representations,commonname,supportingrepresentations%29.md) as shown here.
 
+> ❗ **Important**: Starting in iOS 27, the `representations` property of a `PlaceDescriptor` needs at least one valid member. Initializing a `PlaceDescriptor` with an empty `representations` array, an empty address representation ( `.addresss("")` ), or an invalid coordinate such as  `.coordinate(CLLocationCoordinate2DMake(190, -190))` results in a crash.
+
 ```swift
     let fountain = PlaceDescriptor(
         representations: [.address("121-122 James's St \n Dublin 8 \n D08 ET27 \n Ireland")],

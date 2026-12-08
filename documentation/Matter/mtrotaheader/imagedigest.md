@@ -4,6 +4,8 @@
 **Kind**: property  
 **Role**: Instance Property
 
+A digest of the payload that follows the header.  Can be used to verify that the payload is not truncated or corrupted.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

@@ -31,6 +31,8 @@ Available when `Content` is `ImageAttachmentContent`.
 ## See Also
 
 ### Creating an attachment instance
+- [init(Content)](./init%28_%29.md)
+  Creates an attachment from data content.
 - [init(_:orientation:)](./init%28_,orientation%29.md)
   Creates an attachment from a Core Graphics image.
 

@@ -42,6 +42,20 @@ Conform to this protocol to describe how a value serializes into — and deseria
 - [Sendable](../Swift/sendable.md)
 - [SendableMetatype](../Swift/sendablemetatype.md)
 
+## See Also
+
+### Custom language models
+- [Running a Core AI model in a Foundation Models session](./running-a-core-ai-model-in-a-foundation-models-session.md)
+  Send requests on device to an open source model you export with Core AI to get a consistent API experience.
+- [protocol LanguageModel](./languagemodel.md)
+  A protocol that you use to interface with a model.
+- [struct LanguageModelCapabilities](./languagemodelcapabilities.md)
+  A set of capabilities that a language model provides.
+- [protocol DataAttachmentRepresentable](./dataattachmentrepresentable.md)
+  A type that you use as the content of a data attachment.
+- [protocol LanguageModelExecutor](./languagemodelexecutor.md)
+  A protocol that defines the interface for responding to session requests.
+
 
 ---
 

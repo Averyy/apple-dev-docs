@@ -61,22 +61,6 @@ Profile {
 ### Conforms To
 - [LanguageModelSession.DynamicProfile](./dynamicprofile.md)
 
-## See Also
-
-### Dynamic profiles
-- [Composing dynamic sessions with instructions and profiles](../composing-dynamic-sessions-with-instructions-and-profiles.md)
-  Adapt sessions dynamically at runtime by loading instructions and tools based on the state of your app.
-- [Origami: Crafting a dynamic tutorial for Apple Intelligence](../origami-crafting-a-dynamic-tutorial-for-apple-intelligence.md)
-  Build interactive experiences with Foundation Models and Private Cloud Compute using multimodal prompts.
-- [protocol DynamicInstructions](../dynamicinstructions.md)
-  A type that represents dynamic instructions.
-- [struct DynamicInstructionsForEach](../dynamicinstructionsforeach.md)
-  Dynamic instructions that produce content for each element of a collection.
-- [LanguageModelSession.DynamicProfile](./dynamicprofile.md)
-  A dynamic profile that contains one or more profiles.
-- [LanguageModelSession.DynamicProfileModifier](./dynamicprofilemodifier.md)
-  A protocol for creating reusable wrappers around dynamic profile content.
-
 
 ---
 

@@ -9,7 +9,7 @@ A static property that allows you to access the Look Around color scheme enumera
 **Availability**:
 - MapKit JS 5.78.1+ - Deprecated in 6.0
 
-> **Deprecated**: Please use mapkit.ColorScheme instead.
+> **Deprecated**: Use [`ColorScheme`](../mapkit/colorscheme.md) instead.
 
 ## Declaration
 

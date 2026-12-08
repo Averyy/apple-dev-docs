@@ -6,15 +6,15 @@
     },
     "https://developer.apple.com/documentation/walletorders/address": {
       "file_path": "documentation/WalletOrders/address.md",
-      "hash": "2fbf707bc8355945a28a48ca7e32d969481c1592b7b74bf0ee85ba066afaf8a6"
+      "hash": "890d995e5ff923f38fa4feb0f95a2b10eee8f04a73bee04e71e194da92a735bf"
     },
     "https://developer.apple.com/documentation/walletorders/application": {
       "file_path": "documentation/WalletOrders/application.md",
-      "hash": "11ae23467602ff9bfd17776b92942faef426b6e3092167b846e330b813b97381"
+      "hash": "7a9dbd3a98a07fbde2e7c2005febe09907533fd653e8c22b727934efa7184616"
     },
     "https://developer.apple.com/documentation/walletorders/barcode": {
       "file_path": "documentation/WalletOrders/barcode.md",
-      "hash": "cad2f04b71ca178e5891fb1c54b4c5b58f09c2ff5c2f2d2f29b3c924c0ce6a74"
+      "hash": "c2a3d39c3f8dfd3362dba1b404dcf31727a175861e2709e3112beb71fc5f410d"
     },
     "https://developer.apple.com/documentation/walletorders/building-a-distributable-order-package": {
       "file_path": "documentation/WalletOrders/building-a-distributable-order-package.md",
@@ -26,11 +26,11 @@
     },
     "https://developer.apple.com/documentation/walletorders/currencyamount": {
       "file_path": "documentation/WalletOrders/currencyamount.md",
-      "hash": "accf5107bf97f45762246adfabf1d19f8fc29347b3c4a5bcc377e2463a8cdff0"
+      "hash": "2743bf33bf3b13c076ee5bf7fd0238c3f95d8f28b47ba96ef46888a7b58dec01"
     },
     "https://developer.apple.com/documentation/walletorders/customer": {
       "file_path": "documentation/WalletOrders/customer.md",
-      "hash": "32a9277b7dba6c88e79d61a3cf6b11aeea625630034cf38d6c840d3bae6faf11"
+      "hash": "2a96ee290c3998fae92fa37a7b018b4ed44e44b20957d33ab53efce5f7830770"
     },
     "https://developer.apple.com/documentation/walletorders/example-order-packages": {
       "file_path": "documentation/WalletOrders/example-order-packages.md",
@@ -38,55 +38,55 @@
     },
     "https://developer.apple.com/documentation/walletorders/lineitem": {
       "file_path": "documentation/WalletOrders/lineitem.md",
-      "hash": "46cb69a4b1cf3b5d1992987b815e2241a7bde288f0083e4c3c408c50a058b1e2"
+      "hash": "f591041e399529aab1c274663502ef0ca9584a1edd790aab8ea4536737c2a750"
     },
     "https://developer.apple.com/documentation/walletorders/location": {
       "file_path": "documentation/WalletOrders/location.md",
-      "hash": "b40867cf9a31c614ebc0df597cd198d271fc39761fdb1cd1038f014e45c4ee14"
+      "hash": "0ec9b5a249c0a349fa2dba45dd1a3c005fdd43bcd9c999b3f7270c80dc6f8fd7"
     },
     "https://developer.apple.com/documentation/walletorders/logentries": {
       "file_path": "documentation/WalletOrders/logentries.md",
-      "hash": "8b64a220a3aa58621711ce28d3225e08d30e6af90bd9cf49000201c0136345df"
+      "hash": "0f354e8d878fd7cc0d1339885f7e6f1bc419de5f953208449072628e9f0814ad"
     },
     "https://developer.apple.com/documentation/walletorders/merchant": {
       "file_path": "documentation/WalletOrders/merchant.md",
-      "hash": "3ec14ed23329026d674433b8dff241f9f02d05b619fc94541bbc00370156b236"
+      "hash": "e4800337c95593bd011e301fcba8cf535e484a589ee0ac49d027e88dbcc7815e"
     },
     "https://developer.apple.com/documentation/walletorders/order": {
       "file_path": "documentation/WalletOrders/order.md",
-      "hash": "dca8a67f7c40f30a76f1d5f592bc685c8206490a9a56b347c1513ebdfe8bca82"
+      "hash": "cdee0300448876c465a7c4f36f8279a29c7a4f2ed8c8e11429912af751e7120e"
     },
     "https://developer.apple.com/documentation/walletorders/orderidentifiers": {
       "file_path": "documentation/WalletOrders/orderidentifiers.md",
-      "hash": "55198c65d2d368c5057b57131191c6497e217095efcccf507cfc020207f4ab50"
+      "hash": "656c50320ef18bda42427ea6697040726d6cbeb026a1d9e2d1e348001e2234e8"
     },
     "https://developer.apple.com/documentation/walletorders/orderprovider": {
       "file_path": "documentation/WalletOrders/orderprovider.md",
-      "hash": "97ab8a6f864cae0df8e9bf9244ca08c815dd794afabcafa525d0f8f947cce5ba"
+      "hash": "ddfd1148e62426ad91e48f01726094dafafd2a5b1b0e91a3e49fe176af248775"
     },
     "https://developer.apple.com/documentation/walletorders/payment": {
       "file_path": "documentation/WalletOrders/payment.md",
-      "hash": "f832218a68e5fdd9d3247039c4581bacfbdd4689477c3a532aaa4c4d810f52d3"
+      "hash": "9b59b452d4341202f8ac6259817dc75d946e4f8e61d5b01d9c4c740ef2744871"
     },
     "https://developer.apple.com/documentation/walletorders/payment/summaryitems-data.dictionary": {
       "file_path": "documentation/WalletOrders/payment/summaryitems-data.dictionary.md",
-      "hash": "f038962f5bcce3da4f12463190a1fddd1843e6c9fe0bdd0e5e1b5a1ec9c39226"
+      "hash": "9c223fb67588b1c35395af7719b08bf021d63be627848ed155c4b913c84c8ce1"
     },
     "https://developer.apple.com/documentation/walletorders/paymentmethod": {
       "file_path": "documentation/WalletOrders/paymentmethod.md",
-      "hash": "5e32ec2bdd223d5f36d63764830b261d1e7c708f61691e09747d29d96cbdc1e0"
+      "hash": "a4e9069a40fbadeb9d2563dc25d46ab6e009e2341577f1455b3f8af92b4517cf"
     },
     "https://developer.apple.com/documentation/walletorders/paymenttransaction": {
       "file_path": "documentation/WalletOrders/paymenttransaction.md",
-      "hash": "19ddf2b1a94f89239a3c1f0c5e25394542a81e285b16477815abefccc889a99f"
+      "hash": "da785cb91b2c2b5c880dcd313cc8f684901221fc12ec37cdd65f6b98ad6558ae"
     },
     "https://developer.apple.com/documentation/walletorders/pickupfulfillment": {
       "file_path": "documentation/WalletOrders/pickupfulfillment.md",
-      "hash": "81439f1b672506e77229b66d2e5889c4dc784fff26a113e6d0bcee5e10a13829"
+      "hash": "fd836f6a8c8505abd227f63e88d042344dfe8b3ef8cbfe0d598fef194f871228"
     },
     "https://developer.apple.com/documentation/walletorders/pushtoken": {
       "file_path": "documentation/WalletOrders/pushtoken.md",
-      "hash": "276864ea01819d50f7b7b51028d8c5df34f87180d75d996be2674eddc77f13ab"
+      "hash": "462d2027649fcda1d4a5d0c37f1d3718a6e57ff5bcba61406858c60c3ad9e5e9"
     },
     "https://developer.apple.com/documentation/walletorders/receive-log-messages": {
       "file_path": "documentation/WalletOrders/receive-log-messages.md",
@@ -94,35 +94,35 @@
     },
     "https://developer.apple.com/documentation/walletorders/register-a-device-for-update-notifications": {
       "file_path": "documentation/WalletOrders/register-a-device-for-update-notifications.md",
-      "hash": "58dcf787c6d7cd701985a02a3448a77461688590ada60dbd091865504928cd26"
+      "hash": "a26fa206c9fe04bf4f20378ecc5b87b0b3899fd98840f0cd8753bfa06b8fe956"
     },
     "https://developer.apple.com/documentation/walletorders/retrieve-the-latest-version-of-an-order": {
       "file_path": "documentation/WalletOrders/retrieve-the-latest-version-of-an-order.md",
-      "hash": "781e84add5b57d1548f789cae5f040ae7d59c33a10071c3d8ec0c02286864259"
+      "hash": "edfe38266b48510260794120fe96351b8f0e416dced555a6f190c0a236b17e99"
     },
     "https://developer.apple.com/documentation/walletorders/retrieve-the-registrations-for-a-device": {
       "file_path": "documentation/WalletOrders/retrieve-the-registrations-for-a-device.md",
-      "hash": "7a248a2a1f7d595521dc2b4e17217d4f39fa5e236af6352f6c39ba77cfefc92a"
+      "hash": "2ff24918200e559d1a0570bd1deaf1fac22126f2fcf1c8b54bef446b1a230b3e"
     },
     "https://developer.apple.com/documentation/walletorders/return": {
       "file_path": "documentation/WalletOrders/return.md",
-      "hash": "ca3c50f0947fd1ad88e0911698a1c53dbc21ac80048206c481d832054ccac846"
+      "hash": "26d015ed7f20aadcce85073ddc06fd136e0727aa301fb1cada19cb988bf2b70b"
     },
     "https://developer.apple.com/documentation/walletorders/returninfo": {
       "file_path": "documentation/WalletOrders/returninfo.md",
-      "hash": "dd3d6ff39f91be5a762600a195157900138453c8d84531fa3eeee82827df183e"
+      "hash": "68d27c6bdc5cd04755e88847b10611f46b3e6d2a307c3dea8b07e12553a1dfb0"
     },
     "https://developer.apple.com/documentation/walletorders/shippingfulfillment": {
       "file_path": "documentation/WalletOrders/shippingfulfillment.md",
-      "hash": "c231cfb64b8c12bda9f7589fea24750a6e30be25b5991b2eb8af9e2d047ef9a3"
+      "hash": "3b910d30260bd99cb22d6e9cb7464a02e1f310c402ba1b02cb47994450021faf"
     },
     "https://developer.apple.com/documentation/walletorders/shippingfulfillment/recipient-data.dictionary": {
       "file_path": "documentation/WalletOrders/shippingfulfillment/recipient-data.dictionary.md",
-      "hash": "e5201ba1b17323428d3da05aa1a908e4f3dbf4b8d125858768e69c9524b26b72"
+      "hash": "ab437e668d130aa62b26c9dd06edb0b828c1b822692bc1158e9eac195a49af60"
     },
     "https://developer.apple.com/documentation/walletorders/unregister-a-device-from-update-notifications": {
       "file_path": "documentation/WalletOrders/unregister-a-device-from-update-notifications.md",
-      "hash": "cbc7ac9960c2ca86435c9c7cf129f49200b64a1462a0f0528f454306f35bb1e4"
+      "hash": "72f54b219abeeed4fa967d643a642855265a24242bab95484cc9111bcbd6240b"
     },
     "https://developer.apple.com/tutorials/data/documentation/WalletOrders.json": {
       "file_path": "documentation/WalletOrders/WalletOrders.md",
@@ -130,15 +130,15 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/walletorders/address.json": {
       "file_path": "documentation/WalletOrders/address.md",
-      "hash": "2fbf707bc8355945a28a48ca7e32d969481c1592b7b74bf0ee85ba066afaf8a6"
+      "hash": "890d995e5ff923f38fa4feb0f95a2b10eee8f04a73bee04e71e194da92a735bf"
     },
     "https://developer.apple.com/tutorials/data/documentation/walletorders/application.json": {
       "file_path": "documentation/WalletOrders/application.md",
-      "hash": "11ae23467602ff9bfd17776b92942faef426b6e3092167b846e330b813b97381"
+      "hash": "7a9dbd3a98a07fbde2e7c2005febe09907533fd653e8c22b727934efa7184616"
     },
     "https://developer.apple.com/tutorials/data/documentation/walletorders/barcode.json": {
       "file_path": "documentation/WalletOrders/barcode.md",
-      "hash": "cad2f04b71ca178e5891fb1c54b4c5b58f09c2ff5c2f2d2f29b3c924c0ce6a74"
+      "hash": "c2a3d39c3f8dfd3362dba1b404dcf31727a175861e2709e3112beb71fc5f410d"
     },
     "https://developer.apple.com/tutorials/data/documentation/walletorders/building-a-distributable-order-package.json": {
       "file_path": "documentation/WalletOrders/building-a-distributable-order-package.md",
@@ -150,11 +150,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/walletorders/currencyamount.json": {
       "file_path": "documentation/WalletOrders/currencyamount.md",
-      "hash": "accf5107bf97f45762246adfabf1d19f8fc29347b3c4a5bcc377e2463a8cdff0"
+      "hash": "2743bf33bf3b13c076ee5bf7fd0238c3f95d8f28b47ba96ef46888a7b58dec01"
     },
     "https://developer.apple.com/tutorials/data/documentation/walletorders/customer.json": {
       "file_path": "documentation/WalletOrders/customer.md",
-      "hash": "32a9277b7dba6c88e79d61a3cf6b11aeea625630034cf38d6c840d3bae6faf11"
+      "hash": "2a96ee290c3998fae92fa37a7b018b4ed44e44b20957d33ab53efce5f7830770"
     },
     "https://developer.apple.com/tutorials/data/documentation/walletorders/example-order-packages.json": {
       "file_path": "documentation/WalletOrders/example-order-packages.md",
@@ -162,55 +162,55 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/walletorders/lineitem.json": {
       "file_path": "documentation/WalletOrders/lineitem.md",
-      "hash": "46cb69a4b1cf3b5d1992987b815e2241a7bde288f0083e4c3c408c50a058b1e2"
+      "hash": "f591041e399529aab1c274663502ef0ca9584a1edd790aab8ea4536737c2a750"
     },
     "https://developer.apple.com/tutorials/data/documentation/walletorders/location.json": {
       "file_path": "documentation/WalletOrders/location.md",
-      "hash": "b40867cf9a31c614ebc0df597cd198d271fc39761fdb1cd1038f014e45c4ee14"
+      "hash": "0ec9b5a249c0a349fa2dba45dd1a3c005fdd43bcd9c999b3f7270c80dc6f8fd7"
     },
     "https://developer.apple.com/tutorials/data/documentation/walletorders/logentries.json": {
       "file_path": "documentation/WalletOrders/logentries.md",
-      "hash": "8b64a220a3aa58621711ce28d3225e08d30e6af90bd9cf49000201c0136345df"
+      "hash": "0f354e8d878fd7cc0d1339885f7e6f1bc419de5f953208449072628e9f0814ad"
     },
     "https://developer.apple.com/tutorials/data/documentation/walletorders/merchant.json": {
       "file_path": "documentation/WalletOrders/merchant.md",
-      "hash": "3ec14ed23329026d674433b8dff241f9f02d05b619fc94541bbc00370156b236"
+      "hash": "e4800337c95593bd011e301fcba8cf535e484a589ee0ac49d027e88dbcc7815e"
     },
     "https://developer.apple.com/tutorials/data/documentation/walletorders/order.json": {
       "file_path": "documentation/WalletOrders/order.md",
-      "hash": "dca8a67f7c40f30a76f1d5f592bc685c8206490a9a56b347c1513ebdfe8bca82"
+      "hash": "cdee0300448876c465a7c4f36f8279a29c7a4f2ed8c8e11429912af751e7120e"
     },
     "https://developer.apple.com/tutorials/data/documentation/walletorders/orderidentifiers.json": {
       "file_path": "documentation/WalletOrders/orderidentifiers.md",
-      "hash": "55198c65d2d368c5057b57131191c6497e217095efcccf507cfc020207f4ab50"
+      "hash": "656c50320ef18bda42427ea6697040726d6cbeb026a1d9e2d1e348001e2234e8"
     },
     "https://developer.apple.com/tutorials/data/documentation/walletorders/orderprovider.json": {
       "file_path": "documentation/WalletOrders/orderprovider.md",
-      "hash": "97ab8a6f864cae0df8e9bf9244ca08c815dd794afabcafa525d0f8f947cce5ba"
+      "hash": "ddfd1148e62426ad91e48f01726094dafafd2a5b1b0e91a3e49fe176af248775"
     },
     "https://developer.apple.com/tutorials/data/documentation/walletorders/payment.json": {
       "file_path": "documentation/WalletOrders/payment.md",
-      "hash": "f832218a68e5fdd9d3247039c4581bacfbdd4689477c3a532aaa4c4d810f52d3"
+      "hash": "9b59b452d4341202f8ac6259817dc75d946e4f8e61d5b01d9c4c740ef2744871"
     },
     "https://developer.apple.com/tutorials/data/documentation/walletorders/payment/summaryitems-data.dictionary.json": {
       "file_path": "documentation/WalletOrders/payment/summaryitems-data.dictionary.md",
-      "hash": "f038962f5bcce3da4f12463190a1fddd1843e6c9fe0bdd0e5e1b5a1ec9c39226"
+      "hash": "9c223fb67588b1c35395af7719b08bf021d63be627848ed155c4b913c84c8ce1"
     },
     "https://developer.apple.com/tutorials/data/documentation/walletorders/paymentmethod.json": {
       "file_path": "documentation/WalletOrders/paymentmethod.md",
-      "hash": "5e32ec2bdd223d5f36d63764830b261d1e7c708f61691e09747d29d96cbdc1e0"
+      "hash": "a4e9069a40fbadeb9d2563dc25d46ab6e009e2341577f1455b3f8af92b4517cf"
     },
     "https://developer.apple.com/tutorials/data/documentation/walletorders/paymenttransaction.json": {
       "file_path": "documentation/WalletOrders/paymenttransaction.md",
-      "hash": "19ddf2b1a94f89239a3c1f0c5e25394542a81e285b16477815abefccc889a99f"
+      "hash": "da785cb91b2c2b5c880dcd313cc8f684901221fc12ec37cdd65f6b98ad6558ae"
     },
     "https://developer.apple.com/tutorials/data/documentation/walletorders/pickupfulfillment.json": {
       "file_path": "documentation/WalletOrders/pickupfulfillment.md",
-      "hash": "81439f1b672506e77229b66d2e5889c4dc784fff26a113e6d0bcee5e10a13829"
+      "hash": "fd836f6a8c8505abd227f63e88d042344dfe8b3ef8cbfe0d598fef194f871228"
     },
     "https://developer.apple.com/tutorials/data/documentation/walletorders/pushtoken.json": {
       "file_path": "documentation/WalletOrders/pushtoken.md",
-      "hash": "276864ea01819d50f7b7b51028d8c5df34f87180d75d996be2674eddc77f13ab"
+      "hash": "462d2027649fcda1d4a5d0c37f1d3718a6e57ff5bcba61406858c60c3ad9e5e9"
     },
     "https://developer.apple.com/tutorials/data/documentation/walletorders/receive-log-messages.json": {
       "file_path": "documentation/WalletOrders/receive-log-messages.md",
@@ -218,35 +218,35 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/walletorders/register-a-device-for-update-notifications.json": {
       "file_path": "documentation/WalletOrders/register-a-device-for-update-notifications.md",
-      "hash": "58dcf787c6d7cd701985a02a3448a77461688590ada60dbd091865504928cd26"
+      "hash": "a26fa206c9fe04bf4f20378ecc5b87b0b3899fd98840f0cd8753bfa06b8fe956"
     },
     "https://developer.apple.com/tutorials/data/documentation/walletorders/retrieve-the-latest-version-of-an-order.json": {
       "file_path": "documentation/WalletOrders/retrieve-the-latest-version-of-an-order.md",
-      "hash": "781e84add5b57d1548f789cae5f040ae7d59c33a10071c3d8ec0c02286864259"
+      "hash": "edfe38266b48510260794120fe96351b8f0e416dced555a6f190c0a236b17e99"
     },
     "https://developer.apple.com/tutorials/data/documentation/walletorders/retrieve-the-registrations-for-a-device.json": {
       "file_path": "documentation/WalletOrders/retrieve-the-registrations-for-a-device.md",
-      "hash": "7a248a2a1f7d595521dc2b4e17217d4f39fa5e236af6352f6c39ba77cfefc92a"
+      "hash": "2ff24918200e559d1a0570bd1deaf1fac22126f2fcf1c8b54bef446b1a230b3e"
     },
     "https://developer.apple.com/tutorials/data/documentation/walletorders/return.json": {
       "file_path": "documentation/WalletOrders/return.md",
-      "hash": "ca3c50f0947fd1ad88e0911698a1c53dbc21ac80048206c481d832054ccac846"
+      "hash": "26d015ed7f20aadcce85073ddc06fd136e0727aa301fb1cada19cb988bf2b70b"
     },
     "https://developer.apple.com/tutorials/data/documentation/walletorders/returninfo.json": {
       "file_path": "documentation/WalletOrders/returninfo.md",
-      "hash": "dd3d6ff39f91be5a762600a195157900138453c8d84531fa3eeee82827df183e"
+      "hash": "68d27c6bdc5cd04755e88847b10611f46b3e6d2a307c3dea8b07e12553a1dfb0"
     },
     "https://developer.apple.com/tutorials/data/documentation/walletorders/shippingfulfillment.json": {
       "file_path": "documentation/WalletOrders/shippingfulfillment.md",
-      "hash": "c231cfb64b8c12bda9f7589fea24750a6e30be25b5991b2eb8af9e2d047ef9a3"
+      "hash": "3b910d30260bd99cb22d6e9cb7464a02e1f310c402ba1b02cb47994450021faf"
     },
     "https://developer.apple.com/tutorials/data/documentation/walletorders/shippingfulfillment/recipient-data.dictionary.json": {
       "file_path": "documentation/WalletOrders/shippingfulfillment/recipient-data.dictionary.md",
-      "hash": "e5201ba1b17323428d3da05aa1a908e4f3dbf4b8d125858768e69c9524b26b72"
+      "hash": "ab437e668d130aa62b26c9dd06edb0b828c1b822692bc1158e9eac195a49af60"
     },
     "https://developer.apple.com/tutorials/data/documentation/walletorders/unregister-a-device-from-update-notifications.json": {
       "file_path": "documentation/WalletOrders/unregister-a-device-from-update-notifications.md",
-      "hash": "cbc7ac9960c2ca86435c9c7cf129f49200b64a1462a0f0528f454306f35bb1e4"
+      "hash": "72f54b219abeeed4fa967d643a642855265a24242bab95484cc9111bcbd6240b"
     }
   },
   "metadata": {

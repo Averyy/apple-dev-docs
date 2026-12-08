@@ -7,7 +7,7 @@
 A protocol that receives events from a data provider extension’s feature session.
 
 **Availability**:
-- iOS 27.3+ (Beta)
+- iOS 27.3+
 
 ## Declaration
 

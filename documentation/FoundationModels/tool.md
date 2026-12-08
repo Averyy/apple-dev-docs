@@ -82,9 +82,9 @@ Prompting the model with tools contributes to the available context window size.
   A schema for the parameters this tool accepts.
 - [var includesSchemaInInstructions: Bool](./tool/includesschemaininstructions.md)
   A Boolean value that indicates whether the framework includes this tool’s definition in the session’s instructions.
+### Accessing session state
 - [typealias SessionProperty](./tool/sessionproperty.md)
   A property wrapper that provides access to a session property from within a tool.
-### Type Aliases
 - [typealias SessionBinding](./tool/sessionbinding.md)
 - [typealias SessionState](./tool/sessionstate.md)
 
@@ -96,11 +96,9 @@ Prompting the model with tools contributes to the available context window size.
 
 ## See Also
 
-### Tools
+### Tool calling
 - [Expanding generation with tool calling](./expanding-generation-with-tool-calling.md)
   Build tools that enable the model to perform tasks that are specific to your use case.
-- [Generate dynamic game content with guided generation and tools](./generate-dynamic-game-content-with-guided-generation-and-tools.md)
-  Make gameplay more lively with AI generated dialog and encounters personalized to the player.
 
 
 ---

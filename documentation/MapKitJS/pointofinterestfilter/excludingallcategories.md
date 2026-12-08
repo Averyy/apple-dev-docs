@@ -12,7 +12,7 @@ A filter that excludes all point-of-interest categories.
 ## Declaration
 
 ```
-static excludingAllCategories: () => PointOfInterestFilter;
+static excludingAllCategories: PointOfInterestFilter;
 ```
 
 ## See Also

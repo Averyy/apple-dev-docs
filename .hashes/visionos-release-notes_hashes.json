@@ -2,7 +2,7 @@
   "hashes": {
     "https://developer.apple.com/documentation/visionos-release-notes": {
       "file_path": "documentation/visionos-release-notes/visionos-release-notes.md",
-      "hash": "f11de0c50ca3dcc62937ce440b328e345469a2e623a3d142d91d207467295517"
+      "hash": "36f94923674dace372a5926da4fa9bb99045781089e43687de47815e4ee6f541"
     },
     "https://developer.apple.com/documentation/visionos-release-notes/visionos-1_1-release-notes": {
       "file_path": "documentation/visionos-release-notes/visionos-1_1-release-notes.md",
@@ -50,15 +50,15 @@
     },
     "https://developer.apple.com/documentation/visionos-release-notes/visionos-27-release-notes": {
       "file_path": "documentation/visionos-release-notes/visionos-27-release-notes.md",
-      "hash": "811bde8bd4eb03da8dfe3b403d7a70c4a304825e933d9fae7557cfe47bb41793"
+      "hash": "eef68ad8a34af9038f9a49e4e8b91fb632ec01de8e44c207f4c89bb92f854d9a"
     },
     "https://developer.apple.com/documentation/visionos-release-notes/visionos-27_2-release-notes": {
       "file_path": "documentation/visionos-release-notes/visionos-27_2-release-notes.md",
-      "hash": "1e476feb8bf02dfe60bfa05bfc59973c1f6db2156c2a2b433ebc035fa1a42ff8"
+      "hash": "d467f160df9c5aadf5599167c83ad06da5cb29070e9c06a448314fd79a68ec87"
     },
     "https://developer.apple.com/documentation/visionos-release-notes/visionos-27_3-release-notes": {
       "file_path": "documentation/visionos-release-notes/visionos-27_3-release-notes.md",
-      "hash": "32931bc631bef63db8aed694af26bc51e19d4dd8e071cb98e5a726f6c631c6a2"
+      "hash": "2b3753bb0b368a13e97cc480f7496db81b216794e0b3f03e5e5a307dffddbfcb"
     },
     "https://developer.apple.com/documentation/visionos-release-notes/visionos-2_1-release-notes": {
       "file_path": "documentation/visionos-release-notes/visionos-2_1-release-notes.md",
@@ -90,7 +90,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/visionos-release-notes.json": {
       "file_path": "documentation/visionos-release-notes/visionos-release-notes.md",
-      "hash": "f11de0c50ca3dcc62937ce440b328e345469a2e623a3d142d91d207467295517"
+      "hash": "36f94923674dace372a5926da4fa9bb99045781089e43687de47815e4ee6f541"
     },
     "https://developer.apple.com/tutorials/data/documentation/visionos-release-notes/visionos-1_1-release-notes.json": {
       "file_path": "documentation/visionos-release-notes/visionos-1_1-release-notes.md",
@@ -138,15 +138,15 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/visionos-release-notes/visionos-27-release-notes.json": {
       "file_path": "documentation/visionos-release-notes/visionos-27-release-notes.md",
-      "hash": "811bde8bd4eb03da8dfe3b403d7a70c4a304825e933d9fae7557cfe47bb41793"
+      "hash": "eef68ad8a34af9038f9a49e4e8b91fb632ec01de8e44c207f4c89bb92f854d9a"
     },
     "https://developer.apple.com/tutorials/data/documentation/visionos-release-notes/visionos-27_2-release-notes.json": {
       "file_path": "documentation/visionos-release-notes/visionos-27_2-release-notes.md",
-      "hash": "1e476feb8bf02dfe60bfa05bfc59973c1f6db2156c2a2b433ebc035fa1a42ff8"
+      "hash": "d467f160df9c5aadf5599167c83ad06da5cb29070e9c06a448314fd79a68ec87"
     },
     "https://developer.apple.com/tutorials/data/documentation/visionos-release-notes/visionos-27_3-release-notes.json": {
       "file_path": "documentation/visionos-release-notes/visionos-27_3-release-notes.md",
-      "hash": "32931bc631bef63db8aed694af26bc51e19d4dd8e071cb98e5a726f6c631c6a2"
+      "hash": "2b3753bb0b368a13e97cc480f7496db81b216794e0b3f03e5e5a307dffddbfcb"
     },
     "https://developer.apple.com/tutorials/data/documentation/visionos-release-notes/visionos-2_1-release-notes.json": {
       "file_path": "documentation/visionos-release-notes/visionos-2_1-release-notes.md",

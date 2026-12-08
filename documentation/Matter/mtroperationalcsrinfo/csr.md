@@ -4,6 +4,8 @@
 **Kind**: property  
 **Role**: Instance Property
 
+DER-encoded certificate signing request.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+

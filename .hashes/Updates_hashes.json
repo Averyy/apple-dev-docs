@@ -2,7 +2,7 @@
   "hashes": {
     "https://developer.apple.com/documentation/Updates": {
       "file_path": "documentation/Updates/Updates.md",
-      "hash": "14b9feff6eaa7d5409e7a0c5f3975e3e275d9c3868a81fca9c67ac036cbbe759"
+      "hash": "5014b7ba1be0b5306caf1c73664152de88513e867d4aecce4d01ddd5249f7d6b"
     },
     "https://developer.apple.com/documentation/updates/accelerate": {
       "file_path": "documentation/Updates/accelerate.md",
@@ -26,7 +26,7 @@
     },
     "https://developer.apple.com/documentation/updates/appintents": {
       "file_path": "documentation/Updates/appintents.md",
-      "hash": "834e9b2889e3901b3718f892916f2538a0511cc1171edfd2761195a2828135a7"
+      "hash": "c0cb6197b8c0d285246cf8d9657f8f7de459b43d69951ea5b5f2e0499afcff51"
     },
     "https://developer.apple.com/documentation/updates/appkit": {
       "file_path": "documentation/Updates/appkit.md",
@@ -354,7 +354,7 @@
     },
     "https://developer.apple.com/documentation/updates/xcuiautomation": {
       "file_path": "documentation/Updates/xcuiautomation.md",
-      "hash": "913723187c4ffff02e82c3b4bfdfc68736269ef69870d20959d970fadb9c7cde"
+      "hash": "72117770073553ee031c32b524683bb3dd170bfb88fc17dc30107e3a039f7222"
     },
     "https://developer.apple.com/documentation/updates/xpc": {
       "file_path": "documentation/Updates/xpc.md",
@@ -362,7 +362,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/Updates.json": {
       "file_path": "documentation/Updates/Updates.md",
-      "hash": "14b9feff6eaa7d5409e7a0c5f3975e3e275d9c3868a81fca9c67ac036cbbe759"
+      "hash": "5014b7ba1be0b5306caf1c73664152de88513e867d4aecce4d01ddd5249f7d6b"
     },
     "https://developer.apple.com/tutorials/data/documentation/updates/accelerate.json": {
       "file_path": "documentation/Updates/accelerate.md",
@@ -386,7 +386,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/updates/appintents.json": {
       "file_path": "documentation/Updates/appintents.md",
-      "hash": "834e9b2889e3901b3718f892916f2538a0511cc1171edfd2761195a2828135a7"
+      "hash": "c0cb6197b8c0d285246cf8d9657f8f7de459b43d69951ea5b5f2e0499afcff51"
     },
     "https://developer.apple.com/tutorials/data/documentation/updates/appkit.json": {
       "file_path": "documentation/Updates/appkit.md",
@@ -714,7 +714,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/updates/xcuiautomation.json": {
       "file_path": "documentation/Updates/xcuiautomation.md",
-      "hash": "913723187c4ffff02e82c3b4bfdfc68736269ef69870d20959d970fadb9c7cde"
+      "hash": "72117770073553ee031c32b524683bb3dd170bfb88fc17dc30107e3a039f7222"
     },
     "https://developer.apple.com/tutorials/data/documentation/updates/xpc.json": {
       "file_path": "documentation/Updates/xpc.md",

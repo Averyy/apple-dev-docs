@@ -2,7 +2,7 @@
   "hashes": {
     "https://developer.apple.com/documentation/UIKit": {
       "file_path": "documentation/UIKit/UIKit.md",
-      "hash": "7765114d52c801d4f59e40b5848f35dd801cc7d07721b7d085d823dbb8f790e1"
+      "hash": "91d7832d38728c07980a9a293751ce189e1ab0da045662751db5e9f625ddbb29"
     },
     "https://developer.apple.com/documentation/uikit/1619233-control-characters": {
       "file_path": "documentation/UIKit/api-1619233-control-characters.md",
@@ -14,7 +14,7 @@
     },
     "https://developer.apple.com/documentation/uikit/about-app-development-with-uikit": {
       "file_path": "documentation/UIKit/about-app-development-with-uikit.md",
-      "hash": "452da7f4cb59c31d24181906270b96dfdc2fc45c28c47bb62f354bf6fde35308"
+      "hash": "d1d022181982d9d12671e6d5e2c690b021d5c73cf6bd7804a08a5fc9bdee1059"
     },
     "https://developer.apple.com/documentation/uikit/about-focus-interactions-for-apple-tv": {
       "file_path": "documentation/UIKit/about-focus-interactions-for-apple-tv.md",
@@ -354,7 +354,7 @@
     },
     "https://developer.apple.com/documentation/uikit/creating-a-custom-keyboard": {
       "file_path": "documentation/UIKit/creating-a-custom-keyboard.md",
-      "hash": "6348b60b5d2739e44afcaa0086377c771dd2ace76c89e239d703677e76aff866"
+      "hash": "8b7b4b1521428157f957fc8bb7ddfc065f911f00f925a38f5d1906658cf64339"
     },
     "https://developer.apple.com/documentation/uikit/creating-a-mac-version-of-your-ipad-app": {
       "file_path": "documentation/UIKit/creating-a-mac-version-of-your-ipad-app.md",
@@ -10802,19 +10802,19 @@
     },
     "https://developer.apple.com/documentation/uikit/uibarcontainerbehavior": {
       "file_path": "documentation/UIKit/uibarcontainerbehavior.md",
-      "hash": "0a8ca845bd2e1c09d785d3935a7c1960c72c83038747c59513bbbb399ba0f281"
+      "hash": "760939121a684d6f4bc7026a7dd344380751744cc051bc4533f0a202e54e39e5"
     },
     "https://developer.apple.com/documentation/uikit/uibarcontainerbehavior/automatic": {
       "file_path": "documentation/UIKit/uibarcontainerbehavior/automatic.md",
-      "hash": "f26518aa978d1ca77cb8d4147b3b571c7c5d1ab77de090e89ae7b4e51c77e1be"
+      "hash": "404b5bd25a1f6cb9d261aa69458e22729cdb092fd33fa4bea30aae7f4a7688d4"
     },
     "https://developer.apple.com/documentation/uikit/uibarcontainerbehavior/init(rawvalue:)": {
       "file_path": "documentation/UIKit/uibarcontainerbehavior/init(rawvalue).md",
-      "hash": "06254b47146445a398a8fc0a5c97afaa48435641bd1be8654470c36b4bf60f46"
+      "hash": "1c1fe24c0641e4efc7686d48ff345f03e01a1cee3c94cd3d80b1e4fa620a8202"
     },
     "https://developer.apple.com/documentation/uikit/uibarcontainerbehavior/local": {
       "file_path": "documentation/UIKit/uibarcontainerbehavior/local.md",
-      "hash": "b7072bb230e98ca6bbc472aa4f5b3199806373b41ebbd27fbf1f89a36c59ca1e"
+      "hash": "b96edffefa3fe222da6dcf6d67c881e9b360266f0d3a9e6105197bb00a4168fb"
     },
     "https://developer.apple.com/documentation/uikit/uibaritem": {
       "file_path": "documentation/UIKit/uibaritem.md",
@@ -22934,7 +22934,7 @@
     },
     "https://developer.apple.com/documentation/uikit/uiimage": {
       "file_path": "documentation/UIKit/uiimage.md",
-      "hash": "568dcb0403548cbdf3c374077fa130e6c5b50198c1bd3b7848c56e89904ef119"
+      "hash": "3169441852f391498a62463e4e27c47c5df89685b6fe3769bbaf189af3d86c03"
     },
     "https://developer.apple.com/documentation/uikit/uiimage/actions": {
       "file_path": "documentation/UIKit/uiimage/actions.md",
@@ -28898,11 +28898,11 @@
     },
     "https://developer.apple.com/documentation/uikit/uinavigationcontroller": {
       "file_path": "documentation/UIKit/uinavigationcontroller.md",
-      "hash": "9466c9bcd78b3969f4ff3299ade31501bce698545ef63bca29c3baff302ef1b7"
+      "hash": "3eb1177aefe3b3096fcdcd487b28117ec5c4cf0424be4262f39277274df70f34"
     },
     "https://developer.apple.com/documentation/uikit/uinavigationcontroller/barcontainerbehavior": {
       "file_path": "documentation/UIKit/uinavigationcontroller/barcontainerbehavior.md",
-      "hash": "966fff029bfca9cfcffbe36dc6710ead70786f3678fe6816347c3d1491b850ca"
+      "hash": "3be684b0771943def24a94ffdac411281c8f6ef1fb34bbcdf84c6f9222b909d8"
     },
     "https://developer.apple.com/documentation/uikit/uinavigationcontroller/barhideonswipegesturerecognizer": {
       "file_path": "documentation/UIKit/uinavigationcontroller/barhideonswipegesturerecognizer.md",
@@ -30130,7 +30130,7 @@
     },
     "https://developer.apple.com/documentation/uikit/uipasteboard": {
       "file_path": "documentation/UIKit/uipasteboard.md",
-      "hash": "5bdda570e1c230dfec157647b3f2101b0c4c8d1d42c81d7d818778292355f0a4"
+      "hash": "6c018ecfd88b14cf12186417ba7f5ef67a40878e09c315e3cf671d631eda7b78"
     },
     "https://developer.apple.com/documentation/uikit/uipasteboard-deprecated-symbols": {
       "file_path": "documentation/UIKit/uipasteboard-deprecated-symbols.md",
@@ -30406,15 +30406,15 @@
     },
     "https://developer.apple.com/documentation/uikit/uipasteboard/optionskey": {
       "file_path": "documentation/UIKit/uipasteboard/optionskey.md",
-      "hash": "79ce6a390daf3318d26c7d49fcd861ce3dcd5a19a6ffa338ba33f346736a5c99"
+      "hash": "31b95b61c46853730fe253b57e6569148c3b79a9cf170d6ae3d86947b7098fc3"
     },
     "https://developer.apple.com/documentation/uikit/uipasteboard/optionskey/concealed": {
       "file_path": "documentation/UIKit/uipasteboard/optionskey/concealed.md",
-      "hash": "c3d15176a1026a3fa8d7fb9c4cd6b454768b66cff7d32bfb2f413d3c75ad52b3"
+      "hash": "c8472952f7acad70a30bb22f605c990a6ef492cd3e28bf7919097d143ebd296a"
     },
     "https://developer.apple.com/documentation/uikit/uipasteboard/optionskey/expirationdate": {
       "file_path": "documentation/UIKit/uipasteboard/optionskey/expirationdate.md",
-      "hash": "e9c9bf238e081c3affa3100e6558cb17ae1d56baf48f41647348b7d86494d9d2"
+      "hash": "e4bc4a9235a980ed20601114fd39f87d13444f1f2f5b03ffb398a7c5ddf1a7cb"
     },
     "https://developer.apple.com/documentation/uikit/uipasteboard/optionskey/init(rawvalue:)": {
       "file_path": "documentation/UIKit/uipasteboard/optionskey/init(rawvalue).md",
@@ -30422,7 +30422,7 @@
     },
     "https://developer.apple.com/documentation/uikit/uipasteboard/optionskey/localonly": {
       "file_path": "documentation/UIKit/uipasteboard/optionskey/localonly.md",
-      "hash": "4818372f7c83f6788fe9b254e450f756a6b0e56416330a716f37369bc8117409"
+      "hash": "2757f0b958aae78742000d617f155748efa395df45702c0572c06a4c3d0d622a"
     },
     "https://developer.apple.com/documentation/uikit/uipasteboard/remove(withname:)": {
       "file_path": "documentation/UIKit/uipasteboard/remove(withname).md",
@@ -30450,7 +30450,7 @@
     },
     "https://developer.apple.com/documentation/uikit/uipasteboard/setitemproviders(_:localonly:expirationdate:concealed:)": {
       "file_path": "documentation/UIKit/uipasteboard/setitemproviders(_,localonly,expirationdate,concealed).md",
-      "hash": "fcf40a0dc44cbffceac128f1ef1625a5034fd9c4ee2cbba6b1c8ce9f5679ac1a"
+      "hash": "e94e7bf9f814e9db3109054af83be6a68e00d2f31c4b9a984b6237fc841ce770"
     },
     "https://developer.apple.com/documentation/uikit/uipasteboard/setitems(_:options:)": {
       "file_path": "documentation/UIKit/uipasteboard/setitems(_,options).md",
@@ -30474,7 +30474,7 @@
     },
     "https://developer.apple.com/documentation/uikit/uipasteboard/setobjects(_:localonly:expirationdate:concealed:)": {
       "file_path": "documentation/UIKit/uipasteboard/setobjects(_,localonly,expirationdate,concealed).md",
-      "hash": "8006fe5b6b2610ee413268b1d4514c2f7a5bdfb9c09812eb2660acf1181dcc51"
+      "hash": "cb93a2626d1225312ab9ae35b5970e18eb50c5827be62be447c4d32c4ad97cea"
     },
     "https://developer.apple.com/documentation/uikit/uipasteboard/setpersistent(_:)": {
       "file_path": "documentation/UIKit/uipasteboard/setpersistent(_).md",
@@ -48498,7 +48498,7 @@
     },
     "https://developer.apple.com/documentation/uikit/uiviewcontroller": {
       "file_path": "documentation/UIKit/uiviewcontroller.md",
-      "hash": "d1af7b347e4ee9de978d4e47caf55512dc87e4718b00feb1d29adfc0867658be"
+      "hash": "02367fc334c108decff092e02a1ab002f9aca18d00b58ba52d5ec830a563e2f9"
     },
     "https://developer.apple.com/documentation/uikit/uiviewcontroller-deprecated-symbols": {
       "file_path": "documentation/UIKit/uiviewcontroller-deprecated-symbols.md",
@@ -48566,7 +48566,7 @@
     },
     "https://developer.apple.com/documentation/uikit/uiviewcontroller/childfordirecttouchsystemgesturesdisabled": {
       "file_path": "documentation/UIKit/uiviewcontroller/childfordirecttouchsystemgesturesdisabled.md",
-      "hash": "56d7337e546c0597c7f1a923d508689dd5537d347042ec0a9000dcab0639ea94"
+      "hash": "594d7da037bb7b3ce09808b4c3481ee650ba0b06269c04947b8edf92df2cd714"
     },
     "https://developer.apple.com/documentation/uikit/uiviewcontroller/childforhomeindicatorautohidden": {
       "file_path": "documentation/UIKit/uiviewcontroller/childforhomeindicatorautohidden.md",
@@ -48874,7 +48874,7 @@
     },
     "https://developer.apple.com/documentation/uikit/uiviewcontroller/prefersdirecttouchsystemgesturesdisabled": {
       "file_path": "documentation/UIKit/uiviewcontroller/prefersdirecttouchsystemgesturesdisabled.md",
-      "hash": "c77b305fd21d2e85fe1471c260cadc38fe723777890fa52d8009c34b58878eaf"
+      "hash": "a60c4ad1e1ba61c3569bce3e7e02c31b4d7cccd953552cc44d9d60f08671098a"
     },
     "https://developer.apple.com/documentation/uikit/uiviewcontroller/prefershomeindicatorautohidden": {
       "file_path": "documentation/UIKit/uiviewcontroller/prefershomeindicatorautohidden.md",
@@ -49002,7 +49002,7 @@
     },
     "https://developer.apple.com/documentation/uikit/uiviewcontroller/setneedsupdateofdirecttouchsystemgesturesdisabled()": {
       "file_path": "documentation/UIKit/uiviewcontroller/setneedsupdateofdirecttouchsystemgesturesdisabled().md",
-      "hash": "9e48c28099a9bb4ad8c924b54e34176be8fff440510a968bab3db9748b37ef56"
+      "hash": "9996d92dc07925c619fd086260d0f93023d85a1c49c0863fedcfe45dcdc36b6c"
     },
     "https://developer.apple.com/documentation/uikit/uiviewcontroller/setneedsupdateofhomeindicatorautohidden()": {
       "file_path": "documentation/UIKit/uiviewcontroller/setneedsupdateofhomeindicatorautohidden().md",
@@ -51286,7 +51286,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/UIKit.json": {
       "file_path": "documentation/UIKit/UIKit.md",
-      "hash": "7765114d52c801d4f59e40b5848f35dd801cc7d07721b7d085d823dbb8f790e1"
+      "hash": "91d7832d38728c07980a9a293751ce189e1ab0da045662751db5e9f625ddbb29"
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/1619233-control-characters-deprecated-symbols.json": {
       "file_path": "documentation/UIKit/api-1619233-control-characters-deprecated-symbols.md",
@@ -51298,7 +51298,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/about-app-development-with-uikit.json": {
       "file_path": "documentation/UIKit/about-app-development-with-uikit.md",
-      "hash": "452da7f4cb59c31d24181906270b96dfdc2fc45c28c47bb62f354bf6fde35308"
+      "hash": "d1d022181982d9d12671e6d5e2c690b021d5c73cf6bd7804a08a5fc9bdee1059"
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/about-focus-interactions-for-apple-tv.json": {
       "file_path": "documentation/UIKit/about-focus-interactions-for-apple-tv.md",
@@ -51638,7 +51638,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/creating-a-custom-keyboard.json": {
       "file_path": "documentation/UIKit/creating-a-custom-keyboard.md",
-      "hash": "6348b60b5d2739e44afcaa0086377c771dd2ace76c89e239d703677e76aff866"
+      "hash": "8b7b4b1521428157f957fc8bb7ddfc065f911f00f925a38f5d1906658cf64339"
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/creating-a-mac-version-of-your-ipad-app.json": {
       "file_path": "documentation/UIKit/creating-a-mac-version-of-your-ipad-app.md",
@@ -62086,19 +62086,19 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uibarcontainerbehavior.json": {
       "file_path": "documentation/UIKit/uibarcontainerbehavior.md",
-      "hash": "0a8ca845bd2e1c09d785d3935a7c1960c72c83038747c59513bbbb399ba0f281"
+      "hash": "760939121a684d6f4bc7026a7dd344380751744cc051bc4533f0a202e54e39e5"
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uibarcontainerbehavior/automatic.json": {
       "file_path": "documentation/UIKit/uibarcontainerbehavior/automatic.md",
-      "hash": "f26518aa978d1ca77cb8d4147b3b571c7c5d1ab77de090e89ae7b4e51c77e1be"
+      "hash": "404b5bd25a1f6cb9d261aa69458e22729cdb092fd33fa4bea30aae7f4a7688d4"
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uibarcontainerbehavior/init(rawvalue:).json": {
       "file_path": "documentation/UIKit/uibarcontainerbehavior/init(rawvalue).md",
-      "hash": "06254b47146445a398a8fc0a5c97afaa48435641bd1be8654470c36b4bf60f46"
+      "hash": "1c1fe24c0641e4efc7686d48ff345f03e01a1cee3c94cd3d80b1e4fa620a8202"
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uibarcontainerbehavior/local.json": {
       "file_path": "documentation/UIKit/uibarcontainerbehavior/local.md",
-      "hash": "b7072bb230e98ca6bbc472aa4f5b3199806373b41ebbd27fbf1f89a36c59ca1e"
+      "hash": "b96edffefa3fe222da6dcf6d67c881e9b360266f0d3a9e6105197bb00a4168fb"
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uibaritem.json": {
       "file_path": "documentation/UIKit/uibaritem.md",
@@ -74218,7 +74218,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uiimage.json": {
       "file_path": "documentation/UIKit/uiimage.md",
-      "hash": "568dcb0403548cbdf3c374077fa130e6c5b50198c1bd3b7848c56e89904ef119"
+      "hash": "3169441852f391498a62463e4e27c47c5df89685b6fe3769bbaf189af3d86c03"
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uiimage/actions.json": {
       "file_path": "documentation/UIKit/uiimage/actions.md",
@@ -80182,11 +80182,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uinavigationcontroller.json": {
       "file_path": "documentation/UIKit/uinavigationcontroller.md",
-      "hash": "9466c9bcd78b3969f4ff3299ade31501bce698545ef63bca29c3baff302ef1b7"
+      "hash": "3eb1177aefe3b3096fcdcd487b28117ec5c4cf0424be4262f39277274df70f34"
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uinavigationcontroller/barcontainerbehavior.json": {
       "file_path": "documentation/UIKit/uinavigationcontroller/barcontainerbehavior.md",
-      "hash": "966fff029bfca9cfcffbe36dc6710ead70786f3678fe6816347c3d1491b850ca"
+      "hash": "3be684b0771943def24a94ffdac411281c8f6ef1fb34bbcdf84c6f9222b909d8"
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uinavigationcontroller/barhideonswipegesturerecognizer.json": {
       "file_path": "documentation/UIKit/uinavigationcontroller/barhideonswipegesturerecognizer.md",
@@ -81418,7 +81418,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uipasteboard.json": {
       "file_path": "documentation/UIKit/uipasteboard.md",
-      "hash": "5bdda570e1c230dfec157647b3f2101b0c4c8d1d42c81d7d818778292355f0a4"
+      "hash": "6c018ecfd88b14cf12186417ba7f5ef67a40878e09c315e3cf671d631eda7b78"
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uipasteboard/additems(_:).json": {
       "file_path": "documentation/UIKit/uipasteboard/additems(_).md",
@@ -81690,15 +81690,15 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uipasteboard/optionskey.json": {
       "file_path": "documentation/UIKit/uipasteboard/optionskey.md",
-      "hash": "79ce6a390daf3318d26c7d49fcd861ce3dcd5a19a6ffa338ba33f346736a5c99"
+      "hash": "31b95b61c46853730fe253b57e6569148c3b79a9cf170d6ae3d86947b7098fc3"
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uipasteboard/optionskey/concealed.json": {
       "file_path": "documentation/UIKit/uipasteboard/optionskey/concealed.md",
-      "hash": "c3d15176a1026a3fa8d7fb9c4cd6b454768b66cff7d32bfb2f413d3c75ad52b3"
+      "hash": "c8472952f7acad70a30bb22f605c990a6ef492cd3e28bf7919097d143ebd296a"
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uipasteboard/optionskey/expirationdate.json": {
       "file_path": "documentation/UIKit/uipasteboard/optionskey/expirationdate.md",
-      "hash": "e9c9bf238e081c3affa3100e6558cb17ae1d56baf48f41647348b7d86494d9d2"
+      "hash": "e4bc4a9235a980ed20601114fd39f87d13444f1f2f5b03ffb398a7c5ddf1a7cb"
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uipasteboard/optionskey/init(rawvalue:).json": {
       "file_path": "documentation/UIKit/uipasteboard/optionskey/init(rawvalue).md",
@@ -81706,7 +81706,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uipasteboard/optionskey/localonly.json": {
       "file_path": "documentation/UIKit/uipasteboard/optionskey/localonly.md",
-      "hash": "4818372f7c83f6788fe9b254e450f756a6b0e56416330a716f37369bc8117409"
+      "hash": "2757f0b958aae78742000d617f155748efa395df45702c0572c06a4c3d0d622a"
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uipasteboard/remove(withname:).json": {
       "file_path": "documentation/UIKit/uipasteboard/remove(withname).md",
@@ -81734,7 +81734,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uipasteboard/setitemproviders(_:localonly:expirationdate:concealed:).json": {
       "file_path": "documentation/UIKit/uipasteboard/setitemproviders(_,localonly,expirationdate,concealed).md",
-      "hash": "fcf40a0dc44cbffceac128f1ef1625a5034fd9c4ee2cbba6b1c8ce9f5679ac1a"
+      "hash": "e94e7bf9f814e9db3109054af83be6a68e00d2f31c4b9a984b6237fc841ce770"
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uipasteboard/setitems(_:options:).json": {
       "file_path": "documentation/UIKit/uipasteboard/setitems(_,options).md",
@@ -81758,7 +81758,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uipasteboard/setobjects(_:localonly:expirationdate:concealed:).json": {
       "file_path": "documentation/UIKit/uipasteboard/setobjects(_,localonly,expirationdate,concealed).md",
-      "hash": "8006fe5b6b2610ee413268b1d4514c2f7a5bdfb9c09812eb2660acf1181dcc51"
+      "hash": "cb93a2626d1225312ab9ae35b5970e18eb50c5827be62be447c4d32c4ad97cea"
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uipasteboard/setpersistent(_:).json": {
       "file_path": "documentation/UIKit/uipasteboard/setpersistent(_).md",
@@ -99786,7 +99786,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uiviewcontroller.json": {
       "file_path": "documentation/UIKit/uiviewcontroller.md",
-      "hash": "d1af7b347e4ee9de978d4e47caf55512dc87e4718b00feb1d29adfc0867658be"
+      "hash": "02367fc334c108decff092e02a1ab002f9aca18d00b58ba52d5ec830a563e2f9"
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uiviewcontroller/activepresentationcontroller.json": {
       "file_path": "documentation/UIKit/uiviewcontroller/activepresentationcontroller.md",
@@ -99850,7 +99850,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uiviewcontroller/childfordirecttouchsystemgesturesdisabled.json": {
       "file_path": "documentation/UIKit/uiviewcontroller/childfordirecttouchsystemgesturesdisabled.md",
-      "hash": "56d7337e546c0597c7f1a923d508689dd5537d347042ec0a9000dcab0639ea94"
+      "hash": "594d7da037bb7b3ce09808b4c3481ee650ba0b06269c04947b8edf92df2cd714"
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uiviewcontroller/childforhomeindicatorautohidden.json": {
       "file_path": "documentation/UIKit/uiviewcontroller/childforhomeindicatorautohidden.md",
@@ -100158,7 +100158,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uiviewcontroller/prefersdirecttouchsystemgesturesdisabled.json": {
       "file_path": "documentation/UIKit/uiviewcontroller/prefersdirecttouchsystemgesturesdisabled.md",
-      "hash": "c77b305fd21d2e85fe1471c260cadc38fe723777890fa52d8009c34b58878eaf"
+      "hash": "a60c4ad1e1ba61c3569bce3e7e02c31b4d7cccd953552cc44d9d60f08671098a"
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uiviewcontroller/prefershomeindicatorautohidden.json": {
       "file_path": "documentation/UIKit/uiviewcontroller/prefershomeindicatorautohidden.md",
@@ -100286,7 +100286,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uiviewcontroller/setneedsupdateofdirecttouchsystemgesturesdisabled().json": {
       "file_path": "documentation/UIKit/uiviewcontroller/setneedsupdateofdirecttouchsystemgesturesdisabled().md",
-      "hash": "9e48c28099a9bb4ad8c924b54e34176be8fff440510a968bab3db9748b37ef56"
+      "hash": "9996d92dc07925c619fd086260d0f93023d85a1c49c0863fedcfe45dcdc36b6c"
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uiviewcontroller/setneedsupdateofhomeindicatorautohidden().json": {
       "file_path": "documentation/UIKit/uiviewcontroller/setneedsupdateofhomeindicatorautohidden().md",

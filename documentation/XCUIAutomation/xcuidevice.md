@@ -41,10 +41,12 @@ This example shows a test that determines whether the action button is available
 
 ```swift
 @MainActor
-func testPressingActionButton() throws {
+@Test
+func pressingActionButton() throws {
     let device = XCUIDevice.shared
-    try XCTSkipUnless(device.hasHardwareButton(.action),
-                  "The device doesn't have an action button.")
+    guard device.hasHardwareButton(.action) else {
+        try Test.cancel("The device doesn't have an action button.")
+    }
     let app = XCUIApplication()
     app.launch()
     device.press(.action)

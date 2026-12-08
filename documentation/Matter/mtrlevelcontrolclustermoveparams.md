@@ -31,7 +31,9 @@ class MTRLevelControlClusterMoveParams
 - [var optionsOverride: NSNumber](./mtrlevelcontrolclustermoveparams/optionsoverride.md)
 - [var rate: NSNumber?](./mtrlevelcontrolclustermoveparams/rate.md)
 - [var serverSideProcessingTimeout: NSNumber?](./mtrlevelcontrolclustermoveparams/serversideprocessingtimeout.md)
+  Controls how much time, in seconds, we will allow for the server to process the command.
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrlevelcontrolclustermoveparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 
 ## Relationships
 

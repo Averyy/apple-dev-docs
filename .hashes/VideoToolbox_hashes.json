@@ -2,7 +2,7 @@
   "hashes": {
     "https://developer.apple.com/documentation/VideoToolbox": {
       "file_path": "documentation/VideoToolbox/VideoToolbox.md",
-      "hash": "8e7a03893725f6e77960410962bbb31b55fa98363df1adf6a360f6d2018fa840"
+      "hash": "9731f1ebabecd5a4beedc0af0c63325fb815f8c8e3316d571ac29d8ad663c7ad"
     },
     "https://developer.apple.com/documentation/videotoolbox/1441330-frame-delay": {
       "file_path": "documentation/VideoToolbox/api-1441330-frame-delay.md",
@@ -602,7 +602,7 @@
     },
     "https://developer.apple.com/documentation/videotoolbox/kvtdecompressionpropertykey_enablestrictbitstreamvalidation": {
       "file_path": "documentation/VideoToolbox/kvtdecompressionpropertykey_enablestrictbitstreamvalidation.md",
-      "hash": "9ec0b0985a7cfb369257552ba1199deb0ef5b9e82900f4c2f9e5219b12d94dcc"
+      "hash": "f5d05e68f1d86bf4a3798271862914a13586d636a316506acd80a0bc918ed8ce"
     },
     "https://developer.apple.com/documentation/videotoolbox/kvtdecompressionpropertykey_fieldmode": {
       "file_path": "documentation/VideoToolbox/kvtdecompressionpropertykey_fieldmode.md",
@@ -3690,7 +3690,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/VideoToolbox.json": {
       "file_path": "documentation/VideoToolbox/VideoToolbox.md",
-      "hash": "8e7a03893725f6e77960410962bbb31b55fa98363df1adf6a360f6d2018fa840"
+      "hash": "9731f1ebabecd5a4beedc0af0c63325fb815f8c8e3316d571ac29d8ad663c7ad"
     },
     "https://developer.apple.com/tutorials/data/documentation/videotoolbox/1441330-frame-delay.json": {
       "file_path": "documentation/VideoToolbox/api-1441330-frame-delay.md",
@@ -4290,7 +4290,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/videotoolbox/kvtdecompressionpropertykey_enablestrictbitstreamvalidation.json": {
       "file_path": "documentation/VideoToolbox/kvtdecompressionpropertykey_enablestrictbitstreamvalidation.md",
-      "hash": "9ec0b0985a7cfb369257552ba1199deb0ef5b9e82900f4c2f9e5219b12d94dcc"
+      "hash": "f5d05e68f1d86bf4a3798271862914a13586d636a316506acd80a0bc918ed8ce"
     },
     "https://developer.apple.com/tutorials/data/documentation/videotoolbox/kvtdecompressionpropertykey_fieldmode.json": {
       "file_path": "documentation/VideoToolbox/kvtdecompressionpropertykey_fieldmode.md",

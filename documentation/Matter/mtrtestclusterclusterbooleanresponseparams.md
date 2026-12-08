@@ -29,6 +29,7 @@ class MTRTestClusterClusterBooleanResponseParams
 
 ### Instance Properties
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrtestclusterclusterbooleanresponseparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 - [var value: NSNumber](./mtrtestclusterclusterbooleanresponseparams/value.md)
 
 ## Relationships

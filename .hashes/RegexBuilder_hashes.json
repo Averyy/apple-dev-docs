@@ -2,7 +2,7 @@
   "hashes": {
     "https://developer.apple.com/documentation/RegexBuilder": {
       "file_path": "documentation/RegexBuilder/RegexBuilder.md",
-      "hash": "6ebb5efa562f13d779ca76279572a6605f17cc525636fdcdf8e0a9d13f91b634"
+      "hash": "40eda219ed5b37e6878b3273544acd3f3c74245dc037b10ffe401b06226c4a69"
     },
     "https://developer.apple.com/documentation/regexbuilder/'...(_:_:)-16g2a": {
       "file_path": "documentation/RegexBuilder/dotdotdot(_,_)-16g2a.md",
@@ -14,7 +14,7 @@
     },
     "https://developer.apple.com/documentation/regexbuilder/alternationbuilder": {
       "file_path": "documentation/RegexBuilder/alternationbuilder.md",
-      "hash": "caaa29b8ab6298c54807c10c475932ab53317be43bf7caa0131a49542687d694"
+      "hash": "55b9d7bfda20e0f73bae1d5a1263495cf78b9022cad6660f743723db90ff439a"
     },
     "https://developer.apple.com/documentation/regexbuilder/alternationbuilder/buildexpression(_:)": {
       "file_path": "documentation/RegexBuilder/alternationbuilder/buildexpression(_).md",
@@ -1074,7 +1074,7 @@
     },
     "https://developer.apple.com/documentation/regexbuilder/regexcomponentbuilder": {
       "file_path": "documentation/RegexBuilder/regexcomponentbuilder.md",
-      "hash": "9b38fb3f76c8bdd9d36013ac3f5276e7ddde838037ed12cc58ac880f95610551"
+      "hash": "dfeda32869495d4ac49b1dd84092b7016d77d8ff3788cd158ed2cfa35d00d892"
     },
     "https://developer.apple.com/documentation/regexbuilder/regexcomponentbuilder/buildblock()": {
       "file_path": "documentation/RegexBuilder/regexcomponentbuilder/buildblock().md",
@@ -1850,7 +1850,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/RegexBuilder.json": {
       "file_path": "documentation/RegexBuilder/RegexBuilder.md",
-      "hash": "6ebb5efa562f13d779ca76279572a6605f17cc525636fdcdf8e0a9d13f91b634"
+      "hash": "40eda219ed5b37e6878b3273544acd3f3c74245dc037b10ffe401b06226c4a69"
     },
     "https://developer.apple.com/tutorials/data/documentation/regexbuilder/'...(_:_:)-16g2a.json": {
       "file_path": "documentation/RegexBuilder/dotdotdot(_,_)-16g2a.md",
@@ -1862,7 +1862,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/regexbuilder/alternationbuilder.json": {
       "file_path": "documentation/RegexBuilder/alternationbuilder.md",
-      "hash": "caaa29b8ab6298c54807c10c475932ab53317be43bf7caa0131a49542687d694"
+      "hash": "55b9d7bfda20e0f73bae1d5a1263495cf78b9022cad6660f743723db90ff439a"
     },
     "https://developer.apple.com/tutorials/data/documentation/regexbuilder/alternationbuilder/buildexpression(_:).json": {
       "file_path": "documentation/RegexBuilder/alternationbuilder/buildexpression(_).md",
@@ -2922,7 +2922,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/regexbuilder/regexcomponentbuilder.json": {
       "file_path": "documentation/RegexBuilder/regexcomponentbuilder.md",
-      "hash": "9b38fb3f76c8bdd9d36013ac3f5276e7ddde838037ed12cc58ac880f95610551"
+      "hash": "dfeda32869495d4ac49b1dd84092b7016d77d8ff3788cd158ed2cfa35d00d892"
     },
     "https://developer.apple.com/tutorials/data/documentation/regexbuilder/regexcomponentbuilder/buildblock().json": {
       "file_path": "documentation/RegexBuilder/regexcomponentbuilder/buildblock().md",

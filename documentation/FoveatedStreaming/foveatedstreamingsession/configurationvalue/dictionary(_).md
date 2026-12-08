@@ -7,7 +7,7 @@
 A nested dictionary of values, keyed by name.
 
 **Availability**:
-- visionOS 27.3+ (Beta)
+- visionOS 27.3+
 
 ## Declaration
 

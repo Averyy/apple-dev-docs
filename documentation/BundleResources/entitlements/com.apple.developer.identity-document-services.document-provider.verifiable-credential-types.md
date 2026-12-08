@@ -7,8 +7,8 @@
 An array of strings that represent the types of verifiable credentials that an identity document provider app can provide during an online web presentment.
 
 **Availability**:
-- iOS 27.3+ (Beta)
-- iPadOS 27.3+ (Beta)
+- iOS 27.3+
+- iPadOS 27.3+
 
 ## Details
 

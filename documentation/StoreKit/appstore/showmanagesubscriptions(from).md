@@ -7,7 +7,7 @@
 Presents the App Store sheet for managing subscriptions.
 
 **Availability**:
-- macOS 27.3+ (Beta)
+- macOS 27.3+
 
 ## Declaration
 

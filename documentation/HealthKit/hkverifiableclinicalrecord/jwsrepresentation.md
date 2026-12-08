@@ -13,8 +13,6 @@ A raw representation of the SMART Health Card’s contents.
 - macOS 13.0+
 - visionOS 1.0+ - Deprecated in 1.0
 
-> **Deprecated**: Use [`dataRepresentation`](./datarepresentation.md) instead.
-
 ## Declaration
 
 ```swift

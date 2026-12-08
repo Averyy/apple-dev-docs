@@ -4,7 +4,7 @@
 **Kind**: property  
 **Role**: Interface Property
 
-A list of countries for constraining the lookup results.
+A list of countries or regions the framework should use to constrain the lookup results.
 
 **Availability**:
 - MapKit JS 5.0+

@@ -114,7 +114,9 @@ After you make this change, record a new trace and use the Inspector panel to ch
 
 ## See Also
 
-### Performance and evaluation
+### Quality and performance
+- [Optimizing key-value caching in language model sessions](./optimizing-key-value-caching-in-language-model-sessions.md)
+  Prevent repeated token processing by preserving the cached state across turns.
 - [Evaluating prompts to measure performance and improve model responses](./evaluating-prompts-to-measure-performance-and-improve-model-responses.md)
   Systematically measure and improve the quality of your prompts by using structured evaluation.
 - [Evaluating language model responses](../Evaluations/evaluating-language-model-responses.md)

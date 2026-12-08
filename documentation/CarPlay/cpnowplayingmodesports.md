@@ -22,6 +22,10 @@ class CPNowPlayingModeSports
 @interface CPNowPlayingModeSports : CPNowPlayingMode
 ```
 
+## Mentions
+
+- [Configuring the Now Playing interface for your app](./configuring-the-now-playing-interface-for-your-app.md)
+
 ## Overview
 
 The `CPNowPlayingModeSports` type reconfigures the Now Playing interface to display information from a sporting event. This type is for apps that want to show information about the sporting event while they play event-related audio. When you apply this mode to your app’s [`CPNowPlayingTemplate`](./cpnowplayingtemplate.md) object, the Now Playing interface displays match information you specify instead of information about the current audio track. For example, while your app plays audio for a football match, the interface displays the team names and logos, the current score, and the elapsed or remaining time.

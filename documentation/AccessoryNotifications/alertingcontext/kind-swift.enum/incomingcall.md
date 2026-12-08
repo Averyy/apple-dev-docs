@@ -17,7 +17,7 @@ case incomingCall
 
 ## Discussion
 
-Apply special handling for incoming calls on your accessory, such as full-screen alerts or priority ringtones.
+Apply special handling for incoming calls on your accessory, such as full-screen alerts or priority ringtones. The system delivers [`AlertingContext.Kind.activeCall`](./activecall.md) instead if the person answers the call somewhere else, such as on their phone.
 
 ## See Also
 
@@ -28,6 +28,8 @@ Apply special handling for incoming calls on your accessory, such as full-screen
   A classification for alarm notifications.
 - [AlertingContext.Kind.timer](./timer.md)
   A timer notification.
+- [AlertingContext.Kind.activeCall](./activecall.md)
+  An active call notification.
 
 
 ---

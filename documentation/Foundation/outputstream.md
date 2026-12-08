@@ -69,6 +69,8 @@ Return [`true`](../Swift/true.md) if the stream can currently accept more data, 
   Creates and returns an initialized output stream that can write to a provided buffer.
 - [+ outputStreamToFileAtPath:append:](./nsoutputstream/outputstreamtofileatpath_append_.md)
   Creates and returns an initialized output stream for writing to a specified file.
+- [+ outputStreamWithURL:append:](./nsoutputstream/outputstreamwithurl_append_.md)
+  Creates and returns an initialized output stream for writing to a specified URL.
 ### Using Streams
 - [var hasSpaceAvailable: Bool](./outputstream/hasspaceavailable.md)
   A boolean value that indicates whether the receiver can be written to.
@@ -78,9 +80,6 @@ Return [`true`](../Swift/true.md) if the stream can currently accept more data, 
 - [init?(URL: URL, append: Bool)](./outputstream/init%28url,append%29-4dpt1.md)
 ### Default Implementations
 - [NSOutputStream Implementations](./outputstream/nsoutputstream-implementations.md)
-### Type Methods
-- [+ outputStreamWithURL:append:](./nsoutputstream/outputstreamwithurl_append_.md)
-  Creates and returns an initialized output stream for writing to a specified URL.
 
 ## Relationships
 

@@ -47,6 +47,7 @@ Metal may return an error if this value exceeds the available resources for the 
   The compute kernel the pipeline calls.
 - [var threadGroupSizeIsMultipleOfThreadExecutionWidth: Bool](./threadgroupsizeismultipleofthreadexecutionwidth.md)
   A Boolean value that indicates whether the threadgroup size is always a multiple of the thread execution width.
+- [var requiredThreadsPerThreadgroup: MTLSize](./requiredthreadsperthreadgroup.md)
 - [var maxCallStackDepth: Int](./maxcallstackdepth.md)
   The maximum call stack depth for indirect function calls in compute shaders.
 

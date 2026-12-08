@@ -26,6 +26,13 @@ func supportsDataAttachmentType(_ type: UTType) async throws -> Bool
 ### LanguageModel Implementations
 - [func supportsDataAttachmentType(UTType) async throws -> Bool](./supportsdataattachmenttype%28_%29-1sn0q.md)
 
+## See Also
+
+### Inspecting model capabilities
+- [var capabilities: LanguageModelCapabilities](./capabilities.md)
+  The capabilities of this language model.
+- [func supportsDataEntryType(UTType) async throws -> Bool](./supportsdataentrytype%28_%29.md)
+
 
 ---
 

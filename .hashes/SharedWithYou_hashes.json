@@ -14,7 +14,7 @@
     },
     "https://developer.apple.com/documentation/sharedwithyou/collaboration-views": {
       "file_path": "documentation/SharedWithYou/collaboration-views.md",
-      "hash": "1a0a986622976f7ec6cc15c6bbfadb6b6cbd6244792b48c28c19b901476e82d3"
+      "hash": "aa66b496f1b3c2ff6078f6d11fae2169e967f3105737fbca1e0d8ba02260e4c8"
     },
     "https://developer.apple.com/documentation/sharedwithyou/macros": {
       "file_path": "documentation/SharedWithYou/macros.md",
@@ -134,43 +134,43 @@
     },
     "https://developer.apple.com/documentation/sharedwithyou/swcollaborationbarbuttonitem": {
       "file_path": "documentation/SharedWithYou/swcollaborationbarbuttonitem.md",
-      "hash": "6f44fa192804273380243734f6637a15cc3598008c8e146cc814c377af086693"
+      "hash": "f8fdeab5097962e3cc9d3c7098c78be4cf131eb454c046788377a26e1c83ad29"
     },
     "https://developer.apple.com/documentation/sharedwithyou/swcollaborationbarbuttonitem/activeparticipantcount": {
       "file_path": "documentation/SharedWithYou/swcollaborationbarbuttonitem/activeparticipantcount.md",
-      "hash": "4b8320bba42a3e08f78f0c38744916d01ac2a6b0c760ff27aee8f906e72c3744"
+      "hash": "9c0e1fe190a9455f5700d1f57e33901ed9efe11fe788054ac521af9d873ae434"
     },
     "https://developer.apple.com/documentation/sharedwithyou/swcollaborationbarbuttonitem/cloudsharingcontrollerdelegate": {
       "file_path": "documentation/SharedWithYou/swcollaborationbarbuttonitem/cloudsharingcontrollerdelegate.md",
-      "hash": "b5f917382900252ff6f3529c5599c92765722e2b4b17c683cb94111b6344e076"
+      "hash": "a047811d8c1d01c4d008a9a73088a32d71c3ea216ea7ab42f9fd2366f0183737"
     },
     "https://developer.apple.com/documentation/sharedwithyou/swcollaborationbarbuttonitem/detailviewlistcontent": {
       "file_path": "documentation/SharedWithYou/swcollaborationbarbuttonitem/detailviewlistcontent.md",
-      "hash": "a51226dc340aa47880dee1bbd8bec0d1a1d331fa57b21cbd671ead8267795207"
+      "hash": "f520ab6e4f9c4572f00871456f649857dc9cab524232d38dbbda949cdc020496"
     },
     "https://developer.apple.com/documentation/sharedwithyou/swcollaborationbarbuttonitem/dismisspopover(animated:completion:)": {
       "file_path": "documentation/SharedWithYou/swcollaborationbarbuttonitem/dismisspopover(animated,completion).md",
-      "hash": "ab1092e8bcd4a7442c1f47abc4014a6562a271d755cf13b51095fa4152fc46a5"
+      "hash": "f46b948e4f18c6a73aa8b349b28c8e170275a8ec4101caabf823d2a140a334b0"
     },
     "https://developer.apple.com/documentation/sharedwithyou/swcollaborationbarbuttonitem/init(itemprovider:)": {
       "file_path": "documentation/SharedWithYou/swcollaborationbarbuttonitem/init(itemprovider).md",
-      "hash": "686fd2fae3b74e3747f03f1b931e1f4d850155ad09271634c9a7c1a9583a5cfb"
+      "hash": "bdf4f55d00cf7e1986f8649b2043e700d99a963540785fde107b08f6903ece6e"
     },
     "https://developer.apple.com/documentation/sharedwithyou/swcollaborationbarbuttonitem/managebuttontitle": {
       "file_path": "documentation/SharedWithYou/swcollaborationbarbuttonitem/managebuttontitle.md",
-      "hash": "ad1f15119533553a92270fa3ec06c8beea2b2388654048a0208ec6505c8c5e98"
+      "hash": "9f633ff569294e7af7bed5f8c444749a82f45b10d0020bf7f34821aaea407f3d"
     },
     "https://developer.apple.com/documentation/sharedwithyou/swcollaborationbarbuttonitem/pendingaccessrequestscount": {
       "file_path": "documentation/SharedWithYou/swcollaborationbarbuttonitem/pendingaccessrequestscount.md",
-      "hash": "ff4c69c61373cae3ae5a7e606fd7d9be9e074a656818bd1a3143934411d16c37"
+      "hash": "e201c33197ee815cabee267cef8d50ec297757be26bf1b60881ab44829582b31"
     },
     "https://developer.apple.com/documentation/sharedwithyou/swcollaborationbarbuttonitem/showmanagebutton": {
       "file_path": "documentation/SharedWithYou/swcollaborationbarbuttonitem/showmanagebutton.md",
-      "hash": "5f4f930d0ee64ebb825b34ee37896f2e8ee0ef7fd3584c37f6d14e325070104d"
+      "hash": "93dbc7e294b72d46f09de414f166b198d7212eb75056bbfc6a7736c79358866f"
     },
     "https://developer.apple.com/documentation/sharedwithyou/swcollaborationbarbuttonitem/showsparticipantcount": {
       "file_path": "documentation/SharedWithYou/swcollaborationbarbuttonitem/showsparticipantcount.md",
-      "hash": "8974c471b6fd312de1d8e6cb2897b9a0e05e7eac84683b7b66c2f38eac964bd5"
+      "hash": "5cdecc1419b271eabfb85904f017c49ca8fbe06ddc0b04ddb334acbc767366d9"
     },
     "https://developer.apple.com/documentation/sharedwithyou/swcollaborationhighlight": {
       "file_path": "documentation/SharedWithYou/swcollaborationhighlight.md",
@@ -198,43 +198,43 @@
     },
     "https://developer.apple.com/documentation/sharedwithyou/swcollaborationtoolbaritem": {
       "file_path": "documentation/SharedWithYou/swcollaborationtoolbaritem.md",
-      "hash": "156af557f17bde5f54fef204bde3a19c6152987183933fbac7ef26de654489dd"
+      "hash": "6d53fe94581a9e00505a063ef598c22ede9799717299be378eea096d0faee2ae"
     },
     "https://developer.apple.com/documentation/sharedwithyou/swcollaborationtoolbaritem/activeparticipantcount": {
       "file_path": "documentation/SharedWithYou/swcollaborationtoolbaritem/activeparticipantcount.md",
-      "hash": "27407910466afb3036378c0de1b199a5e918befdd3992f51a6664204e2b3c632"
+      "hash": "10d51ba245fd0ca4ef5b94d1ed518f5280d42cee417c4af6ce0fbed66f0a25c3"
     },
     "https://developer.apple.com/documentation/sharedwithyou/swcollaborationtoolbaritem/detailviewlistcontent": {
       "file_path": "documentation/SharedWithYou/swcollaborationtoolbaritem/detailviewlistcontent.md",
-      "hash": "6dc92ff1dd95867c7aa88a78888b0d9375b2f23d3517c41634333338ca86b5ec"
+      "hash": "12df52f40586e1b70d1b1f8fe4994eb97334ef6644504afbc4be9ce299150809"
     },
     "https://developer.apple.com/documentation/sharedwithyou/swcollaborationtoolbaritem/dismisspopover(animated:completion:)": {
       "file_path": "documentation/SharedWithYou/swcollaborationtoolbaritem/dismisspopover(animated,completion).md",
-      "hash": "c4395986296037b55adc03834f599b4c5c4e29d40f48f343806b276426b492ac"
+      "hash": "d1934a539fb7a3af4edd626a42fb69992ef6b2e9e82e8e1fe967c0f5786fdee7"
     },
     "https://developer.apple.com/documentation/sharedwithyou/swcollaborationtoolbaritem/init(itemprovider:)": {
       "file_path": "documentation/SharedWithYou/swcollaborationtoolbaritem/init(itemprovider).md",
-      "hash": "3260ad41cccce0034c62a9c7e8d7345a959a7c9a75a9f49ad26afd230c45d758"
+      "hash": "0927d6a37702b893693d977b1b0bbe4c58cf3291bf1af6bf2646a86a5e953f55"
     },
     "https://developer.apple.com/documentation/sharedwithyou/swcollaborationtoolbaritem/managebuttontitle": {
       "file_path": "documentation/SharedWithYou/swcollaborationtoolbaritem/managebuttontitle.md",
-      "hash": "86cd778a1d510851dd61ffdf50250c41275146379f780f8825bb76f1ae7cd6a2"
+      "hash": "6af95a9fe69ddc7fb30d7647c1b47c06921eab5b6e82a99ecf68f4f976e8180e"
     },
     "https://developer.apple.com/documentation/sharedwithyou/swcollaborationtoolbaritem/pendingaccessrequestscount": {
       "file_path": "documentation/SharedWithYou/swcollaborationtoolbaritem/pendingaccessrequestscount.md",
-      "hash": "aa514bde23fef844fe96fe1175874d6ba23b5292af3a307bb594002183fc53ad"
+      "hash": "fe521351b9124cf4edd35bad18af16d0a7c193a117c495bc16a132ba770afbe1"
     },
     "https://developer.apple.com/documentation/sharedwithyou/swcollaborationtoolbaritem/showmanagebutton": {
       "file_path": "documentation/SharedWithYou/swcollaborationtoolbaritem/showmanagebutton.md",
-      "hash": "fac813b5e2f6a8915f10cd81e0e1499c082cb7f543bcbf20a5d4a31f300ce2c3"
+      "hash": "f2f4e71047ea92957cf4ce314f753ecbd63ba29635563670409530aab9bf77af"
     },
     "https://developer.apple.com/documentation/sharedwithyou/swcollaborationtoolbaritem/showsparticipantcount": {
       "file_path": "documentation/SharedWithYou/swcollaborationtoolbaritem/showsparticipantcount.md",
-      "hash": "d5d0c24574477e9359b0d272a508b23984581d6cf50131dcc07f2ee6235a47fa"
+      "hash": "48a8618b1c70d43d41d14e79cb1caddaf33ef45adfad38198bfc509a77521e3c"
     },
     "https://developer.apple.com/documentation/sharedwithyou/swcollaborationview": {
       "file_path": "documentation/SharedWithYou/swcollaborationview.md",
-      "hash": "1f9bec62885dfb69533ca5159b2c4209abe4108bb1b85e81d14a745af5a761d7"
+      "hash": "053fcf1c86b3f8d0409d0f1149426ea6dcffb7cd539a824682f9787fa489de93"
     },
     "https://developer.apple.com/documentation/sharedwithyou/swcollaborationview/activeparticipantcount": {
       "file_path": "documentation/SharedWithYou/swcollaborationview/activeparticipantcount.md",
@@ -602,7 +602,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/sharedwithyou/collaboration-views.json": {
       "file_path": "documentation/SharedWithYou/collaboration-views.md",
-      "hash": "1a0a986622976f7ec6cc15c6bbfadb6b6cbd6244792b48c28c19b901476e82d3"
+      "hash": "aa66b496f1b3c2ff6078f6d11fae2169e967f3105737fbca1e0d8ba02260e4c8"
     },
     "https://developer.apple.com/tutorials/data/documentation/sharedwithyou/macros.json": {
       "file_path": "documentation/SharedWithYou/macros.md",
@@ -722,43 +722,43 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/sharedwithyou/swcollaborationbarbuttonitem.json": {
       "file_path": "documentation/SharedWithYou/swcollaborationbarbuttonitem.md",
-      "hash": "6f44fa192804273380243734f6637a15cc3598008c8e146cc814c377af086693"
+      "hash": "f8fdeab5097962e3cc9d3c7098c78be4cf131eb454c046788377a26e1c83ad29"
     },
     "https://developer.apple.com/tutorials/data/documentation/sharedwithyou/swcollaborationbarbuttonitem/activeparticipantcount.json": {
       "file_path": "documentation/SharedWithYou/swcollaborationbarbuttonitem/activeparticipantcount.md",
-      "hash": "4b8320bba42a3e08f78f0c38744916d01ac2a6b0c760ff27aee8f906e72c3744"
+      "hash": "9c0e1fe190a9455f5700d1f57e33901ed9efe11fe788054ac521af9d873ae434"
     },
     "https://developer.apple.com/tutorials/data/documentation/sharedwithyou/swcollaborationbarbuttonitem/cloudsharingcontrollerdelegate.json": {
       "file_path": "documentation/SharedWithYou/swcollaborationbarbuttonitem/cloudsharingcontrollerdelegate.md",
-      "hash": "b5f917382900252ff6f3529c5599c92765722e2b4b17c683cb94111b6344e076"
+      "hash": "a047811d8c1d01c4d008a9a73088a32d71c3ea216ea7ab42f9fd2366f0183737"
     },
     "https://developer.apple.com/tutorials/data/documentation/sharedwithyou/swcollaborationbarbuttonitem/detailviewlistcontent.json": {
       "file_path": "documentation/SharedWithYou/swcollaborationbarbuttonitem/detailviewlistcontent.md",
-      "hash": "a51226dc340aa47880dee1bbd8bec0d1a1d331fa57b21cbd671ead8267795207"
+      "hash": "f520ab6e4f9c4572f00871456f649857dc9cab524232d38dbbda949cdc020496"
     },
     "https://developer.apple.com/tutorials/data/documentation/sharedwithyou/swcollaborationbarbuttonitem/dismisspopover(animated:completion:).json": {
       "file_path": "documentation/SharedWithYou/swcollaborationbarbuttonitem/dismisspopover(animated,completion).md",
-      "hash": "ab1092e8bcd4a7442c1f47abc4014a6562a271d755cf13b51095fa4152fc46a5"
+      "hash": "f46b948e4f18c6a73aa8b349b28c8e170275a8ec4101caabf823d2a140a334b0"
     },
     "https://developer.apple.com/tutorials/data/documentation/sharedwithyou/swcollaborationbarbuttonitem/init(itemprovider:).json": {
       "file_path": "documentation/SharedWithYou/swcollaborationbarbuttonitem/init(itemprovider).md",
-      "hash": "686fd2fae3b74e3747f03f1b931e1f4d850155ad09271634c9a7c1a9583a5cfb"
+      "hash": "bdf4f55d00cf7e1986f8649b2043e700d99a963540785fde107b08f6903ece6e"
     },
     "https://developer.apple.com/tutorials/data/documentation/sharedwithyou/swcollaborationbarbuttonitem/managebuttontitle.json": {
       "file_path": "documentation/SharedWithYou/swcollaborationbarbuttonitem/managebuttontitle.md",
-      "hash": "ad1f15119533553a92270fa3ec06c8beea2b2388654048a0208ec6505c8c5e98"
+      "hash": "9f633ff569294e7af7bed5f8c444749a82f45b10d0020bf7f34821aaea407f3d"
     },
     "https://developer.apple.com/tutorials/data/documentation/sharedwithyou/swcollaborationbarbuttonitem/pendingaccessrequestscount.json": {
       "file_path": "documentation/SharedWithYou/swcollaborationbarbuttonitem/pendingaccessrequestscount.md",
-      "hash": "ff4c69c61373cae3ae5a7e606fd7d9be9e074a656818bd1a3143934411d16c37"
+      "hash": "e201c33197ee815cabee267cef8d50ec297757be26bf1b60881ab44829582b31"
     },
     "https://developer.apple.com/tutorials/data/documentation/sharedwithyou/swcollaborationbarbuttonitem/showmanagebutton.json": {
       "file_path": "documentation/SharedWithYou/swcollaborationbarbuttonitem/showmanagebutton.md",
-      "hash": "5f4f930d0ee64ebb825b34ee37896f2e8ee0ef7fd3584c37f6d14e325070104d"
+      "hash": "93dbc7e294b72d46f09de414f166b198d7212eb75056bbfc6a7736c79358866f"
     },
     "https://developer.apple.com/tutorials/data/documentation/sharedwithyou/swcollaborationbarbuttonitem/showsparticipantcount.json": {
       "file_path": "documentation/SharedWithYou/swcollaborationbarbuttonitem/showsparticipantcount.md",
-      "hash": "8974c471b6fd312de1d8e6cb2897b9a0e05e7eac84683b7b66c2f38eac964bd5"
+      "hash": "5cdecc1419b271eabfb85904f017c49ca8fbe06ddc0b04ddb334acbc767366d9"
     },
     "https://developer.apple.com/tutorials/data/documentation/sharedwithyou/swcollaborationhighlight.json": {
       "file_path": "documentation/SharedWithYou/swcollaborationhighlight.md",
@@ -786,43 +786,43 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/sharedwithyou/swcollaborationtoolbaritem.json": {
       "file_path": "documentation/SharedWithYou/swcollaborationtoolbaritem.md",
-      "hash": "156af557f17bde5f54fef204bde3a19c6152987183933fbac7ef26de654489dd"
+      "hash": "6d53fe94581a9e00505a063ef598c22ede9799717299be378eea096d0faee2ae"
     },
     "https://developer.apple.com/tutorials/data/documentation/sharedwithyou/swcollaborationtoolbaritem/activeparticipantcount.json": {
       "file_path": "documentation/SharedWithYou/swcollaborationtoolbaritem/activeparticipantcount.md",
-      "hash": "27407910466afb3036378c0de1b199a5e918befdd3992f51a6664204e2b3c632"
+      "hash": "10d51ba245fd0ca4ef5b94d1ed518f5280d42cee417c4af6ce0fbed66f0a25c3"
     },
     "https://developer.apple.com/tutorials/data/documentation/sharedwithyou/swcollaborationtoolbaritem/detailviewlistcontent.json": {
       "file_path": "documentation/SharedWithYou/swcollaborationtoolbaritem/detailviewlistcontent.md",
-      "hash": "6dc92ff1dd95867c7aa88a78888b0d9375b2f23d3517c41634333338ca86b5ec"
+      "hash": "12df52f40586e1b70d1b1f8fe4994eb97334ef6644504afbc4be9ce299150809"
     },
     "https://developer.apple.com/tutorials/data/documentation/sharedwithyou/swcollaborationtoolbaritem/dismisspopover(animated:completion:).json": {
       "file_path": "documentation/SharedWithYou/swcollaborationtoolbaritem/dismisspopover(animated,completion).md",
-      "hash": "c4395986296037b55adc03834f599b4c5c4e29d40f48f343806b276426b492ac"
+      "hash": "d1934a539fb7a3af4edd626a42fb69992ef6b2e9e82e8e1fe967c0f5786fdee7"
     },
     "https://developer.apple.com/tutorials/data/documentation/sharedwithyou/swcollaborationtoolbaritem/init(itemprovider:).json": {
       "file_path": "documentation/SharedWithYou/swcollaborationtoolbaritem/init(itemprovider).md",
-      "hash": "3260ad41cccce0034c62a9c7e8d7345a959a7c9a75a9f49ad26afd230c45d758"
+      "hash": "0927d6a37702b893693d977b1b0bbe4c58cf3291bf1af6bf2646a86a5e953f55"
     },
     "https://developer.apple.com/tutorials/data/documentation/sharedwithyou/swcollaborationtoolbaritem/managebuttontitle.json": {
       "file_path": "documentation/SharedWithYou/swcollaborationtoolbaritem/managebuttontitle.md",
-      "hash": "86cd778a1d510851dd61ffdf50250c41275146379f780f8825bb76f1ae7cd6a2"
+      "hash": "6af95a9fe69ddc7fb30d7647c1b47c06921eab5b6e82a99ecf68f4f976e8180e"
     },
     "https://developer.apple.com/tutorials/data/documentation/sharedwithyou/swcollaborationtoolbaritem/pendingaccessrequestscount.json": {
       "file_path": "documentation/SharedWithYou/swcollaborationtoolbaritem/pendingaccessrequestscount.md",
-      "hash": "aa514bde23fef844fe96fe1175874d6ba23b5292af3a307bb594002183fc53ad"
+      "hash": "fe521351b9124cf4edd35bad18af16d0a7c193a117c495bc16a132ba770afbe1"
     },
     "https://developer.apple.com/tutorials/data/documentation/sharedwithyou/swcollaborationtoolbaritem/showmanagebutton.json": {
       "file_path": "documentation/SharedWithYou/swcollaborationtoolbaritem/showmanagebutton.md",
-      "hash": "fac813b5e2f6a8915f10cd81e0e1499c082cb7f543bcbf20a5d4a31f300ce2c3"
+      "hash": "f2f4e71047ea92957cf4ce314f753ecbd63ba29635563670409530aab9bf77af"
     },
     "https://developer.apple.com/tutorials/data/documentation/sharedwithyou/swcollaborationtoolbaritem/showsparticipantcount.json": {
       "file_path": "documentation/SharedWithYou/swcollaborationtoolbaritem/showsparticipantcount.md",
-      "hash": "d5d0c24574477e9359b0d272a508b23984581d6cf50131dcc07f2ee6235a47fa"
+      "hash": "48a8618b1c70d43d41d14e79cb1caddaf33ef45adfad38198bfc509a77521e3c"
     },
     "https://developer.apple.com/tutorials/data/documentation/sharedwithyou/swcollaborationview.json": {
       "file_path": "documentation/SharedWithYou/swcollaborationview.md",
-      "hash": "1f9bec62885dfb69533ca5159b2c4209abe4108bb1b85e81d14a745af5a761d7"
+      "hash": "053fcf1c86b3f8d0409d0f1149426ea6dcffb7cd539a824682f9787fa489de93"
     },
     "https://developer.apple.com/tutorials/data/documentation/sharedwithyou/swcollaborationview/activeparticipantcount.json": {
       "file_path": "documentation/SharedWithYou/swcollaborationview/activeparticipantcount.md",

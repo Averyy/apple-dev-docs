@@ -50,6 +50,8 @@ A `Duration` representing a given number of nanoseconds.
   Construct a `Duration` given a number of microseconds represented as a `BinaryInteger`.
 - [static func nanoseconds<T>(T) -> Duration](./nanoseconds%28_%29-8nsaz.md)
   Construct a `Duration` given a number of nanoseconds represented as a `BinaryInteger`.
+- [init(attoseconds: Int128)](./init%28attoseconds%29.md)
+  Construct a `Duration` from the given number of attoseconds.
 
 
 ---

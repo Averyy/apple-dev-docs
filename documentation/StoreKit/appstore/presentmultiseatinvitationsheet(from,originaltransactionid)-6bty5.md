@@ -7,7 +7,7 @@
 Presents the Apple-owned multi-seat invitation sheet from a window, so a subscriber can invite others to join their subscription.
 
 **Availability**:
-- macOS 27.3+ (Beta)
+- macOS 27.3+
 
 ## Declaration
 

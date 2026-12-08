@@ -2,7 +2,7 @@
   "hashes": {
     "https://developer.apple.com/documentation/Xcode-Release-Notes": {
       "file_path": "documentation/Xcode-Release-Notes/Xcode-Release-Notes.md",
-      "hash": "a159c0c4e75ff2739b26ada1f155bf5131a8b8855cb77d0a539748caee2712b2"
+      "hash": "e5e9ae40aa1e30312429c832275dc3a55556ec3139ead4215f94e4b8868dfca2"
     },
     "https://developer.apple.com/documentation/xcode-release-notes/build-system-release-notes-for-xcode-10": {
       "file_path": "documentation/Xcode-Release-Notes/build-system-release-notes-for-xcode-10.md",
@@ -90,7 +90,7 @@
     },
     "https://developer.apple.com/documentation/xcode-release-notes/xcode-12-release-notes": {
       "file_path": "documentation/Xcode-Release-Notes/xcode-12-release-notes.md",
-      "hash": "12a3a89b1d86014b87ee4a7aa8f639b81f1d0acd0fa16cab94cd13c49c48314d"
+      "hash": "adeed98f7276aeb29b2950ecf6b61ed551c51e2ab5cdaa25dbb7873b6d647f3a"
     },
     "https://developer.apple.com/documentation/xcode-release-notes/xcode-12_0_1-release-notes": {
       "file_path": "documentation/Xcode-Release-Notes/xcode-12_0_1-release-notes.md",
@@ -258,23 +258,23 @@
     },
     "https://developer.apple.com/documentation/xcode-release-notes/xcode-27-release-notes": {
       "file_path": "documentation/Xcode-Release-Notes/xcode-27-release-notes.md",
-      "hash": "b4db78227411c39aeeba5c176167364aeda9ba5dee142a427ef162f3d2cb8f5f"
+      "hash": "5ae7eb260a7c9bdc01f5c258e65ec7fffb68df0fa0d604d3eac31fa738204d88"
     },
     "https://developer.apple.com/documentation/xcode-release-notes/xcode-27_1-release-notes": {
       "file_path": "documentation/Xcode-Release-Notes/xcode-27_1-release-notes.md",
-      "hash": "45c9afa929912db12f19b3b0ce44743c406ab9dee80b4768424e2a694a8182b9"
+      "hash": "456fafec3a4165b684c92aa10f9ba02e7a09d30bea830d532e417a7268b7bf92"
     },
     "https://developer.apple.com/documentation/xcode-release-notes/xcode-27_2-release-notes": {
       "file_path": "documentation/Xcode-Release-Notes/xcode-27_2-release-notes.md",
-      "hash": "5526e6b442998af623e28eb92e0f03bfef2030a2827a671a6eea499f5c9e3b37"
+      "hash": "6a49b013c04d0164d155853db71209b94c34baff1c0a5e28c12c7e84c1bce022"
     },
     "https://developer.apple.com/documentation/xcode-release-notes/xcode-27_3-release-notes": {
       "file_path": "documentation/Xcode-Release-Notes/xcode-27_3-release-notes.md",
-      "hash": "9f5695398af32dffd89a6b25b3a8b469d92713d18610f015fa0933ea5bda7683"
+      "hash": "ba074aeb86a5a33b992ceb3cb7c8f0ade738b3609fd7b35e5f55e66ac4976b57"
     },
     "https://developer.apple.com/tutorials/data/documentation/Xcode-Release-Notes.json": {
       "file_path": "documentation/Xcode-Release-Notes/Xcode-Release-Notes.md",
-      "hash": "a159c0c4e75ff2739b26ada1f155bf5131a8b8855cb77d0a539748caee2712b2"
+      "hash": "e5e9ae40aa1e30312429c832275dc3a55556ec3139ead4215f94e4b8868dfca2"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode-release-notes/build-system-release-notes-for-xcode-10.json": {
       "file_path": "documentation/Xcode-Release-Notes/build-system-release-notes-for-xcode-10.md",
@@ -362,7 +362,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode-release-notes/xcode-12-release-notes.json": {
       "file_path": "documentation/Xcode-Release-Notes/xcode-12-release-notes.md",
-      "hash": "12a3a89b1d86014b87ee4a7aa8f639b81f1d0acd0fa16cab94cd13c49c48314d"
+      "hash": "adeed98f7276aeb29b2950ecf6b61ed551c51e2ab5cdaa25dbb7873b6d647f3a"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode-release-notes/xcode-12_0_1-release-notes.json": {
       "file_path": "documentation/Xcode-Release-Notes/xcode-12_0_1-release-notes.md",
@@ -530,19 +530,19 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode-release-notes/xcode-27-release-notes.json": {
       "file_path": "documentation/Xcode-Release-Notes/xcode-27-release-notes.md",
-      "hash": "b4db78227411c39aeeba5c176167364aeda9ba5dee142a427ef162f3d2cb8f5f"
+      "hash": "5ae7eb260a7c9bdc01f5c258e65ec7fffb68df0fa0d604d3eac31fa738204d88"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode-release-notes/xcode-27_1-release-notes.json": {
       "file_path": "documentation/Xcode-Release-Notes/xcode-27_1-release-notes.md",
-      "hash": "45c9afa929912db12f19b3b0ce44743c406ab9dee80b4768424e2a694a8182b9"
+      "hash": "456fafec3a4165b684c92aa10f9ba02e7a09d30bea830d532e417a7268b7bf92"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode-release-notes/xcode-27_2-release-notes.json": {
       "file_path": "documentation/Xcode-Release-Notes/xcode-27_2-release-notes.md",
-      "hash": "5526e6b442998af623e28eb92e0f03bfef2030a2827a671a6eea499f5c9e3b37"
+      "hash": "6a49b013c04d0164d155853db71209b94c34baff1c0a5e28c12c7e84c1bce022"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode-release-notes/xcode-27_3-release-notes.json": {
       "file_path": "documentation/Xcode-Release-Notes/xcode-27_3-release-notes.md",
-      "hash": "9f5695398af32dffd89a6b25b3a8b469d92713d18610f015fa0933ea5bda7683"
+      "hash": "ba074aeb86a5a33b992ceb3cb7c8f0ade738b3609fd7b35e5f55e66ac4976b57"
     }
   },
   "metadata": {

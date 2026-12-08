@@ -25,7 +25,7 @@ final var variant: SystemLanguageModel.Variant { get }
 
 ## See Also
 
-### Accessing the model variant
+### Detecting the model variant
 - [SystemLanguageModel.Variant](./variant-swift.struct.md)
   The variant of an on-device model.
 

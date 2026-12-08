@@ -21,6 +21,10 @@ var nowPlayingMode: CPNowPlayingMode? { get set }
 @property (nonatomic, strong, nullable) CPNowPlayingMode * nowPlayingMode;
 ```
 
+## Mentions
+
+- [Configuring the Now Playing interface for your app](../configuring-the-now-playing-interface-for-your-app.md)
+
 ## Discussion
 
 The default value of this property is the [`default`](../cpnowplayingmode/default.md) type, which configures the Now Playing interface to display audio-related content. To change the interface layout, assign a different type to this property. For example, to display sports information, assign a [`CPNowPlayingModeSports`](../cpnowplayingmodesports.md) type with the information you want to display.

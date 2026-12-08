@@ -38,6 +38,8 @@ print(content.jsonString)
 ## See Also
 
 ### Accessing the content
+- [var generatedContent: GeneratedContent](./generatedcontent.md)
+  A representation of this instance.
 - [var kind: GeneratedContent.Kind](./kind-swift.property.md)
   The representation of the generated content.
 - [GeneratedContent.Kind](./kind-swift.enum.md)
@@ -46,10 +48,6 @@ print(content.jsonString)
   Reads a top level, concrete partially generable type from a named property.
 - [func value(_:forProperty:)](./value%28_,forproperty%29.md)
   Reads a concrete generable type from a named property.
-- [var isComplete: Bool](./iscomplete.md)
-  A Boolean value that indicates whether the generated content is complete.
-- [var generatedContent: GeneratedContent](./generatedcontent.md)
-  A representation of this instance.
 - [var debugDescription: String](./debugdescription.md)
   A string representation for the debug description.
 

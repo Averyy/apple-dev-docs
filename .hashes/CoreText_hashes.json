@@ -1830,7 +1830,7 @@
     },
     "https://developer.apple.com/documentation/coretext/ctline": {
       "file_path": "documentation/CoreText/ctline.md",
-      "hash": "e8cd37e300745690bc46dedaf07b1a960841a9349728fd6f427bb945bef9dce4"
+      "hash": "5751d607eed1576b059e45f98fa5ad111c3b0b940b8ec2c6eb9c38401e67a05e"
     },
     "https://developer.apple.com/documentation/coretext/ctlineboundsoptions": {
       "file_path": "documentation/CoreText/ctlineboundsoptions.md",
@@ -1918,7 +1918,7 @@
     },
     "https://developer.apple.com/documentation/coretext/ctlinegetboundswithoptions(_:_:)": {
       "file_path": "documentation/CoreText/ctlinegetboundswithoptions(_,_).md",
-      "hash": "02c4ab503aba801552d7df27e4a83bae080c16b9dd9d1c07cdfa3550f23746cd"
+      "hash": "d0331263185e4b42e0598b2fce927475514cc47e733a0aefc78ef1374e56ba83"
     },
     "https://developer.apple.com/documentation/coretext/ctlinegetglyphcount(_:)": {
       "file_path": "documentation/CoreText/ctlinegetglyphcount(_).md",
@@ -1930,7 +1930,7 @@
     },
     "https://developer.apple.com/documentation/coretext/ctlinegetimagebounds(_:_:)": {
       "file_path": "documentation/CoreText/ctlinegetimagebounds(_,_).md",
-      "hash": "6dcef0ee822a91f06313e7bdf6813c60d0557cf73cd57d1f27851f462e0f3b86"
+      "hash": "39442f714550381933b16e2de83ade53f3622ff16b8f0b476393c82cba85b49d"
     },
     "https://developer.apple.com/documentation/coretext/ctlinegetoffsetforstringindex(_:_:_:)": {
       "file_path": "documentation/CoreText/ctlinegetoffsetforstringindex(_,_,_).md",
@@ -1950,7 +1950,7 @@
     },
     "https://developer.apple.com/documentation/coretext/ctlinegettrailingwhitespacewidth(_:)": {
       "file_path": "documentation/CoreText/ctlinegettrailingwhitespacewidth(_).md",
-      "hash": "6f38eff354e643c79a223532804d5d5433ac4f6505347486a48f88d821fc3c92"
+      "hash": "d1b59420167d2f32679eaa8ce03fcc822ac312a6932d50d70b0a370fe0b2333f"
     },
     "https://developer.apple.com/documentation/coretext/ctlinegettypeid()": {
       "file_path": "documentation/CoreText/ctlinegettypeid().md",
@@ -1958,7 +1958,7 @@
     },
     "https://developer.apple.com/documentation/coretext/ctlinegettypographicbounds(_:_:_:_:)": {
       "file_path": "documentation/CoreText/ctlinegettypographicbounds(_,_,_,_).md",
-      "hash": "83a903ea081e48982c7f31129baaa3023afbf3d6bce34c56635f350bd2788f0f"
+      "hash": "5613ab5200b60bb3a296ec593792ac6fd8d7a7f9e7f5aed83a7d2b99e4eaf48e"
     },
     "https://developer.apple.com/documentation/coretext/ctlinetruncationtype": {
       "file_path": "documentation/CoreText/ctlinetruncationtype.md",
@@ -11210,7 +11210,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/coretext/ctline.json": {
       "file_path": "documentation/CoreText/ctline.md",
-      "hash": "e8cd37e300745690bc46dedaf07b1a960841a9349728fd6f427bb945bef9dce4"
+      "hash": "5751d607eed1576b059e45f98fa5ad111c3b0b940b8ec2c6eb9c38401e67a05e"
     },
     "https://developer.apple.com/tutorials/data/documentation/coretext/ctlineboundsoptions.json": {
       "file_path": "documentation/CoreText/ctlineboundsoptions.md",
@@ -11298,7 +11298,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/coretext/ctlinegetboundswithoptions(_:_:).json": {
       "file_path": "documentation/CoreText/ctlinegetboundswithoptions(_,_).md",
-      "hash": "02c4ab503aba801552d7df27e4a83bae080c16b9dd9d1c07cdfa3550f23746cd"
+      "hash": "d0331263185e4b42e0598b2fce927475514cc47e733a0aefc78ef1374e56ba83"
     },
     "https://developer.apple.com/tutorials/data/documentation/coretext/ctlinegetglyphcount(_:).json": {
       "file_path": "documentation/CoreText/ctlinegetglyphcount(_).md",
@@ -11310,7 +11310,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/coretext/ctlinegetimagebounds(_:_:).json": {
       "file_path": "documentation/CoreText/ctlinegetimagebounds(_,_).md",
-      "hash": "6dcef0ee822a91f06313e7bdf6813c60d0557cf73cd57d1f27851f462e0f3b86"
+      "hash": "39442f714550381933b16e2de83ade53f3622ff16b8f0b476393c82cba85b49d"
     },
     "https://developer.apple.com/tutorials/data/documentation/coretext/ctlinegetoffsetforstringindex(_:_:_:).json": {
       "file_path": "documentation/CoreText/ctlinegetoffsetforstringindex(_,_,_).md",
@@ -11330,7 +11330,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/coretext/ctlinegettrailingwhitespacewidth(_:).json": {
       "file_path": "documentation/CoreText/ctlinegettrailingwhitespacewidth(_).md",
-      "hash": "6f38eff354e643c79a223532804d5d5433ac4f6505347486a48f88d821fc3c92"
+      "hash": "d1b59420167d2f32679eaa8ce03fcc822ac312a6932d50d70b0a370fe0b2333f"
     },
     "https://developer.apple.com/tutorials/data/documentation/coretext/ctlinegettypeid().json": {
       "file_path": "documentation/CoreText/ctlinegettypeid().md",
@@ -11338,7 +11338,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/coretext/ctlinegettypographicbounds(_:_:_:_:).json": {
       "file_path": "documentation/CoreText/ctlinegettypographicbounds(_,_,_,_).md",
-      "hash": "83a903ea081e48982c7f31129baaa3023afbf3d6bce34c56635f350bd2788f0f"
+      "hash": "5613ab5200b60bb3a296ec593792ac6fd8d7a7f9e7f5aed83a7d2b99e4eaf48e"
     },
     "https://developer.apple.com/tutorials/data/documentation/coretext/ctlinetruncationtype.json": {
       "file_path": "documentation/CoreText/ctlinetruncationtype.md",

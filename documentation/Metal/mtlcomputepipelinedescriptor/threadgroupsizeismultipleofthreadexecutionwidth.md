@@ -39,6 +39,7 @@ The default value is `false`.
   The compute kernel the pipeline calls.
 - [var maxTotalThreadsPerThreadgroup: Int](./maxtotalthreadsperthreadgroup.md)
   A property that limits the number of threads you can dispatch in a threadgroup for the compute function.
+- [var requiredThreadsPerThreadgroup: MTLSize](./requiredthreadsperthreadgroup.md)
 - [var maxCallStackDepth: Int](./maxcallstackdepth.md)
   The maximum call stack depth for indirect function calls in compute shaders.
 

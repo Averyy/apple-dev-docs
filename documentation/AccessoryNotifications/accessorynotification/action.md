@@ -20,6 +20,8 @@ struct Action
 ### Creating an action
 - [init(identifier: String, title: String?, type: AccessoryNotification.Action.ActionType)](./action/init%28identifier,title,type%29.md)
   Initializes a notification action with the given identifier, title, and type.
+- [init(identifier: String, title: String?, type: AccessoryNotification.Action.ActionType, isDestructive: Bool)](./action/init%28identifier,title,type,isdestructive%29.md)
+  Initializes a notification action with an identifier, title, type, and destructive state.
 ### Identifying an action
 - [let identifier: String](./action/identifier.md)
   A unique identifier for the action.
@@ -30,11 +32,9 @@ struct Action
   A type for the action.
 - [AccessoryNotification.Action.ActionType](./action/actiontype.md)
   The types of actions available for a notification.
-### Initializers
-- [init(identifier: String, title: String?, type: AccessoryNotification.Action.ActionType, isDestructive: Bool)](./action/init%28identifier,title,type,isdestructive%29.md)
-### Instance Properties
+### Distinguishing destructive actions
 - [var isDestructive: Bool](./action/isdestructive.md)
-  Whether this action performs a destructive task.
+  A Boolean value that indicates whether the action performs a destructive task.
 
 ## Relationships
 

@@ -28,6 +28,7 @@ class MTRClusterBinding
 ### Initializers
 - [init?(device: MTRDevice, endpoint: UInt16, queue: dispatch_queue_t)](./mtrclusterbinding/init%28device,endpoint,queue%29.md)
 - [init?(device: MTRDevice, endpointID: NSNumber, queue: dispatch_queue_t)](./mtrclusterbinding/init%28device,endpointid,queue%29.md)
+  The queue is currently unused, but may be used in the future for calling completions for command invocations if commands are added to this cluster.
 ### Instance Methods
 - [func readAttributeAcceptedCommandList(with: MTRReadParams?) -> [String : Any]?](./mtrclusterbinding/readattributeacceptedcommandlist%28with%29.md)
 - [func readAttributeAttributeList(with: MTRReadParams?) -> [String : Any]?](./mtrclusterbinding/readattributeattributelist%28with%29.md)

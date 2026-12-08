@@ -30,6 +30,7 @@ class MTRKeypadInputClusterSendKeyResponseParams
 ### Instance Properties
 - [var status: NSNumber](./mtrkeypadinputclustersendkeyresponseparams/status.md)
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrkeypadinputclustersendkeyresponseparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 
 ## Relationships
 

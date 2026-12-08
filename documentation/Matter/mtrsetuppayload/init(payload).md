@@ -4,6 +4,8 @@
 **Kind**: init  
 **Role**: Initializer
 
+Initializes the payload object from the provide QR Code or Manual Pairing Code string. Returns nil if the payload is not valid.
+
 **Availability**:
 - iOS 17.6+
 - iPadOS 17.6+

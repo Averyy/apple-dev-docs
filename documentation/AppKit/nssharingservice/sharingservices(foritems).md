@@ -38,9 +38,6 @@ This method can be used to build a custom user interface or to populate a contex
 ### Related Documentation
 - [init?(named: NSSharingService.Name)](./init%28named%29.md)
   Returns a sharing service instance representing the specified service name.
-### Querying Service Availability
-- [func canPerform(withItems: [Any]?) -> Bool](./canperform%28withitems%29.md)
-  Returns whether the service can share all the specified items.
 
 
 ---

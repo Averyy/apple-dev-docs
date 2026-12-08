@@ -43,6 +43,8 @@ x /= 5
   Adds two values and stores the result in the left-hand-side variable.
 - [static func *= (inout Int, Int)](./stareq%28_,_%29.md)
   Multiplies two values and stores the result in the left-hand-side variable.
+- [static func %= (inout Int, Int)](./opeq%28_,_%29-30t77.md)
+  Divides the first value by the second and stores the remainder in the left-hand-side variable.
 
 
 ---

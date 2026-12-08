@@ -278,7 +278,7 @@
     },
     "https://developer.apple.com/documentation/evaluations/evaluation/computesirimetrics(into:)": {
       "file_path": "documentation/Evaluations/evaluation/computesirimetrics(into).md",
-      "hash": "4c21e1b410e5134abe4a7186d3c10d6d36463d9b4debf7c5fc616bf74e3beb96"
+      "hash": "a170436d6b28715ca200494837a878913d1260aa0b6d2aed9968307f6eb58e54"
     },
     "https://developer.apple.com/documentation/evaluations/evaluation/dataset": {
       "file_path": "documentation/Evaluations/evaluation/dataset.md",
@@ -642,15 +642,15 @@
     },
     "https://developer.apple.com/documentation/evaluations/metric/foundentitiesallpass": {
       "file_path": "documentation/Evaluations/metric/foundentitiesallpass.md",
-      "hash": "83db69cf0241506243000f8cccca793d298a684ea42db88db484f505b31bb923"
+      "hash": "5a0b1c7bc602eccdade86b5ee557ee5e4c6fca2dffc24030f4e89e93ba4e128c"
     },
     "https://developer.apple.com/documentation/evaluations/metric/foundentitiespass": {
       "file_path": "documentation/Evaluations/metric/foundentitiespass.md",
-      "hash": "7c65966d095237f8a1ffc6877548f9a966732722817de5f00b3a1a24ffaa060f"
+      "hash": "d4bd45335ed2c7c7c04a9f4ddb6e728b711cfd78744c400f59a34de5824466a5"
     },
     "https://developer.apple.com/documentation/evaluations/metric/foundentitiespercentagepass": {
       "file_path": "documentation/Evaluations/metric/foundentitiespercentagepass.md",
-      "hash": "4c5f74cf3d359a19e2e6756bf323994c56b28f391199b96854fbdc110d869dbc"
+      "hash": "cc5dcc43b670df06ba2536896a0f7bcd285b54f91ee1316dca8e2fa7d64c91df"
     },
     "https://developer.apple.com/documentation/evaluations/metric/ignore(rationale:)": {
       "file_path": "documentation/Evaluations/metric/ignore(rationale).md",
@@ -662,15 +662,15 @@
     },
     "https://developer.apple.com/documentation/evaluations/metric/intentsallpass": {
       "file_path": "documentation/Evaluations/metric/intentsallpass.md",
-      "hash": "cf5b9cbde0635b8e5becde8771af2ab8bb2d06d078e23763a7b958621e16d50f"
+      "hash": "126c965a4cba3d04a0517405ead85193fc66f93bee1b2dd78b78d943fb310f54"
     },
     "https://developer.apple.com/documentation/evaluations/metric/intentspass": {
       "file_path": "documentation/Evaluations/metric/intentspass.md",
-      "hash": "c3d49fc0ac12e96b81bd32334b2623093e63bf1ab643608ade8a82eff233eb3d"
+      "hash": "7a2b362e46752606cd027cbb981214854e5deb2503c38c422af535748b7215a2"
     },
     "https://developer.apple.com/documentation/evaluations/metric/intentspercentagepass": {
       "file_path": "documentation/Evaluations/metric/intentspercentagepass.md",
-      "hash": "e8db7662efb9e85a8fa71409979ce8c4490ca1ee379d9bfc0da59d98d6e7c488"
+      "hash": "d058c83917ed3f59c3ab00b514f2947f5dd15cfd0288a175eee098c00536d107"
     },
     "https://developer.apple.com/documentation/evaluations/metric/metricdescription": {
       "file_path": "documentation/Evaluations/metric/metricdescription.md",
@@ -682,15 +682,15 @@
     },
     "https://developer.apple.com/documentation/evaluations/metric/onscreenentitiesallpass": {
       "file_path": "documentation/Evaluations/metric/onscreenentitiesallpass.md",
-      "hash": "6a76d8f307b5a937c50ffd941b01ae404fa4fb16d5e6225e3b2adb9fbafbad8a"
+      "hash": "34281973dbe41f8f7f960fd3e10e69f381f68fed7e284d0f02a8245ff1f3caa2"
     },
     "https://developer.apple.com/documentation/evaluations/metric/onscreenentitiespass": {
       "file_path": "documentation/Evaluations/metric/onscreenentitiespass.md",
-      "hash": "a5c20e273e5a5f92a80b432132ab2db232b8fef8bc122384ccf18350bd10fcd1"
+      "hash": "0985a9f1da6f1fd2838770e6a67c55b125509c992a1cd644a53b33c1b27eae65"
     },
     "https://developer.apple.com/documentation/evaluations/metric/onscreenentitiespercentagepass": {
       "file_path": "documentation/Evaluations/metric/onscreenentitiespercentagepass.md",
-      "hash": "385a06577679b57270d4f31a16a9a2fc3969c11f1b61a63bbf103facf915da51"
+      "hash": "8ca616c13d4049d68f915a332ff8421d52fa525324a72322512242f0b83dc44e"
     },
     "https://developer.apple.com/documentation/evaluations/metric/passing(rationale:)": {
       "file_path": "documentation/Evaluations/metric/passing(rationale).md",
@@ -706,23 +706,23 @@
     },
     "https://developer.apple.com/documentation/evaluations/metric/siriresponseallpass": {
       "file_path": "documentation/Evaluations/metric/siriresponseallpass.md",
-      "hash": "5e803f5ab52e92860233ae72408b1cbdcdcd3708e247a4098368455445b91c60"
+      "hash": "5aa2edcee52330dbb23f9f741767390be212b1dcfcb1aca7c0b0919f48f69e47"
     },
     "https://developer.apple.com/documentation/evaluations/metric/siriresponsepass": {
       "file_path": "documentation/Evaluations/metric/siriresponsepass.md",
-      "hash": "c8dea8f9b24268c7976d3aabb20a60125061836a4db5a3d80b317145bc08abb8"
+      "hash": "558fdb27e479a86044fea5ae99b06897402e506b537f8c7bfc6f4ccd42adb3d6"
     },
     "https://developer.apple.com/documentation/evaluations/metric/siriresponsepercentagepass": {
       "file_path": "documentation/Evaluations/metric/siriresponsepercentagepass.md",
-      "hash": "80d82c07bc658bee277829d60f73e37397c37ce54e2b936aca073a92596ef8b1"
+      "hash": "eb2f2ce65a4edb15a0471849b665cd6f6d9ce3320b120d5aae3320e1abbf352c"
     },
     "https://developer.apple.com/documentation/evaluations/metric/skillsloadedallpass": {
       "file_path": "documentation/Evaluations/metric/skillsloadedallpass.md",
-      "hash": "54c84551ec6d64d8fe2224a9588db8cb2df316d956e5783c25890e9c9b63d01a"
+      "hash": "9d8906ff7dc211d454f19cd5072d755f13e4587bbc72fc76d38067edd24e77f0"
     },
     "https://developer.apple.com/documentation/evaluations/metric/skillsloadedpass": {
       "file_path": "documentation/Evaluations/metric/skillsloadedpass.md",
-      "hash": "3e344e92efccf7602ea5f328c6e4d75927b96933e5826c8a4b4696006a14cd46"
+      "hash": "683d5fe5e72c43313ae157368e2cf4774ca2924b89a9a5ab52051a628c1fa6b8"
     },
     "https://developer.apple.com/documentation/evaluations/metric/toolsallpass": {
       "file_path": "documentation/Evaluations/metric/toolsallpass.md",
@@ -1742,7 +1742,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/evaluations/evaluation/computesirimetrics(into:).json": {
       "file_path": "documentation/Evaluations/evaluation/computesirimetrics(into).md",
-      "hash": "4c21e1b410e5134abe4a7186d3c10d6d36463d9b4debf7c5fc616bf74e3beb96"
+      "hash": "a170436d6b28715ca200494837a878913d1260aa0b6d2aed9968307f6eb58e54"
     },
     "https://developer.apple.com/tutorials/data/documentation/evaluations/evaluation/dataset.json": {
       "file_path": "documentation/Evaluations/evaluation/dataset.md",
@@ -2106,15 +2106,15 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/evaluations/metric/foundentitiesallpass.json": {
       "file_path": "documentation/Evaluations/metric/foundentitiesallpass.md",
-      "hash": "83db69cf0241506243000f8cccca793d298a684ea42db88db484f505b31bb923"
+      "hash": "5a0b1c7bc602eccdade86b5ee557ee5e4c6fca2dffc24030f4e89e93ba4e128c"
     },
     "https://developer.apple.com/tutorials/data/documentation/evaluations/metric/foundentitiespass.json": {
       "file_path": "documentation/Evaluations/metric/foundentitiespass.md",
-      "hash": "7c65966d095237f8a1ffc6877548f9a966732722817de5f00b3a1a24ffaa060f"
+      "hash": "d4bd45335ed2c7c7c04a9f4ddb6e728b711cfd78744c400f59a34de5824466a5"
     },
     "https://developer.apple.com/tutorials/data/documentation/evaluations/metric/foundentitiespercentagepass.json": {
       "file_path": "documentation/Evaluations/metric/foundentitiespercentagepass.md",
-      "hash": "4c5f74cf3d359a19e2e6756bf323994c56b28f391199b96854fbdc110d869dbc"
+      "hash": "cc5dcc43b670df06ba2536896a0f7bcd285b54f91ee1316dca8e2fa7d64c91df"
     },
     "https://developer.apple.com/tutorials/data/documentation/evaluations/metric/ignore(rationale:).json": {
       "file_path": "documentation/Evaluations/metric/ignore(rationale).md",
@@ -2126,15 +2126,15 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/evaluations/metric/intentsallpass.json": {
       "file_path": "documentation/Evaluations/metric/intentsallpass.md",
-      "hash": "cf5b9cbde0635b8e5becde8771af2ab8bb2d06d078e23763a7b958621e16d50f"
+      "hash": "126c965a4cba3d04a0517405ead85193fc66f93bee1b2dd78b78d943fb310f54"
     },
     "https://developer.apple.com/tutorials/data/documentation/evaluations/metric/intentspass.json": {
       "file_path": "documentation/Evaluations/metric/intentspass.md",
-      "hash": "c3d49fc0ac12e96b81bd32334b2623093e63bf1ab643608ade8a82eff233eb3d"
+      "hash": "7a2b362e46752606cd027cbb981214854e5deb2503c38c422af535748b7215a2"
     },
     "https://developer.apple.com/tutorials/data/documentation/evaluations/metric/intentspercentagepass.json": {
       "file_path": "documentation/Evaluations/metric/intentspercentagepass.md",
-      "hash": "e8db7662efb9e85a8fa71409979ce8c4490ca1ee379d9bfc0da59d98d6e7c488"
+      "hash": "d058c83917ed3f59c3ab00b514f2947f5dd15cfd0288a175eee098c00536d107"
     },
     "https://developer.apple.com/tutorials/data/documentation/evaluations/metric/metricdescription.json": {
       "file_path": "documentation/Evaluations/metric/metricdescription.md",
@@ -2146,15 +2146,15 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/evaluations/metric/onscreenentitiesallpass.json": {
       "file_path": "documentation/Evaluations/metric/onscreenentitiesallpass.md",
-      "hash": "6a76d8f307b5a937c50ffd941b01ae404fa4fb16d5e6225e3b2adb9fbafbad8a"
+      "hash": "34281973dbe41f8f7f960fd3e10e69f381f68fed7e284d0f02a8245ff1f3caa2"
     },
     "https://developer.apple.com/tutorials/data/documentation/evaluations/metric/onscreenentitiespass.json": {
       "file_path": "documentation/Evaluations/metric/onscreenentitiespass.md",
-      "hash": "a5c20e273e5a5f92a80b432132ab2db232b8fef8bc122384ccf18350bd10fcd1"
+      "hash": "0985a9f1da6f1fd2838770e6a67c55b125509c992a1cd644a53b33c1b27eae65"
     },
     "https://developer.apple.com/tutorials/data/documentation/evaluations/metric/onscreenentitiespercentagepass.json": {
       "file_path": "documentation/Evaluations/metric/onscreenentitiespercentagepass.md",
-      "hash": "385a06577679b57270d4f31a16a9a2fc3969c11f1b61a63bbf103facf915da51"
+      "hash": "8ca616c13d4049d68f915a332ff8421d52fa525324a72322512242f0b83dc44e"
     },
     "https://developer.apple.com/tutorials/data/documentation/evaluations/metric/passing(rationale:).json": {
       "file_path": "documentation/Evaluations/metric/passing(rationale).md",
@@ -2170,23 +2170,23 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/evaluations/metric/siriresponseallpass.json": {
       "file_path": "documentation/Evaluations/metric/siriresponseallpass.md",
-      "hash": "5e803f5ab52e92860233ae72408b1cbdcdcd3708e247a4098368455445b91c60"
+      "hash": "5aa2edcee52330dbb23f9f741767390be212b1dcfcb1aca7c0b0919f48f69e47"
     },
     "https://developer.apple.com/tutorials/data/documentation/evaluations/metric/siriresponsepass.json": {
       "file_path": "documentation/Evaluations/metric/siriresponsepass.md",
-      "hash": "c8dea8f9b24268c7976d3aabb20a60125061836a4db5a3d80b317145bc08abb8"
+      "hash": "558fdb27e479a86044fea5ae99b06897402e506b537f8c7bfc6f4ccd42adb3d6"
     },
     "https://developer.apple.com/tutorials/data/documentation/evaluations/metric/siriresponsepercentagepass.json": {
       "file_path": "documentation/Evaluations/metric/siriresponsepercentagepass.md",
-      "hash": "80d82c07bc658bee277829d60f73e37397c37ce54e2b936aca073a92596ef8b1"
+      "hash": "eb2f2ce65a4edb15a0471849b665cd6f6d9ce3320b120d5aae3320e1abbf352c"
     },
     "https://developer.apple.com/tutorials/data/documentation/evaluations/metric/skillsloadedallpass.json": {
       "file_path": "documentation/Evaluations/metric/skillsloadedallpass.md",
-      "hash": "54c84551ec6d64d8fe2224a9588db8cb2df316d956e5783c25890e9c9b63d01a"
+      "hash": "9d8906ff7dc211d454f19cd5072d755f13e4587bbc72fc76d38067edd24e77f0"
     },
     "https://developer.apple.com/tutorials/data/documentation/evaluations/metric/skillsloadedpass.json": {
       "file_path": "documentation/Evaluations/metric/skillsloadedpass.md",
-      "hash": "3e344e92efccf7602ea5f328c6e4d75927b96933e5826c8a4b4696006a14cd46"
+      "hash": "683d5fe5e72c43313ae157368e2cf4774ca2924b89a9a5ab52051a628c1fa6b8"
     },
     "https://developer.apple.com/tutorials/data/documentation/evaluations/metric/toolsallpass.json": {
       "file_path": "documentation/Evaluations/metric/toolsallpass.md",

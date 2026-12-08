@@ -22,6 +22,10 @@ class CPVoiceControlTemplate
 @interface CPVoiceControlTemplate : CPTemplate
 ```
 
+## Mentions
+
+- [Configuring your app’s navigation bar content](./configuring-your-apps-navigation-bar-content.md)
+
 ## Overview
 
 CarPlay navigation apps must show a voice control indicator during audio input by presenting a voice control template. When creating the template, provide one or more [`CPVoiceControlState`](./cpvoicecontrolstate.md) objects. To switch between states, call the [`activateVoiceControlState(withIdentifier:)`](./cpvoicecontroltemplate/activatevoicecontrolstate%28withidentifier%29.md) method.
@@ -62,6 +66,8 @@ CarPlay navigation apps must show a voice control indicator during audio input b
 - [NSCoding](../Foundation/nscoding.md)
 - [NSObjectProtocol](../ObjectiveC/nsobjectprotocol.md)
 - [NSSecureCoding](../Foundation/nssecurecoding.md)
+- [Sendable](../Swift/sendable.md)
+- [SendableMetatype](../Swift/sendablemetatype.md)
 
 ## See Also
 

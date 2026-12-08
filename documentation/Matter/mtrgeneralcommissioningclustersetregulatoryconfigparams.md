@@ -30,7 +30,9 @@ class MTRGeneralCommissioningClusterSetRegulatoryConfigParams
 - [var countryCode: String](./mtrgeneralcommissioningclustersetregulatoryconfigparams/countrycode.md)
 - [var newRegulatoryConfig: NSNumber](./mtrgeneralcommissioningclustersetregulatoryconfigparams/newregulatoryconfig.md)
 - [var serverSideProcessingTimeout: NSNumber?](./mtrgeneralcommissioningclustersetregulatoryconfigparams/serversideprocessingtimeout.md)
+  Controls how much time, in seconds, we will allow for the server to process the command.
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrgeneralcommissioningclustersetregulatoryconfigparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 
 ## Relationships
 

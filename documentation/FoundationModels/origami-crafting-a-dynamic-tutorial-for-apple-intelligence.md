@@ -372,19 +372,13 @@ Origami also draws on other parts of the Foundation Models framework, like tool 
 
 ## See Also
 
-### Dynamic profiles
+### Dynamic sessions
 - [Composing dynamic sessions with instructions and profiles](./composing-dynamic-sessions-with-instructions-and-profiles.md)
   Adapt sessions dynamically at runtime by loading instructions and tools based on the state of your app.
-- [protocol DynamicInstructions](./dynamicinstructions.md)
-  A type that represents dynamic instructions.
-- [struct DynamicInstructionsForEach](./dynamicinstructionsforeach.md)
-  Dynamic instructions that produce content for each element of a collection.
 - [LanguageModelSession.DynamicProfile](./languagemodelsession/dynamicprofile.md)
   A dynamic profile that contains one or more profiles.
-- [LanguageModelSession.DynamicProfileModifier](./languagemodelsession/dynamicprofilemodifier.md)
-  A protocol for creating reusable wrappers around dynamic profile content.
-- [LanguageModelSession.Profile](./languagemodelsession/profile.md)
-  A profile that contains dynamic instructions.
+- [protocol DynamicInstructions](./dynamicinstructions.md)
+  A type that represents dynamic instructions.
 
 
 ---

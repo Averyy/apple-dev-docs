@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Cancel commissioning for the given node id.  This will shut down any existing commissioning session for that node id.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+

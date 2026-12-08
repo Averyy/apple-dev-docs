@@ -43,8 +43,6 @@ The default implementation is `true`
   A natural language description of when and how to use the tool.
 - [var parameters: GenerationSchema](./parameters.md)
   A schema for the parameters this tool accepts.
-- [typealias SessionProperty](./sessionproperty.md)
-  A property wrapper that provides access to a session property from within a tool.
 
 
 ---

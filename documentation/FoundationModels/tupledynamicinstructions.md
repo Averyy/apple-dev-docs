@@ -37,12 +37,12 @@ struct TupleDynamicInstructions<each Content> where repeat each Content : Dynami
 ### Building dynamic instructions
 - [struct DynamicInstructionsBuilder](./dynamicinstructionsbuilder.md)
   A result builder that combines tools and other content into dynamic instructions.
-- [struct EmptyDynamicInstructions](./emptydynamicinstructions.md)
-  An empty dynamic instructions type.
-- [struct ConditionalDynamicInstructions](./conditionaldynamicinstructions.md)
-  A dynamic instructions type that conditionally selects between two conditions.
 - [struct AnyDynamicInstructions](./anydynamicinstructions.md)
   A dynamic instructions type that’s type-erased.
+- [struct ConditionalDynamicInstructions](./conditionaldynamicinstructions.md)
+  A dynamic instructions type that conditionally selects between two conditions.
+- [struct EmptyDynamicInstructions](./emptydynamicinstructions.md)
+  An empty dynamic instructions type.
 
 
 ---

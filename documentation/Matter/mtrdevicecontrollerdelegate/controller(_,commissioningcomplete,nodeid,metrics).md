@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Notify the delegate when commissioning is completed.
+
 **Availability**:
 - iOS 17.6+ - Deprecated in 27.0
 - iPadOS 17.6+ - Deprecated in 27.0
@@ -22,6 +24,16 @@ optional func controller(_ controller: MTRDeviceController, commissioningComplet
 ```objc
 - (void) controller:(MTRDeviceController *) controller commissioningComplete:(NSError *) error nodeID:(NSNumber *) nodeID metrics:(MTRMetrics *) metrics;
 ```
+
+## Discussion
+
+Exactly one of error and nodeID will be nil.
+
+If nodeID is not nil, then it represents the node id the node was assigned, as encoded in its operational certificate.
+
+The metrics object contains information corresponding to the commissioning session.
+
+This selector will not be used if controller:commissioningComplete:nodeID:metrics:context: is supported.
 
 
 ---

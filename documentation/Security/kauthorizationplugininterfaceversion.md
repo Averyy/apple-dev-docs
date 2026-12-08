@@ -4,6 +4,8 @@
 **Kind**: case  
 **Role**: Enumeration Case
 
+The version of the interface implemented by the plug-in.
+
 **Availability**:
 - Mac Catalyst 13.0+
 - macOS 10.0+

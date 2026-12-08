@@ -4,6 +4,8 @@
 **Kind**: property  
 **Role**: Instance Property
 
+If this specific path resulted in an error, the error (in the MTRInteractionErrorDomain or MTRErrorDomain) that corresponds to this path.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

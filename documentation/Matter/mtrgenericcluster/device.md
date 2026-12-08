@@ -4,6 +4,8 @@
 **Kind**: property  
 **Role**: Instance Property
 
+The device this cluster object is associated with.
+
 **Availability**:
 - iOS 17.4+
 - iPadOS 17.4+

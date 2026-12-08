@@ -23,15 +23,9 @@ typealias SessionProperty = LanguageModelSession.SessionProperty
 
 ## See Also
 
-### Implementing a dynamic profile
-- [var body: Self.Body](./body-swift.property.md)
-  The content of the dynamic profile.
-- [associatedtype Body : LanguageModelSession.DynamicProfile](./body-swift.associatedtype.md)
-  The type of dynamic profile that represent this profile.
-- [LanguageModelSession.DynamicProfile.DynamicProfile](./dynamicprofile.md)
-  The dynamic profile type that a dynamic profile’s body composes.
-- [LanguageModelSession.DynamicProfile.Profile](./profile.md)
-  The profile type that a dynamic profile activates.
+### Accessing session state
+- [LanguageModelSession.DynamicProfile.SessionBinding](./sessionbinding.md)
+- [LanguageModelSession.DynamicProfile.SessionState](./sessionstate.md)
 
 
 ---

@@ -46,6 +46,14 @@ Comparing dictionaries this way includes comparing (normally) hidden implementat
 
 > **Complexity**: O(1)
 
+## See Also
+
+### Comparing Dictionaries
+- [static func == ([Key : Value], [Key : Value]) -> Bool](./eqeq%28_,_%29.md)
+  Returns a Boolean value indicating whether two values are equal.
+- [static func != (borrowing Self, borrowing Self) -> Bool](./noteq%28_,_%29.md)
+  Returns a Boolean value indicating whether two values are not equal.
+
 
 ---
 

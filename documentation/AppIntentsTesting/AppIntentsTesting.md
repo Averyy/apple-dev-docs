@@ -66,6 +66,8 @@ The [App Intents](../AppIntents/AppIntents.md) framework allows you to integrate
   An entity expectation that checks an app entity as the caller passed it, before any query runs.
 - [protocol ResolvableIntentValueExpectation](./resolvableintentvalueexpectation.md)
   A value expectation that checks a value as the caller passed it, before any query runs.
+- [protocol TransientAppEntityExpectationProviding](./transientappentityexpectationproviding.md)
+  A value expectation that checks a transient app entity’s type and, optionally, its property values.
 ### Structures
 - [struct AppEntityExpectation](./appentityexpectation.md)
   An expectation that checks an app entity’s type, its property values, and, optionally, its instance identifier.
@@ -79,8 +81,14 @@ The [App Intents](../AppIntents/AppIntents.md) framework allows you to integrate
   A value expectation that checks a value of any convertible type against a predicate.
 - [struct PrimitiveExpectation](./primitiveexpectation.md)
   A value expectation that checks whether a value is present or whether its string content matches.
+- [struct ResolvableTransientAppEntityExpectation](./resolvabletransientappentityexpectation.md)
+  An expectation that checks a transient app entity’s type and property values as the caller passed them.
 - [struct SkillDefinition](./skilldefinition.md)
   A definition that identifies one of an app’s skills by the app’s bundle identifier and the skill’s name.
+- [struct TransientAppEntityExpectation](./transientappentityexpectation.md)
+  An expectation that checks a transient app entity’s type and property values, including properties that hold an entity checked by an [`AppEntityExpectation`](./appentityexpectation.md).
+- [struct TransientAppEntityExpectationCallable](./transientappentityexpectationcallable.md)
+  A value that you call with labeled property expectations to create a transient app entity expectation.
 
 
 ---

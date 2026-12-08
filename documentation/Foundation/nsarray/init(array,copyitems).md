@@ -56,6 +56,8 @@ The [`copy(with:)`](../nscopying/copy%28with%29.md) method performs a shallow co
   Initializes a newly allocated array by placing in it the objects contained in a given array.
 - [convenience init?(contentsOfFile: String)](./init%28contentsoffile%29.md)
   Initializes a newly allocated array with the contents of the file specified by a given path.
+- [convenience init?(contentsOf: URL)](./init%28contentsof%29.md)
+  Initializes a newly allocated array with the contents of the location specified by a given URL.
 - [init(objects: UnsafePointer<AnyObject>?, count: Int)](./init%28objects,count%29-5odxv.md)
   Initializes a newly allocated array to include a given number of objects from a given C array.
 

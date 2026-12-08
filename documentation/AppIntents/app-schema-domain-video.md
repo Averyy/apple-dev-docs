@@ -7,7 +7,7 @@ Make your video app’s actions available to Apple Intelligence and Siri by adop
 
 ## Overview
 
-The `.video` domain defines app schemas that provide a structured representation for common video playback actions and content. Apply schemas in the `.video` domain to make your app’s video functionality available to Apple Intelligence and Siri. Each schema defines the requirements for intents, parameters, and results so people get a consistent experience across video apps. For example, a person can play a show with the same phrases on different apps that support the [`playContent`](./appschema/videointent/playcontent.md) schema.
+The `.video` domain defines app schemas that provide a structured representation for common video playback actions and content. Apply schemas in the `.video` domain to make your app’s video functionality available to Apple Intelligence and Siri. The [Media Intents](../MediaIntents/MediaIntents.md) framework provides the types that describe a person’s video search and playback request. Your app receives these types, finds matching video content, and returns app entities by implementing a type that adopts the [`IntentValueQuery`](./intentvaluequery.md) protocol. Each schema defines the requirements for intents, parameters, and results so people get a consistent experience across video apps. For example, a person can play a show with the same phrases on different apps that support the [`playContent`](./appschema/videointent/playcontent.md) schema.
 
 This table maps example phrases that apply to each schema:
 

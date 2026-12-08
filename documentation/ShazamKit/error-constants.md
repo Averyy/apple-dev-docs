@@ -32,6 +32,7 @@ Error code constants for framework operations.
 ## See Also
 
 ### Inspecting an error
+- [static var errorDomain: String](./sherror/errordomain.md)
 - [SHError.Code](./sherror/code.md)
   Codes for the errors that Shazam produces.
 

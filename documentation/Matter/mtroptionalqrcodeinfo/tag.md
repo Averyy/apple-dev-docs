@@ -4,6 +4,8 @@
 **Kind**: property  
 **Role**: Instance Property
 
+The vendor-specific TLV tag number for this information item.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -23,6 +25,10 @@ var tag: NSNumber { get }
 ```objc
 @property (nonatomic, copy, readonly) NSNumber * tag;
 ```
+
+## Discussion
+
+Vendor-specific elements have tags in the range 0x80 - 0xFF.
 
 
 ---

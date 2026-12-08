@@ -35,6 +35,7 @@ class MTRUnitTestingClusterTestStructArrayArgumentResponseParams
 - [var arg5: NSNumber](./mtrunittestingclusterteststructarrayargumentresponseparams/arg5.md)
 - [var arg6: NSNumber](./mtrunittestingclusterteststructarrayargumentresponseparams/arg6.md)
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrunittestingclusterteststructarrayargumentresponseparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 
 ## Relationships
 

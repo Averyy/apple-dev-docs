@@ -19,6 +19,13 @@
 var systemEpoch: SuspendingClock.Instant { get }
 ```
 
+## See Also
+
+### Accessing Points in Time
+- [static var now: SuspendingClock.Instant](./now-swift.type.property.md)
+  The current instant accounting for machine suspension.
+- [SuspendingClock.Instant](./instant.md)
+
 
 ---
 

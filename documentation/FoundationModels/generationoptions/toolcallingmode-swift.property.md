@@ -26,8 +26,6 @@ var toolCallingMode: GenerationOptions.ToolCallingMode?
 ### Configuring options
 - [var temperature: Double?](./temperature.md)
   A value that influences the confidence of the model’s response.
-- [var sampling: GenerationOptions.SamplingMode?](./sampling.md)
-  A sampling strategy for how the model picks tokens when generating a response.
 - [var samplingMode: GenerationOptions.SamplingMode?](./samplingmode-swift.property.md)
   A sampling strategy for how the model picks tokens when generating a response.
 - [GenerationOptions.SamplingMode](./samplingmode-swift.struct.md)
@@ -36,6 +34,8 @@ var toolCallingMode: GenerationOptions.ToolCallingMode?
   A value that describes how the model uses tools.
 - [var maximumResponseTokens: Int?](./maximumresponsetokens.md)
   The maximum number of tokens the model is allowed to produce in its response.
+- [var sampling: GenerationOptions.SamplingMode?](./sampling.md)
+  A sampling strategy for how the model picks tokens when generating a response.
 
 
 ---

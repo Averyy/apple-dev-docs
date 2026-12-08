@@ -27,6 +27,7 @@ class MTRCluster
 
 ### Instance Properties
 - [endpointID](./mtrcluster/endpointid.md)
+  The endpoint this cluster lives on.
 
 ## Relationships
 

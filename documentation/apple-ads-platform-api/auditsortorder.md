@@ -27,9 +27,9 @@ The `AuditSortOrder` controls the direction of a sort directive in an [`AuditQue
 ## See Also
 
 - [type AuditEventType](./auditeventtype.md)
-  Enumeration of change operation types in change history, used in audit summary objects, change detail objects, and query filters.
+  Enumeration of change operation types in change history.
 - [type AuditOperator](./auditoperator.md)
-  Enumeration of comparison operators supported in audit filter conditions for change history queries.
+  Enumeration of supported operators.
 - [type AuditUserType](./auditusertype.md)
   Enumeration of actor categories in change history records.
 

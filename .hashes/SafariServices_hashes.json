@@ -42,7 +42,7 @@
     },
     "https://developer.apple.com/documentation/safariservices/building-and-testing-a-safari-web-extension": {
       "file_path": "documentation/SafariServices/building-and-testing-a-safari-web-extension.md",
-      "hash": "f40780722f3d132eff3d86f8850f8a6bf3f74564b39a119d20455be773010736"
+      "hash": "ebeaa5c14b4bb15a73de00b893c3a6c3e97ea5de39123189943dcb4dd79584e1"
     },
     "https://developer.apple.com/documentation/safariservices/converting-a-legacy-safari-extension-to-a-safari-app-extension": {
       "file_path": "documentation/SafariServices/converting-a-legacy-safari-extension-to-a-safari-app-extension.md",
@@ -58,7 +58,7 @@
     },
     "https://developer.apple.com/documentation/safariservices/creating-a-safari-web-extension": {
       "file_path": "documentation/SafariServices/creating-a-safari-web-extension.md",
-      "hash": "e18bf2804fa5fa8d69d58f96f79f40f082c503b76b837a81cf85075f5c231dc4"
+      "hash": "178e0539348dbb3036b50ed23c9bfe8299ad9e418df471b1cd36c4d985c5bd0b"
     },
     "https://developer.apple.com/documentation/safariservices/creating-safari-web-inspector-extensions": {
       "file_path": "documentation/SafariServices/creating-safari-web-inspector-extensions.md",
@@ -70,7 +70,7 @@
     },
     "https://developer.apple.com/documentation/safariservices/developing-a-safari-web-extension": {
       "file_path": "documentation/SafariServices/developing-a-safari-web-extension.md",
-      "hash": "8d4df7703ba16ff0ac59cb3eb001e9e5c78d084ba58c2b8bf354522116d1edf0"
+      "hash": "c0adddeaa110c72f9cf72ad5b08e137549248de8fe521b650b21d8559029c6ae"
     },
     "https://developer.apple.com/documentation/safariservices/distributing-your-safari-web-extension": {
       "file_path": "documentation/SafariServices/distributing-your-safari-web-extension.md",
@@ -106,7 +106,7 @@
     },
     "https://developer.apple.com/documentation/safariservices/modernizing-safari-web-extensions": {
       "file_path": "documentation/SafariServices/modernizing-safari-web-extensions.md",
-      "hash": "2a3e0ef532341600eb5aadf67ce1a59b50e365add0a5e564251eea22df36dc38"
+      "hash": "2526fabdc947abac2ec89901172b94954878351cfd8869534b118e4490099a15"
     },
     "https://developer.apple.com/documentation/safariservices/optimizing-your-web-extension-for-safari": {
       "file_path": "documentation/SafariServices/optimizing-your-web-extension-for-safari.md",
@@ -146,7 +146,7 @@
     },
     "https://developer.apple.com/documentation/safariservices/safari-web-extensions": {
       "file_path": "documentation/SafariServices/safari-web-extensions.md",
-      "hash": "c99392af5c8bbb79aab73790e05a11884ff0e6723dbd1ac38e7dfdb1a8a4c128"
+      "hash": "cd112d75871a2f52c7820123d475ffdfa6fa54da6bcda41d697ae5f978109c1f"
     },
     "https://developer.apple.com/documentation/safariservices/setting-safari-app-extension-feature-keys": {
       "file_path": "documentation/SafariServices/setting-safari-app-extension-feature-keys.md",
@@ -1162,7 +1162,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/safariservices/building-and-testing-a-safari-web-extension.json": {
       "file_path": "documentation/SafariServices/building-and-testing-a-safari-web-extension.md",
-      "hash": "f40780722f3d132eff3d86f8850f8a6bf3f74564b39a119d20455be773010736"
+      "hash": "ebeaa5c14b4bb15a73de00b893c3a6c3e97ea5de39123189943dcb4dd79584e1"
     },
     "https://developer.apple.com/tutorials/data/documentation/safariservices/converting-a-legacy-safari-extension-to-a-safari-app-extension.json": {
       "file_path": "documentation/SafariServices/converting-a-legacy-safari-extension-to-a-safari-app-extension.md",
@@ -1178,7 +1178,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/safariservices/creating-a-safari-web-extension.json": {
       "file_path": "documentation/SafariServices/creating-a-safari-web-extension.md",
-      "hash": "e18bf2804fa5fa8d69d58f96f79f40f082c503b76b837a81cf85075f5c231dc4"
+      "hash": "178e0539348dbb3036b50ed23c9bfe8299ad9e418df471b1cd36c4d985c5bd0b"
     },
     "https://developer.apple.com/tutorials/data/documentation/safariservices/creating-safari-web-inspector-extensions.json": {
       "file_path": "documentation/SafariServices/creating-safari-web-inspector-extensions.md",
@@ -1190,7 +1190,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/safariservices/developing-a-safari-web-extension.json": {
       "file_path": "documentation/SafariServices/developing-a-safari-web-extension.md",
-      "hash": "8d4df7703ba16ff0ac59cb3eb001e9e5c78d084ba58c2b8bf354522116d1edf0"
+      "hash": "c0adddeaa110c72f9cf72ad5b08e137549248de8fe521b650b21d8559029c6ae"
     },
     "https://developer.apple.com/tutorials/data/documentation/safariservices/distributing-your-safari-web-extension.json": {
       "file_path": "documentation/SafariServices/distributing-your-safari-web-extension.md",
@@ -1226,7 +1226,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/safariservices/modernizing-safari-web-extensions.json": {
       "file_path": "documentation/SafariServices/modernizing-safari-web-extensions.md",
-      "hash": "2a3e0ef532341600eb5aadf67ce1a59b50e365add0a5e564251eea22df36dc38"
+      "hash": "2526fabdc947abac2ec89901172b94954878351cfd8869534b118e4490099a15"
     },
     "https://developer.apple.com/tutorials/data/documentation/safariservices/optimizing-your-web-extension-for-safari.json": {
       "file_path": "documentation/SafariServices/optimizing-your-web-extension-for-safari.md",
@@ -1266,7 +1266,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/safariservices/safari-web-extensions.json": {
       "file_path": "documentation/SafariServices/safari-web-extensions.md",
-      "hash": "c99392af5c8bbb79aab73790e05a11884ff0e6723dbd1ac38e7dfdb1a8a4c128"
+      "hash": "cd112d75871a2f52c7820123d475ffdfa6fa54da6bcda41d697ae5f978109c1f"
     },
     "https://developer.apple.com/tutorials/data/documentation/safariservices/setting-safari-app-extension-feature-keys.json": {
       "file_path": "documentation/SafariServices/setting-safari-app-extension-feature-keys.md",

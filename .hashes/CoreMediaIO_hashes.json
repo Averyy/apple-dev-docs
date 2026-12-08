@@ -2,7 +2,7 @@
   "hashes": {
     "https://developer.apple.com/documentation/CoreMediaIO": {
       "file_path": "documentation/CoreMediaIO/CoreMediaIO.md",
-      "hash": "3e4e0ae3a24323f886ce5973c36107cd263e9b94575404979b1096d419718161"
+      "hash": "70beed60d201f8c15b83d5c677ebf3c56abdf177ebe4e1d478736df93f92bdd8"
     },
     "https://developer.apple.com/documentation/coremediaio/cmioavcdevicetype-constants": {
       "file_path": "documentation/CoreMediaIO/cmioavcdevicetype-constants.md",
@@ -1154,11 +1154,11 @@
     },
     "https://developer.apple.com/documentation/coremediaio/cmiosamplebuffer-discontinuity-flag-constants": {
       "file_path": "documentation/CoreMediaIO/cmiosamplebuffer-discontinuity-flag-constants.md",
-      "hash": "0c76adf440af4a76e8abd9a3c9986b7963edd3c0e103767be7942b0b96ae6738"
+      "hash": "ec85cc713275be28910b700e4b2b880dc4c50844d0f893ab87e8e14744f5c06b"
     },
     "https://developer.apple.com/documentation/coremediaio/cmiosamplebuffer-no-data-event-constants": {
       "file_path": "documentation/CoreMediaIO/cmiosamplebuffer-no-data-event-constants.md",
-      "hash": "5435cc4b2fe98639c36098d794ea806aac2ad67165d968f07f18f2aeecde53bb"
+      "hash": "cc392b46f63da0989ad55a2a542f4fb6adf63ed94fa296fde99822fef889e4f3"
     },
     "https://developer.apple.com/documentation/coremediaio/cmiosamplebufferattachment-constants": {
       "file_path": "documentation/CoreMediaIO/cmiosamplebufferattachment-constants.md",
@@ -2406,103 +2406,103 @@
     },
     "https://developer.apple.com/documentation/coremediaio/kcmiosamplebufferdiscontinuityflag_bufferoverrun": {
       "file_path": "documentation/CoreMediaIO/kcmiosamplebufferdiscontinuityflag_bufferoverrun.md",
-      "hash": "6b951c540a26280d1cad44e62ee80a255652942efd5f9e1f790bde9c007082c7"
+      "hash": "69f71385f0640e3f5ac31d6e2234bcc593e36e067065c6341b830c574e8cba63"
     },
     "https://developer.apple.com/documentation/coremediaio/kcmiosamplebufferdiscontinuityflag_clientsyncdiscontinuity": {
       "file_path": "documentation/CoreMediaIO/kcmiosamplebufferdiscontinuityflag_clientsyncdiscontinuity.md",
-      "hash": "ab3b5c4c564c7191c10de02534411e8a3452bd0ff1725856afc9973f74d01427"
+      "hash": "5f84f3d2015d36b42bdb3ff1f3ec5a8ed5bb9b6d0bc8405b199cd2b2ba43a9d9"
     },
     "https://developer.apple.com/documentation/coremediaio/kcmiosamplebufferdiscontinuityflag_codecsettingschanged": {
       "file_path": "documentation/CoreMediaIO/kcmiosamplebufferdiscontinuityflag_codecsettingschanged.md",
-      "hash": "e3de198877a468a211a7630d0d995c59dcb7430e2a3efde89f1192c23ee13ff5"
+      "hash": "7e83a7e3a39c543069f823b83f5fabd81b37a7a24b2c6392e1564d6e3c5a151a"
     },
     "https://developer.apple.com/documentation/coremediaio/kcmiosamplebufferdiscontinuityflag_dataformatchanged": {
       "file_path": "documentation/CoreMediaIO/kcmiosamplebufferdiscontinuityflag_dataformatchanged.md",
-      "hash": "920b61998efc4c7dd47527d44c28e6910107a69f455f102b0fb7afb58156d9f4"
+      "hash": "b76fe8e17a4719075cb82a0ada6df90437b8a9f3b9b0c3059dc60f816161f0d9"
     },
     "https://developer.apple.com/documentation/coremediaio/kcmiosamplebufferdiscontinuityflag_datawasdropped": {
       "file_path": "documentation/CoreMediaIO/kcmiosamplebufferdiscontinuityflag_datawasdropped.md",
-      "hash": "1a8e602c66addc38eaaf14515a39ce20f284e80de1d168b23be1d7e117d8b92e"
+      "hash": "132fc6729552eaf15ad1a36ca6a3d2e72e96755ba227820879797dc9917b91d3"
     },
     "https://developer.apple.com/documentation/coremediaio/kcmiosamplebufferdiscontinuityflag_datawasflushed": {
       "file_path": "documentation/CoreMediaIO/kcmiosamplebufferdiscontinuityflag_datawasflushed.md",
-      "hash": "5280a9702f585dc05a790de5d7afbbbfa61eb8171c5850e71471027dec3eb012"
+      "hash": "1d2d17b17d5f50bc981aa124adfc990a58fdca9f2119d1bfebe943955174bc3a"
     },
     "https://developer.apple.com/documentation/coremediaio/kcmiosamplebufferdiscontinuityflag_discontinuityindts": {
       "file_path": "documentation/CoreMediaIO/kcmiosamplebufferdiscontinuityflag_discontinuityindts.md",
-      "hash": "1212318bce0094c24f87f12b10a560b25464ee3875a5a6ee3f1cea2b22678d24"
+      "hash": "f1e0d0dd1d47c0ea8123c05463d29c1b4bdc629a6bc7991a1253a3f771c4a8f4"
     },
     "https://developer.apple.com/documentation/coremediaio/kcmiosamplebufferdiscontinuityflag_durationwasextended": {
       "file_path": "documentation/CoreMediaIO/kcmiosamplebufferdiscontinuityflag_durationwasextended.md",
-      "hash": "8f1c6f0917fa6e0ea9f26826c38ae2afc60bb439d538fe6d71075c07076acc0c"
+      "hash": "d5648d78b378618935598172deb33f521dbf81cb6674ae02d8bf407d30721d29"
     },
     "https://developer.apple.com/documentation/coremediaio/kcmiosamplebufferdiscontinuityflag_malformeddata": {
       "file_path": "documentation/CoreMediaIO/kcmiosamplebufferdiscontinuityflag_malformeddata.md",
-      "hash": "5834de1886472d9d3d5a32b9da496a70ac6d4e8b0bae1ef04109e3ec119eda02"
+      "hash": "933463609ba07bec32717eb00ccc3a43b27c4d1af2bfb450b55d16ddd5269324"
     },
     "https://developer.apple.com/documentation/coremediaio/kcmiosamplebufferdiscontinuityflag_nodatamarker": {
       "file_path": "documentation/CoreMediaIO/kcmiosamplebufferdiscontinuityflag_nodatamarker.md",
-      "hash": "e094fcb2e1035fe92c34e9d6fb9faf0d6bf91790397f1893725454b1f5f3a3de"
+      "hash": "02618502ef1711b16099f8d535f2cf115d7a82086583ef12dbe8972a91c20cd2"
     },
     "https://developer.apple.com/documentation/coremediaio/kcmiosamplebufferdiscontinuityflag_packeterror": {
       "file_path": "documentation/CoreMediaIO/kcmiosamplebufferdiscontinuityflag_packeterror.md",
-      "hash": "04aca54d81b784685df56e933611884826fb10a00ae2899eba846f5bc8bfc30b"
+      "hash": "ad8c837a88cb09df83f0dbad072a7b9c0b00bcbbe6161d7b99e1b9466842bbd1"
     },
     "https://developer.apple.com/documentation/coremediaio/kcmiosamplebufferdiscontinuityflag_relatedtodiscontinuity": {
       "file_path": "documentation/CoreMediaIO/kcmiosamplebufferdiscontinuityflag_relatedtodiscontinuity.md",
-      "hash": "cde5824f1b6ae1dbfe9a82668f01bd7cf142e229ad96429ef4a34c385ed37fff"
+      "hash": "8d37a2e3501a92e1d09cd1ffdd625d9252433c5482e0a2b88bd2eb0680450bf5"
     },
     "https://developer.apple.com/documentation/coremediaio/kcmiosamplebufferdiscontinuityflag_sleepwakecycle": {
       "file_path": "documentation/CoreMediaIO/kcmiosamplebufferdiscontinuityflag_sleepwakecycle.md",
-      "hash": "5c93f9dee8f25826630d0f64da5cbc50e327c7c1777a7b0de8e71d0e8abc7ab4"
+      "hash": "922bb460d606c7415c5f3cda095871a3bdfd517db4a3df95b59a34c690f21452"
     },
     "https://developer.apple.com/documentation/coremediaio/kcmiosamplebufferdiscontinuityflag_streamdiscontinuity": {
       "file_path": "documentation/CoreMediaIO/kcmiosamplebufferdiscontinuityflag_streamdiscontinuity.md",
-      "hash": "4485957c10a9242ca36c78f45a9a50fdec27e129a214fd4250a40919442647cf"
+      "hash": "9782c75141ad00e2609b141002eb1c112dc9fd4c165ebeead3aa05e0938cdde4"
     },
     "https://developer.apple.com/documentation/coremediaio/kcmiosamplebufferdiscontinuityflag_timecodediscontinuity": {
       "file_path": "documentation/CoreMediaIO/kcmiosamplebufferdiscontinuityflag_timecodediscontinuity.md",
-      "hash": "f2f30a27af190c1b05ae1a646b71ec42f6bb8d13bc89d269044df8acc65ad103"
+      "hash": "2bd7914ec1c173b4a103b89fabb34012be5d35f4d70d18b42a30d58be4bc803b"
     },
     "https://developer.apple.com/documentation/coremediaio/kcmiosamplebufferdiscontinuityflag_timingreferencejumped": {
       "file_path": "documentation/CoreMediaIO/kcmiosamplebufferdiscontinuityflag_timingreferencejumped.md",
-      "hash": "eb766a614bc68eee89384bfb800120498108e725c8258d97105e995ba0558eab"
+      "hash": "a4dcbc2b624e9579a7531dba9f9bbe50c1a2d3f2d7351a353c1c76760a3c79de"
     },
     "https://developer.apple.com/documentation/coremediaio/kcmiosamplebufferdiscontinuityflag_trickplay": {
       "file_path": "documentation/CoreMediaIO/kcmiosamplebufferdiscontinuityflag_trickplay.md",
-      "hash": "565fc2ede36bdd8b2ce6ec2e49eb33ad7ba4e1f6dac7f4525f74b77d2ef16796"
+      "hash": "db2b82690142281a418e465a0e7ba7f40ec14e3a413ca16373f657395aa604db"
     },
     "https://developer.apple.com/documentation/coremediaio/kcmiosamplebufferdiscontinuityflag_unknowndiscontinuity": {
       "file_path": "documentation/CoreMediaIO/kcmiosamplebufferdiscontinuityflag_unknowndiscontinuity.md",
-      "hash": "6022906f05f2cb31920ad1918832044bf72bf69d7f36121c2240ce5ad6a77f47"
+      "hash": "d689e904e4d36c5ee1f92458c063f256dbdeb741482382c10e00b8da16e6b74f"
     },
     "https://developer.apple.com/documentation/coremediaio/kcmiosamplebuffernodataevent_devicedidnotsync": {
       "file_path": "documentation/CoreMediaIO/kcmiosamplebuffernodataevent_devicedidnotsync.md",
-      "hash": "2218f28f404e85e8e88c47c300e82f2828ec464ddd02e8c64b07ed0698501769"
+      "hash": "f4cf4620d3e48847462e0cdb4788284ddcebf15f9b4c4fa4e5097cea56807ba6"
     },
     "https://developer.apple.com/documentation/coremediaio/kcmiosamplebuffernodataevent_deviceinwrongmode": {
       "file_path": "documentation/CoreMediaIO/kcmiosamplebuffernodataevent_deviceinwrongmode.md",
-      "hash": "6049a99c03cf948bd3d9b04495a4264b1e0047253bd47fe4c3e196ef9c9a5718"
+      "hash": "684bb3b28f4e9308a92323439da56ef418422a52451ef05da262dc0924404b32"
     },
     "https://developer.apple.com/documentation/coremediaio/kcmiosamplebuffernodataevent_nomedia": {
       "file_path": "documentation/CoreMediaIO/kcmiosamplebuffernodataevent_nomedia.md",
-      "hash": "47c519dba5348a59aea52bb60ea93f75f016220a41d26fae705762f6b47f1a48"
+      "hash": "393206c984c5e3df9a1b0095718663b23c3d940f0d84b01d3724014672eb1e21"
     },
     "https://developer.apple.com/documentation/coremediaio/kcmiosamplebuffernodataevent_processingerror": {
       "file_path": "documentation/CoreMediaIO/kcmiosamplebuffernodataevent_processingerror.md",
-      "hash": "1dc6a88452d939e3084b91ffd026f6b7e6c7eaec648fd8295e68a36baf59c811"
+      "hash": "b3edb35f8be7214c9b5e6bf704d088db193d11cb2f66bf91176999812d0d100e"
     },
     "https://developer.apple.com/documentation/coremediaio/kcmiosamplebuffernodataevent_sleepwakecycle": {
       "file_path": "documentation/CoreMediaIO/kcmiosamplebuffernodataevent_sleepwakecycle.md",
-      "hash": "cc82fea446d328f3f1402a5339a4d4a592a9ed812680510e215a4e265a530676"
+      "hash": "67ae227852707cf01b539980c06d53b84da57c466f29d3b230e16d4f4199ff30"
     },
     "https://developer.apple.com/documentation/coremediaio/kcmiosamplebuffernodataevent_unknown": {
       "file_path": "documentation/CoreMediaIO/kcmiosamplebuffernodataevent_unknown.md",
-      "hash": "a0b9e353f8ca3fbf31766734ccf6449b61f8fbed604e6a30ccb4f09e40fb9dc9"
+      "hash": "f6cb010668ce5495343553978884dfcb2080e69197b41fd7e5e61155267716c3"
     },
     "https://developer.apple.com/documentation/coremediaio/kcmiosamplebuffernodiscontinuities": {
       "file_path": "documentation/CoreMediaIO/kcmiosamplebuffernodiscontinuities.md",
-      "hash": "8e5f41737523c8cdb4288e18f5d2db403cd495ee645dc5215a12608b84813f1a"
+      "hash": "ab6f44c8e50fe16419eee89a202397ef74521a0631702710a7b1e9ccbc17cf5c"
     },
     "https://developer.apple.com/documentation/coremediaio/kcmiosaturationcontrolclassid": {
       "file_path": "documentation/CoreMediaIO/kcmiosaturationcontrolclassid.md",
@@ -2722,7 +2722,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/CoreMediaIO.json": {
       "file_path": "documentation/CoreMediaIO/CoreMediaIO.md",
-      "hash": "3e4e0ae3a24323f886ce5973c36107cd263e9b94575404979b1096d419718161"
+      "hash": "70beed60d201f8c15b83d5c677ebf3c56abdf177ebe4e1d478736df93f92bdd8"
     },
     "https://developer.apple.com/tutorials/data/documentation/coremediaio/cmioavcdevicetype-constants.json": {
       "file_path": "documentation/CoreMediaIO/cmioavcdevicetype-constants.md",
@@ -3874,11 +3874,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/coremediaio/cmiosamplebuffer-discontinuity-flag-constants.json": {
       "file_path": "documentation/CoreMediaIO/cmiosamplebuffer-discontinuity-flag-constants.md",
-      "hash": "0c76adf440af4a76e8abd9a3c9986b7963edd3c0e103767be7942b0b96ae6738"
+      "hash": "ec85cc713275be28910b700e4b2b880dc4c50844d0f893ab87e8e14744f5c06b"
     },
     "https://developer.apple.com/tutorials/data/documentation/coremediaio/cmiosamplebuffer-no-data-event-constants.json": {
       "file_path": "documentation/CoreMediaIO/cmiosamplebuffer-no-data-event-constants.md",
-      "hash": "5435cc4b2fe98639c36098d794ea806aac2ad67165d968f07f18f2aeecde53bb"
+      "hash": "cc392b46f63da0989ad55a2a542f4fb6adf63ed94fa296fde99822fef889e4f3"
     },
     "https://developer.apple.com/tutorials/data/documentation/coremediaio/cmiosamplebufferattachment-constants.json": {
       "file_path": "documentation/CoreMediaIO/cmiosamplebufferattachment-constants.md",
@@ -5126,103 +5126,103 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/coremediaio/kcmiosamplebufferdiscontinuityflag_bufferoverrun.json": {
       "file_path": "documentation/CoreMediaIO/kcmiosamplebufferdiscontinuityflag_bufferoverrun.md",
-      "hash": "6b951c540a26280d1cad44e62ee80a255652942efd5f9e1f790bde9c007082c7"
+      "hash": "69f71385f0640e3f5ac31d6e2234bcc593e36e067065c6341b830c574e8cba63"
     },
     "https://developer.apple.com/tutorials/data/documentation/coremediaio/kcmiosamplebufferdiscontinuityflag_clientsyncdiscontinuity.json": {
       "file_path": "documentation/CoreMediaIO/kcmiosamplebufferdiscontinuityflag_clientsyncdiscontinuity.md",
-      "hash": "ab3b5c4c564c7191c10de02534411e8a3452bd0ff1725856afc9973f74d01427"
+      "hash": "5f84f3d2015d36b42bdb3ff1f3ec5a8ed5bb9b6d0bc8405b199cd2b2ba43a9d9"
     },
     "https://developer.apple.com/tutorials/data/documentation/coremediaio/kcmiosamplebufferdiscontinuityflag_codecsettingschanged.json": {
       "file_path": "documentation/CoreMediaIO/kcmiosamplebufferdiscontinuityflag_codecsettingschanged.md",
-      "hash": "e3de198877a468a211a7630d0d995c59dcb7430e2a3efde89f1192c23ee13ff5"
+      "hash": "7e83a7e3a39c543069f823b83f5fabd81b37a7a24b2c6392e1564d6e3c5a151a"
     },
     "https://developer.apple.com/tutorials/data/documentation/coremediaio/kcmiosamplebufferdiscontinuityflag_dataformatchanged.json": {
       "file_path": "documentation/CoreMediaIO/kcmiosamplebufferdiscontinuityflag_dataformatchanged.md",
-      "hash": "920b61998efc4c7dd47527d44c28e6910107a69f455f102b0fb7afb58156d9f4"
+      "hash": "b76fe8e17a4719075cb82a0ada6df90437b8a9f3b9b0c3059dc60f816161f0d9"
     },
     "https://developer.apple.com/tutorials/data/documentation/coremediaio/kcmiosamplebufferdiscontinuityflag_datawasdropped.json": {
       "file_path": "documentation/CoreMediaIO/kcmiosamplebufferdiscontinuityflag_datawasdropped.md",
-      "hash": "1a8e602c66addc38eaaf14515a39ce20f284e80de1d168b23be1d7e117d8b92e"
+      "hash": "132fc6729552eaf15ad1a36ca6a3d2e72e96755ba227820879797dc9917b91d3"
     },
     "https://developer.apple.com/tutorials/data/documentation/coremediaio/kcmiosamplebufferdiscontinuityflag_datawasflushed.json": {
       "file_path": "documentation/CoreMediaIO/kcmiosamplebufferdiscontinuityflag_datawasflushed.md",
-      "hash": "5280a9702f585dc05a790de5d7afbbbfa61eb8171c5850e71471027dec3eb012"
+      "hash": "1d2d17b17d5f50bc981aa124adfc990a58fdca9f2119d1bfebe943955174bc3a"
     },
     "https://developer.apple.com/tutorials/data/documentation/coremediaio/kcmiosamplebufferdiscontinuityflag_discontinuityindts.json": {
       "file_path": "documentation/CoreMediaIO/kcmiosamplebufferdiscontinuityflag_discontinuityindts.md",
-      "hash": "1212318bce0094c24f87f12b10a560b25464ee3875a5a6ee3f1cea2b22678d24"
+      "hash": "f1e0d0dd1d47c0ea8123c05463d29c1b4bdc629a6bc7991a1253a3f771c4a8f4"
     },
     "https://developer.apple.com/tutorials/data/documentation/coremediaio/kcmiosamplebufferdiscontinuityflag_durationwasextended.json": {
       "file_path": "documentation/CoreMediaIO/kcmiosamplebufferdiscontinuityflag_durationwasextended.md",
-      "hash": "8f1c6f0917fa6e0ea9f26826c38ae2afc60bb439d538fe6d71075c07076acc0c"
+      "hash": "d5648d78b378618935598172deb33f521dbf81cb6674ae02d8bf407d30721d29"
     },
     "https://developer.apple.com/tutorials/data/documentation/coremediaio/kcmiosamplebufferdiscontinuityflag_malformeddata.json": {
       "file_path": "documentation/CoreMediaIO/kcmiosamplebufferdiscontinuityflag_malformeddata.md",
-      "hash": "5834de1886472d9d3d5a32b9da496a70ac6d4e8b0bae1ef04109e3ec119eda02"
+      "hash": "933463609ba07bec32717eb00ccc3a43b27c4d1af2bfb450b55d16ddd5269324"
     },
     "https://developer.apple.com/tutorials/data/documentation/coremediaio/kcmiosamplebufferdiscontinuityflag_nodatamarker.json": {
       "file_path": "documentation/CoreMediaIO/kcmiosamplebufferdiscontinuityflag_nodatamarker.md",
-      "hash": "e094fcb2e1035fe92c34e9d6fb9faf0d6bf91790397f1893725454b1f5f3a3de"
+      "hash": "02618502ef1711b16099f8d535f2cf115d7a82086583ef12dbe8972a91c20cd2"
     },
     "https://developer.apple.com/tutorials/data/documentation/coremediaio/kcmiosamplebufferdiscontinuityflag_packeterror.json": {
       "file_path": "documentation/CoreMediaIO/kcmiosamplebufferdiscontinuityflag_packeterror.md",
-      "hash": "04aca54d81b784685df56e933611884826fb10a00ae2899eba846f5bc8bfc30b"
+      "hash": "ad8c837a88cb09df83f0dbad072a7b9c0b00bcbbe6161d7b99e1b9466842bbd1"
     },
     "https://developer.apple.com/tutorials/data/documentation/coremediaio/kcmiosamplebufferdiscontinuityflag_relatedtodiscontinuity.json": {
       "file_path": "documentation/CoreMediaIO/kcmiosamplebufferdiscontinuityflag_relatedtodiscontinuity.md",
-      "hash": "cde5824f1b6ae1dbfe9a82668f01bd7cf142e229ad96429ef4a34c385ed37fff"
+      "hash": "8d37a2e3501a92e1d09cd1ffdd625d9252433c5482e0a2b88bd2eb0680450bf5"
     },
     "https://developer.apple.com/tutorials/data/documentation/coremediaio/kcmiosamplebufferdiscontinuityflag_sleepwakecycle.json": {
       "file_path": "documentation/CoreMediaIO/kcmiosamplebufferdiscontinuityflag_sleepwakecycle.md",
-      "hash": "5c93f9dee8f25826630d0f64da5cbc50e327c7c1777a7b0de8e71d0e8abc7ab4"
+      "hash": "922bb460d606c7415c5f3cda095871a3bdfd517db4a3df95b59a34c690f21452"
     },
     "https://developer.apple.com/tutorials/data/documentation/coremediaio/kcmiosamplebufferdiscontinuityflag_streamdiscontinuity.json": {
       "file_path": "documentation/CoreMediaIO/kcmiosamplebufferdiscontinuityflag_streamdiscontinuity.md",
-      "hash": "4485957c10a9242ca36c78f45a9a50fdec27e129a214fd4250a40919442647cf"
+      "hash": "9782c75141ad00e2609b141002eb1c112dc9fd4c165ebeead3aa05e0938cdde4"
     },
     "https://developer.apple.com/tutorials/data/documentation/coremediaio/kcmiosamplebufferdiscontinuityflag_timecodediscontinuity.json": {
       "file_path": "documentation/CoreMediaIO/kcmiosamplebufferdiscontinuityflag_timecodediscontinuity.md",
-      "hash": "f2f30a27af190c1b05ae1a646b71ec42f6bb8d13bc89d269044df8acc65ad103"
+      "hash": "2bd7914ec1c173b4a103b89fabb34012be5d35f4d70d18b42a30d58be4bc803b"
     },
     "https://developer.apple.com/tutorials/data/documentation/coremediaio/kcmiosamplebufferdiscontinuityflag_timingreferencejumped.json": {
       "file_path": "documentation/CoreMediaIO/kcmiosamplebufferdiscontinuityflag_timingreferencejumped.md",
-      "hash": "eb766a614bc68eee89384bfb800120498108e725c8258d97105e995ba0558eab"
+      "hash": "a4dcbc2b624e9579a7531dba9f9bbe50c1a2d3f2d7351a353c1c76760a3c79de"
     },
     "https://developer.apple.com/tutorials/data/documentation/coremediaio/kcmiosamplebufferdiscontinuityflag_trickplay.json": {
       "file_path": "documentation/CoreMediaIO/kcmiosamplebufferdiscontinuityflag_trickplay.md",
-      "hash": "565fc2ede36bdd8b2ce6ec2e49eb33ad7ba4e1f6dac7f4525f74b77d2ef16796"
+      "hash": "db2b82690142281a418e465a0e7ba7f40ec14e3a413ca16373f657395aa604db"
     },
     "https://developer.apple.com/tutorials/data/documentation/coremediaio/kcmiosamplebufferdiscontinuityflag_unknowndiscontinuity.json": {
       "file_path": "documentation/CoreMediaIO/kcmiosamplebufferdiscontinuityflag_unknowndiscontinuity.md",
-      "hash": "6022906f05f2cb31920ad1918832044bf72bf69d7f36121c2240ce5ad6a77f47"
+      "hash": "d689e904e4d36c5ee1f92458c063f256dbdeb741482382c10e00b8da16e6b74f"
     },
     "https://developer.apple.com/tutorials/data/documentation/coremediaio/kcmiosamplebuffernodataevent_devicedidnotsync.json": {
       "file_path": "documentation/CoreMediaIO/kcmiosamplebuffernodataevent_devicedidnotsync.md",
-      "hash": "2218f28f404e85e8e88c47c300e82f2828ec464ddd02e8c64b07ed0698501769"
+      "hash": "f4cf4620d3e48847462e0cdb4788284ddcebf15f9b4c4fa4e5097cea56807ba6"
     },
     "https://developer.apple.com/tutorials/data/documentation/coremediaio/kcmiosamplebuffernodataevent_deviceinwrongmode.json": {
       "file_path": "documentation/CoreMediaIO/kcmiosamplebuffernodataevent_deviceinwrongmode.md",
-      "hash": "6049a99c03cf948bd3d9b04495a4264b1e0047253bd47fe4c3e196ef9c9a5718"
+      "hash": "684bb3b28f4e9308a92323439da56ef418422a52451ef05da262dc0924404b32"
     },
     "https://developer.apple.com/tutorials/data/documentation/coremediaio/kcmiosamplebuffernodataevent_nomedia.json": {
       "file_path": "documentation/CoreMediaIO/kcmiosamplebuffernodataevent_nomedia.md",
-      "hash": "47c519dba5348a59aea52bb60ea93f75f016220a41d26fae705762f6b47f1a48"
+      "hash": "393206c984c5e3df9a1b0095718663b23c3d940f0d84b01d3724014672eb1e21"
     },
     "https://developer.apple.com/tutorials/data/documentation/coremediaio/kcmiosamplebuffernodataevent_processingerror.json": {
       "file_path": "documentation/CoreMediaIO/kcmiosamplebuffernodataevent_processingerror.md",
-      "hash": "1dc6a88452d939e3084b91ffd026f6b7e6c7eaec648fd8295e68a36baf59c811"
+      "hash": "b3edb35f8be7214c9b5e6bf704d088db193d11cb2f66bf91176999812d0d100e"
     },
     "https://developer.apple.com/tutorials/data/documentation/coremediaio/kcmiosamplebuffernodataevent_sleepwakecycle.json": {
       "file_path": "documentation/CoreMediaIO/kcmiosamplebuffernodataevent_sleepwakecycle.md",
-      "hash": "cc82fea446d328f3f1402a5339a4d4a592a9ed812680510e215a4e265a530676"
+      "hash": "67ae227852707cf01b539980c06d53b84da57c466f29d3b230e16d4f4199ff30"
     },
     "https://developer.apple.com/tutorials/data/documentation/coremediaio/kcmiosamplebuffernodataevent_unknown.json": {
       "file_path": "documentation/CoreMediaIO/kcmiosamplebuffernodataevent_unknown.md",
-      "hash": "a0b9e353f8ca3fbf31766734ccf6449b61f8fbed604e6a30ccb4f09e40fb9dc9"
+      "hash": "f6cb010668ce5495343553978884dfcb2080e69197b41fd7e5e61155267716c3"
     },
     "https://developer.apple.com/tutorials/data/documentation/coremediaio/kcmiosamplebuffernodiscontinuities.json": {
       "file_path": "documentation/CoreMediaIO/kcmiosamplebuffernodiscontinuities.md",
-      "hash": "8e5f41737523c8cdb4288e18f5d2db403cd495ee645dc5215a12608b84813f1a"
+      "hash": "ab6f44c8e50fe16419eee89a202397ef74521a0631702710a7b1e9ccbc17cf5c"
     },
     "https://developer.apple.com/tutorials/data/documentation/coremediaio/kcmiosaturationcontrolclassid.json": {
       "file_path": "documentation/CoreMediaIO/kcmiosaturationcontrolclassid.md",

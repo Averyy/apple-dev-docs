@@ -30,6 +30,8 @@ init<SourceType>(buffer: UnsafeMutableBufferPointer<SourceType>)
 ### Creating Populated Data
 - [init()](./init%28%29.md)
   Creates an empty data buffer.
+- [init(Data)](./init%28_%29-53ewf.md)
+- [init(some ContiguousBytes & Sequence<UInt8>)](./init%28_%29-2r3sw.md)
 - [init<SourceType>(buffer: UnsafeBufferPointer<SourceType>)](./init%28buffer%29-75sng.md)
   Creates a data buffer with copied memory content using a buffer pointer.
 - [init(bytes: UnsafeRawPointer, count: Int)](./init%28bytes,count%29.md)

@@ -34,8 +34,6 @@ The net effect is that low temperatures manifest as more stable and predictable 
 ## See Also
 
 ### Configuring options
-- [var sampling: GenerationOptions.SamplingMode?](./sampling.md)
-  A sampling strategy for how the model picks tokens when generating a response.
 - [var samplingMode: GenerationOptions.SamplingMode?](./samplingmode-swift.property.md)
   A sampling strategy for how the model picks tokens when generating a response.
 - [GenerationOptions.SamplingMode](./samplingmode-swift.struct.md)
@@ -46,6 +44,8 @@ The net effect is that low temperatures manifest as more stable and predictable 
   A value that describes how the model uses tools.
 - [var maximumResponseTokens: Int?](./maximumresponsetokens.md)
   The maximum number of tokens the model is allowed to produce in its response.
+- [var sampling: GenerationOptions.SamplingMode?](./sampling.md)
+  A sampling strategy for how the model picks tokens when generating a response.
 
 
 ---

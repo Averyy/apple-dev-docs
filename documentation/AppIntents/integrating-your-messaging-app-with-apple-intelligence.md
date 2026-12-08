@@ -7,11 +7,11 @@
 Adopt message schemas so people can send messages and manage conversations with Siri.
 
 **Availability**:
-- iOS 27.3+ (Beta)
-- iPadOS 27.3+ (Beta)
-- Mac Catalyst 27.3+ (Beta)
-- macOS 27.3+ (Beta)
-- Xcode 27.3+ (Beta)
+- iOS 27.3+
+- iPadOS 27.3+
+- Mac Catalyst 27.3+
+- macOS 27.3+
+- Xcode 27.3+
 
 ## Overview
 

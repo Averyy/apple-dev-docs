@@ -37,6 +37,14 @@ This is the default implementation of the not-equal-to operator (`!=`) for any t
 ### Comparing Characters
 - [static func == (Character, Character) -> Bool](./eqeq%28_,_%29.md)
   Returns a Boolean value indicating whether two values are equal.
+- [static func < (Character, Character) -> Bool](./op%28_,_%29.md)
+  Returns a Boolean value indicating whether the value of the first argument is less than that of the second argument.
+- [static func <= (borrowing Self, borrowing Self) -> Bool](./opeq%28_,_%29-5i1qb.md)
+  Returns a Boolean value indicating whether the value of the first argument is less than or equal to that of the second argument.
+- [static func > (borrowing Self, borrowing Self) -> Bool](./op%28_,_%29-3izqe.md)
+  Returns a Boolean value indicating whether the value of the first argument is greater than that of the second argument.
+- [static func >= (borrowing Self, borrowing Self) -> Bool](./opeq%28_,_%29-5nvyz.md)
+  Returns a Boolean value indicating whether the value of the first argument is greater than or equal to that of the second argument.
 
 
 ---

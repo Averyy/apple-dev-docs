@@ -62,7 +62,7 @@
     },
     "https://developer.apple.com/documentation/threadnetwork/thclient/retrievenearbynetworkcredentials(completion:)": {
       "file_path": "documentation/ThreadNetwork/thclient/retrievenearbynetworkcredentials(completion).md",
-      "hash": "9f28a6c7bc750bc3c084a85557d3ba10ba04f0f0b48c9484d18ad3d57be982dd"
+      "hash": "d93ac0a5a1ff02d2b472d88f523bcf1686b7501e161e2c3f6de21d4b72390a6d"
     },
     "https://developer.apple.com/documentation/threadnetwork/thclient/retrievepreferredcredentials(_:)": {
       "file_path": "documentation/ThreadNetwork/thclient/retrievepreferredcredentials(_).md",
@@ -122,11 +122,11 @@
     },
     "https://developer.apple.com/documentation/threadnetwork/thnearbynetworkcredentials": {
       "file_path": "documentation/ThreadNetwork/thnearbynetworkcredentials.md",
-      "hash": "2a38de3b8b17107e613e15116ab0695f430066fd29957b22a5fe9bb3f3449b4f"
+      "hash": "a4af4bddc90a3ef6768de1c3611e4b2e04197529198e1ac7df9cd48640d6c37f"
     },
     "https://developer.apple.com/documentation/threadnetwork/thnearbynetworkcredentials/isforpreferrednetwork": {
       "file_path": "documentation/ThreadNetwork/thnearbynetworkcredentials/isforpreferrednetwork.md",
-      "hash": "b097ff54d0572e91a1f4230fd9973c8b5736f5b7d746d4bc9bc2336aa2db3baa"
+      "hash": "669c37312e20b670d1203ca2a5cc4fc295e5153d6cbc0e6463f3ff8fc7ea7b3e"
     },
     "https://developer.apple.com/tutorials/data/documentation/ThreadNetwork.json": {
       "file_path": "documentation/ThreadNetwork/ThreadNetwork.md",
@@ -190,7 +190,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/threadnetwork/thclient/retrievenearbynetworkcredentials(completion:).json": {
       "file_path": "documentation/ThreadNetwork/thclient/retrievenearbynetworkcredentials(completion).md",
-      "hash": "9f28a6c7bc750bc3c084a85557d3ba10ba04f0f0b48c9484d18ad3d57be982dd"
+      "hash": "d93ac0a5a1ff02d2b472d88f523bcf1686b7501e161e2c3f6de21d4b72390a6d"
     },
     "https://developer.apple.com/tutorials/data/documentation/threadnetwork/thclient/retrievepreferredcredentials(_:).json": {
       "file_path": "documentation/ThreadNetwork/thclient/retrievepreferredcredentials(_).md",
@@ -250,11 +250,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/threadnetwork/thnearbynetworkcredentials.json": {
       "file_path": "documentation/ThreadNetwork/thnearbynetworkcredentials.md",
-      "hash": "2a38de3b8b17107e613e15116ab0695f430066fd29957b22a5fe9bb3f3449b4f"
+      "hash": "a4af4bddc90a3ef6768de1c3611e4b2e04197529198e1ac7df9cd48640d6c37f"
     },
     "https://developer.apple.com/tutorials/data/documentation/threadnetwork/thnearbynetworkcredentials/isforpreferrednetwork.json": {
       "file_path": "documentation/ThreadNetwork/thnearbynetworkcredentials/isforpreferrednetwork.md",
-      "hash": "b097ff54d0572e91a1f4230fd9973c8b5736f5b7d746d4bc9bc2336aa2db3baa"
+      "hash": "669c37312e20b670d1203ca2a5cc4fc295e5153d6cbc0e6463f3ff8fc7ea7b3e"
     }
   },
   "metadata": {

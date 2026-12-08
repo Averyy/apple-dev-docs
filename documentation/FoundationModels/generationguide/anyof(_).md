@@ -25,9 +25,11 @@ Available when `Value` is `String`.
 
 ## See Also
 
-### Getting the constant
+### Constraining string generation
 - [static func constant(String) -> GenerationGuide<String>](./constant%28_%29.md)
   Enforces that the string be precisely the given value.
+- [static func pattern<Output>(Regex<Output>) -> GenerationGuide<String>](./pattern%28_%29.md)
+  Enforces that the string follows the pattern.
 
 
 ---

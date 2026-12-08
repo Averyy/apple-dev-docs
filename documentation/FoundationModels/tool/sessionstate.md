@@ -19,6 +19,13 @@
 typealias SessionState = LanguageModelSession.SessionState
 ```
 
+## See Also
+
+### Accessing session state
+- [typealias SessionProperty](./sessionproperty.md)
+  A property wrapper that provides access to a session property from within a tool.
+- [typealias SessionBinding](./sessionbinding.md)
+
 
 ---
 

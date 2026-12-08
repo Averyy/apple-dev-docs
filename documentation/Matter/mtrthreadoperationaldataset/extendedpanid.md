@@ -4,6 +4,8 @@
 **Kind**: property  
 **Role**: Instance Property
 
+The Thread Network extendended PAN ID
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

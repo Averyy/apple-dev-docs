@@ -12,7 +12,7 @@ Adds a collection of annotations, overlays, or other item collections to the map
 ## Declaration
 
 ```
-addItems(items: (Overlay | Annotation)[]): (Annotation | Overlay)[];
+addItems(items: Item | Item[]): Item | Item[];
 ```
 
 ## Mentions

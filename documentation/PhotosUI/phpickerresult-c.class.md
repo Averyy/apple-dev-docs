@@ -28,7 +28,7 @@ Types that represent a selected asset from a person’s photo library.
   The supported representations of the selected asset.
 ### Instance Methods
 - [- requestThumbnailImageURLForPreferredSize:resultHandler:](./phpickerresult-c.class/requestthumbnailimageurlforpreferredsize_resulthandler_.md)
-  Returns a thumbnail using the provided \c PHPickerResultThumbnailSize.
+  Returns a thumbnail using the provided \c PHPickerThumbnailSize.
 
 ## Relationships
 

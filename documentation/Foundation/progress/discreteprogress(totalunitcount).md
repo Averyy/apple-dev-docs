@@ -31,7 +31,7 @@ A new progress instance with its containing progress object set to `nil.`
 
 ## Discussion
 
-Use this method to create the top-level progress object that your custom classes return. The receiver of the returned progress object can add it to a progress tree using `Progress/addChild(_:withPendingUnitCount:)`.
+Use this method to create the top-level progress object that your custom classes return. The receiver of the returned progress object can add it to a progress tree using [`addChild(_:withPendingUnitCount:)`](./addchild%28_,withpendingunitcount%29-9yrs3.md).
 
 You’re responsible for updating the progress count of the created progress object. You can invoke this method on one thread and then message the returned `NSProgress` on another thread. For example, you can capture the created progress instance in a block that you pass to [`dispatch_async`](../../Dispatch/dispatch_async.md). In that block, you can invoke methods like [`becomeCurrent(withPendingUnitCount:)`](./becomecurrent%28withpendingunitcount%29.md) or [`resignCurrent()`](./resigncurrent%28%29.md), and set the [`completedUnitCount`](./completedunitcount.md) or [`isCancelled`](./iscancelled.md) properties as your app finishes its work.
 

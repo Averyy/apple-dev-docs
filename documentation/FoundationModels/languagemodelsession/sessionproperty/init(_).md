@@ -25,6 +25,13 @@ init(_ keyPath: ReferenceWritableKeyPath<SessionPropertyValues, Value>)
 
 - `keyPath`: The key path to the property.
 
+## See Also
+
+### Creating a session property
+- [macro SessionPropertyEntry()](../../sessionpropertyentry%28%29.md)
+- [protocol SessionPropertyKey](../../sessionpropertykey.md)
+  A protocol for defining a custom session property key.
+
 
 ---
 

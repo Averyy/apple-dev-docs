@@ -20,6 +20,10 @@ An error indicating the current user doesn’t have privileges to perform the op
 static var accessDenied: HMError.Code { get }
 ```
 
+## Discussion
+
+On tvOS, an app can’t read or write characteristics for the state or position of a service of type [`HMServiceTypeLockMechanism`](../hmservicetypelockmechanism.md), [`HMServiceTypeGarageDoorOpener`](../hmservicetypegaragedooropener.md), [`HMServiceTypeDoor`](../hmservicetypedoor.md), [`HMServiceTypeWindow`](../hmservicetypewindow.md), or [`HMServiceTypeSecuritySystem`](../hmservicetypesecuritysystem.md), such as the lock mechanism state. These requests fail with this error even when the app has the HomeKit capability and the person using the app has authorized access to home data. Executing an action set that writes to one of these characteristics fails with the same error. The [`value`](../hmcharacteristic/value.md) property of these characteristics is `nil`, and the app doesn’t receive updates when their values change. No entitlement or setting changes this on tvOS, so handle the error and don’t prompt the person to change permissions.
+
 ## See Also
 
 ### Detecting communication errors

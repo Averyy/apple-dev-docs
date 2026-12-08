@@ -6,7 +6,7 @@
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/access-overview": {
       "file_path": "documentation/apple-ads-platform-api/access-overview.md",
-      "hash": "e5b39aea94b35af83c3fe573d75ed608c64f4cc91aa699a42fae008d4fd9e863"
+      "hash": "1243a63a78a3c478b5c68b1440084ac7eb31f41cceafac34b2e2f706d68084b8"
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/account-management-data-objects": {
       "file_path": "documentation/apple-ads-platform-api/account-management-data-objects.md",
@@ -26,15 +26,15 @@
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/activitydetail": {
       "file_path": "documentation/apple-ads-platform-api/activitydetail.md",
-      "hash": "3eb203951cda222c9e3e0e78dc998da4704028a28e978ff11a51170e6c35df37"
+      "hash": "20351799ab5ff2b6ec657ed74675a3bee2af4c78b4eb8a717c2e856c4d357c7b"
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/activitydetail/changes-data.dictionary": {
       "file_path": "documentation/apple-ads-platform-api/activitydetail/changes-data.dictionary.md",
-      "hash": "97702cc1f56122f65e430bcd246eeab6e812146ea6de0694bce50bc931673687"
+      "hash": "dc8f28d4bed453b8042a64ec4a3738b1e9baff3ab09e6c25de28094e1098b67a"
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/ad": {
       "file_path": "documentation/apple-ads-platform-api/ad.md",
-      "hash": "db4df711da0530caf584243798d844c4a396efe6e053fbb9439cfb788a7148b5"
+      "hash": "343c150327e393d993f44db3bbe16594fcca335987b872d7d1bfa70e2814364a"
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/ad-account-endpoints": {
       "file_path": "documentation/apple-ads-platform-api/ad-account-endpoints.md",
@@ -58,11 +58,11 @@
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/ad/systemstatusreasons-data.typealias": {
       "file_path": "documentation/apple-ads-platform-api/ad/systemstatusreasons-data.typealias.md",
-      "hash": "58f0d9aaf0e9fcc8140e8dccd5c640addf0d8fe432f69ee0345498b804c3e5fc"
+      "hash": "fccb59c285184e8bd512a42f4f8f193d9382eccd14efe129cae494636298850b"
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/adaccount": {
       "file_path": "documentation/apple-ads-platform-api/adaccount.md",
-      "hash": "8b455e2d7ebd70ce53b48256054994d2e05728d1f8bbcd0a98d47fd504fa16b0"
+      "hash": "134215d1bdda739b3c0ac16f1ec787ae2a476d12455c27c77501412821dc05c6"
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/adaccount/currency-data.typealias": {
       "file_path": "documentation/apple-ads-platform-api/adaccount/currency-data.typealias.md",
@@ -114,7 +114,7 @@
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/adgroup": {
       "file_path": "documentation/apple-ads-platform-api/adgroup.md",
-      "hash": "2964fa3bc948b62d95e35499f9db3909f4d9bdbaf7811da146b37512a10743a7"
+      "hash": "b34274e42cfef5b8b88a83e711f296100912d20ef7af83a43f00763ad57e66e9"
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/adgroup/bidstrategy-data.dictionary": {
       "file_path": "documentation/apple-ads-platform-api/adgroup/bidstrategy-data.dictionary.md",
@@ -422,7 +422,7 @@
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/ads-endpoints": {
       "file_path": "documentation/apple-ads-platform-api/ads-endpoints.md",
-      "hash": "5201393c5cbe17a75224083ccffb7aad3fa358536b6bcb5739e7550459db25ec"
+      "hash": "acfee8ddf2061d9421fee1fe5fedf9efff9766571efdab281291cba8ccff4deb"
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/adstatus": {
       "file_path": "documentation/apple-ads-platform-api/adstatus.md",
@@ -438,7 +438,7 @@
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/adsystemstatusreason": {
       "file_path": "documentation/apple-ads-platform-api/adsystemstatusreason.md",
-      "hash": "616151baa94f5c8bebba3344d9a7b04eebeaebc6c23244086acd37f99f864aca"
+      "hash": "af6cb8c9d922946a624d07a6573b63f33ae8d1879b1fd32ad978899ecafbfe51"
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/adupdate": {
       "file_path": "documentation/apple-ads-platform-api/adupdate.md",
@@ -738,55 +738,55 @@
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/auditeventtype": {
       "file_path": "documentation/apple-ads-platform-api/auditeventtype.md",
-      "hash": "273aa4f794e98d1b84f714bac4e34026e375ec109a7c5219ad8249b02a780b78"
+      "hash": "ddfa921f8e90f46a678a0e033bea3594d5d0d38086d0e6136bf1e12fec2348f2"
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/auditfilter": {
       "file_path": "documentation/apple-ads-platform-api/auditfilter.md",
-      "hash": "cf95f51219fb20fb87a4182002e22fb05592bfa0936434b835d7f3ae9db0d351"
+      "hash": "2b7d27fb1e85346bee189e817d69ad4c97c1b0450da47859c0c15d82d53b961d"
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/auditfilter/value-data.dictionary": {
       "file_path": "documentation/apple-ads-platform-api/auditfilter/value-data.dictionary.md",
-      "hash": "ec13f0e4389d09a3f54a6d386cc0af4aa2bff4c0fa5a3e2bbf8a9f62dc6b205f"
+      "hash": "fa7ee702c7bafd17c91c9fea32fd2855c0299604adf5497ba7a4889899523aef"
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/auditoperator": {
       "file_path": "documentation/apple-ads-platform-api/auditoperator.md",
-      "hash": "72b823376ecd0d27da101c3613c34f4473fa53e73f2579afd4b837f7c395c5a8"
+      "hash": "8566ac2d150a9e4054ab1acddc77477b7b5608782ad4266c8eb1162f1ce73742"
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/auditquery": {
       "file_path": "documentation/apple-ads-platform-api/auditquery.md",
-      "hash": "c51e6dfa4e1708de5382649d6b7886d73cbde7463a1a6fe6148706e94f9be6d6"
+      "hash": "6497ad4b84dac2041a3a139421616e1e7f6d1d5354a18cc5231b619121d6b3b2"
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/auditquery/options-data.dictionary": {
       "file_path": "documentation/apple-ads-platform-api/auditquery/options-data.dictionary.md",
-      "hash": "62638e16115d5a9f64d98a17d3463bfe78c2122c3153bfe468ded88b0329312f"
+      "hash": "0dadbc140f213197acc45e7b743bf6972be8b18fec09b17136869ad2b5ecfc0d"
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/auditsorting": {
       "file_path": "documentation/apple-ads-platform-api/auditsorting.md",
-      "hash": "2d0b20fe29db86a9ad34b1fc4fdfccbdf29256e3401905c0267ace5d97e83947"
+      "hash": "edb8ce8d4c7a9ff2bb28b1668c45d666b4c809855daf99b1f1aa88b8691624c3"
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/auditsortorder": {
       "file_path": "documentation/apple-ads-platform-api/auditsortorder.md",
-      "hash": "72ab42ed88318483158b28f31445e2ff1ea43a039e0f5c6623337b3da77d3f3c"
+      "hash": "ea244952fd33544330b6186ff0ed900b69df6193e2d1b1e5ef2638a3807c49fb"
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/auditsummary": {
       "file_path": "documentation/apple-ads-platform-api/auditsummary.md",
-      "hash": "21a7b7f4770e44f51d8853f6515723bdbef6e305f7e733335e8cc8df2db6996f"
+      "hash": "206de2ee281b7356e0d84aea36be16051e92db3493d55c447152e2e6162e7935"
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/auditsummary/metas-data.dictionary": {
       "file_path": "documentation/apple-ads-platform-api/auditsummary/metas-data.dictionary.md",
-      "hash": "003dcde43b3246dfc98573b9a9d92f53221e7a7ed73fc9749ac4f3e2e56220dc"
+      "hash": "bb62ae857e2e61f8fce3fa6261519aa899f839c95e3e63a66eb250f77edee5c7"
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/auditsummaryresponse": {
       "file_path": "documentation/apple-ads-platform-api/auditsummaryresponse.md",
-      "hash": "858a89b76a734c3f7c8d35bbc3f30f20f19c511f30733f71c81b8771ef97af44"
+      "hash": "442bb538d999eea84a1f21b2dcbbb7826e36144a0a2b316f490ec2864bda96ef"
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/auditusertype": {
       "file_path": "documentation/apple-ads-platform-api/auditusertype.md",
-      "hash": "756b4663ac9774a80a30ea3b72618f56007b4f20c50c482f723a61396585385f"
+      "hash": "387db20e76da50a272f0556e521ae79ae273250dbaa527c36054065da07502a5"
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/baseauditresponse": {
       "file_path": "documentation/apple-ads-platform-api/baseauditresponse.md",
-      "hash": "3af4aa1d3ccab13d6e721464f4bb1a363e69598661fdc9af556f7101df03c32d"
+      "hash": "1553a952543a2f850cd34a3f91c7245abc26247f07c38bcb63cdfa7efcf5c816"
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/basebulkrequest": {
       "file_path": "documentation/apple-ads-platform-api/basebulkrequest.md",
@@ -1166,7 +1166,7 @@
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/campaign": {
       "file_path": "documentation/apple-ads-platform-api/campaign.md",
-      "hash": "e3932a7314e7d3ecca3c44822887c2f9b2e0997c00765e3a8ec88bf91d6dab18"
+      "hash": "3851f3622c77bdd6bdaa45007c4e9559763a1067dc5251e8e0afc6e24aa297c0"
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/campaign-data-types": {
       "file_path": "documentation/apple-ads-platform-api/campaign-data-types.md",
@@ -1366,23 +1366,23 @@
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/change-history-endpoints": {
       "file_path": "documentation/apple-ads-platform-api/change-history-endpoints.md",
-      "hash": "4e21808e628c64d2a98dfdd99b16ce9fd2cfe433d59a505bcd978e60f328b098"
+      "hash": "8eedbd547e8cf39839fc264c29def3ce26162cde4d18d07c2689158caa21a74f"
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/change-history-enumerations": {
       "file_path": "documentation/apple-ads-platform-api/change-history-enumerations.md",
-      "hash": "a467d65631b2d8d78334bab6c43431565c098c265cb23c635d0d42c2fa2dbae3"
+      "hash": "2830889c58fbce416bfbcb7e4f321ee407d8e90a418685f3a5ff41528cfcadcb"
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/change-history-query-objects": {
       "file_path": "documentation/apple-ads-platform-api/change-history-query-objects.md",
-      "hash": "cbb22f1324de1669269e7a649d7a7e0354ccbe30dcd3998e000c73bbe8a74a95"
+      "hash": "051da9f5e637b6b565151e5eba9b1587a124226400f9326f13152958775a89ba"
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/change-history-response-objects": {
       "file_path": "documentation/apple-ads-platform-api/change-history-response-objects.md",
-      "hash": "8a08d88470cb2eebfd228429fda80dc240750f3c99a78a994ad794200d6344ee"
+      "hash": "317320566a9282fd160dff9e84352ce06decdbd44dfb477cc73d9ecb469142eb"
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/changedetails": {
       "file_path": "documentation/apple-ads-platform-api/changedetails.md",
-      "hash": "03d87f8cc334a9e7257a58655f36a17d4ca7134f6ab467c07fb3baac20e06b14"
+      "hash": "34eb42b06fb52c73ff99e0fd4deb9349216396fc96367d22a1edb321fba0b4f4"
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/changedetails/entitymetadata-data.dictionary": {
       "file_path": "documentation/apple-ads-platform-api/changedetails/entitymetadata-data.dictionary.md",
@@ -1390,7 +1390,7 @@
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/changedetailsresponse": {
       "file_path": "documentation/apple-ads-platform-api/changedetailsresponse.md",
-      "hash": "95fcf3d8f384808fa2dcde3ea8f1f309bde7cc741311984998f6ae12b2a1470b"
+      "hash": "b7022683cba2d7a09320f0e08a0bd767aa0c775957d9b3c2b36ad3bc62568d52"
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/changelog-apple-ads-platform-api": {
       "file_path": "documentation/apple-ads-platform-api/changelog-apple-ads-platform-api.md",
@@ -1426,7 +1426,7 @@
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/creative": {
       "file_path": "documentation/apple-ads-platform-api/creative.md",
-      "hash": "74680fd7610ae8ad72c2c62ec0aa4dc90cfffbf8f6f84e7084076b8a0d3ccf8d"
+      "hash": "55f61052bc23766647a7154e3cc1c552adb74027276a58584f9e17c65bedbe96"
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/creative-data-types": {
       "file_path": "documentation/apple-ads-platform-api/creative-data-types.md",
@@ -1690,7 +1690,7 @@
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/errormessage": {
       "file_path": "documentation/apple-ads-platform-api/errormessage.md",
-      "hash": "c163f4b8bedbc28b588547249d4da0341738263d46ef9e1e3a713cf131034f4b"
+      "hash": "c54c5e48d5fcf1c8d596c3ee20afb89ec89a81a37200535e4f724730d935a02c"
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/errormessage/details-data.dictionary": {
       "file_path": "documentation/apple-ads-platform-api/errormessage/details-data.dictionary.md",
@@ -1846,7 +1846,7 @@
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/get-change-details-by-detailid": {
       "file_path": "documentation/apple-ads-platform-api/get-change-details-by-detailid.md",
-      "hash": "fad8e549a5ca7f4b3adbecc57ac0e2890a75d47c05fb461d47affe11d96131cf"
+      "hash": "faf77518acd7e0f3d1ead5f375e73ecc755ae479f51cf971a11a4225e0115992"
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/get-creatives-_id_": {
       "file_path": "documentation/apple-ads-platform-api/get-creatives-_id_.md",
@@ -1910,7 +1910,11 @@
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/impressionsharequeryrequest": {
       "file_path": "documentation/apple-ads-platform-api/impressionsharequeryrequest.md",
-      "hash": "f74a127c135057248781c81c723e41d6155a112733ea5f05dbbc5422ea774bc9"
+      "hash": "d4cd4136db263e8971a8e7a4f59b09321bfc150bd9f73812e4504b9f616dc31c"
+    },
+    "https://developer.apple.com/documentation/apple-ads-platform-api/impressionsharequeryrequest/pagination-data.dictionary": {
+      "file_path": "documentation/apple-ads-platform-api/impressionsharequeryrequest/pagination-data.dictionary.md",
+      "hash": "2e63d75ae39304b844f00219ce641f7ad68d759064dadda3652d422d6c6f82c6"
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/impressionsharequeryresponse": {
       "file_path": "documentation/apple-ads-platform-api/impressionsharequeryresponse.md",
@@ -1926,7 +1930,7 @@
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/impressionsharetimerange": {
       "file_path": "documentation/apple-ads-platform-api/impressionsharetimerange.md",
-      "hash": "38ecf40bdb0a8d2b17856b47fc2dac97543d01554311a4117f1ba3b261e4292d"
+      "hash": "bd6a41c766716db632c78a556b4f0709542924a644804bfd3ec60a346f2fd7cd"
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/includeexclude": {
       "file_path": "documentation/apple-ads-platform-api/includeexclude.md",
@@ -1958,15 +1962,15 @@
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/journey-app-store-ads": {
       "file_path": "documentation/apple-ads-platform-api/journey-app-store-ads.md",
-      "hash": "99b7febb5cb5b019820b52a7a78482be44c38aff684d25f7d5468384662c66dd"
+      "hash": "ef50b65b186ca36d835d410e4e3b587920aaf648bb28090586951cd8f638214b"
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/journey-apple-maps-brand-ads": {
       "file_path": "documentation/apple-ads-platform-api/journey-apple-maps-brand-ads.md",
-      "hash": "f5ecc1490779b154c8e403cd638de8817e41d5cbdaba9fe3029ed9317b1b8e73"
+      "hash": "36a1904893e3acf16ded86f11bfdab93fd4f5eb08dd1182900badf5417ae2d8e"
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/keyword": {
       "file_path": "documentation/apple-ads-platform-api/keyword.md",
-      "hash": "549c2fb89c81db1ac1fbf0f2b8e983c359602ece0b16cf5e8d38e9d1dcfa53a3"
+      "hash": "e45069537ce6e8f6c6beca89d2d3edba59cbc955f4d5e2bd158fc52ace4bf9eb"
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/keyword/displaystatus-data.typealias": {
       "file_path": "documentation/apple-ads-platform-api/keyword/displaystatus-data.typealias.md",
@@ -2114,7 +2118,7 @@
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/locationgroup": {
       "file_path": "documentation/apple-ads-platform-api/locationgroup.md",
-      "hash": "2898138060f494aeae915f946bc5b5f2d9a98da56182c12b649851c4841990d3"
+      "hash": "0c220b68945acb4dcbeed6329c67d0fed76c72e8bf37ffd49f1881d3b034515d"
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/locationgroupcreate": {
       "file_path": "documentation/apple-ads-platform-api/locationgroupcreate.md",
@@ -2214,7 +2218,7 @@
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/negativekeyword": {
       "file_path": "documentation/apple-ads-platform-api/negativekeyword.md",
-      "hash": "4ab92deffa8b9d443a623bfdfb0cd5b5324b4df137bc7779afa9c08954809dd1"
+      "hash": "efa8e66841854ee5f4ce7807c7ab3a9ec09791ef289c9b76cb0e850baa8c7710"
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/negativekeyword/matchtype-data.typealias": {
       "file_path": "documentation/apple-ads-platform-api/negativekeyword/matchtype-data.typealias.md",
@@ -2294,7 +2298,7 @@
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/org": {
       "file_path": "documentation/apple-ads-platform-api/org.md",
-      "hash": "d9f48eb3877ea3b5371a6053b0064f9f79bf8b63cf16868117078cc56302ca6a"
+      "hash": "928ae82155311386acb238541b3d22989b367e1eff3cc9a5ebc7670d8aa8d6e8"
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/org-me": {
       "file_path": "documentation/apple-ads-platform-api/org-me.md",
@@ -2334,7 +2338,7 @@
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/pagination": {
       "file_path": "documentation/apple-ads-platform-api/pagination.md",
-      "hash": "2f5da24c253682be7e661273fad353652e6a9db5aa3691c48458ec74a2c0e71d"
+      "hash": "eee24bed4b79b6c96e4840045af3643ba141da65dd2ce6e95b35fafb521d045f"
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/paymentmodel": {
       "file_path": "documentation/apple-ads-platform-api/paymentmodel.md",
@@ -2362,7 +2366,7 @@
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/post-adgroups-query": {
       "file_path": "documentation/apple-ads-platform-api/post-adgroups-query.md",
-      "hash": "1af3d8c4746c732e65cee9c4d8653b7a24e7946446967643630be28f8f039e15"
+      "hash": "c68c56c002a5bd35b062ef36af13671b8ce82f8fca6ac977ad6746aa335c843e"
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/post-ads": {
       "file_path": "documentation/apple-ads-platform-api/post-ads.md",
@@ -2370,7 +2374,7 @@
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/post-ads-query": {
       "file_path": "documentation/apple-ads-platform-api/post-ads-query.md",
-      "hash": "74dfd5fd77442d0d193a0d33b8d931283c8e64d3c16da80efbab4aa2cff02335"
+      "hash": "6f61ccb46c796d6ca1186841b69e3dafd9eb523584507b7ecdb5e1e35df433d5"
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/post-campaigns": {
       "file_path": "documentation/apple-ads-platform-api/post-campaigns.md",
@@ -2406,7 +2410,7 @@
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/post-keywords-query": {
       "file_path": "documentation/apple-ads-platform-api/post-keywords-query.md",
-      "hash": "3a58bdcb0e079baf732411f85ef50c2f478842b2bb0d6ff9f12cb784ebc1da9f"
+      "hash": "33c0ddfe8a27d9e3c0a1eb39c26060ef0fdb01d53d7fa5e18ef6c9370cc01de9"
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/post-negative-keywords": {
       "file_path": "documentation/apple-ads-platform-api/post-negative-keywords.md",
@@ -2518,7 +2522,7 @@
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/query-app-impression-share-data": {
       "file_path": "documentation/apple-ads-platform-api/query-app-impression-share-data.md",
-      "hash": "e6f04c1548268556ca00ecad4a36d1a6061e41f8d26f3bbdaf020fac8316dc33"
+      "hash": "ea89e436033a5b9b6b8dcd60fa8ff1a7869ec1f4bb3985ff1c6a9780b00743df"
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/query-app-low-volume-search-term-data": {
       "file_path": "documentation/apple-ads-platform-api/query-app-low-volume-search-term-data.md",
@@ -2532,9 +2536,9 @@
       "file_path": "documentation/apple-ads-platform-api/query-assets.md",
       "hash": "2ee7f4c20544d87b81a348bfeecdc26314c9938ffc3f7421709725bc5de2c706"
     },
-    "https://developer.apple.com/documentation/apple-ads-platform-api/query-audit-summary-_-grouped-by-transaction": {
-      "file_path": "documentation/apple-ads-platform-api/query-audit-summary-_-grouped-by-transaction.md",
-      "hash": "c98aea03e076e83a57a63cc3f319fe2df6a8e5777378357ae651c7886ec770d9"
+    "https://developer.apple.com/documentation/apple-ads-platform-api/query-audit-summary-grouped-by-transaction": {
+      "file_path": "documentation/apple-ads-platform-api/query-audit-summary-grouped-by-transaction.md",
+      "hash": "7d81ee10dd84e3dbc3644713800966c735ef425f85ae756f3570d7a452cd6f69"
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/query-brands": {
       "file_path": "documentation/apple-ads-platform-api/query-brands.md",
@@ -2638,7 +2642,7 @@
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/rate-limits": {
       "file_path": "documentation/apple-ads-platform-api/rate-limits.md",
-      "hash": "615bf5411c8e16b54a76696583804a7599631a2cfeb4378ed202b0de02d6e306"
+      "hash": "43cce6c5bcdb12d90383dc0b4e33fd7ec0b8f1af63b66d063288d538b7f3800d"
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/ratemetrics": {
       "file_path": "documentation/apple-ads-platform-api/ratemetrics.md",
@@ -2866,7 +2870,7 @@
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/reports": {
       "file_path": "documentation/apple-ads-platform-api/reports.md",
-      "hash": "77488bbd4e8e4d52d193fe390ca92a518b22329c4cc90d756cd058a92792da65"
+      "hash": "bd50a490ac08776cd2ce8102512ca9a777f6944d9bb9da0c341312272b44e614"
     },
     "https://developer.apple.com/documentation/apple-ads-platform-api/reports-shared-objects": {
       "file_path": "documentation/apple-ads-platform-api/reports-shared-objects.md",
@@ -3062,7 +3066,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/access-overview.json": {
       "file_path": "documentation/apple-ads-platform-api/access-overview.md",
-      "hash": "e5b39aea94b35af83c3fe573d75ed608c64f4cc91aa699a42fae008d4fd9e863"
+      "hash": "1243a63a78a3c478b5c68b1440084ac7eb31f41cceafac34b2e2f706d68084b8"
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/account-management-data-objects.json": {
       "file_path": "documentation/apple-ads-platform-api/account-management-data-objects.md",
@@ -3082,11 +3086,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/activitydetail.json": {
       "file_path": "documentation/apple-ads-platform-api/activitydetail.md",
-      "hash": "3eb203951cda222c9e3e0e78dc998da4704028a28e978ff11a51170e6c35df37"
+      "hash": "20351799ab5ff2b6ec657ed74675a3bee2af4c78b4eb8a717c2e856c4d357c7b"
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/activitydetail/changes-data.dictionary.json": {
       "file_path": "documentation/apple-ads-platform-api/activitydetail/changes-data.dictionary.md",
-      "hash": "97702cc1f56122f65e430bcd246eeab6e812146ea6de0694bce50bc931673687"
+      "hash": "dc8f28d4bed453b8042a64ec4a3738b1e9baff3ab09e6c25de28094e1098b67a"
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/ad-account-endpoints.json": {
       "file_path": "documentation/apple-ads-platform-api/ad-account-endpoints.md",
@@ -3094,7 +3098,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/ad.json": {
       "file_path": "documentation/apple-ads-platform-api/ad.md",
-      "hash": "db4df711da0530caf584243798d844c4a396efe6e053fbb9439cfb788a7148b5"
+      "hash": "343c150327e393d993f44db3bbe16594fcca335987b872d7d1bfa70e2814364a"
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/ad/displaystatus-data.typealias.json": {
       "file_path": "documentation/apple-ads-platform-api/ad/displaystatus-data.typealias.md",
@@ -3114,11 +3118,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/ad/systemstatusreasons-data.typealias.json": {
       "file_path": "documentation/apple-ads-platform-api/ad/systemstatusreasons-data.typealias.md",
-      "hash": "58f0d9aaf0e9fcc8140e8dccd5c640addf0d8fe432f69ee0345498b804c3e5fc"
+      "hash": "fccb59c285184e8bd512a42f4f8f193d9382eccd14efe129cae494636298850b"
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/adaccount.json": {
       "file_path": "documentation/apple-ads-platform-api/adaccount.md",
-      "hash": "8b455e2d7ebd70ce53b48256054994d2e05728d1f8bbcd0a98d47fd504fa16b0"
+      "hash": "134215d1bdda739b3c0ac16f1ec787ae2a476d12455c27c77501412821dc05c6"
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/adaccount/currency-data.typealias.json": {
       "file_path": "documentation/apple-ads-platform-api/adaccount/currency-data.typealias.md",
@@ -3170,7 +3174,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/adgroup.json": {
       "file_path": "documentation/apple-ads-platform-api/adgroup.md",
-      "hash": "2964fa3bc948b62d95e35499f9db3909f4d9bdbaf7811da146b37512a10743a7"
+      "hash": "b34274e42cfef5b8b88a83e711f296100912d20ef7af83a43f00763ad57e66e9"
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/adgroup/bidstrategy-data.dictionary.json": {
       "file_path": "documentation/apple-ads-platform-api/adgroup/bidstrategy-data.dictionary.md",
@@ -3478,7 +3482,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/ads-endpoints.json": {
       "file_path": "documentation/apple-ads-platform-api/ads-endpoints.md",
-      "hash": "5201393c5cbe17a75224083ccffb7aad3fa358536b6bcb5739e7550459db25ec"
+      "hash": "acfee8ddf2061d9421fee1fe5fedf9efff9766571efdab281291cba8ccff4deb"
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/adstatus.json": {
       "file_path": "documentation/apple-ads-platform-api/adstatus.md",
@@ -3494,7 +3498,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/adsystemstatusreason.json": {
       "file_path": "documentation/apple-ads-platform-api/adsystemstatusreason.md",
-      "hash": "616151baa94f5c8bebba3344d9a7b04eebeaebc6c23244086acd37f99f864aca"
+      "hash": "af6cb8c9d922946a624d07a6573b63f33ae8d1879b1fd32ad978899ecafbfe51"
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/adupdate.json": {
       "file_path": "documentation/apple-ads-platform-api/adupdate.md",
@@ -3794,55 +3798,55 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/auditeventtype.json": {
       "file_path": "documentation/apple-ads-platform-api/auditeventtype.md",
-      "hash": "273aa4f794e98d1b84f714bac4e34026e375ec109a7c5219ad8249b02a780b78"
+      "hash": "ddfa921f8e90f46a678a0e033bea3594d5d0d38086d0e6136bf1e12fec2348f2"
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/auditfilter.json": {
       "file_path": "documentation/apple-ads-platform-api/auditfilter.md",
-      "hash": "cf95f51219fb20fb87a4182002e22fb05592bfa0936434b835d7f3ae9db0d351"
+      "hash": "2b7d27fb1e85346bee189e817d69ad4c97c1b0450da47859c0c15d82d53b961d"
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/auditfilter/value-data.dictionary.json": {
       "file_path": "documentation/apple-ads-platform-api/auditfilter/value-data.dictionary.md",
-      "hash": "ec13f0e4389d09a3f54a6d386cc0af4aa2bff4c0fa5a3e2bbf8a9f62dc6b205f"
+      "hash": "fa7ee702c7bafd17c91c9fea32fd2855c0299604adf5497ba7a4889899523aef"
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/auditoperator.json": {
       "file_path": "documentation/apple-ads-platform-api/auditoperator.md",
-      "hash": "72b823376ecd0d27da101c3613c34f4473fa53e73f2579afd4b837f7c395c5a8"
+      "hash": "8566ac2d150a9e4054ab1acddc77477b7b5608782ad4266c8eb1162f1ce73742"
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/auditquery.json": {
       "file_path": "documentation/apple-ads-platform-api/auditquery.md",
-      "hash": "c51e6dfa4e1708de5382649d6b7886d73cbde7463a1a6fe6148706e94f9be6d6"
+      "hash": "6497ad4b84dac2041a3a139421616e1e7f6d1d5354a18cc5231b619121d6b3b2"
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/auditquery/options-data.dictionary.json": {
       "file_path": "documentation/apple-ads-platform-api/auditquery/options-data.dictionary.md",
-      "hash": "62638e16115d5a9f64d98a17d3463bfe78c2122c3153bfe468ded88b0329312f"
+      "hash": "0dadbc140f213197acc45e7b743bf6972be8b18fec09b17136869ad2b5ecfc0d"
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/auditsorting.json": {
       "file_path": "documentation/apple-ads-platform-api/auditsorting.md",
-      "hash": "2d0b20fe29db86a9ad34b1fc4fdfccbdf29256e3401905c0267ace5d97e83947"
+      "hash": "edb8ce8d4c7a9ff2bb28b1668c45d666b4c809855daf99b1f1aa88b8691624c3"
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/auditsortorder.json": {
       "file_path": "documentation/apple-ads-platform-api/auditsortorder.md",
-      "hash": "72ab42ed88318483158b28f31445e2ff1ea43a039e0f5c6623337b3da77d3f3c"
+      "hash": "ea244952fd33544330b6186ff0ed900b69df6193e2d1b1e5ef2638a3807c49fb"
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/auditsummary.json": {
       "file_path": "documentation/apple-ads-platform-api/auditsummary.md",
-      "hash": "21a7b7f4770e44f51d8853f6515723bdbef6e305f7e733335e8cc8df2db6996f"
+      "hash": "206de2ee281b7356e0d84aea36be16051e92db3493d55c447152e2e6162e7935"
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/auditsummary/metas-data.dictionary.json": {
       "file_path": "documentation/apple-ads-platform-api/auditsummary/metas-data.dictionary.md",
-      "hash": "003dcde43b3246dfc98573b9a9d92f53221e7a7ed73fc9749ac4f3e2e56220dc"
+      "hash": "bb62ae857e2e61f8fce3fa6261519aa899f839c95e3e63a66eb250f77edee5c7"
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/auditsummaryresponse.json": {
       "file_path": "documentation/apple-ads-platform-api/auditsummaryresponse.md",
-      "hash": "858a89b76a734c3f7c8d35bbc3f30f20f19c511f30733f71c81b8771ef97af44"
+      "hash": "442bb538d999eea84a1f21b2dcbbb7826e36144a0a2b316f490ec2864bda96ef"
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/auditusertype.json": {
       "file_path": "documentation/apple-ads-platform-api/auditusertype.md",
-      "hash": "756b4663ac9774a80a30ea3b72618f56007b4f20c50c482f723a61396585385f"
+      "hash": "387db20e76da50a272f0556e521ae79ae273250dbaa527c36054065da07502a5"
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/baseauditresponse.json": {
       "file_path": "documentation/apple-ads-platform-api/baseauditresponse.md",
-      "hash": "3af4aa1d3ccab13d6e721464f4bb1a363e69598661fdc9af556f7101df03c32d"
+      "hash": "1553a952543a2f850cd34a3f91c7245abc26247f07c38bcb63cdfa7efcf5c816"
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/basebulkrequest.json": {
       "file_path": "documentation/apple-ads-platform-api/basebulkrequest.md",
@@ -4226,7 +4230,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/campaign.json": {
       "file_path": "documentation/apple-ads-platform-api/campaign.md",
-      "hash": "e3932a7314e7d3ecca3c44822887c2f9b2e0997c00765e3a8ec88bf91d6dab18"
+      "hash": "3851f3622c77bdd6bdaa45007c4e9559763a1067dc5251e8e0afc6e24aa297c0"
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/campaign/bidstrategy-data.dictionary.json": {
       "file_path": "documentation/apple-ads-platform-api/campaign/bidstrategy-data.dictionary.md",
@@ -4422,23 +4426,23 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/change-history-endpoints.json": {
       "file_path": "documentation/apple-ads-platform-api/change-history-endpoints.md",
-      "hash": "4e21808e628c64d2a98dfdd99b16ce9fd2cfe433d59a505bcd978e60f328b098"
+      "hash": "8eedbd547e8cf39839fc264c29def3ce26162cde4d18d07c2689158caa21a74f"
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/change-history-enumerations.json": {
       "file_path": "documentation/apple-ads-platform-api/change-history-enumerations.md",
-      "hash": "a467d65631b2d8d78334bab6c43431565c098c265cb23c635d0d42c2fa2dbae3"
+      "hash": "2830889c58fbce416bfbcb7e4f321ee407d8e90a418685f3a5ff41528cfcadcb"
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/change-history-query-objects.json": {
       "file_path": "documentation/apple-ads-platform-api/change-history-query-objects.md",
-      "hash": "cbb22f1324de1669269e7a649d7a7e0354ccbe30dcd3998e000c73bbe8a74a95"
+      "hash": "051da9f5e637b6b565151e5eba9b1587a124226400f9326f13152958775a89ba"
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/change-history-response-objects.json": {
       "file_path": "documentation/apple-ads-platform-api/change-history-response-objects.md",
-      "hash": "8a08d88470cb2eebfd228429fda80dc240750f3c99a78a994ad794200d6344ee"
+      "hash": "317320566a9282fd160dff9e84352ce06decdbd44dfb477cc73d9ecb469142eb"
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/changedetails.json": {
       "file_path": "documentation/apple-ads-platform-api/changedetails.md",
-      "hash": "03d87f8cc334a9e7257a58655f36a17d4ca7134f6ab467c07fb3baac20e06b14"
+      "hash": "34eb42b06fb52c73ff99e0fd4deb9349216396fc96367d22a1edb321fba0b4f4"
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/changedetails/entitymetadata-data.dictionary.json": {
       "file_path": "documentation/apple-ads-platform-api/changedetails/entitymetadata-data.dictionary.md",
@@ -4446,7 +4450,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/changedetailsresponse.json": {
       "file_path": "documentation/apple-ads-platform-api/changedetailsresponse.md",
-      "hash": "95fcf3d8f384808fa2dcde3ea8f1f309bde7cc741311984998f6ae12b2a1470b"
+      "hash": "b7022683cba2d7a09320f0e08a0bd767aa0c775957d9b3c2b36ad3bc62568d52"
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/changelog-apple-ads-platform-api.json": {
       "file_path": "documentation/apple-ads-platform-api/changelog-apple-ads-platform-api.md",
@@ -4486,7 +4490,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/creative.json": {
       "file_path": "documentation/apple-ads-platform-api/creative.md",
-      "hash": "74680fd7610ae8ad72c2c62ec0aa4dc90cfffbf8f6f84e7084076b8a0d3ccf8d"
+      "hash": "55f61052bc23766647a7154e3cc1c552adb74027276a58584f9e17c65bedbe96"
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/creative/creativespec-data.dictionary.json": {
       "file_path": "documentation/apple-ads-platform-api/creative/creativespec-data.dictionary.md",
@@ -4746,7 +4750,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/errormessage.json": {
       "file_path": "documentation/apple-ads-platform-api/errormessage.md",
-      "hash": "c163f4b8bedbc28b588547249d4da0341738263d46ef9e1e3a713cf131034f4b"
+      "hash": "c54c5e48d5fcf1c8d596c3ee20afb89ec89a81a37200535e4f724730d935a02c"
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/errormessage/details-data.dictionary.json": {
       "file_path": "documentation/apple-ads-platform-api/errormessage/details-data.dictionary.md",
@@ -4902,7 +4906,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/get-change-details-by-detailid.json": {
       "file_path": "documentation/apple-ads-platform-api/get-change-details-by-detailid.md",
-      "hash": "fad8e549a5ca7f4b3adbecc57ac0e2890a75d47c05fb461d47affe11d96131cf"
+      "hash": "faf77518acd7e0f3d1ead5f375e73ecc755ae479f51cf971a11a4225e0115992"
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/get-creatives-_id_.json": {
       "file_path": "documentation/apple-ads-platform-api/get-creatives-_id_.md",
@@ -4966,7 +4970,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/impressionsharequeryrequest.json": {
       "file_path": "documentation/apple-ads-platform-api/impressionsharequeryrequest.md",
-      "hash": "f74a127c135057248781c81c723e41d6155a112733ea5f05dbbc5422ea774bc9"
+      "hash": "d4cd4136db263e8971a8e7a4f59b09321bfc150bd9f73812e4504b9f616dc31c"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/impressionsharequeryrequest/pagination-data.dictionary.json": {
+      "file_path": "documentation/apple-ads-platform-api/impressionsharequeryrequest/pagination-data.dictionary.md",
+      "hash": "2e63d75ae39304b844f00219ce641f7ad68d759064dadda3652d422d6c6f82c6"
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/impressionsharequeryresponse.json": {
       "file_path": "documentation/apple-ads-platform-api/impressionsharequeryresponse.md",
@@ -4982,7 +4990,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/impressionsharetimerange.json": {
       "file_path": "documentation/apple-ads-platform-api/impressionsharetimerange.md",
-      "hash": "38ecf40bdb0a8d2b17856b47fc2dac97543d01554311a4117f1ba3b261e4292d"
+      "hash": "bd6a41c766716db632c78a556b4f0709542924a644804bfd3ec60a346f2fd7cd"
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/includeexclude.json": {
       "file_path": "documentation/apple-ads-platform-api/includeexclude.md",
@@ -5014,15 +5022,15 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/journey-app-store-ads.json": {
       "file_path": "documentation/apple-ads-platform-api/journey-app-store-ads.md",
-      "hash": "99b7febb5cb5b019820b52a7a78482be44c38aff684d25f7d5468384662c66dd"
+      "hash": "ef50b65b186ca36d835d410e4e3b587920aaf648bb28090586951cd8f638214b"
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/journey-apple-maps-brand-ads.json": {
       "file_path": "documentation/apple-ads-platform-api/journey-apple-maps-brand-ads.md",
-      "hash": "f5ecc1490779b154c8e403cd638de8817e41d5cbdaba9fe3029ed9317b1b8e73"
+      "hash": "36a1904893e3acf16ded86f11bfdab93fd4f5eb08dd1182900badf5417ae2d8e"
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/keyword.json": {
       "file_path": "documentation/apple-ads-platform-api/keyword.md",
-      "hash": "549c2fb89c81db1ac1fbf0f2b8e983c359602ece0b16cf5e8d38e9d1dcfa53a3"
+      "hash": "e45069537ce6e8f6c6beca89d2d3edba59cbc955f4d5e2bd158fc52ace4bf9eb"
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/keyword/displaystatus-data.typealias.json": {
       "file_path": "documentation/apple-ads-platform-api/keyword/displaystatus-data.typealias.md",
@@ -5170,7 +5178,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/locationgroup.json": {
       "file_path": "documentation/apple-ads-platform-api/locationgroup.md",
-      "hash": "2898138060f494aeae915f946bc5b5f2d9a98da56182c12b649851c4841990d3"
+      "hash": "0c220b68945acb4dcbeed6329c67d0fed76c72e8bf37ffd49f1881d3b034515d"
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/locationgroupcreate.json": {
       "file_path": "documentation/apple-ads-platform-api/locationgroupcreate.md",
@@ -5270,7 +5278,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/negativekeyword.json": {
       "file_path": "documentation/apple-ads-platform-api/negativekeyword.md",
-      "hash": "4ab92deffa8b9d443a623bfdfb0cd5b5324b4df137bc7779afa9c08954809dd1"
+      "hash": "efa8e66841854ee5f4ce7807c7ab3a9ec09791ef289c9b76cb0e850baa8c7710"
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/negativekeyword/matchtype-data.typealias.json": {
       "file_path": "documentation/apple-ads-platform-api/negativekeyword/matchtype-data.typealias.md",
@@ -5354,7 +5362,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/org.json": {
       "file_path": "documentation/apple-ads-platform-api/org.md",
-      "hash": "d9f48eb3877ea3b5371a6053b0064f9f79bf8b63cf16868117078cc56302ca6a"
+      "hash": "928ae82155311386acb238541b3d22989b367e1eff3cc9a5ebc7670d8aa8d6e8"
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/org/currency-data.typealias.json": {
       "file_path": "documentation/apple-ads-platform-api/org/currency-data.typealias.md",
@@ -5390,7 +5398,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/pagination.json": {
       "file_path": "documentation/apple-ads-platform-api/pagination.md",
-      "hash": "2f5da24c253682be7e661273fad353652e6a9db5aa3691c48458ec74a2c0e71d"
+      "hash": "eee24bed4b79b6c96e4840045af3643ba141da65dd2ce6e95b35fafb521d045f"
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/paymentmodel.json": {
       "file_path": "documentation/apple-ads-platform-api/paymentmodel.md",
@@ -5414,7 +5422,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/post-adgroups-query.json": {
       "file_path": "documentation/apple-ads-platform-api/post-adgroups-query.md",
-      "hash": "1af3d8c4746c732e65cee9c4d8653b7a24e7946446967643630be28f8f039e15"
+      "hash": "c68c56c002a5bd35b062ef36af13671b8ce82f8fca6ac977ad6746aa335c843e"
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/post-adgroups.json": {
       "file_path": "documentation/apple-ads-platform-api/post-adgroups.md",
@@ -5422,7 +5430,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/post-ads-query.json": {
       "file_path": "documentation/apple-ads-platform-api/post-ads-query.md",
-      "hash": "74dfd5fd77442d0d193a0d33b8d931283c8e64d3c16da80efbab4aa2cff02335"
+      "hash": "6f61ccb46c796d6ca1186841b69e3dafd9eb523584507b7ecdb5e1e35df433d5"
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/post-ads.json": {
       "file_path": "documentation/apple-ads-platform-api/post-ads.md",
@@ -5458,7 +5466,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/post-keywords-query.json": {
       "file_path": "documentation/apple-ads-platform-api/post-keywords-query.md",
-      "hash": "3a58bdcb0e079baf732411f85ef50c2f478842b2bb0d6ff9f12cb784ebc1da9f"
+      "hash": "33c0ddfe8a27d9e3c0a1eb39c26060ef0fdb01d53d7fa5e18ef6c9370cc01de9"
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/post-keywords.json": {
       "file_path": "documentation/apple-ads-platform-api/post-keywords.md",
@@ -5574,7 +5582,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/query-app-impression-share-data.json": {
       "file_path": "documentation/apple-ads-platform-api/query-app-impression-share-data.md",
-      "hash": "e6f04c1548268556ca00ecad4a36d1a6061e41f8d26f3bbdaf020fac8316dc33"
+      "hash": "ea89e436033a5b9b6b8dcd60fa8ff1a7869ec1f4bb3985ff1c6a9780b00743df"
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/query-app-low-volume-search-term-data.json": {
       "file_path": "documentation/apple-ads-platform-api/query-app-low-volume-search-term-data.md",
@@ -5588,9 +5596,9 @@
       "file_path": "documentation/apple-ads-platform-api/query-assets.md",
       "hash": "2ee7f4c20544d87b81a348bfeecdc26314c9938ffc3f7421709725bc5de2c706"
     },
-    "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/query-audit-summary-_-grouped-by-transaction.json": {
-      "file_path": "documentation/apple-ads-platform-api/query-audit-summary-_-grouped-by-transaction.md",
-      "hash": "c98aea03e076e83a57a63cc3f319fe2df6a8e5777378357ae651c7886ec770d9"
+    "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/query-audit-summary-grouped-by-transaction.json": {
+      "file_path": "documentation/apple-ads-platform-api/query-audit-summary-grouped-by-transaction.md",
+      "hash": "7d81ee10dd84e3dbc3644713800966c735ef425f85ae756f3570d7a452cd6f69"
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/query-brands.json": {
       "file_path": "documentation/apple-ads-platform-api/query-brands.md",
@@ -5694,7 +5702,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/rate-limits.json": {
       "file_path": "documentation/apple-ads-platform-api/rate-limits.md",
-      "hash": "615bf5411c8e16b54a76696583804a7599631a2cfeb4378ed202b0de02d6e306"
+      "hash": "43cce6c5bcdb12d90383dc0b4e33fd7ec0b8f1af63b66d063288d538b7f3800d"
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/ratemetrics.json": {
       "file_path": "documentation/apple-ads-platform-api/ratemetrics.md",
@@ -5926,7 +5934,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/reports.json": {
       "file_path": "documentation/apple-ads-platform-api/reports.md",
-      "hash": "77488bbd4e8e4d52d193fe390ca92a518b22329c4cc90d756cd058a92792da65"
+      "hash": "bd50a490ac08776cd2ce8102512ca9a777f6944d9bb9da0c341312272b44e614"
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-ads-platform-api/requestpagination.json": {
       "file_path": "documentation/apple-ads-platform-api/requestpagination.md",
@@ -6117,6 +6125,6 @@
     "render": {
       "version": 4
     },
-    "total_pages": 1528
+    "total_pages": 1530
   }
 }

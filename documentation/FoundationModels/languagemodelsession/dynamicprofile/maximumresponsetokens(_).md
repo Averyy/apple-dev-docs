@@ -32,8 +32,8 @@ func maximumResponseTokens(_ maximumResponseTokens: Int?) -> some LanguageModelS
   Sets the samping mode.
 - [func reasoningLevel(ContextOptions.ReasoningLevel?) -> some LanguageModelSession.DynamicProfile](./reasoninglevel%28_%29.md)
   Sets the reasoning level.
-- [func modifier<Modifier>(Modifier) -> some LanguageModelSession.DynamicProfile](./modifier%28_%29.md)
-  Applies a modifier to the dynamic profile.
+- [func toolCallingMode(GenerationOptions.ToolCallingMode?) -> some LanguageModelSession.DynamicProfile](./toolcallingmode%28_%29.md)
+  Sets the tool-calling mode.
 
 
 ---

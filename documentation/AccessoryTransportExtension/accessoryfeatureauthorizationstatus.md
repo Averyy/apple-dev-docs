@@ -7,7 +7,7 @@
 A status that describes whether the system authorizes a feature for an accessory.
 
 **Availability**:
-- iOS 27.3+ (Beta)
+- iOS 27.3+
 
 ## Declaration
 

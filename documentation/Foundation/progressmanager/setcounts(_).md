@@ -19,6 +19,12 @@
 final func setCounts(_ counts: (inout Int, inout Int?) -> Void)
 ```
 
+## See Also
+
+### Adjusting progress
+- [func complete(count: Int)](./complete%28count%29.md)
+  Increases `completedCount` by `count`.
+
 
 ---
 

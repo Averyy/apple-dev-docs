@@ -25,6 +25,7 @@ final class SystemLanguageModel
 - [Improving the safety of generative model output](./improving-the-safety-of-generative-model-output.md)
 - [Adding server-side intelligence with Private Cloud Compute](./adding-server-side-intelligence-with-private-cloud-compute.md)
 - [Generating content and performing tasks with Foundation Models](./generating-content-and-performing-tasks-with-foundation-models.md)
+- [Managing the context window](./managing-the-context-window.md)
 
 ## Overview
 
@@ -63,21 +64,16 @@ struct GenerativeView: View {
 
 ## Topics
 
-### Getting the default model
+### Accessing the model
 - [static var `default`: SystemLanguageModel](./systemlanguagemodel/default.md)
   The base version of the model.
-### Creating a model for a use case
 - [convenience init(useCase: SystemLanguageModel.UseCase, guardrails: SystemLanguageModel.Guardrails)](./systemlanguagemodel/init%28usecase,guardrails%29.md)
   Creates a system language model instance for a specific use case.
 - [SystemLanguageModel.UseCase](./systemlanguagemodel/usecase.md)
   A type that represents the use case for prompting.
+### Configuring model guardrails
 - [SystemLanguageModel.Guardrails](./systemlanguagemodel/guardrails.md)
   A set of controls that flag sensitive content from model input and output.
-### Accessing the model variant
-- [var variant: SystemLanguageModel.Variant](./systemlanguagemodel/variant-swift.property.md)
-  The variant of the on-device model backing this instance.
-- [SystemLanguageModel.Variant](./systemlanguagemodel/variant-swift.struct.md)
-  The variant of an on-device model.
 ### Checking model availability
 - [var isAvailable: Bool](./systemlanguagemodel/isavailable.md)
   A Boolean value that indicates whether the system is entirely ready.
@@ -85,6 +81,11 @@ struct GenerativeView: View {
   The availability of the language model.
 - [SystemLanguageModel.Availability](./systemlanguagemodel/availability-swift.enum.md)
   The availability status for a specific system language model.
+### Detecting the model variant
+- [var variant: SystemLanguageModel.Variant](./systemlanguagemodel/variant-swift.property.md)
+  The variant of the on-device model backing this instance.
+- [SystemLanguageModel.Variant](./systemlanguagemodel/variant-swift.struct.md)
+  The variant of an on-device model.
 ### Inspecting model capabilities
 - [var contextSize: Int](./systemlanguagemodel/contextsize.md)
   The maximum context size in tokens that the model supports.
@@ -92,10 +93,15 @@ struct GenerativeView: View {
   Languages that the model supports.
 - [func supportsLocale(Locale) -> Bool](./systemlanguagemodel/supportslocale%28_%29.md)
   Returns a Boolean value that indicates whether the given locale is supported by the model.
+### Specializing the model for tagging
+- [Categorizing and organizing data with content tags](./categorizing-and-organizing-data-with-content-tags.md)
+  Identify topics, actions, objects, and emotions in input text with a content tagging model.
+- [static let contentTagging: SystemLanguageModel.UseCase](./systemlanguagemodel/usecase/contenttagging.md)
+  A use case for content tagging.
 ### Counting tokens
 - [func tokenCount(for:)](./systemlanguagemodel/tokencount%28for%29.md)
   Returns the token count for the specified instructions.
-### Handling a language model error
+### Handling errors
 - [SystemLanguageModel.Error](./systemlanguagemodel/error.md)
   An error specific to the on-device system language model.
 ### Default Implementations
@@ -116,8 +122,12 @@ struct GenerativeView: View {
 ### Apple Foundation Models
 - [Detecting available Apple Foundation Models](./detecting-available-apple-foundation-models.md)
   Discover which Apple Foundation Models your app can use across devices and platforms.
+- [Adding server-side intelligence with Private Cloud Compute](./adding-server-side-intelligence-with-private-cloud-compute.md)
+  Access a larger context window and stronger reasoning by routing session requests through Private Cloud Compute.
 - [class PrivateCloudComputeLanguageModel](./privatecloudcomputelanguagemodel.md)
   A variant of Apple Foundation Models that runs on Private Cloud Compute to provide enhanced capabilities while maintaining privacy guarantees.
+- [com.apple.developer.private-cloud-compute](../BundleResources/entitlements/com.apple.developer.private-cloud-compute.md)
+  A Boolean value that indicates whether the app can use Private Cloud Compute.
 
 
 ---

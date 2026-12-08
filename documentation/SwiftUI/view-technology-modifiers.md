@@ -112,6 +112,12 @@ For more information, see [Technology-specific views](./technology-specific-view
   A SwiftUI button that grants one-time location authorization.
 - [struct Map](../MapKit/map.md)
   A view that displays an embedded map interface.
+- [func deviceMotionAnchor(manager: CMMotionManager, isEnabled: Bool) -> some View](./view/devicemotionanchor%28manager,isenabled%29.md)
+  Specifies this view as the reference body for the motion manager’s device-motion calculations.
+- [func locationHeadingAnchor(manager: CLLocationManager, isEnabled: Bool) -> some View](./view/locationheadinganchor%28manager,isenabled%29.md)
+  Specifies this view as the reference body for the location manager’s heading calculations.
+- [func nearbyInteractionOriginAnchor(session: NISession, isEnabled: Bool) -> some View](./view/nearbyinteractionoriginanchor%28session,isenabled%29.md)
+  Specifies this view as the reference body for the nearby interaction session’s angle calculations.
 - [func mapStyle(MapStyle) -> some View](./view/mapstyle%28_%29.md)
   Specifies the map style to be used.
 - [func mapScope(Namespace.ID) -> some View](./view/mapscope%28_%29.md)
@@ -171,16 +177,34 @@ For more information, see [Technology-specific views](./technology-specific-view
   Presents a Photos picker that selects a collection of `PhotosPickerItem`.
 - [func photosPicker(isPresented: Binding<Bool>, selection: Binding<[PhotosPickerItem]>, maxSelectionCount: Int?, selectionBehavior: PhotosPickerSelectionBehavior, matching: PHPickerFilter?, preferredItemEncoding: PhotosPickerItem.EncodingDisambiguationPolicy, photoLibrary: PHPhotoLibrary) -> some View](./view/photospicker%28ispresented,selection,maxselectioncount,selectionbehavior,matching,preferreditemencoding,photolibrary%29.md)
   Presents a Photos picker that selects a collection of `PhotosPickerItem` from a given photo library.
+- [func photosPicker<R>(isPresented: Binding<Bool>, selection: Binding<[PhotosPickerItem]>, selectionRange: R, selectionBehavior: PhotosPickerSelectionBehavior, matching: PHPickerFilter?, preferredItemEncoding: PhotosPickerItem.EncodingDisambiguationPolicy) -> some View](./view/photospicker%28ispresented,selection,selectionrange,selectionbehavior,matching,preferreditemencoding%29.md)
+  Presents a Photos picker that selects a collection of `PhotosPickerItem`, constrained to a range of selection counts.
+- [func photosPicker<R>(isPresented: Binding<Bool>, selection: Binding<[PhotosPickerItem]>, selectionRange: R, selectionBehavior: PhotosPickerSelectionBehavior, matching: PHPickerFilter?, preferredItemEncoding: PhotosPickerItem.EncodingDisambiguationPolicy, photoLibrary: PHPhotoLibrary) -> some View](./view/photospicker%28ispresented,selection,selectionrange,selectionbehavior,matching,preferreditemencoding,photolibrary%29.md)
+  Presents a Photos picker that selects a collection of `PhotosPickerItem` from a given photo library, constrained to a range of selection counts.
 - [func photosPickerAccessoryVisibility(Visibility, edges: Edge.Set) -> some View](./view/photospickeraccessoryvisibility%28_,edges%29.md)
   Sets the accessory visibility of the Photos picker. Accessories include anything between the content and the edge, like the navigation bar or the sidebar.
+- [func photosPickerAutomaticDismissDisabled(Bool) -> some View](./view/photospickerautomaticdismissdisabled%28_%29.md)
+  Conditionally prevents automatic dismissal of the Photos picker.
+- [func photosPickerButtonType(primary: PHPickerPrimaryButtonType, secondary: PHPickerSecondaryButtonType) -> some View](./view/photospickerbuttontype%28primary,secondary%29.md)
+  Sets the primary and secondary button types of the Photos picker.
+- [func photosPickerContainerIdentifier(String?) -> some View](./view/photospickercontaineridentifier%28_%29.md)
+  Limits the Photos picker to only show items in the specified container.
 - [func photosPickerDisabledCapabilities(PHPickerCapabilities) -> some View](./view/photospickerdisabledcapabilities%28_%29.md)
   Disables capabilities of the Photos picker.
+- [func photosPickerMetadataOptions(PHPickerMetadataOptions) -> some View](./view/photospickermetadataoptions%28_%29.md)
+  Sets metadata options for the Photos picker.
+- [func photosPickerOnPrimaryAction(() -> Void) -> some View](./view/photospickeronprimaryaction%28_%29.md)
+  Sets the primary action handler for the Photos picker.
+- [func photosPickerOnSecondaryAction(() -> Void) -> some View](./view/photospickeronsecondaryaction%28_%29.md)
+  Sets the secondary action handler for the Photos picker.
+- [func photosPickerPrompt(String?) -> some View](./view/photospickerprompt%28_%29.md)
+  Sets the prompt of the Photos picker.
 - [func photosPickerSearchText(_:)](./view/photospickersearchtext%28_%29.md)
   Sets search text of the Photos picker.
 - [func photosPickerStyle(PhotosPickerStyle) -> some View](./view/photospickerstyle%28_%29.md)
   Sets the mode of the Photos picker.
-- [func photosPickerMetadataOptions(PHPickerMetadataOptions) -> some View](./view/photospickermetadataoptions%28_%29.md)
-  Sets metadata options for the Photos picker.
+- [func photosPickerTitle(String?) -> some View](./view/photospickertitle%28_%29.md)
+  Overrides the title of the Photos picker.
 - [func photosSharedAlbumCreationSheet(isPresented: Binding<Bool>, defaultTitle: String?, defaultSharingPolicy: PHSharedAlbumCreationSharingPolicy?, photoLibrary: PHPhotoLibrary, onCompletion: ((PHSharedAlbumCreationResult?) -> Void)?) -> some View](./view/photossharedalbumcreationsheet%28ispresented,defaulttitle,defaultsharingpolicy,photolibrary,oncompletion%29.md)
   Presents a view for allowing the user to create a new shared album.
 - [func photosSharedAlbumCustomizationSheet(isPresented: Binding<Bool>, albumIdentifier: String?, photoLibrary: PHPhotoLibrary, onCompletion: (((any Error)?) -> Void)?) -> some View](./view/photossharedalbumcustomizationsheet%28ispresented,albumidentifier,photolibrary,oncompletion%29.md)
@@ -254,6 +278,12 @@ For more information, see [Technology-specific views](./technology-specific-view
   Add a function to call before initiating a purchase from StoreKit view within this view, providing a set of options for the purchase.
 - [func manageSubscriptionsSheet(isPresented: Binding<Bool>, subscriptionGroupID: String) -> some View](./view/managesubscriptionssheet%28ispresented,subscriptiongroupid%29.md)
   Presents the App Store sheet for managing subscriptions for a subscription group.
+- [func multiSeatDataSharingConsentSheet(isPresented: Binding<Bool>, originalTransactionID: UInt64, onCompletion: (Result<Void, any Error>) -> Void) -> some View](./view/multiseatdatasharingconsentsheet%28ispresented,originaltransactionid,oncompletion%29.md)
+  Presents the data sharing consent sheet, where a subscriber decides whether to share account-level data with you.
+- [func multiSeatInvitationBehavior(MultiSeatInvitationBehavior) -> some View](./view/multiseatinvitationbehavior%28_%29.md)
+  Sets the behavior of the Apple-owned invitation sheet that appears after a customer purchases a multi-seat subscription from a StoreKit view.
+- [func multiSeatInvitationSheet(isPresented: Binding<Bool>, originalTransactionID: UInt64, onCompletion: (Result<Void, any Error>) -> Void) -> some View](./view/multiseatinvitationsheet%28ispresented,originaltransactionid,oncompletion%29.md)
+  Presents the Apple-owned multi-seat invitation sheet, allowing the subscriber to invite others to join their multi-seat subscription.
 - [func onInAppPurchaseCompletion(perform: ((Product, Result<Product.PurchaseResult, any Error>) async -> ())?) -> some View](./view/oninapppurchasecompletion%28perform%29.md)
   Add an action to perform when a purchase initiated from a StoreKit view within this view completes.
 - [func onInAppPurchaseStart(perform: ((Product) async -> ())?) -> some View](./view/oninapppurchasestart%28perform%29.md)
@@ -382,6 +412,9 @@ For more information, see [Technology-specific views](./technology-specific-view
 ### Interacting with transactions
 - [func transactionPicker(isPresented: Binding<Bool>, selection: Binding<[Transaction]>) -> some View](./view/transactionpicker%28ispresented,selection%29.md)
   Presents a picker that selects a collection of transactions.
+### Configuring destinations for Home extensions
+- [func homeEmbeddedNavigationDestination<D, Content>(for: D.Type, destination: (D) -> Content) -> some View](./view/homeembeddednavigationdestination%28for,destination%29.md)
+  Defines the view to display when your extension pushes a value of the given type.
 
 
 ---

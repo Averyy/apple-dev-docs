@@ -5,6 +5,8 @@
 **Role**: Instance Property  
 **Required**: Yes
 
+The minimum alignment, in bytes, of the start offset in the buffer.
+
 **Availability**:
 - iOS 16.0+
 - iPadOS 16.0+
@@ -22,6 +24,22 @@ var bufferAlignment: Int { get }
 ```objc
 @property (readonly) NSUInteger bufferAlignment;
 ```
+
+## Discussion
+
+This value is the alignment of the element type `T` for a parameter such as `device T *argName`.
+
+## See Also
+
+### Inspecting the buffer layout
+- [var bufferDataSize: Int](./bufferdatasize.md)
+  The size, in bytes, of each element in the buffer.
+- [var bufferDataType: MTLDataType](./bufferdatatype.md)
+  The data type of each element in the buffer.
+- [var bufferStructType: MTLStructType?](./bufferstructtype.md)
+  The struct layout of each element in the buffer.
+- [var bufferPointerType: MTLPointerType?](./bufferpointertype.md)
+  An object that describes the properties of the buffer’s pointer type.
 
 
 ---

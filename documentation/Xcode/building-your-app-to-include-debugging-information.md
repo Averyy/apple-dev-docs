@@ -31,7 +31,7 @@ For more information on archiving your app for distribution, see [Distributing y
 
 ### Reports
 - [Diagnosing issues using crash reports and device logs](./diagnosing-issues-using-crash-reports-and-device-logs.md)
-  Use crash reports and device logs to debug app issues.
+  Use crash reports and device logs from the App Store, TestFlight, and your devices to debug app issues.
 
 
 ---

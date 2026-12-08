@@ -51,12 +51,15 @@ By default, a collection conforms to the `Sequence` protocol by supplying `Index
   A type that can represent a string as a collection of characters.
 - [String.Index](./index.md)
   A position of a character or code unit in a string.
+- [typealias CharacterView](./characterview.md)
+  A view of a string’s contents as a collection of characters.
 - [String.UnicodeScalarView](./unicodescalarview.md)
   A view of a string’s contents as a collection of Unicode scalar values.
 - [String.UTF16View](./utf16view.md)
   A view of a string’s contents as a collection of UTF-16 code units.
 - [String.UTF8View](./utf8view.md)
   A view of a string’s contents as a collection of UTF-8 code units.
+- [typealias Output](./output.md)
 - [String.Encoding](./encoding.md)
 
 

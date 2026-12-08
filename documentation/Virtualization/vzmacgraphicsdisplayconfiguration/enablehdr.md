@@ -7,7 +7,7 @@
 A Boolean value that indicates whether the framework enables high dynamic range (HDR) support for the display.
 
 **Availability**:
-- macOS 27.3+ (Beta)
+- macOS 27.3+
 
 ## Declaration
 

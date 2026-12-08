@@ -27,11 +27,12 @@ Use this type to configure how the system localizes strings. You can use the [`r
 
 ## Topics
 
+### Creating a localized options instance
+- [init()](./localizationoptions/init%28%29.md)
+  Creates an empty localization options instance.
 ### Specifying localization behavior
 - [var replacements: [any CVarArg]?](./localizationoptions/replacements.md)
   An array of replacement options.
-### Initializers
-- [init()](./localizationoptions/init%28%29.md)
 
 ## See Also
 

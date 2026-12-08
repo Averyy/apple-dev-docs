@@ -49,6 +49,8 @@ init(_ uiImage: UIImage, orientation: UIImage.Orientation? = nil)
 ## See Also
 
 ### Creating an attachment instance
+- [init(Content)](./init%28_%29.md)
+  Creates an attachment from data content.
 - [init(imageURL: URL, orientation: CGImagePropertyOrientation?)](./init%28imageurl,orientation%29.md)
   Creates an attachment from a file URL pointing to an image.
 

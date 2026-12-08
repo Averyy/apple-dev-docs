@@ -30,6 +30,7 @@ class MTROperationalCertificateChain
 ### Instance Properties
 - [var adminSubject: NSNumber?](./mtroperationalcertificatechain/adminsubject.md)
 - [var intermediateCertificate: Data?](./mtroperationalcertificatechain/intermediatecertificate.md)
+  A nil intermediateCertificate means there is no intermediate.
 - [var operationalCertificate: Data](./mtroperationalcertificatechain/operationalcertificate.md)
 - [var rootCertificate: Data](./mtroperationalcertificatechain/rootcertificate.md)
 

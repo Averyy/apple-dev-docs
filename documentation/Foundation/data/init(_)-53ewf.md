@@ -19,6 +19,25 @@
 init(_ data: Data)
 ```
 
+## See Also
+
+### Creating Populated Data
+- [init()](./init%28%29.md)
+  Creates an empty data buffer.
+- [init(some ContiguousBytes & Sequence<UInt8>)](./init%28_%29-2r3sw.md)
+- [init<SourceType>(buffer: UnsafeBufferPointer<SourceType>)](./init%28buffer%29-75sng.md)
+  Creates a data buffer with copied memory content using a buffer pointer.
+- [init<SourceType>(buffer: UnsafeMutableBufferPointer<SourceType>)](./init%28buffer%29-6xgv4.md)
+  Creates a data buffer with copied memory content using a mutable buffer pointer.
+- [init(bytes: UnsafeRawPointer, count: Int)](./init%28bytes,count%29.md)
+  Creates data with copied memory content.
+- [init(bytesNoCopy: UnsafeMutableRawPointer, count: Int, deallocator: Data.Deallocator)](./init%28bytesnocopy,count,deallocator%29.md)
+  Creates a data buffer with memory content without copying the bytes.
+- [init(capacity: Int)](./init%28capacity%29.md)
+  Creates an empty data buffer of a specified size.
+- [init(count: Int)](./init%28count%29.md)
+  Creates a new data buffer with the specified count of zeroed bytes.
+
 
 ---
 

@@ -56,6 +56,8 @@ If an error occurs, the method returns `nil` and sets the `error` parameter to a
   Creates an attributed string from the contents of the specified data object.
 - [init?(docFormat: Data, documentAttributes: AutoreleasingUnsafeMutablePointer<NSDictionary?>?)](./init%28docformat,documentattributes%29.md)
   Creates an attributed string from Microsoft Word format data in the specified data object.
+- [Document reading option keys](../document-reading-option-keys.md)
+  Keys for constructing an attributed string from data on disk.
 
 
 ---

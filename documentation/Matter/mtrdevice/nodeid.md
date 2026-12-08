@@ -4,6 +4,8 @@
 **Kind**: property  
 **Role**: Instance Property
 
+The node ID of the node this device corresponds to.
+
 **Availability**:
 - iOS 17.4+
 - iPadOS 17.4+

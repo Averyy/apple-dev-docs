@@ -19,6 +19,13 @@ static var selectionDidChange: NotificationCenter.BaseMessageIdentifier<UITableV
 
 Available when `Self` is `NotificationCenter.BaseMessageIdentifier<UITableView.SelectionDidChangeMessage>`.
 
+## See Also
+
+### Identifying UIKit table messages
+- [static var selectionDidChange: NotificationCenter.BaseMessageIdentifier<NSComboBox.SelectionDidChangeMessage>](./selectiondidchange-72x2p.md)
+- [static var selectionDidChange: NotificationCenter.BaseMessageIdentifier<NSTableView.SelectionDidChangeMessage>](./selectiondidchange-676mh.md)
+- [static var selectionDidChange: NotificationCenter.BaseMessageIdentifier<NSOutlineView.SelectionDidChangeMessage>](./selectiondidchange-7qmnc.md)
+
 
 ---
 

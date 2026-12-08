@@ -1,4 +1,4 @@
-# PHPickerResultThumbnailSize
+# PHPickerThumbnailSize
 
 **Framework**: PhotosUI  
 **Kind**: enum  
@@ -7,31 +7,31 @@
 An enum that determines the minimum length for the thumbnail.
 
 **Availability**:
-- iOS 27.3+ (Beta)
-- iPadOS 27.3+ (Beta)
-- Mac Catalyst 27.3+ (Beta)
-- macOS 27.3+ (Beta)
-- visionOS 27.3+ (Beta)
+- iOS 27.3+
+- iPadOS 27.3+
+- Mac Catalyst 27.3+
+- macOS 27.3+
+- visionOS 27.3+
 
 ## Declaration
 
 ```swift
-enum PHPickerResultThumbnailSize
+enum PHPickerThumbnailSize
 ```
 
 ```c
-enum PHPickerResultThumbnailSize : NSInteger;
+enum PHPickerThumbnailSize : NSInteger;
 ```
 
 ## Topics
 
 ### Enumeration Cases
-- [PHPickerResultThumbnailSize.small](./phpickerresultthumbnailsize/small.md)
+- [PHPickerThumbnailSize.small](./phpickerthumbnailsize/small.md)
   Minimum length is about 100 pixels.
-- [PHPickerResultThumbnailSize.standard](./phpickerresultthumbnailsize/standard.md)
+- [PHPickerThumbnailSize.standard](./phpickerthumbnailsize/standard.md)
   Minimum length is about 360 pixels.
 ### Initializers
-- [init?(rawValue: Int)](./phpickerresultthumbnailsize/init%28rawvalue%29.md)
+- [init?(rawValue: Int)](./phpickerthumbnailsize/init%28rawvalue%29.md)
 
 ## Relationships
 
@@ -46,4 +46,4 @@ enum PHPickerResultThumbnailSize : NSInteger;
 
 ---
 
-*[View on Apple Developer](https://developer.apple.com/documentation/photosui/phpickerresultthumbnailsize)*
+*[View on Apple Developer](https://developer.apple.com/documentation/photosui/phpickerthumbnailsize)*

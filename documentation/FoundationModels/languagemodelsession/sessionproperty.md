@@ -43,7 +43,12 @@ To create a custom session property, use [`SessionPropertyEntry()`](../sessionpr
 ### Creating a session property
 - [init(ReferenceWritableKeyPath<SessionPropertyValues, Value>)](./sessionproperty/init%28_%29.md)
   Creates a session property with the specified key path.
-### Accessing the property value
+- [macro SessionPropertyEntry()](../sessionpropertyentry%28%29.md)
+- [protocol SessionPropertyKey](../sessionpropertykey.md)
+  A protocol for defining a custom session property key.
+### Accessing the value
+- [class SessionPropertyValues](../sessionpropertyvalues.md)
+  A container for property values.
 - [var wrappedValue: Value](./sessionproperty/wrappedvalue.md)
   The wrapped value of this property wrapper.
 
@@ -55,11 +60,15 @@ To create a custom session property, use [`SessionPropertyEntry()`](../sessionpr
 
 ## See Also
 
-### Custom session properties
-- [protocol SessionPropertyKey](../sessionpropertykey.md)
-  A protocol for defining a custom session property key.
+### Accessing session state
+- [LanguageModelSession.SessionState](./sessionstate.md)
+  A property wrapper type that stores session state.
+- [LanguageModelSession.SessionBinding](./sessionbinding.md)
+  A property wrapper type that provides a binding to session state from a parent scope.
 - [class SessionPropertyValues](../sessionpropertyvalues.md)
   A container for property values.
+- [protocol SessionPropertyKey](../sessionpropertykey.md)
+  A protocol for defining a custom session property key.
 - [macro SessionPropertyEntry()](../sessionpropertyentry%28%29.md)
 
 

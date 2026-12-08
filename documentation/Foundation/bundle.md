@@ -115,6 +115,8 @@ For information about the bundle structure of iOS and macOS apps, see [Bundle Pr
   Returns the `NSBundle` object with which the specified class is associated.
 - [init?(identifier: String)](./bundle/init%28identifier%29.md)
   Returns the `NSBundle` instance that has the specified bundle identifier.
+- [convenience init?(url: URL)](./bundle/init%28url%29-3n9rf.md)
+  Returns an `NSBundle` object initialized to correspond to the specified file URL.
 - [init?(path: String)](./bundle/init%28path%29.md)
   Returns an `NSBundle` object initialized to correspond to the specified directory.
 - [+ bundleWithPath:](./nsbundle/bundlewithpath_.md)
@@ -294,8 +296,6 @@ For information about the bundle structure of iOS and macOS apps, see [Bundle Pr
 - [convenience init?(URL: URL)](./bundle/init%28url%29-16uva.md)
 - [convenience init?(URL: URL)](./bundle/init%28url%29-1y93d.md)
 - [init(forClass: AnyClass)](./bundle/init%28forclass%29.md)
-- [convenience init?(url: URL)](./bundle/init%28url%29-3n9rf.md)
-  Returns an `NSBundle` object initialized to correspond to the specified file URL.
 ### Instance Methods
 - [func loadAppleScriptObjectiveCScripts()](./bundle/loadapplescriptobjectivecscripts%28%29.md)
 - [func localizedString(forKey: String, value: String?, table: String?, localizations: [Locale.Language]) -> String](./bundle/localizedstring%28forkey,value,table,localizations%29.md)

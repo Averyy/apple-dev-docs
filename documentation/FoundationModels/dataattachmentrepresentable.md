@@ -42,6 +42,20 @@ A [`LanguageModel`](./languagemodel.md) advertises which content types it accept
 - [Sendable](../Swift/sendable.md)
 - [SendableMetatype](../Swift/sendablemetatype.md)
 
+## See Also
+
+### Custom language models
+- [Running a Core AI model in a Foundation Models session](./running-a-core-ai-model-in-a-foundation-models-session.md)
+  Send requests on device to an open source model you export with Core AI to get a consistent API experience.
+- [protocol LanguageModel](./languagemodel.md)
+  A protocol that you use to interface with a model.
+- [struct LanguageModelCapabilities](./languagemodelcapabilities.md)
+  A set of capabilities that a language model provides.
+- [protocol DataEntryRepresentable](./dataentryrepresentable.md)
+  A type that a model can produce and represent as a top-level transcript entry.
+- [protocol LanguageModelExecutor](./languagemodelexecutor.md)
+  A protocol that defines the interface for responding to session requests.
+
 
 ---
 

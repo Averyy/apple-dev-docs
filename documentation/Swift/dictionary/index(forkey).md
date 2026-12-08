@@ -62,6 +62,8 @@ print("Country code for \(countryCodes[index!].value): '\(countryCodes[index!].k
   Returns a random element of the collection.
 - [func randomElement<T>(using: inout T) -> Self.Element?](./randomelement%28using%29.md)
   Returns a random element of the collection, using the given generator as a source for randomness.
+- [var indices: DefaultIndices<Self>](./indices-swift.property.md)
+  The indices that are valid for subscripting the collection, in ascending order.
 
 
 ---

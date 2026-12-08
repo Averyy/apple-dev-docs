@@ -76,6 +76,10 @@ func animateDrop(at: CGPoint) { ... }
   Activates this view as the source of a drag and drop operation, preserving the identifier of the dragged item.
 - [func draggable(_:preview:)](./draggable%28_,preview%29.md)
   Activates this view as the source of a drag and drop operation with a custom preview, preserving the identifier of the dragged item.
+- [func draggable<Item>(@autoclosure () -> Item, containerNamespace: Namespace.ID) -> some View](./draggable%28_,containernamespace%29.md)
+  Activates this view as the source of a drag and drop operation, preserving the identifier of the dragged item.
+- [func draggable<Item, Preview>(@autoclosure () -> Item, containerNamespace: Namespace.ID, preview: () -> Preview) -> some View](./draggable%28_,containernamespace,preview%29.md)
+  Activates this view as the source of a drag and drop operation with a custom preview, preserving the identifier of the dragged item.
 - [func draggable<Item>(Item.Type, containerNamespace: Namespace.ID?, () -> Item?) -> some View](./draggable%28_,containernamespace,_%29.md)
   Activates this view as the source of a drag and drop operation, allowing to provide optional identifiable payload and specify the namespace of the drag container this view belongs to.
 - [func draggable<Item, ItemID>(Item.Type, id: KeyPath<Item, ItemID>, containerNamespace: Namespace.ID?, () -> Item?) -> some View](./draggable%28_,id,containernamespace,_%29.md)
@@ -88,10 +92,6 @@ func animateDrop(at: CGPoint) { ... }
   Inside a drag container, activates this view as the source of a drag and drop operation. Supports lazy drag containers.
 - [func dropConfiguration((DropSession) -> DropConfiguration) -> some View](./dropconfiguration%28_%29.md)
   Configures a drop session.
-- [func dropPreviewsFormation(DragDropPreviewsFormation) -> some View](./droppreviewsformation%28_%29.md)
-  Describes the way previews for a drop are composed.
-- [func itemProvider(Optional<() -> NSItemProvider?>) -> some View](./itemprovider%28_%29.md)
-  Provides a closure that vends the drag representation to be used for a particular data element.
 
 
 ---

@@ -32,6 +32,7 @@ class MTRNetworkCommissioningClusterScanNetworksResponseParams
 - [var networkingStatus: NSNumber](./mtrnetworkcommissioningclusterscannetworksresponseparams/networkingstatus.md)
 - [var threadScanResults: [Any]?](./mtrnetworkcommissioningclusterscannetworksresponseparams/threadscanresults.md)
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrnetworkcommissioningclusterscannetworksresponseparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 - [var wiFiScanResults: [Any]?](./mtrnetworkcommissioningclusterscannetworksresponseparams/wifiscanresults.md)
 
 ## Relationships

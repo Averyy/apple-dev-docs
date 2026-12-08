@@ -27,6 +27,7 @@ class MTRDeviceTypeRevision
 
 ### Initializers
 - [init?(deviceTypeID: NSNumber, revision: NSNumber)](./mtrdevicetyperevision/init%28devicetypeid,revision%29.md)
+  The provided deviceTypeID must be in the range 0xVVVV0000-0xVVVVBFFF, where VVVV is the vendor identifier (0 for standard device types).
 - [init?(deviceTypeStruct: MTRDescriptorClusterDeviceTypeStruct)](./mtrdevicetyperevision/init%28devicetypestruct%29.md)
   Initializes the receiver based on the values in the specified struct.
 ### Instance Properties

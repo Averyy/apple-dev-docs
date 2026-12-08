@@ -61,9 +61,9 @@ self.localeChangeObserver = [center addObserverForName:NSCurrentLocaleDidChangeN
     }];
 ```
 
-Unregister an observer to stop receiving notifications. To unregister an observer, use `NotificationCenter/removeObserver(_:)` or [`removeObserver(_:name:object:)`](./removeobserver%28_,name,object%29.md) with the most specific detail possible. For example, if you used a name and object to register the observer, use the name and object to remove it.
+Unregister an observer to stop receiving notifications. To unregister an observer, use [`removeObserver(_:)`](./removeobserver%28_%29-2yciv.md) or [`removeObserver(_:name:object:)`](./removeobserver%28_,name,object%29.md) with the most specific detail possible. For example, if you used a name and object to register the observer, use the name and object to remove it.
 
-You must invoke `NotificationCenter/removeObserver(_:)` or [`removeObserver(_:name:object:)`](./removeobserver%28_,name,object%29.md) before the system deallocates any object that [`addObserver(forName:object:queue:using:)`](./addobserver%28forname,object,queue,using%29.md) specifies.
+You must invoke [`removeObserver(_:)`](./removeobserver%28_%29-2yciv.md) or [`removeObserver(_:name:object:)`](./removeobserver%28_,name,object%29.md) before the system deallocates any object that [`addObserver(forName:object:queue:using:)`](./addobserver%28forname,object,queue,using%29.md) specifies.
 
 **Swift**:
 

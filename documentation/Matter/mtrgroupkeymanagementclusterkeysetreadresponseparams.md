@@ -30,6 +30,7 @@ class MTRGroupKeyManagementClusterKeySetReadResponseParams
 ### Instance Properties
 - [var groupKeySet: MTRGroupKeyManagementClusterGroupKeySetStruct](./mtrgroupkeymanagementclusterkeysetreadresponseparams/groupkeyset.md)
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrgroupkeymanagementclusterkeysetreadresponseparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 
 ## Relationships
 

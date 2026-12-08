@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Type Method
 
+Generate a random Matter-valid setup passcode.
+
 **Availability**:
 - iOS 16.2+
 - iPadOS 16.2+

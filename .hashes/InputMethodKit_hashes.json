@@ -2,7 +2,7 @@
   "hashes": {
     "https://developer.apple.com/documentation/InputMethodKit": {
       "file_path": "documentation/InputMethodKit/InputMethodKit.md",
-      "hash": "4cea7f93f8474893c438d3e53ee61a9a696fa8b68f735d2a2be1506d61ffd1be"
+      "hash": "23b099868c59b4a2d8be6ce43d3a58f77af2b40ab4f016876a9140d15ba43a72"
     },
     "https://developer.apple.com/documentation/inputmethodkit/imkcandidatepaneltype": {
       "file_path": "documentation/InputMethodKit/imkcandidatepaneltype.md",
@@ -10,7 +10,7 @@
     },
     "https://developer.apple.com/documentation/inputmethodkit/imkcandidates": {
       "file_path": "documentation/InputMethodKit/imkcandidates.md",
-      "hash": "8379ef3a8d81fd3cd3bf9ac55cd8ed2efc07a8477af3e247cceead5c9b6b1f75"
+      "hash": "028809aeb58172829ff5465b6dc4586913b25fcd7d9ef90109a385ae710cba61"
     },
     "https://developer.apple.com/documentation/inputmethodkit/imkcandidates/attachchild(_:tocandidate:type:)": {
       "file_path": "documentation/InputMethodKit/imkcandidates/attachchild(_,tocandidate,type).md",
@@ -54,11 +54,11 @@
     },
     "https://developer.apple.com/documentation/inputmethodkit/imkcandidates/init(server:paneltype:)": {
       "file_path": "documentation/InputMethodKit/imkcandidates/init(server,paneltype).md",
-      "hash": "8f80becfc538197bdd26cd5396600fbde4c1afb85f631b9a89474530710e1eb5"
+      "hash": "a8ee964469aefb9930306d0246328deaaa26836c43d5c7e2677ca2467776943f"
     },
     "https://developer.apple.com/documentation/inputmethodkit/imkcandidates/init(server:paneltype:styletype:)": {
       "file_path": "documentation/InputMethodKit/imkcandidates/init(server,paneltype,styletype).md",
-      "hash": "386b7c42fb28b845b01049ac0f0d77b019d9773608b7ef3cff254cea3cc8c9a3"
+      "hash": "9ec23a3b166e6dcf63be19144c91d8e6b161ba3ba59040d8908a412c2e434144"
     },
     "https://developer.apple.com/documentation/inputmethodkit/imkcandidates/isvisible()": {
       "file_path": "documentation/InputMethodKit/imkcandidates/isvisible().md",
@@ -134,7 +134,7 @@
     },
     "https://developer.apple.com/documentation/inputmethodkit/imkcandidates/showannotation(_:)": {
       "file_path": "documentation/InputMethodKit/imkcandidates/showannotation(_).md",
-      "hash": "e71856349aee1c4ad105e267cdf924981d6ea02cc8d1e570b8c6a5134d3ffce8"
+      "hash": "9217f77e168ff52a176427b1691391708773df859d10b57b2de4ba92922c601e"
     },
     "https://developer.apple.com/documentation/inputmethodkit/imkcandidates/showchild()": {
       "file_path": "documentation/InputMethodKit/imkcandidates/showchild().md",
@@ -146,7 +146,7 @@
     },
     "https://developer.apple.com/documentation/inputmethodkit/imkcandidates/update()": {
       "file_path": "documentation/InputMethodKit/imkcandidates/update().md",
-      "hash": "db1461f2bf94d74bb037d9b23134ffb1634631c79d07ef57620885d82331efff"
+      "hash": "16fff3cfd66c16196152dd9d0eeba952002ab6ea6da2c5bf140e65b3e3a89c7a"
     },
     "https://developer.apple.com/documentation/inputmethodkit/imkcandidateslocationhint": {
       "file_path": "documentation/InputMethodKit/imkcandidateslocationhint.md",
@@ -170,79 +170,79 @@
     },
     "https://developer.apple.com/documentation/inputmethodkit/imkinputcontroller": {
       "file_path": "documentation/InputMethodKit/imkinputcontroller.md",
-      "hash": "ebc491c335a1804f0fb9a34b5fd1ee42dac40c163685e15dfdaab47a462ecaa0"
+      "hash": "81c4cfcfb6f3b77079b8bfedfa41991398c100587cc77fa00ed218e5cc97ca6b"
     },
     "https://developer.apple.com/documentation/inputmethodkit/imkinputcontroller/annotationselected(_:forcandidate:)": {
       "file_path": "documentation/InputMethodKit/imkinputcontroller/annotationselected(_,forcandidate).md",
-      "hash": "402362701dc4a257dbd011f78beb4d26b3e115feb7a13f25916f40806066737c"
+      "hash": "df1a451bfa2d76acdf24ca8869e2aef8b855c25b4eb2cc1a34661b311451576f"
     },
     "https://developer.apple.com/documentation/inputmethodkit/imkinputcontroller/cancelcomposition()": {
       "file_path": "documentation/InputMethodKit/imkinputcontroller/cancelcomposition().md",
-      "hash": "0d31dcdfb31ebefc1d4be40bf08eaaa0c73d3ce8f4c7456c9fd68585274b9071"
+      "hash": "2d6183398fc329a7becf8dcd4c847802159747be708f9f01e61b70132739a70a"
     },
     "https://developer.apple.com/documentation/inputmethodkit/imkinputcontroller/candidateselected(_:)": {
       "file_path": "documentation/InputMethodKit/imkinputcontroller/candidateselected(_).md",
-      "hash": "1e2c573cb8c6d62bd769fc5bd4478a348cf1eb9bab8a7226a9576f1f296f2d90"
+      "hash": "4b21ba8753e31556f4dc471ec33abadc6b44e6605f6c0765d1cc5ac6f7ad92c4"
     },
     "https://developer.apple.com/documentation/inputmethodkit/imkinputcontroller/candidateselectionchanged(_:)": {
       "file_path": "documentation/InputMethodKit/imkinputcontroller/candidateselectionchanged(_).md",
-      "hash": "707de4db9a69656a99e85c7c0a45a5df0802376dfc727b52652e8d34e8298ba7"
+      "hash": "6fc354c862094627f89cb6630b75354122bfc3e9cc40e6ff451a0f49835620d1"
     },
     "https://developer.apple.com/documentation/inputmethodkit/imkinputcontroller/client()": {
       "file_path": "documentation/InputMethodKit/imkinputcontroller/client().md",
-      "hash": "ce7a501e37d86ed44daccbe553106e878105d67a8efbd95aa03ee82d63d8672f"
+      "hash": "e89fc1cb53f1e606d058c89f71ff6fbee279691287ae36a7be9569f9e5c3f420"
     },
     "https://developer.apple.com/documentation/inputmethodkit/imkinputcontroller/compositionattributes(at:)": {
       "file_path": "documentation/InputMethodKit/imkinputcontroller/compositionattributes(at).md",
-      "hash": "0e27ee83e5f80565c88eec032f741bca93cad52ecc084a53c94d5641c812f552"
+      "hash": "a8cbc2edeb2ac413a25e63c1ecd6e8160355de15d1bcbfe98ead4d078edd328e"
     },
     "https://developer.apple.com/documentation/inputmethodkit/imkinputcontroller/delegate()": {
       "file_path": "documentation/InputMethodKit/imkinputcontroller/delegate().md",
-      "hash": "13e954e2b527f48ce76e30e3e798e2d9c162f5731468b606dd3d23169fa9417d"
+      "hash": "9101de3c52ec2bdeb23e53a7ede66416725b5a164e76f996727a0a32bccab5d5"
     },
     "https://developer.apple.com/documentation/inputmethodkit/imkinputcontroller/docommand(by:command:)": {
       "file_path": "documentation/InputMethodKit/imkinputcontroller/docommand(by,command).md",
-      "hash": "bb8f9c6aed9819b5759ddc25ae45ece393e7621adeffc5d0db507347eba2fd60"
+      "hash": "1fdc5a77a27aabf0db73ae0318bfbc3c5da9a8166fc0f2cbb50a72de23b0a61f"
     },
     "https://developer.apple.com/documentation/inputmethodkit/imkinputcontroller/hidepalettes()": {
       "file_path": "documentation/InputMethodKit/imkinputcontroller/hidepalettes().md",
-      "hash": "f0cf31c48acc8e634477b876aae8f8fea1da8963e313e2d380cf0eaf06e55af7"
+      "hash": "3efd08ba2a2f2fa1dc7547e744992b1d76e1eddfa30a801dd76aa43b8dcc4221"
     },
     "https://developer.apple.com/documentation/inputmethodkit/imkinputcontroller/init(server:delegate:client:)": {
       "file_path": "documentation/InputMethodKit/imkinputcontroller/init(server,delegate,client).md",
-      "hash": "f23ad924d476aaa3d6a619cd855d10cc4cbdd072fa653c515c6995177a8a7f32"
+      "hash": "bd4d6c90c5f64c4de98378c4998d536369e731751c97c71743e5e5a5bc8e4508"
     },
     "https://developer.apple.com/documentation/inputmethodkit/imkinputcontroller/inputcontrollerwillclose()": {
       "file_path": "documentation/InputMethodKit/imkinputcontroller/inputcontrollerwillclose().md",
-      "hash": "6ff72e5600949266fa196b70b225f831045c313ff4a767d2f7bd84ca30db8ef2"
+      "hash": "56664b97525fd6236a7b4248c45e67468669327551e677c750325e1a5635d3f2"
     },
     "https://developer.apple.com/documentation/inputmethodkit/imkinputcontroller/mark(forstyle:at:)": {
       "file_path": "documentation/InputMethodKit/imkinputcontroller/mark(forstyle,at).md",
-      "hash": "1c6270048678e6c0db0450017d94289ceab414e00258e2cefdb07a63292b4bea"
+      "hash": "ab67fd7501c06675a78ef08558c2b8429596b29becb69edca72ac82dd8bbe940"
     },
     "https://developer.apple.com/documentation/inputmethodkit/imkinputcontroller/menu()": {
       "file_path": "documentation/InputMethodKit/imkinputcontroller/menu().md",
-      "hash": "abfe84bde1544588bfbcccf70a75a758e89e16095cf23c43209b9095f6b7664e"
+      "hash": "180ef6bc3470c04bd79b44277dff927bbbf509d6a98285bedd5e4b2917ad2f0c"
     },
     "https://developer.apple.com/documentation/inputmethodkit/imkinputcontroller/replacementrange()": {
       "file_path": "documentation/InputMethodKit/imkinputcontroller/replacementrange().md",
-      "hash": "3525bb9155712f9a90c9aa70a9277b6653110ceb11dee478caee0c1970a02321"
+      "hash": "83ec185e1fc0b18b1ee6d74f8e0e0e03a2ad3e0bd18dfca5c1cab82670b45a2c"
     },
     "https://developer.apple.com/documentation/inputmethodkit/imkinputcontroller/selectionrange()": {
       "file_path": "documentation/InputMethodKit/imkinputcontroller/selectionrange().md",
-      "hash": "f671cbd4025df572bc2420ea487cd2c71b83a30e428ba7438ada046b2c11bcb5"
+      "hash": "2dafeae55d89d981076dd2b1c65787aadf24a0075d4e1a3d1db67a52ea579cdd"
     },
     "https://developer.apple.com/documentation/inputmethodkit/imkinputcontroller/server()": {
       "file_path": "documentation/InputMethodKit/imkinputcontroller/server().md",
-      "hash": "b7b482c1e78f0c749231ffeca7452b4728ba11ef6581ae626bb20e2bde4575a5"
+      "hash": "e774aeaaf050228140b21f69dc6170b15725d4beae706a734e4a85ed62dae7d9"
     },
     "https://developer.apple.com/documentation/inputmethodkit/imkinputcontroller/setdelegate(_:)": {
       "file_path": "documentation/InputMethodKit/imkinputcontroller/setdelegate(_).md",
-      "hash": "e261299fc4e7a4eb1a15eb2995cde9ae4ab3399dac2cf5eccd3baca6db9e8bcb"
+      "hash": "b1977f85dfe7cb47b3855449e29d54ea4ae72fccb635870995b9f2d072e057e8"
     },
     "https://developer.apple.com/documentation/inputmethodkit/imkinputcontroller/updatecomposition()": {
       "file_path": "documentation/InputMethodKit/imkinputcontroller/updatecomposition().md",
-      "hash": "d37709910308336b378b174118375e197d3ecd9c2cc1934556e5db39e3eed394"
+      "hash": "7d789a81b242b734367c5c29a573e196b4590d6f4575d28bfd5efb26f931194e"
     },
     "https://developer.apple.com/documentation/inputmethodkit/imkmodedictionary": {
       "file_path": "documentation/InputMethodKit/imkmodedictionary.md",
@@ -250,7 +250,7 @@
     },
     "https://developer.apple.com/documentation/inputmethodkit/imkmousehandling": {
       "file_path": "documentation/InputMethodKit/imkmousehandling.md",
-      "hash": "594e6ea164f285fb3b3f319e728af7e00068d67b9ce20b9d04c6fd483c485bda"
+      "hash": "7ccac679ec463e31ff0aa0f36589b8da500999e5a3642a95c2a5da21162cba83"
     },
     "https://developer.apple.com/documentation/inputmethodkit/imkmousehandling/mousedown(oncharacterindex:coordinate:withmodifier:continuetracking:client:)": {
       "file_path": "documentation/InputMethodKit/imkmousehandling/mousedown(oncharacterindex,coordinate,withmodifier,continuetracking,client).md",
@@ -266,27 +266,27 @@
     },
     "https://developer.apple.com/documentation/inputmethodkit/imkserver": {
       "file_path": "documentation/InputMethodKit/imkserver.md",
-      "hash": "1d732e5ba109e1373cc5a80c7e22eb9628156bf45946fb4e1ce0c19175b0acbd"
+      "hash": "73e85277faed0c32ff2a8bb4252ded07d174aadf911690f10de15ba053c9020d"
     },
     "https://developer.apple.com/documentation/inputmethodkit/imkserver/bundle()": {
       "file_path": "documentation/InputMethodKit/imkserver/bundle().md",
-      "hash": "c1405577d43381b4a714043596826a7cd4f2e7cec72c9a6f3d46ea19f46ce07f"
+      "hash": "22d69653c1619f60b295e976f0e16b4b4f643df40b4355366c0bad200266abb9"
     },
     "https://developer.apple.com/documentation/inputmethodkit/imkserver/init(name:bundleidentifier:)": {
       "file_path": "documentation/InputMethodKit/imkserver/init(name,bundleidentifier).md",
-      "hash": "83eb2affc59638fa7ac2f2de8eff8995de49fe92a78af14b4a0b59a8f5a4897e"
+      "hash": "1c6d4decb0a4c38c4fbacc75704e584392beea7e8cc16ea9990277c1012df406"
     },
     "https://developer.apple.com/documentation/inputmethodkit/imkserver/init(name:controllerclass:delegateclass:)": {
       "file_path": "documentation/InputMethodKit/imkserver/init(name,controllerclass,delegateclass).md",
-      "hash": "b1dc0c978e092a3b3eca6ead6a10cdee0270cb092bd7905a70d1a75fa385b987"
+      "hash": "1c358d23031476ad0552988f2f3329d7a1671d86b26f4d3d59e714730b6b4db8"
     },
     "https://developer.apple.com/documentation/inputmethodkit/imkserver/lastkeyeventwasdeadkey()": {
       "file_path": "documentation/InputMethodKit/imkserver/lastkeyeventwasdeadkey().md",
-      "hash": "8f1114c64dc6e560516da74740572f10c46a8513bd2f7b884f8847cfb8827332"
+      "hash": "6afbe9f9d0925a0e451e0172a3faf2d3acccca8cbe8a1a456496e5ed992a1a2a"
     },
     "https://developer.apple.com/documentation/inputmethodkit/imkserver/palettewillterminate()": {
       "file_path": "documentation/InputMethodKit/imkserver/palettewillterminate().md",
-      "hash": "e07196a0fc38ad1aa7c472d17a3a453702f4057e2ac64247635f68909223efa4"
+      "hash": "3831b0bb0b40ace3d5d559cb5b86f05eb14030fd16486005bdd889295146301f"
     },
     "https://developer.apple.com/documentation/inputmethodkit/imkserverinput": {
       "file_path": "documentation/InputMethodKit/imkserverinput.md",
@@ -294,7 +294,7 @@
     },
     "https://developer.apple.com/documentation/inputmethodkit/imkstatesetting": {
       "file_path": "documentation/InputMethodKit/imkstatesetting.md",
-      "hash": "cf6494f291e9122a4c2de59c382fe4452fb3831229e6792ae0ce3b01499b6c88"
+      "hash": "5f41970a8aad9e62ab32e15e30d9b6bdc739bb1f9aeeb68273b0fd1bdf751006"
     },
     "https://developer.apple.com/documentation/inputmethodkit/imkstatesetting/activateserver(_:)": {
       "file_path": "documentation/InputMethodKit/imkstatesetting/activateserver(_).md",
@@ -406,7 +406,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/InputMethodKit.json": {
       "file_path": "documentation/InputMethodKit/InputMethodKit.md",
-      "hash": "4cea7f93f8474893c438d3e53ee61a9a696fa8b68f735d2a2be1506d61ffd1be"
+      "hash": "23b099868c59b4a2d8be6ce43d3a58f77af2b40ab4f016876a9140d15ba43a72"
     },
     "https://developer.apple.com/tutorials/data/documentation/inputmethodkit/imkcandidatepaneltype.json": {
       "file_path": "documentation/InputMethodKit/imkcandidatepaneltype.md",
@@ -414,7 +414,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/inputmethodkit/imkcandidates.json": {
       "file_path": "documentation/InputMethodKit/imkcandidates.md",
-      "hash": "8379ef3a8d81fd3cd3bf9ac55cd8ed2efc07a8477af3e247cceead5c9b6b1f75"
+      "hash": "028809aeb58172829ff5465b6dc4586913b25fcd7d9ef90109a385ae710cba61"
     },
     "https://developer.apple.com/tutorials/data/documentation/inputmethodkit/imkcandidates/attachchild(_:tocandidate:type:).json": {
       "file_path": "documentation/InputMethodKit/imkcandidates/attachchild(_,tocandidate,type).md",
@@ -458,11 +458,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/inputmethodkit/imkcandidates/init(server:paneltype:).json": {
       "file_path": "documentation/InputMethodKit/imkcandidates/init(server,paneltype).md",
-      "hash": "8f80becfc538197bdd26cd5396600fbde4c1afb85f631b9a89474530710e1eb5"
+      "hash": "a8ee964469aefb9930306d0246328deaaa26836c43d5c7e2677ca2467776943f"
     },
     "https://developer.apple.com/tutorials/data/documentation/inputmethodkit/imkcandidates/init(server:paneltype:styletype:).json": {
       "file_path": "documentation/InputMethodKit/imkcandidates/init(server,paneltype,styletype).md",
-      "hash": "386b7c42fb28b845b01049ac0f0d77b019d9773608b7ef3cff254cea3cc8c9a3"
+      "hash": "9ec23a3b166e6dcf63be19144c91d8e6b161ba3ba59040d8908a412c2e434144"
     },
     "https://developer.apple.com/tutorials/data/documentation/inputmethodkit/imkcandidates/isvisible().json": {
       "file_path": "documentation/InputMethodKit/imkcandidates/isvisible().md",
@@ -538,7 +538,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/inputmethodkit/imkcandidates/showannotation(_:).json": {
       "file_path": "documentation/InputMethodKit/imkcandidates/showannotation(_).md",
-      "hash": "e71856349aee1c4ad105e267cdf924981d6ea02cc8d1e570b8c6a5134d3ffce8"
+      "hash": "9217f77e168ff52a176427b1691391708773df859d10b57b2de4ba92922c601e"
     },
     "https://developer.apple.com/tutorials/data/documentation/inputmethodkit/imkcandidates/showchild().json": {
       "file_path": "documentation/InputMethodKit/imkcandidates/showchild().md",
@@ -550,7 +550,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/inputmethodkit/imkcandidates/update().json": {
       "file_path": "documentation/InputMethodKit/imkcandidates/update().md",
-      "hash": "db1461f2bf94d74bb037d9b23134ffb1634631c79d07ef57620885d82331efff"
+      "hash": "16fff3cfd66c16196152dd9d0eeba952002ab6ea6da2c5bf140e65b3e3a89c7a"
     },
     "https://developer.apple.com/tutorials/data/documentation/inputmethodkit/imkcandidateslocationhint.json": {
       "file_path": "documentation/InputMethodKit/imkcandidateslocationhint.md",
@@ -574,79 +574,79 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/inputmethodkit/imkinputcontroller.json": {
       "file_path": "documentation/InputMethodKit/imkinputcontroller.md",
-      "hash": "ebc491c335a1804f0fb9a34b5fd1ee42dac40c163685e15dfdaab47a462ecaa0"
+      "hash": "81c4cfcfb6f3b77079b8bfedfa41991398c100587cc77fa00ed218e5cc97ca6b"
     },
     "https://developer.apple.com/tutorials/data/documentation/inputmethodkit/imkinputcontroller/annotationselected(_:forcandidate:).json": {
       "file_path": "documentation/InputMethodKit/imkinputcontroller/annotationselected(_,forcandidate).md",
-      "hash": "402362701dc4a257dbd011f78beb4d26b3e115feb7a13f25916f40806066737c"
+      "hash": "df1a451bfa2d76acdf24ca8869e2aef8b855c25b4eb2cc1a34661b311451576f"
     },
     "https://developer.apple.com/tutorials/data/documentation/inputmethodkit/imkinputcontroller/cancelcomposition().json": {
       "file_path": "documentation/InputMethodKit/imkinputcontroller/cancelcomposition().md",
-      "hash": "0d31dcdfb31ebefc1d4be40bf08eaaa0c73d3ce8f4c7456c9fd68585274b9071"
+      "hash": "2d6183398fc329a7becf8dcd4c847802159747be708f9f01e61b70132739a70a"
     },
     "https://developer.apple.com/tutorials/data/documentation/inputmethodkit/imkinputcontroller/candidateselected(_:).json": {
       "file_path": "documentation/InputMethodKit/imkinputcontroller/candidateselected(_).md",
-      "hash": "1e2c573cb8c6d62bd769fc5bd4478a348cf1eb9bab8a7226a9576f1f296f2d90"
+      "hash": "4b21ba8753e31556f4dc471ec33abadc6b44e6605f6c0765d1cc5ac6f7ad92c4"
     },
     "https://developer.apple.com/tutorials/data/documentation/inputmethodkit/imkinputcontroller/candidateselectionchanged(_:).json": {
       "file_path": "documentation/InputMethodKit/imkinputcontroller/candidateselectionchanged(_).md",
-      "hash": "707de4db9a69656a99e85c7c0a45a5df0802376dfc727b52652e8d34e8298ba7"
+      "hash": "6fc354c862094627f89cb6630b75354122bfc3e9cc40e6ff451a0f49835620d1"
     },
     "https://developer.apple.com/tutorials/data/documentation/inputmethodkit/imkinputcontroller/client().json": {
       "file_path": "documentation/InputMethodKit/imkinputcontroller/client().md",
-      "hash": "ce7a501e37d86ed44daccbe553106e878105d67a8efbd95aa03ee82d63d8672f"
+      "hash": "e89fc1cb53f1e606d058c89f71ff6fbee279691287ae36a7be9569f9e5c3f420"
     },
     "https://developer.apple.com/tutorials/data/documentation/inputmethodkit/imkinputcontroller/compositionattributes(at:).json": {
       "file_path": "documentation/InputMethodKit/imkinputcontroller/compositionattributes(at).md",
-      "hash": "0e27ee83e5f80565c88eec032f741bca93cad52ecc084a53c94d5641c812f552"
+      "hash": "a8cbc2edeb2ac413a25e63c1ecd6e8160355de15d1bcbfe98ead4d078edd328e"
     },
     "https://developer.apple.com/tutorials/data/documentation/inputmethodkit/imkinputcontroller/delegate().json": {
       "file_path": "documentation/InputMethodKit/imkinputcontroller/delegate().md",
-      "hash": "13e954e2b527f48ce76e30e3e798e2d9c162f5731468b606dd3d23169fa9417d"
+      "hash": "9101de3c52ec2bdeb23e53a7ede66416725b5a164e76f996727a0a32bccab5d5"
     },
     "https://developer.apple.com/tutorials/data/documentation/inputmethodkit/imkinputcontroller/docommand(by:command:).json": {
       "file_path": "documentation/InputMethodKit/imkinputcontroller/docommand(by,command).md",
-      "hash": "bb8f9c6aed9819b5759ddc25ae45ece393e7621adeffc5d0db507347eba2fd60"
+      "hash": "1fdc5a77a27aabf0db73ae0318bfbc3c5da9a8166fc0f2cbb50a72de23b0a61f"
     },
     "https://developer.apple.com/tutorials/data/documentation/inputmethodkit/imkinputcontroller/hidepalettes().json": {
       "file_path": "documentation/InputMethodKit/imkinputcontroller/hidepalettes().md",
-      "hash": "f0cf31c48acc8e634477b876aae8f8fea1da8963e313e2d380cf0eaf06e55af7"
+      "hash": "3efd08ba2a2f2fa1dc7547e744992b1d76e1eddfa30a801dd76aa43b8dcc4221"
     },
     "https://developer.apple.com/tutorials/data/documentation/inputmethodkit/imkinputcontroller/init(server:delegate:client:).json": {
       "file_path": "documentation/InputMethodKit/imkinputcontroller/init(server,delegate,client).md",
-      "hash": "f23ad924d476aaa3d6a619cd855d10cc4cbdd072fa653c515c6995177a8a7f32"
+      "hash": "bd4d6c90c5f64c4de98378c4998d536369e731751c97c71743e5e5a5bc8e4508"
     },
     "https://developer.apple.com/tutorials/data/documentation/inputmethodkit/imkinputcontroller/inputcontrollerwillclose().json": {
       "file_path": "documentation/InputMethodKit/imkinputcontroller/inputcontrollerwillclose().md",
-      "hash": "6ff72e5600949266fa196b70b225f831045c313ff4a767d2f7bd84ca30db8ef2"
+      "hash": "56664b97525fd6236a7b4248c45e67468669327551e677c750325e1a5635d3f2"
     },
     "https://developer.apple.com/tutorials/data/documentation/inputmethodkit/imkinputcontroller/mark(forstyle:at:).json": {
       "file_path": "documentation/InputMethodKit/imkinputcontroller/mark(forstyle,at).md",
-      "hash": "1c6270048678e6c0db0450017d94289ceab414e00258e2cefdb07a63292b4bea"
+      "hash": "ab67fd7501c06675a78ef08558c2b8429596b29becb69edca72ac82dd8bbe940"
     },
     "https://developer.apple.com/tutorials/data/documentation/inputmethodkit/imkinputcontroller/menu().json": {
       "file_path": "documentation/InputMethodKit/imkinputcontroller/menu().md",
-      "hash": "abfe84bde1544588bfbcccf70a75a758e89e16095cf23c43209b9095f6b7664e"
+      "hash": "180ef6bc3470c04bd79b44277dff927bbbf509d6a98285bedd5e4b2917ad2f0c"
     },
     "https://developer.apple.com/tutorials/data/documentation/inputmethodkit/imkinputcontroller/replacementrange().json": {
       "file_path": "documentation/InputMethodKit/imkinputcontroller/replacementrange().md",
-      "hash": "3525bb9155712f9a90c9aa70a9277b6653110ceb11dee478caee0c1970a02321"
+      "hash": "83ec185e1fc0b18b1ee6d74f8e0e0e03a2ad3e0bd18dfca5c1cab82670b45a2c"
     },
     "https://developer.apple.com/tutorials/data/documentation/inputmethodkit/imkinputcontroller/selectionrange().json": {
       "file_path": "documentation/InputMethodKit/imkinputcontroller/selectionrange().md",
-      "hash": "f671cbd4025df572bc2420ea487cd2c71b83a30e428ba7438ada046b2c11bcb5"
+      "hash": "2dafeae55d89d981076dd2b1c65787aadf24a0075d4e1a3d1db67a52ea579cdd"
     },
     "https://developer.apple.com/tutorials/data/documentation/inputmethodkit/imkinputcontroller/server().json": {
       "file_path": "documentation/InputMethodKit/imkinputcontroller/server().md",
-      "hash": "b7b482c1e78f0c749231ffeca7452b4728ba11ef6581ae626bb20e2bde4575a5"
+      "hash": "e774aeaaf050228140b21f69dc6170b15725d4beae706a734e4a85ed62dae7d9"
     },
     "https://developer.apple.com/tutorials/data/documentation/inputmethodkit/imkinputcontroller/setdelegate(_:).json": {
       "file_path": "documentation/InputMethodKit/imkinputcontroller/setdelegate(_).md",
-      "hash": "e261299fc4e7a4eb1a15eb2995cde9ae4ab3399dac2cf5eccd3baca6db9e8bcb"
+      "hash": "b1977f85dfe7cb47b3855449e29d54ea4ae72fccb635870995b9f2d072e057e8"
     },
     "https://developer.apple.com/tutorials/data/documentation/inputmethodkit/imkinputcontroller/updatecomposition().json": {
       "file_path": "documentation/InputMethodKit/imkinputcontroller/updatecomposition().md",
-      "hash": "d37709910308336b378b174118375e197d3ecd9c2cc1934556e5db39e3eed394"
+      "hash": "7d789a81b242b734367c5c29a573e196b4590d6f4575d28bfd5efb26f931194e"
     },
     "https://developer.apple.com/tutorials/data/documentation/inputmethodkit/imkmodedictionary.json": {
       "file_path": "documentation/InputMethodKit/imkmodedictionary.md",
@@ -654,7 +654,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/inputmethodkit/imkmousehandling.json": {
       "file_path": "documentation/InputMethodKit/imkmousehandling.md",
-      "hash": "594e6ea164f285fb3b3f319e728af7e00068d67b9ce20b9d04c6fd483c485bda"
+      "hash": "7ccac679ec463e31ff0aa0f36589b8da500999e5a3642a95c2a5da21162cba83"
     },
     "https://developer.apple.com/tutorials/data/documentation/inputmethodkit/imkmousehandling/mousedown(oncharacterindex:coordinate:withmodifier:continuetracking:client:).json": {
       "file_path": "documentation/InputMethodKit/imkmousehandling/mousedown(oncharacterindex,coordinate,withmodifier,continuetracking,client).md",
@@ -670,27 +670,27 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/inputmethodkit/imkserver.json": {
       "file_path": "documentation/InputMethodKit/imkserver.md",
-      "hash": "1d732e5ba109e1373cc5a80c7e22eb9628156bf45946fb4e1ce0c19175b0acbd"
+      "hash": "73e85277faed0c32ff2a8bb4252ded07d174aadf911690f10de15ba053c9020d"
     },
     "https://developer.apple.com/tutorials/data/documentation/inputmethodkit/imkserver/bundle().json": {
       "file_path": "documentation/InputMethodKit/imkserver/bundle().md",
-      "hash": "c1405577d43381b4a714043596826a7cd4f2e7cec72c9a6f3d46ea19f46ce07f"
+      "hash": "22d69653c1619f60b295e976f0e16b4b4f643df40b4355366c0bad200266abb9"
     },
     "https://developer.apple.com/tutorials/data/documentation/inputmethodkit/imkserver/init(name:bundleidentifier:).json": {
       "file_path": "documentation/InputMethodKit/imkserver/init(name,bundleidentifier).md",
-      "hash": "83eb2affc59638fa7ac2f2de8eff8995de49fe92a78af14b4a0b59a8f5a4897e"
+      "hash": "1c6d4decb0a4c38c4fbacc75704e584392beea7e8cc16ea9990277c1012df406"
     },
     "https://developer.apple.com/tutorials/data/documentation/inputmethodkit/imkserver/init(name:controllerclass:delegateclass:).json": {
       "file_path": "documentation/InputMethodKit/imkserver/init(name,controllerclass,delegateclass).md",
-      "hash": "b1dc0c978e092a3b3eca6ead6a10cdee0270cb092bd7905a70d1a75fa385b987"
+      "hash": "1c358d23031476ad0552988f2f3329d7a1671d86b26f4d3d59e714730b6b4db8"
     },
     "https://developer.apple.com/tutorials/data/documentation/inputmethodkit/imkserver/lastkeyeventwasdeadkey().json": {
       "file_path": "documentation/InputMethodKit/imkserver/lastkeyeventwasdeadkey().md",
-      "hash": "8f1114c64dc6e560516da74740572f10c46a8513bd2f7b884f8847cfb8827332"
+      "hash": "6afbe9f9d0925a0e451e0172a3faf2d3acccca8cbe8a1a456496e5ed992a1a2a"
     },
     "https://developer.apple.com/tutorials/data/documentation/inputmethodkit/imkserver/palettewillterminate().json": {
       "file_path": "documentation/InputMethodKit/imkserver/palettewillterminate().md",
-      "hash": "e07196a0fc38ad1aa7c472d17a3a453702f4057e2ac64247635f68909223efa4"
+      "hash": "3831b0bb0b40ace3d5d559cb5b86f05eb14030fd16486005bdd889295146301f"
     },
     "https://developer.apple.com/tutorials/data/documentation/inputmethodkit/imkserverinput.json": {
       "file_path": "documentation/InputMethodKit/imkserverinput.md",
@@ -698,7 +698,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/inputmethodkit/imkstatesetting.json": {
       "file_path": "documentation/InputMethodKit/imkstatesetting.md",
-      "hash": "cf6494f291e9122a4c2de59c382fe4452fb3831229e6792ae0ce3b01499b6c88"
+      "hash": "5f41970a8aad9e62ab32e15e30d9b6bdc739bb1f9aeeb68273b0fd1bdf751006"
     },
     "https://developer.apple.com/tutorials/data/documentation/inputmethodkit/imkstatesetting/activateserver(_:).json": {
       "file_path": "documentation/InputMethodKit/imkstatesetting/activateserver(_).md",

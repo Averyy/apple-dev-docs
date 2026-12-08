@@ -148,29 +148,7 @@ print("Average: \(average)°F in \(validTemps.count) " +
 
 ## Topics
 
-### Operators
-- [static func * (Self, Self) -> Self](./floatingpoint/star%28_,_%29.md)
-  Multiplies two values and produces their product, rounding to a representable value.
-- [static func *= (inout Self, Self)](./floatingpoint/stareq%28_,_%29.md)
-  Multiplies two values and stores the result in the left-hand-side variable, rounding to a representable value.
-- [static func + (Self, Self) -> Self](./floatingpoint/plus%28_,_%29.md)
-  Adds two values and produces their sum, rounded to a representable value.
-- [static func += (inout Self, Self)](./floatingpoint/pluseq%28_,_%29.md)
-  Adds two values and stores the result in the left-hand-side variable, rounded to a representable value.
-- [static func - (Self) -> Self](./floatingpoint/minus%28_%29.md)
-  Calculates the additive inverse of a value.
-- [static func - (Self, Self) -> Self](./floatingpoint/minus%28_,_%29.md)
-  Subtracts one value from another and produces their difference, rounded to a representable value.
-- [static func -= (inout Self, Self)](./floatingpoint/minuseq%28_,_%29.md)
-  Subtracts the second value from the first and stores the difference in the left-hand-side variable, rounding to a representable value.
-- [static func / (Self, Self) -> Self](./floatingpoint/op%28_,_%29.md)
-  Returns the quotient of dividing the first value by the second, rounded to a representable value.
-- [static func /= (inout Self, Self)](./floatingpoint/opeq%28_,_%29.md)
-  Divides the first value by the second and stores the quotient in the left-hand-side variable, rounding to a representable value.
-### Associated Types
-- [associatedtype Exponent : SignedInteger](./floatingpoint/exponent-swift.associatedtype.md)
-  A type that can represent any written exponent.
-### Initializers
+### Creating a floating point value
 - [init<Source>(Source)](./floatingpoint/init%28_%29-2f8bx.md)
   Creates a new value, rounded to the closest possible representation.
 - [init(Int)](./floatingpoint/init%28_%29-2xwlo.md)
@@ -181,11 +159,89 @@ print("Average: \(average)°F in \(validTemps.count) " +
   Creates a new value from the given sign, exponent, and significand.
 - [init(signOf: Self, magnitudeOf: Self)](./floatingpoint/init%28signof,magnitudeof%29.md)
   Creates a new floating-point value using the sign of one value and the magnitude of another.
-### Instance Properties
+### Performing arithmetic
+- [static func + (Self, Self) -> Self](./floatingpoint/plus%28_,_%29.md)
+  Adds two values and produces their sum, rounded to a representable value.
+- [static func - (Self, Self) -> Self](./floatingpoint/minus%28_,_%29.md)
+  Subtracts one value from another and produces their difference, rounded to a representable value.
+- [static func - (Self) -> Self](./floatingpoint/minus%28_%29.md)
+  Calculates the additive inverse of a value.
+- [static func * (Self, Self) -> Self](./floatingpoint/star%28_,_%29.md)
+  Multiplies two values and produces their product, rounding to a representable value.
+- [static func / (Self, Self) -> Self](./floatingpoint/op%28_,_%29.md)
+  Returns the quotient of dividing the first value by the second, rounded to a representable value.
+### Performing arithmetic with assignment
+- [static func += (inout Self, Self)](./floatingpoint/pluseq%28_,_%29.md)
+  Adds two values and stores the result in the left-hand-side variable, rounded to a representable value.
+- [static func -= (inout Self, Self)](./floatingpoint/minuseq%28_,_%29.md)
+  Subtracts the second value from the first and stores the difference in the left-hand-side variable, rounding to a representable value.
+- [static func *= (inout Self, Self)](./floatingpoint/stareq%28_,_%29.md)
+  Multiplies two values and stores the result in the left-hand-side variable, rounding to a representable value.
+- [static func /= (inout Self, Self)](./floatingpoint/opeq%28_,_%29.md)
+  Divides the first value by the second and stores the quotient in the left-hand-side variable, rounding to a representable value.
+### Performing calculations
+- [func addProduct(Self, Self)](./floatingpoint/addproduct%28_,_%29.md)
+  Adds the product of the two given values to this value in place, computed without intermediate rounding.
+- [func addingProduct(Self, Self) -> Self](./floatingpoint/addingproduct%28_,_%29.md)
+  Returns the result of adding the product of the two given values to this value, computed without intermediate rounding.
+- [func remainder(dividingBy: Self) -> Self](./floatingpoint/remainder%28dividingby%29.md)
+  Returns the remainder of this value divided by the given value.
+- [func formRemainder(dividingBy: Self)](./floatingpoint/formremainder%28dividingby%29.md)
+  Replaces this value with the remainder of itself divided by the given value.
+- [func squareRoot() -> Self](./floatingpoint/squareroot%28%29.md)
+  Returns the square root of the value, rounded to a representable value.
+- [func formSquareRoot()](./floatingpoint/formsquareroot%28%29.md)
+  Replaces this value with its square root, rounded to a representable value.
+- [func truncatingRemainder(dividingBy: Self) -> Self](./floatingpoint/truncatingremainder%28dividingby%29.md)
+  Returns the remainder of this value divided by the given value using truncating division.
+- [func formTruncatingRemainder(dividingBy: Self)](./floatingpoint/formtruncatingremainder%28dividingby%29.md)
+  Replaces this value with the remainder of itself divided by the given value using truncating division.
+- [func negate()](./floatingpoint/negate%28%29.md)
+  Replaces this value with its additive inverse.
+### Rounding
+- [func round()](./floatingpoint/round%28%29.md)
+- [func round(FloatingPointRoundingRule)](./floatingpoint/round%28_%29.md)
+  Rounds the value to an integral value using the specified rounding rule.
+- [func rounded() -> Self](./floatingpoint/rounded%28%29.md)
+- [func rounded(FloatingPointRoundingRule) -> Self](./floatingpoint/rounded%28_%29.md)
+  Returns this value rounded to an integral value using the specified rounding rule.
+### Comparing values
+- [func isEqual(to: Self) -> Bool](./floatingpoint/isequal%28to%29.md)
+  Returns a Boolean value indicating whether this instance is equal to the given value.
+- [func isLess(than: Self) -> Bool](./floatingpoint/isless%28than%29.md)
+  Returns a Boolean value indicating whether this instance is less than the given value.
+- [func isLessThanOrEqualTo(Self) -> Bool](./floatingpoint/islessthanorequalto%28_%29.md)
+  Returns a Boolean value indicating whether this instance is less than or equal to the given value.
+- [func isTotallyOrdered(belowOrEqualTo: Self) -> Bool](./floatingpoint/istotallyordered%28beloworequalto%29.md)
+  Returns a Boolean value indicating whether this instance should precede or tie positions with the given value in an ascending sort.
+- [static func maximum(Self, Self) -> Self](./floatingpoint/maximum%28_,_%29.md)
+  Returns the greater of the two given values.
+- [static func maximumMagnitude(Self, Self) -> Self](./floatingpoint/maximummagnitude%28_,_%29.md)
+  Returns the value with greater magnitude.
+- [static func minimum(Self, Self) -> Self](./floatingpoint/minimum%28_,_%29.md)
+  Returns the lesser of the two given values.
+- [static func minimumMagnitude(Self, Self) -> Self](./floatingpoint/minimummagnitude%28_,_%29.md)
+  Returns the value with lesser magnitude.
+### Querying a floating point value
+- [var sign: FloatingPointSign](./floatingpoint/sign.md)
+  The sign of the floating-point value.
+- [var significand: Self](./floatingpoint/significand.md)
+  The significand of the floating-point value.
 - [var exponent: Self.Exponent](./floatingpoint/exponent-swift.property.md)
   The exponent of the floating-point value.
+- [associatedtype Exponent : SignedInteger](./floatingpoint/exponent-swift.associatedtype.md)
+  A type that can represent any written exponent.
 - [var floatingPointClass: FloatingPointClassification](./floatingpoint/floatingpointclass.md)
   The classification of this value.
+- [enum FloatingPointClassification](./floatingpointclassification.md)
+  The IEEE 754 floating-point classes.
+- [var ulp: Self](./floatingpoint/ulp.md)
+  The unit in the last place of this value.
+- [var nextDown: Self](./floatingpoint/nextdown.md)
+  The greatest representable value that compares less than this value.
+- [var nextUp: Self](./floatingpoint/nextup.md)
+  The least representable value that compares greater than this value.
+### Querying a floating point value’s state
 - [var isCanonical: Bool](./floatingpoint/iscanonical.md)
   A Boolean value indicating whether the instance’s representation is in its canonical form.
 - [var isFinite: Bool](./floatingpoint/isfinite.md)
@@ -202,58 +258,9 @@ print("Average: \(average)°F in \(validTemps.count) " +
   A Boolean value indicating whether the instance is subnormal.
 - [var isZero: Bool](./floatingpoint/iszero.md)
   A Boolean value indicating whether the instance is equal to zero.
-- [var nextDown: Self](./floatingpoint/nextdown.md)
-  The greatest representable value that compares less than this value.
-- [var nextUp: Self](./floatingpoint/nextup.md)
-  The least representable value that compares greater than this value.
-- [var sign: FloatingPointSign](./floatingpoint/sign.md)
-  The sign of the floating-point value.
-- [var significand: Self](./floatingpoint/significand.md)
-  The significand of the floating-point value.
-- [var ulp: Self](./floatingpoint/ulp.md)
-  The unit in the last place of this value.
-### Instance Methods
-- [func addProduct(Self, Self)](./floatingpoint/addproduct%28_,_%29.md)
-  Adds the product of the two given values to this value in place, computed without intermediate rounding.
-- [func addingProduct(Self, Self) -> Self](./floatingpoint/addingproduct%28_,_%29.md)
-  Returns the result of adding the product of the two given values to this value, computed without intermediate rounding.
-- [func formRemainder(dividingBy: Self)](./floatingpoint/formremainder%28dividingby%29.md)
-  Replaces this value with the remainder of itself divided by the given value.
-- [func formSquareRoot()](./floatingpoint/formsquareroot%28%29.md)
-  Replaces this value with its square root, rounded to a representable value.
-- [func formTruncatingRemainder(dividingBy: Self)](./floatingpoint/formtruncatingremainder%28dividingby%29.md)
-  Replaces this value with the remainder of itself divided by the given value using truncating division.
-- [func isEqual(to: Self) -> Bool](./floatingpoint/isequal%28to%29.md)
-  Returns a Boolean value indicating whether this instance is equal to the given value.
-- [func isLess(than: Self) -> Bool](./floatingpoint/isless%28than%29.md)
-  Returns a Boolean value indicating whether this instance is less than the given value.
-- [func isLessThanOrEqualTo(Self) -> Bool](./floatingpoint/islessthanorequalto%28_%29.md)
-  Returns a Boolean value indicating whether this instance is less than or equal to the given value.
-- [func isTotallyOrdered(belowOrEqualTo: Self) -> Bool](./floatingpoint/istotallyordered%28beloworequalto%29.md)
-  Returns a Boolean value indicating whether this instance should precede or tie positions with the given value in an ascending sort.
-- [func negate()](./floatingpoint/negate%28%29.md)
-  Replaces this value with its additive inverse.
-- [func remainder(dividingBy: Self) -> Self](./floatingpoint/remainder%28dividingby%29.md)
-  Returns the remainder of this value divided by the given value.
-- [func round()](./floatingpoint/round%28%29.md)
-- [func round(FloatingPointRoundingRule)](./floatingpoint/round%28_%29.md)
-  Rounds the value to an integral value using the specified rounding rule.
-- [func rounded() -> Self](./floatingpoint/rounded%28%29.md)
-- [func rounded(FloatingPointRoundingRule) -> Self](./floatingpoint/rounded%28_%29.md)
-  Returns this value rounded to an integral value using the specified rounding rule.
-- [func squareRoot() -> Self](./floatingpoint/squareroot%28%29.md)
-  Returns the square root of the value, rounded to a representable value.
-- [func truncatingRemainder(dividingBy: Self) -> Self](./floatingpoint/truncatingremainder%28dividingby%29.md)
-  Returns the remainder of this value divided by the given value using truncating division.
-### Type Properties
-- [static var greatestFiniteMagnitude: Self](./floatingpoint/greatestfinitemagnitude.md)
-  The greatest finite number representable by this type.
+### Accessing numeric constants
 - [static var infinity: Self](./floatingpoint/infinity.md)
   Positive infinity.
-- [static var leastNonzeroMagnitude: Self](./floatingpoint/leastnonzeromagnitude.md)
-  The least positive number.
-- [static var leastNormalMagnitude: Self](./floatingpoint/leastnormalmagnitude.md)
-  The least positive normal number.
 - [static var nan: Self](./floatingpoint/nan.md)
   A quiet NaN (“not a number”).
 - [static var pi: Self](./floatingpoint/pi.md)
@@ -264,15 +271,13 @@ print("Average: \(average)°F in \(validTemps.count) " +
   A signaling NaN (“not a number”).
 - [static var ulpOfOne: Self](./floatingpoint/ulpofone.md)
   The unit in the last place of 1.0.
-### Type Methods
-- [static func maximum(Self, Self) -> Self](./floatingpoint/maximum%28_,_%29.md)
-  Returns the greater of the two given values.
-- [static func maximumMagnitude(Self, Self) -> Self](./floatingpoint/maximummagnitude%28_,_%29.md)
-  Returns the value with greater magnitude.
-- [static func minimum(Self, Self) -> Self](./floatingpoint/minimum%28_,_%29.md)
-  Returns the lesser of the two given values.
-- [static func minimumMagnitude(Self, Self) -> Self](./floatingpoint/minimummagnitude%28_,_%29.md)
-  Returns the value with lesser magnitude.
+### Accessing magnitude limits
+- [static var greatestFiniteMagnitude: Self](./floatingpoint/greatestfinitemagnitude.md)
+  The greatest finite number representable by this type.
+- [static var leastNonzeroMagnitude: Self](./floatingpoint/leastnonzeromagnitude.md)
+  The least positive number.
+- [static var leastNormalMagnitude: Self](./floatingpoint/leastnormalmagnitude.md)
+  The least positive normal number.
 
 ## Relationships
 

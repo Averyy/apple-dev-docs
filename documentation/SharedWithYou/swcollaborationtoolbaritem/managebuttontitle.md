@@ -7,7 +7,7 @@
 The title of the built-in button that manages a share.
 
 **Availability**:
-- macOS 27.3+ (Beta)
+- macOS 27.3+
 
 ## Declaration
 

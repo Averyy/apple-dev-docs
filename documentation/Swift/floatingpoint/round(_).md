@@ -60,6 +60,14 @@ w1.round()
 
 - `rule`: The rounding rule to use.
 
+## See Also
+
+### Rounding
+- [func round()](./round%28%29.md)
+- [func rounded() -> Self](./rounded%28%29.md)
+- [func rounded(FloatingPointRoundingRule) -> Self](./rounded%28_%29.md)
+  Returns this value rounded to an integral value using the specified rounding rule.
+
 
 ---
 

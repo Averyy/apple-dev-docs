@@ -29,6 +29,7 @@ This method calls [`willSet(_:keyPath:)`](./willset%28_,keypath%29.md) before th
 
 - `subject`: An instance of an observable type.
 - `keyPath`: The key path of an observed property.
+- `mutation`: The closure that performs the mutation.
 
 ## See Also
 

@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Start scanning for commissionable devices.
+
 **Availability**:
 - iOS 17.0+
 - iPadOS 17.0+
@@ -22,6 +24,10 @@ func startBrowse(forCommissionables delegate: any MTRCommissionableBrowserDelega
 ```objc
 - (BOOL) startBrowseForCommissionables:(id<MTRCommissionableBrowserDelegate>) delegate queue:(dispatch_queue_t) queue;
 ```
+
+## Discussion
+
+This method will fail if the controller factory is not running or the browse has already been started.
 
 
 ---

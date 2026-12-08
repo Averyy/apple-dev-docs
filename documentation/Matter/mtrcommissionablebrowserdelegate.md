@@ -27,7 +27,9 @@ protocol MTRCommissionableBrowserDelegate : NSObjectProtocol
 
 ### Instance Methods
 - [func controller(MTRDeviceController, didFindCommissionableDevice: MTRCommissionableBrowserResult)](./mtrcommissionablebrowserdelegate/controller%28_,didfindcommissionabledevice%29.md)
+  Tells the delegate the commissionable manager discovered a device while scanning for devices.
 - [func controller(MTRDeviceController, didRemoveCommissionableDevice: MTRCommissionableBrowserResult)](./mtrcommissionablebrowserdelegate/controller%28_,didremovecommissionabledevice%29.md)
+  Tells the delegate a previously discovered device is is no longer available.
 
 ## Relationships
 

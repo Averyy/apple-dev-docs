@@ -5,7 +5,7 @@
 **Role**: Instance Method
 
 **Availability**:
-- iOS 27.3+ (Beta)
+- iOS 27.3+
 
 ## Declaration
 

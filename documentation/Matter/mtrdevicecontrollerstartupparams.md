@@ -39,20 +39,29 @@ class MTRDeviceControllerStartupParams
 - [init(signing: any MTRKeypair, fabricId: UInt64, ipk: Data)](./mtrdevicecontrollerstartupparams/init%28signing,fabricid,ipk%29.md)
 ### Instance Properties
 - [var caseAuthenticatedTags: Set<NSNumber>?](./mtrdevicecontrollerstartupparams/caseauthenticatedtags.md)
+  CASE authenticated tags to use for this controller’s operational certificate.
 - [var fabricID: NSNumber](./mtrdevicecontrollerstartupparams/fabricid-1cm6z.md)
+  Fabric id for the controller.  Must be set to a nonzero value.  This is scoped by the root public key, which is determined as follows:
 - [var fabricId: UInt64](./mtrdevicecontrollerstartupparams/fabricid-1cm7v.md)
 - [var intermediateCertificate: Data?](./mtrdevicecontrollerstartupparams/intermediatecertificate.md)
+  Intermediate certificate, in X.509 DER form, to use.
 - [var ipk: Data](./mtrdevicecontrollerstartupparams/ipk.md)
 - [var nocSigner: (any MTRKeypair)?](./mtrdevicecontrollerstartupparams/nocsigner.md)
+  Keypair used to sign operational certificates.  This is the root CA keypair if not using an intermediate CA, the intermediate CA’s keypair otherwise.
 - [var nodeID: NSNumber?](./mtrdevicecontrollerstartupparams/nodeid-9iwwv.md)
   Node id for this controller.
 - [var nodeId: NSNumber?](./mtrdevicecontrollerstartupparams/nodeid-9iwxr.md)
 - [var operationalCertificate: Data?](./mtrdevicecontrollerstartupparams/operationalcertificate.md)
+  Operational certificate, in X.509 DER form, to use.
 - [var operationalCertificateIssuer: (any MTROperationalCertificateIssuer)?](./mtrdevicecontrollerstartupparams/operationalcertificateissuer.md)
 - [var operationalCertificateIssuerQueue: dispatch_queue_t?](./mtrdevicecontrollerstartupparams/operationalcertificateissuerqueue.md)
+  The dispatch queue on which operationalCertificateIssuer should be called. Allowed to be nil if and only if operationalCertificateIssuer is nil.
 - [var operationalKeypair: (any MTRKeypair)?](./mtrdevicecontrollerstartupparams/operationalkeypair.md)
+  Operational keypair to use.  If operationalCertificate is not nil, the public key must match operationalCertificate.
 - [var rootCertificate: Data?](./mtrdevicecontrollerstartupparams/rootcertificate.md)
+  Root certificate, in X.509 DER form, to use.
 - [var vendorID: NSNumber?](./mtrdevicecontrollerstartupparams/vendorid-8ru1s.md)
+  Vendor ID (allocated by the Connectivity Standards Alliance) for this controller.
 - [var vendorId: NSNumber?](./mtrdevicecontrollerstartupparams/vendorid-8ru0w.md)
 ### Default Implementations
 - [MTRDeviceControllerStartupParams Implementations](./mtrdevicecontrollerstartupparams/mtrdevicecontrollerstartupparams-implementations.md)

@@ -4,6 +4,8 @@
 **Kind**: init  
 **Role**: Initializer
 
+Initialize an MTRSubscribeParams.  Must provide a minInterval and maxInterval; there are no default values for those.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

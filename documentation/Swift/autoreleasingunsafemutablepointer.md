@@ -55,6 +55,10 @@ This type does not carry an owner pointer unlike the other C*Pointer types becau
 ### Comparing Pointers
 - [static func == (Self, Self) -> Bool](./autoreleasingunsafemutablepointer/eqeq%28_,_%29-4wfti.md)
   Returns a Boolean value indicating whether two values are equal.
+- [static func != (borrowing Self, borrowing Self) -> Bool](./autoreleasingunsafemutablepointer/noteq%28_,_%29-9vqnj.md)
+  Returns a Boolean value indicating whether two values are not equal.
+- [static func != <Other>(Self, Other) -> Bool](./autoreleasingunsafemutablepointer/noteq%28_,_%29-48qvt.md)
+  Returns a Boolean value indicating whether two pointers represent different memory addresses.
 ### Instance Properties
 - [var hashValue: Int](./autoreleasingunsafemutablepointer/hashvalue.md)
   The hash value.

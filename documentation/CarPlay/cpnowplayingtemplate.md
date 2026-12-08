@@ -24,6 +24,7 @@ class CPNowPlayingTemplate
 
 ## Mentions
 
+- [Configuring the Now Playing interface for your app](./configuring-the-now-playing-interface-for-your-app.md)
 - [Building your app’s initial CarPlay interface](./building-your-apps-initial-carplay-interface.md)
 
 ## Overview

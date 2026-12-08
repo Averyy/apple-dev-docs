@@ -21,6 +21,10 @@ var listHeader: CPListTemplateDetailsHeader? { get set }
 @property (nonatomic, strong, nullable) CPListTemplateDetailsHeader * listHeader;
 ```
 
+## Mentions
+
+- [Creating a list-based interface for your CarPlay app](../creating-a-list-based-interface-for-your-carplay-app.md)
+
 ## Discussion
 
 The list header displays additional context or summary information above the sections of the list. Use this property to retrieve the previously configured header. If you modify this property when the list is visible, CarPlay refreshes the appearance of the header to reflect the new content.

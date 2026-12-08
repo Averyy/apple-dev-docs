@@ -7,10 +7,10 @@
 A request for a single claim.
 
 **Availability**:
-- iOS 27.3+ (Beta)
-- iPadOS 27.3+ (Beta)
+- iOS 27.3+
+- iPadOS 27.3+
 - Mac Catalyst
-- macOS 27.3+ (Beta)
+- macOS 27.3+
 
 ## Declaration
 

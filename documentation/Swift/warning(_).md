@@ -26,6 +26,10 @@ macro warning(_ message: String)
 
 Compilation proceeds after emitting the message as a nonfatal warning.
 
+## Parameters
+
+- `message`: The diagnostic message.
+
 ## See Also
 
 ### Generating Compile-Time Diagnostics

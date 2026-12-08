@@ -22,6 +22,10 @@ class CPListTemplateDetailsHeader
 @interface CPListTemplateDetailsHeader : NSObject
 ```
 
+## Mentions
+
+- [Creating a list-based interface for your CarPlay app](./creating-a-list-based-interface-for-your-carplay-app.md)
+
 ## Overview
 
 A `CPListTemplateDetailsHeader` object stores header content to display at the top of a list interface. You create this type and specify the title and subtitle text, thumbnail image, and optional action buttons you want to display in the header section of your list. CarPlay takes the content you provide and displays it for you, adapting the content automatically to different screen sizes and interface styles.

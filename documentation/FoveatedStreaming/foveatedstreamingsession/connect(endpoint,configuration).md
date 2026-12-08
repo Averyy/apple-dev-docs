@@ -7,7 +7,7 @@
 Establishes a streaming connection at the provided endpoint, passing connection parameters to the system-default streaming provider.
 
 **Availability**:
-- visionOS 27.3+ (Beta)
+- visionOS 27.3+
 
 ## Declaration
 

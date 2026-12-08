@@ -29,7 +29,9 @@ class MTRDoorLockClusterSetYearDayScheduleParams
 - [var localEndTime: NSNumber](./mtrdoorlockclustersetyeardayscheduleparams/localendtime.md)
 - [var localStartTime: NSNumber](./mtrdoorlockclustersetyeardayscheduleparams/localstarttime.md)
 - [var serverSideProcessingTimeout: NSNumber?](./mtrdoorlockclustersetyeardayscheduleparams/serversideprocessingtimeout.md)
+  Controls how much time, in seconds, we will allow for the server to process the command.
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrdoorlockclustersetyeardayscheduleparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 - [var userIndex: NSNumber](./mtrdoorlockclustersetyeardayscheduleparams/userindex.md)
 - [var yearDayIndex: NSNumber](./mtrdoorlockclustersetyeardayscheduleparams/yeardayindex.md)
 

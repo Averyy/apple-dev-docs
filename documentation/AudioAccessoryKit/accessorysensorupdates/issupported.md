@@ -4,7 +4,7 @@
 **Kind**: property  
 **Role**: Type Property
 
-Returns `true` when the running OS version supports `AccessorySensorUpdates`.
+A Boolean value that indicates whether the system supports head-tracking sensor data updates.
 
 **Availability**:
 - iOS 27.0+

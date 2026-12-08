@@ -4,6 +4,8 @@
 **Kind**: property  
 **Role**: Instance Property
 
+The Distinguished Name of the entity represented by the certificate.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+

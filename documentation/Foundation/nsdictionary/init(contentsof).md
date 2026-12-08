@@ -15,6 +15,8 @@ Initializes a newly allocated dictionary using the keys and values found at a gi
 - visionOS 1.0+ - Deprecated in 27.3
 - watchOS 2.0+ - Deprecated in 27.3
 
+> **Deprecated**: Use [`init(contentsOfURL:error:)`](./init%28contentsofurl,error%29.md) instead.
+
 ## Declaration
 
 ```swift
@@ -33,11 +35,24 @@ An initialized dictionaryâ€”which might be different than the original receiverâ
 
 The dictionary representation in the file identified by `url` must contain only property list objects (`NSString`, `NSData`, `NSDate`, `NSNumber`, `NSArray`, or `NSDictionary` objects). For more details, see [Property List Programming Guide](https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/PropertyLists/Introduction/Introduction.html#//apple_ref/doc/uid/10000048i). The objects contained by this dictionary are immutable, even if the dictionary is mutable.
 
-> **Deprecated**: Use [`init(contentsOfURL:error:)`](./init%28contentsofurl,error%29.md) instead.
-
 ## Parameters
 
 - `url`: An URL that identifies a resource containing a string representation of a property list whose root object is a dictionary.
+
+## See Also
+
+### Creating a Dictionary from an External Source
+- [convenience init(contentsOfURL: URL, error: ()) throws](./init%28contentsofurl,error%29.md)
+  Initializes a newly allocated dictionary using the keys and values found at a given URL.
+- [convenience init?(contentsOfFile: String)](./init%28contentsoffile%29.md)
+  Initializes a newly allocated dictionary using the keys and values found in a file at a given path.
+- [+ dictionaryWithContentsOfURL:error:](./dictionarywithcontentsofurl_error_.md)
+  Creates a dictionary using the keys and values found in a resource specified by a given URL.
+- [+ dictionaryWithContentsOfFile:](./dictionarywithcontentsoffile_.md)
+  Creates a dictionary using the keys and values found in a file specified by a given path.
+### Related Documentation
+- [+ dictionaryWithContentsOfURL:](./dictionarywithcontentsofurl_.md)
+  Creates a dictionary using the keys and values found in a resource specified by a given URL.
 
 
 ---

@@ -32,7 +32,9 @@ class MTRTestClusterClusterTestEmitTestEventRequestParams
 - [var arg2: NSNumber](./mtrtestclusterclustertestemittesteventrequestparams/arg2.md)
 - [var arg3: NSNumber](./mtrtestclusterclustertestemittesteventrequestparams/arg3.md)
 - [var serverSideProcessingTimeout: NSNumber?](./mtrtestclusterclustertestemittesteventrequestparams/serversideprocessingtimeout.md)
+  Controls how much time, in seconds, we will allow for the server to process the command.
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrtestclusterclustertestemittesteventrequestparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 
 ## Relationships
 

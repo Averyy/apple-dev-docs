@@ -2,7 +2,7 @@
   "hashes": {
     "https://developer.apple.com/documentation/FSKit": {
       "file_path": "documentation/FSKit/FSKit.md",
-      "hash": "bf399ad6455da87da9ee27a1972cfa111c23a2220cd77d3d1c3f9e01718163cc"
+      "hash": "675beef4d65c2482bb77c9cda126df3dbadd798ba3b26f61ea99faa2651b9ac4"
     },
     "https://developer.apple.com/documentation/fskit/building-a-passthrough-file-system": {
       "file_path": "documentation/FSKit/building-a-passthrough-file-system.md",
@@ -1306,11 +1306,11 @@
     },
     "https://developer.apple.com/documentation/fskit/fsrenameflags/fsrenameflagsnone": {
       "file_path": "documentation/FSKit/fsrenameflags/fsrenameflagsnone.md",
-      "hash": "f082124decea34e87ac621f9f9f8fa937a71ae198b1102cc67034bb2e5f1cad2"
+      "hash": "b0a85d0ecb81e7ea07d2efa267d9f200b197eefef385e993ddb02855e54d1b31"
     },
     "https://developer.apple.com/documentation/fskit/fsrenameitemresult": {
       "file_path": "documentation/FSKit/fsrenameitemresult.md",
-      "hash": "712ab2a3f55d84fad62224589aa1e423383f5004e018c8503764b15b1e59e860"
+      "hash": "7c5defcfe141b82a993cf1c35c41a627c6c87019b0cb4d7330f6a7a862d3057b"
     },
     "https://developer.apple.com/documentation/fskit/fsrenameitemresult/init(newname:renameditemattributes:sourcedirectoryattributes:destinationdirectoryattributes:overitemattributes:freespace:)": {
       "file_path": "documentation/FSKit/fsrenameitemresult/init(newname,renameditemattributes,sourcedirectoryattributes,destinationdirectoryattributes,overitemattributes,freespace).md",
@@ -1510,7 +1510,7 @@
     },
     "https://developer.apple.com/documentation/fskit/fsvolume": {
       "file_path": "documentation/FSKit/fsvolume.md",
-      "hash": "42cfe17260d474df87060bd86c71537560a437c252037963816b6b2c2ae4f6c7"
+      "hash": "613051900fcf642d6d287c6653fc595c67678778b0f125bc1d2a9c7712e1680b"
     },
     "https://developer.apple.com/documentation/fskit/fsvolume/accesscheckhandler": {
       "file_path": "documentation/FSKit/fsvolume/accesscheckhandler.md",
@@ -1710,7 +1710,7 @@
     },
     "https://developer.apple.com/documentation/fskit/fsvolume/handler": {
       "file_path": "documentation/FSKit/fsvolume/handler.md",
-      "hash": "1764eaffcda304ddc32865e01c02e8dd7de1fcbc1b1fff8598727028dc7f90b9"
+      "hash": "f469ededcbb750605be7eb63a37db16856e8c3f851974c14e1efa249d26aa310"
     },
     "https://developer.apple.com/documentation/fskit/fsvolume/handler/activatevolume(options:replyhandler:)": {
       "file_path": "documentation/FSKit/fsvolume/handler/activatevolume(options,replyhandler).md",
@@ -1762,11 +1762,11 @@
     },
     "https://developer.apple.com/documentation/fskit/fsvolume/handler/renameitem(_:indirectory:named:to:indirectory:overitem:context:replyhandler:)": {
       "file_path": "documentation/FSKit/fsvolume/handler/renameitem(_,indirectory,named,to,indirectory,overitem,context,replyhandler).md",
-      "hash": "8e3845fe5a9c4ad6ee6bb33fb8498606440745e1981c1d1b3e6d9805af90fcd5"
+      "hash": "d7d6f1c941a2fcbd1558ae67ce2891e929eb2e3a25393e587a0d6bce168c00dc"
     },
     "https://developer.apple.com/documentation/fskit/fsvolume/handler/renameitem(_:indirectory:named:to:indirectory:overitem:flags:context:replyhandler:)": {
       "file_path": "documentation/FSKit/fsvolume/handler/renameitem(_,indirectory,named,to,indirectory,overitem,flags,context,replyhandler).md",
-      "hash": "aba2fa7343110208660e9dc0492467c7aec310c2eacea077bbd5612ab6ae58a7"
+      "hash": "a879d4d86ae5d060ce1beb5b88e4c3e03d506a64454fc5c0023739b6adcc50f2"
     },
     "https://developer.apple.com/documentation/fskit/fsvolume/handler/setattributes(_:on:context:replyhandler:)": {
       "file_path": "documentation/FSKit/fsvolume/handler/setattributes(_,on,context,replyhandler).md",
@@ -1774,7 +1774,7 @@
     },
     "https://developer.apple.com/documentation/fskit/fsvolume/handler/supportedrenameflags": {
       "file_path": "documentation/FSKit/fsvolume/handler/supportedrenameflags.md",
-      "hash": "eebd77fae5edab68bc0c5a7d7cefa70f42cf6b875594c53612ba8c05b91482c0"
+      "hash": "a4ce149c637307a9e5dbb872d534d593d4868cc6fffdb1e5c2f0023df1a3608b"
     },
     "https://developer.apple.com/documentation/fskit/fsvolume/handler/supportedvolumecapabilities": {
       "file_path": "documentation/FSKit/fsvolume/handler/supportedvolumecapabilities.md",
@@ -2030,7 +2030,7 @@
     },
     "https://developer.apple.com/documentation/fskit/fsvolume/operations/renameitem(_:indirectory:named:to:indirectory:overitem:replyhandler:)": {
       "file_path": "documentation/FSKit/fsvolume/operations/renameitem(_,indirectory,named,to,indirectory,overitem,replyhandler).md",
-      "hash": "c3aa9ac89d0a3379bce6e8b2e89fdfa80f46bc50c9a94b37f20b38eb2c6a8944"
+      "hash": "f3cd69760a3fe9b0c0a009d9fce904f41cdb2d6aba1a06a4a8c6b7be9a09cbdc"
     },
     "https://developer.apple.com/documentation/fskit/fsvolume/operations/setattributes(_:on:replyhandler:)": {
       "file_path": "documentation/FSKit/fsvolume/operations/setattributes(_,on,replyhandler).md",
@@ -2146,19 +2146,19 @@
     },
     "https://developer.apple.com/documentation/fskit/fsvolume/renameflags": {
       "file_path": "documentation/FSKit/fsvolume/renameflags.md",
-      "hash": "557a705d8eed17710d3e7924dc2a24e4d46d48fe8153a473f0918b9145bc72fc"
+      "hash": "8226616c1fdbc1bea88412bd4d0b93e54a87970dff1c0d8f81061b5946efed2c"
     },
     "https://developer.apple.com/documentation/fskit/fsvolume/renameflags/exclusive": {
       "file_path": "documentation/FSKit/fsvolume/renameflags/exclusive.md",
-      "hash": "38652148ebc2979c949d1ff0b7f35539c1ec22349f75df9fa382ce0ec0187c37"
+      "hash": "6eefd15f94ec77a8595af020da088ebb1d9b1fdee11631d7e3d4570ab4fdd734"
     },
     "https://developer.apple.com/documentation/fskit/fsvolume/renameflags/init(rawvalue:)": {
       "file_path": "documentation/FSKit/fsvolume/renameflags/init(rawvalue).md",
-      "hash": "6d81f89c561e12d93c389594c060e4e1b3e6b4b6a5ce187f8c52309dd09c93f4"
+      "hash": "814efbee827554b35c86536a3fbb9b565e1ac1ee68538a952025ad7e4cac7e0f"
     },
     "https://developer.apple.com/documentation/fskit/fsvolume/renameflags/swap": {
       "file_path": "documentation/FSKit/fsvolume/renameflags/swap.md",
-      "hash": "1af5bd490b0b120e3c3ff62c6952e6e533b7d18fbff5aad4fd4899dac65a11ba"
+      "hash": "de0fc17c3463e54bf95dd7521f8c55b2cdb2f500424c8d66bb12896c62c80781"
     },
     "https://developer.apple.com/documentation/fskit/fsvolume/renamehandler": {
       "file_path": "documentation/FSKit/fsvolume/renamehandler.md",
@@ -2442,7 +2442,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/FSKit.json": {
       "file_path": "documentation/FSKit/FSKit.md",
-      "hash": "bf399ad6455da87da9ee27a1972cfa111c23a2220cd77d3d1c3f9e01718163cc"
+      "hash": "675beef4d65c2482bb77c9cda126df3dbadd798ba3b26f61ea99faa2651b9ac4"
     },
     "https://developer.apple.com/tutorials/data/documentation/fskit/building-a-passthrough-file-system.json": {
       "file_path": "documentation/FSKit/building-a-passthrough-file-system.md",
@@ -3746,11 +3746,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/fskit/fsrenameflags/fsrenameflagsnone.json": {
       "file_path": "documentation/FSKit/fsrenameflags/fsrenameflagsnone.md",
-      "hash": "f082124decea34e87ac621f9f9f8fa937a71ae198b1102cc67034bb2e5f1cad2"
+      "hash": "b0a85d0ecb81e7ea07d2efa267d9f200b197eefef385e993ddb02855e54d1b31"
     },
     "https://developer.apple.com/tutorials/data/documentation/fskit/fsrenameitemresult.json": {
       "file_path": "documentation/FSKit/fsrenameitemresult.md",
-      "hash": "712ab2a3f55d84fad62224589aa1e423383f5004e018c8503764b15b1e59e860"
+      "hash": "7c5defcfe141b82a993cf1c35c41a627c6c87019b0cb4d7330f6a7a862d3057b"
     },
     "https://developer.apple.com/tutorials/data/documentation/fskit/fsrenameitemresult/init(newname:renameditemattributes:sourcedirectoryattributes:destinationdirectoryattributes:overitemattributes:freespace:).json": {
       "file_path": "documentation/FSKit/fsrenameitemresult/init(newname,renameditemattributes,sourcedirectoryattributes,destinationdirectoryattributes,overitemattributes,freespace).md",
@@ -3950,7 +3950,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/fskit/fsvolume.json": {
       "file_path": "documentation/FSKit/fsvolume.md",
-      "hash": "42cfe17260d474df87060bd86c71537560a437c252037963816b6b2c2ae4f6c7"
+      "hash": "613051900fcf642d6d287c6653fc595c67678778b0f125bc1d2a9c7712e1680b"
     },
     "https://developer.apple.com/tutorials/data/documentation/fskit/fsvolume/accesscheckhandler.json": {
       "file_path": "documentation/FSKit/fsvolume/accesscheckhandler.md",
@@ -4150,7 +4150,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/fskit/fsvolume/handler.json": {
       "file_path": "documentation/FSKit/fsvolume/handler.md",
-      "hash": "1764eaffcda304ddc32865e01c02e8dd7de1fcbc1b1fff8598727028dc7f90b9"
+      "hash": "f469ededcbb750605be7eb63a37db16856e8c3f851974c14e1efa249d26aa310"
     },
     "https://developer.apple.com/tutorials/data/documentation/fskit/fsvolume/handler/activatevolume(options:replyhandler:).json": {
       "file_path": "documentation/FSKit/fsvolume/handler/activatevolume(options,replyhandler).md",
@@ -4202,11 +4202,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/fskit/fsvolume/handler/renameitem(_:indirectory:named:to:indirectory:overitem:context:replyhandler:).json": {
       "file_path": "documentation/FSKit/fsvolume/handler/renameitem(_,indirectory,named,to,indirectory,overitem,context,replyhandler).md",
-      "hash": "8e3845fe5a9c4ad6ee6bb33fb8498606440745e1981c1d1b3e6d9805af90fcd5"
+      "hash": "d7d6f1c941a2fcbd1558ae67ce2891e929eb2e3a25393e587a0d6bce168c00dc"
     },
     "https://developer.apple.com/tutorials/data/documentation/fskit/fsvolume/handler/renameitem(_:indirectory:named:to:indirectory:overitem:flags:context:replyhandler:).json": {
       "file_path": "documentation/FSKit/fsvolume/handler/renameitem(_,indirectory,named,to,indirectory,overitem,flags,context,replyhandler).md",
-      "hash": "aba2fa7343110208660e9dc0492467c7aec310c2eacea077bbd5612ab6ae58a7"
+      "hash": "a879d4d86ae5d060ce1beb5b88e4c3e03d506a64454fc5c0023739b6adcc50f2"
     },
     "https://developer.apple.com/tutorials/data/documentation/fskit/fsvolume/handler/setattributes(_:on:context:replyhandler:).json": {
       "file_path": "documentation/FSKit/fsvolume/handler/setattributes(_,on,context,replyhandler).md",
@@ -4214,7 +4214,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/fskit/fsvolume/handler/supportedrenameflags.json": {
       "file_path": "documentation/FSKit/fsvolume/handler/supportedrenameflags.md",
-      "hash": "eebd77fae5edab68bc0c5a7d7cefa70f42cf6b875594c53612ba8c05b91482c0"
+      "hash": "a4ce149c637307a9e5dbb872d534d593d4868cc6fffdb1e5c2f0023df1a3608b"
     },
     "https://developer.apple.com/tutorials/data/documentation/fskit/fsvolume/handler/supportedvolumecapabilities.json": {
       "file_path": "documentation/FSKit/fsvolume/handler/supportedvolumecapabilities.md",
@@ -4470,7 +4470,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/fskit/fsvolume/operations/renameitem(_:indirectory:named:to:indirectory:overitem:replyhandler:).json": {
       "file_path": "documentation/FSKit/fsvolume/operations/renameitem(_,indirectory,named,to,indirectory,overitem,replyhandler).md",
-      "hash": "c3aa9ac89d0a3379bce6e8b2e89fdfa80f46bc50c9a94b37f20b38eb2c6a8944"
+      "hash": "f3cd69760a3fe9b0c0a009d9fce904f41cdb2d6aba1a06a4a8c6b7be9a09cbdc"
     },
     "https://developer.apple.com/tutorials/data/documentation/fskit/fsvolume/operations/setattributes(_:on:replyhandler:).json": {
       "file_path": "documentation/FSKit/fsvolume/operations/setattributes(_,on,replyhandler).md",
@@ -4586,19 +4586,19 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/fskit/fsvolume/renameflags.json": {
       "file_path": "documentation/FSKit/fsvolume/renameflags.md",
-      "hash": "557a705d8eed17710d3e7924dc2a24e4d46d48fe8153a473f0918b9145bc72fc"
+      "hash": "8226616c1fdbc1bea88412bd4d0b93e54a87970dff1c0d8f81061b5946efed2c"
     },
     "https://developer.apple.com/tutorials/data/documentation/fskit/fsvolume/renameflags/exclusive.json": {
       "file_path": "documentation/FSKit/fsvolume/renameflags/exclusive.md",
-      "hash": "38652148ebc2979c949d1ff0b7f35539c1ec22349f75df9fa382ce0ec0187c37"
+      "hash": "6eefd15f94ec77a8595af020da088ebb1d9b1fdee11631d7e3d4570ab4fdd734"
     },
     "https://developer.apple.com/tutorials/data/documentation/fskit/fsvolume/renameflags/init(rawvalue:).json": {
       "file_path": "documentation/FSKit/fsvolume/renameflags/init(rawvalue).md",
-      "hash": "6d81f89c561e12d93c389594c060e4e1b3e6b4b6a5ce187f8c52309dd09c93f4"
+      "hash": "814efbee827554b35c86536a3fbb9b565e1ac1ee68538a952025ad7e4cac7e0f"
     },
     "https://developer.apple.com/tutorials/data/documentation/fskit/fsvolume/renameflags/swap.json": {
       "file_path": "documentation/FSKit/fsvolume/renameflags/swap.md",
-      "hash": "1af5bd490b0b120e3c3ff62c6952e6e533b7d18fbff5aad4fd4899dac65a11ba"
+      "hash": "de0fc17c3463e54bf95dd7521f8c55b2cdb2f500424c8d66bb12896c62c80781"
     },
     "https://developer.apple.com/tutorials/data/documentation/fskit/fsvolume/renamehandler.json": {
       "file_path": "documentation/FSKit/fsvolume/renamehandler.md",

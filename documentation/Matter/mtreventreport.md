@@ -29,10 +29,13 @@ class MTREventReport
 - [init(responseValue: [String : Any]) throws](./mtreventreport/init%28responsevalue%29.md)
 ### Instance Properties
 - [var error: (any Error)?](./mtreventreport/error.md)
+  If this specific path resulted in an error, the error (in the MTRInteractionErrorDomain or MTRErrorDomain) that corresponds to this path.
 - [var eventNumber: NSNumber](./mtreventreport/eventnumber.md)
+  eventNumber will only have a useful value if “error” is nil.
 - [var eventTimeType: MTREventTimeType](./mtreventreport/eventtimetype.md)
 - [var path: MTREventPath](./mtreventreport/path.md)
 - [var priority: NSNumber](./mtreventreport/priority.md)
+  priority will only have a useful value if “error” is nil.
 - [var systemUpTime: TimeInterval](./mtreventreport/systemuptime.md)
 - [var timestamp: NSNumber](./mtreventreport/timestamp.md)
 - [var timestampDate: Date?](./mtreventreport/timestampdate.md)

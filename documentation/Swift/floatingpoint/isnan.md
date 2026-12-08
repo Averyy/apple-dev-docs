@@ -46,6 +46,24 @@ print(y.isNaN)
 
 This property is `true` for both quiet and signaling NaNs.
 
+## See Also
+
+### Querying a floating point value’s state
+- [var isCanonical: Bool](./iscanonical.md)
+  A Boolean value indicating whether the instance’s representation is in its canonical form.
+- [var isFinite: Bool](./isfinite.md)
+  A Boolean value indicating whether this instance is finite.
+- [var isInfinite: Bool](./isinfinite.md)
+  A Boolean value indicating whether the instance is infinite.
+- [var isNormal: Bool](./isnormal.md)
+  A Boolean value indicating whether this instance is normal.
+- [var isSignalingNaN: Bool](./issignalingnan.md)
+  A Boolean value indicating whether the instance is a signaling NaN.
+- [var isSubnormal: Bool](./issubnormal.md)
+  A Boolean value indicating whether the instance is subnormal.
+- [var isZero: Bool](./iszero.md)
+  A Boolean value indicating whether the instance is equal to zero.
+
 
 ---
 

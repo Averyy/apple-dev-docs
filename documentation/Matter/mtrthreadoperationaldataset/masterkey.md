@@ -4,6 +4,8 @@
 **Kind**: property  
 **Role**: Instance Property
 
+The 16 byte Master Key
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

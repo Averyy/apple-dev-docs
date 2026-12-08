@@ -31,7 +31,9 @@ class MTRDoorLockClusterSetHolidayScheduleParams
 - [var localStartTime: NSNumber](./mtrdoorlockclustersetholidayscheduleparams/localstarttime.md)
 - [var operatingMode: NSNumber](./mtrdoorlockclustersetholidayscheduleparams/operatingmode.md)
 - [var serverSideProcessingTimeout: NSNumber?](./mtrdoorlockclustersetholidayscheduleparams/serversideprocessingtimeout.md)
+  Controls how much time, in seconds, we will allow for the server to process the command.
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrdoorlockclustersetholidayscheduleparams/timedinvoketimeoutms.md)
+  Controls whether the command is a timed command (using Timed Invoke).
 
 ## Relationships
 
