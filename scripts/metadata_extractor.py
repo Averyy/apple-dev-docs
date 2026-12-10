@@ -5,7 +5,7 @@ import re
 import os
 import json
 import hashlib
-import yaml  # type: ignore[import-untyped]  # PyYAML ships no type stubs
+import yaml
 from pathlib import Path
 from typing import Dict, List, Optional, Any, Set, Tuple
 import argparse

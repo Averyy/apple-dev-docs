@@ -27,8 +27,8 @@ curl -X POST https://xdocs.dev/mcp \
 **Server details:**
 - URL: `https://xdocs.dev/mcp`
 - Transport: Streamable HTTP (native MCP)
-- Rate Limit: 60 req/min per IP; 1000 req/min per address of Claude's and ChatGPT's published connector ranges (`PLATFORM_RATE_LIMIT`); bypassed with API key
-- Host allow-list: `ALLOWED_HOSTS` env, default `xdocs.dev,www.xdocs.dev` (localhost always allowed; any other Host header gets 421 from fastmcp's guard)
+- Rate Limit: 120 MCP requests (POSTs)/min per IP; 1000 req/min per address of Claude's and ChatGPT's published connector ranges (`PLATFORM_RATE_LIMIT`); bypassed with API key
+- Host allow-list: `ALLOWED_HOSTS` env, default `xdocs.dev,www.xdocs.dev` (localhost always allowed; any other Host header gets 421 from the server's own Host check, `HostGuard`, except a CORS preflight on `/mcp` or `/health`, answered 204 before the check: it serves nothing, and the request after it gets the 421). Any `Origin` is accepted, with CORS on `/mcp` and `/health` (`OPTIONS` preflight 204, `Access-Control-Allow-Origin: *`), so MCP clients running in a web page on another site can connect; the Host check is what stops DNS rebinding
 
 **VPS layout:**
 - MCP server: `~/apple-dev-docs/mcp-server/`
@@ -80,14 +80,26 @@ On every start, `startup_check.py` runs the indexer, and the live `apple-docs` i
 
 ## Rate Limiting Notes
 
-Each MCP tool call generates ~4 HTTP requests (protocol overhead). Claude Desktop can make 8-10 tool calls in rapid bursts when searching. At 60 req/min:
-- Normal usage: ~15 tool calls/min = fine
-- Aggressive bursts: 10 calls in 30 seconds = ~40 requests = fine
-- Very heavy usage: may still hit limit
+Only POSTs to `/mcp` count toward the limit: a `GET /mcp` (405), a `DELETE`, a CORS preflight and `/health` don't. A legacy client starting a session for a tool call spends about 3 counted requests (`initialize`, `notifications/initialized`, the call); a 2026-07-28 client spends one per call. Claude Desktop can make 8-10 tool calls in rapid bursts when searching. At 120 POSTs/min (60 until 3.6.0: in 2026-11/12 the refused were 27 single addresses, the top 10 with 89% of refusals, most a little over 60 a minute in bursts; no platform address was ever refused):
+- Normal usage: ~40 tool calls/min from a legacy client, 120 from a 2026-07-28 one = fine
+- Aggressive bursts: 10 calls in 30 seconds = ~30 counted requests = fine
+- A client retrying without backoff (seen: 100+ refused requests in a minute) stays refused at any limit
 
-If issues persist, consider:
-- Increasing to 100-120 req/min
-- Using API key for unlimited access (set `MCP_API_KEY` env var)
+Before changing the limit again, count who is refused. On the production server; counts only: the `Rate limit exceeded for <ip>` lines hold addresses, so never print them. The 6 log files hold about two weeks.
+```bash
+LOG='cat /data/logs/mcp-server.log*'
+# Refusals per day
+docker exec apple-docs-mcp sh -c "$LOG" | grep -a "Rate limit exceeded for" | cut -c1-10 | sort | uniq -c
+# Refusals per address, anonymised (top 15), and how many addresses
+docker exec apple-docs-mcp sh -c "$LOG" | grep -a "Rate limit exceeded for" | sed -E 's/.*exceeded for (.+): [0-9]+ requests.*/\1/' | sort | uniq -c | sort -rn | awk '{n++; if (n<=15) print "address" n, $1} END {print n, "addresses refused in total"}'
+# Which limit applied (the per-address limit, or 1000 for a platform address)
+docker exec apple-docs-mcp sh -c "$LOG" | grep -a "Rate limit exceeded for" | sed -E 's/.*: ([0-9]+) requests in last minute.*/\1/' | sort -n | uniq -c
+# Burst shape: how many address-minutes had N refusals
+docker exec apple-docs-mcp sh -c "$LOG" | grep -a "Rate limit exceeded for" | sed -E 's/^(.{16}).*exceeded for (.+): [0-9]+ requests.*/\1 \2/' | sort | uniq -c | awk '{print $1}' | sort -n | uniq -c
+# Method and path of every 429, and the minutes with 50+ (the request log's address is the proxy's)
+docker exec apple-docs-mcp sh -c "$LOG" | awk '/^20[0-9][0-9]-/{m=substr($0,1,16)} /" 429 /{match($0,/"[A-Z]+ [^ ]+/); r=substr($0,RSTART+1,RLENGTH-1); t[r]++; c[m" "r]++} END{for(k in t) print t[k], "total", k; for(k in c) if(c[k]>=50) print c[k], k}' | sort -rn
+```
+In 2026-11/12, 83% of refusals were `POST /mcp`; the 100+-a-minute bursts were all `POST /mcp` (an agent's client retrying a 429 at once); the rest were `GET /mcp` and OAuth discovery probes, which 3.6.0 no longer counts. An API key bypasses the limit (`MCP_API_KEY`).
 
 **Platform addresses:** Claude.ai, the Claude apps and ChatGPT call connectors from their own servers, so every one of their users shares a pool of published addresses. Each address in those pools gets `PLATFORM_RATE_LIMIT` (1000/min, about half of what the server sustains: it only protects the server). The pools are Anthropic's `PLATFORM_CIDRS` (default `160.79.104.0/21,153.61.208.0/20`, from platform.claude.com/docs/en/api/ip-addresses) and OpenAI's `mcp-server/chatgpt-connectors.json`, which CI re-downloads from `https://openai.com/chatgpt-connectors.json` on every image build (the committed copy is the fallback when the download fails). `X-Forwarded-For` counts only from a private peer (Caddy): a caller reaching the server's published port directly is limited by its own address, so it can't pose as a platform address or rotate buckets. That's why `docker-compose.yml` publishes the port on IPv4 only (`0.0.0.0:8001:8000`): over IPv6, docker-proxy would hand the container a private gateway address. Keep it so.
 
@@ -124,24 +136,18 @@ Load via `ToolSearch("fetchaller")` first. Use `mcp__fetchaller__browse_reddit` 
 Python is managed via **uv** (see `~/Code/CLAUDE.md` for global setup).
 
 ```bash
-# Create venv and install dependencies: the MCP server, the indexer and mcp-server/tests
-# run on Python 3.11 with both files, as in the Docker image
-uv venv --python 3.11
+# One venv on Python 3.14 (3.14.5 or newer), as the Docker image and the scheduled scrape
+# workflow use: the server, the indexer, the scrapers and every test. requirements-scrape.txt
+# (wafer-py, for scripts/scrape_mlx_docs.py; scrape workflow only, never in the image):
+# without it scripts/tests/test_scrape_mlx_docs.py is skipped
+uv venv --python 3.14
 source .venv/bin/activate
-uv pip install -r requirements.txt -r mcp-server/requirements.txt
-
-# The scrapers and the tests in tests/ and scripts/tests/ run on Python 3.12, as the
-# scheduled scrape workflow does: scripts/scrape_mlx_docs.py needs wafer-py
-# (requirements-scrape.txt, scrape workflow only); without it its tests
-# (scripts/tests/test_scrape_mlx_docs.py) are skipped
-uv venv --python 3.12 .venv-scrape
-source .venv-scrape/bin/activate
-uv pip install -r requirements.txt -r requirements-scrape.txt
+uv pip install -r requirements.txt -r requirements-scrape.txt -r mcp-server/requirements.txt
 ```
 
 ## Python Standards
 
-- Python 3.11+ with type hints
+- Python 3.14 (3.14.5+) with type hints
 - PEP 8 style
 - asyncio for concurrent operations
 - Proper logging (not print)
@@ -157,8 +163,8 @@ uv pip install -r requirements.txt -r requirements-scrape.txt
 
 - **Scraper**: Uses Apple's JSON API (not HTML)
 - **Nested modules** (D6): a module Apple nests under an umbrella (Intents under SiriKit, simd under Accelerate) gets its own `documentation/<Module>/` dir and hash file (`metadata.module` records its parents); it's removed automatically when no parent links it any more. `scraper/site.py` (`DocCSite`) and `scraper/sink.py` (`Sink`/`SinkRegistry`) route each page to its dir
-- **Search**: Meilisearch (~16 ms median search on the full index; engine version pinned in `mcp-server/Dockerfile`, Python client pinned in both requirements files — keep them matched)
-- **MCP Server**: FastMCP with Streamable HTTP transport
+- **Search**: Meilisearch (~16 ms median search on the full index; engine version pinned in `mcp-server/Dockerfile`, Python client pinned in both requirements files — keep them matched: the dev venv installs both, so meilisearch, python-dotenv, rich and PyYAML must have the same pins in each)
+- **MCP Server**: the official MCP SDK's `MCPServer` (`mcp` package) with Streamable HTTP transport, stateless
 - **Indexing**: ~15-20 minutes for 322K+ documents on Meilisearch v1.49 (measured in production 2026-07-07; was ~2 hours on v1.33)
 
 ## Core Commands

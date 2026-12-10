@@ -2,7 +2,7 @@
 
 This directory contains the MCP server implementation for Apple Developer Documentation search.
 
-**Current Version:** 3.5.3 (`SERVER_VERSION` in `apple_docs_mcp.py`; CI derives the image version label from it)
+**Current Version:** 3.6.0 (`SERVER_VERSION` in `apple_docs_mcp.py`; CI derives the image version label from it)
 
 ## Architecture
 
@@ -52,6 +52,13 @@ docker-compose up -d
 ```
 
 ## Changelog
+
+### v3.6.0
+- The server runs on the official MCP SDK's `MCPServer` (`mcp` 2.3.0) instead of fastmcp 3.4.3, so clients on the 2026-07-28 protocol work: they send no `initialize`, and their `server/discover` got 400. Tools, descriptions, argument schemas and annotations are published as before, except that the schemas gain titles and `get_version`'s description loses its "Returns" text. An unknown argument is still an error (a misspelt filter must not give unfiltered results). Changed texts: a tool's error reads `Error executing tool <name>: <text>`, a crash only `Error executing tool <name>`, and a missing or unknown argument gets pydantic's text (`Field required`, `Extra inputs are not permitted`). A JSON-array string given for `sections` is read as the list
+- MCP clients running in a web page on another site can connect: any `Origin` is accepted (a foreign one got 403), with CORS on `/mcp` and `/health`: an `OPTIONS` preflight gets 204 (was 405), and every reply carries the headers, a 429 included, so a page can read `retry_after`. The Host check stays, on every route, now the server's own (`HostGuard`): 421 for any Host but `ALLOWED_HOSTS` and localhost (a CORS preflight is answered 204 before it, whatever the Host: it serves nothing, and the request that follows gets the 421). That is what stops DNS rebinding
+- A 429 says how long to wait: `Retry-After` and `retry_after` are the seconds until the address's one-minute window has room again (they were always 60). Only POSTs count toward the limit: a `GET /mcp` (405: the server is stateless, so there is no stream to open) and a CORS preflight don't. The per-address limit is 120 a minute (was 60; `RATE_LIMIT_REQUESTS`): over 16 days the refused were 27 single addresses, most a little over 60 a minute in bursts, and no platform address
+- A call with invalid arguments is logged with the arguments' names only (fastmcp logged their values, search text included); the SDK's `Terminating session: None` line after every request is gone
+- Python 3.14 (3.14.5 or newer) for the image (`python:3.14-slim`), the scheduled scrape and the tests. The image installs only `mcp-server/requirements.txt`: 8 pinned packages, 44 with their dependencies (was 97; no dev tools, no aiohttp). Every pin is at its newest stable release (aiohttp 3.14.5 has the fixes for its high-severity advisories; wafer-py 0.7.22, pytest 9.2.0, mypy 2.4.1, uvicorn 0.56.0, starlette 1.10.0, meilisearch 0.43.0), and so are the GitHub Actions
 
 ### v3.5.3
 - The server instructions and tool descriptions say what the server and its tools do, and nothing about how to use them, as the Claude Connectors Directory requires: `search_apple_docs` no longer says "IMPORTANT: Use summary_mode=true for initial exploration, then expand_result…" (it says what `summary_mode` returns), and the instructions no longer offer an API key; they say what the index holds, that it is read-only, and the rate limit (`RATE_LIMIT_REQUESTS`, no longer a hardcoded 60)

@@ -171,7 +171,7 @@ cd ../mcp-server && python3 apple_docs_mcp.py
 | `HTTP_PORT` | No | Server port (default: 8000) |
 | `MEILI_TIMEOUT` | No | Meilisearch connection timeout in seconds (default: 10) |
 | `MEILI_MAX_RETRIES` | No | Max retries for transient errors (default: 2) |
-| `RATE_LIMIT_REQUESTS` | No | Requests per minute per IP (default: 60) |
+| `RATE_LIMIT_REQUESTS` | No | MCP requests (POSTs) per minute per IP (default: 120) |
 | `PLATFORM_RATE_LIMIT` | No | Requests per minute per address of Claude's and ChatGPT's published connector ranges, which all their users share (default: 1000) |
 | `MIN_EXPECTED_DOCS` | No | Minimum docs for "healthy" status (default: 363000) |
 | `EXPECTED_FULL_INDEX_SIZE` | No | Expected full index size for progress calc (default: 404000) |
@@ -190,7 +190,7 @@ python3 scrape.py --all --yes
 # Scrape Swift language documentation (from GitHub)
 python3 scripts/scrape_swift_docs.py
 
-# Scrape MLX, CoreML Tools, the other Sphinx/GitHub docs and the App Store pages (Python 3.12, with requirements-scrape.txt installed too)
+# Scrape MLX, CoreML Tools, the other Sphinx/GitHub docs and the App Store pages (with requirements-scrape.txt installed too)
 python3 scripts/scrape_mlx_docs.py
 
 # Re-index to Meilisearch
@@ -232,8 +232,8 @@ cd scripts && python3 index_to_meilisearch.py
 
 ## Requirements
 
-- Python 3.11+ or Docker (the Docker image uses 3.11)
-- Python 3.12+ to scrape, as the scheduled scrape workflow does: the MLX scraper needs wafer-py (`pip install -r requirements.txt -r requirements-scrape.txt`)
+- Python 3.14 (3.14.5 or newer) or Docker (the Docker image and the scheduled scrape workflow use 3.14)
+- To scrape, the MLX scraper needs wafer-py: `pip install -r requirements.txt -r requirements-scrape.txt`
 - 1.5GB RAM (4GB+ recommended for indexing)
 - ~13GB disk space: the Docker image (~2.5GB, the 1.4GB documentation included) and the Meilisearch index (~5GB on disk for the full corpus, which `/stats` reports as ~3GB), which a rebuild needs room for twice: the new index is built beside the live one until the swap. With less, the indexer doesn't start the rebuild and keeps updating the live index (see Re-indexing)
 

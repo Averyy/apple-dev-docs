@@ -179,6 +179,18 @@ class TestRateLimitMiddleware(unittest.TestCase):
         result = self.middleware._check_rate_limit(client_ip)
         self.assertTrue(result)  # True = blocked
 
+    def test_wait_is_until_the_window_has_room(self) -> None:
+        """A refused caller is told when its window has room again (when the request that
+        filled its limit leaves it, at least 1 s), and a request then succeeds."""
+        client_ip = "192.168.1.1"
+        self.middleware.request_counts[client_ip] = [960.5] + [990.0] * 59
+        with patch.object(apple_docs_mcp.time, "time", return_value=1000.0):
+            self.assertEqual(self.middleware._check_rate_limit(client_ip), 21)
+        with patch.object(apple_docs_mcp.time, "time", return_value=1020.0):
+            self.assertEqual(self.middleware._check_rate_limit(client_ip), 1)
+        with patch.object(apple_docs_mcp.time, "time", return_value=1021.0):
+            self.assertEqual(self.middleware._check_rate_limit(client_ip), 0)
+
     def test_check_rate_limit_cleans_old_entries(self):
         """Test that old entries are cleaned for current IP."""
         client_ip = "192.168.1.1"
@@ -1776,13 +1788,13 @@ class TestExtractSection(unittest.TestCase):
 
 
 class TestToolDescriptions(unittest.TestCase):
-    """What clients are told: FastMCP publishes a docstring's text before Args, and each
-    parameter's Args entry (not its Returns section)."""
+    """What clients are told: a docstring's text before Args, and each parameter's Args
+    entry (not its Returns section)."""
 
     @staticmethod
     def published() -> Dict[str, Any]:
         tools = asyncio.run(apple_docs_mcp.mcp.list_tools())
-        return {tool.name: tool.to_mcp_tool() for tool in tools}
+        return {tool.name: tool for tool in tools}
 
     def test_search_says_one_result_per_page_with_its_part(self) -> None:
         description = self.published()["search_apple_docs"].description
@@ -1793,9 +1805,180 @@ class TestToolDescriptions(unittest.TestCase):
         expand = self.published()["expand_result"]
         self.assertIn("comes in parts", expand.description)
         self.assertIn("'Parts 1-4 of 12 of `<path>`'", expand.description)
-        part = expand.inputSchema["properties"]["part"]
+        part = expand.input_schema["properties"]["part"]
         self.assertEqual((part["type"], part["default"]), ("integer", 0))
         self.assertIn("Part of a long page to start from", part["description"])
+
+
+MCP_HEADERS = {"Content-Type": "application/json", "Accept": "application/json, text/event-stream"}
+INITIALIZE = {"jsonrpc": "2.0", "id": 1, "method": "initialize",
+              "params": {"protocolVersion": "2025-06-18", "capabilities": {},
+                         "clientInfo": {"name": "test", "version": "1"}}}
+# A 2026-07-28 request (no initialize): the envelope in params._meta, the method and tool in headers
+META_2026 = {"io.modelcontextprotocol/protocolVersion": "2026-07-28",
+             "io.modelcontextprotocol/clientCapabilities": {},
+             "io.modelcontextprotocol/clientInfo": {"name": "test", "version": "1"}}
+
+
+def request_2026(method: str, params: Dict[str, Any]) -> Tuple[Dict[str, Any], Dict[str, str]]:
+    """A 2026-07-28 request's body and headers."""
+    headers = dict(MCP_HEADERS, **{"MCP-Protocol-Version": "2026-07-28", "Mcp-Method": method})
+    if "name" in params:
+        headers["Mcp-Name"] = params["name"]
+    return {"jsonrpc": "2.0", "id": 1, "method": method, "params": dict(params, _meta=META_2026)}, headers
+
+
+def mcp_message(response: Any) -> Dict[str, Any]:
+    """The JSON-RPC message of an /mcp reply, sent as JSON or as one SSE event."""
+    if response.headers["content-type"].startswith("text/event-stream"):
+        data = [line[5:].strip() for line in response.text.splitlines() if line.startswith("data:")]
+        return dict(json.loads(data[-1]))
+    return dict(response.json())
+
+
+class TestHTTPApp(ToolTestCase):
+    """The app main() serves (create_app), as clients reach it: which hosts and methods it
+    answers, its rate limit, and an MCP exchange. Each test gets an app of its own."""
+
+    def client(self, **settings: Any) -> Any:
+        """A client of a new app, with these module settings; its requests carry
+        Host: xdocs.dev unless they set another."""
+        from starlette.testclient import TestClient
+        for name, value in settings.items():
+            patcher = patch.object(apple_docs_mcp, name, value)
+            patcher.start()
+            self.addCleanup(patcher.stop)
+        return self.enterContext(TestClient(apple_docs_mcp.create_app(), base_url="http://xdocs.dev"))
+
+    def test_other_hosts_get_421(self) -> None:
+        client = self.client()
+        response = client.post("/mcp", json=INITIALIZE, headers=dict(MCP_HEADERS, Host="evil.example"))
+        self.assertEqual(response.status_code, 421)
+        self.assertEqual(client.get("/health", headers={"Host": "evil.example"}).status_code, 421)
+
+    def test_allowed_hosts_with_and_without_port(self) -> None:
+        client = self.client()
+        for host in ["xdocs.dev", "www.xdocs.dev", "localhost", "127.0.0.1", "[::1]"]:
+            for value in [host, host + ":8001"]:
+                response = client.post("/mcp", json=INITIALIZE, headers=dict(MCP_HEADERS, Host=value))
+                self.assertEqual(response.status_code, 200, value)
+
+    def test_any_origin_with_cors(self) -> None:
+        """MCP clients in a web page on another site can connect: any Origin is answered, with
+        CORS headers on every reply, and a browser's preflight gets 204 without being counted."""
+        client = self.client(RATE_LIMIT_REQUESTS=2)  # the two POSTs below
+        for _ in range(3):
+            preflight = client.options("/mcp", headers={
+                "Origin": "https://evil.example", "Access-Control-Request-Method": "POST",
+                "Access-Control-Request-Headers": "content-type, authorization, mcp-protocol-version"})
+            self.assertEqual(preflight.status_code, 204)
+        self.assertEqual({k: preflight.headers[k] for k in apple_docs_mcp.Cors.HEADERS}, apple_docs_mcp.Cors.HEADERS)
+        response = client.post("/mcp", json=INITIALIZE, headers=dict(MCP_HEADERS, Origin="https://evil.example"))
+        self.assertEqual(response.status_code, 200)
+        self.assertEqual(response.headers.get_list("access-control-allow-origin"), ["*"])
+        self.assertEqual(client.get("/health").headers.get_list("access-control-allow-origin"), ["*"])
+        too_big = client.post("/mcp", content=b"x" * (5 * 1024 * 1024), headers=MCP_HEADERS)
+        self.assertEqual((too_big.status_code, too_big.headers.get("access-control-allow-origin")), (413, "*"))
+
+    def test_get_mcp_gets_405(self) -> None:
+        response = self.client().get("/mcp", headers={"Accept": "text/event-stream"})
+        self.assertEqual(response.status_code, 405)
+
+    def test_initialize_then_a_tool_call(self) -> None:
+        self.use_index(page_documents(PATH, ["# Concurrency\n\nasync let intro\n"]))
+        client = self.client()
+        reply = mcp_message(client.post("/mcp", json=INITIALIZE, headers=MCP_HEADERS))
+        self.assertEqual(reply["result"]["serverInfo"]["version"], apple_docs_mcp.SERVER_VERSION)
+        headers = dict(MCP_HEADERS, **{"MCP-Protocol-Version": "2025-06-18"})
+        initialized = {"jsonrpc": "2.0", "method": "notifications/initialized"}
+        self.assertEqual(client.post("/mcp", json=initialized, headers=headers).status_code, 202)
+        call = {"jsonrpc": "2.0", "id": 2, "method": "tools/call",
+                "params": {"name": "search_apple_docs", "arguments": {"query": "async let"}}}
+        result = mcp_message(client.post("/mcp", json=call, headers=headers))["result"]
+        self.assertFalse(result["isError"])
+        self.assertIn(f"Path: `{PATH}`", result["content"][0]["text"])
+
+    def test_2026_requests(self) -> None:
+        """A 2026-07-28 client, which sends no initialize: server/discover, then a tool call."""
+        self.use_index(page_documents(PATH, ["# Concurrency\n\nasync let intro\n"]))
+        client = self.client()
+        discover = mcp_message(client.post("/mcp", json=request_2026("server/discover", {})[0],
+                                           headers=request_2026("server/discover", {})[1]))
+        self.assertIn("2026-07-28", discover["result"]["supportedVersions"])
+        body, headers = request_2026("tools/call", {"name": "search_apple_docs", "arguments": {"query": "async let"}})
+        result = mcp_message(client.post("/mcp", json=body, headers=headers))["result"]
+        self.assertFalse(result["isError"])
+        self.assertIn(f"Path: `{PATH}`", result["content"][0]["text"])
+
+    def test_no_subscription_streams(self) -> None:
+        """The tool list never changes, so a 2026 client is told so and can't open a
+        subscriptions/listen stream: each would hold a connection (uvicorn allows 100) and
+        never carry an event."""
+        client = self.client()
+        discover = mcp_message(client.post("/mcp", json=request_2026("server/discover", {})[0],
+                                           headers=request_2026("server/discover", {})[1]))
+        capabilities = discover["result"]["capabilities"]
+        self.assertFalse(capabilities["tools"]["listChanged"])
+        self.assertFalse(capabilities["resources"]["subscribe"])
+        body, headers = request_2026("subscriptions/listen", {"notifications": {"toolsListChanged": True}})
+        self.assertEqual(mcp_message(client.post("/mcp", json=body, headers=headers))["error"]["code"], -32601)
+
+    def test_tool_errors(self) -> None:
+        """A tool's own error reaches the caller as an error result with its text; an unknown
+        argument (a misspelt filter) is an error, not a search without it, and the log line
+        names the argument without its value (the caller's data)."""
+        self.use_index(page_documents(PATH, ["# Concurrency\n\nasync let intro\n"]))
+        client = self.client()
+
+        def call(arguments: Dict[str, Any]) -> Dict[str, Any]:
+            body, headers = request_2026("tools/call", {"name": "search_apple_docs", "arguments": arguments})
+            return dict(mcp_message(client.post("/mcp", json=body, headers=headers))["result"])
+
+        empty = call({"query": ""})
+        self.assertTrue(empty["isError"])
+        self.assertTrue(empty["content"][0]["text"].endswith("Query cannot be empty"))
+        with self.assertLogs("mcp.server.mcpserver.server", "INFO") as logs:
+            misspelt = call({"query": "async let", "framwork": "SecretFramework"})
+        self.assertTrue(misspelt["isError"])
+        self.assertIn("Extra inputs are not permitted", misspelt["content"][0]["text"])
+        self.assertIn("framwork", "\n".join(logs.output))
+        self.assertNotIn("SecretFramework", "\n".join(logs.output))
+
+    def test_tools_list_as_3_5_3_published_it(self) -> None:
+        """Tools, descriptions, argument schemas and annotations as 3.5.3 (fastmcp) published
+        them (tests/tools_list_3.5.3.json), but for what the switch to MCPServer changed on
+        purpose: fastmcp's _meta is gone, the schemas gained titles, and get_version's
+        description lost its Returns text."""
+        request = {"jsonrpc": "2.0", "id": 1, "method": "tools/list"}
+        headers = dict(MCP_HEADERS, **{"MCP-Protocol-Version": "2025-06-18"})
+        tools = mcp_message(self.client().post("/mcp", json=request, headers=headers))["result"]["tools"]
+        for published in tools:
+            del published["inputSchema"]["title"]
+            for argument in published["inputSchema"]["properties"].values():
+                del argument["title"]
+        expected = json.loads(Path(__file__).with_name("tools_list_3.5.3.json").read_text())
+        for old in expected:
+            del old["_meta"]
+            if old["name"] == "get_version":
+                old["description"] = old["description"].split("\n\nReturns:")[0]
+        self.assertEqual(tools, expected)
+
+    def test_rate_limit(self) -> None:
+        """Past the limit a POST gets 429 and how long to wait; the API key bypasses the
+        limit; a GET /mcp isn't counted or refused (it carries no MCP message)."""
+        client = self.client(RATE_LIMIT_REQUESTS=2, MCP_API_KEY="key")
+        for _ in range(2):
+            self.assertEqual(client.post("/mcp", json=INITIALIZE, headers=MCP_HEADERS).status_code, 200)
+        refused = client.post("/mcp", json=INITIALIZE, headers=dict(MCP_HEADERS, Origin="https://evil.example"))
+        self.assertEqual(refused.status_code, 429)
+        self.assertIn(int(refused.headers["retry-after"]), range(1, 61))
+        self.assertEqual(refused.json()["retry_after"], int(refused.headers["retry-after"]))
+        # A page on another site can read it
+        self.assertEqual(refused.headers.get("access-control-allow-origin"), "*")
+        self.assertIn("Retry-After", refused.headers["access-control-expose-headers"])
+        keyed = client.post("/mcp", json=INITIALIZE, headers=dict(MCP_HEADERS, Authorization="Bearer key"))
+        self.assertEqual(keyed.status_code, 200)
+        self.assertEqual(client.get("/mcp", headers={"Accept": "text/event-stream"}).status_code, 405)
 
 
 class TestRetries(ToolTestCase):
