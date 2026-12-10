@@ -379,8 +379,10 @@ class FakeIndex:
     a hit's _rankingScore is its document's (default 1.0); with facets, the
     facetDistribution of every match. get_documents: the documents the filter matches. A
     filter (=, IN, STARTS WITH, joined by AND) compares values ignoring case, as
-    Meilisearch does; as in Meilisearch v1.49, a search fails on a filter value with a
-    backslash (it reads the value twice), a documents fetch doesn't.
+    Meilisearch does, and matches an escaped backslash or quote literally, as v1.60 does in
+    searches and documents fetches alike (a search parses its filter, renders it and parses
+    it again, and since v1.50 the render escapes each value again; v1.49's left a backslash
+    unescaped, so a search failed on one or misread it).
     """
 
     def __init__(self, documents: List[Dict[str, Any]]) -> None:
@@ -408,8 +410,6 @@ class FakeIndex:
 
     def search(self, query: str, params: Dict[str, Any]) -> Dict[str, Any]:
         self.searches.append(dict(params, q=query))
-        if "\\" in params.get("filter", ""):
-            raise Exception("invalid_search_filter: missing the following closing delimiter")
         text = query.lower()
         hits = [d for d in self.documents if self._matches(d, params.get("filter"))
                 and (text in d.get("title", "").lower() or text in d.get("content", "").lower())]
@@ -1274,20 +1274,20 @@ class TestSymbolLookup(ToolTestCase):
         self.assertEqual(([c["file_path"] for c in candidates], frameworks),
                          (["documentation/Foundation/data.md"], ["Foundation"]))
 
-    def test_a_name_or_framework_with_a_backslash_is_never_filtered_on(self) -> None:
-        # A search can't filter on a backslash (Meilisearch reads the value twice), and no
-        # page has one: the name is searched for without the api_name filters
-        index = self.use_index([symbol_doc("documentation/Foundation/data.md", "Data", "Foundation", kind="struct")])
-        self.assertEqual(expand_result("key\\"), "Symbol 'key\\' not found")
-        self.assertEqual([(s["q"], s.get("filter")) for s in index.searches], [("key\\", None)])
-        index.searches.clear()
+    def test_a_name_or_framework_with_a_backslash_is_filtered_on_escaped(self) -> None:
+        # Meilisearch v1.60 matches an escaped backslash in a search filter literally (v1.49's
+        # search failed on one), so such a value is filtered on like any other
+        index = self.use_index([symbol_doc("documentation/Foundation/data.md", "Data", "Foundation", kind="struct"),
+                                symbol_doc("documentation/Foundation/key.md", "key\\", "Foundation", kind="struct")])
+        self.assertTrue(expand_result("key\\").startswith("# key\\\n"))
+        self.assertIn('api_name = "key\\\\"', index.searches[0]["filter"])
         self.assertEqual(expand_result("Data", framework="Foundation\\"),
                          "Symbol 'Data' not found in framework 'Foundation\\'")
+        index.searches.clear()
         self.assertEqual(search_apple_docs("Data", framework="Foundation\\").splitlines()[0],
                          "No results found for 'Data'")
+        self.assertIn('framework = "Foundation\\\\"', index.searches[0]["filter"])
         self.assertEqual(search_apple_docs("Data", platform="ios\\").splitlines()[0], "No results found for 'Data'")
-        # Only the framework names were read, for the reply (get_framework_counts)
-        self.assertEqual([s for s in index.searches if "facets" not in s], [])
 
     def test_a_type_found_past_the_top_matches(self) -> None:
         # Meilisearch ranks every page named "data" alike: the top matches are all properties

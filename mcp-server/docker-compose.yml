@@ -24,6 +24,8 @@ services:
       - HTTP_PORT=${HTTP_PORT:-8000}
       - MEILI_HTTP_ADDR=${MEILI_HTTP_ADDR:-http://localhost:7700}
       - MEILI_EXPERIMENTAL_REDUCE_INDEXING_MEMORY_USAGE=true
+      # true only when deploy.sh starts a newer Meilisearch after backing the database up
+      - MEILI_UPGRADE_DB=${MEILI_UPGRADE_DB:-false}
       - RATE_LIMIT_REQUESTS=${RATE_LIMIT_REQUESTS:-120}
       - PLATFORM_RATE_LIMIT=${PLATFORM_RATE_LIMIT:-1000}
       - ALLOWED_HOSTS=${ALLOWED_HOSTS:-xdocs.dev,www.xdocs.dev}
@@ -32,9 +34,9 @@ services:
       - MEILISEARCH_PATH=/data/meilisearch
     volumes:
       # Named volumes for persistence.
-      # meilisearch_v149: fresh volume for the v1.49 engine — a v1.49 binary
-      # cannot open the old v1.33 database. First deploy triggers a full
-      # reindex (~2h); the old 'meilisearch' volume is kept for rollback.
+      # meilisearch_v149: created for the v1.49 engine (a fresh volume: v1.49
+      # could not open the v1.33 database); holds a v1.60 database since 3.7.0,
+      # upgraded in place by the deploy (deploy.sh).
       - meilisearch_v149:/data/meilisearch
       - logs:/data/logs
       # Documentation and hashes come from the image (no volumes)

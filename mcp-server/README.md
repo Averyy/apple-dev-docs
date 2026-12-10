@@ -2,7 +2,7 @@
 
 This directory contains the MCP server implementation for Apple Developer Documentation search.
 
-**Current Version:** 3.6.0 (`SERVER_VERSION` in `apple_docs_mcp.py`; CI derives the image version label from it)
+**Current Version:** 3.7.0 (`SERVER_VERSION` in `apple_docs_mcp.py`; CI derives the image version label from it)
 
 ## Architecture
 
@@ -49,10 +49,18 @@ python apple_docs_mcp.py --port 8000
 ## Docker Deployment
 
 ```bash
-docker-compose up -d
+# Pulls the image and starts it; when its Meilisearch is newer than the database's, backs the
+# database up and upgrades it in place first (PULL=0 starts an image already present)
+bash deploy.sh
 ```
 
 ## Changelog
+
+### v3.7.0
+- Meilisearch 1.60.0 (was 1.49.0), upgraded by the deploy: `deploy.sh` (the deploy step runs it, one deploy at a time, with 30 min) sees the image's engine is newer than the database's, copies the database to a labelled backup volume with the container stopped (25 s-2 min without search locally), and starts the new image with `MEILI_UPGRADE_DB=true`: Meilisearch upgrades the database in place as it starts (an `upgradeDatabase` task, 0.2-0.4 s locally), keeping the index and its `createdAt`, so that start is the usual incremental update. Once the new container serves searches with its upgrade task succeeded, the deploy deletes the backup. Not enough disk: nothing is stopped. A failed copy: the old container starts again. A container that doesn't serve: the deploy fails and keeps the backup for a rollback by hand. An older engine than the database's: refused. Later engine upgrades go the same way; `bash deploy.sh` is also the way to deploy by hand (a plain `docker compose up -d` never upgrades)
+- Measured locally against 1.49 on the same index (407,923 documents): golden hit@3 0.912 and MRR 0.885 on both, expand@1 13/13; of 526 queries (golden, audit, split and joined names, 300 sampled titles) every top result is the same and 3 differ at #2-#3; the engine behaviours the indexer relies on (filter normalization, the 468-byte filter value limit, lone surrogates, document ids, swaps and `createdAt`) are unchanged. A rebuild by swap under the 6 GiB limit, with searches running throughout (16,832, none failed), peaked at 1.57 GiB of heap (1.49: 1.94 GiB); an incremental update with changed, shrunk, removed and new pages swept every stale document
+- A name, framework or platform holding a backslash is filtered on like any other value: the search no longer fails on one, so the server no longer skips such filters (`searchable_filter_value` is gone). No indexed value has one, so results don't change
+- The startup log counts the documents from the index's stats (`Meilisearch connected: 407,923 documents indexed`): since Meilisearch 1.59 a search's `estimatedTotalHits` stops at 1,000. It reads them through an index object of its own, since a GET on the one the searches share would drop their `Content-Type` (the client keeps one headers dict per index object) while it reconnects
 
 ### v3.6.0
 - The server runs on the official MCP SDK's `MCPServer` (`mcp` 2.3.0) instead of fastmcp 3.4.3, so clients on the 2026-07-28 protocol work: they send no `initialize`, and their `server/discover` got 400. Tools, descriptions, argument schemas and annotations are published as before, except that the schemas gain titles and `get_version`'s description loses its "Returns" text. An unknown argument is still an error (a misspelt filter must not give unfiltered results). Changed texts: a tool's error reads `Error executing tool <name>: <text>`, a crash only `Error executing tool <name>`, and a missing or unknown argument gets pydantic's text (`Field required`, `Extra inputs are not permitted`). A JSON-array string given for `sections` is read as the list

@@ -7,6 +7,12 @@ on:
     branches: [ main ]
   workflow_dispatch:
 
+# One run per branch at a time, queued, never cancelled: two deploys at once would race on the
+# container and on a Meilisearch upgrade's backup (deploy.sh)
+concurrency:
+  group: docker-build-${{ github.ref }}
+  cancel-in-progress: false
+
 env:
   REGISTRY: ghcr.io
   IMAGE_NAME: ${{ github.repository }}
@@ -118,6 +124,9 @@ jobs:
           host: ${{ secrets.VPS_HOST }}
           username: ${{ secrets.VPS_USERNAME }}
           key: ${{ secrets.VPS_SSH_KEY }}
+          # A Meilisearch upgrade backs the database up and waits for the new container
+          # to serve (deploy.sh); the default 10 minutes could cut that short
+          command_timeout: 30m
           script: |
             # Any failing command fails the deploy step instead of reporting success
             set -e
@@ -125,7 +134,7 @@ jobs:
 
             # Pull latest files from repo
             git fetch origin main
-            git checkout origin/main -- mcp-server/docker-compose.yml
+            git checkout origin/main -- mcp-server/docker-compose.yml mcp-server/deploy.sh
             git checkout origin/main -- landing/
 
             # Deploy landing page to web root
@@ -133,12 +142,15 @@ jobs:
             cp -r landing/* /var/www/xdocs/
 
             # Pull while the old container keeps serving, then swap it for a
-            # fresh one (the outage is only the swap, not the image download)
+            # fresh one (the outage is only the swap, not the image download).
+            # A newer Meilisearch is upgraded in place after a backup (deploy.sh)
             cd mcp-server || exit 1
-            docker compose pull && docker compose up -d --remove-orphans --force-recreate || exit 1
+            rc=0
+            bash deploy.sh || rc=$?
 
-            # Cleanup
+            # Cleanup, whatever the deploy's outcome (a refused one leaves the pulled image)
             docker image prune -f
+            [ "$rc" -eq 0 ] || exit "$rc"
 
             echo "Deployed successfully!"
 

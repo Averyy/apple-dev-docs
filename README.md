@@ -130,13 +130,15 @@ query: "UI" (optional filter)
 git clone https://github.com/Averyy/apple-dev-docs.git
 cd apple-dev-docs
 
-# Configure
-cp .env.example .env
-# Edit .env: set MEILI_MASTER_KEY (run: openssl rand -hex 32)
+# Configure (compose reads the env file next to its compose file, in mcp-server/)
+cp .env.example mcp-server/.env
+# Edit mcp-server/.env: set MEILI_MASTER_KEY (run: openssl rand -hex 32)
 
-# Run
+# Run, and to update later (after git pull): when the image's Meilisearch is newer than the
+# database's, deploy.sh backs the database up and upgrades it in place (a plain
+# `docker compose up -d` can't open an older engine's database)
 cd mcp-server
-docker compose up -d
+bash deploy.sh
 
 # Server available at http://localhost:8000/mcp
 # First run indexes ~404K docs (~20 minutes)
@@ -153,7 +155,7 @@ uv pip install -r mcp-server/requirements.txt
 docker run -d -p 7700:7700 \
   -e MEILI_MASTER_KEY=$(openssl rand -hex 32) \
   -v $(pwd)/meilisearch:/meili_data \
-  getmeili/meilisearch:v1.49
+  getmeili/meilisearch:v1.60
 
 # Index documents (~15-20 minutes)
 cd scripts && python3 index_to_meilisearch.py
@@ -236,7 +238,7 @@ cd scripts && python3 index_to_meilisearch.py
 - Python 3.14 (3.14.5 or newer) or Docker (the Docker image and the scheduled scrape workflow use 3.14)
 - To scrape, the MLX scraper needs wafer-py: `uv pip install -r requirements.txt -r requirements-scrape.txt`
 - 1.5GB RAM (4GB+ recommended for indexing)
-- ~13GB disk space: the Docker image (~3GB, the 1.4GB documentation included) and the Meilisearch index (~5GB on disk for the full corpus, which `/stats` reports as ~3GB), which a rebuild needs room for twice: the new index is built beside the live one until the swap. With less, the indexer doesn't start the rebuild and keeps updating the live index (see Re-indexing)
+- ~16GB disk space: the Docker image (~3.2GB, the 1.4GB documentation included) and the Meilisearch index (~6GB on disk for the full corpus, which `/stats` reports as ~4GB), which a rebuild needs room for twice: the new index is built beside the live one until the swap. With less, the indexer doesn't start the rebuild and keeps updating the live index (see Re-indexing)
 
 ## Privacy
 

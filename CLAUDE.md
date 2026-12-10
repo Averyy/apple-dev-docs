@@ -63,12 +63,14 @@ Docker ENV takes precedence over Python defaults. If you change a default in Pyt
 
 ## Auto-Deploy Behavior
 
-GitHub Actions deploys via `docker compose pull && docker compose up -d --remove-orphans --force-recreate`: the old container keeps serving while the image downloads, then it is **recreated** (~10-20 s outage).
+GitHub Actions deploys via `mcp-server/deploy.sh` (`docker compose pull`, then `docker compose up -d --remove-orphans --force-recreate`): the old container keeps serving while the image downloads, then it is **recreated** (~10-20 s outage).
+
+**Meilisearch engine upgrades are automatic** (`deploy.sh`): the database is the volume `docker-compose.yml` mounts at `/data/meilisearch`. When the pulled image's Meilisearch is newer than its `VERSION`, the deploy stops the container, copies the database to the labelled volume `meilisearch_backup_<old version>` (search down meanwhile: 25 s-2 min locally for ~6 GiB), and starts the new image with `MEILI_UPGRADE_DB=true` in its environment (until the next deploy recreates it with `false`): Meilisearch upgrades the database in place as it starts (0.2-0.4 s locally from v1.49; the index and its `createdAt` are kept, so no rebuild). Once the new container serves (`/health` healthy or indexing, a search answers, no upgrade task unfinished or failed, and this deploy's succeeded) it deletes the backups, never the volume compose mounts nor one a container uses. Without room for the copy (its size + 2 GiB free) nothing is stopped; a failed or short copy starts the old container again; a container that doesn't serve within 15 min fails the deploy and keeps the backup (a later deploy deletes it once the container serves with its upgrade succeeded); an image whose engine is older than the database's is refused before anything is stopped. The workflow runs one deploy at a time and prunes images whatever the outcome. A plain `docker compose up -d` never upgrades: on the VPS, deploy by hand with `cd ~/apple-dev-docs/mcp-server && bash deploy.sh`.
 
 On every start, `startup_check.py` runs the indexer, and the live `apple-docs` index keeps serving every search:
 - **Incremental update** (the usual deploy): new and changed docs are added first, then the documents they no longer have and those of removed docs are deleted by `file_path` (add-then-sweep, by `index_gen`). A start with no doc changes queues no task on the live index (settings are applied only where they differ), so `/health` stays 200
-- **Rebuild by swap** when one is due: no live index yet (fresh volume), a new `PROCESSOR_VERSION`, a hash file that doesn't describe the live index (`meilisearch_hashes.json` records the `createdAt` of the index its hashes belong to), an older indexer has run on the live index (a rollback: older indexers drop `index_gen` from its filterable attributes and only add, leaving stale documents), 6.5 days since the live index was built (UTC, from its `createdAt`), the live index lacking a filterable, sortable or searchable attribute the indexer's settings name (a new indexed field), or more than 25% of the files changed. The new index is built in `apple-docs-build` (~15-20 min on Meilisearch v1.49) and swapped in atomically, so disk peaks at two indexes: ~9.6 GB (one full index takes ~4.8 GB on disk; `/stats` `usedDatabaseSize` says ~3.1 GB), plus the ~3 GB image
-- **Disk check:** a full disk would crash Meilisearch (SIGBUS) and keep it from starting again while the unfinished build fills the disk, so over a live index the indexer starts a rebuild only with 1.2× the database's size on disk + 1 GiB free on `/data/meilisearch` (~6.8 GB today), and stops it (deleting `apple-docs-build`) if free space falls under 1 GiB between two batches. The log shows `✓ Disk: …` or the shortfall
+- **Rebuild by swap** when one is due: no live index yet (fresh volume), a new `PROCESSOR_VERSION`, a hash file that doesn't describe the live index (`meilisearch_hashes.json` records the `createdAt` of the index its hashes belong to), an older indexer has run on the live index (a rollback: older indexers drop `index_gen` from its filterable attributes and only add, leaving stale documents), 6.5 days since the live index was built (UTC, from its `createdAt`), the live index lacking a filterable, sortable or searchable attribute the indexer's settings name (a new indexed field), or more than 25% of the files changed. The new index is built in `apple-docs-build` (~15-20 min in production on Meilisearch v1.49; in a local rebuild, v1.60's engine took ~20% longer than v1.49's) and swapped in atomically, so disk peaks at two indexes: ~12 GiB (one full index takes ~6.0 GiB on disk on v1.49 and v1.60 alike; `/stats` `usedDatabaseSize` says ~3.7 GiB), plus the ~3.2 GB image
+- **Disk check:** a full disk would crash Meilisearch (SIGBUS) and keep it from starting again while the unfinished build fills the disk, so over a live index the indexer starts a rebuild only with 1.2× the database's size on disk + 1 GiB free on `/data/meilisearch` (~8.2 GiB in 2026-12), and stops it (deleting `apple-docs-build`) if free space falls under 1 GiB between two batches. The log shows `✓ Disk: …` or the shortfall
 - **A due rebuild that fails before its swap, or isn't started for lack of disk,** leaves the live index serving; the same run then applies the incremental update to it (after waiting up to 2 min for Meilisearch to answer again, if it crashed or was OOM-killed mid-build: supervisord restarts it), records the rebuild as still due in the hash file (`rebuild_due`) and exits 1, and every start retries the rebuild until one succeeds (`last_index_full` moves). New docs and Apple's removals keep reaching search meanwhile. After a rollback, that update also re-indexes the files the older indexer added documents for, so their stale documents don't wait for the rebuild
 - **Image completeness:** docker-build bakes the checkout's `.md` count into the image (`DOC_FILE_COUNT`). An image holding another count is truncated: the indexer swaps, adds and deletes nothing, exits 1, and the live index keeps serving. Local builds carry no count and fall back to requiring 90% of the live index's size
 
@@ -76,7 +78,7 @@ On every start, `startup_check.py` runs the indexer, and the live `apple-docs` i
 
 **Scrape schedule:** Tue/Fri at 2:07 AM EST (7:07 AM UTC), triggered via VPS cron
 
-**Meilisearch volume:** Production data lives in the `meilisearch_v149` named volume (renamed from `meilisearch` for the v1.33→v1.49 engine upgrade — a Meilisearch database is only readable by the version that created it, so engine upgrades need a fresh volume + full reindex; the old volume is kept for rollback until the new one has served traffic).
+**Meilisearch volume:** Production data lives in the `meilisearch_v149` named volume. The name dates from the v1.33→v1.49 upgrade, which took a fresh volume and a full reindex; since 3.7.0 it holds a v1.60 database, upgraded in place by the deploy (above). A Meilisearch binary opens only a database whose `VERSION` file names its own version: a newer one refuses an older database unless started with `MEILI_UPGRADE_DB=true` (`--upgrade-db`), and an older one refuses a newer database. A cancel rolls back only an upgrade task that hasn't succeeded, and ours succeeds in under a second. So a **rollback** to an older engine is done by hand: copy the backup a failed deploy kept into a new volume (`docker run --rm -v meilisearch_backup_<version>:/from:ro -v <new volume>:/to debian:stable-slim cp -a --sparse=always /from/. /to/`: GNU cp keeps each 2 TiB sparse `data.mdb` sparse, busybox cp writes it in full), remove the hash file `/data/logs/meilisearch_hashes.json` (the backup may lack what the new engine indexed since; without it the old image rebuilds by swap), and push a revert commit whose `docker-compose.yml` mounts that volume (`external: true`). After a successful deploy, which deleted the backup, the revert mounts a new empty volume instead: the old image builds the index from scratch (`/health` 503 until it is renamed in, ~16-20 min). `deploy.sh` never deletes a volume compose mounts, so a backup mounted directly also works, but a later upgrade refuses to run on it.
 
 ## Rate Limiting Notes
 
@@ -165,7 +167,7 @@ uv pip install -r requirements.txt -r requirements-scrape.txt -r mcp-server/requ
 - **Nested modules** (D6): a module Apple nests under an umbrella (Intents under SiriKit, simd under Accelerate) gets its own `documentation/<Module>/` dir and hash file (`metadata.module` records its parents); it's removed automatically when no parent links it any more. `scraper/site.py` (`DocCSite`) and `scraper/sink.py` (`Sink`/`SinkRegistry`) route each page to its dir
 - **Search**: Meilisearch (~16 ms median search on the full index; engine version pinned in `mcp-server/Dockerfile`, Python client pinned in both requirements files — keep them matched: the dev venv installs both, so meilisearch, python-dotenv, rich and PyYAML must have the same pins in each)
 - **MCP Server**: the official MCP SDK's `MCPServer` (`mcp` package) with Streamable HTTP transport, stateless
-- **Indexing**: ~15-20 minutes for 322K+ documents on Meilisearch v1.49 (measured in production 2026-07-07; was ~2 hours on v1.33)
+- **Indexing**: ~15-20 minutes on Meilisearch v1.49 (measured in production 2026-07-07, 322K+ documents; was ~2 hours on v1.33). v1.60 (3.7.0): its engine took ~20% longer than v1.49's in the same local rebuild by swap of 407K documents (2026-12-10); not yet measured in production
 
 ## Core Commands
 
@@ -191,8 +193,8 @@ cd scripts && python index_to_meilisearch.py
 # Run MCP server
 cd mcp-server && python apple_docs_mcp.py
 
-# Docker deployment
-cd mcp-server && docker-compose up -d
+# Docker deployment (pull, start; a newer Meilisearch gets a backup and an in-place upgrade)
+cd mcp-server && bash deploy.sh
 ```
 
 ## Production Debugging
@@ -219,10 +221,9 @@ docker exec apple-docs-mcp sh -c 'curl -s -H "Authorization: Bearer $MEILI_MASTE
 # Check a rebuild's progress (the new index, built beside the live one until the swap)
 docker exec apple-docs-mcp sh -c 'curl -s -H "Authorization: Bearer $MEILI_MASTER_KEY" localhost:7700/indexes/apple-docs-build/stats'
 
-# Redeploy with latest image
-docker pull ghcr.io/averyy/apple-dev-docs:latest
-docker stop apple-docs-mcp && docker rm apple-docs-mcp
-# Then run docker-compose up -d or your docker run command
+# Redeploy with latest image (pulls; a newer Meilisearch gets the backup and in-place upgrade;
+# PULL=0 starts an image already pulled). A plain `docker compose up -d` never upgrades the database
+cd ~/apple-dev-docs/mcp-server && bash deploy.sh
 ```
 
 **Note:** The `/health` endpoint returns real-time stats from Meilisearch (not cached), for the live index only: during a rebuild it shows the old live `documents` count (the rebuild's progress is in `apple-docs-build`'s stats, above), and on a fresh volume 0 docs (`degraded`) until the first build is renamed in.

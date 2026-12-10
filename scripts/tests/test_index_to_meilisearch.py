@@ -7,7 +7,7 @@ Each test runs the real indexer (DocumentProcessor included) on a temporary docs
 hash file, against FakeClient: an in-memory stand-in for the Meilisearch client that
 records every task it enqueues and every task the indexer waits for, and fails the tasks
 a test names, as Meilisearch does (wait_for_task returns a failed task without raising).
-Its filter deletes, swaps, settings and createdAt behave as verified on v1.49.
+Its filter deletes, swaps, settings and createdAt behave as verified on v1.49 and v1.60.
 """
 
 import contextlib
@@ -65,7 +65,7 @@ def unquote(value: str) -> str:
 
 
 def meili_normalized(value: str) -> str:
-    """How Meilisearch compares filter values (trimmed, NFKD, lowercased; v1.49)"""
+    """How Meilisearch compares filter values (trimmed, NFKD, lowercased; v1.49 and v1.60)"""
     return unicodedata.normalize("NFKD", value.strip()).lower()
 
 
@@ -274,7 +274,7 @@ class FakeClient:
             first, second = swap["indexes"]
             tables: List[Dict[str, Any]] = [self.indexes, self.settings, self.created]
             if swap.get("rename"):
-                # Renames the first to the second, which must be missing (v1.49)
+                # Renames the first to the second, which must be missing (v1.49 and v1.60)
                 if first not in self.indexes:
                     raise FakeTaskError("index_not_found")
                 if second in self.indexes:
@@ -484,7 +484,7 @@ def test_missing_file_path_is_caught(bad_path: Any) -> None:
 
 def test_file_path_limit_counts_the_normalized_value() -> None:
     # Meilisearch measures NFKD + lowercase: 'é' is 2 bytes raw, 3 normalized; the 'ﬁ'
-    # ligature is 3 bytes raw, 2 normalized ('fi'). Both verified on v1.49.
+    # ligature is 3 bytes raw, 2 normalized ('fi'). Both verified on v1.49 and v1.60.
     stem = "documentation/U/"
     accented = stem + "é" * ((468 - len(stem)) // 3 + 1)
     assert len(accented.encode()) <= 468 < filter_value_bytes(accented)
@@ -497,7 +497,7 @@ def test_file_path_limit_counts_the_normalized_value() -> None:
 
 def test_a_file_name_that_is_not_utf8_is_caught() -> None:
     # On Linux a name with invalid bytes reaches Python surrogate-escaped; Meilisearch
-    # fails a whole batch on it (lone surrogate in the JSON, verified on v1.49)
+    # fails a whole batch on it (lone surrogate in the JSON, verified on v1.49 and v1.60)
     assert find_invalid_document([doc(), doc("zz_a_", "documentation/Zz/a\udcff.md")]) == \
         "file name is not valid UTF-8"
     assert printable_path(Path("Zz/a\udcff.md")) == "Zz/a\\xff.md"
@@ -535,7 +535,7 @@ def test_fresh_volume_builds_beside_and_renames(docs_root: Path) -> None:
         ("indexCreation", BUILD), ("settingsUpdate", BUILD), ("documentAdditionOrUpdate", BUILD),
         ("indexSwap", "*"), ("indexCreation", META), ("documentAdditionOrUpdate", META),
     ]
-    # rename: the build's name first, the missing live index second (v1.49)
+    # rename: the build's name first, the missing live index second (v1.49 and v1.60)
     assert client.payloads[3] == [{"indexes": [BUILD, LIVE], "rename": True}]
     assert client.payloads[1] == INDEX_SETTINGS
     assert_every_task_waited(client)
@@ -1423,7 +1423,7 @@ def test_meilisearch_db_path_and_size_on_disk(tmp_path: Path, monkeypatch: pytes
     with open(db / "indexes" / "uuid" / "data.mdb", "wb") as sparse:
         sparse.write(b"x" * 1_000_000)
         sparse.truncate(2 ** 40)
-    (db / "VERSION").write_text("1.49.0")
+    (db / "VERSION").write_text("1.60.0")
     size = index_to_meilisearch.size_on_disk(db)
     assert 1_000_000 <= size < 2_000_000
 

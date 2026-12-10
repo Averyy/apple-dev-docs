@@ -19,7 +19,7 @@ starlette==1.10.0     # ASGI framework (for middleware)
 pydantic==2.14.4      # Data validation
 
 # Search, configuration and the indexer
-meilisearch==0.43.0   # Search engine client (keep matched to meilisearch server v1.49.0 in Dockerfile)
+meilisearch==0.43.0   # Search engine client (keep matched to meilisearch server v1.60.0 in Dockerfile)
 python-dotenv==1.2.4  # Environment management
 rich==15.0.0          # Progress output of the indexer and the startup check
 PyYAML==6.0.4         # The indexer's metadata (scripts/metadata_extractor.py)
