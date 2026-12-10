@@ -50,7 +50,9 @@ python apple_docs_mcp.py --port 8000
 
 ```bash
 # Pulls the image and starts it; when its Meilisearch is newer than the database's, backs the
-# database up and upgrades it in place first (PULL=0 starts an image already present)
+# database up and upgrades it in place first (PULL=0 starts an image already present). Then
+# waits up to 15 min for the server to answer a search and a tool call, and exits 1 if it
+# doesn't (not while a first index is still being built)
 bash deploy.sh
 ```
 

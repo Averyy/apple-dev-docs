@@ -136,7 +136,9 @@ cp .env.example mcp-server/.env
 
 # Run, and to update later (after git pull): when the image's Meilisearch is newer than the
 # database's, deploy.sh backs the database up and upgrades it in place (a plain
-# `docker compose up -d` can't open an older engine's database)
+# `docker compose up -d` can't open an older engine's database). It then waits up to 15 min
+# for the server to answer searches and exits 1 if it doesn't (not on the first run, while
+# the index is still being built)
 cd mcp-server
 bash deploy.sh
 

@@ -1910,6 +1910,24 @@ class TestHTTPApp(ToolTestCase):
         self.assertFalse(result["isError"])
         self.assertIn(f"Path: `{PATH}`", result["content"][0]["text"])
 
+    def test_deploy_sh_tool_call_is_answered(self) -> None:
+        """Every production deploy fails unless the new container answers the tool call in
+        mcp-server/deploy.sh with 'Search Results' (serves()): sent here as it is written there,
+        a change to the tool, its arguments, the protocol or the reply's heading fails CI, not
+        the deploy."""
+        script = (Path(apple_docs_mcp.__file__).parent / "deploy.sh").read_text()
+        call = script[script.index("CHECK=mcp-call"):script.index("*'Search Results'*")]
+        headers = {name: value for name, value in re.findall(r'-H "([\w-]+): ([^"]*)"', call)
+                   if name != "Authorization"}
+        headers["Host"] = "xdocs.dev"  # ${ALLOWED_HOSTS%%,*} in the container
+        body = re.search(r'-d "(.*)" \\\n', call)
+        assert body is not None
+        self.use_index(page_documents(PATH, ["# URLSession\n\nA URLSession coordinates tasks.\n"],
+                                      title="URLSession", framework="Foundation", kind="class"))
+        reply = self.client().post("/mcp", content=body.group(1).replace('\\"', '"'), headers=headers)
+        self.assertEqual(reply.status_code, 200)
+        self.assertIn("Search Results", reply.text)
+
     def test_no_subscription_streams(self) -> None:
         """The tool list never changes, so a 2026 client is told so and can't open a
         subscriptions/listen stream: each would hold a connection (uvicorn allows 100) and
