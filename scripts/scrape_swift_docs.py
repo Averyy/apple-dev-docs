@@ -41,7 +41,7 @@ from typing import Any, Callable, Dict, List, Optional, Tuple
 from urllib.parse import urljoin
 
 import aiohttp
-import yaml  # type: ignore[import-untyped]  # requirements.txt pins PyYAML without its stubs
+import yaml
 from rich.console import Console
 from rich.progress import Progress, SpinnerColumn, TextColumn, BarColumn
 

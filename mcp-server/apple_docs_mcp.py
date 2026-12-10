@@ -22,6 +22,7 @@ import posixpath
 import secrets
 import time
 import logging
+import math
 import unicodedata
 from collections import defaultdict
 from typing import Annotated, Callable, Dict, List, Optional, Any, Tuple, TypeVar
@@ -41,6 +42,9 @@ logging.basicConfig(
     format='%(asctime)s - %(name)s - %(levelname)s - %(message)s'
 )
 logger = logging.getLogger(__name__)
+# The SDK logs "Terminating session: None" at INFO after every stateless POST: a line with
+# no information that would fill the log files
+logging.getLogger("mcp.server.streamable_http").setLevel(logging.WARNING)
 
 # Import meilisearch
 try:
@@ -49,9 +53,10 @@ except ImportError:
     logger.error("meilisearch not installed. Run: pip install meilisearch")
     sys.exit(1)
 
-# Import FastMCP (standalone package) and MCP types
-from fastmcp import FastMCP
-from fastmcp.exceptions import ToolError
+# The MCP SDK: MCPServer serves the tools
+from mcp.server.mcpserver import MCPServer
+from mcp.server.mcpserver.exceptions import ToolError
+from mcp.server.transport_security import TransportSecuritySettings
 from mcp.types import ToolAnnotations
 
 # =============================================================================
@@ -61,12 +66,12 @@ from mcp.types import ToolAnnotations
 MEILISEARCH_URL = os.getenv("MEILI_HTTP_ADDR", "http://localhost:7700")
 MEILISEARCH_API_KEY = os.getenv("MEILI_SEARCH_KEY", os.getenv("MEILI_MASTER_KEY", ""))
 INDEX_NAME = "apple-docs"
-SERVER_VERSION = "3.5.3"
+SERVER_VERSION = "3.6.0"
 HTTP_PORT = int(os.getenv("HTTP_PORT", "8000"))
 BUILD_TIME = os.getenv("BUILD_TIME", "unknown")
 DOCS_UPDATED = os.getenv("DOCS_UPDATED", "unknown")
 
-# Host header validation (fastmcp 3.x DNS rebinding protection)
+# Host header validation (HostGuard: 421 for any other Host, the DNS rebinding protection)
 # localhost/127.0.0.1/::1 are always allowed; these are additional public hostnames
 _DEFAULT_ALLOWED_HOSTS = "xdocs.dev,www.xdocs.dev"
 ALLOWED_HOSTS = [h.strip() for h in os.getenv("ALLOWED_HOSTS", _DEFAULT_ALLOWED_HOSTS).split(",") if h.strip()]
@@ -77,8 +82,9 @@ if not ALLOWED_HOSTS:
 
 # Rate limiting config
 MCP_API_KEY = os.getenv("MCP_API_KEY", "")
-# Increased from 30 to 60 - Claude Desktop makes rapid tool calls
-RATE_LIMIT_REQUESTS = int(os.getenv("RATE_LIMIT_REQUESTS", "60"))
+# 120 since 3.6.0 (was 60): in 2026-11/12 the refused were a few single addresses, most a
+# little over 60 a minute in bursts; the server sustains far more (see PLATFORM_RATE_LIMIT)
+RATE_LIMIT_REQUESTS = int(os.getenv("RATE_LIMIT_REQUESTS", "120"))
 
 # Claude.ai and ChatGPT call connectors from their own servers, so every one of their users
 # reaches us from a shared pool of published addresses, never their own. An address in
@@ -1594,36 +1600,216 @@ def part_label(hit: Dict[str, Any]) -> str:
 
 
 # =============================================================================
-# FASTMCP SERVER SETUP
+# SHARED WITH PCBPARTS: pcbparts-mcp copies this section byte for byte (its
+# src/pcbparts_mcp/mcpkit.py). Fix it here first, then copy it there.
 # =============================================================================
 
-# Initialize FastMCP with instructions
-mcp = FastMCP(
-    name="apple-docs",
-    version=SERVER_VERSION,  # serverInfo.version (defaults to the fastmcp version)
-    instructions=f"""Read-only search over a copy of Apple's developer documentation, the Human Interface
+import contextlib
+import inspect
+import logging
+import re
+from typing import Any, Callable, Iterable, Iterator
+
+from starlette.datastructures import Headers, MutableHeaders
+from starlette.responses import PlainTextResponse, Response
+from starlette.types import ASGIApp, Message, Receive, Scope, Send
+
+_DOCSTRING_SECTION = re.compile(
+    r"^(Args|Arguments|Parameters|Returns?|Raises|Yields|Notes?|Examples?|Attributes|See Also|Warning|Todo)\s*:\s*$",
+    re.I)
+
+
+def parse_docstring(fn: Callable[..., Any]) -> tuple[str | None, dict[str, str]]:
+    """A tool's description and its arguments' descriptions, from its Google-style docstring:
+    the text before the first section, and each Args entry (continuation lines joined with a
+    newline), as fastmcp 3 published them."""
+    doc = inspect.getdoc(fn)
+    if not doc:
+        return None, {}
+    lines = doc.split("\n")
+    head: list[str] = []
+    i = 0
+    while i < len(lines) and not _DOCSTRING_SECTION.match(lines[i]):
+        head.append(lines[i])
+        i += 1
+    params: dict[str, str] = {}
+    current: str | None = None
+    indent = 0
+    in_args = False
+    for line in lines[i:]:
+        section = _DOCSTRING_SECTION.match(line)
+        if section:
+            in_args = section.group(1).lower() in ("args", "arguments", "parameters")
+            current = None
+            continue
+        if not in_args:
+            continue
+        entry = re.match(r"^\s{2,}(\*{0,2}\w+)(?:\s*\([^)]*\))?\s*:\s*(.*)$", line)
+        if entry and (current is None or len(line) - len(line.lstrip()) <= indent):
+            current = entry.group(1).lstrip("*")
+            indent = len(line) - len(line.lstrip())
+            params[current] = entry.group(2).strip()
+        elif current and line.strip():
+            params[current] += "\n" + line.strip()
+    return "\n".join(head).strip() or None, params
+
+
+@contextlib.contextmanager
+def keep_root_logging() -> Iterator[None]:
+    """Keep the root logger as it is: MCPServer() calls logging.basicConfig (a Rich handler,
+    INFO), which would also make the server's own basicConfig, if it runs later, a no-op."""
+    root = logging.getLogger()
+    level, handlers = root.level, list(root.handlers)
+    try:
+        yield
+    finally:
+        root.handlers[:] = handlers
+        root.setLevel(level)
+
+
+def _bare_host(host: str) -> str:
+    """A Host header's host, lowercased and without its port."""
+    host = host.lower()
+    if host.startswith("["):
+        return host.split("]")[0] + "]"
+    return host.split(":")[0]
+
+
+class HostGuard:
+    """421 on every route for a Host that isn't one of allowed_hosts, localhost, 127.0.0.1 or
+    [::1] (any port). Cors, outside it, answers CORS preflights first, whatever the Host: they
+    serve nothing, and the request that follows gets the 421.
+
+    The Host check is what stops DNS rebinding: a page whose own name an attacker made resolve
+    to this server sends the attacker's name as its Host. Any Origin is accepted: the server is
+    public, with no cookies or sessions, so a page on another site can do nothing a direct
+    caller can't. (The MCP spec's rule to validate Origin protects local servers from DNS
+    rebinding, which the Host check already stops.)"""
+
+    def __init__(self, app: ASGIApp, allowed_hosts: Iterable[str]) -> None:
+        self.app = app
+        self.hosts = {_bare_host(host) for host in [*allowed_hosts, "localhost", "127.0.0.1", "[::1]"]}
+
+    async def __call__(self, scope: Scope, receive: Receive, send: Send) -> None:
+        if scope["type"] == "http" and _bare_host(Headers(scope=scope).get("host", "")) not in self.hosts:
+            await PlainTextResponse("Misdirected Request", status_code=421)(scope, receive, send)
+            return
+        await self.app(scope, receive, send)
+
+
+class NoGetStream:
+    """405 at once for a GET on the MCP path: the server is stateless, so there is no stream to
+    listen to (the SDK would hold an SSE stream open for each GET, one connection each)."""
+
+    def __init__(self, app: ASGIApp, path: str) -> None:
+        self.app = app
+        self.path = path
+
+    async def __call__(self, scope: Scope, receive: Receive, send: Send) -> None:
+        if scope["type"] == "http" and scope["method"] == "GET" and scope["path"] == self.path:
+            await PlainTextResponse("Method Not Allowed", status_code=405,
+                                    headers={"Allow": "POST, DELETE"})(scope, receive, send)
+            return
+        await self.app(scope, receive, send)
+
+
+class Cors:
+    """CORS on the given paths, for MCP clients running in a web page on another site: an
+    OPTIONS preflight gets 204 here, whatever the Host, before anything counts it, and every
+    reply carries the headers, errors included (421, 413, 429), so the page can read them. The
+    headers are set, replacing any the app set, never sent twice. Outermost, so it sees every
+    reply."""
+
+    HEADERS = {
+        "Access-Control-Allow-Origin": "*",  # no credentials are used: a page's own Authorization works with *
+        "Access-Control-Allow-Methods": "POST, GET, DELETE, OPTIONS",
+        # Named one by one: a * here doesn't cover Authorization
+        "Access-Control-Allow-Headers": ("Content-Type, Accept, Authorization, MCP-Protocol-Version, Mcp-Method, "
+                                         "Mcp-Name, Mcp-Session-Id, Last-Event-ID"),
+        "Access-Control-Expose-Headers": "Retry-After, MCP-Protocol-Version, Mcp-Session-Id",
+        "Access-Control-Max-Age": "86400",
+    }
+
+    def __init__(self, app: ASGIApp, paths: Iterable[str]) -> None:
+        self.app = app
+        self.paths = frozenset(paths)
+
+    async def __call__(self, scope: Scope, receive: Receive, send: Send) -> None:
+        if scope["type"] != "http" or scope["path"] not in self.paths:
+            await self.app(scope, receive, send)
+            return
+        if scope["method"] == "OPTIONS":
+            await Response(status_code=204, headers=self.HEADERS)(scope, receive, send)
+            return
+
+        async def send_with_headers(message: Message) -> None:
+            if message["type"] == "http.response.start":
+                headers = MutableHeaders(scope=message)
+                for name, value in self.HEADERS.items():
+                    headers[name] = value
+            await send(message)
+
+        await self.app(scope, receive, send_with_headers)
+
+
+# =============================================================================
+# END OF THE SECTION SHARED WITH PCBPARTS
+# =============================================================================
+
+
+# =============================================================================
+# MCP SERVER SETUP
+# =============================================================================
+
+# Unexpected exceptions reach clients only as "Error executing tool <name>" (the SDK masks
+# them); the details stay in the server log. ToolError messages are sent after that prefix.
+with keep_root_logging():
+    mcp = MCPServer(
+        name="apple-docs",
+        version=SERVER_VERSION,  # serverInfo.version
+        # The tool list never changes: no 2026 subscriptions/listen streams (each would hold a
+        # connection against uvicorn's limit_concurrency, like a GET stream, and carry nothing)
+        subscriptions=False,
+        instructions=f"""Read-only search over a copy of Apple's developer documentation, the Human Interface
 Guidelines, the Swift docs and other Apple open-source documentation, refreshed twice a week.
 No authentication. Rate limit: {RATE_LIMIT_REQUESTS} requests per minute per IP address ({PLATFORM_RATE_LIMIT} for
 the published addresses Claude and ChatGPT call connectors from).""",
-    # Unexpected exceptions reach clients as a generic isError result; the
-    # details stay in the server log. ToolError messages are sent as written.
-    mask_error_details=True,
-)
+    )
+
+_ToolFn = TypeVar("_ToolFn", bound=Callable[..., str])
+
+
+def tool(annotations: ToolAnnotations) -> Callable[[_ToolFn], _ToolFn]:
+    """Register fn as a tool as fastmcp 3 did: its description and its arguments'
+    descriptions from its docstring (parse_docstring), text-only replies, and an unknown
+    argument rejected (an AI that misspells a filter must not get unfiltered results)."""
+    def register(fn: _ToolFn) -> _ToolFn:
+        description, params = parse_docstring(fn)
+        for name, text in params.items():
+            fn.__annotations__[name] = Annotated[fn.__annotations__[name], Field(description=text)]
+        # Private API, safe under the exact mcp pin: the public add_tool returns nothing
+        registered = mcp._tool_manager.add_tool(
+            fn, title=annotations.title, description=description, annotations=annotations,
+            structured_output=False)
+        model = registered.fn_metadata.arg_model
+        model.model_config["extra"] = "forbid"
+        model.model_rebuild(force=True)
+        registered.parameters = model.model_json_schema(by_alias=True)  # additionalProperties: false
+        return fn
+    return register
+
 
 # =============================================================================
 # MCP TOOLS
 # =============================================================================
 
-@mcp.tool(
-    annotations=ToolAnnotations(
-        title="Search Apple Documentation",
-        readOnlyHint=True,
-        destructiveHint=False,
-        idempotentHint=True,
-        openWorldHint=False,
-    ),
-    output_schema=None,  # text only; a str return would otherwise be sent twice
-)
+@tool(ToolAnnotations(
+    title="Search Apple Documentation",
+    read_only_hint=True,
+    destructive_hint=False,
+    idempotent_hint=True,
+    open_world_hint=False,
+))
 def search_apple_docs(
     query: Annotated[str, Field(max_length=256)],
     framework: Annotated[str, Field(max_length=100)] = "",
@@ -1954,16 +2140,13 @@ def _build_no_results_response(query: str, framework: str, platform: str, has_wi
     return "\n".join(lines)
 
 
-@mcp.tool(
-    annotations=ToolAnnotations(
-        title="Expand Documentation Result",
-        readOnlyHint=True,
-        destructiveHint=False,
-        idempotentHint=True,
-        openWorldHint=False,
-    ),
-    output_schema=None,  # text only; a str return would otherwise be sent twice
-)
+@tool(ToolAnnotations(
+    title="Expand Documentation Result",
+    read_only_hint=True,
+    destructive_hint=False,
+    idempotent_hint=True,
+    open_world_hint=False,
+))
 def expand_result(
     file_path: Annotated[str, Field(max_length=1024)],
     sections: Optional[Annotated[List[Annotated[str, Field(max_length=64)]], Field(max_length=20)]] = None,
@@ -2158,16 +2341,13 @@ def expand_result(
     return text
 
 
-@mcp.tool(
-    annotations=ToolAnnotations(
-        title="List Apple Frameworks",
-        readOnlyHint=True,
-        destructiveHint=False,
-        idempotentHint=True,
-        openWorldHint=False,
-    ),
-    output_schema=None,  # text only; a str return would otherwise be sent twice
-)
+@tool(ToolAnnotations(
+    title="List Apple Frameworks",
+    read_only_hint=True,
+    destructive_hint=False,
+    idempotent_hint=True,
+    open_world_hint=False,
+))
 def list_frameworks(query: Annotated[str, Field(max_length=256)] = "") -> str:
     """List available Apple frameworks with document counts.
 
@@ -2206,16 +2386,13 @@ def list_frameworks(query: Annotated[str, Field(max_length=256)] = "") -> str:
     return "\n".join(output)
 
 
-@mcp.tool(
-    annotations=ToolAnnotations(
-        title="Server Version",
-        readOnlyHint=True,
-        destructiveHint=False,
-        idempotentHint=True,
-        openWorldHint=False,
-    ),
-    output_schema=None,  # text only; a str return would otherwise be sent twice
-)
+@tool(ToolAnnotations(
+    title="Server Version",
+    read_only_hint=True,
+    destructive_hint=False,
+    idempotent_hint=True,
+    open_world_hint=False,
+))
 def get_version() -> str:
     """Get server version and status.
 
@@ -2245,6 +2422,7 @@ def get_version() -> str:
 # RATE LIMITING MIDDLEWARE
 # =============================================================================
 
+from starlette.applications import Starlette
 from starlette.middleware.base import BaseHTTPMiddleware, RequestResponseEndpoint
 from starlette.requests import Request
 from starlette.responses import JSONResponse as StarletteJSONResponse, Response
@@ -2371,7 +2549,10 @@ class RateLimitMiddleware(BaseHTTPMiddleware):
         self._limits.clear()
         self._last_cleanup = now
 
-    def _check_rate_limit(self, client_ip: str) -> bool:
+    def _check_rate_limit(self, client_ip: str) -> int:
+        """0 if client_ip may make a request now (and counts it), else the whole seconds
+        until its window has room again: when the request that fills its limit leaves the
+        window (refused requests aren't counted, so waiting that long always succeeds)."""
         now = time.time()
         window_start = now - 60
 
@@ -2384,15 +2565,20 @@ class RateLimitMiddleware(BaseHTTPMiddleware):
             t for t in self.request_counts[client_ip] if t > window_start
         ]
 
-        if len(self.request_counts[client_ip]) >= self._limit_for(client_ip):
-            return True
+        timestamps = self.request_counts[client_ip]
+        limit = self._limit_for(client_ip)
+        if len(timestamps) >= limit:
+            if limit <= 0:  # no request is ever allowed (API key only): the window never has room
+                return 60
+            return max(1, math.ceil(timestamps[-limit] + 60 - now))
 
-        self.request_counts[client_ip].append(now)
-        return False
+        timestamps.append(now)
+        return 0
 
     async def dispatch(self, request: Request, call_next: RequestResponseEndpoint) -> Response:
-        # Skip for health checks
-        if request.url.path == "/health":
+        # Health checks, and every method but POST: only a POST carries an MCP message
+        # (a GET /mcp is answered 405, a DELETE ends no session in stateless mode)
+        if request.url.path == "/health" or request.method != "POST":
             return await call_next(request)
 
         # Authenticated requests bypass rate limit
@@ -2400,7 +2586,8 @@ class RateLimitMiddleware(BaseHTTPMiddleware):
             return await call_next(request)
 
         client_ip = self._get_client_ip(request)
-        if self._check_rate_limit(client_ip):
+        wait = self._check_rate_limit(client_ip)
+        if wait:
             # Log rate limit hits for debugging
             logger.warning(f"Rate limit exceeded for {client_ip}: {len(self.request_counts[client_ip])} requests in last minute")
             return StarletteJSONResponse(
@@ -2408,9 +2595,9 @@ class RateLimitMiddleware(BaseHTTPMiddleware):
                 content={
                     "error": "Rate limit exceeded",
                     "message": f"Limit: {self._limit_for(client_ip)}/minute. Use API key to bypass.",
-                    "retry_after": 60
+                    "retry_after": wait
                 },
-                headers={"Retry-After": "60"}
+                headers={"Retry-After": str(wait)}
             )
 
         return await call_next(request)
@@ -2420,7 +2607,7 @@ class RateLimitMiddleware(BaseHTTPMiddleware):
 # CUSTOM ROUTES
 # =============================================================================
 
-@mcp.custom_route("/health", methods=["GET"])
+@mcp.custom_route("/health", methods=["GET"])  # type: ignore[untyped-decorator]  # the SDK leaves it unannotated
 async def health_check(request: Request) -> Response:
     """Health check endpoint with stats and indexing progress."""
     from starlette.responses import JSONResponse
@@ -2527,18 +2714,48 @@ async def health_check(request: Request) -> Response:
 
     # Return appropriate HTTP status code
     http_status = 200 if status == "healthy" else 503
-    return JSONResponse(response_data, status_code=http_status, headers={"Access-Control-Allow-Origin": "*"})
+    return JSONResponse(response_data, status_code=http_status)  # Cors adds the CORS headers
 
 
 # =============================================================================
 # MAIN ENTRY POINT
 # =============================================================================
 
+def create_app() -> Starlette:
+    """The server's ASGI app: the MCP endpoint at /mcp and /health, behind the rate limiter
+    and the Host check (main() serves it; tests drive it directly)."""
+    platform_networks = load_platform_networks(PLATFORM_CIDRS, OPENAI_RANGES_FILE)
+    logger.info(f"Rate limit: {RATE_LIMIT_REQUESTS}/min per address, {PLATFORM_RATE_LIMIT}/min for "
+                f"{len(platform_networks)} platform networks (bypass with API key)")
+    logger.info(f"Allowed hosts: {ALLOWED_HOSTS} (+ localhost)")
+
+    app = mcp.streamable_http_app(
+        streamable_http_path="/mcp",
+        stateless_http=True,  # Stateless for HTTP scalability
+        # The SDK's own Host check is off: HostGuard checks every route, /health included. Left
+        # on, the SDK would assume host="127.0.0.1" and answer 421 to Host: xdocs.dev
+        transport_security=TransportSecuritySettings(enable_dns_rebinding_protection=False),
+    )
+    # Starlette puts the last one added outermost. From the outside in: CORS (answers
+    # preflights before anything counts them; its headers go on every reply), the Host
+    # check (requests it refuses are never counted), the rate limiter, the GET 405
+    app.add_middleware(NoGetStream, path="/mcp")
+    app.add_middleware(
+        RateLimitMiddleware,
+        requests_per_minute=RATE_LIMIT_REQUESTS,
+        api_key=MCP_API_KEY,
+        platform_requests_per_minute=PLATFORM_RATE_LIMIT,
+        platform_networks=tuple(platform_networks),
+    )
+    app.add_middleware(HostGuard, allowed_hosts=ALLOWED_HOSTS)
+    app.add_middleware(Cors, paths=("/mcp", "/health"))
+    return app
+
+
 def main() -> None:
     """Main entry point."""
     import argparse
     import uvicorn
-    from starlette.middleware import Middleware
 
     parser = argparse.ArgumentParser(description="Apple Docs MCP Server")
     parser.add_argument("--host", default="0.0.0.0")
@@ -2552,31 +2769,7 @@ def main() -> None:
         logger.error("Meilisearch connection failed")
 
     logger.info(f"HTTP mode: http://0.0.0.0:{args.port}/mcp")
-    platform_networks = load_platform_networks(PLATFORM_CIDRS, OPENAI_RANGES_FILE)
-    logger.info(f"Rate limit: {RATE_LIMIT_REQUESTS}/min per address, {PLATFORM_RATE_LIMIT}/min for "
-                f"{len(platform_networks)} platform networks (bypass with API key)")
-
-    # Create middleware list with rate limiting
-    middleware = [
-        Middleware(
-            RateLimitMiddleware,
-            requests_per_minute=RATE_LIMIT_REQUESTS,
-            api_key=MCP_API_KEY,
-            platform_requests_per_minute=PLATFORM_RATE_LIMIT,
-            platform_networks=tuple(platform_networks),
-        )
-    ]
-
-    logger.info(f"Allowed hosts: {ALLOWED_HOSTS} (+ localhost)")
-
-    # Create ASGI app with middleware attached
-    app = mcp.http_app(
-        path="/mcp",
-        middleware=middleware,
-        transport="streamable-http",
-        stateless_http=True,  # Stateless for HTTP scalability
-        allowed_hosts=ALLOWED_HOSTS,  # fastmcp 3.x rejects unknown Host headers with 421
-    )
+    app = create_app()
 
     # Run with uvicorn
     # limit_concurrency: max concurrent connections

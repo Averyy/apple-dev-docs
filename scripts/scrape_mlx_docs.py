@@ -32,8 +32,8 @@ parameter list) keeps them.
 
 The Sphinx pages and web pages are fetched with wafer-py, one at a time so
 its per-host rate limit spaces them, with its retries; so this script needs
-Python 3.12 and requirements-scrape.txt on top of requirements.txt (the
-scheduled scrape workflow installs both). The GitHub fetches use aiohttp,
+requirements-scrape.txt on top of requirements.txt (the scheduled scrape
+workflow installs both). The GitHub fetches use aiohttp,
 with retries.
 
 Failures follow the policy shared with the HIG and Swift scrapers
@@ -1320,7 +1320,10 @@ def extract_links(html: str, url: str, source: SphinxDocSource) -> List[str]:
     soup = BeautifulSoup(html, 'html.parser')
     links = []
     for a in soup.find_all('a', href=True):
-        link = normalize_link(url, a['href'], source)
+        href = a['href']
+        if not isinstance(href, str):  # bs4 types attributes as possibly multi-valued; href never is
+            continue
+        link = normalize_link(url, href, source)
         if link is not None:
             links.append(link)
     return links

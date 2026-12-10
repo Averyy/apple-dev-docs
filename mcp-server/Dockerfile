@@ -2,7 +2,7 @@
 # All-in-one container with Meilisearch search engine and MCP server
 
 # Server version - update this when releasing new versions
-ARG SERVER_VERSION=3.5.3
+ARG SERVER_VERSION=3.6.0
 # Build timestamps (set by CI/CD)
 ARG BUILD_TIME=unknown
 ARG DOCS_UPDATED=unknown
@@ -11,7 +11,7 @@ ARG DOCS_UPDATED=unknown
 ARG DOC_FILE_COUNT
 
 # Stage 1: Builder
-FROM python:3.11-slim AS builder
+FROM python:3.14-slim AS builder
 
 # Install build dependencies
 RUN apt-get update && apt-get install -y \
@@ -22,17 +22,17 @@ RUN apt-get update && apt-get install -y \
 # Create app directory
 WORKDIR /app
 
-# Copy requirements first for better caching
+# Copy requirements first for better caching. Only the server's file: everything the
+# container runs imports only these (the root requirements.txt holds the scrapers' and
+# the dev tools' packages)
 COPY mcp-server/requirements.txt mcp-requirements.txt
-COPY requirements.txt main-requirements.txt
-RUN pip install --user --no-cache-dir -r mcp-requirements.txt && \
-    pip install --user --no-cache-dir -r main-requirements.txt
+RUN pip install --user --no-cache-dir -r mcp-requirements.txt
 
 # Stage 2: Runtime
-FROM python:3.11-slim
+FROM python:3.14-slim
 
 # Re-declare ARGs after FROM to make them available in this stage
-ARG SERVER_VERSION=3.5.3
+ARG SERVER_VERSION=3.6.0
 ARG BUILD_TIME=unknown
 ARG DOCS_UPDATED=unknown
 ARG DOC_FILE_COUNT
@@ -119,9 +119,9 @@ ENV MEILI_HTTP_ADDR=http://localhost:7700
 ENV MEILI_DB_PATH=/data/meilisearch
 # Rate limiting (requests per minute): per address, and per address of the AI platforms'
 # published connector ranges (Claude, ChatGPT), which carry all their users' traffic
-ENV RATE_LIMIT_REQUESTS=60
+ENV RATE_LIMIT_REQUESTS=120
 ENV PLATFORM_RATE_LIMIT=1000
-# Public hostnames accepted by fastmcp's Host header guard (localhost always allowed)
+# Public hostnames accepted by the server's Host check (HostGuard; localhost always allowed)
 ENV ALLOWED_HOSTS=xdocs.dev,www.xdocs.dev
 # Default timezone to US Eastern (EST/EDT)
 ENV TZ=America/New_York

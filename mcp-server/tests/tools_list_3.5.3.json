@@ -1,0 +1,185 @@
+[
+ {
+  "_meta": {
+   "fastmcp": {
+    "tags": []
+   }
+  },
+  "annotations": {
+   "destructiveHint": false,
+   "idempotentHint": true,
+   "openWorldHint": false,
+   "readOnlyHint": true,
+   "title": "Search Apple Documentation"
+  },
+  "description": "Search Apple Developer Documentation.\n\nWith summary_mode=true each result is its title, framework, path, link and a short\nsummary instead of its content; expand_result returns a page's full text.\n\nReturns one result per page. A result from a long page shows which part of it matched\n(e.g. 'Part 3 of 6'): expand_result with that part reads the page from there.",
+  "inputSchema": {
+   "additionalProperties": false,
+   "properties": {
+    "framework": {
+     "default": "",
+     "description": "Only return results from this framework (e.g., 'SwiftUI', 'UIKit', 'CarPlay')",
+     "maxLength": 100,
+     "type": "string"
+    },
+    "limit": {
+     "default": 10,
+     "description": "Number of results (1-20, default: 10)",
+     "type": "integer"
+    },
+    "offset": {
+     "default": 0,
+     "description": "Skip N results for pagination",
+     "type": "integer"
+    },
+    "platform": {
+     "default": "all",
+     "description": "Filter by platform: 'ios', 'ipados', 'macos', 'mac catalyst', 'tvos', 'watchos',\n'visionos', or 'all'",
+     "maxLength": 100,
+     "type": "string"
+    },
+    "query": {
+     "description": "Search query (e.g., 'Button', 'async await', 'NavigationStack', or a question).\nWildcards: '*' matches any characters and '?' one character in single-word queries\n(e.g., 'UIView*', 'UI*Controller', 'Button?'), ignoring case, names in the pattern's\ncase first (unless it is all lowercase). A pattern is matched against the top\nmatches for its literal text and, when it starts with 2+ literal characters, every\nAPI name starting with them (the first 10,000 when there are more); the results say\nwhen either was cut",
+     "maxLength": 256,
+     "type": "string"
+    },
+    "relevance_threshold": {
+     "default": 0.0,
+     "description": "Minimum relevance score (0.0-1.0)",
+     "type": "number"
+    },
+    "strict_framework": {
+     "default": false,
+     "description": "Deprecated, no effect (framework always filters); accepted for older clients",
+     "type": "boolean"
+    },
+    "summary_mode": {
+     "default": false,
+     "description": "Return condensed summaries instead of full content",
+     "type": "boolean"
+    },
+    "token_budget": {
+     "default": 5000,
+     "description": "Response size limit in tokens (1000-25000, default: 5000)",
+     "type": "integer"
+    }
+   },
+   "required": [
+    "query"
+   ],
+   "type": "object"
+  },
+  "name": "search_apple_docs",
+  "title": "Search Apple Documentation"
+ },
+ {
+  "_meta": {
+   "fastmcp": {
+    "tags": []
+   }
+  },
+  "annotations": {
+   "destructiveHint": false,
+   "idempotentHint": true,
+   "openWorldHint": false,
+   "readOnlyHint": true,
+   "title": "Expand Documentation Result"
+  },
+  "description": "Get full documentation for a symbol or file.\n\nA page too long for one response comes in parts: a reply holds as many whole parts\nas fit and ends with which ones (e.g. 'Parts 1-4 of 12 of `<path>`') and the part\nto pass with that path for the rest (part=5).",
+  "inputSchema": {
+   "additionalProperties": false,
+   "properties": {
+    "file_path": {
+     "description": "Symbol name (e.g., 'Button') or file path from search results",
+     "maxLength": 1024,
+     "type": "string"
+    },
+    "framework": {
+     "default": "",
+     "description": "Framework to look a symbol up in (e.g., 'SwiftUI'); use it for names that exist\nin many frameworks, like 'List', 'Text' or 'View'. Ignored for file paths",
+     "maxLength": 100,
+     "type": "string"
+    },
+    "part": {
+     "default": 0,
+     "description": "Part of a long page to start from, from 1 (a search result from a long page shows\nits part, e.g. 'Part 3 of 6'); the reply holds it and as many of the next parts as\nfit. Default 0: the whole page if it fits in one response, else from part 1",
+     "type": "integer"
+    },
+    "sections": {
+     "anyOf": [
+      {
+       "items": {
+        "maxLength": 64,
+        "type": "string"
+       },
+       "maxItems": 20,
+       "type": "array"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "description": "Specific sections to include (e.g., ['overview', 'declaration']), taken from the\nwhole page (part is ignored); a name the page has no section for is reported with\nthe names it has"
+    }
+   },
+   "required": [
+    "file_path"
+   ],
+   "type": "object"
+  },
+  "name": "expand_result",
+  "title": "Expand Documentation Result"
+ },
+ {
+  "_meta": {
+   "fastmcp": {
+    "tags": []
+   }
+  },
+  "annotations": {
+   "destructiveHint": false,
+   "idempotentHint": true,
+   "openWorldHint": false,
+   "readOnlyHint": true,
+   "title": "List Apple Frameworks"
+  },
+  "description": "List available Apple frameworks with document counts.",
+  "inputSchema": {
+   "additionalProperties": false,
+   "properties": {
+    "query": {
+     "default": "",
+     "description": "Optional filter to search framework names (e.g., 'UI', 'Core')",
+     "maxLength": 256,
+     "type": "string"
+    }
+   },
+   "type": "object"
+  },
+  "name": "list_frameworks",
+  "title": "List Apple Frameworks"
+ },
+ {
+  "_meta": {
+   "fastmcp": {
+    "tags": []
+   }
+  },
+  "annotations": {
+   "destructiveHint": false,
+   "idempotentHint": true,
+   "openWorldHint": false,
+   "readOnlyHint": true,
+   "title": "Server Version"
+  },
+  "description": "Get server version and status.\n\nReturns:\n    Version info and Meilisearch status",
+  "inputSchema": {
+   "additionalProperties": false,
+   "properties": {},
+   "type": "object"
+  },
+  "name": "get_version",
+  "title": "Server Version"
+ }
+]

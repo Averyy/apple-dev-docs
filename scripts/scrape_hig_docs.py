@@ -288,7 +288,7 @@ class HIGDocsScraper:
         self.hashes[url] = {
             'hash': self._compute_hash(content),
             'file_path': str(file_path),
-            # Naive UTC, as utcnow() wrote it (deprecated on the scrape workflow's Python 3.12)
+            # Naive UTC, as utcnow() wrote it (deprecated since Python 3.12)
             'last_updated': datetime.now(timezone.utc).replace(tzinfo=None).isoformat()
         }
         self.hashes_modified = True

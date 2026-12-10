@@ -99,6 +99,8 @@ TODO_VPS_MIGRATION.md
 .codex-dobby/
 # Claude Code agent memory
 .claude/agent-memory/
+# Local test tools (untracked by design)
+local-tools/
 
 # Scraped docs are never ignored: generic patterns above (build/, profile_*)
 # must not drop documentation pages. Keep these last. Junk files (.DS_Store,

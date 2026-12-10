@@ -13,7 +13,7 @@ fi
 
 # Check optional API key (for rate limit bypass)
 if [ -z "$MCP_API_KEY" ]; then
-    echo "ℹ️  Note: MCP_API_KEY not set - all requests subject to rate limiting (${RATE_LIMIT_REQUESTS:-60}/min)"
+    echo "ℹ️  Note: MCP_API_KEY not set - all requests subject to rate limiting (${RATE_LIMIT_REQUESTS:-120}/min)"
     echo "   Set MCP_API_KEY to enable authenticated access that bypasses rate limits"
 fi
 
@@ -78,7 +78,7 @@ echo "  - Meilisearch URL: ${MEILI_HTTP_ADDR:-http://localhost:7700}"
 if [ -n "$MCP_API_KEY" ]; then
     echo "  - Rate Limiting: Enabled (API key bypasses limits)"
 else
-    echo "  - Rate Limiting: Enabled (30 req/min per IP)"
+    echo "  - Rate Limiting: Enabled (${RATE_LIMIT_REQUESTS:-120} MCP requests/min per IP)"
 fi
 echo ""
 

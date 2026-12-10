@@ -1,11 +1,11 @@
 [tool.black]
 line-length = 88
-target-version = ['py311']
+target-version = ['py314']
 include = '\.pyi?$'
 
 [tool.ruff]
 line-length = 88
-target-version = "py311"
+target-version = "py314"
 select = [
     "E",  # pycodestyle errors
     "W",  # pycodestyle warnings
@@ -18,7 +18,7 @@ select = [
 ignore = []
 
 [tool.mypy]
-python_version = "3.11"
+python_version = "3.14"
 warn_return_any = true
 warn_unused_configs = true
 disallow_untyped_defs = true
@@ -43,6 +43,7 @@ addopts = [
     "--asyncio-mode=auto"
 ]
 testpaths = ["tests"]
+asyncio_default_fixture_loop_scope = "function"
 python_files = "test_*.py"
 python_classes = "Test*"
 python_functions = "test_*"

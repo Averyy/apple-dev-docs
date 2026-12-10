@@ -3,8 +3,8 @@
 
 Each test runs the real scraper (wafer for the Sphinx pages, aiohttp for
 GitHub) against a local fake upstream (fake_upstream.py), in a temporary
-docs dir and hash file. wafer needs Python 3.12 and requirements-scrape.txt
-(the scrape workflow's environment); elsewhere these tests are skipped.
+docs dir and hash file. wafer needs requirements-scrape.txt (installed by the
+scrape workflow and by the dev venv, CLAUDE.md); without it these tests are skipped.
 
 The config: Sphinx "Lib" (output Lib), "Lib-Data" (Lib/lib-data, nested in
 Lib) and "tools" (its own top-level dir, like coremltools); GitHub "lib-lm"
@@ -21,7 +21,7 @@ from typing import Any, AsyncIterator, Dict, List, Set
 
 import pytest
 
-pytest.importorskip("wafer", reason="needs wafer-py: Python 3.12 + requirements-scrape.txt (CLAUDE.md, .venv-scrape)")
+pytest.importorskip("wafer", reason="needs wafer-py: requirements-scrape.txt (CLAUDE.md)")
 
 import scrape_mlx_docs  # noqa: E402
 import utilities.source_policy as source_policy  # noqa: E402
