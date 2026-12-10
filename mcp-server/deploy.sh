@@ -8,14 +8,16 @@
 # Meilisearch is newer than the database's (its VERSION file), the deploy first copies the
 # database to a labelled backup volume, with the container stopped, then starts the new image
 # with MEILI_UPGRADE_DB=true (in the new container's environment until the next deploy
-# recreates it), which upgrades the database in place. Once the new container serves searches
-# and no upgrade task is unfinished or failed, it deletes the backups, never the volume compose
-# mounts nor one a container uses. If the copy fails, the old container starts again and
-# nothing is upgraded. If the new container doesn't serve, the deploy fails and keeps the
-# backup for a rollback by hand (CLAUDE.md, Meilisearch volume), until a later deploy finds the
-# container serving with its upgrade succeeded. An image whose engine is older than the
-# database's can't open it: that deploy is refused before anything is stopped (a rollback by
-# hand points docker-compose.yml at another volume).
+# recreates it), which upgrades the database in place. Every deploy then waits until the new
+# container serves (/health, a search, a real MCP tool call, no upgrade task unfinished or
+# failed) and fails if it doesn't, except on a new database (no volume, no VERSION, or no live
+# index yet), whose index takes longer to build. Once it serves, the deploy deletes the backups,
+# never the volume compose mounts nor one a container uses. If the copy
+# fails, the old container starts again and nothing is upgraded. If the new container doesn't
+# serve, the deploy fails and keeps the backup for a rollback by hand (CLAUDE.md, Meilisearch
+# volume), until a later deploy finds the container serving with its upgrade succeeded. An
+# image whose engine is older than the database's can't open it: that deploy is refused before
+# anything is stopped (a rollback by hand points docker-compose.yml at another volume).
 #
 # Prints versions and sizes only.
 set -euo pipefail
@@ -77,18 +79,23 @@ restart_old() {
 gib() { awk -v k="$1" 'BEGIN { printf "%.1f", k / 1048576 }'; }
 
 # Whether the new container serves: /health answers healthy or indexing (a live index just
-# updated), a search returns a hit, no upgrade task is unfinished or failed, and after this
-# deploy's upgrade its task succeeded. (Meilisearch writes the new VERSION as it starts,
-# before the upgrade runs, so VERSION proves nothing.)
+# updated), a search returns a hit, no upgrade task is unfinished or failed, after this
+# deploy's upgrade its task succeeded, and the MCP server answers a real tool call.
+# (Meilisearch writes the new VERSION as it starts, before the upgrade runs, so VERSION proves
+# nothing.) CHECK names the check that didn't pass, for the log.
+CHECK=""
 serves() {
     local upgraded=$1 reply
+    CHECK=health
     reply=$(docker exec "$CONTAINER" sh -c \
         'curl -s -m 5 -H "Host: ${ALLOWED_HOSTS%%,*}" "localhost:${HTTP_PORT:-8000}/health"' 2>/dev/null) || return 1
     case "$reply" in *'"status":"healthy"'*|*'"status":"indexing"'*) ;; *) return 1 ;; esac
+    CHECK=search
     reply=$(docker exec "$CONTAINER" sh -c 'curl -s -m 10 -X POST -H "Authorization: Bearer $MEILI_MASTER_KEY" \
         -H "Content-Type: application/json" -d "{\"q\": \"URLSession\", \"limit\": 1}" \
         localhost:7700/indexes/apple-docs/search' 2>/dev/null) || return 1
     case "$reply" in *'"hits":[{'*) ;; *) return 1 ;; esac
+    CHECK=upgrade-task
     reply=$(docker exec "$CONTAINER" sh -c 'curl -s -m 5 -H "Authorization: Bearer $MEILI_MASTER_KEY" \
         "localhost:7700/tasks?types=upgradeDatabase&statuses=enqueued,processing,failed&limit=1"' 2>/dev/null) || return 1
     case "$reply" in *'"results":[]'*) ;; *) return 1 ;; esac
@@ -97,6 +104,18 @@ serves() {
             "localhost:7700/tasks?types=upgradeDatabase&limit=1"' 2>/dev/null) || return 1
         case "$reply" in *'"status":"succeeded"'*) ;; *) return 1 ;; esac
     fi
+    # The MCP server answers a real tool call (a 2026-07-28 search_apple_docs; with the API key
+    # when one is set, which the rate limiter doesn't count). test_mcp_server_unit.py sends this
+    # very call to the app (test_deploy_sh_tool_call_is_answered): keep them matched
+    CHECK=mcp-call
+    reply=$(docker exec "$CONTAINER" sh -c 'set --; [ -n "$MCP_API_KEY" ] && set -- -H "Authorization: Bearer $MCP_API_KEY"
+        curl -s -m 20 -X POST -H "Host: ${ALLOWED_HOSTS%%,*}" -H "Content-Type: application/json" \
+            -H "Accept: application/json, text/event-stream" -H "MCP-Protocol-Version: 2026-07-28" \
+            -H "Mcp-Method: tools/call" -H "Mcp-Name: search_apple_docs" "$@" \
+            -d "{\"jsonrpc\": \"2.0\", \"id\": 1, \"method\": \"tools/call\", \"params\": {\"name\": \"search_apple_docs\", \"arguments\": {\"query\": \"URLSession\", \"limit\": 1}, \"_meta\": {\"io.modelcontextprotocol/protocolVersion\": \"2026-07-28\", \"io.modelcontextprotocol/clientCapabilities\": {}, \"io.modelcontextprotocol/clientInfo\": {\"name\": \"deploy\", \"version\": \"1\"}}}}" \
+            "localhost:${HTTP_PORT:-8000}/mcp"' 2>/dev/null) || return 1
+    case "$reply" in *'Search Results'*) ;; *) return 1 ;; esac
+    CHECK=""
 }
 
 if [ "$PULL" = 1 ]; then
@@ -128,10 +147,22 @@ if [ -z "$VOLUME" ]; then
         "$CONTAINER" 2>/dev/null || true)
 fi
 RUNNING=$(docker inspect -f '{{.State.Running}}' "$CONTAINER" 2>/dev/null || echo false)
+# A new database (no volume yet or no VERSION file; or, found once the new container answers, no
+# live index yet: its first build still running) has nothing to back up, and the deploy doesn't
+# wait for its index
 OLD=""
+NEWDB=false
 # (a docker run on a missing volume would create it)
 if [ -n "$VOLUME" ] && docker volume inspect "$VOLUME" >/dev/null 2>&1; then
-    OLD=$(docker run --rm --entrypoint cat -v "$VOLUME:/db:ro" "$IMAGE" /db/VERSION 2>/dev/null || true)
+    PROBE=$(docker run --rm --entrypoint sh -v "$VOLUME:/db:ro" "$IMAGE" \
+        -c 'if [ -f /db/VERSION ]; then cat /db/VERSION; else echo none; fi' 2>/dev/null || true)
+    case "$PROBE" in
+        '') log "couldn't read the database's version on $VOLUME: nothing was stopped"; exit 1 ;;
+        none) NEWDB=true ;;
+        *) OLD=$PROBE ;;
+    esac
+else
+    NEWDB=true
 fi
 log "image Meilisearch $NEW, database ${OLD:-none} (${VOLUME:-no volume yet})"
 
@@ -195,14 +226,29 @@ if ! MEILI_UPGRADE_DB=$UPGRADE docker compose up -d --remove-orphans --force-rec
 fi
 trap - EXIT
 
-# Nothing to wait for on a deploy that upgraded nothing and has no backup to delete
-if [ "$UPGRADE" = false ] && [ -z "$(deletable_backups)" ]; then
+# Every deploy waits until the new container serves, so a broken image fails the deploy. Not a
+# new database: building the index from scratch takes longer than LIVE_TIMEOUT (/health answers
+# 503 until it is renamed in); its backups, if any, are kept
+if [ "$NEWDB" = true ]; then
+    log "a new database (no live index yet): not waiting for its index to be built$( [ -n "$(backups)" ] && echo "; kept the backups $(backups | tr '\n' ' ')" || true)"
     exit 0
 fi
+log "waiting up to ${LIVE_TIMEOUT}s for the new container to serve"
 deadline=$((SECONDS + LIVE_TIMEOUT))
 until serves "$UPGRADE"; do
+    # The volume this container mounts has no live index yet (404; 000 while Meilisearch starts)
+    if [ "$(docker exec "$CONTAINER" sh -c \
+            'curl -s -m 5 -o /dev/null -w "%{http_code}" -H "Authorization: Bearer $MEILI_MASTER_KEY" localhost:7700/indexes/apple-docs' \
+            2>/dev/null || true)" = 404 ]; then
+        log "no live index yet (its first build is running): not waiting for it$( [ -n "$(backups)" ] && echo "; kept the backups $(backups | tr '\n' ' ')" || true)"
+        exit 0
+    fi
     if [ "$SECONDS" -ge "$deadline" ]; then
-        log "the new container doesn't serve searches, or its database upgrade isn't done, after ${LIVE_TIMEOUT}s: kept the backups $(backups | tr '\n' ' ')for a rollback by hand"
+        if [ "$UPGRADE" = true ] || [ -n "$(backups)" ]; then
+            log "the new container doesn't serve (failed check: $CHECK), or its database upgrade isn't done, after ${LIVE_TIMEOUT}s: deploy failed; kept the backups $(backups | tr '\n' ' ')for a rollback by hand"
+        else
+            log "the new container doesn't serve after ${LIVE_TIMEOUT}s (failed check: $CHECK): deploy failed"
+        fi
         exit 1
     fi
     sleep 5
