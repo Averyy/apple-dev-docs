@@ -78,7 +78,7 @@ echo "  - Meilisearch URL: ${MEILI_HTTP_ADDR:-http://localhost:7700}"
 if [ -n "$MCP_API_KEY" ]; then
     echo "  - Rate Limiting: Enabled (API key bypasses limits)"
 else
-    echo "  - Rate Limiting: Enabled (30 req/min per IP)"
+    echo "  - Rate Limiting: Enabled (${RATE_LIMIT_REQUESTS:-120} MCP requests/min per IP)"
 fi
 echo ""
 

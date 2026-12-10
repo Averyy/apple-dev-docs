@@ -145,8 +145,9 @@ docker compose up -d
 ### Local Development
 
 ```bash
-# Install dependencies
-pip install -r mcp-server/requirements.txt
+# Install dependencies (Python 3.14.5 or newer)
+uv venv --python 3.14 && source .venv/bin/activate
+uv pip install -r mcp-server/requirements.txt
 
 # Start Meilisearch
 docker run -d -p 7700:7700 \
@@ -233,13 +234,13 @@ cd scripts && python3 index_to_meilisearch.py
 ## Requirements
 
 - Python 3.14 (3.14.5 or newer) or Docker (the Docker image and the scheduled scrape workflow use 3.14)
-- To scrape, the MLX scraper needs wafer-py: `pip install -r requirements.txt -r requirements-scrape.txt`
+- To scrape, the MLX scraper needs wafer-py: `uv pip install -r requirements.txt -r requirements-scrape.txt`
 - 1.5GB RAM (4GB+ recommended for indexing)
-- ~13GB disk space: the Docker image (~2.5GB, the 1.4GB documentation included) and the Meilisearch index (~5GB on disk for the full corpus, which `/stats` reports as ~3GB), which a rebuild needs room for twice: the new index is built beside the live one until the swap. With less, the indexer doesn't start the rebuild and keeps updating the live index (see Re-indexing)
+- ~13GB disk space: the Docker image (~3GB, the 1.4GB documentation included) and the Meilisearch index (~5GB on disk for the full corpus, which `/stats` reports as ~3GB), which a rebuild needs room for twice: the new index is built beside the live one until the swap. With less, the indexer doesn't start the rebuild and keeps updating the live index (see Re-indexing)
 
 ## Privacy
 
-The hosted server at xdocs.dev is read-only and has no accounts, cookies or analytics. It uses tool arguments only to answer the call, and logs them only when a call fails or is rejected as invalid. IP addresses are held in memory for rate limiting and logged only when a request is refused by the rate limit; the HTTPS proxy in front of the server can log requests (IP address, path, headers), never their content. It never sees conversations, chat history, memory or files. Full policy, with retention and the providers involved: [xdocs.dev/privacy.html](https://xdocs.dev/privacy.html). Self-hosted copies are run by whoever hosts them.
+The hosted server at xdocs.dev is read-only and has no accounts, cookies or analytics. It uses tool arguments only to answer the call, and logs them only when a call fails with an internal error (for a call rejected as invalid, only the names of its arguments). IP addresses are held in memory for rate limiting and logged only when a request is refused by the rate limit; the HTTPS proxy in front of the server can log requests (IP address, path, headers), never their content. It never sees conversations, chat history, memory or files. Full policy, with retention and the providers involved: [xdocs.dev/privacy.html](https://xdocs.dev/privacy.html). Self-hosted copies are run by whoever hosts them.
 
 ## License
 
