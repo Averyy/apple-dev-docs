@@ -369,5 +369,23 @@ class TestConfiguration:
             assert apple_docs_mcp.DOCS_UPDATED == test_time
 
 
+def test_connecting_reads_the_document_count_through_its_own_index_object() -> None:
+    """init_meilisearch also reconnects while searches run (after a timeout or a failed
+    health check). The client keeps one headers dict per index object, and a GET drops its
+    Content-Type, so a GET on the index the searches share could send a search without
+    one (415): the count goes through an index object of its own."""
+    import apple_docs_mcp
+    client = MagicMock()
+    client.health.return_value = {"status": "available"}
+    client.index.side_effect = lambda uid: MagicMock()
+    with patch.object(apple_docs_mcp.meilisearch, "Client", return_value=client), \
+         patch.object(apple_docs_mcp, "meili_client", None), \
+         patch.object(apple_docs_mcp, "meili_index", None), \
+         patch.object(apple_docs_mcp, "_last_health_check", 0.0):
+        assert apple_docs_mcp.init_meilisearch() is True
+        apple_docs_mcp.meili_index.get_stats.assert_not_called()
+        assert client.index.call_count == 2
+
+
 if __name__ == "__main__":
     pytest.main([__file__, "-v"])

@@ -17,6 +17,8 @@ services:
       - HTTP_PORT=8000
       - MEILI_HTTP_ADDR=http://localhost:7700
       - MEILI_EXPERIMENTAL_REDUCE_INDEXING_MEMORY_USAGE=true
+      # true upgrades an older engine's database in place at the start (no backup: copy the volume first)
+      - MEILI_UPGRADE_DB=${MEILI_UPGRADE_DB:-false}
       - RATE_LIMIT_REQUESTS=120
       - PLATFORM_RATE_LIMIT=1000
       - PYTHONUNBUFFERED=1

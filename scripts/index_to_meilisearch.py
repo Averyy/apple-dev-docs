@@ -62,7 +62,7 @@ DOCUMENT_ID_PATTERN = re.compile(r'[A-Za-z0-9_-]+')
 # those first 468 bytes does match it, so a filter delete of another file whose path is
 # exactly those bytes would delete its docs too. Meilisearch measures the value after
 # normalizing it (NFKD, lowercased), which for an ASCII path is just its byte length.
-# Verified on v1.49.
+# Verified on v1.49 and v1.60.
 MAX_FILTER_VALUE_BYTES = 468
 
 # How long to wait for one Meilisearch task. A task that takes longer aborts the run like a
@@ -133,10 +133,11 @@ MAX_FILTER_VALUES = 2000
 DEFAULT_MEILI_DB_PATH = "/data/meilisearch"
 
 # A rebuild holds two indexes on disk until its swap: the build takes about what the live
-# index takes (measured on v1.49: 0.99-1.02x; 4.8 GB on disk for the full corpus, which
-# /stats' usedDatabaseSize reports as ~3.1 GB). Meilisearch writes through mmap, so a disk
-# that fills kills it (SIGBUS), and it can't start again while the unfinished build index
-# keeps the disk full: search would stay down until someone freed disk by hand. So a
+# index takes (measured on v1.49: 0.99-1.02x; a v1.60 build 1.00x a v1.49 one: 6.0 GiB on
+# disk for the full corpus in 2026-12, which /stats' usedDatabaseSize reports as ~3.7 GiB).
+# Meilisearch writes through mmap, so a disk that fills kills it (SIGBUS), and it can't
+# start again while the unfinished build index keeps the disk full: search would stay
+# down until someone freed disk by hand. So a
 # rebuild over a live index starts only with BUILD_DISK_FACTOR x the database's size on
 # disk + BUILD_DISK_MARGIN free, and stops (deleting its build index) when free space
 # falls under BUILD_DISK_FLOOR between two batches (e.g. something else filling the disk).
@@ -215,8 +216,8 @@ class RebuildFailedError(Exception):
 def filter_key(value: str) -> str:
     """
     A filterable string as Meilisearch compares it: trimmed, NFKD-normalized and
-    lowercased (verified on v1.49). Two file paths with the same key are the same value
-    to a filter, so a delete of one deletes the other's documents too.
+    lowercased (verified on v1.49 and v1.60). Two file paths with the same key are the
+    same value to a filter, so a delete of one deletes the other's documents too.
     """
     return unicodedata.normalize('NFKD', value.strip()).lower()
 
@@ -235,7 +236,10 @@ def filter_value_bytes(value: str) -> int:
 def quote_filter_value(value: str) -> str:
     """
     A string as a quoted filter value. Backslashes are escaped first: Meilisearch
-    unescapes the value, and one bare backslash fails the whole filter (verified on v1.49).
+    unescapes the value (JSON/C-style escapes), so a bare backslash either fails the whole
+    filter (an unknown escape such as '\\s', or one just before the closing quote) or
+    changes the value ('\\n' becomes a newline). The '\\s' failure was verified on v1.49
+    and v1.60.
     """
     return '"' + value.replace('\\', '\\\\').replace('"', '\\"') + '"'
 
@@ -305,7 +309,7 @@ def meilisearch_db_path() -> Optional[Path]:
 def size_on_disk(path: Path) -> int:
     """
     Bytes the files under path take on disk: their allocated blocks, since each index's
-    LMDB data.mdb is a sparse file as large as its map (2 TiB on v1.49).
+    LMDB data.mdb is a sparse file as large as its map (2 TiB on v1.49 and v1.60).
     """
     total = 0
     for root, _dirs, names in os.walk(path):
@@ -361,7 +365,7 @@ def find_invalid_document(documents: List[Dict[str, Any]]) -> Optional[str]:
             path_bytes = filter_value_bytes(file_path)
         except UnicodeEncodeError:
             # Meilisearch can't parse it (a lone surrogate in the JSON) and fails the whole
-            # batch. Verified on v1.49.
+            # batch. Verified on v1.49 and v1.60.
             return "file name is not valid UTF-8"
         if path_bytes > MAX_FILTER_VALUE_BYTES:
             return (f"file_path is {path_bytes} bytes as Meilisearch filters it "
@@ -1011,7 +1015,10 @@ class MeilisearchIndexer:
                 console.print(f"[yellow]Deleting '{escape(build)}' left by an unfinished rebuild[/yellow]")
                 self.wait_for_task(self.client.delete_index(build), f"delete index '{build}'")
             if live_exists:
-                # After the leftover's deletion, which frees its disk at once (v1.49)
+                # After the leftover's deletion. Meilisearch reports it succeeded, then removes
+                # its files on a thread of its own (v1.49 and v1.60), so this check may still
+                # count them: that can only refuse a rebuild (retried at the next start), never
+                # let one fill the disk
                 self.check_disk_for_build()
             self.wait_for_task(self.client.create_index(build, {'primaryKey': 'id'}), f"create index '{build}'")
             console.print(f"[green]Created index '{escape(build)}'[/green]" + (

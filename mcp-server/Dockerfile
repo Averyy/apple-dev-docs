@@ -2,7 +2,7 @@
 # All-in-one container with Meilisearch search engine and MCP server
 
 # Server version - update this when releasing new versions
-ARG SERVER_VERSION=3.6.0
+ARG SERVER_VERSION=3.7.0
 # Build timestamps (set by CI/CD)
 ARG BUILD_TIME=unknown
 ARG DOCS_UPDATED=unknown
@@ -32,7 +32,7 @@ RUN pip install --user --no-cache-dir -r mcp-requirements.txt
 FROM python:3.14-slim
 
 # Re-declare ARGs after FROM to make them available in this stage
-ARG SERVER_VERSION=3.6.0
+ARG SERVER_VERSION=3.7.0
 ARG BUILD_TIME=unknown
 ARG DOCS_UPDATED=unknown
 ARG DOC_FILE_COUNT
@@ -68,10 +68,10 @@ RUN apt-get update && apt-get install -y \
     wget \
     && rm -rf /var/lib/apt/lists/* \
     && case "$TARGETARCH" in \
-         arm64) MEILI_ARCH=aarch64; MEILI_SHA256=84028a6cd8874ffb539e3309dbe04028781ea6e9c74b36cc136c6fdf53efa861 ;; \
-         *) MEILI_ARCH=amd64; MEILI_SHA256=4b9733aedbfa9a6dc0c2b07e38a58369f713a3603a27f409e6cb40081a180e26 ;; \
+         arm64) MEILI_ARCH=aarch64; MEILI_SHA256=262ad9ec1ce5d0b6d80252aab6b154952273eb812174c4fd57908a3049c16c17 ;; \
+         *) MEILI_ARCH=amd64; MEILI_SHA256=6aa190953325972b0b443927c906273db5a8600566c24771664d930765b575c4 ;; \
        esac \
-    && wget -qO /usr/bin/meilisearch "https://github.com/meilisearch/meilisearch/releases/download/v1.49.0/meilisearch-linux-${MEILI_ARCH}" \
+    && wget -qO /usr/bin/meilisearch "https://github.com/meilisearch/meilisearch/releases/download/v1.60.0/meilisearch-linux-${MEILI_ARCH}" \
     && echo "${MEILI_SHA256}  /usr/bin/meilisearch" | sha256sum -c - \
     && chmod +x /usr/bin/meilisearch \
     && /usr/bin/meilisearch --version

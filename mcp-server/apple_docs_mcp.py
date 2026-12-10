@@ -66,7 +66,7 @@ from mcp.types import ToolAnnotations
 MEILISEARCH_URL = os.getenv("MEILI_HTTP_ADDR", "http://localhost:7700")
 MEILISEARCH_API_KEY = os.getenv("MEILI_SEARCH_KEY", os.getenv("MEILI_MASTER_KEY", ""))
 INDEX_NAME = "apple-docs"
-SERVER_VERSION = "3.6.0"
+SERVER_VERSION = "3.7.0"
 HTTP_PORT = int(os.getenv("HTTP_PORT", "8000"))
 BUILD_TIME = os.getenv("BUILD_TIME", "unknown")
 DOCS_UPDATED = os.getenv("DOCS_UPDATED", "unknown")
@@ -289,7 +289,7 @@ MACRO_KINDS = ("macro",)
 # Frameworks the "also matches pages in" note names before "and N more"
 AMBIGUITY_FRAMEWORKS_SHOWN = 8
 
-# Meilisearch v1.49 never matches a filter string longer than this
+# Meilisearch (v1.49 and v1.60) never matches a filter string longer than this
 # (MAX_FACET_VALUE_LENGTH = 500 - 32 bytes), so longer file paths can't be looked up. It
 # measures the value normalized (filter_value_bytes), as the indexer checks it
 # (scripts/index_to_meilisearch.py)
@@ -360,11 +360,13 @@ def init_meilisearch() -> bool:
         if health.get('status') != 'available':
             raise Exception(f"Meilisearch not available: {health}")
 
-        # Test connection
+        # Test connection. The count comes from the index's stats (a search's
+        # estimatedTotalHits stops at maxTotalHits, 1,000, since Meilisearch v1.59), read
+        # through an index object of its own: a GET on meili_index would drop the
+        # Content-Type of the headers the searches share (see health_check)
         try:
-            test_search = meili_index.search("", {"limit": 1})
-            doc_count = test_search.get('estimatedTotalHits', 0)
-            logger.info(f"Meilisearch connected: ~{doc_count:,} documents indexed (timeout={MEILI_TIMEOUT}s)")
+            doc_count = getattr(meili_client.index(INDEX_NAME).get_stats(), 'number_of_documents', 0)
+            logger.info(f"Meilisearch connected: {doc_count:,} documents indexed (timeout={MEILI_TIMEOUT}s)")
         except Exception as e:
             logger.warning(f"Could not get document count: {e}")
 
@@ -906,16 +908,6 @@ def api_name_filter(name: str) -> str:
     return f'api_name = "{escape_filter_value(name, max_length=None)}"'
 
 
-def searchable_filter_value(value: str) -> bool:
-    """Whether a search's filter can hold value. Meilisearch v1.49's search reads a quoted
-    filter value twice (it parses the filter, then parses its own rendering of it, where
-    a backslash is no longer escaped): a backslash at the end of a value, or before
-    anything but a quote, fails the search (invalid_search_filter), and any other is
-    misread. No indexed name, path, framework or platform has one, so such a value matches
-    nothing. (A documents fetch reads its filter once, so escape_filter_value suffices.)"""
-    return "\\" not in value
-
-
 # The fields of a symbol lookup's candidates (symbol_candidates)
 SYMBOL_FIELDS = ["title", "framework", "kind", "url", "file_path", "api_name", "platforms"]
 
@@ -927,12 +919,9 @@ def symbol_candidates(name: str, framework: str = "",
     so, then the top matches for name (SYMBOL_CANDIDATES of each), within framework when
     given. Also, without a framework, every framework that has a page whose api_name is
     name (its pages can outnumber the candidates: 'init' names ~24,000)."""
-    if not searchable_filter_value(framework):
-        return [], []
     base = [f'framework = "{escape_filter_value(framework)}"'] if framework else []
     named = api_name_filter(name)
-    # No page is named with a backslash, and a search can't filter on one
-    searches = [base + [named, kinds_filter], base + [named], base] if searchable_filter_value(name) else [base]
+    searches = [base + [named, kinds_filter], base + [named], base]
     candidates: List[Dict[str, Any]] = []
     frameworks: List[str] = []
     seen = set()
@@ -1033,16 +1022,13 @@ def dotted_member_pages(token: str, filters: List[str], params: Dict[str, Any]) 
     those pages), not by the type's name, which their text may not hold."""
     parts = token.split(".")
     member, parents = parts[-1], {part.lower() for part in parts[:-1]}
-    if not searchable_filter_value(member):
-        return []
     # Only their paths: the pages under a parent are fetched whole by the second search
     candidates = safe_search(" ".join(parts), {"limit": SYMBOL_CANDIDATES, "attributesToRetrieve": ["file_path"],
                                                "distinct": "file_path",
                                                "filter": " AND ".join(filters + [api_name_filter(member)])})
     paths = [str(hit.get("file_path", "")) for hit in candidates.get("hits", [])
              if parent_name(str(hit.get("file_path", ""))) in parents]
-    paths = [path for path in paths
-             if searchable_filter_value(path) and filter_value_bytes(path) <= MAX_FILTER_VALUE_BYTES]
+    paths = [path for path in paths if filter_value_bytes(path) <= MAX_FILTER_VALUE_BYTES]
     if not paths:
         return []
     values = ", ".join(f'"{escape_filter_value(path, max_length=None)}"' for path in paths)
@@ -1054,7 +1040,7 @@ def unprefixed_type_pages(names: List[str], filters: List[str], params: Dict[str
     """The types whose name without its prefix (UNPREFIXED_NAME_FIELD) is one of names,
     ignoring case, within the filters (at most SYMBOL_CANDIDATES; params: the search's
     other parameters), each with its UNPREFIXED_NAME_FIELD."""
-    names = [name for name in dict.fromkeys(names) if name and searchable_filter_value(name)]
+    names = [name for name in dict.fromkeys(names) if name]
     if not names or UNPREFIXED_NAME_FIELD not in filterable_attributes():
         # (An index built before the field: none of its types is found so)
         return []
@@ -1125,7 +1111,7 @@ def choose_part(hit: Dict[str, Any], query: str, with_content: bool) -> None:
         return
     title_words = set(re.findall(r"\w+", str(hit.get("title", "")).lower()))
     words = [word for word in re.findall(r"\w+", strip_sigils(query).lower()) if word not in title_words]
-    if not words or not searchable_filter_value(path) or filter_value_bytes(path) > MAX_FILTER_VALUE_BYTES:
+    if not words or filter_value_bytes(path) > MAX_FILTER_VALUE_BYTES:
         return
     params: Dict[str, Any] = {"limit": total, "filter": f'file_path = "{escape_filter_value(path, max_length=None)}"',
                               "showRankingScore": True, "attributesToRetrieve": ["chunk_index", "id"]}
@@ -1323,8 +1309,8 @@ def escape_filter_value(value: str, max_length: Optional[int] = 100) -> str:
 
 def filter_value_bytes(value: str) -> int:
     """Length of a filter value as Meilisearch's 468-byte limit counts it: trimmed,
-    NFKD-normalized and lowercased (verified on v1.49), as the indexer measures file_path
-    (scripts/index_to_meilisearch.py: filter_value_bytes)."""
+    NFKD-normalized and lowercased (verified on v1.49 and v1.60), as the indexer measures
+    file_path (scripts/index_to_meilisearch.py: filter_value_bytes)."""
     return len(unicodedata.normalize("NFKD", value.strip()).lower().encode("utf-8"))
 
 
@@ -1905,10 +1891,8 @@ def search_apple_docs(
         filters.append(f'framework = "{escape_filter_value(framework)}"')
     if platform_filter:
         filters.append(f'platforms = "{escape_filter_value(platform_filter)}"')
-    if not (searchable_filter_value(framework) and searchable_filter_value(platform_filter)) or (
-            platform_filter and platform_filter not in [name.lower() for name in PLATFORMS]):
-        # No framework or platform has a backslash, and a search can't filter on one; a
-        # platform no page has matches nothing (the reply names the platforms)
+    if platform_filter and platform_filter not in [name.lower() for name in PLATFORMS]:
+        # A platform no page has matches nothing (the reply names the platforms)
         return _build_no_results_response(original_query, framework, platform if platform_filter else "", has_wildcards)
 
     # Search attributes
@@ -2198,7 +2182,7 @@ def expand_result(
             hits, named_frameworks = symbol_candidates(name, framework,
                                                        kinds_filter(sigil) if sigil else TYPE_KINDS_FILTER)
             match = pick_symbol(hits, name, sigil)
-            if not match and not sigil and DOTTED_NAME_RE.fullmatch(name) and searchable_filter_value(framework):
+            if not match and not sigil and DOTTED_NAME_RE.fullmatch(name):
                 # 'Product.purchase': the member under its type (a dotted title, such as
                 # 'Publishers.Map', is matched above)
                 members = dotted_member_pages(name, [f'framework = "{escape_filter_value(framework)}"']
