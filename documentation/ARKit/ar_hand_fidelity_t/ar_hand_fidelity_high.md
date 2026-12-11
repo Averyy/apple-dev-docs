@@ -7,6 +7,7 @@
 Enum for hand fidelity.
 
 **Availability**:
+- macOS
 - visionOS
 
 ## Declaration

@@ -2,1787 +2,1787 @@
   "hashes": {
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging.json": {
       "file_path": "documentation/SPI/swift-log/Logging/Logging.md",
-      "hash": "f1b16023e6ad22abe30cd9de2ae56fc5258b6b82027dd7d9527788d77f7002f5"
+      "hash": "49fdd3d2e589277824b855860bd99558d9814c0a5da96d2d68206281b5f2051f"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/001-choosingloglevels.json": {
       "file_path": "documentation/SPI/swift-log/Logging/api-001-choosingloglevels.md",
-      "hash": "ae100f2ab1667fd3b2d863d1ffce198e88e5932d76b329932cac7bb30046c105"
+      "hash": "562f476b73a3cae488b5c3ca8b429c51c8c127c66ef9461cd90c1876e8e0488d"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/002-structuredlogging.json": {
       "file_path": "documentation/SPI/swift-log/Logging/api-002-structuredlogging.md",
-      "hash": "d99f46fb54f8f4428b8e24f086fc4682e344a89b3d1227a61fa9addbfbdaf596"
+      "hash": "66a60b70252a675062b29b0046d4b5c78f9bbd7d9ecb65ab1f89a2042bdd6c07"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/003-acceptingloggers.json": {
       "file_path": "documentation/SPI/swift-log/Logging/api-003-acceptingloggers.md",
-      "hash": "6afb9627a2c5daf00cefd9a3fa48c0fb64765c9399ef3e053a09658a2e229776"
+      "hash": "d1f65d0e2703f1d4cc55e56ba3053f3e46c9b60d1bdef9cbff39a937b040892a"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/004-testinglogging.json": {
       "file_path": "documentation/SPI/swift-log/Logging/api-004-testinglogging.md",
-      "hash": "73e77d148d795d8395a6c9291a9c0be3a9245a3a527ee13a41b397ed1f01e866"
+      "hash": "255372e7b0fa63b2aae43053c168601323195c06508c3d4a364c87cd81301a14"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/disableloglevelsduringcompilation.json": {
       "file_path": "documentation/SPI/swift-log/Logging/disableloglevelsduringcompilation.md",
-      "hash": "a7305b46c329cf0daa1acf3b73a0dcb0243e4648c9237be91dff8c8f50d64fc0"
+      "hash": "e65e2cb3bb51f9c17f94b529f1570a42aaf2a3c4e4ac02ca496e60c59b2dacfa"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/implementingaloghandler.json": {
       "file_path": "documentation/SPI/swift-log/Logging/implementingaloghandler.md",
-      "hash": "b809c455c6de94fcd276d53f6e521c4a192f7eb8077d0cf0078328ae22692399"
+      "hash": "90d37f4b119ee7f56aeb4b08baf7bb4ae7d26318250bd06baefa556fa22590b6"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logevent.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logevent.md",
-      "hash": "8dd74ff9ecf5c5e3a6a8e79aa12178ccf5f3cb3d15a3e7c63523d4ced37bd473"
+      "hash": "7405fda5bb07cc45c48f85d2c9f663160b87bde9c879555185ce6888122e00a4"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logevent/error.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logevent/error.md",
-      "hash": "cf681a4716feda5fe4e3232a3fb1d46473d3521fb469a3988f375b1b7849e658"
+      "hash": "3bce683f2d6c8cc7a72d1480693185fbcd2efa1424be3089dc78de10e7e21045"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logevent/file.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logevent/file.md",
-      "hash": "3cb343cfef37d6b7c12cc2cbf59f16d26e0d7b90bef54ecfcd781ff19e355a89"
+      "hash": "472173d1bed02420df9829470f09b0f0392d11c15ed27789b56e6187d6fd3c55"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logevent/function.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logevent/function.md",
-      "hash": "9ae76c6c87cc40ab73924a1df287da559ee65764155ab7b075eac8ee04e7b77a"
+      "hash": "2921b0b62940da63b35ad24b558b3e317e2ae7dad01769a8a843d6f667fbf114"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logevent/init(level:message:error:metadata:source:file:function:line:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/logevent/init(level,message,error,metadata,source,file,function,line).md",
-      "hash": "d83bfb2cdd316215b2c160bdf54366fd37a5241c7a8cfe5dd5a9c8036cadc936"
+      "hash": "e27aae30a74aae73a0830c147ad40e04a19fe3194f6fb38009fa5369b316af67"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logevent/init(level:message:metadata:source:file:function:line:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/logevent/init(level,message,metadata,source,file,function,line).md",
-      "hash": "e424ef9bd7632553cb43a91d17b7790c60a3d43b98d062c3d02716ce4aafa2d8"
+      "hash": "c3839bf3c95b01dceeb291e1421c0f92a55cea373bd59005949ec846b8da57c5"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logevent/level.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logevent/level.md",
-      "hash": "81a297d984ee17ac8b64352ec1978efac190381a227f3d4feabc56c1caad32e0"
+      "hash": "014b65be8d6e863361d61e761898535973a0f7be6f43bcd4b28878ee36e9e0a1"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logevent/line.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logevent/line.md",
-      "hash": "fedf68e8506a93d450b30763aa58a8d5f5c4fd4dc43fce1a4ac3e867acf4b345"
+      "hash": "6c3f0f535e4097685490588c354ea564d312e5d67eca69383b291864a04cea18"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logevent/message.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logevent/message.md",
-      "hash": "3e429cd231dbf41546b9350d69ab8d734abebfe07489b2a2e9fc1bf72bd84806"
+      "hash": "9801c86a874986a070b36548779929b3a67a61db91ce9a8c5abd36fe9e54cf9c"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logevent/metadata.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logevent/metadata.md",
-      "hash": "ded3f78402fb6ebd45c062d79ca282d4681d50874c55f2ec20c8a4d673d85bea"
+      "hash": "c300371f7d3c8013a7f70cf9f663820441304538bcefbeb96de896117158120e"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logevent/source.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logevent/source.md",
-      "hash": "9a3ce59e9448bd7c8c89c5e7550afc9af2ac75c54e9ea37f65d206be6ba5ed09"
+      "hash": "21b7d4bc3a746d097380f281dc401efcf85ac025f82335dcc414faffde310bd9"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger.md",
-      "hash": "5d9cae47ad05bdde1439f2e5786340de0b9398170e502bc91e4a3b6ea95e72ee"
+      "hash": "9a845e7fd1e8a8e4c822774269312bcaa22c5c46b3555e4ffa6c195c2b347bdd"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/critical(_:error:metadata:source:file:function:line:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/critical(_,error,metadata,source,file,function,line).md",
-      "hash": "c21a662ad092c7aa8b5c0253f813ea26c6d3c7be6a6fbf49be540ed3bb5602ca"
+      "hash": "ce7870d452556b6b3eb1cd4eb3b81c9d78fab35c9e0d218d8d9ffe21359ae463"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/critical(_:metadata:file:function:line:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/critical(_,metadata,file,function,line).md",
-      "hash": "f2c45e05b4512999feb5926165328b70b327e5a1d22b7084868f9d344e340dc0"
+      "hash": "ebf4858124a34fdae4fdb3242499d3f0297f4a3f071ae6befc913c406d686df2"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/critical(_:metadata:source:file:function:line:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/critical(_,metadata,source,file,function,line).md",
-      "hash": "e49175395c85315c05ef5746ba6cf88001a3d6a8d6c2273a6cebd36ac4ff244b"
+      "hash": "1ae56312ec16a1fbc02fd5ad6284b3fd24042929589e06a4a4c7c183ec07cbb6"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/current.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/current.md",
-      "hash": "42fda6f12807d8e9f2b7cf6b2cad4ab1b272e89bde5935e8930ff6b8c05d903a"
+      "hash": "2f95d059ca178c76e4bc71e36d0848b4de275db15f052241473e6987a809d269"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/debug(_:error:metadata:source:file:function:line:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/debug(_,error,metadata,source,file,function,line).md",
-      "hash": "c8d08fddc4a7ef938ef54049f3b94907fbae9b371fea0bdcc09778a1fe94828f"
+      "hash": "5c4ff0dee68eb42d5734fe3e5951b94c2180e0dd7fe57f5b2452fabb46776005"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/debug(_:metadata:file:function:line:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/debug(_,metadata,file,function,line).md",
-      "hash": "009bcb81055ec3de102e9c46cab09d18775b939ec17904d9fa1215bca77b2107"
+      "hash": "6ff2b47138999d075c9e0089af0f44f6b71629d1ac98f7e6fce680f5ad31ecfa"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/debug(_:metadata:source:file:function:line:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/debug(_,metadata,source,file,function,line).md",
-      "hash": "163f4d2877f27d29cbdebeaf85fabd1c6f272c39f466df8042cc8eaaf97badcf"
+      "hash": "1019424466763b13a73ba9083c94c22976b01a5e2c1a209c5c3b3537cd8629c2"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/error(_:error:metadata:source:file:function:line:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/error(_,error,metadata,source,file,function,line).md",
-      "hash": "8f83caf2d63c1bfd013b8ac002f0250d43cbf1d3f777761ad8e3729672bf41c0"
+      "hash": "db4b605ff65d274eea773a0f023c6816ea91827099cfefd43e8aa421a74110b5"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/error(_:metadata:file:function:line:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/error(_,metadata,file,function,line).md",
-      "hash": "d639615c3616e980ff68be55a41653b902eaf9318ddb1f149dad680a0a15bbd9"
+      "hash": "388fcd46e8c70871595491fe0d5cde54f1a2c46e7d360a497cec085bac7c7c81"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/error(_:metadata:source:file:function:line:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/error(_,metadata,source,file,function,line).md",
-      "hash": "2afa53e6901e74f6de750c1e7c85e7886577c746275a618240945674421cb870"
+      "hash": "9767e227a576376488259f7279ee6e792a35bfc28c4249797eba0547da078acd"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/handler.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/handler.md",
-      "hash": "d3def8e375fc86f633aded8d16c46bbc750dacf51d54a920faaa4dc307c4633d"
+      "hash": "68200c1d2bd02f446813a1a00c0e2fcabb68629286f57001fdb29a96128c8e07"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/info(_:error:metadata:source:file:function:line:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/info(_,error,metadata,source,file,function,line).md",
-      "hash": "6ec98889ca9e07c136146cc9aed0463d91223c340c7bb55c42cf7decb1d79d46"
+      "hash": "c50bd2f4f3130dcfd1e09522c5d697b2720ecead8c898b916d341068699008d7"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/info(_:metadata:file:function:line:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/info(_,metadata,file,function,line).md",
-      "hash": "03902474a9403c3eec396098c3d58fcb6fead8951858bdd2093c5aa2f483048c"
+      "hash": "d9ac5c9a24a7580ba1ade26beecf43d7d27234dcd3e6214d2ed0d4d1be75cfec"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/info(_:metadata:source:file:function:line:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/info(_,metadata,source,file,function,line).md",
-      "hash": "010ac618a21656402bdad92c07eaff66a95f5ef1505dc50a2019a7a1da6c9369"
+      "hash": "dafc6a377160c927542f385ed4f0d37e25a61b49774e4f8ab1662c4cc74aedc4"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/init(label:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/init(label).md",
-      "hash": "89d676f6ba96ee11a2c98e0de3addb87ea7cc59974d600652f9a5f045244c8bc"
+      "hash": "fbe2ad75ed024306546e38d28cfbf22178e3391705d60e1237dd30e0914f4d28"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/init(label:factory:)-6iktu.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/init(label,factory)-6iktu.md",
-      "hash": "51025d7a0362640a145088e5d2af20cf17f0923960904f83c8e023049fdf2fe1"
+      "hash": "87f7558e4671dd00ec1781bbce1a5f04cbaba92d517ddc3ed1ce7e3fbc53afd0"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/init(label:factory:)-9uiy2.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/init(label,factory)-9uiy2.md",
-      "hash": "da2b03ff30971da7d066f2f939a7784da4ba5f2efade753b2886a1c8c0c9ba47"
+      "hash": "37703d2065296fdb5c97a4ca806d29a1b12cafe644a8d7b348c062e4b2f92b17"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/init(label:metadataprovider:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/init(label,metadataprovider).md",
-      "hash": "fafc14725a9f39d4eeec18131faecf5d08e270ac5b9501e64232e1a3e04ba051"
+      "hash": "edf44519599a834beea8a7699129357141049ce920de232d234482487c655f88"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/label.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/label.md",
-      "hash": "07f6d8478ef256dd0b72d5dd3e1fe6a20cabcc70352e04cd6ce9e9037fd52739"
+      "hash": "45c113a574046360cf5b40e78583d4e3ec6b3d80b794aa81fb58820a7d30b9b7"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/level.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/level.md",
-      "hash": "0d7a8f2447561cf40c9c8011d9565d63086a76bd585f5c72e5c26a5bfae43e4f"
+      "hash": "dd022f6c644f1d784db2dae8f15457d510ccf9000804741e6e8f3a2d225c7bbb"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/level/!=(_:_:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/level/noteq(_,_).md",
-      "hash": "af0c0ee7bf562d66f3c92ed85a945487f47e0eb74e2dad529257722231eaa377"
+      "hash": "39fc4c4505935986a80f4fed1379736dc5664a5fe4f42ca601e23b01f416c008"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/level/'...(_:)-181cj.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/level/dotdotdot(_)-181cj.md",
-      "hash": "b1d0783168c1a24bb6007a77575c2a9de3009f6d8c53847cd347c8f9e432c22c"
+      "hash": "feb29256dd50469c695aa168335f7c9bc563f1d1cc26d33c260ed8a5b5095421"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/level/'...(_:)-9337t.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/level/dotdotdot(_)-9337t.md",
-      "hash": "d10899d93e3951853e1f66201acc6490266c2aa0b69440111e0a5531612d8e07"
+      "hash": "1ed92a457240368d95492e41c8f937c38886086463aa837d9c13e7e1c9fdd1e7"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/level/'...(_:_:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/level/dotdotdot(_,_).md",
-      "hash": "6d266e95cf4a9ab7667b054d7000ec3b6323dcd7695082b9e4d61d9c549d6baa"
+      "hash": "2ac6020df6bf28c9c258ad9f3deb5372e32900822c1a4e935430b639f874bc7f"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/level/'.._(_:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/level/dotdotop(_).md",
-      "hash": "1809a867fe47f3191066fa23f645dfae7c643d979e2600c0a8fe43016b6416de"
+      "hash": "ab4e7573be4b1fecdf1f7a50aafb293fec41c9c74f32aa061f6a0b86fcd3082d"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/level/'.._(_:_:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/level/dotdotop(_,_).md",
-      "hash": "647597729e0a0d594bfc4eca3015717a5ff9ca85a43a440fc064637827fc4738"
+      "hash": "6d06905102aab096a8703652144a7f50dac4d7e10846910fefc2c132054d7e05"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/level/_(_:_:)-1ebiv.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/level/op(_,_)-1ebiv.md",
-      "hash": "a3b08073953ca4f050a968a453e2682b084a4d1482dc2346a672f217bb5448de"
+      "hash": "9b8a7e94294b182cb2eb42eec2db2b4f5b48cad6954b27c8f9b79f95e3004b3f"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/level/_(_:_:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/level/op(_,_).md",
-      "hash": "031c77a0febaa930b3a9831068b4174edd861ad854f70ff6dbc8f442f7bcff1c"
+      "hash": "328e1914c71443112a1734efe84d2b505614d31b8650ce86e7f60493c23bc896"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/level/_=(_:_:)-5l40d.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/level/opeq(_,_)-5l40d.md",
-      "hash": "eaa775ee45c40db243768a9f5b7823c37e8bcc3368e4dac16f1bdde739bc69be"
+      "hash": "d0a2d328c02928dfc837e18a97496aec6044ac1b1635d33406bb230a20121c68"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/level/_=(_:_:)-678b7.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/level/opeq(_,_)-678b7.md",
-      "hash": "182e5b1fefb9f5c91eec4b8444410f2d0464d0b0634ff62b79ff7388768b5c46"
+      "hash": "96648305a5482476ecb74751fc76e85a49149f9877be19391ad1cdb06544010b"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/level/comparable-implementations.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/level/comparable-implementations.md",
-      "hash": "3839fbee15b4b71bba3bf1b586ca4ae598b8155003e094d532f4c0d951cf17fe"
+      "hash": "446e1448e17fa8c889ea8f47877dc4936f819bb265a6df04bc573bb6a06b2280"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/level/critical.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/level/critical.md",
-      "hash": "11b3200e8288c24302425d487545a71c28e1b024cff09051769a8832a3e4f0a9"
+      "hash": "ee7054b4e6c445a0615aaf9ead0a2e9e34af9881fa6ec9ffd53cb7ff398de976"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/level/customstringconvertible-implementations.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/level/customstringconvertible-implementations.md",
-      "hash": "70f52a9043ba62df1de57a9d71a46af68152930c16da6a3851eb5033371827a5"
+      "hash": "d29954335ed18dfdbc992ccc9a670a7a665b55a64bd8f8c9a0993eac37523be4"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/level/debug.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/level/debug.md",
-      "hash": "64ad9b79ad4308e47813b9d1f1f0de4a17b0ce06689b8dc1a71ed23a6cf17191"
+      "hash": "f0f1d125a9b2c429d0d5a47af1b3dbd3d08afb9c3aac1313dca07483920d87dc"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/level/description.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/level/description.md",
-      "hash": "7406ff0cb38f5c7c546772ffd876005b2b3fdb84c1e4ccc2770c509d99ca9ed6"
+      "hash": "3bfb6358d2e9f3d33748f022ca41b6564910a7100201e14dbcf6624ce30288de"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/level/encode(to:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/level/encode(to).md",
-      "hash": "739d031274fe1c8e46fe56819b09757a4de9e63ac0997ce3135f793dcfa830e2"
+      "hash": "82ff5b21c4a85b9298881c060e03d9996eeeb1b8cabe46606de1ec743d679e65"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/level/equatable-implementations.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/level/equatable-implementations.md",
-      "hash": "64ee2729e4a8820bd65bd41ea5408b7f6b77fa015129fff988acb0de4c2bf0fe"
+      "hash": "250dedb50104015d1e4e2e66946c21d96048b10c7473f5ab54dd1a16b622c07a"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/level/error.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/level/error.md",
-      "hash": "ce7abf60771574b58f031d4b511e32f97ed28fe6e84cc7e33557cfcc801b9a74"
+      "hash": "730d8511053a2aa3c985af37c65f1d04c637c9f1b4d520e7cdffd119a851a18c"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/level/hash(into:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/level/hash(into).md",
-      "hash": "be9d35212d18bac1d8e6d7a1f336ff9c05f8378764edb146f318153efd1f6951"
+      "hash": "6be87a7e27e56f04a849ddc54f08d190b7cd1c9355fbc35f3037bd4f03cfd6e3"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/level/hashvalue.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/level/hashvalue.md",
-      "hash": "f864c86496254313fe4ed12d42b0334a6af55beafdd2cf2aa7598cefeb5c847c"
+      "hash": "c6379af756c31fe90957881082070715f63526a36d1e01e43ec6efc767f9d079"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/level/info.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/level/info.md",
-      "hash": "60e3262fcaf1753dc4d4d1a7abf4780438fa4fbfb7d819fa05fd6c32a1be82d8"
+      "hash": "3d3665742650d4e13a814430793486452d08bf3960bafff7f1d015c4f0b69032"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/level/init(_:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/level/init(_).md",
-      "hash": "f0b09b3249b2c844180586c299a269ae7ab593dc3fd49dc6ccbd15bab3ec49ff"
+      "hash": "99b54a89711428f7f751e143f8dd4fe86977da326c6557ef8a8b99d6931ff109"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/level/init(from:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/level/init(from).md",
-      "hash": "5fc0e0fd85d33568283e03585ed7889a97fcd46cba99e7b6441387bd7568658d"
+      "hash": "6d05d17e0ee349668bd6f651e8727ec12a51d79e880ccb49d53e33e420fb2865"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/level/init(rawvalue:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/level/init(rawvalue).md",
-      "hash": "29444dcfd930b4f2f25c5a0d10d3fc7012a0c6e07525f55f7eb3032f8614babf"
+      "hash": "fc12b67bf3bd0c6fac1f868a892afb176a977ea03b91e12a3ba92558a0610b8a"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/level/losslessstringconvertible-implementations.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/level/losslessstringconvertible-implementations.md",
-      "hash": "531e1d9eddae9cfab671aaab0c8efad6fba111d97dd45b089b902a54a8d01e7c"
+      "hash": "a77660a08d6ab8c570c5119cf8f48dae4c4c37cd0981bfd2be8303d6a64ad22d"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/level/notice.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/level/notice.md",
-      "hash": "ef2ad7dc634ac72d3dc4bf7bf131749a0d75a524f664f633c94dac06f5bc486a"
+      "hash": "e332145717a1d1255cd5322c903bade0e34fecaa9c4894caecec35d3ca82e2aa"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/level/rawrepresentable-implementations.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/level/rawrepresentable-implementations.md",
-      "hash": "5ab3089fefb0bc72dbcfd4d807b53e968ee12af8e14927bf078efbce7876e12f"
+      "hash": "b55241ec71f137a9317152ceb68144d0e3827e593ccdaa26aa1fcb7b4af0e60e"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/level/trace.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/level/trace.md",
-      "hash": "51145836b5d0ded826bbc2eb4931cc0dd484fee967481ca820a86600e251cb1f"
+      "hash": "5f42eedbcb2e9ccdbe479d2074de802f9af8055cf01934e19ab1d612698dad70"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/level/warning.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/level/warning.md",
-      "hash": "42df671199e5d430b52002b0a2c804fa620816482bf6be0bb4f8554ab56beccd"
+      "hash": "0828991cd176e67bcbda63b84bd34073ed45e1bd4adbf32879b2cd038df50e18"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/log(level:_:error:metadata:source:file:function:line:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/log(level,_,error,metadata,source,file,function,line).md",
-      "hash": "f1550b237c098ef91d45d1a8c99a8d42a81cbfbbaeb0b5852b8ce9dab14ff4a6"
+      "hash": "4f7feabf63f6942e4844d40b40c76d922e2d85cd53d5d050ad6a905bfe7ada19"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/log(level:_:metadata:file:function:line:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/log(level,_,metadata,file,function,line).md",
-      "hash": "2f7d3f69dd27c16bfb2d014f68521b1dc425663b35d51212fdf0db28feb7a06e"
+      "hash": "41b5210cc847d7128f339f4718793305729b7df6467ee4487b219b5058f90940"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/log(level:_:metadata:source:file:function:line:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/log(level,_,metadata,source,file,function,line).md",
-      "hash": "bccedc0bc404d1a8fd108a35b6ec4d4d64578482b7b57baf4703c1d522af52c3"
+      "hash": "4a6a79a5dec1cd807dd8653ffd0ca6ead33e8064d5e4ce5c5a64d529234a773e"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/loglevel.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/loglevel.md",
-      "hash": "f1704e10e736726f4eb964db51f306d7e2536a41092317d1181266eb3fdb9f77"
+      "hash": "2793efc202dcfe9b308cd18f64077d700a781815ea38b0a03157b20a06c62c69"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/message.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/message.md",
-      "hash": "16336bdb7053c08f3fc6af099d231d42e742dac270b9f927a251a209ff1d07a9"
+      "hash": "53849fe908a1c4581273baf2fd1f69dd2ab5640920f547e3a523a1f1627ac097"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/message/!=(_:_:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/message/noteq(_,_).md",
-      "hash": "b658b01ae02ac87b6ac8a9c895a81fc049c108bf416a2ef01b22d77f23bded69"
+      "hash": "6767eefc2e339b4d323fe8b5d28e63e3363d3bccb699e3d4cc7ce6ce742138f9"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/message/description.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/message/description.md",
-      "hash": "f6c36ca20b2ca6d5c15e1600c1e3db0cd4d432eefae928c73664c0e513e4d802"
+      "hash": "82855ffb7edf89591dd706fd0adea7b549a7dff09c30ad0e30434f484ae55c6c"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/message/equatable-implementations.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/message/equatable-implementations.md",
-      "hash": "5780f7033b020f11d561e714ca1adaf8b2974c92c1964587112a62e5f5ca1b6c"
+      "hash": "385f3590951f682ff45c3b1c25234f167c531f5104b2913901004358b86fb640"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/message/expressiblebyextendedgraphemeclusterliteral-implementations.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/message/expressiblebyextendedgraphemeclusterliteral-implementations.md",
-      "hash": "9297e140b13d68d132c32a4daa566d375976f64b22213bb3170d96dc932bb165"
+      "hash": "aed6452d2d1c310c04275a3314527c398df1201f3042deffb2d71b954c12b4f0"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/message/expressiblebystringinterpolation-implementations.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/message/expressiblebystringinterpolation-implementations.md",
-      "hash": "00e44d72b1525578cd94d1c14a381de0c3cef8a8983eeb7ba1f6b04fcaee8e18"
+      "hash": "09ab1953aec29cfd5c2e3506b78e250636d5a772b1fc8bb1ffe57266fb399b16"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/message/expressiblebystringliteral-implementations.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/message/expressiblebystringliteral-implementations.md",
-      "hash": "47fe16af49a5683d0ef2ba224ad1c73e61869c29464a17449f7219d661298aaa"
+      "hash": "1de6d388bfd29d9117051b4aa2b70cb3738793eb96a54590648b10a25ba0a7a5"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/message/init(extendedgraphemeclusterliteral:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/message/init(extendedgraphemeclusterliteral).md",
-      "hash": "8500922aaf7b2e854fd5f4de0d010156ea4bd9229bc13667c87f2fba47a79ba8"
+      "hash": "004e9f02e5052711dbe853c15bf6927936386411b25f196f0684ba99974e7a60"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/message/init(stringinterpolation:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/message/init(stringinterpolation).md",
-      "hash": "efae91cbb1f73a6df4ad0a9f47c4220d47c7f2882d4ccb844f7b53b9725d3b42"
+      "hash": "fa51e427188594e2a2a12ff23da5a90eb6b19c219d00a9622048eca902f33a72"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/message/init(stringliteral:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/message/init(stringliteral).md",
-      "hash": "19d4bde859037bda4559e9a572b2dc18c10b7b79729bdf1c4ff8f644621b1d3e"
+      "hash": "0eaeb44348fba8b05fb6a646cc71a3bca99b5be1a297fb63e12f2660c4878906"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/message/init(unicodescalarliteral:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/message/init(unicodescalarliteral).md",
-      "hash": "3de581b4e18d227c892d19278ebc21eb74e9b963da15e03a7fc7a7645be1976c"
+      "hash": "33e39e20e1bf5aa47c48e9c988cdbba9539a91ab449ef089f0827c6ceee2bb86"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/message/stringliteraltype.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/message/stringliteraltype.md",
-      "hash": "96de41e530dd0a6f4e469142402992d55c5ec19e26667223569024601c9f5b53"
+      "hash": "2e7d351fcd2e79c2e2aeefec5c2618aadb59ae0717eae635f21e5a60042a4e5a"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/metadata.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadata.md",
-      "hash": "122ad675923dc515a3b7a007ee71f512dd66f54ae703c6c60e965733dc08b4c5"
+      "hash": "a7cd813a1625dde9a3c5082c426d8e52e9d281e87d35b74050519e17bb8db638"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/metadataprovider-swift.property.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadataprovider-swift.property.md",
-      "hash": "39b682eb9b0778c9ddcf5756d83f690cc84b624e45633db577afb8420045f448"
+      "hash": "89e6851cc9aafa0069cadc60d48a4c0085fdfce7935e986ffb077c3ce220256b"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/metadataprovider-swift.struct.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadataprovider-swift.struct.md",
-      "hash": "ca918ab96f3cbdefec5f0dad33c5d04093febdd9dc86111583560a95682d5bb4"
+      "hash": "7db3678e9cf2b3f19d0818637fd3e1483b23d817d2b931ce69440f801470cdd0"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/metadataprovider-swift.struct/get().json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadataprovider-swift.struct/get().md",
-      "hash": "291af4175b6822354ad66004f5b7a009d0e4596d268b075b4a5fe37f7888e256"
+      "hash": "22aa647dace62660b09b4634a2915a3a670a208391b8220e1a004278bf4a5ab9"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/metadataprovider-swift.struct/init(_:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadataprovider-swift.struct/init(_).md",
-      "hash": "a003f66a0172d23a1413c363773f6698f201ece2ba92cc4d7169b221bfd9a7bf"
+      "hash": "df5d0de897955884c33ef3b80585bcab22d636274446fdb71bcb8f91b44c1bcc"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/metadataprovider-swift.struct/multiplex(_:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadataprovider-swift.struct/multiplex(_).md",
-      "hash": "22b24caee25c0f1e99b3131c5b503609dd369b51790d481fd412c11f85004c67"
+      "hash": "b169dbeae091d5658721eff61ebe61bac36719ffbc87856de691fabf1032bec7"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/metadatavalue.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue.md",
-      "hash": "81702b2dc00c9e02884dd0036b8760c4fd1fff2c2c207a0dac09a97138668828"
+      "hash": "33ccd54d46215025ab3d35f1a87e2e2ddbbfb8c106c1c6f94301227a72133615"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/metadatavalue/!=(_:_:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/noteq(_,_).md",
-      "hash": "3e7d8c79eaa101e2f9088db6ac6b5c7ed766106ab8b8d6541d44d17a7a8f49e5"
+      "hash": "addcc78ff15afe3fe31f272d44e757524078a37d5d68caaada88aba61d662a9b"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/metadatavalue/==(_:_:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/eqeq(_,_).md",
-      "hash": "279deef59aa724044ae7e196171345342af2a4411617a3c78757b3c8d98627f6"
+      "hash": "e48d7639aa842bfd3cef78c8d577b9894691dbcebb1e17880b56f8ff920581f6"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/metadatavalue/array(_:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/array(_).md",
-      "hash": "eb64261b54d145a1e1524c9c79004877e6fb3a5f7e470f7e8a1ab5b8a45838ef"
+      "hash": "2f1df0f0e6907d3ef53109a5e2437bde0439979fa2f11fa06d4cf3a8d8ccdfbe"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/metadatavalue/arrayliteralelement.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/arrayliteralelement.md",
-      "hash": "64f591c9fdae66d8ea85d72535d2fa4bb89a4114021096b4a200f75bd6ebb3fa"
+      "hash": "e82c4496821f8a15f3a4a819424cfcb0d893c2ab6cb549dc8b51d3fa0403502e"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/metadatavalue/attributed(_:attributes:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/attributed(_,attributes).md",
-      "hash": "b830bdd6950d76628bf2e5cb5198d416a3d8bd9d3511c1b060c4802b26c1cb8e"
+      "hash": "85b40e159356de285e044ab9c7e8dc4ca2246f34f4c7a77bc911e0a7aa0fa57f"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/metadatavalue/attributes.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/attributes.md",
-      "hash": "1e03872e19b5871e919ee242f0dc859e12660e8d6464af70f24fb4509f30f8c3"
+      "hash": "9d908d156205472b0d4484d623699c1b4805f8aaf1b86c3ff8d7b4c621b861bd"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/metadatavalue/customstringconvertible-implementations.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/customstringconvertible-implementations.md",
-      "hash": "6d5b52097690a8baa1f280f305e1894bbe6bb999c7be939f525dfcdb1c0a102e"
+      "hash": "d0b12336817886731d641fc734a3813c37cf93dd19938b693120bf8abf0f2840"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/metadatavalue/description.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/description.md",
-      "hash": "3892ed3262fce838a7385a6f345f8fb862738f8499c99513d9f42f7d4f51f0e7"
+      "hash": "15621db2083f4219c60c6d2c00d17f11b27add39d147ea121145266c1514c844"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/metadatavalue/dictionary(_:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/dictionary(_).md",
-      "hash": "3f09485f153bd8f87b55dce4d0d5b45300527649f384751de0b83f9a2138b8d7"
+      "hash": "c137c31d587260e00b2557a7f1bf93453ba759eacbc8801f320b91a2683739c9"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/metadatavalue/equatable-implementations.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/equatable-implementations.md",
-      "hash": "677423ea49c2d1faceba2fbb5cabf05a2e13a4887c6e78edb54340daeaf446df"
+      "hash": "2b6b1404140073f341616ed108b35a78f2f337295ad4ed6d009b6fb5aecd8f59"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/metadatavalue/expressiblebyarrayliteral-implementations.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/expressiblebyarrayliteral-implementations.md",
-      "hash": "41ef89ece6c0ae300c508aa0592be28c3cdd1024fa72dad854c9be3f1bc989cc"
+      "hash": "1123ace971e994c6209d5173638c00c7fe164332c12a445c92caab71808d7fbf"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/metadatavalue/expressiblebydictionaryliteral-implementations.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/expressiblebydictionaryliteral-implementations.md",
-      "hash": "2d50888b22e65573ebd3c7a8c560b4f4037af41bbd5aa41f9c721f24e1d912a8"
+      "hash": "60c34f3713a3d6851d3fa18546e66338256f3783eeebb16bd46d31ca2ac601d9"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/metadatavalue/expressiblebyextendedgraphemeclusterliteral-implementations.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/expressiblebyextendedgraphemeclusterliteral-implementations.md",
-      "hash": "5a0d8852c5cfb7b764809c18798c73976eb50594d9a59039bdd49f73c7c2a89f"
+      "hash": "d00b355f14a7f6b92a6c6627558aa8587f171fee4d1fab7e3629ada03eea71ea"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/metadatavalue/expressiblebystringinterpolation-implementations.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/expressiblebystringinterpolation-implementations.md",
-      "hash": "f34c4ad6908829ad33f454f102d6f21bc6e3e9bb085c76d76e71eaaed456c27d"
+      "hash": "c1652f8d3693448a2d8d7ba92877a9121458dbf2316d19433a57f0da08ab6cae"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/metadatavalue/expressiblebystringliteral-implementations.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/expressiblebystringliteral-implementations.md",
-      "hash": "66ab8887bd7689ee2584500b50527c7a975f131ab4a5f4b52d562b3e159d5d9e"
+      "hash": "79db934777535f87f3742c2c2943ec072f4adb6f0fa9312777d8ffd21a8c05e1"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/metadatavalue/init(arrayliteral:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/init(arrayliteral).md",
-      "hash": "20c1006b3373341c29cb9a5c21c09f2df8dd799d9f2ca35111d93e3993773424"
+      "hash": "0521c43fb889501218c6ca00c7afa75e8caf585c081a5d1b842a1541bf080d17"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/metadatavalue/init(dictionaryliteral:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/init(dictionaryliteral).md",
-      "hash": "07a5f0e2958530f55a7cc402bcc76628d34a48abe2ea7ae9055fde9de3d65ced"
+      "hash": "98cd5eb34e38a1d29a2416faaf80a82aa1efe00ab9012da3151d8dd991e4d6b5"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/metadatavalue/init(extendedgraphemeclusterliteral:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/init(extendedgraphemeclusterliteral).md",
-      "hash": "256146fd6d1ddcd69afecfc4a0d63d09edd0fb495a291ce6b8608f09e4b8de38"
+      "hash": "c821fcb1ed0358b18f8c23b3bf75fdefc4102973babc2772d552f8445845881b"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/metadatavalue/init(stringinterpolation:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/init(stringinterpolation).md",
-      "hash": "51c5756b8d4630cfd828b3752175d305bdcfa4be5162679bf7e6b6c5890184d9"
+      "hash": "5eaeed9aea48932bf2fb1921de26d85afcc8ace9ed5e0c12070368bd7d7d6fd5"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/metadatavalue/init(stringliteral:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/init(stringliteral).md",
-      "hash": "15ad71e636f3f3f812dd2cb39eebe1c0017219b24cecec7cad4d75cb38faa8ee"
+      "hash": "aa4dd03b3d1824dc92ed06c45a60bf242ad62795d370e54cbfb8b2f23511fee3"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/metadatavalue/init(unicodescalarliteral:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/init(unicodescalarliteral).md",
-      "hash": "12d90d4618acc79116f301b3c9b753c12dbbe6abd5196aba9c7bf7214f4b54d9"
+      "hash": "aff47b17e0d7166cad6bdda93715bb66020e1c68497e3fe37e9445fcad430cdb"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/metadatavalue/key.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/key.md",
-      "hash": "4fabeb3f195c2cd65c27c02ea99d4b8f0c7fc251f4c35a440376b142ba58d42a"
+      "hash": "3b073d5bfb384850da927841ca820422d34d0277ef5d936f88e30270cdf857d6"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/metadatavalue/string(_:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/string(_).md",
-      "hash": "0dbdab9159004517f6c56bf3dc166f1b564b2ffa32a54751cfa0713693a719bf"
+      "hash": "78e76f21292a9b0cce3fc0108087c6c20c041276b5dec26790b24ea903fe6890"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/metadatavalue/stringconvertible(_:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/stringconvertible(_).md",
-      "hash": "3a20383eada750224820f39795a79ff376c019ce8478c9bd3841b49cb9976609"
+      "hash": "3821b85ba8d74409f2eb7b8e066c19a6cb8771e2c3f597ff4d616110b0f676dc"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/metadatavalue/stringinterpolation.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/stringinterpolation.md",
-      "hash": "9ea59b9b999ce021efda5d3d40a974997a56e72865752e3c784adaff466829f9"
+      "hash": "259c8cf368fe99eee8a5786be7bd096eb721785cd60548a9de67f66050cbe391"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/metadatavalue/stringinterpolation/appendinterpolation(_:)-121kb.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/stringinterpolation/appendinterpolation(_)-121kb.md",
-      "hash": "dca3df2f6a7b8ddbec2ec3f85f97a15530d509b88d56546f4317fac8c0cc7894"
+      "hash": "abea1d514c3f2a73a4f1d7d909f9a62718f44609bf735219aaf519b9fe68765a"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/metadatavalue/stringinterpolation/appendinterpolation(_:)-1ch5o.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/stringinterpolation/appendinterpolation(_)-1ch5o.md",
-      "hash": "e8624c88b64608eb0bbdfce1192c4a594552c2661cb96cb449b476b053e4ab30"
+      "hash": "4473944cf0eac5a31ce85ca0e1a4b3be84ca392330d7c8853a57016b6861c4e6"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/metadatavalue/stringinterpolation/appendinterpolation(_:)-716sw.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/stringinterpolation/appendinterpolation(_)-716sw.md",
-      "hash": "ab7ce4e3ccb9b016a8627b431534113e0d17ef5516c2cab8cab7ab7c1c1ff642"
+      "hash": "8b633f8964d909b0031345fda1c6d76b53cc25ccdc946049be78a8f83081a765"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/metadatavalue/stringinterpolation/appendinterpolation(_:)-91mei.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/stringinterpolation/appendinterpolation(_)-91mei.md",
-      "hash": "b7e7332dfa3389392656b4e85e88a89c3396954638448843ce6720f443e37f2a"
+      "hash": "72dc400d619ffbaa5c92617db229330764040ccd88bb3c5ae13ef6fc5ff2315f"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/metadatavalue/stringinterpolation/appendinterpolation(_:attributes:)-1wm76.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/stringinterpolation/appendinterpolation(_,attributes)-1wm76.md",
-      "hash": "171bf54f4756567e5f097d407fe004d0319891a44373220d8c04ec9f20948e7c"
+      "hash": "4750fffa9241cedb47b834948349b39cffacb47edd2af2b546721580ecac6149"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/metadatavalue/stringinterpolation/appendinterpolation(_:attributes:)-1zg00.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/stringinterpolation/appendinterpolation(_,attributes)-1zg00.md",
-      "hash": "cfcd170a226433b4983a382f94151472a7bb9a5220f36b52b4a24b3bbe58b0b5"
+      "hash": "a3fcfb07fd0f03a3c0e299c04384e56ca199468bf4f83dcd0b25730464610122"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/metadatavalue/stringinterpolation/appendinterpolation(_:attributes:)-2hhi9.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/stringinterpolation/appendinterpolation(_,attributes)-2hhi9.md",
-      "hash": "de480cf5b519dc71bc35717e7d85fa69dd42e4584d3e6bb4d6c674c0503e1e3a"
+      "hash": "27b3fd7fb1125920bc63d08c56eeb78cc4de6a5e359c2111d01c20d0dad909eb"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/metadatavalue/stringinterpolation/appendinterpolation(_:attributes:)-3fdba.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/stringinterpolation/appendinterpolation(_,attributes)-3fdba.md",
-      "hash": "703989d5b3f3ed0c52a5d1e653565425ad9a7fe087164dee7d006be0c9bbe0b8"
+      "hash": "3cba33260d07a07e137dea17cd2cac514cec6e9aabb096be209a67088364acec"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/metadatavalue/stringinterpolation/appendinterpolation(_:attributes:)-3tfxd.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/stringinterpolation/appendinterpolation(_,attributes)-3tfxd.md",
-      "hash": "0c6a0b0d6bba2e669f0a6b55f88ac3cbee25ceaeb2cf792eea4a38e6afb7bf89"
+      "hash": "bc3207438701bb751cbee18fa9100fd394e40c8b419f4a7d13429c5641b6aeb9"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/metadatavalue/stringinterpolation/appendinterpolation(_:attributes:)-4khcn.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/stringinterpolation/appendinterpolation(_,attributes)-4khcn.md",
-      "hash": "f447b4a2a296ec5d487cef089eeab5e239babf8dfd2aa318eaac71f1b2aef307"
+      "hash": "8011d9a2f2cd71e62957f4fe1980a9d317a9b68022ebc4e7b2785c7bdf067322"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/metadatavalue/stringinterpolation/appendinterpolation(_:attributes:)-5jp83.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/stringinterpolation/appendinterpolation(_,attributes)-5jp83.md",
-      "hash": "44993e3ce5f2fb2b9241de05614eb4efeae49e3c41ef18668df2325d17fe3767"
+      "hash": "fd513927a8458a5987fa93629d7761d9c3fb280670539b49a8b011ef0a3528e6"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/metadatavalue/stringinterpolation/appendinterpolation(_:attributes:)-7wlaj.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/stringinterpolation/appendinterpolation(_,attributes)-7wlaj.md",
-      "hash": "8ff72c9ff136311dad371000a3f578feb99511ed990385cee61184add6c20a5f"
+      "hash": "95883f947b784157cdbf9f9481ee63d187d774e3737320e5e6ef2c9674db629b"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/metadatavalue/stringinterpolation/appendinterpolation(_:default:)-1nl4c.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/stringinterpolation/appendinterpolation(_,default)-1nl4c.md",
-      "hash": "6612efd88d2fd5def8bbdad9fee60f725c71b5fe8e005f03053daabc86e1a59f"
+      "hash": "e80783d8e9b146c04bc906f6728615db8f7e11650efac0aef6fbcba6077db930"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/metadatavalue/stringinterpolation/appendinterpolation(_:default:)-30zu4.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/stringinterpolation/appendinterpolation(_,default)-30zu4.md",
-      "hash": "5cd5290ebb469f59cd291320bfc0fc7026d41e89a3999246d4f5a953a463861e"
+      "hash": "4e70157b3dd65d3b9592cf1c317b155730e6a78f183869e69428d0a41296318c"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/metadatavalue/stringinterpolation/appendinterpolation(_:default:)-9mvck.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/stringinterpolation/appendinterpolation(_,default)-9mvck.md",
-      "hash": "79964194699ca0c244f328d10cb9c7156fb98dca8c6673be0323edc28ec9be88"
+      "hash": "d4884392c2c3b40438b0068298c50d2e8053ece67746ce3b05d2acb58d174aa3"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/metadatavalue/stringinterpolation/appendinterpolation(_:default:)-9zech.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/stringinterpolation/appendinterpolation(_,default)-9zech.md",
-      "hash": "a63667c0a0596ad60a4d02536df759799439577e4a3b40bc27dc1c9dd213dfe6"
+      "hash": "3597366e5821f914ab82d7494622f42a9e9b367f177a52eb911d604209475206"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/metadatavalue/stringinterpolation/appendliteral(_:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/stringinterpolation/appendliteral(_).md",
-      "hash": "8d655832973b059ab6adb2a5cb1aaa3eac098da7cef66588250401b52b30f0dc"
+      "hash": "a5a4f4f0f6106ed2af89d92d2a8674dd6dfc96df137b8d355ee94060c054ba78"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/metadatavalue/stringinterpolation/init(literalcapacity:interpolationcount:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/stringinterpolation/init(literalcapacity,interpolationcount).md",
-      "hash": "680ba66e9fd11aa8bd59a26c7b957384af8ab872d5b43c621c4b15ae4476738a"
+      "hash": "dc745a6182985e4355934c821d789881576124755b64fd4ea6652687fa44df1c"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/metadatavalue/stringliteraltype.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/stringliteraltype.md",
-      "hash": "64d371621ff2522b347f54d08d89406de3dd454d47839721272ebcba99522324"
+      "hash": "a8af035ddb8e22550c2acb93701bcb3b6efef56ef796fd4c52f88967d4009a8d"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/metadatavalue/value.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/value.md",
-      "hash": "b83e224dfb251bc0b066ce9d3df49c3754ee0f9e64a45c49b0c265bb78680484"
+      "hash": "2e193ddb6a6d3b34c9e4c4b17696db0c95a88e2a8623261d28d807a2a189d486"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/metadatavalueattributes.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalueattributes.md",
-      "hash": "7f3461ec3c0385278e14f6cf8f5a0930e408099fd4bf5068366d8e7f4f54c54b"
+      "hash": "894433be44449487c7c347af005c6467234e00f986abc0008e53e1ac77e26bbb"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/metadatavalueattributes/!=(_:_:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalueattributes/noteq(_,_).md",
-      "hash": "fdb0a0cae87d0489442beed8b19c7d8ed3b7a7b257cdab66066038349f130112"
+      "hash": "aa35d1ac4b049695d54a6b1d5f3c72eb2d7f1c3d24e64fa8634c68850797dc81"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/metadatavalueattributes/==(_:_:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalueattributes/eqeq(_,_).md",
-      "hash": "e04dc6d6b455ba38a86abe02d6b68fc33037454d68bd56374060cea036b6183e"
+      "hash": "8d21518741fa21f8c9b931607003e8036b99a01d5f4e369064903f1a955d3fae"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/metadatavalueattributes/attribute.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalueattributes/attribute.md",
-      "hash": "d6005a2178deccb4f35745d146b77dda5cda8b413b2aa22109d2880730ae501c"
+      "hash": "01a3bf082407a909390da3343a751b1acbd2351ba2cb1c804a28942875eb6007"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/metadatavalueattributes/equatable-implementations.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalueattributes/equatable-implementations.md",
-      "hash": "b44d5cfdb2d4a49c6bc54636c203b88b3b102bc13931f2a7fb1cbb40020b8cac"
+      "hash": "a66f443e1de8fe5dca69720baf1d4395a89130ae3e4a483bac099d213b2f1021"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/metadatavalueattributes/expressiblebyarrayliteral-implementations.json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalueattributes/expressiblebyarrayliteral-implementations.md",
-      "hash": "23524ccd97a9c85e62d8f9790d94f5ccbd0137f009f59f6207084559fa3ae9bd"
+      "hash": "67b1f3c375d63b32beb1e943f46d0a4d532b1fbbf81d6687fe4ed7b2b9227203"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/metadatavalueattributes/init().json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalueattributes/init().md",
-      "hash": "98df862cc311385dbb01209dd7fd3b2e388d87463697d04d941e23f568931ac7"
+      "hash": "ffb8852ed40704d39b2edf32ccb3eaa9c7b13cff49e523be7804427fa5f1af80"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/metadatavalueattributes/init(arrayliteral:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalueattributes/init(arrayliteral).md",
-      "hash": "7bd9409b6f072fc078e50abc71ae9723d6c0ab546f712708d4a2888b64859f4b"
+      "hash": "0db9d914ca2385b1f19065b56cf74f279a0fa0fb757859f4895d8131fbbce713"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/metadatavalueattributes/subscript(_:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalueattributes/subscript(_).md",
-      "hash": "724db7172cd0363f44a0e0b0c82075b2dae4383e6b739f05ed16e6c133433fee"
+      "hash": "49e7e3d7af406ae7409ae79fe661149f4dee7b572f4bdfb4dcedcac92b11f472"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/notice(_:error:metadata:source:file:function:line:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/notice(_,error,metadata,source,file,function,line).md",
-      "hash": "45cfbb42ffaf77b4425c5a5dd47847dd22d2a575f6602aa0a23f7d6b2ec32ce0"
+      "hash": "b5e1ed57de1c5f78d91d0e964196bba9c500c8ee2edf59f9d5ba03798207d1f2"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/notice(_:metadata:file:function:line:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/notice(_,metadata,file,function,line).md",
-      "hash": "3fea449aae187a5bc7dc852d96ae3bae9b36d390b4a47acf16ecebb8d82ce0ce"
+      "hash": "8c5c57ee593f6854fc769116a5ad81140b33b6b9b97fcd75e2037eb934503af2"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/notice(_:metadata:source:file:function:line:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/notice(_,metadata,source,file,function,line).md",
-      "hash": "248125c7f682e00b02afdde9caf4daa6c9c61b5ec7ec8717c0e9f77acccb65c3"
+      "hash": "4f365b8ce48311448389e310bf636b2f080e73f1a968a0dff856510c40d7721d"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/subscript(metadatakey:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/subscript(metadatakey).md",
-      "hash": "61e6656e1c181276c5552397e6cc015c7f77ee6b5e730d82649d6babe93dc53d"
+      "hash": "2a977a44279f06895dcbf677d60c3e4e96e21e13f0d2600282e93d17ac11c2d7"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/trace(_:error:metadata:source:file:function:line:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/trace(_,error,metadata,source,file,function,line).md",
-      "hash": "bf379dab37df9591a78680f6a4136683aed766e9db88ea711ab396f25fadf176"
+      "hash": "bab9201bc41c163d5ad7a49c0c6d4818b585acb694e584567702a4def9f46f31"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/trace(_:metadata:file:function:line:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/trace(_,metadata,file,function,line).md",
-      "hash": "29a22239256f4fc991ebb3b4a163ff7f1f2881f88223aef90d1941b8d54758d8"
+      "hash": "d7c941f4cdcc26047b6ee7bc97d2e14575bc33f3bf813932311ffb0f62b8fbe8"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/trace(_:metadata:source:file:function:line:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/trace(_,metadata,source,file,function,line).md",
-      "hash": "cd6a06c9abe73d7ef6477d93d88943f3106a8dc8086b74f9dd051c90103540d4"
+      "hash": "ea53e8de5140cf1eb3c7890f8a07477028fb312aee28d1c4d70801f53fb31f21"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/warning(_:error:metadata:source:file:function:line:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/warning(_,error,metadata,source,file,function,line).md",
-      "hash": "ddba21e6358eba3151df69864c3801451cf488a17004d31a12567e70bdb09cd3"
+      "hash": "bdc9450e52ba899a9466f4bd4b7295234e1645f0aa33a87cfe9cdc239b8344a7"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/warning(_:metadata:file:function:line:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/warning(_,metadata,file,function,line).md",
-      "hash": "890e12922510cc4d9790beba482690c571923f916541a6093560115176770bbc"
+      "hash": "f5fea92c2a643cf46f6d0520192e4fa68177306e08c22006bb08c3703f5198bf"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/logger/warning(_:metadata:source:file:function:line:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/warning(_,metadata,source,file,function,line).md",
-      "hash": "c9559620fdab36069a7b9d4b4bc2ddb63cfa001f4cc814102a23e895184730fd"
+      "hash": "6c50ada2045632550d4363b7fc9e901f59e0f8f06fdd6462749871b0815eb565"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/loggingbestpractices.json": {
       "file_path": "documentation/SPI/swift-log/Logging/loggingbestpractices.md",
-      "hash": "ed4922fbe751763423547f6f6ee4f1466fd0eff71d963651cfad9f6fb7e2f90f"
+      "hash": "dfe372488a2c35e5088d78a3c2f5f4d2172d3bb2d16ac8b54409906e77e3d5e7"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/loggingsystem.json": {
       "file_path": "documentation/SPI/swift-log/Logging/loggingsystem.md",
-      "hash": "c4f880258465b572a48f7a14be68ad87225c3965700530d376308d173f6d043f"
+      "hash": "1929fdf1aac0eba8494d10eb6a8bee9292f7d127465b1688ab953f40ff5254dd"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/loggingsystem/bootstrap(_:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/loggingsystem/bootstrap(_).md",
-      "hash": "a706cc76f28445f0781c1ef4d28a461724f0735ead5e9c3e2ba062763eddfd0a"
+      "hash": "637345e78fe88125df46bfca8c400a63f9750fe0cb56e87b1c0e73aeddc88bfe"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/loggingsystem/bootstrap(_:metadataprovider:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/loggingsystem/bootstrap(_,metadataprovider).md",
-      "hash": "0dcf7f726bcbd14e69723011afcb9a096f9bfc400a795151c7c5b0d9a1c95f10"
+      "hash": "da9a347b9dc8e65e6413a6a1d979018196c08d42ef4301e4adbb5da0d7fc1263"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/loggingsystem/metadataprovider.json": {
       "file_path": "documentation/SPI/swift-log/Logging/loggingsystem/metadataprovider.md",
-      "hash": "88f0f35058191d5a42f24cb032443bb6e2d0e5a000d05c8b5282149b7706f664"
+      "hash": "08e44a86177a911c890ec7cb403166a3a3e8bc35827e54d44c82cfbe5a440b34"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/loghandler.json": {
       "file_path": "documentation/SPI/swift-log/Logging/loghandler.md",
-      "hash": "c35c7ac0f8ebc09b4da365cc73a52a5bc66c875a76a131a508ba18d345084acd"
+      "hash": "2e3cbf0ffc4bb8be20fbcee906e4e8ae4e3d26f0a02d7f031162d33e9eeede1b"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/loghandler/log(event:)-17f2r.json": {
       "file_path": "documentation/SPI/swift-log/Logging/loghandler/log(event)-17f2r.md",
-      "hash": "d67c959e39dbd9839057e639b0892fd5c5a41261b93fff73291d1809c935b71d"
+      "hash": "41cb1c0bd4d3500a9a474e6dbe430ce673c0511f2d6630adf4a4f436eb008974"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/loghandler/log(event:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/loghandler/log(event).md",
-      "hash": "21ee258c4a2a21feae3ca8c7c61f8cd9863cd8192ecf558f9a7a00e7f3d4ebb5"
+      "hash": "57defa090283ee62a77d99d02e14c76c8a90357549a45e55ae0e4b395474c4b7"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/loghandler/log(level:message:metadata:file:function:line:)-1xdau.json": {
       "file_path": "documentation/SPI/swift-log/Logging/loghandler/log(level,message,metadata,file,function,line)-1xdau.md",
-      "hash": "f31cfce79dadf030232461794c8b7b5512726d696a18fd4237bbf2c1803f91c4"
+      "hash": "3186d6e1053554e58eb4e62be048ee0134353cae929d678ff40510d7dfe6a9e4"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/loghandler/log(level:message:metadata:file:function:line:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/loghandler/log(level,message,metadata,file,function,line).md",
-      "hash": "b845785559101bc2f782b69d0679a0f0e614241a37d02ea8404f11cefe2337fd"
+      "hash": "c2d53dafe8c50c0432047bb7a18959cb3d6d0d201bcf91e372b6c4ed36903129"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/loghandler/log(level:message:metadata:source:file:function:line:)-69pez.json": {
       "file_path": "documentation/SPI/swift-log/Logging/loghandler/log(level,message,metadata,source,file,function,line)-69pez.md",
-      "hash": "2d8e3c670fed8645b36a77a5317c9936da1f8d3383bcc42acec11ce2d6d942c5"
+      "hash": "708ce238549def0b75138cebc81a211a60115a4d6d142e54066606f7896ce785"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/loghandler/log(level:message:metadata:source:file:function:line:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/loghandler/log(level,message,metadata,source,file,function,line).md",
-      "hash": "52f5b576b34e9c37a107d996f21c6c7d326580ed325d8e3867df96cd053b6785"
+      "hash": "49756e4e09e2f4efc559cc73cead438f63d07f7ff36849c8d0cf2bcec0bfcc57"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/loghandler/loglevel.json": {
       "file_path": "documentation/SPI/swift-log/Logging/loghandler/loglevel.md",
-      "hash": "c865f261511bc1636425e50c18117747e92785b094b1817eea4e00f7156b2a77"
+      "hash": "eccbdf7195e948df6994a4417b26f146e4cb3f4b5ad27dd6b67802187458babb"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/loghandler/metadata.json": {
       "file_path": "documentation/SPI/swift-log/Logging/loghandler/metadata.md",
-      "hash": "b43b92ba5ec15143a6e14d57f0fd530f5503945a5e937886b72ad76518c5023e"
+      "hash": "b00eeb1af4fe9a3a7278c1fc076f17a22ae2f87a6ec60c2e5e105221f86bd283"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/loghandler/metadataprovider-7hq13.json": {
       "file_path": "documentation/SPI/swift-log/Logging/loghandler/metadataprovider-7hq13.md",
-      "hash": "9334ba41ad0f25ae6c95c10605d564bd07c77d8a6ac6807950260288e7dac066"
+      "hash": "77ce88ea6bc604a4ae027e59562a92de3a4c0765fdd4f06937ac699ca3b97601"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/loghandler/metadataprovider.json": {
       "file_path": "documentation/SPI/swift-log/Logging/loghandler/metadataprovider.md",
-      "hash": "331fa90ad1ef147c243c7e08d6cff137f9d250606f53c2ea2acbb6aa2ebf8769"
+      "hash": "0449fcae87fee82cfe9fbde764c3094f8df6794a9a54d4d30950d4dfcb79fb8c"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/loghandler/subscript(metadatakey:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/loghandler/subscript(metadatakey).md",
-      "hash": "890f8983522c479ce3584fe02edcca983482fc18bfef70965d77e731e63d1ab7"
+      "hash": "9e6d3bc43e6e3fae741627455d6aa5970fa16e73e079f7e9d8a3898f741e7b7e"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/multiplexloghandler.json": {
       "file_path": "documentation/SPI/swift-log/Logging/multiplexloghandler.md",
-      "hash": "53e8fe977c4f3c140be94b7bacb5189d247d90d6ff85969583e4cab5ff950b48"
+      "hash": "7994298038226b77e36c0e5b64732f3aa571e91f5f3bd50827a90b06f1fad991"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/multiplexloghandler/init(_:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/multiplexloghandler/init(_).md",
-      "hash": "cb1d15ae3bb10d71570abed3855f7c055050a53805f3a89bc25ea8c5fd220821"
+      "hash": "a281e72109829949faea824f43c96dcd8ae1f6a73f9fb49bbd3e6da659c8154e"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/multiplexloghandler/init(_:metadataprovider:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/multiplexloghandler/init(_,metadataprovider).md",
-      "hash": "c443b3a8902346690ac1c44b1dd2f21f9967aba18b60e25e308e933e90ec489d"
+      "hash": "2891d1706aba3574911d253876f4ac0f482c0dcabb52ac35bb02fa75db08f173"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/multiplexloghandler/log(event:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/multiplexloghandler/log(event).md",
-      "hash": "dc771c6327d2514095589ec19da48337088d4f6c1683b45c4f6d21c2eee35382"
+      "hash": "28a5900d3e0b58a0467982beb02ab46375d631d1b00ac3646f0506cabec2ad6c"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/multiplexloghandler/log(level:message:metadata:file:function:line:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/multiplexloghandler/log(level,message,metadata,file,function,line).md",
-      "hash": "1fe237667811b44181b98f639c2bb04ff81c90789f1a268d3e26bbebdde70c75"
+      "hash": "b0b3fa0d407debda6386319cd3d8efcff9ad0172aca7bd0e8ecf626771c6a17b"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/multiplexloghandler/log(level:message:metadata:source:file:function:line:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/multiplexloghandler/log(level,message,metadata,source,file,function,line).md",
-      "hash": "8915b7936f5aa8e01245cba7b7c31ec42bf95a689855421dd7d2841e8c77f652"
+      "hash": "4c616725c2ad1b31c0d493c279d04d12c31199788633e7616a7db9cea47accb4"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/multiplexloghandler/loghandler-implementations.json": {
       "file_path": "documentation/SPI/swift-log/Logging/multiplexloghandler/loghandler-implementations.md",
-      "hash": "ad55eda172245f20f53fd1b01fac086144abd64664804d4b98c25bb124fbd5ab"
+      "hash": "fec288e21171b21e9a74477809952bedd4f8c3c160edcb87b7467214783ddc3e"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/multiplexloghandler/loglevel.json": {
       "file_path": "documentation/SPI/swift-log/Logging/multiplexloghandler/loglevel.md",
-      "hash": "d298813b13715fdaf565a146aaaa76e6f66a7073e517e7fdad10771b34f95c3f"
+      "hash": "04c2f6799627c9469fa13d878616f298a2f8599a9d4cd0ec966182f34c7ce486"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/multiplexloghandler/metadata.json": {
       "file_path": "documentation/SPI/swift-log/Logging/multiplexloghandler/metadata.md",
-      "hash": "a8c659043a4acb4c01e667ff5e493876e072c9cfb0ae984af80e383e7b504476"
+      "hash": "4148d0b0ec9f4b62d54323bf9f9a47bd660a4c921d3a5e22f34ec0f2b1beb8a3"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/multiplexloghandler/metadataprovider.json": {
       "file_path": "documentation/SPI/swift-log/Logging/multiplexloghandler/metadataprovider.md",
-      "hash": "860356bb273f862cd8c4adbb7756a48aac8acedeeaac7ce1e53019afc4527dcb"
+      "hash": "a84d36f54660ee097ffde1e8a2f832f56bea261d13ca1bed439e20f37a848c4e"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/multiplexloghandler/subscript(metadatakey:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/multiplexloghandler/subscript(metadatakey).md",
-      "hash": "4f7767aa37e79ed0298b65d15b69f5d6502c21b63de5a0785d3c0768d3e557bd"
+      "hash": "13b173849c16d3e72990a3283bb89c74975a3a5612d0218d3150fb7b129d5dd2"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/streamloghandler.json": {
       "file_path": "documentation/SPI/swift-log/Logging/streamloghandler.md",
-      "hash": "b0bee863eb5aaea61c906537aee61f37aba8348bd16f09550a1ecd8486ce28f7"
+      "hash": "2b26fbb1eb1d129e7ce263c3e1d7f9eee901af37e29f57d6911052cbf198f4bb"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/streamloghandler/escapewhitespace.json": {
       "file_path": "documentation/SPI/swift-log/Logging/streamloghandler/escapewhitespace.md",
-      "hash": "fa407a2152fa063c7a64c8d778c5b523c21cdfefa4dc4d0813d46a02de7f7714"
+      "hash": "c58c832561d274274ef5b09640c37e7ae8de26d1b1e16c21a6070620fc21b6e2"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/streamloghandler/init(label:stream:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/streamloghandler/init(label,stream).md",
-      "hash": "03916654fefc56a05ffe1308d3b188503c1d025a3c6286467253b8e4e82a21d4"
+      "hash": "6960b97cc122ab5035b3d3f08da7b8de77039415fddfb9755d8de7445a1ad8ee"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/streamloghandler/init(label:stream:metadataprovider:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/streamloghandler/init(label,stream,metadataprovider).md",
-      "hash": "19a5b26bab2a2b9f008b2ca3565852c9577aefc310296fc6e25189989ca99cdd"
+      "hash": "e747abf2baf3f9d5cd56d9115dc2a4a0f669298b604853dc4f28b2d8d8b1cd15"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/streamloghandler/log(event:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/streamloghandler/log(event).md",
-      "hash": "29ccbfc347a92456dd4545b6eae55b44f1d7e23750d437cc27ab507e92269509"
+      "hash": "7c84b9fd77a5461dd78a18275f82726d871b00d05d8edcb8dae0f582977bc835"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/streamloghandler/log(level:message:metadata:file:function:line:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/streamloghandler/log(level,message,metadata,file,function,line).md",
-      "hash": "48e8f2c962999578d12b2b1f6d55374a477fc6fa83fdfa9e5019fa36c20e4e4d"
+      "hash": "6f3a37d9aa619937eec29e6f26e4860b56f170ed065bb34a88258f7bb53186d6"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/streamloghandler/log(level:message:metadata:source:file:function:line:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/streamloghandler/log(level,message,metadata,source,file,function,line).md",
-      "hash": "79a5d954d8e41b012a2192aac22d073f49f45213db6679e2b5f3e9d11fa65680"
+      "hash": "6bfb6c20b37bd072f1c4a097e0c048f2385bcea08a402033450967bb04b6c79f"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/streamloghandler/loghandler-implementations.json": {
       "file_path": "documentation/SPI/swift-log/Logging/streamloghandler/loghandler-implementations.md",
-      "hash": "0df0d6af0cdea4e54fd685c61508dda4c461844c0df42c479a4711a1d26356ad"
+      "hash": "ba8c31f82ea2964ceb09790a5d4877add30fc36b8d3b680f7a94e3e189a17a3b"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/streamloghandler/loglevel.json": {
       "file_path": "documentation/SPI/swift-log/Logging/streamloghandler/loglevel.md",
-      "hash": "39d0fd71bd674096d265fec7c29588536ec16925183ee46a07c5164b6d393de8"
+      "hash": "16ba7328a2c9661ed8a88c11705371f6859411156867451f733f693a20098a86"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/streamloghandler/metadata.json": {
       "file_path": "documentation/SPI/swift-log/Logging/streamloghandler/metadata.md",
-      "hash": "88dbff7c0d583a48ebbaaa8843dd326254bb6a2753f2f36d1f2fd607f6d1331e"
+      "hash": "b4c0aabd903d7a07427d387b65830869eb8bc9b44c3f4ab49e803cfad0cde144"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/streamloghandler/metadataprovider.json": {
       "file_path": "documentation/SPI/swift-log/Logging/streamloghandler/metadataprovider.md",
-      "hash": "5d938beb9f84d6effd92eb05dc1e0f637d1cd0d1fde7a157965e5ef9bb39cdca"
+      "hash": "52b18f1ca6643825389a14f256fa86767bc7a6ad7f81bda4aa839529c005b25e"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/streamloghandler/standarderror(label:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/streamloghandler/standarderror(label).md",
-      "hash": "3a6f3635703c4b6450a1c1f0cf946604b21f3658a48666da8d2b7473af2e2382"
+      "hash": "80c13edbd3e957f0c15e61bfabc1da769ee25a3b0f68faa68cfff8c270b2423b"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/streamloghandler/standarderror(label:metadataprovider:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/streamloghandler/standarderror(label,metadataprovider).md",
-      "hash": "ce5cdc9b8e0066ef54d907139165f0edd96194b8f8a94dbd81cfd77ee3fc6a30"
+      "hash": "9d08748c4b65897da0b322d858266cad584e8518e83ccb40b82176429095b320"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/streamloghandler/standardoutput(label:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/streamloghandler/standardoutput(label).md",
-      "hash": "1ea21fd20712787242d9f622f295d73f8bee8a5aa2c44b5b9e55e8db2c7ec29e"
+      "hash": "18444bfa330cf1d6ff48fbe17a85210dbfab8105a5ce70d1d286d538b0f029ff"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/streamloghandler/standardoutput(label:metadataprovider:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/streamloghandler/standardoutput(label,metadataprovider).md",
-      "hash": "47db3e15293cfc9e9d3bb8c4eb6d4ede3b54a4933caf53624ff97a4773aadcfe"
+      "hash": "ed2618d7d7eb8f18cafd9b9df7e1a67413c1e7fe45833f76128c8ffda4b03d7e"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/streamloghandler/subscript(metadatakey:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/streamloghandler/subscript(metadatakey).md",
-      "hash": "e08858b2a70e38cdc99cf0801306a0dfd0293622827df003d39dfa03ca6d9b2b"
+      "hash": "8d7f0daf9dbae7292781f8dd8d68efd040f8f616c2cb19e3069c538d9631e42f"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/streamloghandler/timestampprecision-swift.enum.json": {
       "file_path": "documentation/SPI/swift-log/Logging/streamloghandler/timestampprecision-swift.enum.md",
-      "hash": "26b0fe22716cabe3d77e13205facea563dc5e1dc00a4f9056a807780d91f4675"
+      "hash": "78a8210b4c0ce0a39b748c0b2c8a8b69df10003fca59452d0c754b650786cd58"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/streamloghandler/timestampprecision-swift.enum/!=(_:_:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/streamloghandler/timestampprecision-swift.enum/noteq(_,_).md",
-      "hash": "01a8a4c12cac98a02c15ee8451cffbc595e2c50ab1cb5de6259218258f7ba720"
+      "hash": "b57a5a11105d50baf0edc0ff2e709eb78961732356417025a0d97dd0fbe32a0f"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/streamloghandler/timestampprecision-swift.enum/equatable-implementations.json": {
       "file_path": "documentation/SPI/swift-log/Logging/streamloghandler/timestampprecision-swift.enum/equatable-implementations.md",
-      "hash": "3ba28c5299dd14a5dab167deb938ccf0a0cca871dc060433b1db4605a90038b4"
+      "hash": "1c8c60876a1f4b3aa060476e6daccd3e899c808d5723b1a3620ff7c575400293"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/streamloghandler/timestampprecision-swift.enum/milliseconds.json": {
       "file_path": "documentation/SPI/swift-log/Logging/streamloghandler/timestampprecision-swift.enum/milliseconds.md",
-      "hash": "42dcad78824115132e2f2f744a6d2b1d9016a514fcba595c8c7f73c4277356e5"
+      "hash": "8c53f7680e1441a7e0674c602e339515e48bdad8fdab93d2cad5787dd90797e7"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/streamloghandler/timestampprecision-swift.enum/seconds.json": {
       "file_path": "documentation/SPI/swift-log/Logging/streamloghandler/timestampprecision-swift.enum/seconds.md",
-      "hash": "c04006ae78cbb1f061d5572cc81bfe192b963557261f1a55c8fe8ca311f42fbc"
+      "hash": "17a10f73bc302cccfd8e39c9b454ed33b6213efa49ec38afa67b81a757a2d88d"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/streamloghandler/timestampprecision-swift.property.json": {
       "file_path": "documentation/SPI/swift-log/Logging/streamloghandler/timestampprecision-swift.property.md",
-      "hash": "6f1e324239040ce704f5b6601018e5955095de0742d9d946e6910d27ba5fd6dd"
+      "hash": "6a55455ea5152c36aa071cb8594c986afabbcb0e9aaca2791adde5ad5dfd3669"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/swiftlognooploghandler.json": {
       "file_path": "documentation/SPI/swift-log/Logging/swiftlognooploghandler.md",
-      "hash": "bc879f9fc3a60d3bb1c8b03682b276a2944534b3e69e7c885ef1dfce4492c45e"
+      "hash": "e5e6364b84969cb2b3d3f8c99ba9dcfd49d40f20de7f8ea4c97e3bac7d897cfe"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/swiftlognooploghandler/init().json": {
       "file_path": "documentation/SPI/swift-log/Logging/swiftlognooploghandler/init().md",
-      "hash": "b9489f6fe435cd49b71dab9d2a76f3068c4000b418f08887445d078689422e12"
+      "hash": "73e5b27fb9619a2e7d8a012dbbe86af9e7097f312165c1f1218865905eaaac11"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/swiftlognooploghandler/init(_:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/swiftlognooploghandler/init(_).md",
-      "hash": "94cfda34b76efb1a0c611dd95aa9f1af069480fc529a81d2504cf28ec7959269"
+      "hash": "2b314f4a657fea93c6f0cfac3ca92fb05ae20a4504c8bd0d53a69add84a58584"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/swiftlognooploghandler/log(event:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/swiftlognooploghandler/log(event).md",
-      "hash": "30fa6ea2b3e6827b0c9b2ae75a8ccd004bb5d036c3c74f0600a8b77c0c8fbc3e"
+      "hash": "f7e0aa0dbb0f30e737c704388e8bbd1a387109d399c60fc27490d1842d2fed54"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/swiftlognooploghandler/log(level:message:metadata:file:function:line:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/swiftlognooploghandler/log(level,message,metadata,file,function,line).md",
-      "hash": "fae991e40d09b2b493d7042ddb6fbeb773a96fe17885a9e157169de12bb95dbd"
+      "hash": "131558b9cfc11da99491421ec9c38675eb3b8f8ba50d116e97b01543882ea853"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/swiftlognooploghandler/log(level:message:metadata:source:file:function:line:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/swiftlognooploghandler/log(level,message,metadata,source,file,function,line).md",
-      "hash": "2472f8654947a503d9edf70dd56a1de801e7efcd96eb435c0b3555d56bb286d7"
+      "hash": "efee6d0828dc6d9933cb7afa13567600d5d13233118d1b1e7b45d5172ba7ec73"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/swiftlognooploghandler/loghandler-implementations.json": {
       "file_path": "documentation/SPI/swift-log/Logging/swiftlognooploghandler/loghandler-implementations.md",
-      "hash": "c74518a7448731028f84d40f917e83190d997c2e1924510648b6a16dd47e5e9f"
+      "hash": "337df3d25227b6b633e40d007bff0b0977871494c13dada29040004977745658"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/swiftlognooploghandler/loglevel.json": {
       "file_path": "documentation/SPI/swift-log/Logging/swiftlognooploghandler/loglevel.md",
-      "hash": "17802dfde7dbc1d480a75415ece74d94b560f0125071411a56e77b2dbe9e7da4"
+      "hash": "1e26bbf17bedd4a3d9b5074a3b0550b13ed62c5c51335eebce54fbd5961bf3e0"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/swiftlognooploghandler/metadata.json": {
       "file_path": "documentation/SPI/swift-log/Logging/swiftlognooploghandler/metadata.md",
-      "hash": "5f54bd7ec2e9f3c5d4988f9d4e0035f1a13bb180d603a075831715a13166054b"
+      "hash": "8ea08ac542c9f0363a299af42346a9c6e3feadc5650f4431f880b72ad383be76"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/swiftlognooploghandler/metadataprovider.json": {
       "file_path": "documentation/SPI/swift-log/Logging/swiftlognooploghandler/metadataprovider.md",
-      "hash": "dc2d118d38083536f08250ba99aea18f6f8bf969d73771060c65430d5fbeb7e6"
+      "hash": "0fa910ec0e105cb19e2f4bd38cc9559981ec20d15d764b6d8430efd4f1bdb855"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/swiftlognooploghandler/subscript(metadatakey:).json": {
       "file_path": "documentation/SPI/swift-log/Logging/swiftlognooploghandler/subscript(metadatakey).md",
-      "hash": "71d7893eead5287d5b246d1516af6aaed923a600c4b4ba02f0a283c14534c3ea"
+      "hash": "5a1eac8dca23358bfd2c9d205b7062e745898a07ec0af70d0bdc8ed7408e292a"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/understandingloggers.json": {
       "file_path": "documentation/SPI/swift-log/Logging/understandingloggers.md",
-      "hash": "67827fc3ae066c013f3f0c8c115056481cf4694fc5f505e62ce4913316013adb"
+      "hash": "e69572cda6eeea337ed7e1fcc54345e785a1e2f08da7c4200a38b20233d4e4d0"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/withlogger(_:_:)-3dt06.json": {
       "file_path": "documentation/SPI/swift-log/Logging/withlogger(_,_)-3dt06.md",
-      "hash": "84680478639aef107ae08fc8fdc85c5a68740a07ab51a1908815c65f9eb760a3"
+      "hash": "e4e831e310a50a7b5b8764398471e45ba179d67fed063acf2afd3eac823184cb"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/withlogger(_:_:)-70nli.json": {
       "file_path": "documentation/SPI/swift-log/Logging/withlogger(_,_)-70nli.md",
-      "hash": "a7f74b8d99d52522d84b1a0f2c36ab4349fc515ba8a868ff1ead0df094fa6425"
+      "hash": "38ed6a116c57ca8b0131068789c6a252301da4bef52b67f553c60ad44ebc683b"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/withlogger(loglevel:handler:metadata:_:)-2pd9p.json": {
       "file_path": "documentation/SPI/swift-log/Logging/withlogger(loglevel,handler,metadata,_)-2pd9p.md",
-      "hash": "804279d428dc5912a657b126473b514d2b226943ae8116e99688483f1abe732f"
+      "hash": "15aaa3068a71886fd1a9b87c49d712ebd83cecc699e247eff822015a64623aba"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/withlogger(loglevel:handler:metadata:_:)-5nmw6.json": {
       "file_path": "documentation/SPI/swift-log/Logging/withlogger(loglevel,handler,metadata,_)-5nmw6.md",
-      "hash": "350e2f372633e9570043e284728bdc507baf80baeb9f70ba7ff687407ab1468d"
+      "hash": "35d16fe1166bb7bb2400bfb587103fe7c5429c473463c01dbe95741852ba8cff"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/withlogger(mergingmetadata:_:)-2c7dy.json": {
       "file_path": "documentation/SPI/swift-log/Logging/withlogger(mergingmetadata,_)-2c7dy.md",
-      "hash": "6476c44ac163d2168416b3c6f4c2ebb068fa3eb275a55b7566e22455bc9bb957"
+      "hash": "087102b7689226c546bd29363d4fea6ac01fb5af4adf0a55b62a991e273d055f"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/data/documentation/logging/withlogger(mergingmetadata:_:)-3eduo.json": {
       "file_path": "documentation/SPI/swift-log/Logging/withlogger(mergingmetadata,_)-3eduo.md",
-      "hash": "4bd32925bbbb0d0d3f14783823a4743c7a12a3b4e914805dd707de774c93d270"
+      "hash": "1c4e48551da16006f67ff32e2efc6bba4cd524d346db810c0f824da8e81ad40a"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging": {
       "file_path": "documentation/SPI/swift-log/Logging/Logging.md",
-      "hash": "f1b16023e6ad22abe30cd9de2ae56fc5258b6b82027dd7d9527788d77f7002f5"
+      "hash": "49fdd3d2e589277824b855860bd99558d9814c0a5da96d2d68206281b5f2051f"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/001-choosingloglevels": {
       "file_path": "documentation/SPI/swift-log/Logging/api-001-choosingloglevels.md",
-      "hash": "ae100f2ab1667fd3b2d863d1ffce198e88e5932d76b329932cac7bb30046c105"
+      "hash": "562f476b73a3cae488b5c3ca8b429c51c8c127c66ef9461cd90c1876e8e0488d"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/002-structuredlogging": {
       "file_path": "documentation/SPI/swift-log/Logging/api-002-structuredlogging.md",
-      "hash": "d99f46fb54f8f4428b8e24f086fc4682e344a89b3d1227a61fa9addbfbdaf596"
+      "hash": "66a60b70252a675062b29b0046d4b5c78f9bbd7d9ecb65ab1f89a2042bdd6c07"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/003-acceptingloggers": {
       "file_path": "documentation/SPI/swift-log/Logging/api-003-acceptingloggers.md",
-      "hash": "6afb9627a2c5daf00cefd9a3fa48c0fb64765c9399ef3e053a09658a2e229776"
+      "hash": "d1f65d0e2703f1d4cc55e56ba3053f3e46c9b60d1bdef9cbff39a937b040892a"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/004-testinglogging": {
       "file_path": "documentation/SPI/swift-log/Logging/api-004-testinglogging.md",
-      "hash": "73e77d148d795d8395a6c9291a9c0be3a9245a3a527ee13a41b397ed1f01e866"
+      "hash": "255372e7b0fa63b2aae43053c168601323195c06508c3d4a364c87cd81301a14"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/disableloglevelsduringcompilation": {
       "file_path": "documentation/SPI/swift-log/Logging/disableloglevelsduringcompilation.md",
-      "hash": "a7305b46c329cf0daa1acf3b73a0dcb0243e4648c9237be91dff8c8f50d64fc0"
+      "hash": "e65e2cb3bb51f9c17f94b529f1570a42aaf2a3c4e4ac02ca496e60c59b2dacfa"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/implementingaloghandler": {
       "file_path": "documentation/SPI/swift-log/Logging/implementingaloghandler.md",
-      "hash": "b809c455c6de94fcd276d53f6e521c4a192f7eb8077d0cf0078328ae22692399"
+      "hash": "90d37f4b119ee7f56aeb4b08baf7bb4ae7d26318250bd06baefa556fa22590b6"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logevent": {
       "file_path": "documentation/SPI/swift-log/Logging/logevent.md",
-      "hash": "8dd74ff9ecf5c5e3a6a8e79aa12178ccf5f3cb3d15a3e7c63523d4ced37bd473"
+      "hash": "7405fda5bb07cc45c48f85d2c9f663160b87bde9c879555185ce6888122e00a4"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logevent/error": {
       "file_path": "documentation/SPI/swift-log/Logging/logevent/error.md",
-      "hash": "cf681a4716feda5fe4e3232a3fb1d46473d3521fb469a3988f375b1b7849e658"
+      "hash": "3bce683f2d6c8cc7a72d1480693185fbcd2efa1424be3089dc78de10e7e21045"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logevent/file": {
       "file_path": "documentation/SPI/swift-log/Logging/logevent/file.md",
-      "hash": "3cb343cfef37d6b7c12cc2cbf59f16d26e0d7b90bef54ecfcd781ff19e355a89"
+      "hash": "472173d1bed02420df9829470f09b0f0392d11c15ed27789b56e6187d6fd3c55"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logevent/function": {
       "file_path": "documentation/SPI/swift-log/Logging/logevent/function.md",
-      "hash": "9ae76c6c87cc40ab73924a1df287da559ee65764155ab7b075eac8ee04e7b77a"
+      "hash": "2921b0b62940da63b35ad24b558b3e317e2ae7dad01769a8a843d6f667fbf114"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logevent/init(level:message:error:metadata:source:file:function:line:)": {
       "file_path": "documentation/SPI/swift-log/Logging/logevent/init(level,message,error,metadata,source,file,function,line).md",
-      "hash": "d83bfb2cdd316215b2c160bdf54366fd37a5241c7a8cfe5dd5a9c8036cadc936"
+      "hash": "e27aae30a74aae73a0830c147ad40e04a19fe3194f6fb38009fa5369b316af67"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logevent/init(level:message:metadata:source:file:function:line:)": {
       "file_path": "documentation/SPI/swift-log/Logging/logevent/init(level,message,metadata,source,file,function,line).md",
-      "hash": "e424ef9bd7632553cb43a91d17b7790c60a3d43b98d062c3d02716ce4aafa2d8"
+      "hash": "c3839bf3c95b01dceeb291e1421c0f92a55cea373bd59005949ec846b8da57c5"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logevent/level": {
       "file_path": "documentation/SPI/swift-log/Logging/logevent/level.md",
-      "hash": "81a297d984ee17ac8b64352ec1978efac190381a227f3d4feabc56c1caad32e0"
+      "hash": "014b65be8d6e863361d61e761898535973a0f7be6f43bcd4b28878ee36e9e0a1"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logevent/line": {
       "file_path": "documentation/SPI/swift-log/Logging/logevent/line.md",
-      "hash": "fedf68e8506a93d450b30763aa58a8d5f5c4fd4dc43fce1a4ac3e867acf4b345"
+      "hash": "6c3f0f535e4097685490588c354ea564d312e5d67eca69383b291864a04cea18"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logevent/message": {
       "file_path": "documentation/SPI/swift-log/Logging/logevent/message.md",
-      "hash": "3e429cd231dbf41546b9350d69ab8d734abebfe07489b2a2e9fc1bf72bd84806"
+      "hash": "9801c86a874986a070b36548779929b3a67a61db91ce9a8c5abd36fe9e54cf9c"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logevent/metadata": {
       "file_path": "documentation/SPI/swift-log/Logging/logevent/metadata.md",
-      "hash": "ded3f78402fb6ebd45c062d79ca282d4681d50874c55f2ec20c8a4d673d85bea"
+      "hash": "c300371f7d3c8013a7f70cf9f663820441304538bcefbeb96de896117158120e"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logevent/source": {
       "file_path": "documentation/SPI/swift-log/Logging/logevent/source.md",
-      "hash": "9a3ce59e9448bd7c8c89c5e7550afc9af2ac75c54e9ea37f65d206be6ba5ed09"
+      "hash": "21b7d4bc3a746d097380f281dc401efcf85ac025f82335dcc414faffde310bd9"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger": {
       "file_path": "documentation/SPI/swift-log/Logging/logger.md",
-      "hash": "5d9cae47ad05bdde1439f2e5786340de0b9398170e502bc91e4a3b6ea95e72ee"
+      "hash": "9a845e7fd1e8a8e4c822774269312bcaa22c5c46b3555e4ffa6c195c2b347bdd"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/critical(_:error:metadata:source:file:function:line:)": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/critical(_,error,metadata,source,file,function,line).md",
-      "hash": "c21a662ad092c7aa8b5c0253f813ea26c6d3c7be6a6fbf49be540ed3bb5602ca"
+      "hash": "ce7870d452556b6b3eb1cd4eb3b81c9d78fab35c9e0d218d8d9ffe21359ae463"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/critical(_:metadata:file:function:line:)": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/critical(_,metadata,file,function,line).md",
-      "hash": "f2c45e05b4512999feb5926165328b70b327e5a1d22b7084868f9d344e340dc0"
+      "hash": "ebf4858124a34fdae4fdb3242499d3f0297f4a3f071ae6befc913c406d686df2"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/critical(_:metadata:source:file:function:line:)": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/critical(_,metadata,source,file,function,line).md",
-      "hash": "e49175395c85315c05ef5746ba6cf88001a3d6a8d6c2273a6cebd36ac4ff244b"
+      "hash": "1ae56312ec16a1fbc02fd5ad6284b3fd24042929589e06a4a4c7c183ec07cbb6"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/current": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/current.md",
-      "hash": "42fda6f12807d8e9f2b7cf6b2cad4ab1b272e89bde5935e8930ff6b8c05d903a"
+      "hash": "2f95d059ca178c76e4bc71e36d0848b4de275db15f052241473e6987a809d269"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/debug(_:error:metadata:source:file:function:line:)": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/debug(_,error,metadata,source,file,function,line).md",
-      "hash": "c8d08fddc4a7ef938ef54049f3b94907fbae9b371fea0bdcc09778a1fe94828f"
+      "hash": "5c4ff0dee68eb42d5734fe3e5951b94c2180e0dd7fe57f5b2452fabb46776005"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/debug(_:metadata:file:function:line:)": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/debug(_,metadata,file,function,line).md",
-      "hash": "009bcb81055ec3de102e9c46cab09d18775b939ec17904d9fa1215bca77b2107"
+      "hash": "6ff2b47138999d075c9e0089af0f44f6b71629d1ac98f7e6fce680f5ad31ecfa"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/debug(_:metadata:source:file:function:line:)": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/debug(_,metadata,source,file,function,line).md",
-      "hash": "163f4d2877f27d29cbdebeaf85fabd1c6f272c39f466df8042cc8eaaf97badcf"
+      "hash": "1019424466763b13a73ba9083c94c22976b01a5e2c1a209c5c3b3537cd8629c2"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/error(_:error:metadata:source:file:function:line:)": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/error(_,error,metadata,source,file,function,line).md",
-      "hash": "8f83caf2d63c1bfd013b8ac002f0250d43cbf1d3f777761ad8e3729672bf41c0"
+      "hash": "db4b605ff65d274eea773a0f023c6816ea91827099cfefd43e8aa421a74110b5"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/error(_:metadata:file:function:line:)": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/error(_,metadata,file,function,line).md",
-      "hash": "d639615c3616e980ff68be55a41653b902eaf9318ddb1f149dad680a0a15bbd9"
+      "hash": "388fcd46e8c70871595491fe0d5cde54f1a2c46e7d360a497cec085bac7c7c81"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/error(_:metadata:source:file:function:line:)": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/error(_,metadata,source,file,function,line).md",
-      "hash": "2afa53e6901e74f6de750c1e7c85e7886577c746275a618240945674421cb870"
+      "hash": "9767e227a576376488259f7279ee6e792a35bfc28c4249797eba0547da078acd"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/handler": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/handler.md",
-      "hash": "d3def8e375fc86f633aded8d16c46bbc750dacf51d54a920faaa4dc307c4633d"
+      "hash": "68200c1d2bd02f446813a1a00c0e2fcabb68629286f57001fdb29a96128c8e07"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/info(_:error:metadata:source:file:function:line:)": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/info(_,error,metadata,source,file,function,line).md",
-      "hash": "6ec98889ca9e07c136146cc9aed0463d91223c340c7bb55c42cf7decb1d79d46"
+      "hash": "c50bd2f4f3130dcfd1e09522c5d697b2720ecead8c898b916d341068699008d7"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/info(_:metadata:file:function:line:)": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/info(_,metadata,file,function,line).md",
-      "hash": "03902474a9403c3eec396098c3d58fcb6fead8951858bdd2093c5aa2f483048c"
+      "hash": "d9ac5c9a24a7580ba1ade26beecf43d7d27234dcd3e6214d2ed0d4d1be75cfec"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/info(_:metadata:source:file:function:line:)": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/info(_,metadata,source,file,function,line).md",
-      "hash": "010ac618a21656402bdad92c07eaff66a95f5ef1505dc50a2019a7a1da6c9369"
+      "hash": "dafc6a377160c927542f385ed4f0d37e25a61b49774e4f8ab1662c4cc74aedc4"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/init(label:)": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/init(label).md",
-      "hash": "89d676f6ba96ee11a2c98e0de3addb87ea7cc59974d600652f9a5f045244c8bc"
+      "hash": "fbe2ad75ed024306546e38d28cfbf22178e3391705d60e1237dd30e0914f4d28"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/init(label:factory:)-6iktu": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/init(label,factory)-6iktu.md",
-      "hash": "51025d7a0362640a145088e5d2af20cf17f0923960904f83c8e023049fdf2fe1"
+      "hash": "87f7558e4671dd00ec1781bbce1a5f04cbaba92d517ddc3ed1ce7e3fbc53afd0"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/init(label:factory:)-9uiy2": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/init(label,factory)-9uiy2.md",
-      "hash": "da2b03ff30971da7d066f2f939a7784da4ba5f2efade753b2886a1c8c0c9ba47"
+      "hash": "37703d2065296fdb5c97a4ca806d29a1b12cafe644a8d7b348c062e4b2f92b17"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/init(label:metadataprovider:)": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/init(label,metadataprovider).md",
-      "hash": "fafc14725a9f39d4eeec18131faecf5d08e270ac5b9501e64232e1a3e04ba051"
+      "hash": "edf44519599a834beea8a7699129357141049ce920de232d234482487c655f88"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/label": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/label.md",
-      "hash": "07f6d8478ef256dd0b72d5dd3e1fe6a20cabcc70352e04cd6ce9e9037fd52739"
+      "hash": "45c113a574046360cf5b40e78583d4e3ec6b3d80b794aa81fb58820a7d30b9b7"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/level": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/level.md",
-      "hash": "0d7a8f2447561cf40c9c8011d9565d63086a76bd585f5c72e5c26a5bfae43e4f"
+      "hash": "dd022f6c644f1d784db2dae8f15457d510ccf9000804741e6e8f3a2d225c7bbb"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/level/!=(_:_:)": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/level/noteq(_,_).md",
-      "hash": "af0c0ee7bf562d66f3c92ed85a945487f47e0eb74e2dad529257722231eaa377"
+      "hash": "39fc4c4505935986a80f4fed1379736dc5664a5fe4f42ca601e23b01f416c008"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/level/'...(_:)-181cj": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/level/dotdotdot(_)-181cj.md",
-      "hash": "b1d0783168c1a24bb6007a77575c2a9de3009f6d8c53847cd347c8f9e432c22c"
+      "hash": "feb29256dd50469c695aa168335f7c9bc563f1d1cc26d33c260ed8a5b5095421"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/level/'...(_:)-9337t": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/level/dotdotdot(_)-9337t.md",
-      "hash": "d10899d93e3951853e1f66201acc6490266c2aa0b69440111e0a5531612d8e07"
+      "hash": "1ed92a457240368d95492e41c8f937c38886086463aa837d9c13e7e1c9fdd1e7"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/level/'...(_:_:)": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/level/dotdotdot(_,_).md",
-      "hash": "6d266e95cf4a9ab7667b054d7000ec3b6323dcd7695082b9e4d61d9c549d6baa"
+      "hash": "2ac6020df6bf28c9c258ad9f3deb5372e32900822c1a4e935430b639f874bc7f"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/level/'.._(_:)": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/level/dotdotop(_).md",
-      "hash": "1809a867fe47f3191066fa23f645dfae7c643d979e2600c0a8fe43016b6416de"
+      "hash": "ab4e7573be4b1fecdf1f7a50aafb293fec41c9c74f32aa061f6a0b86fcd3082d"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/level/'.._(_:_:)": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/level/dotdotop(_,_).md",
-      "hash": "647597729e0a0d594bfc4eca3015717a5ff9ca85a43a440fc064637827fc4738"
+      "hash": "6d06905102aab096a8703652144a7f50dac4d7e10846910fefc2c132054d7e05"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/level/_(_:_:)": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/level/op(_,_).md",
-      "hash": "031c77a0febaa930b3a9831068b4174edd861ad854f70ff6dbc8f442f7bcff1c"
+      "hash": "328e1914c71443112a1734efe84d2b505614d31b8650ce86e7f60493c23bc896"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/level/_(_:_:)-1ebiv": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/level/op(_,_)-1ebiv.md",
-      "hash": "a3b08073953ca4f050a968a453e2682b084a4d1482dc2346a672f217bb5448de"
+      "hash": "9b8a7e94294b182cb2eb42eec2db2b4f5b48cad6954b27c8f9b79f95e3004b3f"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/level/_=(_:_:)-5l40d": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/level/opeq(_,_)-5l40d.md",
-      "hash": "eaa775ee45c40db243768a9f5b7823c37e8bcc3368e4dac16f1bdde739bc69be"
+      "hash": "d0a2d328c02928dfc837e18a97496aec6044ac1b1635d33406bb230a20121c68"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/level/_=(_:_:)-678b7": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/level/opeq(_,_)-678b7.md",
-      "hash": "182e5b1fefb9f5c91eec4b8444410f2d0464d0b0634ff62b79ff7388768b5c46"
+      "hash": "96648305a5482476ecb74751fc76e85a49149f9877be19391ad1cdb06544010b"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/level/comparable-implementations": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/level/comparable-implementations.md",
-      "hash": "3839fbee15b4b71bba3bf1b586ca4ae598b8155003e094d532f4c0d951cf17fe"
+      "hash": "446e1448e17fa8c889ea8f47877dc4936f819bb265a6df04bc573bb6a06b2280"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/level/critical": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/level/critical.md",
-      "hash": "11b3200e8288c24302425d487545a71c28e1b024cff09051769a8832a3e4f0a9"
+      "hash": "ee7054b4e6c445a0615aaf9ead0a2e9e34af9881fa6ec9ffd53cb7ff398de976"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/level/customstringconvertible-implementations": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/level/customstringconvertible-implementations.md",
-      "hash": "70f52a9043ba62df1de57a9d71a46af68152930c16da6a3851eb5033371827a5"
+      "hash": "d29954335ed18dfdbc992ccc9a670a7a665b55a64bd8f8c9a0993eac37523be4"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/level/debug": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/level/debug.md",
-      "hash": "64ad9b79ad4308e47813b9d1f1f0de4a17b0ce06689b8dc1a71ed23a6cf17191"
+      "hash": "f0f1d125a9b2c429d0d5a47af1b3dbd3d08afb9c3aac1313dca07483920d87dc"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/level/description": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/level/description.md",
-      "hash": "7406ff0cb38f5c7c546772ffd876005b2b3fdb84c1e4ccc2770c509d99ca9ed6"
+      "hash": "3bfb6358d2e9f3d33748f022ca41b6564910a7100201e14dbcf6624ce30288de"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/level/encode(to:)": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/level/encode(to).md",
-      "hash": "739d031274fe1c8e46fe56819b09757a4de9e63ac0997ce3135f793dcfa830e2"
+      "hash": "82ff5b21c4a85b9298881c060e03d9996eeeb1b8cabe46606de1ec743d679e65"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/level/equatable-implementations": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/level/equatable-implementations.md",
-      "hash": "64ee2729e4a8820bd65bd41ea5408b7f6b77fa015129fff988acb0de4c2bf0fe"
+      "hash": "250dedb50104015d1e4e2e66946c21d96048b10c7473f5ab54dd1a16b622c07a"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/level/error": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/level/error.md",
-      "hash": "ce7abf60771574b58f031d4b511e32f97ed28fe6e84cc7e33557cfcc801b9a74"
+      "hash": "730d8511053a2aa3c985af37c65f1d04c637c9f1b4d520e7cdffd119a851a18c"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/level/hash(into:)": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/level/hash(into).md",
-      "hash": "be9d35212d18bac1d8e6d7a1f336ff9c05f8378764edb146f318153efd1f6951"
+      "hash": "6be87a7e27e56f04a849ddc54f08d190b7cd1c9355fbc35f3037bd4f03cfd6e3"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/level/hashvalue": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/level/hashvalue.md",
-      "hash": "f864c86496254313fe4ed12d42b0334a6af55beafdd2cf2aa7598cefeb5c847c"
+      "hash": "c6379af756c31fe90957881082070715f63526a36d1e01e43ec6efc767f9d079"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/level/info": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/level/info.md",
-      "hash": "60e3262fcaf1753dc4d4d1a7abf4780438fa4fbfb7d819fa05fd6c32a1be82d8"
+      "hash": "3d3665742650d4e13a814430793486452d08bf3960bafff7f1d015c4f0b69032"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/level/init(_:)": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/level/init(_).md",
-      "hash": "f0b09b3249b2c844180586c299a269ae7ab593dc3fd49dc6ccbd15bab3ec49ff"
+      "hash": "99b54a89711428f7f751e143f8dd4fe86977da326c6557ef8a8b99d6931ff109"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/level/init(from:)": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/level/init(from).md",
-      "hash": "5fc0e0fd85d33568283e03585ed7889a97fcd46cba99e7b6441387bd7568658d"
+      "hash": "6d05d17e0ee349668bd6f651e8727ec12a51d79e880ccb49d53e33e420fb2865"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/level/init(rawvalue:)": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/level/init(rawvalue).md",
-      "hash": "29444dcfd930b4f2f25c5a0d10d3fc7012a0c6e07525f55f7eb3032f8614babf"
+      "hash": "fc12b67bf3bd0c6fac1f868a892afb176a977ea03b91e12a3ba92558a0610b8a"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/level/losslessstringconvertible-implementations": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/level/losslessstringconvertible-implementations.md",
-      "hash": "531e1d9eddae9cfab671aaab0c8efad6fba111d97dd45b089b902a54a8d01e7c"
+      "hash": "a77660a08d6ab8c570c5119cf8f48dae4c4c37cd0981bfd2be8303d6a64ad22d"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/level/notice": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/level/notice.md",
-      "hash": "ef2ad7dc634ac72d3dc4bf7bf131749a0d75a524f664f633c94dac06f5bc486a"
+      "hash": "e332145717a1d1255cd5322c903bade0e34fecaa9c4894caecec35d3ca82e2aa"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/level/rawrepresentable-implementations": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/level/rawrepresentable-implementations.md",
-      "hash": "5ab3089fefb0bc72dbcfd4d807b53e968ee12af8e14927bf078efbce7876e12f"
+      "hash": "b55241ec71f137a9317152ceb68144d0e3827e593ccdaa26aa1fcb7b4af0e60e"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/level/trace": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/level/trace.md",
-      "hash": "51145836b5d0ded826bbc2eb4931cc0dd484fee967481ca820a86600e251cb1f"
+      "hash": "5f42eedbcb2e9ccdbe479d2074de802f9af8055cf01934e19ab1d612698dad70"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/level/warning": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/level/warning.md",
-      "hash": "42df671199e5d430b52002b0a2c804fa620816482bf6be0bb4f8554ab56beccd"
+      "hash": "0828991cd176e67bcbda63b84bd34073ed45e1bd4adbf32879b2cd038df50e18"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/log(level:_:error:metadata:source:file:function:line:)": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/log(level,_,error,metadata,source,file,function,line).md",
-      "hash": "f1550b237c098ef91d45d1a8c99a8d42a81cbfbbaeb0b5852b8ce9dab14ff4a6"
+      "hash": "4f7feabf63f6942e4844d40b40c76d922e2d85cd53d5d050ad6a905bfe7ada19"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/log(level:_:metadata:file:function:line:)": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/log(level,_,metadata,file,function,line).md",
-      "hash": "2f7d3f69dd27c16bfb2d014f68521b1dc425663b35d51212fdf0db28feb7a06e"
+      "hash": "41b5210cc847d7128f339f4718793305729b7df6467ee4487b219b5058f90940"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/log(level:_:metadata:source:file:function:line:)": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/log(level,_,metadata,source,file,function,line).md",
-      "hash": "bccedc0bc404d1a8fd108a35b6ec4d4d64578482b7b57baf4703c1d522af52c3"
+      "hash": "4a6a79a5dec1cd807dd8653ffd0ca6ead33e8064d5e4ce5c5a64d529234a773e"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/loglevel": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/loglevel.md",
-      "hash": "f1704e10e736726f4eb964db51f306d7e2536a41092317d1181266eb3fdb9f77"
+      "hash": "2793efc202dcfe9b308cd18f64077d700a781815ea38b0a03157b20a06c62c69"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/message": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/message.md",
-      "hash": "16336bdb7053c08f3fc6af099d231d42e742dac270b9f927a251a209ff1d07a9"
+      "hash": "53849fe908a1c4581273baf2fd1f69dd2ab5640920f547e3a523a1f1627ac097"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/message/!=(_:_:)": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/message/noteq(_,_).md",
-      "hash": "b658b01ae02ac87b6ac8a9c895a81fc049c108bf416a2ef01b22d77f23bded69"
+      "hash": "6767eefc2e339b4d323fe8b5d28e63e3363d3bccb699e3d4cc7ce6ce742138f9"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/message/description": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/message/description.md",
-      "hash": "f6c36ca20b2ca6d5c15e1600c1e3db0cd4d432eefae928c73664c0e513e4d802"
+      "hash": "82855ffb7edf89591dd706fd0adea7b549a7dff09c30ad0e30434f484ae55c6c"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/message/equatable-implementations": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/message/equatable-implementations.md",
-      "hash": "5780f7033b020f11d561e714ca1adaf8b2974c92c1964587112a62e5f5ca1b6c"
+      "hash": "385f3590951f682ff45c3b1c25234f167c531f5104b2913901004358b86fb640"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/message/expressiblebyextendedgraphemeclusterliteral-implementations": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/message/expressiblebyextendedgraphemeclusterliteral-implementations.md",
-      "hash": "9297e140b13d68d132c32a4daa566d375976f64b22213bb3170d96dc932bb165"
+      "hash": "aed6452d2d1c310c04275a3314527c398df1201f3042deffb2d71b954c12b4f0"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/message/expressiblebystringinterpolation-implementations": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/message/expressiblebystringinterpolation-implementations.md",
-      "hash": "00e44d72b1525578cd94d1c14a381de0c3cef8a8983eeb7ba1f6b04fcaee8e18"
+      "hash": "09ab1953aec29cfd5c2e3506b78e250636d5a772b1fc8bb1ffe57266fb399b16"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/message/expressiblebystringliteral-implementations": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/message/expressiblebystringliteral-implementations.md",
-      "hash": "47fe16af49a5683d0ef2ba224ad1c73e61869c29464a17449f7219d661298aaa"
+      "hash": "1de6d388bfd29d9117051b4aa2b70cb3738793eb96a54590648b10a25ba0a7a5"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/message/init(extendedgraphemeclusterliteral:)": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/message/init(extendedgraphemeclusterliteral).md",
-      "hash": "8500922aaf7b2e854fd5f4de0d010156ea4bd9229bc13667c87f2fba47a79ba8"
+      "hash": "004e9f02e5052711dbe853c15bf6927936386411b25f196f0684ba99974e7a60"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/message/init(stringinterpolation:)": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/message/init(stringinterpolation).md",
-      "hash": "efae91cbb1f73a6df4ad0a9f47c4220d47c7f2882d4ccb844f7b53b9725d3b42"
+      "hash": "fa51e427188594e2a2a12ff23da5a90eb6b19c219d00a9622048eca902f33a72"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/message/init(stringliteral:)": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/message/init(stringliteral).md",
-      "hash": "19d4bde859037bda4559e9a572b2dc18c10b7b79729bdf1c4ff8f644621b1d3e"
+      "hash": "0eaeb44348fba8b05fb6a646cc71a3bca99b5be1a297fb63e12f2660c4878906"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/message/init(unicodescalarliteral:)": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/message/init(unicodescalarliteral).md",
-      "hash": "3de581b4e18d227c892d19278ebc21eb74e9b963da15e03a7fc7a7645be1976c"
+      "hash": "33e39e20e1bf5aa47c48e9c988cdbba9539a91ab449ef089f0827c6ceee2bb86"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/message/stringliteraltype": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/message/stringliteraltype.md",
-      "hash": "96de41e530dd0a6f4e469142402992d55c5ec19e26667223569024601c9f5b53"
+      "hash": "2e7d351fcd2e79c2e2aeefec5c2618aadb59ae0717eae635f21e5a60042a4e5a"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/metadata": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadata.md",
-      "hash": "122ad675923dc515a3b7a007ee71f512dd66f54ae703c6c60e965733dc08b4c5"
+      "hash": "a7cd813a1625dde9a3c5082c426d8e52e9d281e87d35b74050519e17bb8db638"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/metadataprovider-swift.property": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadataprovider-swift.property.md",
-      "hash": "39b682eb9b0778c9ddcf5756d83f690cc84b624e45633db577afb8420045f448"
+      "hash": "89e6851cc9aafa0069cadc60d48a4c0085fdfce7935e986ffb077c3ce220256b"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/metadataprovider-swift.struct": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadataprovider-swift.struct.md",
-      "hash": "ca918ab96f3cbdefec5f0dad33c5d04093febdd9dc86111583560a95682d5bb4"
+      "hash": "7db3678e9cf2b3f19d0818637fd3e1483b23d817d2b931ce69440f801470cdd0"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/metadataprovider-swift.struct/get()": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadataprovider-swift.struct/get().md",
-      "hash": "291af4175b6822354ad66004f5b7a009d0e4596d268b075b4a5fe37f7888e256"
+      "hash": "22aa647dace62660b09b4634a2915a3a670a208391b8220e1a004278bf4a5ab9"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/metadataprovider-swift.struct/init(_:)": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadataprovider-swift.struct/init(_).md",
-      "hash": "a003f66a0172d23a1413c363773f6698f201ece2ba92cc4d7169b221bfd9a7bf"
+      "hash": "df5d0de897955884c33ef3b80585bcab22d636274446fdb71bcb8f91b44c1bcc"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/metadataprovider-swift.struct/multiplex(_:)": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadataprovider-swift.struct/multiplex(_).md",
-      "hash": "22b24caee25c0f1e99b3131c5b503609dd369b51790d481fd412c11f85004c67"
+      "hash": "b169dbeae091d5658721eff61ebe61bac36719ffbc87856de691fabf1032bec7"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/metadatavalue": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue.md",
-      "hash": "81702b2dc00c9e02884dd0036b8760c4fd1fff2c2c207a0dac09a97138668828"
+      "hash": "33ccd54d46215025ab3d35f1a87e2e2ddbbfb8c106c1c6f94301227a72133615"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/metadatavalue/!=(_:_:)": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/noteq(_,_).md",
-      "hash": "3e7d8c79eaa101e2f9088db6ac6b5c7ed766106ab8b8d6541d44d17a7a8f49e5"
+      "hash": "addcc78ff15afe3fe31f272d44e757524078a37d5d68caaada88aba61d662a9b"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/metadatavalue/==(_:_:)": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/eqeq(_,_).md",
-      "hash": "279deef59aa724044ae7e196171345342af2a4411617a3c78757b3c8d98627f6"
+      "hash": "e48d7639aa842bfd3cef78c8d577b9894691dbcebb1e17880b56f8ff920581f6"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/metadatavalue/array(_:)": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/array(_).md",
-      "hash": "eb64261b54d145a1e1524c9c79004877e6fb3a5f7e470f7e8a1ab5b8a45838ef"
+      "hash": "2f1df0f0e6907d3ef53109a5e2437bde0439979fa2f11fa06d4cf3a8d8ccdfbe"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/metadatavalue/arrayliteralelement": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/arrayliteralelement.md",
-      "hash": "64f591c9fdae66d8ea85d72535d2fa4bb89a4114021096b4a200f75bd6ebb3fa"
+      "hash": "e82c4496821f8a15f3a4a819424cfcb0d893c2ab6cb549dc8b51d3fa0403502e"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/metadatavalue/attributed(_:attributes:)": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/attributed(_,attributes).md",
-      "hash": "b830bdd6950d76628bf2e5cb5198d416a3d8bd9d3511c1b060c4802b26c1cb8e"
+      "hash": "85b40e159356de285e044ab9c7e8dc4ca2246f34f4c7a77bc911e0a7aa0fa57f"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/metadatavalue/attributes": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/attributes.md",
-      "hash": "1e03872e19b5871e919ee242f0dc859e12660e8d6464af70f24fb4509f30f8c3"
+      "hash": "9d908d156205472b0d4484d623699c1b4805f8aaf1b86c3ff8d7b4c621b861bd"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/metadatavalue/customstringconvertible-implementations": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/customstringconvertible-implementations.md",
-      "hash": "6d5b52097690a8baa1f280f305e1894bbe6bb999c7be939f525dfcdb1c0a102e"
+      "hash": "d0b12336817886731d641fc734a3813c37cf93dd19938b693120bf8abf0f2840"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/metadatavalue/description": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/description.md",
-      "hash": "3892ed3262fce838a7385a6f345f8fb862738f8499c99513d9f42f7d4f51f0e7"
+      "hash": "15621db2083f4219c60c6d2c00d17f11b27add39d147ea121145266c1514c844"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/metadatavalue/dictionary(_:)": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/dictionary(_).md",
-      "hash": "3f09485f153bd8f87b55dce4d0d5b45300527649f384751de0b83f9a2138b8d7"
+      "hash": "c137c31d587260e00b2557a7f1bf93453ba759eacbc8801f320b91a2683739c9"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/metadatavalue/equatable-implementations": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/equatable-implementations.md",
-      "hash": "677423ea49c2d1faceba2fbb5cabf05a2e13a4887c6e78edb54340daeaf446df"
+      "hash": "2b6b1404140073f341616ed108b35a78f2f337295ad4ed6d009b6fb5aecd8f59"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/metadatavalue/expressiblebyarrayliteral-implementations": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/expressiblebyarrayliteral-implementations.md",
-      "hash": "41ef89ece6c0ae300c508aa0592be28c3cdd1024fa72dad854c9be3f1bc989cc"
+      "hash": "1123ace971e994c6209d5173638c00c7fe164332c12a445c92caab71808d7fbf"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/metadatavalue/expressiblebydictionaryliteral-implementations": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/expressiblebydictionaryliteral-implementations.md",
-      "hash": "2d50888b22e65573ebd3c7a8c560b4f4037af41bbd5aa41f9c721f24e1d912a8"
+      "hash": "60c34f3713a3d6851d3fa18546e66338256f3783eeebb16bd46d31ca2ac601d9"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/metadatavalue/expressiblebyextendedgraphemeclusterliteral-implementations": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/expressiblebyextendedgraphemeclusterliteral-implementations.md",
-      "hash": "5a0d8852c5cfb7b764809c18798c73976eb50594d9a59039bdd49f73c7c2a89f"
+      "hash": "d00b355f14a7f6b92a6c6627558aa8587f171fee4d1fab7e3629ada03eea71ea"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/metadatavalue/expressiblebystringinterpolation-implementations": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/expressiblebystringinterpolation-implementations.md",
-      "hash": "f34c4ad6908829ad33f454f102d6f21bc6e3e9bb085c76d76e71eaaed456c27d"
+      "hash": "c1652f8d3693448a2d8d7ba92877a9121458dbf2316d19433a57f0da08ab6cae"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/metadatavalue/expressiblebystringliteral-implementations": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/expressiblebystringliteral-implementations.md",
-      "hash": "66ab8887bd7689ee2584500b50527c7a975f131ab4a5f4b52d562b3e159d5d9e"
+      "hash": "79db934777535f87f3742c2c2943ec072f4adb6f0fa9312777d8ffd21a8c05e1"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/metadatavalue/init(arrayliteral:)": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/init(arrayliteral).md",
-      "hash": "20c1006b3373341c29cb9a5c21c09f2df8dd799d9f2ca35111d93e3993773424"
+      "hash": "0521c43fb889501218c6ca00c7afa75e8caf585c081a5d1b842a1541bf080d17"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/metadatavalue/init(dictionaryliteral:)": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/init(dictionaryliteral).md",
-      "hash": "07a5f0e2958530f55a7cc402bcc76628d34a48abe2ea7ae9055fde9de3d65ced"
+      "hash": "98cd5eb34e38a1d29a2416faaf80a82aa1efe00ab9012da3151d8dd991e4d6b5"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/metadatavalue/init(extendedgraphemeclusterliteral:)": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/init(extendedgraphemeclusterliteral).md",
-      "hash": "256146fd6d1ddcd69afecfc4a0d63d09edd0fb495a291ce6b8608f09e4b8de38"
+      "hash": "c821fcb1ed0358b18f8c23b3bf75fdefc4102973babc2772d552f8445845881b"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/metadatavalue/init(stringinterpolation:)": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/init(stringinterpolation).md",
-      "hash": "51c5756b8d4630cfd828b3752175d305bdcfa4be5162679bf7e6b6c5890184d9"
+      "hash": "5eaeed9aea48932bf2fb1921de26d85afcc8ace9ed5e0c12070368bd7d7d6fd5"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/metadatavalue/init(stringliteral:)": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/init(stringliteral).md",
-      "hash": "15ad71e636f3f3f812dd2cb39eebe1c0017219b24cecec7cad4d75cb38faa8ee"
+      "hash": "aa4dd03b3d1824dc92ed06c45a60bf242ad62795d370e54cbfb8b2f23511fee3"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/metadatavalue/init(unicodescalarliteral:)": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/init(unicodescalarliteral).md",
-      "hash": "12d90d4618acc79116f301b3c9b753c12dbbe6abd5196aba9c7bf7214f4b54d9"
+      "hash": "aff47b17e0d7166cad6bdda93715bb66020e1c68497e3fe37e9445fcad430cdb"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/metadatavalue/key": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/key.md",
-      "hash": "4fabeb3f195c2cd65c27c02ea99d4b8f0c7fc251f4c35a440376b142ba58d42a"
+      "hash": "3b073d5bfb384850da927841ca820422d34d0277ef5d936f88e30270cdf857d6"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/metadatavalue/string(_:)": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/string(_).md",
-      "hash": "0dbdab9159004517f6c56bf3dc166f1b564b2ffa32a54751cfa0713693a719bf"
+      "hash": "78e76f21292a9b0cce3fc0108087c6c20c041276b5dec26790b24ea903fe6890"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/metadatavalue/stringconvertible(_:)": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/stringconvertible(_).md",
-      "hash": "3a20383eada750224820f39795a79ff376c019ce8478c9bd3841b49cb9976609"
+      "hash": "3821b85ba8d74409f2eb7b8e066c19a6cb8771e2c3f597ff4d616110b0f676dc"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/metadatavalue/stringinterpolation": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/stringinterpolation.md",
-      "hash": "9ea59b9b999ce021efda5d3d40a974997a56e72865752e3c784adaff466829f9"
+      "hash": "259c8cf368fe99eee8a5786be7bd096eb721785cd60548a9de67f66050cbe391"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/metadatavalue/stringinterpolation/appendinterpolation(_:)-121kb": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/stringinterpolation/appendinterpolation(_)-121kb.md",
-      "hash": "dca3df2f6a7b8ddbec2ec3f85f97a15530d509b88d56546f4317fac8c0cc7894"
+      "hash": "abea1d514c3f2a73a4f1d7d909f9a62718f44609bf735219aaf519b9fe68765a"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/metadatavalue/stringinterpolation/appendinterpolation(_:)-1ch5o": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/stringinterpolation/appendinterpolation(_)-1ch5o.md",
-      "hash": "e8624c88b64608eb0bbdfce1192c4a594552c2661cb96cb449b476b053e4ab30"
+      "hash": "4473944cf0eac5a31ce85ca0e1a4b3be84ca392330d7c8853a57016b6861c4e6"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/metadatavalue/stringinterpolation/appendinterpolation(_:)-716sw": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/stringinterpolation/appendinterpolation(_)-716sw.md",
-      "hash": "ab7ce4e3ccb9b016a8627b431534113e0d17ef5516c2cab8cab7ab7c1c1ff642"
+      "hash": "8b633f8964d909b0031345fda1c6d76b53cc25ccdc946049be78a8f83081a765"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/metadatavalue/stringinterpolation/appendinterpolation(_:)-91mei": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/stringinterpolation/appendinterpolation(_)-91mei.md",
-      "hash": "b7e7332dfa3389392656b4e85e88a89c3396954638448843ce6720f443e37f2a"
+      "hash": "72dc400d619ffbaa5c92617db229330764040ccd88bb3c5ae13ef6fc5ff2315f"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/metadatavalue/stringinterpolation/appendinterpolation(_:attributes:)-1wm76": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/stringinterpolation/appendinterpolation(_,attributes)-1wm76.md",
-      "hash": "171bf54f4756567e5f097d407fe004d0319891a44373220d8c04ec9f20948e7c"
+      "hash": "4750fffa9241cedb47b834948349b39cffacb47edd2af2b546721580ecac6149"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/metadatavalue/stringinterpolation/appendinterpolation(_:attributes:)-1zg00": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/stringinterpolation/appendinterpolation(_,attributes)-1zg00.md",
-      "hash": "cfcd170a226433b4983a382f94151472a7bb9a5220f36b52b4a24b3bbe58b0b5"
+      "hash": "a3fcfb07fd0f03a3c0e299c04384e56ca199468bf4f83dcd0b25730464610122"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/metadatavalue/stringinterpolation/appendinterpolation(_:attributes:)-2hhi9": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/stringinterpolation/appendinterpolation(_,attributes)-2hhi9.md",
-      "hash": "de480cf5b519dc71bc35717e7d85fa69dd42e4584d3e6bb4d6c674c0503e1e3a"
+      "hash": "27b3fd7fb1125920bc63d08c56eeb78cc4de6a5e359c2111d01c20d0dad909eb"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/metadatavalue/stringinterpolation/appendinterpolation(_:attributes:)-3fdba": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/stringinterpolation/appendinterpolation(_,attributes)-3fdba.md",
-      "hash": "703989d5b3f3ed0c52a5d1e653565425ad9a7fe087164dee7d006be0c9bbe0b8"
+      "hash": "3cba33260d07a07e137dea17cd2cac514cec6e9aabb096be209a67088364acec"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/metadatavalue/stringinterpolation/appendinterpolation(_:attributes:)-3tfxd": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/stringinterpolation/appendinterpolation(_,attributes)-3tfxd.md",
-      "hash": "0c6a0b0d6bba2e669f0a6b55f88ac3cbee25ceaeb2cf792eea4a38e6afb7bf89"
+      "hash": "bc3207438701bb751cbee18fa9100fd394e40c8b419f4a7d13429c5641b6aeb9"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/metadatavalue/stringinterpolation/appendinterpolation(_:attributes:)-4khcn": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/stringinterpolation/appendinterpolation(_,attributes)-4khcn.md",
-      "hash": "f447b4a2a296ec5d487cef089eeab5e239babf8dfd2aa318eaac71f1b2aef307"
+      "hash": "8011d9a2f2cd71e62957f4fe1980a9d317a9b68022ebc4e7b2785c7bdf067322"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/metadatavalue/stringinterpolation/appendinterpolation(_:attributes:)-5jp83": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/stringinterpolation/appendinterpolation(_,attributes)-5jp83.md",
-      "hash": "44993e3ce5f2fb2b9241de05614eb4efeae49e3c41ef18668df2325d17fe3767"
+      "hash": "fd513927a8458a5987fa93629d7761d9c3fb280670539b49a8b011ef0a3528e6"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/metadatavalue/stringinterpolation/appendinterpolation(_:attributes:)-7wlaj": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/stringinterpolation/appendinterpolation(_,attributes)-7wlaj.md",
-      "hash": "8ff72c9ff136311dad371000a3f578feb99511ed990385cee61184add6c20a5f"
+      "hash": "95883f947b784157cdbf9f9481ee63d187d774e3737320e5e6ef2c9674db629b"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/metadatavalue/stringinterpolation/appendinterpolation(_:default:)-1nl4c": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/stringinterpolation/appendinterpolation(_,default)-1nl4c.md",
-      "hash": "6612efd88d2fd5def8bbdad9fee60f725c71b5fe8e005f03053daabc86e1a59f"
+      "hash": "e80783d8e9b146c04bc906f6728615db8f7e11650efac0aef6fbcba6077db930"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/metadatavalue/stringinterpolation/appendinterpolation(_:default:)-30zu4": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/stringinterpolation/appendinterpolation(_,default)-30zu4.md",
-      "hash": "5cd5290ebb469f59cd291320bfc0fc7026d41e89a3999246d4f5a953a463861e"
+      "hash": "4e70157b3dd65d3b9592cf1c317b155730e6a78f183869e69428d0a41296318c"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/metadatavalue/stringinterpolation/appendinterpolation(_:default:)-9mvck": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/stringinterpolation/appendinterpolation(_,default)-9mvck.md",
-      "hash": "79964194699ca0c244f328d10cb9c7156fb98dca8c6673be0323edc28ec9be88"
+      "hash": "d4884392c2c3b40438b0068298c50d2e8053ece67746ce3b05d2acb58d174aa3"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/metadatavalue/stringinterpolation/appendinterpolation(_:default:)-9zech": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/stringinterpolation/appendinterpolation(_,default)-9zech.md",
-      "hash": "a63667c0a0596ad60a4d02536df759799439577e4a3b40bc27dc1c9dd213dfe6"
+      "hash": "3597366e5821f914ab82d7494622f42a9e9b367f177a52eb911d604209475206"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/metadatavalue/stringinterpolation/appendliteral(_:)": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/stringinterpolation/appendliteral(_).md",
-      "hash": "8d655832973b059ab6adb2a5cb1aaa3eac098da7cef66588250401b52b30f0dc"
+      "hash": "a5a4f4f0f6106ed2af89d92d2a8674dd6dfc96df137b8d355ee94060c054ba78"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/metadatavalue/stringinterpolation/init(literalcapacity:interpolationcount:)": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/stringinterpolation/init(literalcapacity,interpolationcount).md",
-      "hash": "680ba66e9fd11aa8bd59a26c7b957384af8ab872d5b43c621c4b15ae4476738a"
+      "hash": "dc745a6182985e4355934c821d789881576124755b64fd4ea6652687fa44df1c"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/metadatavalue/stringliteraltype": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/stringliteraltype.md",
-      "hash": "64d371621ff2522b347f54d08d89406de3dd454d47839721272ebcba99522324"
+      "hash": "a8af035ddb8e22550c2acb93701bcb3b6efef56ef796fd4c52f88967d4009a8d"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/metadatavalue/value": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalue/value.md",
-      "hash": "b83e224dfb251bc0b066ce9d3df49c3754ee0f9e64a45c49b0c265bb78680484"
+      "hash": "2e193ddb6a6d3b34c9e4c4b17696db0c95a88e2a8623261d28d807a2a189d486"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/metadatavalueattributes": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalueattributes.md",
-      "hash": "7f3461ec3c0385278e14f6cf8f5a0930e408099fd4bf5068366d8e7f4f54c54b"
+      "hash": "894433be44449487c7c347af005c6467234e00f986abc0008e53e1ac77e26bbb"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/metadatavalueattributes/!=(_:_:)": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalueattributes/noteq(_,_).md",
-      "hash": "fdb0a0cae87d0489442beed8b19c7d8ed3b7a7b257cdab66066038349f130112"
+      "hash": "aa35d1ac4b049695d54a6b1d5f3c72eb2d7f1c3d24e64fa8634c68850797dc81"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/metadatavalueattributes/==(_:_:)": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalueattributes/eqeq(_,_).md",
-      "hash": "e04dc6d6b455ba38a86abe02d6b68fc33037454d68bd56374060cea036b6183e"
+      "hash": "8d21518741fa21f8c9b931607003e8036b99a01d5f4e369064903f1a955d3fae"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/metadatavalueattributes/attribute": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalueattributes/attribute.md",
-      "hash": "d6005a2178deccb4f35745d146b77dda5cda8b413b2aa22109d2880730ae501c"
+      "hash": "01a3bf082407a909390da3343a751b1acbd2351ba2cb1c804a28942875eb6007"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/metadatavalueattributes/equatable-implementations": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalueattributes/equatable-implementations.md",
-      "hash": "b44d5cfdb2d4a49c6bc54636c203b88b3b102bc13931f2a7fb1cbb40020b8cac"
+      "hash": "a66f443e1de8fe5dca69720baf1d4395a89130ae3e4a483bac099d213b2f1021"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/metadatavalueattributes/expressiblebyarrayliteral-implementations": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalueattributes/expressiblebyarrayliteral-implementations.md",
-      "hash": "23524ccd97a9c85e62d8f9790d94f5ccbd0137f009f59f6207084559fa3ae9bd"
+      "hash": "67b1f3c375d63b32beb1e943f46d0a4d532b1fbbf81d6687fe4ed7b2b9227203"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/metadatavalueattributes/init()": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalueattributes/init().md",
-      "hash": "98df862cc311385dbb01209dd7fd3b2e388d87463697d04d941e23f568931ac7"
+      "hash": "ffb8852ed40704d39b2edf32ccb3eaa9c7b13cff49e523be7804427fa5f1af80"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/metadatavalueattributes/init(arrayliteral:)": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalueattributes/init(arrayliteral).md",
-      "hash": "7bd9409b6f072fc078e50abc71ae9723d6c0ab546f712708d4a2888b64859f4b"
+      "hash": "0db9d914ca2385b1f19065b56cf74f279a0fa0fb757859f4895d8131fbbce713"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/metadatavalueattributes/subscript(_:)": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/metadatavalueattributes/subscript(_).md",
-      "hash": "724db7172cd0363f44a0e0b0c82075b2dae4383e6b739f05ed16e6c133433fee"
+      "hash": "49e7e3d7af406ae7409ae79fe661149f4dee7b572f4bdfb4dcedcac92b11f472"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/notice(_:error:metadata:source:file:function:line:)": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/notice(_,error,metadata,source,file,function,line).md",
-      "hash": "45cfbb42ffaf77b4425c5a5dd47847dd22d2a575f6602aa0a23f7d6b2ec32ce0"
+      "hash": "b5e1ed57de1c5f78d91d0e964196bba9c500c8ee2edf59f9d5ba03798207d1f2"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/notice(_:metadata:file:function:line:)": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/notice(_,metadata,file,function,line).md",
-      "hash": "3fea449aae187a5bc7dc852d96ae3bae9b36d390b4a47acf16ecebb8d82ce0ce"
+      "hash": "8c5c57ee593f6854fc769116a5ad81140b33b6b9b97fcd75e2037eb934503af2"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/notice(_:metadata:source:file:function:line:)": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/notice(_,metadata,source,file,function,line).md",
-      "hash": "248125c7f682e00b02afdde9caf4daa6c9c61b5ec7ec8717c0e9f77acccb65c3"
+      "hash": "4f365b8ce48311448389e310bf636b2f080e73f1a968a0dff856510c40d7721d"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/subscript(metadatakey:)": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/subscript(metadatakey).md",
-      "hash": "61e6656e1c181276c5552397e6cc015c7f77ee6b5e730d82649d6babe93dc53d"
+      "hash": "2a977a44279f06895dcbf677d60c3e4e96e21e13f0d2600282e93d17ac11c2d7"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/trace(_:error:metadata:source:file:function:line:)": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/trace(_,error,metadata,source,file,function,line).md",
-      "hash": "bf379dab37df9591a78680f6a4136683aed766e9db88ea711ab396f25fadf176"
+      "hash": "bab9201bc41c163d5ad7a49c0c6d4818b585acb694e584567702a4def9f46f31"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/trace(_:metadata:file:function:line:)": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/trace(_,metadata,file,function,line).md",
-      "hash": "29a22239256f4fc991ebb3b4a163ff7f1f2881f88223aef90d1941b8d54758d8"
+      "hash": "d7c941f4cdcc26047b6ee7bc97d2e14575bc33f3bf813932311ffb0f62b8fbe8"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/trace(_:metadata:source:file:function:line:)": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/trace(_,metadata,source,file,function,line).md",
-      "hash": "cd6a06c9abe73d7ef6477d93d88943f3106a8dc8086b74f9dd051c90103540d4"
+      "hash": "ea53e8de5140cf1eb3c7890f8a07477028fb312aee28d1c4d70801f53fb31f21"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/warning(_:error:metadata:source:file:function:line:)": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/warning(_,error,metadata,source,file,function,line).md",
-      "hash": "ddba21e6358eba3151df69864c3801451cf488a17004d31a12567e70bdb09cd3"
+      "hash": "bdc9450e52ba899a9466f4bd4b7295234e1645f0aa33a87cfe9cdc239b8344a7"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/warning(_:metadata:file:function:line:)": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/warning(_,metadata,file,function,line).md",
-      "hash": "890e12922510cc4d9790beba482690c571923f916541a6093560115176770bbc"
+      "hash": "f5fea92c2a643cf46f6d0520192e4fa68177306e08c22006bb08c3703f5198bf"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/logger/warning(_:metadata:source:file:function:line:)": {
       "file_path": "documentation/SPI/swift-log/Logging/logger/warning(_,metadata,source,file,function,line).md",
-      "hash": "c9559620fdab36069a7b9d4b4bc2ddb63cfa001f4cc814102a23e895184730fd"
+      "hash": "6c50ada2045632550d4363b7fc9e901f59e0f8f06fdd6462749871b0815eb565"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/loggingbestpractices": {
       "file_path": "documentation/SPI/swift-log/Logging/loggingbestpractices.md",
-      "hash": "ed4922fbe751763423547f6f6ee4f1466fd0eff71d963651cfad9f6fb7e2f90f"
+      "hash": "dfe372488a2c35e5088d78a3c2f5f4d2172d3bb2d16ac8b54409906e77e3d5e7"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/loggingsystem": {
       "file_path": "documentation/SPI/swift-log/Logging/loggingsystem.md",
-      "hash": "c4f880258465b572a48f7a14be68ad87225c3965700530d376308d173f6d043f"
+      "hash": "1929fdf1aac0eba8494d10eb6a8bee9292f7d127465b1688ab953f40ff5254dd"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/loggingsystem/bootstrap(_:)": {
       "file_path": "documentation/SPI/swift-log/Logging/loggingsystem/bootstrap(_).md",
-      "hash": "a706cc76f28445f0781c1ef4d28a461724f0735ead5e9c3e2ba062763eddfd0a"
+      "hash": "637345e78fe88125df46bfca8c400a63f9750fe0cb56e87b1c0e73aeddc88bfe"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/loggingsystem/bootstrap(_:metadataprovider:)": {
       "file_path": "documentation/SPI/swift-log/Logging/loggingsystem/bootstrap(_,metadataprovider).md",
-      "hash": "0dcf7f726bcbd14e69723011afcb9a096f9bfc400a795151c7c5b0d9a1c95f10"
+      "hash": "da9a347b9dc8e65e6413a6a1d979018196c08d42ef4301e4adbb5da0d7fc1263"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/loggingsystem/metadataprovider": {
       "file_path": "documentation/SPI/swift-log/Logging/loggingsystem/metadataprovider.md",
-      "hash": "88f0f35058191d5a42f24cb032443bb6e2d0e5a000d05c8b5282149b7706f664"
+      "hash": "08e44a86177a911c890ec7cb403166a3a3e8bc35827e54d44c82cfbe5a440b34"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/loghandler": {
       "file_path": "documentation/SPI/swift-log/Logging/loghandler.md",
-      "hash": "c35c7ac0f8ebc09b4da365cc73a52a5bc66c875a76a131a508ba18d345084acd"
+      "hash": "2e3cbf0ffc4bb8be20fbcee906e4e8ae4e3d26f0a02d7f031162d33e9eeede1b"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/loghandler/log(event:)": {
       "file_path": "documentation/SPI/swift-log/Logging/loghandler/log(event).md",
-      "hash": "21ee258c4a2a21feae3ca8c7c61f8cd9863cd8192ecf558f9a7a00e7f3d4ebb5"
+      "hash": "57defa090283ee62a77d99d02e14c76c8a90357549a45e55ae0e4b395474c4b7"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/loghandler/log(event:)-17f2r": {
       "file_path": "documentation/SPI/swift-log/Logging/loghandler/log(event)-17f2r.md",
-      "hash": "d67c959e39dbd9839057e639b0892fd5c5a41261b93fff73291d1809c935b71d"
+      "hash": "41cb1c0bd4d3500a9a474e6dbe430ce673c0511f2d6630adf4a4f436eb008974"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/loghandler/log(level:message:metadata:file:function:line:)": {
       "file_path": "documentation/SPI/swift-log/Logging/loghandler/log(level,message,metadata,file,function,line).md",
-      "hash": "b845785559101bc2f782b69d0679a0f0e614241a37d02ea8404f11cefe2337fd"
+      "hash": "c2d53dafe8c50c0432047bb7a18959cb3d6d0d201bcf91e372b6c4ed36903129"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/loghandler/log(level:message:metadata:file:function:line:)-1xdau": {
       "file_path": "documentation/SPI/swift-log/Logging/loghandler/log(level,message,metadata,file,function,line)-1xdau.md",
-      "hash": "f31cfce79dadf030232461794c8b7b5512726d696a18fd4237bbf2c1803f91c4"
+      "hash": "3186d6e1053554e58eb4e62be048ee0134353cae929d678ff40510d7dfe6a9e4"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/loghandler/log(level:message:metadata:source:file:function:line:)": {
       "file_path": "documentation/SPI/swift-log/Logging/loghandler/log(level,message,metadata,source,file,function,line).md",
-      "hash": "52f5b576b34e9c37a107d996f21c6c7d326580ed325d8e3867df96cd053b6785"
+      "hash": "49756e4e09e2f4efc559cc73cead438f63d07f7ff36849c8d0cf2bcec0bfcc57"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/loghandler/log(level:message:metadata:source:file:function:line:)-69pez": {
       "file_path": "documentation/SPI/swift-log/Logging/loghandler/log(level,message,metadata,source,file,function,line)-69pez.md",
-      "hash": "2d8e3c670fed8645b36a77a5317c9936da1f8d3383bcc42acec11ce2d6d942c5"
+      "hash": "708ce238549def0b75138cebc81a211a60115a4d6d142e54066606f7896ce785"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/loghandler/loglevel": {
       "file_path": "documentation/SPI/swift-log/Logging/loghandler/loglevel.md",
-      "hash": "c865f261511bc1636425e50c18117747e92785b094b1817eea4e00f7156b2a77"
+      "hash": "eccbdf7195e948df6994a4417b26f146e4cb3f4b5ad27dd6b67802187458babb"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/loghandler/metadata": {
       "file_path": "documentation/SPI/swift-log/Logging/loghandler/metadata.md",
-      "hash": "b43b92ba5ec15143a6e14d57f0fd530f5503945a5e937886b72ad76518c5023e"
+      "hash": "b00eeb1af4fe9a3a7278c1fc076f17a22ae2f87a6ec60c2e5e105221f86bd283"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/loghandler/metadataprovider": {
       "file_path": "documentation/SPI/swift-log/Logging/loghandler/metadataprovider.md",
-      "hash": "331fa90ad1ef147c243c7e08d6cff137f9d250606f53c2ea2acbb6aa2ebf8769"
+      "hash": "0449fcae87fee82cfe9fbde764c3094f8df6794a9a54d4d30950d4dfcb79fb8c"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/loghandler/metadataprovider-7hq13": {
       "file_path": "documentation/SPI/swift-log/Logging/loghandler/metadataprovider-7hq13.md",
-      "hash": "9334ba41ad0f25ae6c95c10605d564bd07c77d8a6ac6807950260288e7dac066"
+      "hash": "77ce88ea6bc604a4ae027e59562a92de3a4c0765fdd4f06937ac699ca3b97601"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/loghandler/subscript(metadatakey:)": {
       "file_path": "documentation/SPI/swift-log/Logging/loghandler/subscript(metadatakey).md",
-      "hash": "890f8983522c479ce3584fe02edcca983482fc18bfef70965d77e731e63d1ab7"
+      "hash": "9e6d3bc43e6e3fae741627455d6aa5970fa16e73e079f7e9d8a3898f741e7b7e"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/multiplexloghandler": {
       "file_path": "documentation/SPI/swift-log/Logging/multiplexloghandler.md",
-      "hash": "53e8fe977c4f3c140be94b7bacb5189d247d90d6ff85969583e4cab5ff950b48"
+      "hash": "7994298038226b77e36c0e5b64732f3aa571e91f5f3bd50827a90b06f1fad991"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/multiplexloghandler/init(_:)": {
       "file_path": "documentation/SPI/swift-log/Logging/multiplexloghandler/init(_).md",
-      "hash": "cb1d15ae3bb10d71570abed3855f7c055050a53805f3a89bc25ea8c5fd220821"
+      "hash": "a281e72109829949faea824f43c96dcd8ae1f6a73f9fb49bbd3e6da659c8154e"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/multiplexloghandler/init(_:metadataprovider:)": {
       "file_path": "documentation/SPI/swift-log/Logging/multiplexloghandler/init(_,metadataprovider).md",
-      "hash": "c443b3a8902346690ac1c44b1dd2f21f9967aba18b60e25e308e933e90ec489d"
+      "hash": "2891d1706aba3574911d253876f4ac0f482c0dcabb52ac35bb02fa75db08f173"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/multiplexloghandler/log(event:)": {
       "file_path": "documentation/SPI/swift-log/Logging/multiplexloghandler/log(event).md",
-      "hash": "dc771c6327d2514095589ec19da48337088d4f6c1683b45c4f6d21c2eee35382"
+      "hash": "28a5900d3e0b58a0467982beb02ab46375d631d1b00ac3646f0506cabec2ad6c"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/multiplexloghandler/log(level:message:metadata:file:function:line:)": {
       "file_path": "documentation/SPI/swift-log/Logging/multiplexloghandler/log(level,message,metadata,file,function,line).md",
-      "hash": "1fe237667811b44181b98f639c2bb04ff81c90789f1a268d3e26bbebdde70c75"
+      "hash": "b0b3fa0d407debda6386319cd3d8efcff9ad0172aca7bd0e8ecf626771c6a17b"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/multiplexloghandler/log(level:message:metadata:source:file:function:line:)": {
       "file_path": "documentation/SPI/swift-log/Logging/multiplexloghandler/log(level,message,metadata,source,file,function,line).md",
-      "hash": "8915b7936f5aa8e01245cba7b7c31ec42bf95a689855421dd7d2841e8c77f652"
+      "hash": "4c616725c2ad1b31c0d493c279d04d12c31199788633e7616a7db9cea47accb4"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/multiplexloghandler/loghandler-implementations": {
       "file_path": "documentation/SPI/swift-log/Logging/multiplexloghandler/loghandler-implementations.md",
-      "hash": "ad55eda172245f20f53fd1b01fac086144abd64664804d4b98c25bb124fbd5ab"
+      "hash": "fec288e21171b21e9a74477809952bedd4f8c3c160edcb87b7467214783ddc3e"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/multiplexloghandler/loglevel": {
       "file_path": "documentation/SPI/swift-log/Logging/multiplexloghandler/loglevel.md",
-      "hash": "d298813b13715fdaf565a146aaaa76e6f66a7073e517e7fdad10771b34f95c3f"
+      "hash": "04c2f6799627c9469fa13d878616f298a2f8599a9d4cd0ec966182f34c7ce486"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/multiplexloghandler/metadata": {
       "file_path": "documentation/SPI/swift-log/Logging/multiplexloghandler/metadata.md",
-      "hash": "a8c659043a4acb4c01e667ff5e493876e072c9cfb0ae984af80e383e7b504476"
+      "hash": "4148d0b0ec9f4b62d54323bf9f9a47bd660a4c921d3a5e22f34ec0f2b1beb8a3"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/multiplexloghandler/metadataprovider": {
       "file_path": "documentation/SPI/swift-log/Logging/multiplexloghandler/metadataprovider.md",
-      "hash": "860356bb273f862cd8c4adbb7756a48aac8acedeeaac7ce1e53019afc4527dcb"
+      "hash": "a84d36f54660ee097ffde1e8a2f832f56bea261d13ca1bed439e20f37a848c4e"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/multiplexloghandler/subscript(metadatakey:)": {
       "file_path": "documentation/SPI/swift-log/Logging/multiplexloghandler/subscript(metadatakey).md",
-      "hash": "4f7767aa37e79ed0298b65d15b69f5d6502c21b63de5a0785d3c0768d3e557bd"
+      "hash": "13b173849c16d3e72990a3283bb89c74975a3a5612d0218d3150fb7b129d5dd2"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/streamloghandler": {
       "file_path": "documentation/SPI/swift-log/Logging/streamloghandler.md",
-      "hash": "b0bee863eb5aaea61c906537aee61f37aba8348bd16f09550a1ecd8486ce28f7"
+      "hash": "2b26fbb1eb1d129e7ce263c3e1d7f9eee901af37e29f57d6911052cbf198f4bb"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/streamloghandler/escapewhitespace": {
       "file_path": "documentation/SPI/swift-log/Logging/streamloghandler/escapewhitespace.md",
-      "hash": "fa407a2152fa063c7a64c8d778c5b523c21cdfefa4dc4d0813d46a02de7f7714"
+      "hash": "c58c832561d274274ef5b09640c37e7ae8de26d1b1e16c21a6070620fc21b6e2"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/streamloghandler/init(label:stream:)": {
       "file_path": "documentation/SPI/swift-log/Logging/streamloghandler/init(label,stream).md",
-      "hash": "03916654fefc56a05ffe1308d3b188503c1d025a3c6286467253b8e4e82a21d4"
+      "hash": "6960b97cc122ab5035b3d3f08da7b8de77039415fddfb9755d8de7445a1ad8ee"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/streamloghandler/init(label:stream:metadataprovider:)": {
       "file_path": "documentation/SPI/swift-log/Logging/streamloghandler/init(label,stream,metadataprovider).md",
-      "hash": "19a5b26bab2a2b9f008b2ca3565852c9577aefc310296fc6e25189989ca99cdd"
+      "hash": "e747abf2baf3f9d5cd56d9115dc2a4a0f669298b604853dc4f28b2d8d8b1cd15"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/streamloghandler/log(event:)": {
       "file_path": "documentation/SPI/swift-log/Logging/streamloghandler/log(event).md",
-      "hash": "29ccbfc347a92456dd4545b6eae55b44f1d7e23750d437cc27ab507e92269509"
+      "hash": "7c84b9fd77a5461dd78a18275f82726d871b00d05d8edcb8dae0f582977bc835"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/streamloghandler/log(level:message:metadata:file:function:line:)": {
       "file_path": "documentation/SPI/swift-log/Logging/streamloghandler/log(level,message,metadata,file,function,line).md",
-      "hash": "48e8f2c962999578d12b2b1f6d55374a477fc6fa83fdfa9e5019fa36c20e4e4d"
+      "hash": "6f3a37d9aa619937eec29e6f26e4860b56f170ed065bb34a88258f7bb53186d6"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/streamloghandler/log(level:message:metadata:source:file:function:line:)": {
       "file_path": "documentation/SPI/swift-log/Logging/streamloghandler/log(level,message,metadata,source,file,function,line).md",
-      "hash": "79a5d954d8e41b012a2192aac22d073f49f45213db6679e2b5f3e9d11fa65680"
+      "hash": "6bfb6c20b37bd072f1c4a097e0c048f2385bcea08a402033450967bb04b6c79f"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/streamloghandler/loghandler-implementations": {
       "file_path": "documentation/SPI/swift-log/Logging/streamloghandler/loghandler-implementations.md",
-      "hash": "0df0d6af0cdea4e54fd685c61508dda4c461844c0df42c479a4711a1d26356ad"
+      "hash": "ba8c31f82ea2964ceb09790a5d4877add30fc36b8d3b680f7a94e3e189a17a3b"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/streamloghandler/loglevel": {
       "file_path": "documentation/SPI/swift-log/Logging/streamloghandler/loglevel.md",
-      "hash": "39d0fd71bd674096d265fec7c29588536ec16925183ee46a07c5164b6d393de8"
+      "hash": "16ba7328a2c9661ed8a88c11705371f6859411156867451f733f693a20098a86"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/streamloghandler/metadata": {
       "file_path": "documentation/SPI/swift-log/Logging/streamloghandler/metadata.md",
-      "hash": "88dbff7c0d583a48ebbaaa8843dd326254bb6a2753f2f36d1f2fd607f6d1331e"
+      "hash": "b4c0aabd903d7a07427d387b65830869eb8bc9b44c3f4ab49e803cfad0cde144"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/streamloghandler/metadataprovider": {
       "file_path": "documentation/SPI/swift-log/Logging/streamloghandler/metadataprovider.md",
-      "hash": "5d938beb9f84d6effd92eb05dc1e0f637d1cd0d1fde7a157965e5ef9bb39cdca"
+      "hash": "52b18f1ca6643825389a14f256fa86767bc7a6ad7f81bda4aa839529c005b25e"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/streamloghandler/standarderror(label:)": {
       "file_path": "documentation/SPI/swift-log/Logging/streamloghandler/standarderror(label).md",
-      "hash": "3a6f3635703c4b6450a1c1f0cf946604b21f3658a48666da8d2b7473af2e2382"
+      "hash": "80c13edbd3e957f0c15e61bfabc1da769ee25a3b0f68faa68cfff8c270b2423b"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/streamloghandler/standarderror(label:metadataprovider:)": {
       "file_path": "documentation/SPI/swift-log/Logging/streamloghandler/standarderror(label,metadataprovider).md",
-      "hash": "ce5cdc9b8e0066ef54d907139165f0edd96194b8f8a94dbd81cfd77ee3fc6a30"
+      "hash": "9d08748c4b65897da0b322d858266cad584e8518e83ccb40b82176429095b320"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/streamloghandler/standardoutput(label:)": {
       "file_path": "documentation/SPI/swift-log/Logging/streamloghandler/standardoutput(label).md",
-      "hash": "1ea21fd20712787242d9f622f295d73f8bee8a5aa2c44b5b9e55e8db2c7ec29e"
+      "hash": "18444bfa330cf1d6ff48fbe17a85210dbfab8105a5ce70d1d286d538b0f029ff"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/streamloghandler/standardoutput(label:metadataprovider:)": {
       "file_path": "documentation/SPI/swift-log/Logging/streamloghandler/standardoutput(label,metadataprovider).md",
-      "hash": "47db3e15293cfc9e9d3bb8c4eb6d4ede3b54a4933caf53624ff97a4773aadcfe"
+      "hash": "ed2618d7d7eb8f18cafd9b9df7e1a67413c1e7fe45833f76128c8ffda4b03d7e"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/streamloghandler/subscript(metadatakey:)": {
       "file_path": "documentation/SPI/swift-log/Logging/streamloghandler/subscript(metadatakey).md",
-      "hash": "e08858b2a70e38cdc99cf0801306a0dfd0293622827df003d39dfa03ca6d9b2b"
+      "hash": "8d7f0daf9dbae7292781f8dd8d68efd040f8f616c2cb19e3069c538d9631e42f"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/streamloghandler/timestampprecision-swift.enum": {
       "file_path": "documentation/SPI/swift-log/Logging/streamloghandler/timestampprecision-swift.enum.md",
-      "hash": "26b0fe22716cabe3d77e13205facea563dc5e1dc00a4f9056a807780d91f4675"
+      "hash": "78a8210b4c0ce0a39b748c0b2c8a8b69df10003fca59452d0c754b650786cd58"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/streamloghandler/timestampprecision-swift.enum/!=(_:_:)": {
       "file_path": "documentation/SPI/swift-log/Logging/streamloghandler/timestampprecision-swift.enum/noteq(_,_).md",
-      "hash": "01a8a4c12cac98a02c15ee8451cffbc595e2c50ab1cb5de6259218258f7ba720"
+      "hash": "b57a5a11105d50baf0edc0ff2e709eb78961732356417025a0d97dd0fbe32a0f"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/streamloghandler/timestampprecision-swift.enum/equatable-implementations": {
       "file_path": "documentation/SPI/swift-log/Logging/streamloghandler/timestampprecision-swift.enum/equatable-implementations.md",
-      "hash": "3ba28c5299dd14a5dab167deb938ccf0a0cca871dc060433b1db4605a90038b4"
+      "hash": "1c8c60876a1f4b3aa060476e6daccd3e899c808d5723b1a3620ff7c575400293"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/streamloghandler/timestampprecision-swift.enum/milliseconds": {
       "file_path": "documentation/SPI/swift-log/Logging/streamloghandler/timestampprecision-swift.enum/milliseconds.md",
-      "hash": "42dcad78824115132e2f2f744a6d2b1d9016a514fcba595c8c7f73c4277356e5"
+      "hash": "8c53f7680e1441a7e0674c602e339515e48bdad8fdab93d2cad5787dd90797e7"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/streamloghandler/timestampprecision-swift.enum/seconds": {
       "file_path": "documentation/SPI/swift-log/Logging/streamloghandler/timestampprecision-swift.enum/seconds.md",
-      "hash": "c04006ae78cbb1f061d5572cc81bfe192b963557261f1a55c8fe8ca311f42fbc"
+      "hash": "17a10f73bc302cccfd8e39c9b454ed33b6213efa49ec38afa67b81a757a2d88d"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/streamloghandler/timestampprecision-swift.property": {
       "file_path": "documentation/SPI/swift-log/Logging/streamloghandler/timestampprecision-swift.property.md",
-      "hash": "6f1e324239040ce704f5b6601018e5955095de0742d9d946e6910d27ba5fd6dd"
+      "hash": "6a55455ea5152c36aa071cb8594c986afabbcb0e9aaca2791adde5ad5dfd3669"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/swiftlognooploghandler": {
       "file_path": "documentation/SPI/swift-log/Logging/swiftlognooploghandler.md",
-      "hash": "bc879f9fc3a60d3bb1c8b03682b276a2944534b3e69e7c885ef1dfce4492c45e"
+      "hash": "e5e6364b84969cb2b3d3f8c99ba9dcfd49d40f20de7f8ea4c97e3bac7d897cfe"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/swiftlognooploghandler/init()": {
       "file_path": "documentation/SPI/swift-log/Logging/swiftlognooploghandler/init().md",
-      "hash": "b9489f6fe435cd49b71dab9d2a76f3068c4000b418f08887445d078689422e12"
+      "hash": "73e5b27fb9619a2e7d8a012dbbe86af9e7097f312165c1f1218865905eaaac11"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/swiftlognooploghandler/init(_:)": {
       "file_path": "documentation/SPI/swift-log/Logging/swiftlognooploghandler/init(_).md",
-      "hash": "94cfda34b76efb1a0c611dd95aa9f1af069480fc529a81d2504cf28ec7959269"
+      "hash": "2b314f4a657fea93c6f0cfac3ca92fb05ae20a4504c8bd0d53a69add84a58584"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/swiftlognooploghandler/log(event:)": {
       "file_path": "documentation/SPI/swift-log/Logging/swiftlognooploghandler/log(event).md",
-      "hash": "30fa6ea2b3e6827b0c9b2ae75a8ccd004bb5d036c3c74f0600a8b77c0c8fbc3e"
+      "hash": "f7e0aa0dbb0f30e737c704388e8bbd1a387109d399c60fc27490d1842d2fed54"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/swiftlognooploghandler/log(level:message:metadata:file:function:line:)": {
       "file_path": "documentation/SPI/swift-log/Logging/swiftlognooploghandler/log(level,message,metadata,file,function,line).md",
-      "hash": "fae991e40d09b2b493d7042ddb6fbeb773a96fe17885a9e157169de12bb95dbd"
+      "hash": "131558b9cfc11da99491421ec9c38675eb3b8f8ba50d116e97b01543882ea853"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/swiftlognooploghandler/log(level:message:metadata:source:file:function:line:)": {
       "file_path": "documentation/SPI/swift-log/Logging/swiftlognooploghandler/log(level,message,metadata,source,file,function,line).md",
-      "hash": "2472f8654947a503d9edf70dd56a1de801e7efcd96eb435c0b3555d56bb286d7"
+      "hash": "efee6d0828dc6d9933cb7afa13567600d5d13233118d1b1e7b45d5172ba7ec73"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/swiftlognooploghandler/loghandler-implementations": {
       "file_path": "documentation/SPI/swift-log/Logging/swiftlognooploghandler/loghandler-implementations.md",
-      "hash": "c74518a7448731028f84d40f917e83190d997c2e1924510648b6a16dd47e5e9f"
+      "hash": "337df3d25227b6b633e40d007bff0b0977871494c13dada29040004977745658"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/swiftlognooploghandler/loglevel": {
       "file_path": "documentation/SPI/swift-log/Logging/swiftlognooploghandler/loglevel.md",
-      "hash": "17802dfde7dbc1d480a75415ece74d94b560f0125071411a56e77b2dbe9e7da4"
+      "hash": "1e26bbf17bedd4a3d9b5074a3b0550b13ed62c5c51335eebce54fbd5961bf3e0"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/swiftlognooploghandler/metadata": {
       "file_path": "documentation/SPI/swift-log/Logging/swiftlognooploghandler/metadata.md",
-      "hash": "5f54bd7ec2e9f3c5d4988f9d4e0035f1a13bb180d603a075831715a13166054b"
+      "hash": "8ea08ac542c9f0363a299af42346a9c6e3feadc5650f4431f880b72ad383be76"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/swiftlognooploghandler/metadataprovider": {
       "file_path": "documentation/SPI/swift-log/Logging/swiftlognooploghandler/metadataprovider.md",
-      "hash": "dc2d118d38083536f08250ba99aea18f6f8bf969d73771060c65430d5fbeb7e6"
+      "hash": "0fa910ec0e105cb19e2f4bd38cc9559981ec20d15d764b6d8430efd4f1bdb855"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/swiftlognooploghandler/subscript(metadatakey:)": {
       "file_path": "documentation/SPI/swift-log/Logging/swiftlognooploghandler/subscript(metadatakey).md",
-      "hash": "71d7893eead5287d5b246d1516af6aaed923a600c4b4ba02f0a283c14534c3ea"
+      "hash": "5a1eac8dca23358bfd2c9d205b7062e745898a07ec0af70d0bdc8ed7408e292a"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/understandingloggers": {
       "file_path": "documentation/SPI/swift-log/Logging/understandingloggers.md",
-      "hash": "67827fc3ae066c013f3f0c8c115056481cf4694fc5f505e62ce4913316013adb"
+      "hash": "e69572cda6eeea337ed7e1fcc54345e785a1e2f08da7c4200a38b20233d4e4d0"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/withlogger(_:_:)-3dt06": {
       "file_path": "documentation/SPI/swift-log/Logging/withlogger(_,_)-3dt06.md",
-      "hash": "84680478639aef107ae08fc8fdc85c5a68740a07ab51a1908815c65f9eb760a3"
+      "hash": "e4e831e310a50a7b5b8764398471e45ba179d67fed063acf2afd3eac823184cb"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/withlogger(_:_:)-70nli": {
       "file_path": "documentation/SPI/swift-log/Logging/withlogger(_,_)-70nli.md",
-      "hash": "a7f74b8d99d52522d84b1a0f2c36ab4349fc515ba8a868ff1ead0df094fa6425"
+      "hash": "38ed6a116c57ca8b0131068789c6a252301da4bef52b67f553c60ad44ebc683b"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/withlogger(loglevel:handler:metadata:_:)-2pd9p": {
       "file_path": "documentation/SPI/swift-log/Logging/withlogger(loglevel,handler,metadata,_)-2pd9p.md",
-      "hash": "804279d428dc5912a657b126473b514d2b226943ae8116e99688483f1abe732f"
+      "hash": "15aaa3068a71886fd1a9b87c49d712ebd83cecc699e247eff822015a64623aba"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/withlogger(loglevel:handler:metadata:_:)-5nmw6": {
       "file_path": "documentation/SPI/swift-log/Logging/withlogger(loglevel,handler,metadata,_)-5nmw6.md",
-      "hash": "350e2f372633e9570043e284728bdc507baf80baeb9f70ba7ff687407ab1468d"
+      "hash": "35d16fe1166bb7bb2400bfb587103fe7c5429c473463c01dbe95741852ba8cff"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/withlogger(mergingmetadata:_:)-2c7dy": {
       "file_path": "documentation/SPI/swift-log/Logging/withlogger(mergingmetadata,_)-2c7dy.md",
-      "hash": "6476c44ac163d2168416b3c6f4c2ebb068fa3eb275a55b7566e22455bc9bb957"
+      "hash": "087102b7689226c546bd29363d4fea6ac01fb5af4adf0a55b62a991e273d055f"
     },
     "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/withlogger(mergingmetadata:_:)-3eduo": {
       "file_path": "documentation/SPI/swift-log/Logging/withlogger(mergingmetadata,_)-3eduo.md",
-      "hash": "4bd32925bbbb0d0d3f14783823a4743c7a12a3b4e914805dd707de774c93d270"
+      "hash": "1c4e48551da16006f67ff32e2efc6bba4cd524d346db810c0f824da8e81ad40a"
     }
   },
   "metadata": {

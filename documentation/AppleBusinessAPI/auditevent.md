@@ -7,7 +7,7 @@
 The data structure that represents an audit event resource.
 
 **Availability**:
-- Apple Business API 2.8+
+- Apple Business API 2.9+
 
 ## Declaration
 

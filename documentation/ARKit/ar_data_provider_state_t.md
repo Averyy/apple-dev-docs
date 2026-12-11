@@ -7,6 +7,7 @@
 The possible states of a data provider.
 
 **Availability**:
+- macOS
 - visionOS
 
 ## Declaration

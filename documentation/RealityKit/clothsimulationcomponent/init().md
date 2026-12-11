@@ -9,6 +9,8 @@ Creates a new simulation component for cloth bodies.
 **Availability**:
 - iOS 27.0+
 - iPadOS 27.0+
+- Mac Catalyst 27.0+
+- macOS 27.0+
 - visionOS 27.0+
 
 ## Declaration
@@ -16,6 +18,12 @@ Creates a new simulation component for cloth bodies.
 ```swift
 init()
 ```
+
+## See Also
+
+### Creating a cloth simulation
+- [init(solver: ClothSimulationComponent.Solver)](./init%28solver%29.md)
+  Creates a new simulation component for cloth bodies.
 
 
 ---

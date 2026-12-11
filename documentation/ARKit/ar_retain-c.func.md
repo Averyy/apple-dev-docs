@@ -7,6 +7,7 @@
 Adds a reference count to an ARKit object.
 
 **Availability**:
+- macOS
 - visionOS 1.0+
 
 ## Declaration

@@ -7,6 +7,7 @@
 The error codes for ARKit sessions.
 
 **Availability**:
+- macOS
 - visionOS
 
 ## Declaration

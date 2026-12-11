@@ -9,6 +9,8 @@ Adds commands for generating an image based light specular texture from a skybox
 **Availability**:
 - iOS 27.0+
 - iPadOS 27.0+
+- Mac Catalyst 27.0+
+- macOS 27.0+
 - tvOS 27.0+
 - visionOS 27.0+
 

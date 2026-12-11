@@ -9,6 +9,8 @@ Returns the position of the vertex at the given index.
 **Availability**:
 - iOS 27.0+
 - iPadOS 27.0+
+- Mac Catalyst 27.0+
+- macOS 27.0+
 - visionOS 27.0+
 
 ## Declaration
@@ -42,6 +44,8 @@ print("The third vertex of the 20th triangle is at X=\(vertexPosition.x)")
 ### Accessing vertex data
 - [var vertexCount: Int](./vertexcount.md)
   The number of vertices in the mesh.
+- [var indexCount: Int](./indexcount.md)
+  The number of indices in the mesh.
 - [func withPositions<Result>((Span<SIMD3<Float>>) -> Result) -> Result](./withpositions%28_%29.md)
   Provides access to the positions of all the vertices within a callback.
 - [func vertexIndex(at: UInt32) -> UInt32](./vertexindex%28at%29.md)

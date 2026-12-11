@@ -134,8 +134,12 @@ To learn more, see [Complying with Encryption Export Regulations](../Security/co
 ## See Also
 
 ### Essentials
+- [Joining the Apple Developer Program](./joining-the-apple-developer-program.md)
+  Enroll in the Apple Developer Program to distribute your app and add capabilities.
 - [Changing the bundle identifier](./changing-the-bundle-identifier.md)
   Modify your app’s bundle identifier and update it anywhere it appears.
+- [Creating an archive of your app](./creating-an-archive-of-your-app.md)
+  Build an archive of your app that Xcode can package for distribution.
 
 
 ---

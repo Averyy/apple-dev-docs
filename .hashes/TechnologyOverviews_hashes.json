@@ -94,7 +94,7 @@
     },
     "https://developer.apple.com/documentation/technologyoverviews/distribution": {
       "file_path": "documentation/TechnologyOverviews/distribution.md",
-      "hash": "ac3410ec1146503b7121d3bdca20a80e3872631eca0cb34b0c8ad79603657f69"
+      "hash": "12f829ef8a03d153177c5119b7435a6ac67f9e92dbe6c082e1691e41f6d2f171"
     },
     "https://developer.apple.com/documentation/technologyoverviews/drawing-and-printing": {
       "file_path": "documentation/TechnologyOverviews/drawing-and-printing.md",
@@ -294,7 +294,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/technologyoverviews/distribution.json": {
       "file_path": "documentation/TechnologyOverviews/distribution.md",
-      "hash": "ac3410ec1146503b7121d3bdca20a80e3872631eca0cb34b0c8ad79603657f69"
+      "hash": "12f829ef8a03d153177c5119b7435a6ac67f9e92dbe6c082e1691e41f6d2f171"
     },
     "https://developer.apple.com/tutorials/data/documentation/technologyoverviews/drawing-and-printing.json": {
       "file_path": "documentation/TechnologyOverviews/drawing-and-printing.md",
@@ -402,15 +402,15 @@
     }
   },
   "metadata": {
+    "gone_links": [
+      "https://developer.apple.com/documentation/technologyoverviews/documentation/security/notarizing-macos-software-before-distribution"
+    ],
     "render": {
       "version": 4
     },
     "text_links": {
       "https://developer.apple.com/tutorials/data/documentation/technologyoverviews/built-in-intelligence.json": [
         "https://developer.apple.com/documentation/technologyoverviews/documentation/Speech"
-      ],
-      "https://developer.apple.com/tutorials/data/documentation/technologyoverviews/distribution.json": [
-        "https://developer.apple.com/documentation/technologyoverviews/documentation/security/notarizing-macos-software-before-distribution"
       ]
     },
     "total_pages": 100

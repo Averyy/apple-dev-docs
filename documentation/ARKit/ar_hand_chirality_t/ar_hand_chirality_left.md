@@ -7,6 +7,7 @@
 A left hand.
 
 **Availability**:
+- macOS
 - visionOS
 
 ## Declaration

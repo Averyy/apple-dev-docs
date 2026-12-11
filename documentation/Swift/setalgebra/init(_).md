@@ -41,6 +41,8 @@ print(validIndices)
 ### SetAlgebra Implementations
 - [init<S>(S)](./init%28_%29-5ink1.md)
   Creates a new set from a finite sequence of items.
+- [init<C>(C)](./init%28_%29-5untc.md)
+  Creates a set containing the elements of a C++ container.
 
 
 ---

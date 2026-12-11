@@ -9,6 +9,8 @@ Accesses the friction override for the given material pair, returning `nil` if n
 **Availability**:
 - iOS 27.0+
 - iPadOS 27.0+
+- Mac Catalyst 27.0+
+- macOS 27.0+
 - visionOS 27.0+
 
 ## Declaration

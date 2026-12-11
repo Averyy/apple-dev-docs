@@ -54,7 +54,7 @@
     },
     "https://developer.apple.com/documentation/technotes/tn3117-resolving-build-errors-for-apple-silicon": {
       "file_path": "documentation/Technotes/tn3117-resolving-build-errors-for-apple-silicon.md",
-      "hash": "67312dd13556dace136c0f67240c6b5bbbccd5862643e8417ad509018105a374"
+      "hash": "49eead74e290e2d98f4d1a5c390aac391692044d7385771524abe889323fd7c0"
     },
     "https://developer.apple.com/documentation/technotes/tn3118-debugging-your-apps-launch-screen": {
       "file_path": "documentation/Technotes/tn3118-debugging-your-apps-launch-screen.md",
@@ -206,7 +206,7 @@
     },
     "https://developer.apple.com/documentation/technotes/tn3168-making-your-app-clip-available-app-store": {
       "file_path": "documentation/Technotes/tn3168-making-your-app-clip-available-app-store.md",
-      "hash": "f11cea360f62471728649e4c3b9a7f34b1085f2b7c39b55353f349a1c94cb84d"
+      "hash": "195151748baaaa2f35c583704d8b09dd1fd57cd24bb84ddb9919651531472936"
     },
     "https://developer.apple.com/documentation/technotes/tn3173-troubleshooting-issues-with-your-apple-pay-merchant-id-configuration": {
       "file_path": "documentation/Technotes/tn3173-troubleshooting-issues-with-your-apple-pay-merchant-id-configuration.md",
@@ -390,7 +390,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/technotes/tn3117-resolving-build-errors-for-apple-silicon.json": {
       "file_path": "documentation/Technotes/tn3117-resolving-build-errors-for-apple-silicon.md",
-      "hash": "67312dd13556dace136c0f67240c6b5bbbccd5862643e8417ad509018105a374"
+      "hash": "49eead74e290e2d98f4d1a5c390aac391692044d7385771524abe889323fd7c0"
     },
     "https://developer.apple.com/tutorials/data/documentation/technotes/tn3118-debugging-your-apps-launch-screen.json": {
       "file_path": "documentation/Technotes/tn3118-debugging-your-apps-launch-screen.md",
@@ -542,7 +542,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/technotes/tn3168-making-your-app-clip-available-app-store.json": {
       "file_path": "documentation/Technotes/tn3168-making-your-app-clip-available-app-store.md",
-      "hash": "f11cea360f62471728649e4c3b9a7f34b1085f2b7c39b55353f349a1c94cb84d"
+      "hash": "195151748baaaa2f35c583704d8b09dd1fd57cd24bb84ddb9919651531472936"
     },
     "https://developer.apple.com/tutorials/data/documentation/technotes/tn3173-troubleshooting-issues-with-your-apple-pay-merchant-id-configuration.json": {
       "file_path": "documentation/Technotes/tn3173-troubleshooting-issues-with-your-apple-pay-merchant-id-configuration.md",

@@ -9,6 +9,8 @@ Shape representing an infinite plane that encloses one half of the world.
 **Availability**:
 - iOS 27.0+
 - iPadOS 27.0+
+- Mac Catalyst 27.0+
+- macOS 27.0+
 - visionOS 27.0+
 
 ## Declaration
@@ -27,11 +29,10 @@ The plane passes through the entity’s origin with the given `normal`. Everythi
 - [init(normal: SIMD3<Float>, bias: Float)](./clothplaneshape/init%28normal,bias%29.md)
   Creates a plane shape with the given normal and surface displacement.
 ### Configuring the plane
-- [var bias: Float](./clothplaneshape/bias.md)
-  The distance by which the surface of the plane shape is displaced along the direction of its normal.
-### Instance Properties
 - [var normal: SIMD3<Float>](./clothplaneshape/normal.md)
   The normal vector determining the orientation of the plane.
+- [var bias: Float](./clothplaneshape/bias.md)
+  The distance by which the surface of the plane shape is displaced along the direction of its normal.
 
 ## Relationships
 

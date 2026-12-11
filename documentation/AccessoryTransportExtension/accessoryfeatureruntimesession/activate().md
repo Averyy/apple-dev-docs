@@ -22,9 +22,9 @@ func activate() async throws
 
 ## Discussion
 
-Returning from this method doesn’t mean the session started. The system calls [`sessionStarted(_:)`](../accessoryfeatureruntimesessionhandler/sessionstarted%28_%29.md) after registering the session and after your app enrolls the feature. For more information about feature enrollment, see [Accessory features](../accessory-features.md).
+The system calls [`sessionStarted(_:)`](../accessoryfeatureruntimesessionhandler/sessionstarted%28_%29.md) only when the session starts, which happens after the system registers the session and your app enrolls the feature. The system doesn’t notify your extension when it defers a session. For more information about feature enrollment, see [Accessory features](../accessory-features.md).
 
-This method throws [`AccessoryTransportSession.Error.unavailable`](../accessorytransportsession/error/unavailable.md) if the feature isn’t available on the device, and the system throws an error if a live session for the same feature already exists.
+This method throws [`AccessoryTransportSession.Error.unavailable`](../accessorytransportsession/error/unavailable.md) if the feature isn’t available on the device, and it throws an error if your app already has a live session for the same feature.
 
 This method doesn’t throw when the feature isn’t enrolled for the accessory. Check the status with [`authorizationStatus(for:)`](../accessoryworker/authorizationstatus%28for%29.md) before you call this method.
 

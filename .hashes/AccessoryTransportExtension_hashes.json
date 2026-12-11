@@ -6,7 +6,7 @@
     },
     "https://developer.apple.com/documentation/accessorytransportextension/accessory-features": {
       "file_path": "documentation/AccessoryTransportExtension/accessory-features.md",
-      "hash": "c17cccbea7ea319afbfb05fa84a4d09b416723521bb47ab22afc1434c163a9c1"
+      "hash": "d15dcb5efcd484aa41a2d943d00b820e6a4efe1469e188a9c986c81fea43c44c"
     },
     "https://developer.apple.com/documentation/accessorytransportextension/accessorydataprovider": {
       "file_path": "documentation/AccessoryTransportExtension/accessorydataprovider.md",
@@ -22,7 +22,7 @@
     },
     "https://developer.apple.com/documentation/accessorytransportextension/accessoryfeature/featureid": {
       "file_path": "documentation/AccessoryTransportExtension/accessoryfeature/featureid.md",
-      "hash": "c76b28ddc48661e9db9ebb827fbe0ff4eb6b4d32a8c8c568a9bba66d0f1198a5"
+      "hash": "0f9341fb5de574f424e216916a824f1b2235ad79be8b97cb17344affde407b94"
     },
     "https://developer.apple.com/documentation/accessorytransportextension/accessoryfeatureauthorizationstatus": {
       "file_path": "documentation/AccessoryTransportExtension/accessoryfeatureauthorizationstatus.md",
@@ -46,7 +46,7 @@
     },
     "https://developer.apple.com/documentation/accessorytransportextension/accessoryfeatureruntimesession/activate()": {
       "file_path": "documentation/AccessoryTransportExtension/accessoryfeatureruntimesession/activate().md",
-      "hash": "ca465b563b98b0057e9d09fe34125fc54d1783a7ec66dbb08a98729b46efefa3"
+      "hash": "3f0c7b72e7d8a28cfba0ca3d17bba0e6bb45c690681093a005048b67a01c4ee2"
     },
     "https://developer.apple.com/documentation/accessorytransportextension/accessoryfeatureruntimesession/activate()-6fbg3": {
       "file_path": "documentation/AccessoryTransportExtension/accessoryfeatureruntimesession/activate()-6fbg3.md",
@@ -82,7 +82,7 @@
     },
     "https://developer.apple.com/documentation/accessorytransportextension/accessoryfeatureruntimesessionhandler/sessioninvalidated(error:)": {
       "file_path": "documentation/AccessoryTransportExtension/accessoryfeatureruntimesessionhandler/sessioninvalidated(error).md",
-      "hash": "ec10a4a2daa5dcde7967972a25802a9af6881d5f913cee95d6543320b1972f60"
+      "hash": "a194fb49516ef2388c93eecc12a2b72441dab2a34fcc83951c82d49681c77c84"
     },
     "https://developer.apple.com/documentation/accessorytransportextension/accessoryfeatureruntimesessionhandler/sessionstarted(_:)": {
       "file_path": "documentation/AccessoryTransportExtension/accessoryfeatureruntimesessionhandler/sessionstarted(_).md",
@@ -138,7 +138,7 @@
     },
     "https://developer.apple.com/documentation/accessorytransportextension/accessorygpuworker": {
       "file_path": "documentation/AccessoryTransportExtension/accessorygpuworker.md",
-      "hash": "1b3723b9d0fc47a90ef960423c11402813fbcacf122135c88d3b39eb9767e038"
+      "hash": "3aac228894b996632ab11939479e0c96f98fa9870ee54d2df5f05b9146566e0d"
     },
     "https://developer.apple.com/documentation/accessorytransportextension/accessorygpuworker/authorizationstatus(for:)": {
       "file_path": "documentation/AccessoryTransportExtension/accessorygpuworker/authorizationstatus(for).md",
@@ -162,7 +162,7 @@
     },
     "https://developer.apple.com/documentation/accessorytransportextension/accessorygpuworker/requestauthorization(for:)": {
       "file_path": "documentation/AccessoryTransportExtension/accessorygpuworker/requestauthorization(for).md",
-      "hash": "c085ebdd812b05091b91a16e0e0cf7740359df1c724c020b8c8ff013e2c3ce21"
+      "hash": "ac6203595b831234ced4092e00c9410ed184599205026edc2ca36239c538eff8"
     },
     "https://developer.apple.com/documentation/accessorytransportextension/accessorygpuworker/session": {
       "file_path": "documentation/AccessoryTransportExtension/accessorygpuworker/session.md",
@@ -378,7 +378,7 @@
     },
     "https://developer.apple.com/documentation/accessorytransportextension/accessorytransportsession/error": {
       "file_path": "documentation/AccessoryTransportExtension/accessorytransportsession/error.md",
-      "hash": "418e1787d91584928b620dbedac6bc3f975ed632337e15583a022278450d532d"
+      "hash": "fb20290c85ab065f1fb2604507d037ccbf7344c5975ae1a4ab9b1359952f2d06"
     },
     "https://developer.apple.com/documentation/accessorytransportextension/accessorytransportsession/error/description": {
       "file_path": "documentation/AccessoryTransportExtension/accessorytransportsession/error/description.md",
@@ -386,19 +386,19 @@
     },
     "https://developer.apple.com/documentation/accessorytransportextension/accessorytransportsession/error/invalidated": {
       "file_path": "documentation/AccessoryTransportExtension/accessorytransportsession/error/invalidated.md",
-      "hash": "242f3d29e7df163c0332200bb64c2f3e44e62262b4e2054aed8bbc429d876b8d"
+      "hash": "360e590a4ac7b23cd6207608399512cb148420a86ebbf6e5374f8d9df053490d"
     },
     "https://developer.apple.com/documentation/accessorytransportextension/accessorytransportsession/error/unavailable": {
       "file_path": "documentation/AccessoryTransportExtension/accessorytransportsession/error/unavailable.md",
-      "hash": "eea38a17ba27867b7765efe2d5bf73c25c32fb3b85af73859a16e9e68a04c01d"
+      "hash": "fbeb36aa920785aaf1b4024b86e29146f14c8063211c0ac928d561052376baba"
     },
     "https://developer.apple.com/documentation/accessorytransportextension/accessorytransportsession/error/unknown": {
       "file_path": "documentation/AccessoryTransportExtension/accessorytransportsession/error/unknown.md",
-      "hash": "83b292b6ee37748b5ee6592b913b39629034e9c452b40335c5eef3eb33f75213"
+      "hash": "7dac56cc0e1043c8b5509578d32e7f91862e66893a3b4bd91a6bbfa9ac268860"
     },
     "https://developer.apple.com/documentation/accessorytransportextension/accessorytransportsession/error/unsupported": {
       "file_path": "documentation/AccessoryTransportExtension/accessorytransportsession/error/unsupported.md",
-      "hash": "bc09b63649cf839a1a62feb0fd8fbda768bfd9ddcf94639c590b0470d2d9ad0d"
+      "hash": "025c9f4afa4a9461355e74bd2f1cbdbd2a6cd085a778ead6e8400915a31cfdc0"
     },
     "https://developer.apple.com/documentation/accessorytransportextension/accessorytransportsession/eventhandler": {
       "file_path": "documentation/AccessoryTransportExtension/accessorytransportsession/eventhandler.md",
@@ -470,7 +470,7 @@
     },
     "https://developer.apple.com/documentation/accessorytransportextension/accessoryworker": {
       "file_path": "documentation/AccessoryTransportExtension/accessoryworker.md",
-      "hash": "5bd07b07dbd9332779d9c03383addc2748f285c5c6dd75dd1aacbd810d4409aa"
+      "hash": "504b2427ff79955fc9dbf73f6328c3eff19a879e67a63c3cefa980cdb32773e6"
     },
     "https://developer.apple.com/documentation/accessorytransportextension/accessoryworker/authorizationstatus(for:)": {
       "file_path": "documentation/AccessoryTransportExtension/accessoryworker/authorizationstatus(for).md",
@@ -494,7 +494,7 @@
     },
     "https://developer.apple.com/documentation/accessorytransportextension/accessoryworker/requestauthorization(for:)": {
       "file_path": "documentation/AccessoryTransportExtension/accessoryworker/requestauthorization(for).md",
-      "hash": "5940779ce3f2702735eb35cc0ed1a107adf435ac5031092bb781b71613f1c26e"
+      "hash": "1f47612f1217cb7c85457b0e99c9b0ac350cbf601e502814fb7958157e98265f"
     },
     "https://developer.apple.com/documentation/accessorytransportextension/accessoryworker/session": {
       "file_path": "documentation/AccessoryTransportExtension/accessoryworker/session.md",
@@ -582,7 +582,7 @@
     },
     "https://developer.apple.com/documentation/accessorytransportextension/sending-data-to-an-accessory-in-the-background": {
       "file_path": "documentation/AccessoryTransportExtension/sending-data-to-an-accessory-in-the-background.md",
-      "hash": "d1f864e2a4182944232aa62560ec7b00f17f388953597cfe685523755e389e0c"
+      "hash": "e72a236e269ff0cbfb9a7e116d27d00185aa9157916a5a635b53a04d148efe6f"
     },
     "https://developer.apple.com/documentation/accessorytransportextension/transportmessage": {
       "file_path": "documentation/AccessoryTransportExtension/transportmessage.md",
@@ -606,7 +606,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/accessorytransportextension/accessory-features.json": {
       "file_path": "documentation/AccessoryTransportExtension/accessory-features.md",
-      "hash": "c17cccbea7ea319afbfb05fa84a4d09b416723521bb47ab22afc1434c163a9c1"
+      "hash": "d15dcb5efcd484aa41a2d943d00b820e6a4efe1469e188a9c986c81fea43c44c"
     },
     "https://developer.apple.com/tutorials/data/documentation/accessorytransportextension/accessorydataprovider.json": {
       "file_path": "documentation/AccessoryTransportExtension/accessorydataprovider.md",
@@ -622,7 +622,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/accessorytransportextension/accessoryfeature/featureid.json": {
       "file_path": "documentation/AccessoryTransportExtension/accessoryfeature/featureid.md",
-      "hash": "c76b28ddc48661e9db9ebb827fbe0ff4eb6b4d32a8c8c568a9bba66d0f1198a5"
+      "hash": "0f9341fb5de574f424e216916a824f1b2235ad79be8b97cb17344affde407b94"
     },
     "https://developer.apple.com/tutorials/data/documentation/accessorytransportextension/accessoryfeatureauthorizationstatus.json": {
       "file_path": "documentation/AccessoryTransportExtension/accessoryfeatureauthorizationstatus.md",
@@ -650,7 +650,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/accessorytransportextension/accessoryfeatureruntimesession/activate().json": {
       "file_path": "documentation/AccessoryTransportExtension/accessoryfeatureruntimesession/activate().md",
-      "hash": "ca465b563b98b0057e9d09fe34125fc54d1783a7ec66dbb08a98729b46efefa3"
+      "hash": "3f0c7b72e7d8a28cfba0ca3d17bba0e6bb45c690681093a005048b67a01c4ee2"
     },
     "https://developer.apple.com/tutorials/data/documentation/accessorytransportextension/accessoryfeatureruntimesession/invalidate()-6sewy.json": {
       "file_path": "documentation/AccessoryTransportExtension/accessoryfeatureruntimesession/invalidate()-6sewy.md",
@@ -682,7 +682,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/accessorytransportextension/accessoryfeatureruntimesessionhandler/sessioninvalidated(error:).json": {
       "file_path": "documentation/AccessoryTransportExtension/accessoryfeatureruntimesessionhandler/sessioninvalidated(error).md",
-      "hash": "ec10a4a2daa5dcde7967972a25802a9af6881d5f913cee95d6543320b1972f60"
+      "hash": "a194fb49516ef2388c93eecc12a2b72441dab2a34fcc83951c82d49681c77c84"
     },
     "https://developer.apple.com/tutorials/data/documentation/accessorytransportextension/accessoryfeatureruntimesessionhandler/sessionstarted(_:).json": {
       "file_path": "documentation/AccessoryTransportExtension/accessoryfeatureruntimesessionhandler/sessionstarted(_).md",
@@ -738,7 +738,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/accessorytransportextension/accessorygpuworker.json": {
       "file_path": "documentation/AccessoryTransportExtension/accessorygpuworker.md",
-      "hash": "1b3723b9d0fc47a90ef960423c11402813fbcacf122135c88d3b39eb9767e038"
+      "hash": "3aac228894b996632ab11939479e0c96f98fa9870ee54d2df5f05b9146566e0d"
     },
     "https://developer.apple.com/tutorials/data/documentation/accessorytransportextension/accessorygpuworker/authorizationstatus(for:).json": {
       "file_path": "documentation/AccessoryTransportExtension/accessorygpuworker/authorizationstatus(for).md",
@@ -762,7 +762,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/accessorytransportextension/accessorygpuworker/requestauthorization(for:).json": {
       "file_path": "documentation/AccessoryTransportExtension/accessorygpuworker/requestauthorization(for).md",
-      "hash": "c085ebdd812b05091b91a16e0e0cf7740359df1c724c020b8c8ff013e2c3ce21"
+      "hash": "ac6203595b831234ced4092e00c9410ed184599205026edc2ca36239c538eff8"
     },
     "https://developer.apple.com/tutorials/data/documentation/accessorytransportextension/accessorygpuworker/session.json": {
       "file_path": "documentation/AccessoryTransportExtension/accessorygpuworker/session.md",
@@ -978,7 +978,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/accessorytransportextension/accessorytransportsession/error.json": {
       "file_path": "documentation/AccessoryTransportExtension/accessorytransportsession/error.md",
-      "hash": "418e1787d91584928b620dbedac6bc3f975ed632337e15583a022278450d532d"
+      "hash": "fb20290c85ab065f1fb2604507d037ccbf7344c5975ae1a4ab9b1359952f2d06"
     },
     "https://developer.apple.com/tutorials/data/documentation/accessorytransportextension/accessorytransportsession/error/description.json": {
       "file_path": "documentation/AccessoryTransportExtension/accessorytransportsession/error/description.md",
@@ -986,19 +986,19 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/accessorytransportextension/accessorytransportsession/error/invalidated.json": {
       "file_path": "documentation/AccessoryTransportExtension/accessorytransportsession/error/invalidated.md",
-      "hash": "242f3d29e7df163c0332200bb64c2f3e44e62262b4e2054aed8bbc429d876b8d"
+      "hash": "360e590a4ac7b23cd6207608399512cb148420a86ebbf6e5374f8d9df053490d"
     },
     "https://developer.apple.com/tutorials/data/documentation/accessorytransportextension/accessorytransportsession/error/unavailable.json": {
       "file_path": "documentation/AccessoryTransportExtension/accessorytransportsession/error/unavailable.md",
-      "hash": "eea38a17ba27867b7765efe2d5bf73c25c32fb3b85af73859a16e9e68a04c01d"
+      "hash": "fbeb36aa920785aaf1b4024b86e29146f14c8063211c0ac928d561052376baba"
     },
     "https://developer.apple.com/tutorials/data/documentation/accessorytransportextension/accessorytransportsession/error/unknown.json": {
       "file_path": "documentation/AccessoryTransportExtension/accessorytransportsession/error/unknown.md",
-      "hash": "83b292b6ee37748b5ee6592b913b39629034e9c452b40335c5eef3eb33f75213"
+      "hash": "7dac56cc0e1043c8b5509578d32e7f91862e66893a3b4bd91a6bbfa9ac268860"
     },
     "https://developer.apple.com/tutorials/data/documentation/accessorytransportextension/accessorytransportsession/error/unsupported.json": {
       "file_path": "documentation/AccessoryTransportExtension/accessorytransportsession/error/unsupported.md",
-      "hash": "bc09b63649cf839a1a62feb0fd8fbda768bfd9ddcf94639c590b0470d2d9ad0d"
+      "hash": "025c9f4afa4a9461355e74bd2f1cbdbd2a6cd085a778ead6e8400915a31cfdc0"
     },
     "https://developer.apple.com/tutorials/data/documentation/accessorytransportextension/accessorytransportsession/eventhandler.json": {
       "file_path": "documentation/AccessoryTransportExtension/accessorytransportsession/eventhandler.md",
@@ -1070,7 +1070,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/accessorytransportextension/accessoryworker.json": {
       "file_path": "documentation/AccessoryTransportExtension/accessoryworker.md",
-      "hash": "5bd07b07dbd9332779d9c03383addc2748f285c5c6dd75dd1aacbd810d4409aa"
+      "hash": "504b2427ff79955fc9dbf73f6328c3eff19a879e67a63c3cefa980cdb32773e6"
     },
     "https://developer.apple.com/tutorials/data/documentation/accessorytransportextension/accessoryworker/authorizationstatus(for:).json": {
       "file_path": "documentation/AccessoryTransportExtension/accessoryworker/authorizationstatus(for).md",
@@ -1094,7 +1094,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/accessorytransportextension/accessoryworker/requestauthorization(for:).json": {
       "file_path": "documentation/AccessoryTransportExtension/accessoryworker/requestauthorization(for).md",
-      "hash": "5940779ce3f2702735eb35cc0ed1a107adf435ac5031092bb781b71613f1c26e"
+      "hash": "1f47612f1217cb7c85457b0e99c9b0ac350cbf601e502814fb7958157e98265f"
     },
     "https://developer.apple.com/tutorials/data/documentation/accessorytransportextension/accessoryworker/session.json": {
       "file_path": "documentation/AccessoryTransportExtension/accessoryworker/session.md",
@@ -1182,7 +1182,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/accessorytransportextension/sending-data-to-an-accessory-in-the-background.json": {
       "file_path": "documentation/AccessoryTransportExtension/sending-data-to-an-accessory-in-the-background.md",
-      "hash": "d1f864e2a4182944232aa62560ec7b00f17f388953597cfe685523755e389e0c"
+      "hash": "e72a236e269ff0cbfb9a7e116d27d00185aa9157916a5a635b53a04d148efe6f"
     },
     "https://developer.apple.com/tutorials/data/documentation/accessorytransportextension/transportmessage.json": {
       "file_path": "documentation/AccessoryTransportExtension/transportmessage.md",

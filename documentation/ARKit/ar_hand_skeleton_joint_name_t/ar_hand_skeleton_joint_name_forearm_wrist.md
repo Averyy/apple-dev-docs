@@ -7,6 +7,7 @@
 Joint names in the hand skeleton.
 
 **Availability**:
+- macOS
 - visionOS
 
 ## Declaration

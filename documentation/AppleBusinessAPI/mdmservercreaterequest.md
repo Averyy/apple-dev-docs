@@ -7,7 +7,7 @@
 A request to create a new device management service.
 
 **Availability**:
-- Apple Business API 2.8+
+- Apple Business API 2.9+
 
 ## Declaration
 

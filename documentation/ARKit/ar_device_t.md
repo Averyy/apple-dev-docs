@@ -6,7 +6,14 @@
 
 Represents a physical device that a session can be run on.
 
+**Availability**:
+- macOS 26.0+
+
 ## Declaration
+
+```swift
+typealias ar_device_t = any OS_ar_device
+```
 
 ```c
 typedef NSObject<OS_ar_device> * ar_device_t;

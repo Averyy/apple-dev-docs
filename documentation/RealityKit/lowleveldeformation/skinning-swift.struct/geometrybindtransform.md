@@ -9,6 +9,8 @@ The geometry bind transform applied to vertex positions before the joint skinnin
 **Availability**:
 - iOS 27.0+
 - iPadOS 27.0+
+- Mac Catalyst 27.0+
+- macOS 27.0+
 - tvOS 27.0+
 - visionOS 27.0+
 

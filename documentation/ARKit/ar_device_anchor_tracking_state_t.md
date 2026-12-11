@@ -7,6 +7,7 @@
 Values that describe the tracking states of a device anchor.
 
 **Availability**:
+- macOS
 - visionOS
 
 ## Declaration

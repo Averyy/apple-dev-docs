@@ -3,7 +3,7 @@
 **Framework**: Safari Release Notes  
 **Role**: Article
 
-Released November 16, 2026 — 27.3 beta (20626.1.17)
+Released December 7, 2026 — 27.3 beta (20626.1.29)
 
 ## Overview
 
@@ -31,7 +31,7 @@ Safari 27.3 beta is available for iOS 27.3 beta, iPadOS 27.3 beta, visionOS 27.3
 
 #### New Features
 
-- Added support for running accelerated time-based animations in the remote layer tree to match how accelerated Scroll-driven Animations are run since Safari 26.4. Accelerated animations are animations targeting `transform` and individual transform CSS properties, `opacity`, `filter` and `backdrop-filter`. Animations that target the `offset` property, composed animations, animations that have a `playbackRate` other than 1 and animations that use the `linear()` and `steps()` easing functions are now also accelerated. (190761783)
+- Added support for running accelerated time-based animations in the remote layer tree to match how accelerated Scroll-driven Animations are run since Safari 26.4. Accelerated animations are animations targeting `transform` and individual transform CSS properties, `opacity`, `filter` and `backdrop-filter`. Animations that target the `offset` property, composed animations and animations that have a `playbackRate` other than 1 are now also accelerated. (190761783)
 
 #### Resolved Issues
 
@@ -743,6 +743,12 @@ Safari 27.3 beta is available for iOS 27.3 beta, iPadOS 27.3 beta, visionOS 27.3
 
 - Fixed `WebPage.backForwardList` in the SwiftUI WebKit API not reflecting navigations, so the list now updates reliably and changes to it can be observed. (184634983)
 - Fixed an issue where `WKWebView.magnification` reported the pre-gesture scale for a few moments after a pinch-to-zoom gesture ended, instead of the scale about to commit. (185381317)
+
+### Web Apps
+
+#### Resolved Issues
+
+- Fixed an issue where Home Screen web apps showed an overly pronounced blur at the top of the screen. (190659242)
 
 ### WebRTC
 

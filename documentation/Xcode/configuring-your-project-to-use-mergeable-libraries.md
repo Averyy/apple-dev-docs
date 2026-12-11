@@ -76,7 +76,7 @@ To create a group library that organizes your dependencies in your top level fra
 To create a mergeable library that you can distribute as a binary package rather than as source:
 
 - Enable the Build Mergeable Library build setting on your library target.
-- Create an XCFramework from an archive of your library. For more information, see [Creating a multiplatform binary framework bundle](./creating-a-multi-platform-binary-framework-bundle.md).
+- Create an XCFramework from an archive of your library. For more information, see [Creating a multiplatform binary framework bundle](./creating-a-multiplatform-binary-framework-bundle.md).
 
 When you include your mergeable library in an XCFramework, Xcode adds the key `MergeableMetadata` to the XCFramework’s `Info.plist` file to indicate to other projects that your library in the XCFramework is mergeable. You can only use XCFrameworks with mergeable metadata in Xcode 15 and later; in earlier versions, Xcode returns a build error.
 

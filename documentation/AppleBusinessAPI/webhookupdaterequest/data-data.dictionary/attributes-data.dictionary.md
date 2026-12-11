@@ -7,7 +7,7 @@
 Attributes with values that you’re changing as part of the update request.
 
 **Availability**:
-- Apple Business API 2.8+
+- Apple Business API 2.9+
 
 ## Declaration
 

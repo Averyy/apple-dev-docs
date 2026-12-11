@@ -7,6 +7,7 @@
 Get the transform from an anchor to the origin coordinate system.
 
 **Availability**:
+- macOS 27.0+
 - visionOS 27.0+
 
 ## Declaration

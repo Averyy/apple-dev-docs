@@ -57,7 +57,7 @@ This will asynchronously prompt users for permission to access their data. If th
   A handler that the session calls when one or more data providers associated with it change state.
 - [ar_session_stop](./ar_session_stop.md)
   Stops a session.
-- [ar_device_t](./ar_device_t.md)
+- [typealias ar_device_t](./ar_device_t.md)
   Represents a physical device that a session can be run on.
 
 

@@ -7,6 +7,7 @@
 An enumeration that describes the status of a hand anchor query.
 
 **Availability**:
+- macOS
 - visionOS
 
 ## Declaration

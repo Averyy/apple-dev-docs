@@ -7,7 +7,7 @@
 Update an existing custom Configuration in an organization.
 
 **Availability**:
-- Apple Business API 2.8+
+- Apple Business API 2.9+
 
 ## Overview
 

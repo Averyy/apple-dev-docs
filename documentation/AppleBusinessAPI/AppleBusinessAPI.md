@@ -7,7 +7,7 @@
 Automate device management activities, view device information, and manage users and user groups in Apple Business.
 
 **Availability**:
-- Apple Business API 2.8+
+- Apple Business API 2.9+
 
 ## Overview
 
@@ -134,6 +134,11 @@ Automate device management activities, view device information, and manage users
   Update an existing custom Configuration in an organization.
 - [Delete a Configuration](./delete-a-configuration.md)
   Delete a Configuration from an organization.
+### MDM Command Executions
+- [Execute a Device Management Command](./create-a-mdmcommandexecution.md)
+  Send a device management command to one or more devices.
+- [Get Device Management Command Execution Status](./get-mdmcommandexecution-information.md)
+  Get the status and results of a device management command execution.
 ### Webhooks
 - [Understanding webhook events](../apple-school-and-business-manager-api/understanding-apple-business-api-webhook-events.md)
   Learn how to authenticate and process webhook notifications from Apple Business and the data each event contains.
@@ -175,6 +180,24 @@ Automate device management activities, view device information, and manage users
   The data structure that represents the detailed information for a device management service enrolled device resource.
 - [object MdmDeviceDetailResponse](./mdmdevicedetailresponse.md)
   A response that contains the detailed information for an Apple device enrolled in a device management service.
+- [object MdmCommandExecution](./mdmcommandexecution.md)
+  The data structure that represents a device management command execution resource.
+- [object MdmCommandExecutionResponse](./mdmcommandexecutionresponse.md)
+  A response that contains a single device management command execution resource.
+- [object MdmCommandExecutionCreateRequest](./mdmcommandexecutioncreaterequest.md)
+  The request body you use to execute a device management command.
+- [object MdmCommandParams](./mdmcommandparams.md)
+  Optional parameters for a device management command execution. The applicable parameters depend on the command type.
+- [object MdmCommandStatusSummary](./mdmcommandstatussummary.md)
+  An aggregate summary of the command execution status across all targeted devices.
+- [object MdmCommandTarget](./mdmcommandtarget.md)
+  A target device for a device management command execution.
+- [object MdmPerDeviceStatus](./mdmperdevicestatus.md)
+  The status of a command execution for a specific device.
+- [object MdmErrorChainItem](./mdmerrorchainitem.md)
+  An entry in the MDM error chain returned by a device when a command fails.
+- [object InstalledApp](./installedapp.md)
+  An object that represents an app installed on a device.
 - [object MdmServer](./mdmserver.md)
   The data structure that represents a device management service resource in an organization.
 - [object MdmServerResponse](./mdmserverresponse.md)
@@ -323,6 +346,8 @@ Automate device management activities, view device information, and manage users
 - [object DocumentLinks](./documentlinks.md)
   Self-links to documents that can contain information for one or more resources.
 ### Type Aliases
+- [type MdmCommandType](./mdmcommandtype.md)
+  Strings that represent the type of device management command to execute.
 - [type OrgDeviceActivityType](./orgdeviceactivitytype.md)
   Strings that represent organization device activities.
 - [type AppleCareCoveragePaymentType](./applecarecoveragepaymenttype.md)
@@ -345,6 +370,10 @@ Automate device management activities, view device information, and manage users
   The type of Configuration profile.
 - [type ConfigurationPlatform](./configurationplatform.md)
   The platform that a Configuration targets.
+- [type Platform](./platform.md)
+  A string that represents the platform of a device.
+- [type ProductFamily](./productfamily.md)
+  A string that represents the product family of a device.
 - [type WebhookEventType](./webhookeventtype.md)
   Strings that represent the types of events a webhook can subscribe to.
 - [type ActivationLockType](./activationlocktype.md)

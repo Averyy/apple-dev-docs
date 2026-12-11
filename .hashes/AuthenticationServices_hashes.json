@@ -3102,7 +3102,7 @@
     },
     "https://developer.apple.com/documentation/authenticationservices/ascredentialimportmanager/importcredentials(token:)": {
       "file_path": "documentation/AuthenticationServices/ascredentialimportmanager/importcredentials(token).md",
-      "hash": "e9eee599bb86bd12fe918049ae942fcd6ad45c382d1632cf3c59a5e229fb1786"
+      "hash": "abba75b7c848c4fcb0c2e9100716c293c06919711ee7433bdec0347367a420e6"
     },
     "https://developer.apple.com/documentation/authenticationservices/ascredentialimportmanager/init()": {
       "file_path": "documentation/AuthenticationServices/ascredentialimportmanager/init().md",
@@ -5598,11 +5598,11 @@
     },
     "https://developer.apple.com/documentation/authenticationservices/authorizationcontroller/performautofillassistedrequest(_:)": {
       "file_path": "documentation/AuthenticationServices/authorizationcontroller/performautofillassistedrequest(_).md",
-      "hash": "41157deadbf237b8b73da1e6b88ededa03dc4c539efd9b9b3f58ed7150c42041"
+      "hash": "44e60581865da4937840ca2779374294327c3c8f66bdf8e4ec762ed805167bbe"
     },
     "https://developer.apple.com/documentation/authenticationservices/authorizationcontroller/performautofillassistedrequests(_:)": {
       "file_path": "documentation/AuthenticationServices/authorizationcontroller/performautofillassistedrequests(_).md",
-      "hash": "7b4c44b5478eb3e58019d5a10ac3109242a2e89f0aae2889055fa5ab45eb997b"
+      "hash": "458117d5c67237ce9f1728f5feae6aff5f2d0cc5012c9871ae6b6b26fab765ac"
     },
     "https://developer.apple.com/documentation/authenticationservices/authorizationcontroller/performrequest(_:)": {
       "file_path": "documentation/AuthenticationServices/authorizationcontroller/performrequest(_).md",
@@ -5782,7 +5782,7 @@
     },
     "https://developer.apple.com/documentation/authenticationservices/securing-logins-with-icloud-keychain-verification-codes": {
       "file_path": "documentation/AuthenticationServices/securing-logins-with-icloud-keychain-verification-codes.md",
-      "hash": "affa45b3a055233f63bf429d3937f2b7e219dce628925898d982b70c803d01c8"
+      "hash": "90be693b6fcc76cab53f162acc627f42ea7432de597cda30a8734039e00ecda8"
     },
     "https://developer.apple.com/documentation/authenticationservices/signinwithapplebutton": {
       "file_path": "documentation/AuthenticationServices/signinwithapplebutton.md",
@@ -8978,7 +8978,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/authenticationservices/ascredentialimportmanager/importcredentials(token:).json": {
       "file_path": "documentation/AuthenticationServices/ascredentialimportmanager/importcredentials(token).md",
-      "hash": "e9eee599bb86bd12fe918049ae942fcd6ad45c382d1632cf3c59a5e229fb1786"
+      "hash": "abba75b7c848c4fcb0c2e9100716c293c06919711ee7433bdec0347367a420e6"
     },
     "https://developer.apple.com/tutorials/data/documentation/authenticationservices/ascredentialimportmanager/init().json": {
       "file_path": "documentation/AuthenticationServices/ascredentialimportmanager/init().md",
@@ -11474,11 +11474,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/authenticationservices/authorizationcontroller/performautofillassistedrequest(_:).json": {
       "file_path": "documentation/AuthenticationServices/authorizationcontroller/performautofillassistedrequest(_).md",
-      "hash": "41157deadbf237b8b73da1e6b88ededa03dc4c539efd9b9b3f58ed7150c42041"
+      "hash": "44e60581865da4937840ca2779374294327c3c8f66bdf8e4ec762ed805167bbe"
     },
     "https://developer.apple.com/tutorials/data/documentation/authenticationservices/authorizationcontroller/performautofillassistedrequests(_:).json": {
       "file_path": "documentation/AuthenticationServices/authorizationcontroller/performautofillassistedrequests(_).md",
-      "hash": "7b4c44b5478eb3e58019d5a10ac3109242a2e89f0aae2889055fa5ab45eb997b"
+      "hash": "458117d5c67237ce9f1728f5feae6aff5f2d0cc5012c9871ae6b6b26fab765ac"
     },
     "https://developer.apple.com/tutorials/data/documentation/authenticationservices/authorizationcontroller/performrequest(_:).json": {
       "file_path": "documentation/AuthenticationServices/authorizationcontroller/performrequest(_).md",
@@ -11658,7 +11658,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/authenticationservices/securing-logins-with-icloud-keychain-verification-codes.json": {
       "file_path": "documentation/AuthenticationServices/securing-logins-with-icloud-keychain-verification-codes.md",
-      "hash": "affa45b3a055233f63bf429d3937f2b7e219dce628925898d982b70c803d01c8"
+      "hash": "90be693b6fcc76cab53f162acc627f42ea7432de597cda30a8734039e00ecda8"
     },
     "https://developer.apple.com/tutorials/data/documentation/authenticationservices/signinwithapplebutton.json": {
       "file_path": "documentation/AuthenticationServices/signinwithapplebutton.md",

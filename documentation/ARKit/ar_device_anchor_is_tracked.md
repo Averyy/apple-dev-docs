@@ -7,6 +7,7 @@
 Determine whether an anchor is tracked.
 
 **Availability**:
+- macOS 26.0+
 - visionOS 2.0+
 
 ## Declaration

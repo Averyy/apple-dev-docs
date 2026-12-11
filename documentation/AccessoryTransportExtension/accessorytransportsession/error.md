@@ -23,7 +23,7 @@ enum Error
 - [AccessoryTransportSession.Error.unsupported](./error/unsupported.md)
   An error that indicates a client-provided value or operation isn’t supported.
 - [AccessoryTransportSession.Error.unavailable](./error/unavailable.md)
-  An error that indicates the feature isn’t available on the device.
+  An error that indicates the system can’t run the feature on the device.
 - [AccessoryTransportSession.Error.unknown](./error/unknown.md)
   An error that indicates a failure with an unknown cause.
 ### Describing an error

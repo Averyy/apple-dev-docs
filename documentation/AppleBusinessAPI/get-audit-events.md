@@ -7,7 +7,7 @@
 Get a list of audit events in an organization that satisfies the query criteria.
 
 **Availability**:
-- Apple Business API 2.8+
+- Apple Business API 2.9+
 
 ### Example
 

@@ -9,6 +9,8 @@ The maximum number of time steps that can be processed per simulation update.
 **Availability**:
 - iOS 27.0+
 - iPadOS 27.0+
+- Mac Catalyst 27.0+
+- macOS 27.0+
 - visionOS 27.0+
 
 ## Declaration
@@ -22,12 +24,11 @@ struct MaximumStepsPerUpdate
 ### Creating a step limit
 - [static func fixed(steps: Int) -> ClothSimulationComponent.MaximumStepsPerUpdate](./maximumstepsperupdate-swift.struct/fixed%28steps%29.md)
   A fixed maximum number of steps per update is manually configured.
+- [static var automatic: ClothSimulationComponent.MaximumStepsPerUpdate](./maximumstepsperupdate-swift.struct/automatic.md)
+  A dynamic maximum number of steps per update is automatically configured throughout runtime based on target platform.
 ### Describing the value
 - [var debugDescription: String](./maximumstepsperupdate-swift.struct/debugdescription.md)
   A textual representation of this instance, suitable for debugging.
-### Type Properties
-- [static var automatic: ClothSimulationComponent.MaximumStepsPerUpdate](./maximumstepsperupdate-swift.struct/automatic.md)
-  A dynamic maximum number of steps per update is automatically configured throughout runtime based on target platform.
 
 ## Relationships
 

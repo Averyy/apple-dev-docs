@@ -7,6 +7,7 @@
 The value that indicates the framework isn’t tracking the anchor.
 
 **Availability**:
+- macOS
 - visionOS
 
 ## Declaration

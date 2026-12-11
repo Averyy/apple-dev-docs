@@ -9,6 +9,8 @@ Returns a `Span` over the backing memory of this view if the memory is in a cont
 **Availability**:
 - iOS 27.0+
 - iPadOS 27.0+
+- Mac Catalyst 27.0+
+- macOS 27.0+
 - tvOS 27.0+
 - visionOS 27.0+
 - watchOS 27.0+

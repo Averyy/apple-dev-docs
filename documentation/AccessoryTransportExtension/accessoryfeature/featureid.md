@@ -16,6 +16,10 @@ A string for the feature type.
 static var featureID: String { get }
 ```
 
+## Mentions
+
+- [Sending data to an accessory in the background](../sending-data-to-an-accessory-in-the-background.md)
+
 ## Discussion
 
 List this value under the `EXCapabilities` key in your data provider extension’s target properties. Use the same value for every app that declares the feature.

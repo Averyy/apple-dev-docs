@@ -9,6 +9,8 @@ The resistance of the body’s volume to diverge from `targetVolume`.
 **Availability**:
 - iOS 27.0+
 - iPadOS 27.0+
+- Mac Catalyst 27.0+
+- macOS 27.0+
 - visionOS 27.0+
 
 ## Declaration

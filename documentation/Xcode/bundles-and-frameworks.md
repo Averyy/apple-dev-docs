@@ -18,7 +18,7 @@ Organize code and resources in bundles and frameworks.
 ### Frameworks
 - [Creating a static framework](./creating-a-static-framework.md)
   Configure your project to build a new static framework.
-- [Creating a multiplatform binary framework bundle](./creating-a-multi-platform-binary-framework-bundle.md)
+- [Creating a multiplatform binary framework bundle](./creating-a-multiplatform-binary-framework-bundle.md)
   Combine variants of a binary framework or library into an XCFramework bundle that supports multiple platforms.
 - [Identifying and addressing framework module issues](./identifying-and-addressing-framework-module-issues.md)
   Detect and fix common problems found in framework modules with the module verifier.

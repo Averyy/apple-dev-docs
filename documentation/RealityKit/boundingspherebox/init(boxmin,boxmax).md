@@ -9,6 +9,8 @@ Creates a bounding box from minimum and maximum corner positions, with a circums
 **Availability**:
 - iOS 27.0+
 - iPadOS 27.0+
+- Mac Catalyst 27.0+
+- macOS 27.0+
 - tvOS 27.0+
 - visionOS 27.0+
 

@@ -29,7 +29,6 @@ Use tags to observe outputs the graph emits back to the rest of the application 
 ### Identifying the tag
 - [let id: Int](./activetag/id.md)
   The unique identifier of the tag within the compiled graph.
-### Instance Properties
 - [let name: String](./activetag/name.md)
   The author-supplied name of the tag from the graph definition.
 

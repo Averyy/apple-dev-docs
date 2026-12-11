@@ -7,7 +7,7 @@
 Get a list of deliveries for a webhook.
 
 **Availability**:
-- Apple Business API 2.8+
+- Apple Business API 2.9+
 
 ## Mentions
 

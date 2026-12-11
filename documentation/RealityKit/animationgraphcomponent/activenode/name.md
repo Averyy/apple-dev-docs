@@ -21,6 +21,14 @@ The author-supplied name of the node from the graph definition.
 var name: String { get }
 ```
 
+## See Also
+
+### Inspecting the active node
+- [var id: Int](./id.md)
+  The unique identifier of the node within the compiled graph.
+- [var wasReset: Bool](./wasreset.md)
+  A Boolean value that indicates whether the node was reset during the last evaluation tick.
+
 
 ---
 

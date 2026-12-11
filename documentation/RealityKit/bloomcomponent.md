@@ -60,15 +60,14 @@ To stay responsive to the device’s available thermal headroom, read `ProcessIn
 ## Topics
 
 ### Creating a bloom component
+- [init()](./bloomcomponent/init%28%29.md)
+  Creates a Bloom Component.
 - [init(scope: BloomComponent.BloomScope)](./bloomcomponent/init%28scope%29.md)
   Creates a BloomComponent with the specified scope.
 ### Configuring the bloom scope
 - [var scope: BloomComponent.BloomScope](./bloomcomponent/scope.md)
   The scope of where bloom will be computed
 - [BloomComponent.BloomScope](./bloomcomponent/bloomscope.md)
-### Initializers
-- [init()](./bloomcomponent/init%28%29.md)
-  Creates a Bloom Component.
 
 ## Relationships
 

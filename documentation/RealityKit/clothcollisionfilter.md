@@ -9,6 +9,8 @@ Defines the collision groups for a body or collider and the mask for one-way col
 **Availability**:
 - iOS 27.0+
 - iPadOS 27.0+
+- Mac Catalyst 27.0+
+- macOS 27.0+
 - visionOS 27.0+
 
 ## Declaration

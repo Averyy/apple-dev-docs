@@ -7,6 +7,7 @@
 Releases a reference count on an ARKit object.
 
 **Availability**:
+- macOS
 - visionOS 1.0+
 
 ## Declaration

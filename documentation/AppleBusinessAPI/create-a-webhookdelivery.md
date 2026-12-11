@@ -7,7 +7,7 @@
 Create a new webhook delivery based on an existing delivery.
 
 **Availability**:
-- Apple Business API 2.8+
+- Apple Business API 2.9+
 
 ## Mentions
 

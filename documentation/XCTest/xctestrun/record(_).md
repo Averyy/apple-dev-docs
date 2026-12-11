@@ -8,16 +8,8 @@ Records an issue during test execution for the test run.
 
 ## Declaration
 
-*iOS, iPadOS, Mac Catalyst, tvOS, visionOS, watchOS*
-
 ```swift
 func record(_ issue: XCTIssue)
-```
-
-*macOS*
-
-```swift
-func record(_ issue: XCTIssueReference)
 ```
 
 ```objc

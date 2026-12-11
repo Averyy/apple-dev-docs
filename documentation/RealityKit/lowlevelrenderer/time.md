@@ -9,6 +9,8 @@ The scene time, in seconds, that the renderer passes to shaders as a uniform.
 **Availability**:
 - iOS 27.0+
 - iPadOS 27.0+
+- Mac Catalyst 27.0+
+- macOS 27.0+
 - tvOS 27.0+
 - visionOS 27.0+
 

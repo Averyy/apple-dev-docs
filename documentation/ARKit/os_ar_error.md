@@ -7,6 +7,7 @@
 An error reported by ARKit.
 
 **Availability**:
+- macOS
 - visionOS
 
 ## Declaration

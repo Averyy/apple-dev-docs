@@ -9,6 +9,8 @@ The maximum number of instances the mesh supports when using per-instance vertex
 **Availability**:
 - iOS 27.0+
 - iPadOS 27.0+
+- Mac Catalyst 27.0+
+- macOS 27.0+
 - tvOS 27.0+
 - visionOS 27.0+
 

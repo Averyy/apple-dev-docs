@@ -34,6 +34,12 @@ Accessories may include locations such as buttons, and thumb sticks, and grips.
 - [Equatable](../../Swift/equatable.md)
 - [Hashable](../../Swift/hashable.md)
 
+## See Also
+
+### Anchoring to accessories
+- [AnchoringComponent.AccessoryAnchoringSource](./accessoryanchoringsource.md)
+  Defines the source of accessory anchoring target based on how it is created.
+
 
 ---
 

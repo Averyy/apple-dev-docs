@@ -7,6 +7,7 @@
 A hand’s position in a person’s surroundings.
 
 **Availability**:
+- macOS
 - visionOS
 
 ## Declaration

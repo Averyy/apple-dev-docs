@@ -9,6 +9,8 @@ A struct that represents a cloth body’s material.
 **Availability**:
 - iOS 27.0+
 - iPadOS 27.0+
+- Mac Catalyst 27.0+
+- macOS 27.0+
 - visionOS 27.0+
 
 ## Declaration
@@ -19,6 +21,9 @@ struct ClothBodyMaterial
 
 ## Topics
 
+### Creating a cloth body material
+- [init()](./clothbodymaterial/init%28%29.md)
+  Creates a new material for cloth bodies.
 ### Configuring stiffness and damping
 - [var springStiffness: Float](./clothbodymaterial/springstiffness.md)
   The resistance to compressing and stretching between adjacent particles.
@@ -33,9 +38,6 @@ struct ClothBodyMaterial
   The friction a cloth body particle experiences when in contact with another particle or collider with no relative motion.
 - [var kineticFriction: Float](./clothbodymaterial/kineticfriction.md)
   The friction a cloth body particle experiences when in contact with another particle or collider with relative motion.
-### Initializers
-- [init()](./clothbodymaterial/init%28%29.md)
-  Creates a new material for cloth bodies.
 
 ## Relationships
 

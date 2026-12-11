@@ -6,7 +6,7 @@
     },
     "https://developer.apple.com/documentation/bundleresources/adding-a-privacy-manifest-to-your-app-or-third-party-sdk": {
       "file_path": "documentation/BundleResources/adding-a-privacy-manifest-to-your-app-or-third-party-sdk.md",
-      "hash": "6855eff96ded55d187d1aa1c02c7895e9961b5b80ab95245de8a5bd81ce785fd"
+      "hash": "c4c37266fb9207d58ba6f2c9e3d958454bfe9f1fd36c49fd94b512761cfadc6e"
     },
     "https://developer.apple.com/documentation/bundleresources/app-execution": {
       "file_path": "documentation/BundleResources/app-execution.md",
@@ -3726,7 +3726,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/bundleresources/adding-a-privacy-manifest-to-your-app-or-third-party-sdk.json": {
       "file_path": "documentation/BundleResources/adding-a-privacy-manifest-to-your-app-or-third-party-sdk.md",
-      "hash": "6855eff96ded55d187d1aa1c02c7895e9961b5b80ab95245de8a5bd81ce785fd"
+      "hash": "c4c37266fb9207d58ba6f2c9e3d958454bfe9f1fd36c49fd94b512761cfadc6e"
     },
     "https://developer.apple.com/tutorials/data/documentation/bundleresources/app-execution.json": {
       "file_path": "documentation/BundleResources/app-execution.md",

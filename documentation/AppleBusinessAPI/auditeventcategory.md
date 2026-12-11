@@ -7,7 +7,7 @@
 Strings that represent audit event categories.
 
 **Availability**:
-- Apple Business API 2.8+
+- Apple Business API 2.9+
 
 ## Declaration
 
@@ -22,8 +22,8 @@ string AuditEventCategory
 - `DEVICE_INVENTORY`
 - `PURCHASING`
 - `DEVICE_MANAGEMENT`
-- `ACCESS_MANAGEMENT`
 - `WEBHOOK_ACTIVITY`
+- `ACCESS_MANAGEMENT`
 
 ## Discussion
 

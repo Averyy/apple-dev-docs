@@ -18,11 +18,14 @@ extension Date
 ## Topics
 
 ### Default Implementations
+- [CustomStringConvertible Implementations](./date/customstringconvertible-implementations.md)
+- [ExpressibleByConfigInt Implementations](./date/expressiblebyconfigint-implementations.md)
 - [ExpressibleByConfigString Implementations](./date/expressiblebyconfigstring-implementations.md)
 
 ## Relationships
 
 ### Conforms To
+- [ExpressibleByConfigInt](../expressiblebyconfigint.md)
 - [ExpressibleByConfigString](../expressiblebyconfigstring.md)
 - Swift.Copyable
 - Swift.CustomStringConvertible

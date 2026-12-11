@@ -27,8 +27,8 @@ This type of app supports the following CarPlay templates:
 ### Essentials
 - [CarPlay Audio App](../BundleResources/entitlements/com.apple.developer.carplay-audio.md)
   A Boolean value that indicates whether the CarPlay app plays audio.
-- [Integrating CarPlay with Your Music App](./integrating-carplay-with-your-music-app.md)
-  Configure your music app to work with CarPlay by displaying a custom UI.
+- [Integrating your audio app with CarPlay](./integrating-your-audio-app-with-carplay.md)
+  Control playback of audio files from a vehicle’s built-in screen.
 ### Playback configuration
 - [class CPPlaybackConfiguration](./cpplaybackconfiguration.md)
   Media metadata you add to audio or video items to support automatic system behaviors.

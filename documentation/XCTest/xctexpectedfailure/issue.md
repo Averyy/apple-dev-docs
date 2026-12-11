@@ -8,17 +8,8 @@ The issue that fulfills the expected failure.
 
 ## Declaration
 
-*iOS, iPadOS, Mac Catalyst, tvOS, visionOS, watchOS*
-
 ```swift
 var issue: XCTIssue { get }
-```
-
-*macOS*
-
-```swift
-@NSCopying
-var issue: XCTIssueReference { get }
 ```
 
 ```objc

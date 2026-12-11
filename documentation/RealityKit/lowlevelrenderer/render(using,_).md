@@ -9,6 +9,8 @@ Encodes draw calls for the frame into the given command buffer using a caller-co
 **Availability**:
 - iOS 27.0+
 - iPadOS 27.0+
+- Mac Catalyst 27.0+
+- macOS 27.0+
 - tvOS 27.0+
 - visionOS 27.0+
 

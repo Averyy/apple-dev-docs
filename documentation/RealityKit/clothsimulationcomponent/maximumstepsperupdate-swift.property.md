@@ -9,6 +9,8 @@ The maximum number of time steps that the simulation can advance each update.
 **Availability**:
 - iOS 27.0+
 - iPadOS 27.0+
+- Mac Catalyst 27.0+
+- macOS 27.0+
 - visionOS 27.0+
 
 ## Declaration

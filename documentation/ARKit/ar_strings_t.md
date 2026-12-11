@@ -7,6 +7,7 @@
 A collection of strings.
 
 **Availability**:
+- macOS 26.0+
 - visionOS 26.0+
 
 ## Declaration

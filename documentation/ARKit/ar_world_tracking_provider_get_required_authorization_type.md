@@ -7,6 +7,7 @@
 Gets the types of authorizations required to track world anchors.
 
 **Availability**:
+- macOS 26.0+
 - visionOS 1.0+
 
 ## Declaration

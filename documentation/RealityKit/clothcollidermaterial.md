@@ -9,6 +9,8 @@ A struct that represents a collider’s material.
 **Availability**:
 - iOS 27.0+
 - iPadOS 27.0+
+- Mac Catalyst 27.0+
+- macOS 27.0+
 - visionOS 27.0+
 
 ## Declaration
@@ -19,14 +21,14 @@ struct ClothColliderMaterial
 
 ## Topics
 
+### Creating a cloth collider material
+- [init()](./clothcollidermaterial/init%28%29.md)
+  Creates a new material for cloth colliders.
 ### Configuring friction
 - [var kineticFriction: Float](./clothcollidermaterial/kineticfriction.md)
   The friction the collider applies to contacting cloth body particles with relative motion.
 - [var staticFriction: Float](./clothcollidermaterial/staticfriction.md)
   The friction the collider applies to contacting cloth body particles with no relative motion.
-### Initializers
-- [init()](./clothcollidermaterial/init%28%29.md)
-  Creates a new material for cloth colliders.
 
 ## Relationships
 

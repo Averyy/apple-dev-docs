@@ -7,6 +7,7 @@
 Removes multiple data providers from a collection.
 
 **Availability**:
+- macOS 26.0+
 - visionOS 1.0+
 
 ## Declaration

@@ -7,6 +7,7 @@
 A correction type to apply for transforms returned from ARKit APIs.
 
 **Availability**:
+- macOS
 - visionOS
 
 ## Declaration

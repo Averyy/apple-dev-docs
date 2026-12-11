@@ -9,6 +9,8 @@ Returns the vertex index of the specified vertex within the specified primitive.
 **Availability**:
 - iOS 27.0+
 - iPadOS 27.0+
+- Mac Catalyst 27.0+
+- macOS 27.0+
 - visionOS 27.0+
 
 ## Declaration
@@ -31,6 +33,8 @@ The vertex index of the specified vertex within the specified primitive.
 ### Accessing vertex data
 - [var vertexCount: Int](./vertexcount.md)
   The number of vertices in the mesh.
+- [var indexCount: Int](./indexcount.md)
+  The number of indices in the mesh.
 - [func position(at: UInt32) -> SIMD3<Float>](./position%28at%29.md)
   Returns the position of the vertex at the given index.
 - [func withPositions<Result>((Span<SIMD3<Float>>) -> Result) -> Result](./withpositions%28_%29.md)

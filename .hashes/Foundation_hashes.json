@@ -66,7 +66,7 @@
     },
     "https://developer.apple.com/documentation/foundation/accessing-settings-from-your-code": {
       "file_path": "documentation/Foundation/accessing-settings-from-your-code.md",
-      "hash": "755bcb261913e0f71cbfaa920283209c4c4736821391cce4cdd67c70cfaff4ff"
+      "hash": "e16cf0a65eda75834c9712d92a70ae24d2bf8d249340372b431d16b62490c56e"
     },
     "https://developer.apple.com/documentation/foundation/adding-a-settings-interface-to-your-app": {
       "file_path": "documentation/Foundation/adding-a-settings-interface-to-your-app.md",
@@ -20710,7 +20710,7 @@
     },
     "https://developer.apple.com/documentation/foundation/nsattributedstring": {
       "file_path": "documentation/Foundation/nsattributedstring.md",
-      "hash": "82ffa7f7c351b4766df4c3b1be2eaecad6c42c65ecc43e93049e585543ef5035"
+      "hash": "422b428744a2db8f4c07b8487259119fc245483f3ae7508da9174e9af0e63837"
     },
     "https://developer.apple.com/documentation/foundation/nsattributedstring/attribute(_:at:effectiverange:)": {
       "file_path": "documentation/Foundation/nsattributedstring/attribute(_,at,effectiverange).md",
@@ -21171,10 +21171,6 @@
     "https://developer.apple.com/documentation/foundation/nsattributedstring/init(markdown:options:baseurl:)-m9n": {
       "file_path": "documentation/Foundation/nsattributedstring/init(markdown,options,baseurl)-m9n.md",
       "hash": "045f4d6d21d5307781a55d05da462e7187d191abcaa8b3484999b36920aca2a9"
-    },
-    "https://developer.apple.com/documentation/foundation/nsattributedstring/init(pasteboardpropertylist:oftype:)": {
-      "file_path": "documentation/Foundation/nsattributedstring/init(pasteboardpropertylist,oftype).md",
-      "hash": "e7d8167cb5549d09b617894a37e005e1bd4c3b640400c7b9afa36ce7f9d5ff6a"
     },
     "https://developer.apple.com/documentation/foundation/nsattributedstring/init(path:documentattributes:)": {
       "file_path": "documentation/Foundation/nsattributedstring/init(path,documentattributes).md",
@@ -40214,7 +40210,7 @@
     },
     "https://developer.apple.com/documentation/foundation/nsurl": {
       "file_path": "documentation/Foundation/nsurl.md",
-      "hash": "fa1bc5e35efc723ada70d5237ccca61cdfbbc4351f6583f688d0e1ccd430391c"
+      "hash": "65a3f209e5b964997d7f6326b8eef0826b2d4a3e7eb5854591608e3cccf3917a"
     },
     "https://developer.apple.com/documentation/foundation/nsurl-isequal": {
       "file_path": "documentation/Foundation/nsurl-isequal.md",
@@ -40479,6 +40475,10 @@
     "https://developer.apple.com/documentation/foundation/nsurl/init(frompasteboard:)": {
       "file_path": "documentation/Foundation/nsurl/init(frompasteboard).md",
       "hash": "fc2a52552a31a0172b303adc7e330c99a1a1b89f4746ae58584ad184c92a10d0"
+    },
+    "https://developer.apple.com/documentation/foundation/nsurl/init(pasteboardpropertylist:oftype:)": {
+      "file_path": "documentation/Foundation/nsurl/init(pasteboardpropertylist,oftype).md",
+      "hash": "33ccfc11c250983bae521530afcaea8cddf656f530303f7102b0739ed90a8588"
     },
     "https://developer.apple.com/documentation/foundation/nsurl/init(resolvingaliasfileat:options:)": {
       "file_path": "documentation/Foundation/nsurl/init(resolvingaliasfileat,options).md",
@@ -42090,7 +42090,7 @@
     },
     "https://developer.apple.com/documentation/foundation/nsuseractivity": {
       "file_path": "documentation/Foundation/nsuseractivity.md",
-      "hash": "553f484565df5bf9c566acfe9589e6ec8e992f719740c0a87a4a33cb4be843d8"
+      "hash": "87704bcd8a54030c18434f976be57b4dc1ac635ab759be7a756c5042c4d27aef"
     },
     "https://developer.apple.com/documentation/foundation/nsuseractivity/activitytype": {
       "file_path": "documentation/Foundation/nsuseractivity/activitytype.md",
@@ -56598,7 +56598,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/accessing-settings-from-your-code.json": {
       "file_path": "documentation/Foundation/accessing-settings-from-your-code.md",
-      "hash": "755bcb261913e0f71cbfaa920283209c4c4736821391cce4cdd67c70cfaff4ff"
+      "hash": "e16cf0a65eda75834c9712d92a70ae24d2bf8d249340372b431d16b62490c56e"
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/adding-a-settings-interface-to-your-app.json": {
       "file_path": "documentation/Foundation/adding-a-settings-interface-to-your-app.md",
@@ -77246,7 +77246,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/nsattributedstring.json": {
       "file_path": "documentation/Foundation/nsattributedstring.md",
-      "hash": "82ffa7f7c351b4766df4c3b1be2eaecad6c42c65ecc43e93049e585543ef5035"
+      "hash": "422b428744a2db8f4c07b8487259119fc245483f3ae7508da9174e9af0e63837"
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/nsattributedstring/attribute(_:at:effectiverange:).json": {
       "file_path": "documentation/Foundation/nsattributedstring/attribute(_,at,effectiverange).md",
@@ -77707,10 +77707,6 @@
     "https://developer.apple.com/tutorials/data/documentation/foundation/nsattributedstring/init(markdown:options:baseurl:)-m9n.json": {
       "file_path": "documentation/Foundation/nsattributedstring/init(markdown,options,baseurl)-m9n.md",
       "hash": "045f4d6d21d5307781a55d05da462e7187d191abcaa8b3484999b36920aca2a9"
-    },
-    "https://developer.apple.com/tutorials/data/documentation/foundation/nsattributedstring/init(pasteboardpropertylist:oftype:).json": {
-      "file_path": "documentation/Foundation/nsattributedstring/init(pasteboardpropertylist,oftype).md",
-      "hash": "e7d8167cb5549d09b617894a37e005e1bd4c3b640400c7b9afa36ce7f9d5ff6a"
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/nsattributedstring/init(path:documentattributes:).json": {
       "file_path": "documentation/Foundation/nsattributedstring/init(path,documentattributes).md",
@@ -96758,7 +96754,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/nsurl.json": {
       "file_path": "documentation/Foundation/nsurl.md",
-      "hash": "fa1bc5e35efc723ada70d5237ccca61cdfbbc4351f6583f688d0e1ccd430391c"
+      "hash": "65a3f209e5b964997d7f6326b8eef0826b2d4a3e7eb5854591608e3cccf3917a"
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/nsurl/absolutestring.json": {
       "file_path": "documentation/Foundation/nsurl/absolutestring.md",
@@ -97015,6 +97011,10 @@
     "https://developer.apple.com/tutorials/data/documentation/foundation/nsurl/init(frompasteboard:).json": {
       "file_path": "documentation/Foundation/nsurl/init(frompasteboard).md",
       "hash": "fc2a52552a31a0172b303adc7e330c99a1a1b89f4746ae58584ad184c92a10d0"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/foundation/nsurl/init(pasteboardpropertylist:oftype:).json": {
+      "file_path": "documentation/Foundation/nsurl/init(pasteboardpropertylist,oftype).md",
+      "hash": "33ccfc11c250983bae521530afcaea8cddf656f530303f7102b0739ed90a8588"
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/nsurl/init(resolvingaliasfileat:options:).json": {
       "file_path": "documentation/Foundation/nsurl/init(resolvingaliasfileat,options).md",
@@ -98626,7 +98626,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/nsuseractivity.json": {
       "file_path": "documentation/Foundation/nsuseractivity.md",
-      "hash": "553f484565df5bf9c566acfe9589e6ec8e992f719740c0a87a4a33cb4be843d8"
+      "hash": "87704bcd8a54030c18434f976be57b4dc1ac635ab759be7a756c5042c4d27aef"
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/nsuseractivity/activitytype.json": {
       "file_path": "documentation/Foundation/nsuseractivity/activitytype.md",

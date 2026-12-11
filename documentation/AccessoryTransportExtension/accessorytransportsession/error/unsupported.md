@@ -21,7 +21,7 @@ case unsupported
 - [AccessoryTransportSession.Error.invalidated](./invalidated.md)
   An error that indicates the session is invalidated.
 - [AccessoryTransportSession.Error.unavailable](./unavailable.md)
-  An error that indicates the feature isn’t available on the device.
+  An error that indicates the system can’t run the feature on the device.
 - [AccessoryTransportSession.Error.unknown](./unknown.md)
   An error that indicates a failure with an unknown cause.
 

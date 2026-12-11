@@ -7,6 +7,7 @@
 The data provider is running.
 
 **Availability**:
+- macOS
 - visionOS
 
 ## Declaration

@@ -7,6 +7,7 @@
 A collection of data providers.
 
 **Availability**:
+- macOS
 - visionOS
 
 ## Declaration

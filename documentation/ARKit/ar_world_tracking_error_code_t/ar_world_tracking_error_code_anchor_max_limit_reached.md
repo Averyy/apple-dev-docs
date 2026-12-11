@@ -7,6 +7,7 @@
 The error code for when a world tracking provider reaches its world anchor limit.
 
 **Availability**:
+- macOS
 - visionOS
 
 ## Declaration

@@ -7,6 +7,7 @@
 Represents a physical device that a session can be run on.
 
 **Availability**:
+- macOS
 - visionOS
 
 ## Declaration

@@ -3,17 +3,17 @@
 **Framework**: StoreKit  
 **Role**: Article
 
-Provide in-app purchases in Unity-based games using C#.
+Provide Apple In-App Purchases in Unity-based games using C#.
 
 ## Overview
 
-Apple provides a StoreKit plug-in for Unity — an open source C# wrapper that gives Unity developers direct access to StoreKit, Apple’s framework for implementing in-app purchases. If your game is built in Unity, use this plug-in to add Apple In-App Purchases without writing platform-specific Swift or Objective-C code.
+Apple provides a StoreKit plug-in for Unity — an open source C# wrapper that gives Unity developers direct access to StoreKit, the framework for implementing Apple In-App Purchases. If your game is built in Unity, use this plug-in to add Apple In-App Purchases without writing platform-specific Swift or Objective-C code.
 
 The plug-in exposes the same APIs and the same full feature set available to native Apple developers, through idiomatic C# calls that fit naturally into a Unity project. It’s maintained by Apple, ships as source on GitHub, and includes a sample project demonstrating the core purchase flow.
 
 ## Understand the StoreKit plugin’s capabilities
 
-- **[Product fetching](https://github.com/apple/unityplugins/blob/27-beta/plug-ins/Apple.StoreKit/Apple.StoreKit_Unity/Assets/Apple.StoreKit/Documentation~/Apple.StoreKit.md#fetching-products)** — retrieve product metadata (price, display name, description) for your app’s in-app purchases and subscriptions.
+- **[Product fetching](https://github.com/apple/unityplugins/blob/27-beta/plug-ins/Apple.StoreKit/Apple.StoreKit_Unity/Assets/Apple.StoreKit/Documentation~/Apple.StoreKit.md#fetching-products)** — retrieve product metadata (price, display name, description) for your Apple In-App Purchases and subscriptions.
 - **[Purchases](https://github.com/apple/unityplugins/blob/27-beta/plug-ins/Apple.StoreKit/Apple.StoreKit_Unity/Assets/Apple.StoreKit/Documentation~/Apple.StoreKit.md#making-a-purchase)** — initiate a purchase and receive a verification result.
 - **Transaction verification** — cryptographically verify transactions via `VerificationResult`.
 - **Transaction updates** — listen for real-time transaction changes (renewals, refunds, revocations) via `Transaction.Updates`.

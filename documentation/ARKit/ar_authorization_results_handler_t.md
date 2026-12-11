@@ -7,6 +7,7 @@
 A handler to call upon completion of an authorization request.
 
 **Availability**:
+- macOS 26.0+
 - visionOS 1.0+
 
 ## Declaration

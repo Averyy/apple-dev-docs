@@ -7,7 +7,7 @@
 Strings that represent AppleCare coverage payment types.
 
 **Availability**:
-- Apple Business API 2.8+
+- Apple Business API 2.9+
 
 ## Declaration
 
@@ -34,6 +34,8 @@ string AppleCareCoveragePaymentType
 ## See Also
 
 ### Type Aliases
+- [type MdmCommandType](./mdmcommandtype.md)
+  Strings that represent the type of device management command to execute.
 - [type OrgDeviceActivityType](./orgdeviceactivitytype.md)
   Strings that represent organization device activities.
 - [type AppleCareCoverageStatus](./applecarecoveragestatus.md)
@@ -54,6 +56,10 @@ string AppleCareCoveragePaymentType
   The type of Configuration profile.
 - [type ConfigurationPlatform](./configurationplatform.md)
   The platform that a Configuration targets.
+- [type Platform](./platform.md)
+  A string that represents the platform of a device.
+- [type ProductFamily](./productfamily.md)
+  A string that represents the product family of a device.
 - [type WebhookEventType](./webhookeventtype.md)
   Strings that represent the types of events a webhook can subscribe to.
 

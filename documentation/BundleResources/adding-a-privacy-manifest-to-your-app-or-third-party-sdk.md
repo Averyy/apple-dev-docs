@@ -137,7 +137,7 @@ If you don’t use Xcode to build your static library, create a static framework
 
 ### Verify your XCFramework bundle includes the necessary privacy manifests
 
-An XCFramework bundle is a binary package that can include multiple platform-specific variants of a framework or library. It supports distribution of Swift and C-based code. For more information about creating an XCFramework bundle, see [Creating a multiplatform binary framework bundle](../Xcode/creating-a-multi-platform-binary-framework-bundle.md).
+An XCFramework bundle is a binary package that can include multiple platform-specific variants of a framework or library. It supports distribution of Swift and C-based code. For more information about creating an XCFramework bundle, see [Creating a multiplatform binary framework bundle](../Xcode/creating-a-multiplatform-binary-framework-bundle.md).
 
 After adding a privacy manifest to your framework, consider distributing it as a signed XCFramework bundle. When you generate an XCFramework bundle with your framework, the generated bundle contains a privacy manifest file for each platform that your framework supports. The framework platform determines the location of the manifest file. When you sign your XCFramework bundle, developers who incorporate the framework can see whether updates to the framework have compatible code signatures. For more information, see [Verifying the origin of your XCFrameworks](../Xcode/verifying-the-origin-of-your-xcframeworks.md).
 

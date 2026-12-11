@@ -9,6 +9,8 @@ The gravitational acceleration for the bodies in the simulation, in m/s².
 **Availability**:
 - iOS 27.0+
 - iPadOS 27.0+
+- Mac Catalyst 27.0+
+- macOS 27.0+
 - visionOS 27.0+
 
 ## Declaration

@@ -7,6 +7,7 @@
 Gets the tracking state of the device anchor.
 
 **Availability**:
+- macOS 26.0+
 - visionOS 2.0+
 
 ## Declaration

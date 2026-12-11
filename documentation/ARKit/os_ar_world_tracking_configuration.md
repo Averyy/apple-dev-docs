@@ -7,6 +7,7 @@
 Configuration for world tracking.
 
 **Availability**:
+- macOS
 - visionOS
 
 ## Declaration

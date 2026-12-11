@@ -7,6 +7,7 @@
 Represents a joint in a skeleton with its transform and tracking state.
 
 **Availability**:
+- macOS
 - visionOS
 
 ## Declaration

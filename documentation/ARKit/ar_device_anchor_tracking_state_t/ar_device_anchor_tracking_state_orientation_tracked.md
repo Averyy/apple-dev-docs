@@ -7,6 +7,7 @@
 The value that indicates that the framework is only currently tracking orientation.
 
 **Availability**:
+- macOS
 - visionOS
 
 ## Declaration

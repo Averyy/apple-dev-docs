@@ -20,6 +20,12 @@ The author-supplied name of the node from the graph definition.
 let name: String
 ```
 
+## See Also
+
+### Identifying the node
+- [let id: Int](./id.md)
+  The unique identifier of the node within the compiled graph.
+
 
 ---
 

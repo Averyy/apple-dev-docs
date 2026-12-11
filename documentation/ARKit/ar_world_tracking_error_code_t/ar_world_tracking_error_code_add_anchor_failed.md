@@ -7,6 +7,7 @@
 The error code for when a world tracking provider can’t add a world anchor.
 
 **Availability**:
+- macOS
 - visionOS
 
 ## Declaration

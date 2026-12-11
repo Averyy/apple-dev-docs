@@ -7,6 +7,7 @@
 Function to be called when there are updates to authorization.
 
 **Availability**:
+- macOS 26.0+
 - visionOS 1.0+
 
 ## Declaration

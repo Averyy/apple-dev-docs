@@ -10,7 +10,7 @@
     },
     "https://developer.apple.com/documentation/carplay/audio": {
       "file_path": "documentation/CarPlay/audio.md",
-      "hash": "b806c3582d19e704a71aa8258b8e56220d145a67fecd3fc53865c2681a2cebf4"
+      "hash": "fb13db8428d7b49da4ee6bd3cafa61c6908759f1eec608d72add2a64219e8209"
     },
     "https://developer.apple.com/documentation/carplay/building-your-apps-initial-carplay-interface": {
       "file_path": "documentation/CarPlay/building-your-apps-initial-carplay-interface.md",
@@ -30,7 +30,7 @@
     },
     "https://developer.apple.com/documentation/carplay/configuring-the-now-playing-interface-for-your-app": {
       "file_path": "documentation/CarPlay/configuring-the-now-playing-interface-for-your-app.md",
-      "hash": "8bc50e59148823feff646c77eb942409e58535f1d6fd886870bf1a9e40a40ba0"
+      "hash": "765bdd5732a06a283a25a4e363b055388356cdd543711b99e5b500fc262eef28"
     },
     "https://developer.apple.com/documentation/carplay/configuring-your-apps-navigation-bar-content": {
       "file_path": "documentation/CarPlay/configuring-your-apps-navigation-bar-content.md",
@@ -438,7 +438,7 @@
     },
     "https://developer.apple.com/documentation/carplay/cpcontacttemplate": {
       "file_path": "documentation/CarPlay/cpcontacttemplate.md",
-      "hash": "1cc70fea7d3d4247d8afdbace98160c622db917183e08dcbdd0a3814fea7e75b"
+      "hash": "9919f37f25180f57d13762223eaeae40b35b6c33b127b89ac78daf7205f17e9d"
     },
     "https://developer.apple.com/documentation/carplay/cpcontacttemplate/contact": {
       "file_path": "documentation/CarPlay/cpcontacttemplate/contact.md",
@@ -4414,7 +4414,7 @@
     },
     "https://developer.apple.com/documentation/carplay/creating-a-list-based-interface-for-your-carplay-app": {
       "file_path": "documentation/CarPlay/creating-a-list-based-interface-for-your-carplay-app.md",
-      "hash": "57f284368c28c764e7fda25efbacfb6fbd71c93e22432dac03d16c86b7d23a0e"
+      "hash": "529b4cdeae9abcb0c5b8fa6eb16e9d0c5f8d359961376e1c485f9ea33a3a0b77"
     },
     "https://developer.apple.com/documentation/carplay/deprecated-symbols": {
       "file_path": "documentation/CarPlay/deprecated-symbols.md",
@@ -4432,10 +4432,6 @@
       "file_path": "documentation/CarPlay/fueling.md",
       "hash": "ce11931748a053008139aece8ce362a56da78a4099c48b8277cc5ede2190e2a9"
     },
-    "https://developer.apple.com/documentation/carplay/integrating-carplay-with-your-music-app": {
-      "file_path": "documentation/CarPlay/integrating-carplay-with-your-music-app.md",
-      "hash": "534e1ad5df258981cef1ee735d04e0344eb6c466aeebe94c7429e0a935e88c2a"
-    },
     "https://developer.apple.com/documentation/carplay/integrating-carplay-with-your-navigation-app": {
       "file_path": "documentation/CarPlay/integrating-carplay-with-your-navigation-app.md",
       "hash": "71ced783ad06180180d028bbe001726e43201ceab1ba69b3dc304b240ef74e64"
@@ -4443,6 +4439,10 @@
     "https://developer.apple.com/documentation/carplay/integrating-carplay-with-your-quick-ordering-app": {
       "file_path": "documentation/CarPlay/integrating-carplay-with-your-quick-ordering-app.md",
       "hash": "25c5dc8accf6f32a7a2718977fbf61164efe3f0ed105cc561d8685a9aea9fe44"
+    },
+    "https://developer.apple.com/documentation/carplay/integrating-your-audio-app-with-carplay": {
+      "file_path": "documentation/CarPlay/integrating-your-audio-app-with-carplay.md",
+      "hash": "4e6e307e63c06c0e4e590b7c075cddaa5dce7b98579abf5b7e529c20d63c3421"
     },
     "https://developer.apple.com/documentation/carplay/list-content": {
       "file_path": "documentation/CarPlay/list-content.md",
@@ -4514,7 +4514,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/audio.json": {
       "file_path": "documentation/CarPlay/audio.md",
-      "hash": "b806c3582d19e704a71aa8258b8e56220d145a67fecd3fc53865c2681a2cebf4"
+      "hash": "fb13db8428d7b49da4ee6bd3cafa61c6908759f1eec608d72add2a64219e8209"
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/building-your-apps-initial-carplay-interface.json": {
       "file_path": "documentation/CarPlay/building-your-apps-initial-carplay-interface.md",
@@ -4534,7 +4534,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/configuring-the-now-playing-interface-for-your-app.json": {
       "file_path": "documentation/CarPlay/configuring-the-now-playing-interface-for-your-app.md",
-      "hash": "8bc50e59148823feff646c77eb942409e58535f1d6fd886870bf1a9e40a40ba0"
+      "hash": "765bdd5732a06a283a25a4e363b055388356cdd543711b99e5b500fc262eef28"
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/configuring-your-apps-navigation-bar-content.json": {
       "file_path": "documentation/CarPlay/configuring-your-apps-navigation-bar-content.md",
@@ -4942,7 +4942,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/cpcontacttemplate.json": {
       "file_path": "documentation/CarPlay/cpcontacttemplate.md",
-      "hash": "1cc70fea7d3d4247d8afdbace98160c622db917183e08dcbdd0a3814fea7e75b"
+      "hash": "9919f37f25180f57d13762223eaeae40b35b6c33b127b89ac78daf7205f17e9d"
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/cpcontacttemplate/contact.json": {
       "file_path": "documentation/CarPlay/cpcontacttemplate/contact.md",
@@ -8918,7 +8918,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/creating-a-list-based-interface-for-your-carplay-app.json": {
       "file_path": "documentation/CarPlay/creating-a-list-based-interface-for-your-carplay-app.md",
-      "hash": "57f284368c28c764e7fda25efbacfb6fbd71c93e22432dac03d16c86b7d23a0e"
+      "hash": "529b4cdeae9abcb0c5b8fa6eb16e9d0c5f8d359961376e1c485f9ea33a3a0b77"
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/deprecated-symbols.json": {
       "file_path": "documentation/CarPlay/deprecated-symbols.md",
@@ -8936,10 +8936,6 @@
       "file_path": "documentation/CarPlay/fueling.md",
       "hash": "ce11931748a053008139aece8ce362a56da78a4099c48b8277cc5ede2190e2a9"
     },
-    "https://developer.apple.com/tutorials/data/documentation/carplay/integrating-carplay-with-your-music-app.json": {
-      "file_path": "documentation/CarPlay/integrating-carplay-with-your-music-app.md",
-      "hash": "534e1ad5df258981cef1ee735d04e0344eb6c466aeebe94c7429e0a935e88c2a"
-    },
     "https://developer.apple.com/tutorials/data/documentation/carplay/integrating-carplay-with-your-navigation-app.json": {
       "file_path": "documentation/CarPlay/integrating-carplay-with-your-navigation-app.md",
       "hash": "71ced783ad06180180d028bbe001726e43201ceab1ba69b3dc304b240ef74e64"
@@ -8947,6 +8943,10 @@
     "https://developer.apple.com/tutorials/data/documentation/carplay/integrating-carplay-with-your-quick-ordering-app.json": {
       "file_path": "documentation/CarPlay/integrating-carplay-with-your-quick-ordering-app.md",
       "hash": "25c5dc8accf6f32a7a2718977fbf61164efe3f0ed105cc561d8685a9aea9fe44"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/carplay/integrating-your-audio-app-with-carplay.json": {
+      "file_path": "documentation/CarPlay/integrating-your-audio-app-with-carplay.md",
+      "hash": "4e6e307e63c06c0e4e590b7c075cddaa5dce7b98579abf5b7e529c20d63c3421"
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/list-content.json": {
       "file_path": "documentation/CarPlay/list-content.md",

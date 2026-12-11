@@ -29,12 +29,12 @@ struct AccessoryType
   A right-handed game controller.
 - [static var stylus: AnchoringComponent.AccessoryAnchoringSource.AccessoryType](./accessorytype/stylus.md)
   A stylus device.
+### Identifying the accessory type
+- [let identifier: String](./accessorytype/identifier.md)
+  The uniform type identifier for the accessory.
 ### Accessing chirality
 - [let chirality: AnchoringComponent.Target.Chirality](./accessorytype/chirality.md)
   The chirality of the accessory, if applicable.
-### Instance Properties
-- [let identifier: String](./accessorytype/identifier.md)
-  The uniform type identifier for the accessory.
 
 ## Relationships
 

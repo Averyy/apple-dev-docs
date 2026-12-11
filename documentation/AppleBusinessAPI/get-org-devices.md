@@ -7,7 +7,7 @@
 Get a list of devices in an organization that enroll using Automated Device Enrollment.
 
 **Availability**:
-- Apple Business API 2.8+
+- Apple Business API 2.9+
 
 ### Filter devices
 

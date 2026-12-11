@@ -25,7 +25,6 @@ Available when `Key` is `NSAttributedString.Key` and `Value` is `Any`.
 
 ### Creating a Dictionary from an Attribute Container
 - [init<S>(AttributeContainer, including: KeyPath<AttributeScopes, S.Type>) throws](./init%28_,including%29-8ls7v.md)
-- [init(AttributeContainer)](./init%28_%29.md)
 
 
 ---

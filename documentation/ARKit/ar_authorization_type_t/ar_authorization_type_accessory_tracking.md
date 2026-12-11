@@ -7,6 +7,7 @@
 Authorization type used when requesting:
 
 **Availability**:
+- macOS
 - visionOS
 
 ## Declaration

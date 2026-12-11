@@ -7,7 +7,7 @@
 The data structure that represents a user’s role and organizational unit mapping.
 
 **Availability**:
-- Apple Business API 2.8+
+- Apple Business API 2.9+
 
 ## Declaration
 
@@ -41,18 +41,18 @@ object UserRoleOuMapping
   The data structure that represents the detailed information for a device management service enrolled device resource.
 - [object MdmDeviceDetailResponse](./mdmdevicedetailresponse.md)
   A response that contains the detailed information for an Apple device enrolled in a device management service.
-- [object MdmServer](./mdmserver.md)
-  The data structure that represents a device management service resource in an organization.
-- [object MdmServerResponse](./mdmserverresponse.md)
-  A response that contains a single device management service resource.
-- [object MdmServersResponse](./mdmserversresponse.md)
-  A response that contains a list of device management service resources.
-- [object MdmServerDevicesLinkagesResponse](./mdmserverdeviceslinkagesresponse.md)
-  The data and links that describe the relationship between the resources.
-- [object OrgDeviceActivity](./orgdeviceactivity.md)
-  The data structure that represents an organization device activity resource.
-- [object OrgDeviceActivityCreateRequest](./orgdeviceactivitycreaterequest.md)
-  The request body you use to update the device management service for a device.
+- [object MdmCommandExecution](./mdmcommandexecution.md)
+  The data structure that represents a device management command execution resource.
+- [object MdmCommandExecutionResponse](./mdmcommandexecutionresponse.md)
+  A response that contains a single device management command execution resource.
+- [object MdmCommandExecutionCreateRequest](./mdmcommandexecutioncreaterequest.md)
+  The request body you use to execute a device management command.
+- [object MdmCommandParams](./mdmcommandparams.md)
+  Optional parameters for a device management command execution. The applicable parameters depend on the command type.
+- [object MdmCommandStatusSummary](./mdmcommandstatussummary.md)
+  An aggregate summary of the command execution status across all targeted devices.
+- [object MdmCommandTarget](./mdmcommandtarget.md)
+  A target device for a device management command execution.
 
 
 ---

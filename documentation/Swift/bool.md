@@ -128,6 +128,8 @@ The C `bool` and `Boolean` types and the Objective-C `BOOL` type are all bridged
   A false value.
 ### Structures
 - [struct IntentDisplayName](./bool/intentdisplayname.md)
+### Initializers
+- [init<B>(fromCxx: B)](./bool/init%28fromcxx%29.md)
 ### Type Aliases
 - [typealias Specification](./bool/specification.md)
 - [typealias UnwrappedType](./bool/unwrappedtype.md)

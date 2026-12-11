@@ -311,12 +311,14 @@ Bridging from `NSDictionary` to `Dictionary` first calls the `copy(with:)` metho
 ### Creating a Dictionary from an Attribute Container
 - [init<S>(AttributeContainer, including: S.Type) throws](./dictionary/init%28_,including%29-7afz2.md)
 - [init<S>(AttributeContainer, including: KeyPath<AttributeScopes, S.Type>) throws](./dictionary/init%28_,including%29-8ls7v.md)
-- [init(AttributeContainer)](./dictionary/init%28_%29.md)
 ### Infrequently Used Functionality
 - [init(dictionaryLiteral: (Key, Value)...)](./dictionary/init%28dictionaryliteral%29.md)
   Creates a dictionary initialized with a dictionary literal.
 - [var hashValue: Int](./dictionary/hashvalue.md)
   The hash value.
+### Initializers
+- [init(AttributeContainer)](./dictionary/init%28_%29-6rac8.md)
+- [init(some CxxDictionary<Key, Value>)](./dictionary/init%28_%29-8t80j.md)
 ### Default Implementations
 - [Collection Implementations](./dictionary/collection-implementations.md)
 - [CustomDebugStringConvertible Implementations](./dictionary/customdebugstringconvertible-implementations.md)

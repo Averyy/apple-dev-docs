@@ -7,7 +7,7 @@
 The response containing a list of audit events.
 
 **Availability**:
-- Apple Business API 2.8+
+- Apple Business API 2.9+
 
 ## Declaration
 

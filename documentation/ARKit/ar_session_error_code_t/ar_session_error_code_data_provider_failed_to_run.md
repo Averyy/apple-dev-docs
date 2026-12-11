@@ -7,6 +7,7 @@
 The error code for when a data provider fails to run.
 
 **Availability**:
+- macOS
 - visionOS
 
 ## Declaration

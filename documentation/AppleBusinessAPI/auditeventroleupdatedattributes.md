@@ -7,7 +7,7 @@
 The attributes for a role updated audit event.
 
 **Availability**:
-- Apple Business API 2.8+
+- Apple Business API 2.9+
 
 ## Declaration
 

@@ -7,6 +7,7 @@
 **Availability**:
 - iOS
 - iPadOS
+- Mac Catalyst
 - tvOS
 - visionOS
 - watchOS

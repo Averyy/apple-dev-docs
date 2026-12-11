@@ -7,7 +7,7 @@
 Get detailed information about a device enrolled in Apple Device Management service.
 
 **Availability**:
-- Apple Business API 2.8+
+- Apple Business API 2.9+
 
 ## Topics
 
@@ -27,9 +27,9 @@ Get detailed information about a device enrolled in Apple Device Management serv
 
 ### Query Parameters
 
-- `fields[mdmDeviceDetails]` ([string]): The fields to return for included related types.
+- `fields[mdmDeviceDetails]` ([string]): The fields to return for included related types. The response includes `installedApps` only when you specify it in this list.
 
-  **Allowed Values**: `serialNumber`, `deviceName`, `deviceModel`, `osVersion`, `platform`, `imei`, `meid`, `wifiMacAddress`, `bluetoothMacAddress`, `ethernetMacAddress`, `lastCheckInDateTime`, `isFirewallEnabled`, `isFileVaultEnabled`, `storageFreeCapacity`, `storageTotalCapacity`, `deviceLockStatus`, `deviceEraseStatus`, `lostModeStatus`
+  **Allowed Values**: `serialNumber`, `deviceName`, `deviceModel`, `osVersion`, `platform`, `imei`, `meid`, `wifiMacAddress`, `bluetoothMacAddress`, `ethernetMacAddress`, `lastCheckInDateTime`, `isFirewallEnabled`, `isFileVaultEnabled`, `storageFreeCapacity`, `storageTotalCapacity`, `deviceLockStatus`, `deviceEraseStatus`, `lostModeStatus`, `udid`, `buildVersion`, `isSupervised`, `isAppleSilicon`, `isMultiUser`, `isSystemIntegrityProtectionEnabled`, `isUserApprovedMdm`, `isDeclarativeManagementEnabled`, `lastEnrollment`, `deviceCapacityInBytes`, `availableDeviceCapacityInBytes`, `installedApps`
 
 ## Responses
 

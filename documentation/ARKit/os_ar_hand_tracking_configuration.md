@@ -7,6 +7,7 @@
 Configuration for hand tracking.
 
 **Availability**:
+- macOS
 - visionOS
 
 ## Declaration

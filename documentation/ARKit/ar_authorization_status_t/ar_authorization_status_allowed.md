@@ -7,6 +7,7 @@
 Your app has permission to use the associated kind of ARKit data.
 
 **Availability**:
+- macOS
 - visionOS
 
 ## Declaration

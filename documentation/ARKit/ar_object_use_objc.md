@@ -5,6 +5,7 @@
 **Role**: Global Variable
 
 **Availability**:
+- macOS
 - visionOS
 
 ## Declaration

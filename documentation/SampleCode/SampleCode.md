@@ -441,8 +441,6 @@ Explore samples that highlight new APIs featured at this year’s conference.
   Add custom audio processing and MIDI instruments to your app by hosting Audio Unit (AU) plug-ins.
 - [Incorporating MIDI 2 into your apps](../CoreMIDI/incorporating-midi-2-into-your-apps.md)
   Add precision and improve musical control for your MIDI apps.
-- [Integrating CarPlay with Your Music App](../CarPlay/integrating-carplay-with-your-music-app.md)
-  Configure your music app to work with CarPlay by displaying a custom UI.
 - [Integrating CarPlay with Your Navigation App](../CarPlay/integrating-carplay-with-your-navigation-app.md)
   Configure your navigation app to work with CarPlay by displaying your custom map and directions.
 - [Integrating CarPlay with your quick-ordering app](../CarPlay/integrating-carplay-with-your-quick-ordering-app.md)

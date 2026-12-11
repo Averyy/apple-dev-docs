@@ -10,6 +10,8 @@ Asynchronously compiles a material resource from a geometry modifier, surface sh
 **Availability**:
 - iOS 27.0+
 - iPadOS 27.0+
+- Mac Catalyst 27.0+
+- macOS 27.0+
 - tvOS 27.0+
 - visionOS 27.0+
 

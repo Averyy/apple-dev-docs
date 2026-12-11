@@ -9,6 +9,8 @@ Shape representing a capsule (full height is `height + 2 * radius`).
 **Availability**:
 - iOS 27.0+
 - iPadOS 27.0+
+- Mac Catalyst 27.0+
+- macOS 27.0+
 - visionOS 27.0+
 
 ## Declaration
@@ -22,7 +24,7 @@ struct ClothCapsuleShape
 ### Creating a capsule shape
 - [init(height: Float, radius: Float)](./clothcapsuleshape/init%28height,radius%29.md)
   Creates a capsule shape with the given height and radius.
-### Instance Properties
+### Configuring the capsule
 - [var height: Float](./clothcapsuleshape/height.md)
   The length of the cylinder portion of the capsule.
 - [var radius: Float](./clothcapsuleshape/radius.md)

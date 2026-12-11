@@ -9638,27 +9638,27 @@
     },
     "https://developer.apple.com/documentation/uikit/uiaxis": {
       "file_path": "documentation/UIKit/uiaxis.md",
-      "hash": "3588a4731468f3b1108a2edc98ba13ef7c32879eea9c471017d26dcb6ffb1638"
+      "hash": "713fa54d6002ac76d4c3cfe1cf8af925b37e79a77b15619c75c18b6f6f5f06c0"
     },
     "https://developer.apple.com/documentation/uikit/uiaxis/both": {
       "file_path": "documentation/UIKit/uiaxis/both.md",
-      "hash": "b01fb6dde37543ffdbac9ffecfb89b06f92420eca9a0e278c23d9b03b22d4f4e"
+      "hash": "09181adb71afc6007fa666cf265a6768b101c6145c964151643bd30dea79e2e8"
     },
     "https://developer.apple.com/documentation/uikit/uiaxis/horizontal": {
       "file_path": "documentation/UIKit/uiaxis/horizontal.md",
-      "hash": "3aad7cc8bf38242e27c0204011dbc686279bf69b0afa4a74d183e1656fe6e500"
+      "hash": "277737ad8b7168e62db1631116f08a381baab0093890851ade82be4e780a720f"
     },
     "https://developer.apple.com/documentation/uikit/uiaxis/init(rawvalue:)": {
       "file_path": "documentation/UIKit/uiaxis/init(rawvalue).md",
-      "hash": "c0c502d8cea242417db58dfb420bbb9e7623883968a2173c558c6257413c2722"
+      "hash": "a5a8f97d715cc833fd569aa2bbfe76ffac6b04eb76c4fbcfdfb393346e3cacd8"
     },
     "https://developer.apple.com/documentation/uikit/uiaxis/uiaxisneither": {
       "file_path": "documentation/UIKit/uiaxis/uiaxisneither.md",
-      "hash": "0911063ebc75f857d27f5b9dcae51bad4232376f0063ad3c650c255f92451086"
+      "hash": "a241d861b364a0ee18f3decaa45ed1b509e33593f2eb75051ae6f2d869f4842f"
     },
     "https://developer.apple.com/documentation/uikit/uiaxis/vertical": {
       "file_path": "documentation/UIKit/uiaxis/vertical.md",
-      "hash": "cccd65a86c4766bb4171b3b1f6b50f2a6b6a12b923190a60f0d8dd2590ac0f88"
+      "hash": "95eb5f8ee017c517bcd5d788cfc8a46b9ccd5dd916a138c27ddc38213f4ac4ae"
     },
     "https://developer.apple.com/documentation/uikit/uibackgroundconfiguration-c.class": {
       "file_path": "documentation/UIKit/uibackgroundconfiguration-c.class.md",
@@ -17858,27 +17858,27 @@
     },
     "https://developer.apple.com/documentation/uikit/uicoordinatespace": {
       "file_path": "documentation/UIKit/uicoordinatespace.md",
-      "hash": "194d8f7e80cd998c93b6dddc49b7128bfe246a03c367e33a74e7ea8acf68a479"
+      "hash": "c2e3eb29da24d26ec743efc8472a92fecb329384331885a910b0bd51e0910be5"
     },
     "https://developer.apple.com/documentation/uikit/uicoordinatespace/bounds": {
       "file_path": "documentation/UIKit/uicoordinatespace/bounds.md",
-      "hash": "056e424895770a8ba549c5f69a88186ae6c428758b9714825b927f8955e6e0c7"
+      "hash": "5b5359e4393867a5aaa6fd01955fe66ae12dc8eae4a09cd4a4aec48f6d5f5664"
     },
     "https://developer.apple.com/documentation/uikit/uicoordinatespace/convert(_:from:)-3w27q": {
       "file_path": "documentation/UIKit/uicoordinatespace/convert(_,from)-3w27q.md",
-      "hash": "23ddfb1161c4b346e39b4bc9c35d5834fcd45a449b402120c7ee33ac5573ab7c"
+      "hash": "b8ab1bd8d23a9552c74ad2186d4307ecc1709a8a6bddd0eee93856c3c9f9d191"
     },
     "https://developer.apple.com/documentation/uikit/uicoordinatespace/convert(_:from:)-9921a": {
       "file_path": "documentation/UIKit/uicoordinatespace/convert(_,from)-9921a.md",
-      "hash": "8392a33da4c4f33cdf1f8541bacbc2dabd731b5866cf38bf8c3ff71cae83bbd9"
+      "hash": "8d75ce92086d493e9c8198d3c03c1aea08cd596960dcc37e8c5c21c9cee5ad18"
     },
     "https://developer.apple.com/documentation/uikit/uicoordinatespace/convert(_:to:)-2ub7a": {
       "file_path": "documentation/UIKit/uicoordinatespace/convert(_,to)-2ub7a.md",
-      "hash": "c5e215f2617f2a9ba69a6de41c2b7bacd1da735315908cf97a99bd50caf7de64"
+      "hash": "9f1ba74325dd0c0e0b5543ac74fbc47c275e31797a250dcdbbcd559792f4e481"
     },
     "https://developer.apple.com/documentation/uikit/uicoordinatespace/convert(_:to:)-3imkt": {
       "file_path": "documentation/UIKit/uicoordinatespace/convert(_,to)-3imkt.md",
-      "hash": "a3a077dfc15613498aeb20d2ae47343a6059c44d1f2f01212822d8fe1874a089"
+      "hash": "39817abded3ea254c2ec0889ce01bba6ac59d069aed025dc3f62e744f2e3cde8"
     },
     "https://developer.apple.com/documentation/uikit/uicornerconfiguration-c.class": {
       "file_path": "documentation/UIKit/uicornerconfiguration-c.class.md",
@@ -19786,7 +19786,7 @@
     },
     "https://developer.apple.com/documentation/uikit/uidragpreviewtarget": {
       "file_path": "documentation/UIKit/uidragpreviewtarget.md",
-      "hash": "9f2da287321797c8706e71defc83644f67af60f5fafd90fb3d67c47f7d8ab44a"
+      "hash": "34a66d9c8e0786d996a621a76cefdbf2c4aa62e6af742a3e0da3c8dc85a27266"
     },
     "https://developer.apple.com/documentation/uikit/uidragsession": {
       "file_path": "documentation/UIKit/uidragsession.md",
@@ -20834,7 +20834,7 @@
     },
     "https://developer.apple.com/documentation/uikit/uifocus_supports_uikit": {
       "file_path": "documentation/UIKit/uifocus_supports_uikit.md",
-      "hash": "54a3adecc6d4f81cb8b25ddcd97813bb9d42bae80364d7c024df3b806d1a11d4"
+      "hash": "ec6a0c7734eba78edfde70fb83ed28372a747aa6193e8559faec8ad9ceedddc3"
     },
     "https://developer.apple.com/documentation/uikit/uifocusanimationcontext": {
       "file_path": "documentation/UIKit/uifocusanimationcontext.md",
@@ -20910,7 +20910,7 @@
     },
     "https://developer.apple.com/documentation/uikit/uifocusenvironment/contains(_:)-8yqav": {
       "file_path": "documentation/UIKit/uifocusenvironment/contains(_)-8yqav.md",
-      "hash": "90623ca15ed3147ddb7f6cbcb65109326c0b50a70550b5ba53b5d6993e904653"
+      "hash": "a1cce0c3bb4bf63b59cb3cab31aee21a2ae9653acd72f245ccea04bfb1502d5b"
     },
     "https://developer.apple.com/documentation/uikit/uifocusenvironment/didupdatefocus(in:with:)": {
       "file_path": "documentation/UIKit/uifocusenvironment/didupdatefocus(in,with).md",
@@ -21118,7 +21118,7 @@
     },
     "https://developer.apple.com/documentation/uikit/uifocusitem/isfocused-7tl52": {
       "file_path": "documentation/UIKit/uifocusitem/isfocused-7tl52.md",
-      "hash": "5e3f965406003cae44ca01aa92c787e4c3ae8706917cea5fd50f1d82560f6c66"
+      "hash": "09ce6cdd6334c0101b7cefeeb6bea57c26ecae4a2deeb2930783a62bf493447b"
     },
     "https://developer.apple.com/documentation/uikit/uifocusitem/isfocused-hli8": {
       "file_path": "documentation/UIKit/uifocusitem/isfocused-hli8.md",
@@ -21262,7 +21262,7 @@
     },
     "https://developer.apple.com/documentation/uikit/uifocussystem/focussystem(for:)-5htbd": {
       "file_path": "documentation/UIKit/uifocussystem/focussystem(for)-5htbd.md",
-      "hash": "94ca0996574f99f976a517458f6f30802618a155f31587c201361d4b8749f81e"
+      "hash": "40f39eaef474e5a9268cea8c15e58ceece459e11c59331b63a7d4bd4aac5c27e"
     },
     "https://developer.apple.com/documentation/uikit/uifocussystem/focussystem(for:)-7tm2f": {
       "file_path": "documentation/UIKit/uifocussystem/focussystem(for)-7tm2f.md",
@@ -25870,15 +25870,15 @@
     },
     "https://developer.apple.com/documentation/uikit/uikit_extern": {
       "file_path": "documentation/UIKit/uikit_extern.md",
-      "hash": "3313eb3393314cb86f31cb155409a79587542e2c68a72549d611628bbfc4c543"
+      "hash": "bd58c773a1c43c692bb69d3d4b0f3149751a9137a6ddad0025195acb72bbb28d"
     },
     "https://developer.apple.com/documentation/uikit/uikit_extern_c_begin": {
       "file_path": "documentation/UIKit/uikit_extern_c_begin.md",
-      "hash": "1e3502c1c856c7e59a6679ad65c29a15c5d7b9bd962cf4a1c16b932be91d50e1"
+      "hash": "c106c386a7b41a1d84e86515976bf6415e0c02192b5e3e847685f7d008fce81b"
     },
     "https://developer.apple.com/documentation/uikit/uikit_extern_c_end": {
       "file_path": "documentation/UIKit/uikit_extern_c_end.md",
-      "hash": "e142eff80366e83b56ea2f800e3d143e85101949eff81d5becd0dd92e43ba6ba"
+      "hash": "7b438bbcb2dd1d693e7a4a557ea7df7832e04aa4ed8837916bc01b8df5b29f47"
     },
     "https://developer.apple.com/documentation/uikit/uikit_final": {
       "file_path": "documentation/UIKit/uikit_final.md",
@@ -25890,7 +25890,7 @@
     },
     "https://developer.apple.com/documentation/uikit/uikit_static_inline": {
       "file_path": "documentation/UIKit/uikit_static_inline.md",
-      "hash": "b6c3cf6c3f1a609917c2c3a62ac8e94965d3e5a44beeb6afe45ed537c06ee1cc"
+      "hash": "bcc8291bd98653ee2dd84b79cd447eede906f9649cb1d067db3da0847d32278a"
     },
     "https://developer.apple.com/documentation/uikit/uikit_swift_forward_declare": {
       "file_path": "documentation/UIKit/uikit_swift_forward_declare.md",
@@ -32962,35 +32962,35 @@
     },
     "https://developer.apple.com/documentation/uikit/uirectedge": {
       "file_path": "documentation/UIKit/uirectedge.md",
-      "hash": "511529e0e74f604b200bc4dc3c544b79e1f438fdecb77b77b19259a3c5259b41"
+      "hash": "ca3cee001b105a0bec070952ef62d114789bf60005b0b04c80ae9e49ccc5ed38"
     },
     "https://developer.apple.com/documentation/uikit/uirectedge/all": {
       "file_path": "documentation/UIKit/uirectedge/all.md",
-      "hash": "cacb19763a46f7f423ec3017e4c2c72baa3ce5fc5c29928b3c70c0a7f69ec4f1"
+      "hash": "4841d940251f5d26ba32b3a5857a9e7a5baab3ed88a4468d5995f473490ab19d"
     },
     "https://developer.apple.com/documentation/uikit/uirectedge/bottom": {
       "file_path": "documentation/UIKit/uirectedge/bottom.md",
-      "hash": "95eca7e2ba4528a8eb7cb839500e83c9eda287e902368c40daa8dea3cbe9d29e"
+      "hash": "2581035cb5d2f7a782af1654cde1b4d1b91271b868dfbf9218ba39db04d82d83"
     },
     "https://developer.apple.com/documentation/uikit/uirectedge/init(rawvalue:)": {
       "file_path": "documentation/UIKit/uirectedge/init(rawvalue).md",
-      "hash": "693cb705c8ef81d2978a9b8e16cc2c2fa2d1f121ee45bf8b4b9e45390852b71f"
+      "hash": "fcfd795d28e4ad958905f12340791bc1bf412718c3d79271e0084903731dcf71"
     },
     "https://developer.apple.com/documentation/uikit/uirectedge/left": {
       "file_path": "documentation/UIKit/uirectedge/left.md",
-      "hash": "31045be70656a94a25f37572e6a6bc4f7fbf0edd559f131e1a4e749083e44103"
+      "hash": "0963bd38e4fe8298e97362e3bf1bc374ad5790e8ec8a66535c314ddd7e838e31"
     },
     "https://developer.apple.com/documentation/uikit/uirectedge/right": {
       "file_path": "documentation/UIKit/uirectedge/right.md",
-      "hash": "70703cd389e1674d742e0eed19ad3533c15641d348d247b0b4a0f61d061061be"
+      "hash": "74cf52b1272b1e30661d71fec343fd2734cbb0f29435add417e397c4b2cfd35f"
     },
     "https://developer.apple.com/documentation/uikit/uirectedge/top": {
       "file_path": "documentation/UIKit/uirectedge/top.md",
-      "hash": "1a64eed4838fe4f0861d10e2adb81c98f7a2de03f9d5a7cdb9274ed504ca87f2"
+      "hash": "e381c509780909bc37f0002a95fe718765323e1824257b8100006689ff9e9992"
     },
     "https://developer.apple.com/documentation/uikit/uirectedge/uirectedgenone": {
       "file_path": "documentation/UIKit/uirectedge/uirectedgenone.md",
-      "hash": "bac00f62d889025e32c710bc34bc878de6a86b7a0b313b4cdd9f0ded7849a5d6"
+      "hash": "51ff1061f7d30c934cad6e8ee7ab2b55c27e0fdba7f2c4b0fd24002beba3c617"
     },
     "https://developer.apple.com/documentation/uikit/uirectfill(_:)": {
       "file_path": "documentation/UIKit/uirectfill(_).md",
@@ -41254,7 +41254,7 @@
     },
     "https://developer.apple.com/documentation/uikit/uitargeteddragpreview": {
       "file_path": "documentation/UIKit/uitargeteddragpreview.md",
-      "hash": "4a43a75b0cf468c0d303d5d116608121fc462c7aac0833adfb0b2d57f835574e"
+      "hash": "dac730cf86dc6c412d52148bbfd3def9a70976bceb9c1e4407cde2ba3e1bef75"
     },
     "https://developer.apple.com/documentation/uikit/uitargeteddragpreview/init(for:target:)": {
       "file_path": "documentation/UIKit/uitargeteddragpreview/init(for,target).md",
@@ -46974,7 +46974,7 @@
     },
     "https://developer.apple.com/documentation/uikit/uiview": {
       "file_path": "documentation/UIKit/uiview.md",
-      "hash": "85baba7b3137d3bb09189f8068dce900e7f24ff9163b9969f31f71147eaaf5c5"
+      "hash": "17f7b84ac3aa9efc19547e1771febc3dc33bb9b0d9f5b893fbe378c0e65b704d"
     },
     "https://developer.apple.com/documentation/uikit/uiview-deprecated-symbols": {
       "file_path": "documentation/UIKit/uiview-deprecated-symbols.md",
@@ -60922,27 +60922,27 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uiaxis.json": {
       "file_path": "documentation/UIKit/uiaxis.md",
-      "hash": "3588a4731468f3b1108a2edc98ba13ef7c32879eea9c471017d26dcb6ffb1638"
+      "hash": "713fa54d6002ac76d4c3cfe1cf8af925b37e79a77b15619c75c18b6f6f5f06c0"
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uiaxis/both.json": {
       "file_path": "documentation/UIKit/uiaxis/both.md",
-      "hash": "b01fb6dde37543ffdbac9ffecfb89b06f92420eca9a0e278c23d9b03b22d4f4e"
+      "hash": "09181adb71afc6007fa666cf265a6768b101c6145c964151643bd30dea79e2e8"
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uiaxis/horizontal.json": {
       "file_path": "documentation/UIKit/uiaxis/horizontal.md",
-      "hash": "3aad7cc8bf38242e27c0204011dbc686279bf69b0afa4a74d183e1656fe6e500"
+      "hash": "277737ad8b7168e62db1631116f08a381baab0093890851ade82be4e780a720f"
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uiaxis/init(rawvalue:).json": {
       "file_path": "documentation/UIKit/uiaxis/init(rawvalue).md",
-      "hash": "c0c502d8cea242417db58dfb420bbb9e7623883968a2173c558c6257413c2722"
+      "hash": "a5a8f97d715cc833fd569aa2bbfe76ffac6b04eb76c4fbcfdfb393346e3cacd8"
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uiaxis/uiaxisneither.json": {
       "file_path": "documentation/UIKit/uiaxis/uiaxisneither.md",
-      "hash": "0911063ebc75f857d27f5b9dcae51bad4232376f0063ad3c650c255f92451086"
+      "hash": "a241d861b364a0ee18f3decaa45ed1b509e33593f2eb75051ae6f2d869f4842f"
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uiaxis/vertical.json": {
       "file_path": "documentation/UIKit/uiaxis/vertical.md",
-      "hash": "cccd65a86c4766bb4171b3b1f6b50f2a6b6a12b923190a60f0d8dd2590ac0f88"
+      "hash": "95eb5f8ee017c517bcd5d788cfc8a46b9ccd5dd916a138c27ddc38213f4ac4ae"
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uibackgroundconfiguration-c.class.json": {
       "file_path": "documentation/UIKit/uibackgroundconfiguration-c.class.md",
@@ -69142,27 +69142,27 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uicoordinatespace.json": {
       "file_path": "documentation/UIKit/uicoordinatespace.md",
-      "hash": "194d8f7e80cd998c93b6dddc49b7128bfe246a03c367e33a74e7ea8acf68a479"
+      "hash": "c2e3eb29da24d26ec743efc8472a92fecb329384331885a910b0bd51e0910be5"
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uicoordinatespace/bounds.json": {
       "file_path": "documentation/UIKit/uicoordinatespace/bounds.md",
-      "hash": "056e424895770a8ba549c5f69a88186ae6c428758b9714825b927f8955e6e0c7"
+      "hash": "5b5359e4393867a5aaa6fd01955fe66ae12dc8eae4a09cd4a4aec48f6d5f5664"
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uicoordinatespace/convert(_:from:)-3w27q.json": {
       "file_path": "documentation/UIKit/uicoordinatespace/convert(_,from)-3w27q.md",
-      "hash": "23ddfb1161c4b346e39b4bc9c35d5834fcd45a449b402120c7ee33ac5573ab7c"
+      "hash": "b8ab1bd8d23a9552c74ad2186d4307ecc1709a8a6bddd0eee93856c3c9f9d191"
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uicoordinatespace/convert(_:from:)-9921a.json": {
       "file_path": "documentation/UIKit/uicoordinatespace/convert(_,from)-9921a.md",
-      "hash": "8392a33da4c4f33cdf1f8541bacbc2dabd731b5866cf38bf8c3ff71cae83bbd9"
+      "hash": "8d75ce92086d493e9c8198d3c03c1aea08cd596960dcc37e8c5c21c9cee5ad18"
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uicoordinatespace/convert(_:to:)-2ub7a.json": {
       "file_path": "documentation/UIKit/uicoordinatespace/convert(_,to)-2ub7a.md",
-      "hash": "c5e215f2617f2a9ba69a6de41c2b7bacd1da735315908cf97a99bd50caf7de64"
+      "hash": "9f1ba74325dd0c0e0b5543ac74fbc47c275e31797a250dcdbbcd559792f4e481"
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uicoordinatespace/convert(_:to:)-3imkt.json": {
       "file_path": "documentation/UIKit/uicoordinatespace/convert(_,to)-3imkt.md",
-      "hash": "a3a077dfc15613498aeb20d2ae47343a6059c44d1f2f01212822d8fe1874a089"
+      "hash": "39817abded3ea254c2ec0889ce01bba6ac59d069aed025dc3f62e744f2e3cde8"
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uicornerconfiguration-c.class.json": {
       "file_path": "documentation/UIKit/uicornerconfiguration-c.class.md",
@@ -71070,7 +71070,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uidragpreviewtarget.json": {
       "file_path": "documentation/UIKit/uidragpreviewtarget.md",
-      "hash": "9f2da287321797c8706e71defc83644f67af60f5fafd90fb3d67c47f7d8ab44a"
+      "hash": "34a66d9c8e0786d996a621a76cefdbf2c4aa62e6af742a3e0da3c8dc85a27266"
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uidragsession.json": {
       "file_path": "documentation/UIKit/uidragsession.md",
@@ -72118,7 +72118,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uifocus_supports_uikit.json": {
       "file_path": "documentation/UIKit/uifocus_supports_uikit.md",
-      "hash": "54a3adecc6d4f81cb8b25ddcd97813bb9d42bae80364d7c024df3b806d1a11d4"
+      "hash": "ec6a0c7734eba78edfde70fb83ed28372a747aa6193e8559faec8ad9ceedddc3"
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uifocusanimationcontext.json": {
       "file_path": "documentation/UIKit/uifocusanimationcontext.md",
@@ -72194,7 +72194,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uifocusenvironment/contains(_:)-8yqav.json": {
       "file_path": "documentation/UIKit/uifocusenvironment/contains(_)-8yqav.md",
-      "hash": "90623ca15ed3147ddb7f6cbcb65109326c0b50a70550b5ba53b5d6993e904653"
+      "hash": "a1cce0c3bb4bf63b59cb3cab31aee21a2ae9653acd72f245ccea04bfb1502d5b"
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uifocusenvironment/didupdatefocus(in:with:).json": {
       "file_path": "documentation/UIKit/uifocusenvironment/didupdatefocus(in,with).md",
@@ -72402,7 +72402,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uifocusitem/isfocused-7tl52.json": {
       "file_path": "documentation/UIKit/uifocusitem/isfocused-7tl52.md",
-      "hash": "5e3f965406003cae44ca01aa92c787e4c3ae8706917cea5fd50f1d82560f6c66"
+      "hash": "09ce6cdd6334c0101b7cefeeb6bea57c26ecae4a2deeb2930783a62bf493447b"
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uifocusitem/isfocused-hli8.json": {
       "file_path": "documentation/UIKit/uifocusitem/isfocused-hli8.md",
@@ -72546,7 +72546,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uifocussystem/focussystem(for:)-5htbd.json": {
       "file_path": "documentation/UIKit/uifocussystem/focussystem(for)-5htbd.md",
-      "hash": "94ca0996574f99f976a517458f6f30802618a155f31587c201361d4b8749f81e"
+      "hash": "40f39eaef474e5a9268cea8c15e58ceece459e11c59331b63a7d4bd4aac5c27e"
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uifocussystem/focussystem(for:)-7tm2f.json": {
       "file_path": "documentation/UIKit/uifocussystem/focussystem(for)-7tm2f.md",
@@ -77154,15 +77154,15 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uikit_extern.json": {
       "file_path": "documentation/UIKit/uikit_extern.md",
-      "hash": "3313eb3393314cb86f31cb155409a79587542e2c68a72549d611628bbfc4c543"
+      "hash": "bd58c773a1c43c692bb69d3d4b0f3149751a9137a6ddad0025195acb72bbb28d"
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uikit_extern_c_begin.json": {
       "file_path": "documentation/UIKit/uikit_extern_c_begin.md",
-      "hash": "1e3502c1c856c7e59a6679ad65c29a15c5d7b9bd962cf4a1c16b932be91d50e1"
+      "hash": "c106c386a7b41a1d84e86515976bf6415e0c02192b5e3e847685f7d008fce81b"
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uikit_extern_c_end.json": {
       "file_path": "documentation/UIKit/uikit_extern_c_end.md",
-      "hash": "e142eff80366e83b56ea2f800e3d143e85101949eff81d5becd0dd92e43ba6ba"
+      "hash": "7b438bbcb2dd1d693e7a4a557ea7df7832e04aa4ed8837916bc01b8df5b29f47"
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uikit_final.json": {
       "file_path": "documentation/UIKit/uikit_final.md",
@@ -77174,7 +77174,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uikit_static_inline.json": {
       "file_path": "documentation/UIKit/uikit_static_inline.md",
-      "hash": "b6c3cf6c3f1a609917c2c3a62ac8e94965d3e5a44beeb6afe45ed537c06ee1cc"
+      "hash": "bcc8291bd98653ee2dd84b79cd447eede906f9649cb1d067db3da0847d32278a"
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uikit_swift_forward_declare.json": {
       "file_path": "documentation/UIKit/uikit_swift_forward_declare.md",
@@ -84246,35 +84246,35 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uirectedge.json": {
       "file_path": "documentation/UIKit/uirectedge.md",
-      "hash": "511529e0e74f604b200bc4dc3c544b79e1f438fdecb77b77b19259a3c5259b41"
+      "hash": "ca3cee001b105a0bec070952ef62d114789bf60005b0b04c80ae9e49ccc5ed38"
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uirectedge/all.json": {
       "file_path": "documentation/UIKit/uirectedge/all.md",
-      "hash": "cacb19763a46f7f423ec3017e4c2c72baa3ce5fc5c29928b3c70c0a7f69ec4f1"
+      "hash": "4841d940251f5d26ba32b3a5857a9e7a5baab3ed88a4468d5995f473490ab19d"
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uirectedge/bottom.json": {
       "file_path": "documentation/UIKit/uirectedge/bottom.md",
-      "hash": "95eca7e2ba4528a8eb7cb839500e83c9eda287e902368c40daa8dea3cbe9d29e"
+      "hash": "2581035cb5d2f7a782af1654cde1b4d1b91271b868dfbf9218ba39db04d82d83"
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uirectedge/init(rawvalue:).json": {
       "file_path": "documentation/UIKit/uirectedge/init(rawvalue).md",
-      "hash": "693cb705c8ef81d2978a9b8e16cc2c2fa2d1f121ee45bf8b4b9e45390852b71f"
+      "hash": "fcfd795d28e4ad958905f12340791bc1bf412718c3d79271e0084903731dcf71"
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uirectedge/left.json": {
       "file_path": "documentation/UIKit/uirectedge/left.md",
-      "hash": "31045be70656a94a25f37572e6a6bc4f7fbf0edd559f131e1a4e749083e44103"
+      "hash": "0963bd38e4fe8298e97362e3bf1bc374ad5790e8ec8a66535c314ddd7e838e31"
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uirectedge/right.json": {
       "file_path": "documentation/UIKit/uirectedge/right.md",
-      "hash": "70703cd389e1674d742e0eed19ad3533c15641d348d247b0b4a0f61d061061be"
+      "hash": "74cf52b1272b1e30661d71fec343fd2734cbb0f29435add417e397c4b2cfd35f"
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uirectedge/top.json": {
       "file_path": "documentation/UIKit/uirectedge/top.md",
-      "hash": "1a64eed4838fe4f0861d10e2adb81c98f7a2de03f9d5a7cdb9274ed504ca87f2"
+      "hash": "e381c509780909bc37f0002a95fe718765323e1824257b8100006689ff9e9992"
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uirectedge/uirectedgenone.json": {
       "file_path": "documentation/UIKit/uirectedge/uirectedgenone.md",
-      "hash": "bac00f62d889025e32c710bc34bc878de6a86b7a0b313b4cdd9f0ded7849a5d6"
+      "hash": "51ff1061f7d30c934cad6e8ee7ab2b55c27e0fdba7f2c4b0fd24002beba3c617"
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uirectfill(_:).json": {
       "file_path": "documentation/UIKit/uirectfill(_).md",
@@ -92538,7 +92538,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uitargeteddragpreview.json": {
       "file_path": "documentation/UIKit/uitargeteddragpreview.md",
-      "hash": "4a43a75b0cf468c0d303d5d116608121fc462c7aac0833adfb0b2d57f835574e"
+      "hash": "dac730cf86dc6c412d52148bbfd3def9a70976bceb9c1e4407cde2ba3e1bef75"
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uitargeteddragpreview/init(for:target:).json": {
       "file_path": "documentation/UIKit/uitargeteddragpreview/init(for,target).md",
@@ -98262,7 +98262,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uiview.json": {
       "file_path": "documentation/UIKit/uiview.md",
-      "hash": "85baba7b3137d3bb09189f8068dce900e7f24ff9163b9969f31f71147eaaf5c5"
+      "hash": "17f7b84ac3aa9efc19547e1771febc3dc33bb9b0d9f5b893fbe378c0e65b704d"
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/uiview/accessibilityignoresinvertcolors.json": {
       "file_path": "documentation/UIKit/uiview/accessibilityignoresinvertcolors.md",

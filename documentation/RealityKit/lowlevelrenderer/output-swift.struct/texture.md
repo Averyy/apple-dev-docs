@@ -9,6 +9,8 @@ A reference to a specific mip level, slice, and depth plane within a Metal textu
 **Availability**:
 - iOS 27.0+
 - iPadOS 27.0+
+- Mac Catalyst 27.0+
+- macOS 27.0+
 - tvOS 27.0+
 - visionOS 27.0+
 

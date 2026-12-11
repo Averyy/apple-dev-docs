@@ -7,6 +7,7 @@
 The data provider is stopped.
 
 **Availability**:
+- macOS
 - visionOS
 
 ## Declaration

@@ -7,6 +7,7 @@
 Transforms are unaltered and represent actual locations.
 
 **Availability**:
+- macOS
 - visionOS
 
 ## Declaration

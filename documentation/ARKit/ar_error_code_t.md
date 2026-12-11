@@ -7,6 +7,7 @@
 Codes that identify errors in ARKit.
 
 **Availability**:
+- macOS 26.0+
 - visionOS 1.0+
 
 ## Declaration

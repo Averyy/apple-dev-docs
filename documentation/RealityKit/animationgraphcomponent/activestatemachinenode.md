@@ -29,6 +29,8 @@ Use this type to read the current and previous states of a state machine, along 
 ### Identifying the node
 - [let id: Int](./activestatemachinenode/id.md)
   The unique identifier of the node within the compiled graph.
+- [let name: String](./activestatemachinenode/name.md)
+  The author-supplied name of the node from the graph definition.
 ### Inspecting the node state
 - [var currentState: Int](./activestatemachinenode/currentstate.md)
   The ID of the state the state machine is currently in.
@@ -38,9 +40,6 @@ Use this type to read the current and previous states of a state machine, along 
   The ID of the most recent transition the state machine took.
 - [var wasReset: Bool](./activestatemachinenode/wasreset.md)
   A Boolean value that indicates whether the node was reset during the last evaluation tick.
-### Instance Properties
-- [let name: String](./activestatemachinenode/name.md)
-  The author-supplied name of the node from the graph definition.
 
 ## Relationships
 

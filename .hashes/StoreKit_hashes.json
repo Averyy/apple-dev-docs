@@ -2,7 +2,7 @@
   "hashes": {
     "https://developer.apple.com/documentation/StoreKit": {
       "file_path": "documentation/StoreKit/StoreKit.md",
-      "hash": "48cfe98aac33772e6ec91b17a618accf803ba8b8a0da20c2652e8e7b190f8af5"
+      "hash": "7c7ae23d561a0b722a66569b17f6d040a6ab767a94b0c621f8074f68d24b4939"
     },
     "https://developer.apple.com/documentation/storekit/ad-network-attribution": {
       "file_path": "documentation/StoreKit/ad-network-attribution.md",
@@ -5918,7 +5918,7 @@
     },
     "https://developer.apple.com/documentation/storekit/using-storekit-in-unity": {
       "file_path": "documentation/StoreKit/using-storekit-in-unity.md",
-      "hash": "c96c6ffe5031b167562d6a751525de6a56efe8be4f0716a8c3663cf14a7e439a"
+      "hash": "0e8c34bcc90ec71e221cf82246c54d7a6b6f91c6706815a81f1b4fa36444b877"
     },
     "https://developer.apple.com/documentation/storekit/validating-receipts-with-the-app-store": {
       "file_path": "documentation/StoreKit/validating-receipts-with-the-app-store.md",
@@ -6086,7 +6086,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/StoreKit.json": {
       "file_path": "documentation/StoreKit/StoreKit.md",
-      "hash": "48cfe98aac33772e6ec91b17a618accf803ba8b8a0da20c2652e8e7b190f8af5"
+      "hash": "7c7ae23d561a0b722a66569b17f6d040a6ab767a94b0c621f8074f68d24b4939"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/ad-network-attribution.json": {
       "file_path": "documentation/StoreKit/ad-network-attribution.md",
@@ -12002,7 +12002,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/using-storekit-in-unity.json": {
       "file_path": "documentation/StoreKit/using-storekit-in-unity.md",
-      "hash": "c96c6ffe5031b167562d6a751525de6a56efe8be4f0716a8c3663cf14a7e439a"
+      "hash": "0e8c34bcc90ec71e221cf82246c54d7a6b6f91c6706815a81f1b4fa36444b877"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/validating-receipts-with-the-app-store.json": {
       "file_path": "documentation/StoreKit/validating-receipts-with-the-app-store.md",

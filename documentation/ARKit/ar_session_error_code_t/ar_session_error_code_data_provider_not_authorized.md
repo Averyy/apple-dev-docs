@@ -7,6 +7,7 @@
 The error code for when a data provider is missing at least one authorization it needs to run.
 
 **Availability**:
+- macOS
 - visionOS
 
 ## Declaration

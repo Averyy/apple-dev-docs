@@ -9,6 +9,8 @@ A mesh resource that defines the topology and shape of a cloth body or a mesh-sh
 **Availability**:
 - iOS 27.0+
 - iPadOS 27.0+
+- Mac Catalyst 27.0+
+- macOS 27.0+
 - visionOS 27.0+
 
 ## Declaration
@@ -41,6 +43,8 @@ Use this resource as the mesh for a [`mesh`](./clothbodycomponent/mesh.md) or a 
 ### Accessing vertex data
 - [var vertexCount: Int](./clothmeshresource/vertexcount.md)
   The number of vertices in the mesh.
+- [var indexCount: Int](./clothmeshresource/indexcount.md)
+  The number of indices in the mesh.
 - [func position(at: UInt32) -> SIMD3<Float>](./clothmeshresource/position%28at%29.md)
   Returns the position of the vertex at the given index.
 - [func withPositions<Result>((Span<SIMD3<Float>>) -> Result) -> Result](./clothmeshresource/withpositions%28_%29.md)
@@ -59,9 +63,6 @@ Use this resource as the mesh for a [`mesh`](./clothbodycomponent/mesh.md) or a 
 ### Initializers
 - [convenience init(from: MeshResource) throws](./clothmeshresource/init%28from%29.md)
   Creates a cloth mesh resource from a rendering mesh resource.
-### Instance Properties
-- [var indexCount: Int](./clothmeshresource/indexcount.md)
-  The number of indices in the mesh.
 
 ## Relationships
 

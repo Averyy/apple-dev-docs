@@ -9,6 +9,8 @@ Pulls particles of a cloth body toward positions in either local or simulation s
 **Availability**:
 - iOS 27.0+
 - iPadOS 27.0+
+- Mac Catalyst 27.0+
+- macOS 27.0+
 - visionOS 27.0+
 
 ## Declaration

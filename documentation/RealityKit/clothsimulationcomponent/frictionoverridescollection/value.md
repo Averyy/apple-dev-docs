@@ -9,6 +9,8 @@ The combined frictions that override the frictions used between a pair of materi
 **Availability**:
 - iOS 27.0+
 - iPadOS 27.0+
+- Mac Catalyst 27.0+
+- macOS 27.0+
 - visionOS 27.0+
 
 ## Declaration

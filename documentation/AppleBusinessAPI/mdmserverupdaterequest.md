@@ -7,7 +7,7 @@
 A request to update an existing device management service.
 
 **Availability**:
-- Apple Business API 2.8+
+- Apple Business API 2.9+
 
 ## Declaration
 

@@ -179,6 +179,8 @@ Unconditionally unwrapping a `nil` instance with `!` triggers a runtime error.
 ### Deprecated
 - [var hashValue: Int](./optional/hashvalue.md)
   The hash value.
+### Initializers
+- [init(fromCxx: some CxxOptional<Wrapped>)](./optional/init%28fromcxx%29.md)
 ### Type Aliases
 - [typealias PartiallyGenerated](./optional/partiallygenerated.md)
   A representation of partially generated content for the wrapped type.

@@ -7,6 +7,7 @@
 Stops a session.
 
 **Availability**:
+- macOS 26.0+
 - visionOS 1.0+
 
 ## Declaration
@@ -50,7 +51,7 @@ extern void ar_session_stop(ar_session_t session);
   Sets the handler function for responding to a state change of one or more data providers.
 - [ar_session_data_provider_state_change_handler_t](./ar_session_data_provider_state_change_handler_t.md)
   A handler that the session calls when one or more data providers associated with it change state.
-- [ar_device_t](./ar_device_t.md)
+- [typealias ar_device_t](./ar_device_t.md)
   Represents a physical device that a session can be run on.
 
 

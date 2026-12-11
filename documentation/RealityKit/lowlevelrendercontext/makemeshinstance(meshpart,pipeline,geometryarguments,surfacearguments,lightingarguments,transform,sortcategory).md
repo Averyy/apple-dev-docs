@@ -10,6 +10,8 @@ Creates a drawable mesh instance pairing a mesh part with a compiled pipeline st
 **Availability**:
 - iOS 27.0+
 - iPadOS 27.0+
+- Mac Catalyst 27.0+
+- macOS 27.0+
 - tvOS 27.0+
 - visionOS 27.0+
 

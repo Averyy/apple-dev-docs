@@ -9,6 +9,8 @@ Automatically configured speed limit, which limits particle displacement per tim
 **Availability**:
 - iOS 27.0+
 - iPadOS 27.0+
+- Mac Catalyst 27.0+
+- macOS 27.0+
 - visionOS 27.0+
 
 ## Declaration
@@ -16,6 +18,12 @@ Automatically configured speed limit, which limits particle displacement per tim
 ```swift
 static var automatic: ClothSimulationComponent.SpeedLimit { get }
 ```
+
+## See Also
+
+### Accessing speed limits
+- [static var unlimited: ClothSimulationComponent.SpeedLimit](./unlimited.md)
+  No speed limit, cloth bodies can move at arbitrarily fast speeds.
 
 
 ---

@@ -9,6 +9,8 @@ A component that marks an entity as the simulation root of a localized cloth sim
 **Availability**:
 - iOS 27.0+
 - iPadOS 27.0+
+- Mac Catalyst 27.0+
+- macOS 27.0+
 - visionOS 27.0+
 
 ## Declaration
@@ -43,6 +45,8 @@ The simulation component also stores various parameters that affect the entire s
 
 ### Creating a cloth simulation
 - [init(solver: ClothSimulationComponent.Solver)](./clothsimulationcomponent/init%28solver%29.md)
+  Creates a new simulation component for cloth bodies.
+- [init()](./clothsimulationcomponent/init%28%29.md)
   Creates a new simulation component for cloth bodies.
 ### Configuring the solver
 - [var solver: ClothSimulationComponent.Solver](./clothsimulationcomponent/solver-swift.property.md)
@@ -86,9 +90,6 @@ The simulation component also stores various parameters that affect the entire s
   The clock that this simulation attempts to follow.
 - [var simulationClock: CMClockOrTimebase](./clothsimulationcomponent/simulationclock.md)
   The clock that tracks the pace of this simulation.
-### Initializers
-- [init()](./clothsimulationcomponent/init%28%29.md)
-  Creates a new simulation component for cloth bodies.
 
 ## Relationships
 

@@ -27,10 +27,10 @@ struct InMemoryProvider
 ## Mentions
 
 - [Using in-memory providers](./using-in-memory-providers.md)
+- [Integrating with Swift Argument Parser](./integrating-with-swift-argument-parser.md)
 - [Migrating to Swift Configuration](./migrating-to-swift-configuration.md)
 - [Configuring applications](./configuring-applications.md)
 - [Example use cases](./example-use-cases.md)
-- [Integrating with Swift Argument Parser](./integrating-with-swift-argument-parser.md)
 
 ## Overview
 

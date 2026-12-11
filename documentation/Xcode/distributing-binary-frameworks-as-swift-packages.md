@@ -20,7 +20,7 @@ To distribute code in binary form as a Swift package, create an XCFramework bund
 - When you host the binaries on a server, create a ZIP archive with the XCFramework in its root directory and make it available publicly.
 - If the XCFramework is available locally and included in the package’s Git repository, you don’t need to create a compressed archive and can reference the XCFramework directly.
 
-To learn more about creating an XCFramework bundle, see [Creating a multiplatform binary framework bundle](./creating-a-multi-platform-binary-framework-bundle.md).
+To learn more about creating an XCFramework bundle, see [Creating a multiplatform binary framework bundle](./creating-a-multiplatform-binary-framework-bundle.md).
 
 ### Declare a binary target in the package manifest
 

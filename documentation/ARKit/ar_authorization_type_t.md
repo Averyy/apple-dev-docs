@@ -7,6 +7,7 @@
 The authorization types you can request from ARKit.
 
 **Availability**:
+- macOS
 - visionOS
 
 ## Declaration

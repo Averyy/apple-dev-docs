@@ -7,6 +7,7 @@
 The data provider has been created.
 
 **Availability**:
+- macOS
 - visionOS
 
 ## Declaration

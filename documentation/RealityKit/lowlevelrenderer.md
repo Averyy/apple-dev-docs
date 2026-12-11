@@ -9,6 +9,8 @@ A renderer that encodes draw calls for a collection of mesh instances into a Met
 **Availability**:
 - iOS 27.0+
 - iPadOS 27.0+
+- Mac Catalyst 27.0+
+- macOS 27.0+
 - tvOS 27.0+
 - visionOS 27.0+
 

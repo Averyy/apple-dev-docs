@@ -9,6 +9,8 @@ Returns a Metal texture you populate on the GPU with the new contents of the tex
 **Availability**:
 - iOS 27.0+
 - iPadOS 27.0+
+- Mac Catalyst 27.0+
+- macOS 27.0+
 - tvOS 27.0+
 - visionOS 27.0+
 

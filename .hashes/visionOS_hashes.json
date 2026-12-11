@@ -6,15 +6,15 @@
     },
     "https://developer.apple.com/documentation/visionos/accessing-the-main-camera": {
       "file_path": "documentation/visionOS/accessing-the-main-camera.md",
-      "hash": "978f4f15a49336266b783659103da93f4d8be2170c094762d46359c3b8edd8ce"
+      "hash": "2b578218601cbaa74b72d77571e2df9450ab51d05328b7292ab5c4198f7e2cc5"
     },
     "https://developer.apple.com/documentation/visionos/adding-3d-content-to-your-app": {
       "file_path": "documentation/visionOS/adding-3d-content-to-your-app.md",
-      "hash": "90d68b90cb806d802454bb76ccd2f094559527c43d9c124d62df0eed77611916"
+      "hash": "05124a114251df1f93c740918aa534824386555b923cb04550f04826014914ef"
     },
     "https://developer.apple.com/documentation/visionos/adding-a-depth-effect-to-text-in-visionos": {
       "file_path": "documentation/visionOS/adding-a-depth-effect-to-text-in-visionos.md",
-      "hash": "a423f370b00320baf76c082e49286723bf6976b91df9a36dba08f0a99e075001"
+      "hash": "b0e3c1aca277c1b609e0ca87f6e44738bd7a33e922801419eb788d24ee87d6d2"
     },
     "https://developer.apple.com/documentation/visionos/adopting-best-practices-for-privacy": {
       "file_path": "documentation/visionOS/adopting-best-practices-for-privacy.md",
@@ -38,11 +38,11 @@
     },
     "https://developer.apple.com/documentation/visionos/associating-a-window-with-an-immersive-space": {
       "file_path": "documentation/visionOS/associating-a-window-with-an-immersive-space.md",
-      "hash": "b57104ff1a054f80fe51083f5b092bdb66d5c1832313cdb1655034b538243ff4"
+      "hash": "a6c962ecea3e5b49466dcc25cbe587e9463e3916235c5d0ee00536041e49d6d8"
     },
     "https://developer.apple.com/documentation/visionos/bot-anist": {
       "file_path": "documentation/visionOS/bot-anist.md",
-      "hash": "c94d136d916bdbe27aeeb764ff126d53bdceadab325855a3b14bfcbab53cb41a"
+      "hash": "5ecd1d2308905ccff9cd5af25347f5a8289e49cdcef3bce6e467f5e6e28cb71a"
     },
     "https://developer.apple.com/documentation/visionos/bringing-your-app-to-visionos": {
       "file_path": "documentation/visionOS/bringing-your-app-to-visionos.md",
@@ -54,7 +54,7 @@
     },
     "https://developer.apple.com/documentation/visionos/building-an-immersive-media-viewing-experience": {
       "file_path": "documentation/visionOS/building-an-immersive-media-viewing-experience.md",
-      "hash": "e987d505d25d074182add689bd72b00e3f41e92863935e07514bb5da7396a682"
+      "hash": "65a58b995059c5d975d850c66adf06887d5038c561405a3f0bcdbd52299c8615"
     },
     "https://developer.apple.com/documentation/visionos/building-local-experiences-with-room-tracking": {
       "file_path": "documentation/visionOS/building-local-experiences-with-room-tracking.md",
@@ -70,7 +70,7 @@
     },
     "https://developer.apple.com/documentation/visionos/canyon-crosser-building-a-volumetric-hike-planning-app": {
       "file_path": "documentation/visionOS/canyon-crosser-building-a-volumetric-hike-planning-app.md",
-      "hash": "2740672b1a1987d94c946b591cebfc02a777d8e688597bcfc3ddc925c10f67a6"
+      "hash": "f1076309e8527c5b146d1f75adc6c6f1d473e7691542f7a5d043f15dea2bcbce"
     },
     "https://developer.apple.com/documentation/visionos/capturing-screenshots-and-video-from-your-apple-vision-pro-for-2d-viewing": {
       "file_path": "documentation/visionOS/capturing-screenshots-and-video-from-your-apple-vision-pro-for-2d-viewing.md",
@@ -86,11 +86,11 @@
     },
     "https://developer.apple.com/documentation/visionos/connecting-ipados-and-visionos-apps-over-the-local-network": {
       "file_path": "documentation/visionOS/connecting-ipados-and-visionos-apps-over-the-local-network.md",
-      "hash": "f86ba08697f41223c1fe50069cece97d52adac4b3ac3d303f2a937834f91d7af"
+      "hash": "2a87763e1425f575359d7e86de76aa9c812fcdde5b82a29859704c014a535c0d"
     },
     "https://developer.apple.com/documentation/visionos/creating-2d-shapes-in-visionos-with-swiftui": {
       "file_path": "documentation/visionOS/creating-2d-shapes-in-visionos-with-swiftui.md",
-      "hash": "ee210b06ac49e554b3a31367a53914c67b5bd769fa9c4910c8d4434189b4d5a8"
+      "hash": "7141cfd4770c79a19f7b7209580a90ea56af2fcb2d94520f2a6275c32cb76e8a"
     },
     "https://developer.apple.com/documentation/visionos/creating-3d-entities-with-realitykit": {
       "file_path": "documentation/visionOS/creating-3d-entities-with-realitykit.md",
@@ -122,7 +122,7 @@
     },
     "https://developer.apple.com/documentation/visionos/creating-animation-graphs-with-reality-composer-pro-and-realitykit": {
       "file_path": "documentation/visionOS/creating-animation-graphs-with-reality-composer-pro-and-realitykit.md",
-      "hash": "020aa2b27d744bd56b5e8aac2393b790250ab883ad2aa6705c7541c50c5837a6"
+      "hash": "27e1a3d96dd80d986337892742b5edfe1414fab5dbc287ae7e23d2a9bae89493"
     },
     "https://developer.apple.com/documentation/visionos/creating-fully-immersive-experiences": {
       "file_path": "documentation/visionOS/creating-fully-immersive-experiences.md",
@@ -142,7 +142,7 @@
     },
     "https://developer.apple.com/documentation/visionos/destination-video": {
       "file_path": "documentation/visionOS/destination-video.md",
-      "hash": "8112593c9fe6e0aa07f70cacb1648fc44e454b91d82082c9224a5ca071b9adda"
+      "hash": "5b59cba68eed02eb63bae243fd2e10816fe54e776e712842afbab36822d0c2ea"
     },
     "https://developer.apple.com/documentation/visionos/determining-whether-to-bring-your-app-to-visionos": {
       "file_path": "documentation/visionOS/determining-whether-to-bring-your-app-to-visionos.md",
@@ -154,7 +154,7 @@
     },
     "https://developer.apple.com/documentation/visionos/displaying-a-3d-environment-through-a-portal": {
       "file_path": "documentation/visionOS/displaying-a-3d-environment-through-a-portal.md",
-      "hash": "e9028bad18e61e56a16197561b21ba46ef77ef5b58e208753286316440968af9"
+      "hash": "612bcfa7aae0345691f5203bf6081b4be7e217908c2b05fc8a782b82d52cc309"
     },
     "https://developer.apple.com/documentation/visionos/displaying-a-3d-object-that-moves-to-stay-in-a-person's-view": {
       "file_path": "documentation/visionOS/displaying-a-3d-object-that-moves-to-stay-in-a-persons-view.md",
@@ -182,7 +182,7 @@
     },
     "https://developer.apple.com/documentation/visionos/embedding-controls-in-an-immersive-space": {
       "file_path": "documentation/visionOS/embedding-controls-in-an-immersive-space.md",
-      "hash": "a2e0134a9cf474b03d3137d107ecd70a40c1b99e5a0fe69d0333ebf54fb82e9b"
+      "hash": "6e21c7aa2c417144fd8b25c41e6949a2174326f0faf492b71e785ba7d42b945e"
     },
     "https://developer.apple.com/documentation/visionos/enabling-video-reflections-in-an-immersive-environment": {
       "file_path": "documentation/visionOS/enabling-video-reflections-in-an-immersive-environment.md",
@@ -198,7 +198,7 @@
     },
     "https://developer.apple.com/documentation/visionos/handling-the-window-life-cycle-with-multiple-scenes": {
       "file_path": "documentation/visionOS/handling-the-window-life-cycle-with-multiple-scenes.md",
-      "hash": "d01a84a51ff5f3e8500a5b78365be946326dbaa09baae954c87977cff58b30be"
+      "hash": "4aa521613476a2ea6313e6bfbd82bff9543890554e11a11177b2bdd521004794"
     },
     "https://developer.apple.com/documentation/visionos/happybeam": {
       "file_path": "documentation/visionOS/happybeam.md",
@@ -274,7 +274,7 @@
     },
     "https://developer.apple.com/documentation/visionos/positioning-and-sizing-windows": {
       "file_path": "documentation/visionOS/positioning-and-sizing-windows.md",
-      "hash": "5ea014dd812e5a1043b4a1d766b48821db38c73c77a6296dcdc796f5c08af9f5"
+      "hash": "3ae19c264deccdaa20111252b1a7fa59c9c7e7cb34eef3a6f5a67e70317092b2"
     },
     "https://developer.apple.com/documentation/visionos/presenting-windows-and-spaces": {
       "file_path": "documentation/visionOS/presenting-windows-and-spaces.md",
@@ -286,7 +286,7 @@
     },
     "https://developer.apple.com/documentation/visionos/reducing-the-rendering-cost-of-your-ui-on-visionos": {
       "file_path": "documentation/visionOS/reducing-the-rendering-cost-of-your-ui-on-visionos.md",
-      "hash": "6c89cbbc613b5323394b429e4c0229b282c01156dbbb293656b7ae683c7be33c"
+      "hash": "7a6e0732b5e9eb87191dccbf8ba91542668a8b55fb50349d824ce22b355fc55c"
     },
     "https://developer.apple.com/documentation/visionos/rendering-gaussian-splats-with-realitykit": {
       "file_path": "documentation/visionOS/rendering-gaussian-splats-with-realitykit.md",
@@ -294,7 +294,7 @@
     },
     "https://developer.apple.com/documentation/visionos/setting-up-access-to-a-reference-accessory-file": {
       "file_path": "documentation/visionOS/setting-up-access-to-a-reference-accessory-file.md",
-      "hash": "c9b4e69c4f223b66f66fc6f9a421d3851d668bb5ae8d19a2a4c84ac4578c0a4c"
+      "hash": "f88ba6c395d5e2ea22587bd0ffabde28c43c8dd3b4e8619396c8fdb896341b3b"
     },
     "https://developer.apple.com/documentation/visionos/setting-up-access-to-arkit-data": {
       "file_path": "documentation/visionOS/setting-up-access-to-arkit-data.md",
@@ -354,7 +354,7 @@
     },
     "https://developer.apple.com/documentation/visionos/world": {
       "file_path": "documentation/visionOS/world.md",
-      "hash": "b475c8cfe699ccc0664df7d9dd5ad174a02ff5a2faa54b041dae72a5e1427888"
+      "hash": "2326ed5fd8715a3ab30b88a158b3ed484deb047a546b3c698c080e434a4eb441"
     },
     "https://developer.apple.com/tutorials/data/documentation/visionOS.json": {
       "file_path": "documentation/visionOS/visionOS.md",
@@ -362,15 +362,15 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/visionos/accessing-the-main-camera.json": {
       "file_path": "documentation/visionOS/accessing-the-main-camera.md",
-      "hash": "978f4f15a49336266b783659103da93f4d8be2170c094762d46359c3b8edd8ce"
+      "hash": "2b578218601cbaa74b72d77571e2df9450ab51d05328b7292ab5c4198f7e2cc5"
     },
     "https://developer.apple.com/tutorials/data/documentation/visionos/adding-3d-content-to-your-app.json": {
       "file_path": "documentation/visionOS/adding-3d-content-to-your-app.md",
-      "hash": "90d68b90cb806d802454bb76ccd2f094559527c43d9c124d62df0eed77611916"
+      "hash": "05124a114251df1f93c740918aa534824386555b923cb04550f04826014914ef"
     },
     "https://developer.apple.com/tutorials/data/documentation/visionos/adding-a-depth-effect-to-text-in-visionos.json": {
       "file_path": "documentation/visionOS/adding-a-depth-effect-to-text-in-visionos.md",
-      "hash": "a423f370b00320baf76c082e49286723bf6976b91df9a36dba08f0a99e075001"
+      "hash": "b0e3c1aca277c1b609e0ca87f6e44738bd7a33e922801419eb788d24ee87d6d2"
     },
     "https://developer.apple.com/tutorials/data/documentation/visionos/adopting-best-practices-for-privacy.json": {
       "file_path": "documentation/visionOS/adopting-best-practices-for-privacy.md",
@@ -394,11 +394,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/visionos/associating-a-window-with-an-immersive-space.json": {
       "file_path": "documentation/visionOS/associating-a-window-with-an-immersive-space.md",
-      "hash": "b57104ff1a054f80fe51083f5b092bdb66d5c1832313cdb1655034b538243ff4"
+      "hash": "a6c962ecea3e5b49466dcc25cbe587e9463e3916235c5d0ee00536041e49d6d8"
     },
     "https://developer.apple.com/tutorials/data/documentation/visionos/bot-anist.json": {
       "file_path": "documentation/visionOS/bot-anist.md",
-      "hash": "c94d136d916bdbe27aeeb764ff126d53bdceadab325855a3b14bfcbab53cb41a"
+      "hash": "5ecd1d2308905ccff9cd5af25347f5a8289e49cdcef3bce6e467f5e6e28cb71a"
     },
     "https://developer.apple.com/tutorials/data/documentation/visionos/bringing-your-app-to-visionos.json": {
       "file_path": "documentation/visionOS/bringing-your-app-to-visionos.md",
@@ -410,7 +410,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/visionos/building-an-immersive-media-viewing-experience.json": {
       "file_path": "documentation/visionOS/building-an-immersive-media-viewing-experience.md",
-      "hash": "e987d505d25d074182add689bd72b00e3f41e92863935e07514bb5da7396a682"
+      "hash": "65a58b995059c5d975d850c66adf06887d5038c561405a3f0bcdbd52299c8615"
     },
     "https://developer.apple.com/tutorials/data/documentation/visionos/building-local-experiences-with-room-tracking.json": {
       "file_path": "documentation/visionOS/building-local-experiences-with-room-tracking.md",
@@ -426,7 +426,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/visionos/canyon-crosser-building-a-volumetric-hike-planning-app.json": {
       "file_path": "documentation/visionOS/canyon-crosser-building-a-volumetric-hike-planning-app.md",
-      "hash": "2740672b1a1987d94c946b591cebfc02a777d8e688597bcfc3ddc925c10f67a6"
+      "hash": "f1076309e8527c5b146d1f75adc6c6f1d473e7691542f7a5d043f15dea2bcbce"
     },
     "https://developer.apple.com/tutorials/data/documentation/visionos/capturing-screenshots-and-video-from-your-apple-vision-pro-for-2d-viewing.json": {
       "file_path": "documentation/visionOS/capturing-screenshots-and-video-from-your-apple-vision-pro-for-2d-viewing.md",
@@ -442,11 +442,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/visionos/connecting-ipados-and-visionos-apps-over-the-local-network.json": {
       "file_path": "documentation/visionOS/connecting-ipados-and-visionos-apps-over-the-local-network.md",
-      "hash": "f86ba08697f41223c1fe50069cece97d52adac4b3ac3d303f2a937834f91d7af"
+      "hash": "2a87763e1425f575359d7e86de76aa9c812fcdde5b82a29859704c014a535c0d"
     },
     "https://developer.apple.com/tutorials/data/documentation/visionos/creating-2d-shapes-in-visionos-with-swiftui.json": {
       "file_path": "documentation/visionOS/creating-2d-shapes-in-visionos-with-swiftui.md",
-      "hash": "ee210b06ac49e554b3a31367a53914c67b5bd769fa9c4910c8d4434189b4d5a8"
+      "hash": "7141cfd4770c79a19f7b7209580a90ea56af2fcb2d94520f2a6275c32cb76e8a"
     },
     "https://developer.apple.com/tutorials/data/documentation/visionos/creating-3d-entities-with-realitykit.json": {
       "file_path": "documentation/visionOS/creating-3d-entities-with-realitykit.md",
@@ -478,7 +478,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/visionos/creating-animation-graphs-with-reality-composer-pro-and-realitykit.json": {
       "file_path": "documentation/visionOS/creating-animation-graphs-with-reality-composer-pro-and-realitykit.md",
-      "hash": "020aa2b27d744bd56b5e8aac2393b790250ab883ad2aa6705c7541c50c5837a6"
+      "hash": "27e1a3d96dd80d986337892742b5edfe1414fab5dbc287ae7e23d2a9bae89493"
     },
     "https://developer.apple.com/tutorials/data/documentation/visionos/creating-fully-immersive-experiences.json": {
       "file_path": "documentation/visionOS/creating-fully-immersive-experiences.md",
@@ -498,7 +498,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/visionos/destination-video.json": {
       "file_path": "documentation/visionOS/destination-video.md",
-      "hash": "8112593c9fe6e0aa07f70cacb1648fc44e454b91d82082c9224a5ca071b9adda"
+      "hash": "5b59cba68eed02eb63bae243fd2e10816fe54e776e712842afbab36822d0c2ea"
     },
     "https://developer.apple.com/tutorials/data/documentation/visionos/determining-whether-to-bring-your-app-to-visionos.json": {
       "file_path": "documentation/visionOS/determining-whether-to-bring-your-app-to-visionos.md",
@@ -510,7 +510,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/visionos/displaying-a-3d-environment-through-a-portal.json": {
       "file_path": "documentation/visionOS/displaying-a-3d-environment-through-a-portal.md",
-      "hash": "e9028bad18e61e56a16197561b21ba46ef77ef5b58e208753286316440968af9"
+      "hash": "612bcfa7aae0345691f5203bf6081b4be7e217908c2b05fc8a782b82d52cc309"
     },
     "https://developer.apple.com/tutorials/data/documentation/visionos/displaying-a-3d-object-that-moves-to-stay-in-a-person's-view.json": {
       "file_path": "documentation/visionOS/displaying-a-3d-object-that-moves-to-stay-in-a-persons-view.md",
@@ -538,7 +538,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/visionos/embedding-controls-in-an-immersive-space.json": {
       "file_path": "documentation/visionOS/embedding-controls-in-an-immersive-space.md",
-      "hash": "a2e0134a9cf474b03d3137d107ecd70a40c1b99e5a0fe69d0333ebf54fb82e9b"
+      "hash": "6e21c7aa2c417144fd8b25c41e6949a2174326f0faf492b71e785ba7d42b945e"
     },
     "https://developer.apple.com/tutorials/data/documentation/visionos/enabling-video-reflections-in-an-immersive-environment.json": {
       "file_path": "documentation/visionOS/enabling-video-reflections-in-an-immersive-environment.md",
@@ -554,7 +554,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/visionos/handling-the-window-life-cycle-with-multiple-scenes.json": {
       "file_path": "documentation/visionOS/handling-the-window-life-cycle-with-multiple-scenes.md",
-      "hash": "d01a84a51ff5f3e8500a5b78365be946326dbaa09baae954c87977cff58b30be"
+      "hash": "4aa521613476a2ea6313e6bfbd82bff9543890554e11a11177b2bdd521004794"
     },
     "https://developer.apple.com/tutorials/data/documentation/visionos/happybeam.json": {
       "file_path": "documentation/visionOS/happybeam.md",
@@ -630,7 +630,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/visionos/positioning-and-sizing-windows.json": {
       "file_path": "documentation/visionOS/positioning-and-sizing-windows.md",
-      "hash": "5ea014dd812e5a1043b4a1d766b48821db38c73c77a6296dcdc796f5c08af9f5"
+      "hash": "3ae19c264deccdaa20111252b1a7fa59c9c7e7cb34eef3a6f5a67e70317092b2"
     },
     "https://developer.apple.com/tutorials/data/documentation/visionos/presenting-windows-and-spaces.json": {
       "file_path": "documentation/visionOS/presenting-windows-and-spaces.md",
@@ -642,7 +642,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/visionos/reducing-the-rendering-cost-of-your-ui-on-visionos.json": {
       "file_path": "documentation/visionOS/reducing-the-rendering-cost-of-your-ui-on-visionos.md",
-      "hash": "6c89cbbc613b5323394b429e4c0229b282c01156dbbb293656b7ae683c7be33c"
+      "hash": "7a6e0732b5e9eb87191dccbf8ba91542668a8b55fb50349d824ce22b355fc55c"
     },
     "https://developer.apple.com/tutorials/data/documentation/visionos/rendering-gaussian-splats-with-realitykit.json": {
       "file_path": "documentation/visionOS/rendering-gaussian-splats-with-realitykit.md",
@@ -650,7 +650,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/visionos/setting-up-access-to-a-reference-accessory-file.json": {
       "file_path": "documentation/visionOS/setting-up-access-to-a-reference-accessory-file.md",
-      "hash": "c9b4e69c4f223b66f66fc6f9a421d3851d668bb5ae8d19a2a4c84ac4578c0a4c"
+      "hash": "f88ba6c395d5e2ea22587bd0ffabde28c43c8dd3b4e8619396c8fdb896341b3b"
     },
     "https://developer.apple.com/tutorials/data/documentation/visionos/setting-up-access-to-arkit-data.json": {
       "file_path": "documentation/visionOS/setting-up-access-to-arkit-data.md",
@@ -710,7 +710,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/visionos/world.json": {
       "file_path": "documentation/visionOS/world.md",
-      "hash": "b475c8cfe699ccc0664df7d9dd5ad174a02ff5a2faa54b041dae72a5e1427888"
+      "hash": "2326ed5fd8715a3ab30b88a158b3ed484deb047a546b3c698c080e434a4eb441"
     }
   },
   "metadata": {

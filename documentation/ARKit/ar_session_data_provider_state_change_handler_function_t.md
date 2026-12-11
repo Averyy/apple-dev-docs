@@ -7,6 +7,7 @@
 A handler function that the session calls when one or more data providers associated with it change state.
 
 **Availability**:
+- macOS 26.0+
 - visionOS 1.0+
 
 ## Declaration

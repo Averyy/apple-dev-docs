@@ -23,13 +23,13 @@ If your app uses third-party code, such as advertising or analytics SDKs, you mu
 - [Privacy manifest files](https://developer.apple.com/documentation/bundleresources/privacy-manifest-files)
 - [Third-party SDK requirements](https://developer.apple.com/support/third-party-SDK-requirements/)
 
-![](https://developer.apple.com/app-store/user-privacy-and-data-use/images/screen-app-privacy-medium_2x.jpg)
+![](https://developer.apple.com/support/images/user-privacy-and-data-use/screen-app-privacy-medium_2x.jpg)
 
 ## Ask permission to track
 
 In iOS 14.5, iPadOS 14.5, and tvOS 14.5 or later, you need to receive the user’s permission through the App Tracking Transparency (ATT) framework in order to track them or access their device’s advertising identifier. Tracking refers to the act of linking user or device data collected from your app with user or device data collected from other companies’ apps, websites, or offline properties for targeted advertising or advertising measurement purposes. Tracking also refers to sharing user or device data with data brokers.
 
-![](https://developer.apple.com/app-store/user-privacy-and-data-use/images/screen-permission-medium_2x.jpg)
+![](https://developer.apple.com/support/images/user-privacy-and-data-use/screen-permission-medium_2x.jpg)
 
 **Examples of tracking include**, but are not limited to:
 
@@ -40,9 +40,9 @@ In iOS 14.5, iPadOS 14.5, and tvOS 14.5 or later, you need to receive the use
 
 **The following use cases are not considered tracking**, and do not require user permission through the App Tracking Transparency framework:
 
-- When user or device data from your app is linked to third-party data solely on the user's device and is not sent off the device in a way that can identify the user or device.
+- When user or device data from your app is linked to third-party data solely on the user’s device and is not sent off the device in a way that can identify the user or device.
 - When the data broker with whom you share data uses the data solely for fraud detection, fraud prevention, or security purposes. For example, using a data broker solely to prevent credit card fraud.
-- When the data broker is a consumer reporting agency and the data is shared with them for purposes of (1) reporting on a consumer's creditworthiness, or (2) obtaining information on a consumer's creditworthiness for the specific purpose of making a credit determination.
+- When the data broker is a consumer reporting agency and the data is shared with them for purposes of (1) reporting on a consumer’s creditworthiness, or (2) obtaining information on a consumer’s creditworthiness for the specific purpose of making a credit determination.
 
 ### Using the App Tracking Transparency framework
 
@@ -64,7 +64,7 @@ As part of agreements with select European competition authorities, Apple is int
 
 The alternative version of the App Tracking Transparency system prompt has modified formatting and language and provides you the option to use a text button labeled “Additional Information.” This allows you to surface additional information about your request to link user or device data collected from your app with user or device data collected from other companies’ apps, websites, or offline properties for targeted advertising or advertising measurement purposes, or to share user or device data with a data broker.
 
-![](https://developer.apple.com/app-store/user-privacy-and-data-use/images/screen-att-eu-sheet-medium_2x.png)
+![](https://developer.apple.com/support/images/user-privacy-and-data-use/screen-att-eu-sheet-medium_2x.png)
 
 In addition, for users in the European Union, you can reprompt a user via the App Tracking Transparency system prompt one year after the user’s previous choice in your app’s App Tracking Transparency system prompt, regardless of whether that choice was to accept or reject. A user cannot be re-prompted if they have disabled “Allow Apps to Request to Track” (renamed to “Allow Apps to Request to Link Your Activity Across Companies” in the EU) in their device’s Settings.
 
@@ -75,6 +75,8 @@ For technical details on using the alternative App Tracking Transparency system 
 - [Tracking Markdown Usage Description (new)](https://developer.apple.com/documentation/bundleresources/information-property-list/nsusertrackingmarkdownusagedescription)
 - [Tracking Usage Description](https://developer.apple.com/documentation/bundleresources/information-property-list/nsusertrackingusagedescription)
 
+In Germany and Poland, Apple has entered into formal Commitments related to changes to the App Tracking Transparency framework. The full text of the German Commitments can be accessed [here](https://www.bundeskartellamt.de/SharedDocs/Entscheidung/DE/Entscheidungen/Missbrauchsaufsicht/2026/B7-54-25.pdf?__blob=publicationFile&v=6a), and the Polish Commitments [here](https://uokik.gov.pl/apple-zmienia-praktyki-po-interwencji-prezesa-uokik). Pursuant to the Commitments, developers who develop iOS and/or iPadOS apps and distribute them to users with an Apple Account in Germany or Poland, and whose device location also reports Germany or Poland, may submit a complaint regarding Apple’s compliance with the requirements outlined in the Commitments. Complaints must be directed to the Monitoring Trustee Alcis Advisers at AppleATTF.BKartA-commitments@alcis-advisers.com. Developers in Poland distributing apps to users in Poland may also contact a Liaison Officer in Poland at apple-commitments@swks.com.pl for assistance in submitting complaints or contacting the Monitoring Trustee.
+
 ## Frequently asked questions
 
 ### Can I gate functionality on agreeing to allow tracking, or incentivize users to agree to allow tracking in the App Tracking Transparency prompt?
@@ -83,23 +85,23 @@ No, per the [App Review Guidelines: 5.1.2(i)](https://developer.apple.com/app-st
 
 ### Can I explain to users why I would like permission to track them before I show the tracking permission prompt?
 
-Yes, so long as you are transparent to users about your use of the data in your explanation. Per the [App Review Guidelines: 5.1.1 (iv)](https://developer.apple.com/app-store/review/guidelines/#5.1.1), apps must respect the user's permission settings and not attempt to manipulate, trick, or force people to consent to unnecessary data access.
+Yes, so long as you are transparent to users about your use of the data in your explanation. Per the [App Review Guidelines: 5.1.1 (iv)](https://developer.apple.com/app-store/review/guidelines/#5.1.1), apps must respect the user’s permission settings and not attempt to manipulate, trick, or force people to consent to unnecessary data access.
 
 ### If I have not received permission from a user via the tracking permission prompt, can I use an identifier other than the IDFA (for example, a hashed email address or hashed phone number) to track that user?
 
-No. You will need to receive the user's permission through the App Tracking Transparency framework to track that user.
+No. You will need to receive the user’s permission through the App Tracking Transparency framework to track that user.
 
 ### If a user provides permission for tracking via a separate process on our website, but declines permission in the App Tracking Transparency prompt, can I track that user across apps and websites owned by other companies?
 
-Developers must get permission via the App Tracking Transparency prompt for data that's collected in the app and used for tracking. Data collected separately, outside of the app and not related to the app, is not in scope.
+Developers must get permission via the App Tracking Transparency prompt for data that’s collected in the app and used for tracking. Data collected separately, outside of the app and not related to the app, is not in scope.
 
 ### Can I fingerprint or use signals from the device to try to identify the device or a user?
 
-No. Per the Apple Developer Program License Agreement, you may not derive data from a device for the purpose of uniquely identifying it. Examples of user or device data include, but are not limited to: properties of a user's web browser and its configuration, the user's device and its configuration, the user's location, or the user's network connection. Apps that are found to be engaging in this practice, or that reference SDKs (including but not limited to Ad Networks, Attribution services, and Analytics) that are, may be rejected from the App Store.
+No. Per the Apple Developer Program License Agreement, you may not derive data from a device for the purpose of uniquely identifying it. Examples of user or device data include, but are not limited to: properties of a user’s web browser and its configuration, the user’s device and its configuration, the user’s location, or the user’s network connection. Apps that are found to be engaging in this practice, or that reference SDKs (including but not limited to Ad Networks, Attribution services, and Analytics) that are, may be rejected from the App Store.
 
 ### If I share data with a consumer reporting agency to conduct fraud checks, and separately share data with them as part of a credit check or for credit reporting purposes, do I need permission to track?
 
-No. You do not need permission from the user when a data broker uses the data shared with them solely for fraud detection or prevention or security purposes. You also do not need permission from the user when sharing data with a consumer reporting agency and the data is shared with them for purposes of (1) reporting on a consumer's creditworthiness, or (2) obtaining information on a consumer's creditworthiness for the specific purpose of making a credit determination.
+No. You do not need permission from the user when a data broker uses the data shared with them solely for fraud detection or prevention or security purposes. You also do not need permission from the user when sharing data with a consumer reporting agency and the data is shared with them for purposes of (1) reporting on a consumer’s creditworthiness, or (2) obtaining information on a consumer’s creditworthiness for the specific purpose of making a credit determination.
 
 ### Do I need to use the App Tracking Transparency framework to get user permission to use third-party deep-linking or deferred deep-linking tools?
 
@@ -107,7 +109,7 @@ Yes. If your application uses any third-party services that pass unique identifi
 
 ### I have integrated an SDK from another company. Am I responsible for the data collection and tracking of users of my app by that company?
 
-Yes. Developers are responsible for all code included in their apps. If you are unsure about the data collection and tracking practices of code used in your app that you didn't write, we suggest contacting the developer of the SDK.
+Yes. Developers are responsible for all code included in their apps. If you are unsure about the data collection and tracking practices of code used in your app that you didn’t write, we suggest contacting the developer of the SDK.
 
 ### I have integrated single sign-on functionality provided by another company. Am I responsible for the data collection and tracking practices of that company?
 
@@ -119,7 +121,7 @@ Data brokers are defined by law in some jurisdictions. In general, a data broker
 
 ### What identifiers or data are governed by the "tracking" policy?
 
-Any user or device level identifier that is used to join data from your app with data from third parties (including SDKs used in your app) for purposes of advertising or ad measurement or sharing with a data broker. This includes, but is not limited to, the device's advertising identifier, session ID, fingerprint IDs, and device graph identifiers. If your app receives or shares any of these identifiers for the above listed purposes, you must use the App Tracking Transparency framework to obtain user consent.
+Any user or device level identifier that is used to join data from your app with data from third parties (including SDKs used in your app) for purposes of advertising or ad measurement or sharing with a data broker. This includes, but is not limited to, the device’s advertising identifier, session ID, fingerprint IDs, and device graph identifiers. If your app receives or shares any of these identifiers for the above listed purposes, you must use the App Tracking Transparency framework to obtain user consent.
 
 ### If tracking occurs within a webview inside an app, do I need to use the App Tracking Transparency prompt?
 
@@ -133,17 +135,17 @@ To access the value of the IDFA for users on iOS/iPadOS version 14.5 or later, y
 
 Yes. You can offer separate privacy controls in your app.  You can also provide a shortcut to Settings to enable the user to change their preference for your app with regard to the App Tracking Transparency permissions. When offering a separate control to comply with local privacy laws, please consider the following:
 
-- Don't confuse the user. Be clear that the control doesn't override their previous ATT choice.
-- Provide context. If possible, show the user's ATT status as part of a separate control so they can understand the choices they've already made.
+- Don’t confuse the user. Be clear that the control doesn’t override their previous ATT choice.
+- Provide context. If possible, show the user’s ATT status as part of a separate control so they can understand the choices they’ve already made.
 - Be clear about what the choice is. If the user has not granted ATT permission, and there is no additional data use beyond the scope of ATT, be clear that no further action is required. If the user has granted ATT permission, it should be clear what impact the separate control will have on their ATT choice.
 
 ### Can I add other permission requests in order to comply with legal obligations or regulations?
 
-Yes, you can choose to include screens in order to comply with applicable law or government regulations. However, your app must always respect the user’s response to the App Tracking Transparency prompt, even if their response to other prompts conflicts. [Guideline 5.1.1 (iv)](https://developer.apple.com/app-store/review/guidelines/#5.1.1) states: "Apps must respect the user's permission settings and not attempt to manipulate, trick, or force people to consent to unnecessary data access." This includes altering a user’s App Tracking Transparency response by only respecting their response to other permission requests. You can use third-party Consent Management Platforms to add these permission requests, as long as your collection and use of device or user data collected from your app does not contradict a user’s App Tracking Transparency response. You remain fully responsible to ensure that your collection and use of information linked to users’ identity or to their device, including information used to track users, complies with applicable law or government regulations.
+Yes, you can choose to include screens in order to comply with applicable law or government regulations. However, your app must always respect the user’s response to the App Tracking Transparency prompt, even if their response to other prompts conflicts. [Guideline 5.1.1 (iv)](https://developer.apple.com/app-store/review/guidelines/#5.1.1) states: "Apps must respect the user’s permission settings and not attempt to manipulate, trick, or force people to consent to unnecessary data access." This includes altering a user’s App Tracking Transparency response by only respecting their response to other permission requests. You can use third-party Consent Management Platforms to add these permission requests, as long as your collection and use of device or user data collected from your app does not contradict a user’s App Tracking Transparency response. You remain fully responsible to ensure that your collection and use of information linked to users’ identity or to their device, including information used to track users, complies with applicable law or government regulations.
 
 ### Can I reference consent requests to comply with local privacy laws in my app’s App Tracking Transparency system prompt?
 
-Yes. If you have already prompted the user with a prompt to comply with government regulations for data practices covered by App Tracking Transparency, e.g. using a third-party Consent Management Platform, and the user consented, you have the option to reference that previous legal consent in your app's App Tracking Transparency system prompt purpose string. When doing so, please consider the following:
+Yes. If you have already prompted the user with a prompt to comply with government regulations for data practices covered by App Tracking Transparency, e.g. using a third-party Consent Management Platform, and the user consented, you have the option to reference that previous legal consent in your app’s App Tracking Transparency system prompt purpose string. When doing so, please consider the following:
 
 - Don’t confuse the user. Be clear about how the impact of the user’s respective choices.
 - Be consistent. You should not display the ATT prompt to users who have opted out of all relevant legal consent choices made in the previous, separate control.

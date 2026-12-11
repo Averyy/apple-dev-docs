@@ -35,7 +35,7 @@ When you want to display a list interface from your app, create a [`CPListTempla
 4. Create the [`CPListTemplate`](./cplisttemplate.md) object.
 5. Add a header or other details.
 
-The following example shows the code for creating the contents of the Genres tab in the [Integrating CarPlay with Your Music App](./integrating-carplay-with-your-music-app.md) sample app. This tab contains a list with a static set of genres from which to choose. The list has only one section, and the rows of the section use the [`CPListItem`](./cplistitem.md) type to display the genre names and descriptions. The custom `searchHandlerForItem` method adds code to navigate to the page that contains the songs for each genre.
+The following example shows the code for creating the contents of the Genres tab in the doc:integrating-carplay-with-your-music-app sample app. This tab contains a list with a static set of genres from which to choose. The list has only one section, and the rows of the section use the [`CPListItem`](./cplistitem.md) type to display the genre names and descriptions. The custom `searchHandlerForItem` method adds code to navigate to the page that contains the songs for each genre.
 
 ```
 private func genresTemplate() -> CPListTemplate {
@@ -66,7 +66,7 @@ private func genresTemplate() -> CPListTemplate {
 }
 ```
 
-For lists that contain variable numbers of rows, build your rows programmatically from your app’s data structures. The [Integrating CarPlay with Your Music App](./integrating-carplay-with-your-music-app.md) sample builds a list from an array with someone’s personal playlists, putting each playlist into its own row. The sample uses the [`CPListItem`](./cplistitem.md) type for each row and displays only the name of the playlist.
+For lists that contain variable numbers of rows, build your rows programmatically from your app’s data structures. The doc:integrating-carplay-with-your-music-app sample builds a list from an array with someone’s personal playlists, putting each playlist into its own row. The sample uses the [`CPListItem`](./cplistitem.md) type for each row and displays only the name of the playlist.
 
 ```
 let listItems = playlists.compactMap { (playlist) -> CPListItem? in

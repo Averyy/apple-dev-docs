@@ -19,6 +19,13 @@ var underlyingAccessory: Accessory? { get }
 
 Provides access to the abstracted ARKit [`Accessory`](../../../ARKit/accessory.md) object.
 
+## See Also
+
+### Inspecting the accessory
+- [var accessoryLocations: [AnchoringComponent.AccessoryLocation]](./accessorylocations.md)
+  The list of anchor-able locations for this accessory.
+- [func locationName(named: String) -> AnchoringComponent.AccessoryLocation?](./locationname%28named%29.md)
+
 
 ---
 

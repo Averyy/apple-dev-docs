@@ -9,6 +9,8 @@
 **Availability**:
 - iOS 27.0+
 - iPadOS 27.0+
+- Mac Catalyst 27.0+
+- macOS 27.0+
 - visionOS 27.0+
 
 ## Declaration
@@ -22,20 +24,18 @@ struct ClothCollisionGroupSet
 ### Creating a group set
 - [init(groups: [Int])](./clothcollisiongroupset/init%28groups%29.md)
   Creates a collision group set from an array of numbered groups.
+- [init(rawValue: UInt32)](./clothcollisiongroupset/init%28rawvalue%29.md)
+  Creates a collision group set from a raw bitmask value.
 ### Accessing default groups
+- [static let all: ClothCollisionGroupSet](./clothcollisiongroupset/all.md)
+  Option that includes all groups.
 - [static let defaultBodies: ClothCollisionGroupSet](./clothcollisiongroupset/defaultbodies.md)
   Default option reserved for cloth bodies.
 - [static let defaultColliders: ClothCollisionGroupSet](./clothcollisiongroupset/defaultcolliders.md)
   Default option reserved for colliders.
-### Initializers
-- [init(rawValue: UInt32)](./clothcollisiongroupset/init%28rawvalue%29.md)
-  Creates a collision group set from a raw bitmask value.
-### Instance Properties
+### Accessing the raw value
 - [var rawValue: UInt32](./clothcollisiongroupset/rawvalue.md)
   The raw bitmask value of the set, where each set bit represents a group between 1 and 32.
-### Type Properties
-- [static let all: ClothCollisionGroupSet](./clothcollisiongroupset/all.md)
-  Option that includes all groups.
 
 ## Relationships
 

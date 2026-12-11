@@ -8,16 +8,8 @@ A block of code that determines whether the test issue fulfills the expected fai
 
 ## Declaration
 
-*iOS, iPadOS, Mac Catalyst, tvOS, visionOS, watchOS*
-
 ```swift
 var issueMatcher: (XCTIssue) -> Bool { get set }
-```
-
-*macOS*
-
-```swift
-var issueMatcher: (XCTIssueReference) -> Bool { get set }
 ```
 
 ```objc

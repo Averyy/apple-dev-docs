@@ -7,6 +7,7 @@
 Sets the handler function for responding to a state change of one or more data providers.
 
 **Availability**:
+- macOS 26.0+
 - visionOS 1.0+
 
 ## Declaration
@@ -57,7 +58,7 @@ extern void ar_session_set_data_provider_state_change_handler_f(ar_session_t ses
   A handler that the session calls when one or more data providers associated with it change state.
 - [ar_session_stop](./ar_session_stop.md)
   Stops a session.
-- [ar_device_t](./ar_device_t.md)
+- [typealias ar_device_t](./ar_device_t.md)
   Represents a physical device that a session can be run on.
 
 

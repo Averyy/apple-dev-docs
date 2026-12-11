@@ -7,6 +7,7 @@
 Runs a session with the data providers you supply.
 
 **Availability**:
+- macOS 26.0+
 - visionOS 1.0+
 
 ## Declaration
@@ -51,7 +52,7 @@ extern void ar_session_run(ar_session_t session, ar_data_providers_t data_provid
   A handler that the session calls when one or more data providers associated with it change state.
 - [ar_session_stop](./ar_session_stop.md)
   Stops a session.
-- [ar_device_t](./ar_device_t.md)
+- [typealias ar_device_t](./ar_device_t.md)
   Represents a physical device that a session can be run on.
 
 

@@ -84,7 +84,7 @@ note: 'Example.xcframework' is missing architecture(s) required by this target
 'ExampleApp')
 ```
 
-If the library named in the error message is from a vendor, see [Update pre-compiled libraries from vendors](./tn3117-resolving-build-errors-for-apple-silicon.md#Update-pre-compiled-libraries-from-vendors). If you have source code for the library, rebuild the library as an XCFramework with support for the simulator on Apple silicon. To learn how to build an XCFramework, see [Creating a multiplatform binary framework bundle](../Xcode/creating-a-multi-platform-binary-framework-bundle.md).
+If the library named in the error message is from a vendor, see [Update pre-compiled libraries from vendors](./tn3117-resolving-build-errors-for-apple-silicon.md#Update-pre-compiled-libraries-from-vendors). If you have source code for the library, rebuild the library as an XCFramework with support for the simulator on Apple silicon. To learn how to build an XCFramework, see [Creating a multiplatform binary framework bundle](../Xcode/creating-a-multiplatform-binary-framework-bundle.md).
 
 > ❗ **Important**: To resolve these errors, either rebuild the library or follow the advice in [Update pre-compiled libraries from vendors](./tn3117-resolving-build-errors-for-apple-silicon.md#Update-pre-compiled-libraries-from-vendors). Don’t launch Xcode using Rosetta to resolve these errors.
 

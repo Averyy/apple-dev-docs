@@ -7,7 +7,7 @@
 Strings that represent how a device was added to an organization.
 
 **Availability**:
-- Apple Business API 2.8+
+- Apple Business API 2.9+
 
 ## Declaration
 

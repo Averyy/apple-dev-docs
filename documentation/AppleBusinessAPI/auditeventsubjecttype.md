@@ -7,7 +7,7 @@
 Strings that represent the type of entity that was affected by an action.
 
 **Availability**:
-- Apple Business API 2.8+
+- Apple Business API 2.9+
 
 ## Declaration
 
@@ -26,10 +26,10 @@ string AuditEventSubjectType
 - `SUBSCRIPTION`
 - `DOMAIN`
 - `API_USER`
+- `WEBHOOK`
 - `ROLE`
 - `IDP`
 - `INVITATION`
-- `WEBHOOK`
 
 ## Discussion
 

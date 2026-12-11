@@ -26,6 +26,8 @@ var wasReset: Bool { get }
 ### Inspecting the active node
 - [var id: Int](./id.md)
   The unique identifier of the node within the compiled graph.
+- [var name: String](./name.md)
+  The author-supplied name of the node from the graph definition.
 
 
 ---

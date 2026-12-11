@@ -9,6 +9,8 @@ Shape representing a sphere.
 **Availability**:
 - iOS 27.0+
 - iPadOS 27.0+
+- Mac Catalyst 27.0+
+- macOS 27.0+
 - visionOS 27.0+
 
 ## Declaration
@@ -22,7 +24,7 @@ struct ClothSphereShape
 ### Creating a sphere shape
 - [init(radius: Float)](./clothsphereshape/init%28radius%29.md)
   Creates a sphere shape with the given radius.
-### Instance Properties
+### Configuring the sphere
 - [var radius: Float](./clothsphereshape/radius.md)
   The radius of the sphere.
 

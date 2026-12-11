@@ -7,7 +7,7 @@
 Send a ping event to a webhook to test that it receives notifications.
 
 **Availability**:
-- Apple Business API 2.8+
+- Apple Business API 2.9+
 
 ## Mentions
 

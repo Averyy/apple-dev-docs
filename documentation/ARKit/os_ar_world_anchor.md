@@ -7,6 +7,7 @@
 A fixed location in a person’s surroundings.
 
 **Availability**:
+- macOS
 - visionOS
 
 ## Declaration

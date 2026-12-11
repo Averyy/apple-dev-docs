@@ -9,6 +9,8 @@ An event type that a cloth simulation publishes immediately before performing an
 **Availability**:
 - iOS 27.0+
 - iPadOS 27.0+
+- Mac Catalyst 27.0+
+- macOS 27.0+
 - visionOS 27.0+
 
 ## Declaration
@@ -24,7 +26,6 @@ struct BeforeUpdate
   The entity that has the simulation component that this event originates from.
 - [let updateCount: UInt64](./beforeupdate/updatecount.md)
   The total number of updates in the simulation including the next update that immediately follows this event.
-### Instance Properties
 - [let deltaTime: TimeInterval](./beforeupdate/deltatime.md)
   The duration of the simulation update, in seconds, that this event represents.
 

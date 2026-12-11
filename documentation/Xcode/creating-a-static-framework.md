@@ -9,7 +9,7 @@ Configure your project to build a new static framework.
 
 In Xcode 15 or later, you can use a static framework to bundle resources with a static library. A static framework is a framework bundle whose main binary is a static archive. When a client links and embeds the framework, Xcode 15 or later omits the main binary from the embedded framework bundle because it’s already statically linked into the client. To create a static framework in Xcode, create a new framework target, configure the new target as a static framework target, and add all your source files and resources to the new framework target. Build, analyze, and test your static framework for each platform that it supports.
 
-To distribute your static framework, configure its target for distribution in Xcode, then create an archive of your framework for each platform that it supports. Package all variants of your framework into an XCFramework bundle that you can sign. For more information about configuring and archiving your static framework for distribution, and creating an XCFramework bundle, see [Creating a multiplatform binary framework bundle](./creating-a-multi-platform-binary-framework-bundle.md). Xcode verifies if your static framework’s code signature is tampered or becomes invalid. For more information about verifying XCFrameworks, see [Verifying the origin of your XCFrameworks](./verifying-the-origin-of-your-xcframeworks.md).
+To distribute your static framework, configure its target for distribution in Xcode, then create an archive of your framework for each platform that it supports. Package all variants of your framework into an XCFramework bundle that you can sign. For more information about configuring and archiving your static framework for distribution, and creating an XCFramework bundle, see [Creating a multiplatform binary framework bundle](./creating-a-multiplatform-binary-framework-bundle.md). Xcode verifies if your static framework’s code signature is tampered or becomes invalid. For more information about verifying XCFrameworks, see [Verifying the origin of your XCFrameworks](./verifying-the-origin-of-your-xcframeworks.md).
 
 ### Add a new framework target to your project
 
@@ -102,7 +102,7 @@ To embed your static framework in an app:
 ## See Also
 
 ### Frameworks
-- [Creating a multiplatform binary framework bundle](./creating-a-multi-platform-binary-framework-bundle.md)
+- [Creating a multiplatform binary framework bundle](./creating-a-multiplatform-binary-framework-bundle.md)
   Combine variants of a binary framework or library into an XCFramework bundle that supports multiple platforms.
 - [Identifying and addressing framework module issues](./identifying-and-addressing-framework-module-issues.md)
   Detect and fix common problems found in framework modules with the module verifier.

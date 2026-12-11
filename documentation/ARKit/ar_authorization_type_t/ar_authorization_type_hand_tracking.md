@@ -7,6 +7,7 @@
 The authorization for access to detailed hand-tracking data.
 
 **Availability**:
+- macOS
 - visionOS
 
 ## Declaration

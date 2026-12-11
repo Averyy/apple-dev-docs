@@ -7,6 +7,7 @@
 Get the identifier of an anchor.
 
 **Availability**:
+- macOS 26.0+
 - visionOS 2.0+
 
 ## Declaration

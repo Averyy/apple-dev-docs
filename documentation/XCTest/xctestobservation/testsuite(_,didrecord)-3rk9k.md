@@ -8,16 +8,8 @@ Notifies the observer when a test suite reports an issue.
 
 ## Declaration
 
-*iOS, iPadOS, Mac Catalyst, tvOS, visionOS, watchOS*
-
 ```swift
 optional func testSuite(_ testSuite: XCTestSuite, didRecord issue: XCTIssue)
-```
-
-*macOS*
-
-```swift
-optional func testSuite(_ testSuite: XCTestSuite, didRecord issue: XCTIssueReference)
 ```
 
 ```objc

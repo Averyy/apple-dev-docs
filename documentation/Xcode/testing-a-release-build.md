@@ -154,8 +154,8 @@ To retrieve the archived app’s build UUID, run the Terminal command:
 ## See Also
 
 ### Testing
-- [Testing a beta OS](./testing-a-beta-os.md)
-  Manage unintended differences in your app by testing beta operating-system (OS) releases.
+- [Testing your app on beta software](./testing-your-app-on-beta-software.md)
+  Run your app on beta software to identify and fix issues before the operating system ships.
 
 
 ---

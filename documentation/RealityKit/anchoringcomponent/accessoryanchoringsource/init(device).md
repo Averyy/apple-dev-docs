@@ -19,6 +19,13 @@ init(device: any GCDevice) async throws
 
 - `device`: Device to track
 
+## See Also
+
+### Creating an anchoring source
+- [init(type: AnchoringComponent.AccessoryAnchoringSource.AccessoryType, location: String?)](./init%28type,location%29.md)
+  Creates an accessory anchoring source for a deferred accessory type.
+- [init(accessory: Accessory) throws](./init%28accessory%29.md)
+
 
 ---
 

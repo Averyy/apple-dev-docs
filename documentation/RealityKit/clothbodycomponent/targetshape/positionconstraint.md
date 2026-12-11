@@ -9,6 +9,8 @@ A constraint that pulls a particle towards a certain position.
 **Availability**:
 - iOS 27.0+
 - iPadOS 27.0+
+- Mac Catalyst 27.0+
+- macOS 27.0+
 - visionOS 27.0+
 
 ## Declaration
@@ -23,11 +25,10 @@ struct PositionConstraint
 - [init(position: SIMD3<Float>, stiffness: Float)](./positionconstraint/init%28position,stiffness%29.md)
   Creates a position constraint with the given target position and stiffness.
 ### Configuring the constraint
-- [var stiffness: Float](./positionconstraint/stiffness.md)
-  The stiffness by which the particle is pulled towards the position.
-### Instance Properties
 - [var position: SIMD3<Float>](./positionconstraint/position.md)
   The target position.
+- [var stiffness: Float](./positionconstraint/stiffness.md)
+  The stiffness by which the particle is pulled towards the position.
 
 ## Relationships
 

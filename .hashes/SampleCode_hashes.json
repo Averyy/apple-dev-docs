@@ -2,11 +2,11 @@
   "hashes": {
     "https://developer.apple.com/documentation/SampleCode": {
       "file_path": "documentation/SampleCode/SampleCode.md",
-      "hash": "1d03c8738a8e2188b84c2ac78cc0ecedfd434f1ac30a1759b8e3e029dd2c6e88"
+      "hash": "67ed7ab2ba1c0d8a1e8c697a25b7fecfa958949e750572b4acc4ea9d7e2f0dd6"
     },
     "https://developer.apple.com/tutorials/data/documentation/SampleCode.json": {
       "file_path": "documentation/SampleCode/SampleCode.md",
-      "hash": "1d03c8738a8e2188b84c2ac78cc0ecedfd434f1ac30a1759b8e3e029dd2c6e88"
+      "hash": "67ed7ab2ba1c0d8a1e8c697a25b7fecfa958949e750572b4acc4ea9d7e2f0dd6"
     }
   },
   "metadata": {

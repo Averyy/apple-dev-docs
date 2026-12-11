@@ -9,6 +9,8 @@ A reference to a sub-range of a buffer resource, used to bind a region of a buff
 **Availability**:
 - iOS 27.0+
 - iPadOS 27.0+
+- Mac Catalyst 27.0+
+- macOS 27.0+
 - tvOS 27.0+
 - visionOS 27.0+
 

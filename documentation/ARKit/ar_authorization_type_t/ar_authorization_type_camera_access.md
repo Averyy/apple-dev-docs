@@ -7,6 +7,7 @@
 The authorization for camera access.
 
 **Availability**:
+- macOS
 - visionOS 2.0+
 
 ## Declaration

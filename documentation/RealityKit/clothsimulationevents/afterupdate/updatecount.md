@@ -9,6 +9,8 @@ The total number of updates in the simulation including the update that immediat
 **Availability**:
 - iOS 27.0+
 - iPadOS 27.0+
+- Mac Catalyst 27.0+
+- macOS 27.0+
 - visionOS 27.0+
 
 ## Declaration
@@ -22,6 +24,8 @@ let updateCount: UInt64
 ### Accessing update information
 - [let simulationEntity: Entity](./simulationentity.md)
   The entity that has the simulation component that this event originates from.
+- [let deltaTime: TimeInterval](./deltatime.md)
+  The duration of the simulation update, in seconds, that this event represents.
 
 
 ---

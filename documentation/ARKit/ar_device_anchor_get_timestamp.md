@@ -7,6 +7,7 @@
 Get the timestamp corresponding to an anchor.
 
 **Availability**:
+- macOS 26.0+
 - visionOS 2.0+
 
 ## Declaration

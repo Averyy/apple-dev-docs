@@ -7,6 +7,7 @@
 Represents a hand skeleton with joints and their transforms.
 
 **Availability**:
+- macOS
 - visionOS
 
 ## Declaration

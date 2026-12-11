@@ -7,6 +7,7 @@
 Enumerates a collection of authorization results using a function.
 
 **Availability**:
+- macOS 26.0+
 - visionOS 1.0+
 
 ## Declaration

@@ -126,8 +126,7 @@ You can also add a variety of controls to allow a person to interact with the ma
 - [func mapCameraKeyframeAnimator(trigger: some Equatable, keyframes: (MapCamera) -> some Keyframes<MapCamera>) -> some View
 ](../SwiftUI/view/mapcamerakeyframeanimator%28trigger,keyframes%29.md)
   Uses the given keyframes to animate the camera of a `Map` when the given trigger value changes.
-- [func onMapCameraChange(frequency: MapCameraUpdateFrequency, (MapCameraUpdateContext) -> Void) -> some View
-](../SwiftUI/view/onmapcamerachange%28frequency,_%29-2pcga.md)
+- [func onMapCameraChange(frequency: MapCameraUpdateFrequency, (MapCameraUpdateContext) -> Void) -> some View\n](../SwiftUI/view/onmapcamerachange%28frequency,_%29-2pcga.md)
   Performs an action when Map camera framing changes
 - [func onMapCameraChange(frequency:_:)](../SwiftUI/view/onmapcamerachange%28frequency,_%29.md)
   Performs an action when Map camera framing changes

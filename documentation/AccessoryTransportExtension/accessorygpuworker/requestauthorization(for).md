@@ -17,7 +17,11 @@ static func requestAuthorization(for accessory: ASAccessory) async throws -> Acc
 
 ## Discussion
 
-Enrollment doesn’t prompt the person, and it lasts for the life of the accessory’s pairing. If the app already enrolled the feature, the method returns the recorded status.
+Enrollment doesn’t prompt the person, and it lasts until the person unpairs the accessory or removes your app.
+
+When multiple apps work with the same accessory, each app needs to enroll the feature independently.
+
+If you call this method again after the first enrollment, it returns the recorded status.
 
 This method throws [`AccessoryTransportSession.Error.unavailable`](../accessorytransportsession/error/unavailable.md) when the device isn’t eligible for the feature. It also throws a generic error when the system can’t record the enrollment, for example, when the accessory hasn’t finished setup or isn’t paired with your app.
 

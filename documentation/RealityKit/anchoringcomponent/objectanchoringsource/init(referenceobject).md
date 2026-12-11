@@ -19,6 +19,16 @@ Creates the object anchoring source by reference object file data.
 init(referenceObject data: Data)
 ```
 
+## See Also
+
+### Creating an object anchoring source
+- [init(URL)](./init%28_%29.md)
+  Creates the object anchoring source by reference object file URL.
+- [init(group: String, name: String)](./init%28group,name%29.md)
+  Creates the object anchoring source by group and name in AR Resources.
+- [init(name: String, in: Bundle)](./init%28name,in%29.md)
+  Creates the object anchoring source by reference object file asset with provided name and bundle.
+
 
 ---
 

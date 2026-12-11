@@ -9,6 +9,8 @@ Defines whether a particle is moved by the simulation or by the entity transform
 **Availability**:
 - iOS 27.0+
 - iPadOS 27.0+
+- Mac Catalyst 27.0+
+- macOS 27.0+
 - visionOS 27.0+
 
 ## Declaration

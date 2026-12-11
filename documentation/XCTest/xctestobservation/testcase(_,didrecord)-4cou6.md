@@ -8,16 +8,8 @@ Notifies the observer when a test case reports an issue.
 
 ## Declaration
 
-*iOS, iPadOS, Mac Catalyst, tvOS, visionOS, watchOS*
-
 ```swift
 optional func testCase(_ testCase: XCTestCase, didRecord issue: XCTIssue)
-```
-
-*macOS*
-
-```swift
-optional func testCase(_ testCase: XCTestCase, didRecord issue: XCTIssueReference)
 ```
 
 ```objc

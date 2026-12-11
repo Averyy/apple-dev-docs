@@ -58,6 +58,13 @@ let config = ConfigReader(provider: EnvironmentVariablesProvider())
 let dbTimeout = config.int(forKey: "database.timeout", as: MyDuration.self)
 ```
 
+## Built-in conformances
+
+The following types already conform to [`ExpressibleByConfigInt`](./expressiblebyconfigint.md):
+
+- `Swift.Duration` - Converts from an integer value to a duration measured in seconds.
+- `Foundation.Date` - Converts from a Unix timestamp, the number of seconds since 00:00:00 UTC on 1 January 1970.
+
 ## Topics
 
 ### Required methods
@@ -74,6 +81,7 @@ let dbTimeout = config.int(forKey: "database.timeout", as: MyDuration.self)
 ### Inherits From
 - Swift.CustomStringConvertible
 ### Conforming Types
+- [Date](./foundation/date.md)
 - [Duration](./swift/duration.md)
 
 ## See Also

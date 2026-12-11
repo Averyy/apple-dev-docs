@@ -7,6 +7,7 @@
 The main entry point for receiving data from ARKit.
 
 **Availability**:
+- macOS
 - visionOS
 
 ## Declaration

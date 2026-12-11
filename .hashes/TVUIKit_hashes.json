@@ -182,7 +182,7 @@
     },
     "https://developer.apple.com/documentation/tvuikit/tvdigitentryviewcontroller": {
       "file_path": "documentation/TVUIKit/tvdigitentryviewcontroller.md",
-      "hash": "f15011731e511b24efbc17c4a36c5075e16f9e552083ad32608c10849ace6a54"
+      "hash": "b1139fa2292de8ad08599da9022d10d5e5461409c67d3981ae4c21b1e8584c7a"
     },
     "https://developer.apple.com/documentation/tvuikit/tvdigitentryviewcontroller/clearentry(animated:)": {
       "file_path": "documentation/TVUIKit/tvdigitentryviewcontroller/clearentry(animated).md",
@@ -226,7 +226,7 @@
     },
     "https://developer.apple.com/documentation/tvuikit/tvlockupview": {
       "file_path": "documentation/TVUIKit/tvlockupview.md",
-      "hash": "c2eec1852365cb7cde866ce1529dcf213f6ba8a8ec9ac70e19a42482f924a9a0"
+      "hash": "5500848ed93c9bddb5c2c96fd94794a438c69e099d897a4a94f6bc79515379ed"
     },
     "https://developer.apple.com/documentation/tvuikit/tvlockupview/contentsize": {
       "file_path": "documentation/TVUIKit/tvlockupview/contentsize.md",
@@ -630,7 +630,7 @@
     },
     "https://developer.apple.com/documentation/tvuikit/tvmonogramview": {
       "file_path": "documentation/TVUIKit/tvmonogramview.md",
-      "hash": "9e1d070c90f47cc383908386978ca4276f58852ec0e2830046fd0c40c29c9f6c"
+      "hash": "a38f4603acb356b54cc6570f2b2a29be32be10faecf5e062f7e586f19451cbdb"
     },
     "https://developer.apple.com/documentation/tvuikit/tvmonogramview/image": {
       "file_path": "documentation/TVUIKit/tvmonogramview/image.md",
@@ -854,7 +854,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/tvuikit/tvdigitentryviewcontroller.json": {
       "file_path": "documentation/TVUIKit/tvdigitentryviewcontroller.md",
-      "hash": "f15011731e511b24efbc17c4a36c5075e16f9e552083ad32608c10849ace6a54"
+      "hash": "b1139fa2292de8ad08599da9022d10d5e5461409c67d3981ae4c21b1e8584c7a"
     },
     "https://developer.apple.com/tutorials/data/documentation/tvuikit/tvdigitentryviewcontroller/clearentry(animated:).json": {
       "file_path": "documentation/TVUIKit/tvdigitentryviewcontroller/clearentry(animated).md",
@@ -898,7 +898,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/tvuikit/tvlockupview.json": {
       "file_path": "documentation/TVUIKit/tvlockupview.md",
-      "hash": "c2eec1852365cb7cde866ce1529dcf213f6ba8a8ec9ac70e19a42482f924a9a0"
+      "hash": "5500848ed93c9bddb5c2c96fd94794a438c69e099d897a4a94f6bc79515379ed"
     },
     "https://developer.apple.com/tutorials/data/documentation/tvuikit/tvlockupview/contentsize.json": {
       "file_path": "documentation/TVUIKit/tvlockupview/contentsize.md",
@@ -1302,7 +1302,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/tvuikit/tvmonogramview.json": {
       "file_path": "documentation/TVUIKit/tvmonogramview.md",
-      "hash": "9e1d070c90f47cc383908386978ca4276f58852ec0e2830046fd0c40c29c9f6c"
+      "hash": "a38f4603acb356b54cc6570f2b2a29be32be10faecf5e062f7e586f19451cbdb"
     },
     "https://developer.apple.com/tutorials/data/documentation/tvuikit/tvmonogramview/image.json": {
       "file_path": "documentation/TVUIKit/tvmonogramview/image.md",

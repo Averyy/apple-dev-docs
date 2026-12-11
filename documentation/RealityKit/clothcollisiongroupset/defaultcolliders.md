@@ -9,6 +9,8 @@ Default option reserved for colliders.
 **Availability**:
 - iOS 27.0+
 - iPadOS 27.0+
+- Mac Catalyst 27.0+
+- macOS 27.0+
 - visionOS 27.0+
 
 ## Declaration
@@ -24,6 +26,8 @@ All colliders have their [`groups`](../clothcollisionfilter/groups.md) set to th
 ## See Also
 
 ### Accessing default groups
+- [static let all: ClothCollisionGroupSet](./all.md)
+  Option that includes all groups.
 - [static let defaultBodies: ClothCollisionGroupSet](./defaultbodies.md)
   Default option reserved for cloth bodies.
 

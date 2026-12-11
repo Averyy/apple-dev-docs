@@ -138,7 +138,7 @@
     },
     "https://developer.apple.com/documentation/mapkit/map": {
       "file_path": "documentation/MapKit/map.md",
-      "hash": "09030bea318b31113d98997b0fc246be02e1b70ae83f8d91a591a4ca5b396d4f"
+      "hash": "c481be14c5dea92eaa9502eee4ec41d8cc57f038fffdc9a565bf43b2e842a0b6"
     },
     "https://developer.apple.com/documentation/mapkit/map/init(bounds:interactionmodes:scope:)": {
       "file_path": "documentation/MapKit/map/init(bounds,interactionmodes,scope).md",
@@ -498,7 +498,7 @@
     },
     "https://developer.apple.com/documentation/mapkit/mapcontentview": {
       "file_path": "documentation/MapKit/mapcontentview.md",
-      "hash": "957883325977dde7e1094696c5ebc0f171316049070543c7c92edce8b222edfd"
+      "hash": "d83ceb50f0d86477644ab9ec295483481b290a52ea45be0ce5000c067031820f"
     },
     "https://developer.apple.com/documentation/mapkit/mapfeature": {
       "file_path": "documentation/MapKit/mapfeature.md",
@@ -746,7 +746,7 @@
     },
     "https://developer.apple.com/documentation/mapkit/mapreader": {
       "file_path": "documentation/MapKit/mapreader.md",
-      "hash": "145491dae363a08fe2a0e897c6453e5336fc64d3cc6170657b0670d3ba62aec6"
+      "hash": "928b948f02a9a1f928c839b48402b1e1309a50bdcf6e7e6c2522da626e8efdc8"
     },
     "https://developer.apple.com/documentation/mapkit/mapreader/init(content:)": {
       "file_path": "documentation/MapKit/mapreader/init(content).md",
@@ -3990,7 +3990,7 @@
     },
     "https://developer.apple.com/documentation/mapkit/mkoverlayview": {
       "file_path": "documentation/MapKit/mkoverlayview.md",
-      "hash": "1ef511f31b47284930e5ec4481a29817c8eb7dc4899138f488f382b3bb86317c"
+      "hash": "8f0e2e60ab0d5459d26d36f0ef3f464417e1dd2bb9812408ff244c84121d6a6f"
     },
     "https://developer.apple.com/documentation/mapkit/mkoverlayview/candrawmaprect:zoomscale:": {
       "file_path": "documentation/MapKit/mkoverlayview/candrawmaprect_zoomscale_.md",
@@ -5318,7 +5318,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkit/map.json": {
       "file_path": "documentation/MapKit/map.md",
-      "hash": "09030bea318b31113d98997b0fc246be02e1b70ae83f8d91a591a4ca5b396d4f"
+      "hash": "c481be14c5dea92eaa9502eee4ec41d8cc57f038fffdc9a565bf43b2e842a0b6"
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkit/map/init(bounds:interactionmodes:scope:).json": {
       "file_path": "documentation/MapKit/map/init(bounds,interactionmodes,scope).md",
@@ -5678,7 +5678,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkit/mapcontentview.json": {
       "file_path": "documentation/MapKit/mapcontentview.md",
-      "hash": "957883325977dde7e1094696c5ebc0f171316049070543c7c92edce8b222edfd"
+      "hash": "d83ceb50f0d86477644ab9ec295483481b290a52ea45be0ce5000c067031820f"
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkit/mapfeature.json": {
       "file_path": "documentation/MapKit/mapfeature.md",
@@ -5926,7 +5926,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkit/mapreader.json": {
       "file_path": "documentation/MapKit/mapreader.md",
-      "hash": "145491dae363a08fe2a0e897c6453e5336fc64d3cc6170657b0670d3ba62aec6"
+      "hash": "928b948f02a9a1f928c839b48402b1e1309a50bdcf6e7e6c2522da626e8efdc8"
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkit/mapreader/init(content:).json": {
       "file_path": "documentation/MapKit/mapreader/init(content).md",
@@ -9170,7 +9170,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkit/mkoverlayview.json": {
       "file_path": "documentation/MapKit/mkoverlayview.md",
-      "hash": "1ef511f31b47284930e5ec4481a29817c8eb7dc4899138f488f382b3bb86317c"
+      "hash": "8f0e2e60ab0d5459d26d36f0ef3f464417e1dd2bb9812408ff244c84121d6a6f"
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkit/mkoverlayview/candrawmaprect:zoomscale:.json": {
       "file_path": "documentation/MapKit/mkoverlayview/candrawmaprect_zoomscale_.md",

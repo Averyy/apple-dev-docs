@@ -9,9 +9,11 @@ Test apps on your own devices that you register in your developer account.
 
 Before collecting feedback from beta testers using TestFlight, you can distribute builds to a limited set of testers on known devices without having to go through beta app review.
 
-First, use either Xcode or your [developer account](https://developer.apple.com/programs/) to register the devices that you want to test with. Consider that your team has a limited number of devices per product family per year for both development and testing. Then archive and export your app for distribution.
+First, use either Xcode or your [developer account](https://developer.apple.com/programs/) to register the devices that you want to test with. Consider that your team has a limited number of devices per product family per year for both development and testing. To restrict your team’s ability to register devices and create App IDs, see [Automatic Signing Controls](https://developer.apple.com/help/account/access/automatic-signing-controls).
 
-Alternatively, distribute your app to testers using TestFlight. For more information, see [Distributing your app for beta testing and releases](./distributing-your-app-for-beta-testing-and-releases.md).
+Then archive and export your app for distribution. To create an archive of the version you want to distribute, see [Creating an archive of your app](./creating-an-archive-of-your-app.md).
+
+To distribute your app to testers using TestFlight instead, see [Distributing your app for beta testing and releases](./distributing-your-app-for-beta-testing-and-releases.md).
 
 ## Register devices automatically in Xcode
 
@@ -33,14 +35,6 @@ Then upload a file containing the device names and identifiers to your developer
 
 For more information on managing your devices, including disabling devices you no longer use, see [Devices overview](https://developer.apple.com/help/account/devices/devices-overview) in Developer Account Help.
 
-## Create an app archive
-
-In the project window, choose a target and a run destination from the Scheme toolbar menu. Choose Product > Archive to build the target. Xcode then displays the archive in the Archives organizer. If you select a simulator for your run destination, Xcode builds an archive matching the build-only device type for that simulator.
-
-![A screenshot of the Archives organizer showing an archive selected and Distribute App button.](https://developer.apple.com/tutorials/images/com.apple.Xcode/distributing-apps-archives-organizer@2x.png)
-
-> **Note**: For an app built with Mac Catalyst, create separate archives for the iPad and Mac Catalyst builds. When creating the archive for the Mac Catalyst build, choose the run destination that includes Mac Catalyst in its name. For an app built with Designed for iPad, create a single archive using iPad as the run destination or any run destination that includes Designed for iPad in its name. These run destinations produce the same archive.
-
 ## Export the app archive
 
 In the Archives organizer, export a version of the app to distribute to testers:
@@ -49,6 +43,8 @@ In the Archives organizer, export a version of the app to distribute to testers:
 2. Select Release Testing or Debugging as the method of distribution and then click Distribute.
 3. Review the build details in the next sheet and click Export.
 4. Select a location to save the exported app and click Export.
+
+![A screenshot of the “Select a method for distribution” sheet in the Archives organizer showing the Release Testing method selected and the Distribute button below.](https://developer.apple.com/tutorials/images/com.apple.Xcode/select-export-distribution-method@2x.png)
 
 Xcode creates a folder that contains a few files. For iOS, iPadOS, tvOS, visionOS, or watchOS apps, the folder contains the iOS Package Archive file (with an `.ipa` extension). For macOS apps, it contains the app bundle.
 
@@ -75,11 +71,13 @@ Then choose your custom provisioning profile when you export your archive for di
   Give users even more confidence in your macOS software by submitting it to Apple for notarization.
 ### Distribution and release
 - [Distributing your app for beta testing and releases](./distributing-your-app-for-beta-testing-and-releases.md)
-  Release your app to beta testers and users.
+  Upload your archive using Xcode, share it with testers through TestFlight, and submit it to App Review.
 - [Locating device identifiers](./locating-device-identifiers.md)
   Get the unique identifier for a device before registering it in your developer account.
 - [Packaging Mac software for distribution](./packaging-mac-software-for-distribution.md)
   Build a zip archive, disk image, or installer package for distributing your Mac software.
+- [Customizing your distribution method](./customizing-your-distribution-method.md)
+  Manage distribution settings yourself instead of choosing presets with common configurations.
 
 
 ---

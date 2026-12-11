@@ -7,7 +7,7 @@
 The relationship between a webhook delivery and its event.
 
 **Availability**:
-- Apple Business API 2.8+
+- Apple Business API 2.9+
 
 ## Declaration
 

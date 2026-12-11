@@ -7,6 +7,7 @@
 The authorization states for a type of ARKit data.
 
 **Availability**:
+- macOS
 - visionOS
 
 ## Declaration

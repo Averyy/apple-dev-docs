@@ -7,7 +7,7 @@
 The common attributes for all audit events.
 
 **Availability**:
-- Apple Business API 2.8+
+- Apple Business API 2.9+
 
 ## Declaration
 

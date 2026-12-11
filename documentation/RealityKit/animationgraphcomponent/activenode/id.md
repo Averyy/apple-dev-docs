@@ -24,6 +24,8 @@ var id: Int { get }
 ## See Also
 
 ### Inspecting the active node
+- [var name: String](./name.md)
+  The author-supplied name of the node from the graph definition.
 - [var wasReset: Bool](./wasreset.md)
   A Boolean value that indicates whether the node was reset during the last evaluation tick.
 

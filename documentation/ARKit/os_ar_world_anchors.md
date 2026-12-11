@@ -7,6 +7,7 @@
 A collection of world anchors.
 
 **Availability**:
+- macOS
 - visionOS
 
 ## Declaration

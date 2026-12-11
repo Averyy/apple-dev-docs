@@ -23,7 +23,7 @@ case unknown
 - [AccessoryTransportSession.Error.unsupported](./unsupported.md)
   An error that indicates a client-provided value or operation isn’t supported.
 - [AccessoryTransportSession.Error.unavailable](./unavailable.md)
-  An error that indicates the feature isn’t available on the device.
+  An error that indicates the system can’t run the feature on the device.
 
 
 ---

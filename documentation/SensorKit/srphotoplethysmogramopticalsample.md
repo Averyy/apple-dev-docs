@@ -25,19 +25,19 @@ class SRPhotoplethysmogramOpticalSample
 
 To get the PPG waveform, use the [`normalizedReflectance`](./srphotoplethysmogramopticalsample/normalizedreflectance-9aidm.md) property. Apple Watch uses an arrangement of emitters and photodiodes to measure the PPG waveform.
 
-### Interpret second-generation PPG sensors data
+## Interpret second-generation PPG sensors data
 
 Second-generation optical heart sensors, in Apple Watch 4, 5, SE 3 and SE models, use green or infrared (IR) LED lights paired with light-sensitive photodiodes.
 
 ![LED setup for Apple Watch 4, 5, SE 3, and SE models showing the location of the infrared LED lights.](https://developer.apple.com/tutorials/images/com.apple.sensorkit/ppg-sensros-2@2x.png)
 
-The active photodiode’s indices show which photodiode or combination of photodiodes the Apple Watch uses. The light-sensitive photodiodes have different arrangements between the Apple Watch models:
+The active photodiode’s indices show which photodiode or combination of photodiodes Apple Watch uses. The light-sensitive photodiodes have different arrangements between the Apple Watch models:
 
 ![The photodiode layouts for the Apple Watch 4, 5, and SE models.](https://developer.apple.com/tutorials/images/com.apple.sensorkit/ppg-sensros-1b@2x.png)
 
 ![The photodiode layout for the Apple Watch SE 3 Model](https://developer.apple.com/tutorials/images/com.apple.sensorkit/ppg-sensros-1a@2x.png)
 
-For the second-generation sensors, the mapping of the optical heart sensor (SE, Series 4 and 5) emitter is:
+For the second-generation sensors, the mapping of the optical heart sensor (Apple Watch SE, Apple Watch Series 4, and Apple Watch Series 5) emitter is:
 
 | Emitter index | LED arrangement |
 | --- | --- |
@@ -48,13 +48,15 @@ For the second-generation sensors, the mapping of the optical heart sensor (SE, 
 | 4 | 4, Green (525 nm) |
 | 5 | 5, Green (525 nm) |
 
-### Interpret third-generation PPG sensors
+## Interpret third-generation PPG sensors
 
-Third-generation optical heart sensor, in Apple Watch Series 6 and later, plus Apple Watch Ultra and Ultra 2, use an additional red LED with a different arrangement of emitters and photodiodes than the second-generation PPG sensors. The active photodiodes indices show which photodiode or combination of photodiodes the Apple Watch uses.
+Third-generation optical heart sensor, in Apple Watch Series 6 and later, plus Apple Watch Ultra and Apple Watch Ultra 2, use an additional red LED with a different arrangement of emitters and photodiodes than the second-generation PPG sensors. The active photodiode indices show which photodiode or combination of photodiodes Apple Watch uses.
 
-![Two diagrams of Apple Series 6 and later, plus Apple Watch Ultra and Ultra 2, that show the location of the emitters and photodiodes.](https://developer.apple.com/tutorials/images/com.apple.sensorkit/media-4403033@2x.png)
+![The back of an Apple Watch showing the location of 13 emitters. Emitters 0 through 4 are infrared, emitters 5 through 8 are red, and emitters 9 through 12 are green.](https://developer.apple.com/tutorials/images/com.apple.sensorkit/sensorkit-photoplethysmogram-figure-third-gen-1@2x.png)
 
-For the third-generation sensors, the mapping of the optical heart sensor (Series 6, 7, 8, 9, Ultra, and Ultra 2) emitter is:
+![The back of an Apple Watch showing the location of photodiodes 0 through 3.](https://developer.apple.com/tutorials/images/com.apple.sensorkit/sensorkit-photoplethysmogram-figure-third-gen-2@2x.png)
+
+For the third-generation sensors, the mapping of the optical heart sensor (Apple Watch Series 6, Apple Watch Series 7, Apple Watch Series 8, Apple Watch Series 9, Apple Watch Ultra, and Apple Watch Ultra 2) emitter is:
 
 | Emitter index | LED arrangement |
 | --- | --- |
@@ -71,6 +73,31 @@ For the third-generation sensors, the mapping of the optical heart sensor (Serie
 | 10 | 10, Green (525 nm) |
 | 11 | 11, Green (525 nm) |
 | 12 | 12, Green (525 nm) |
+
+## Interpret fourth-generation PPG sensors
+
+Fourth-generation optical heart sensors, in Apple Watch Series 12 and Apple Watch Ultra 4, use 12 emitters and 8 photodiodes. The emitters are infrared, red, and green LEDs. The active photodiode indices show which photodiode or combination of photodiodes Apple Watch uses.
+
+![The back of an Apple Watch showing the location of 12 emitters. Emitters 0 through 3 are infrared, emitters 4 through 7 are red, and emitters 8 through 11 are green.](https://developer.apple.com/tutorials/images/com.apple.sensorkit/sensorkit-photoplethysmogram-fourth-generation-PPG-sensors@2x.png)
+
+![The back of an Apple Watch showing the location of photodiodes 0 through 7, arranged in a ring.](https://developer.apple.com/tutorials/images/com.apple.sensorkit/sensorkit-photoplethysmogram-fourth-generation-PPG-sensors-2@2x.png)
+
+For the fourth-generation sensors, the mapping of the optical heart sensor (Apple Watch Series 12 and Apple Watch Ultra 4) emitter is:
+
+| Emitter index | LED arrangement (diagram) |
+| --- | --- |
+| 0 | 0, Infrared (850 nm) |
+| 1 | 1, Infrared (850 nm) |
+| 2 | 2, Infrared (850 nm) |
+| 3 | 3, Infrared (850 nm) |
+| 5 | 4, Red (660 nm) |
+| 6 | 5, Red (660 nm) |
+| 7 | 6, Red (660 nm) |
+| 8 | 7, Red (660 nm) |
+| 9 | 8, Green (525 nm) |
+| 10 | 9, Green (525 nm) |
+| 11 | 10, Green (525 nm) |
+| 12 | 11, Green (525 nm) |
 
 ## Topics
 

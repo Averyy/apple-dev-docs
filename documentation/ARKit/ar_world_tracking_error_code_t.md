@@ -7,6 +7,7 @@
 The error codes for errors that world tracking providers throw.
 
 **Availability**:
+- macOS
 - visionOS
 
 ## Declaration

@@ -9,6 +9,8 @@ The number of vertices in the mesh.
 **Availability**:
 - iOS 27.0+
 - iPadOS 27.0+
+- Mac Catalyst 27.0+
+- macOS 27.0+
 - visionOS 27.0+
 
 ## Declaration
@@ -20,6 +22,8 @@ final var vertexCount: Int { get }
 ## See Also
 
 ### Accessing vertex data
+- [var indexCount: Int](./indexcount.md)
+  The number of indices in the mesh.
 - [func position(at: UInt32) -> SIMD3<Float>](./position%28at%29.md)
   Returns the position of the vertex at the given index.
 - [func withPositions<Result>((Span<SIMD3<Float>>) -> Result) -> Result](./withpositions%28_%29.md)

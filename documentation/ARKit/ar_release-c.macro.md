@@ -5,6 +5,7 @@
 **Role**: Macro
 
 **Availability**:
+- macOS
 - visionOS
 
 ## Declaration

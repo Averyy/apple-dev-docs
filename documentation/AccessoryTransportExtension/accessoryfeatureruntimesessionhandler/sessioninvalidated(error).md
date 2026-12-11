@@ -18,7 +18,7 @@ func sessionInvalidated(error: (any Error)?)
 
 ## Discussion
 
-The framework throws [`AccessoryTransportSession.Error.unavailable`](../accessorytransportsession/error/unavailable.md) if the device loses feature eligibility as the session runs. Release any references to the session when the system calls this method.
+The system passes [`AccessoryTransportSession.Error.unavailable`](../accessorytransportsession/error/unavailable.md) if the device loses feature eligibility while the session runs. For an [`AccessoryGPUWorker`](../accessorygpuworker.md) session, the system passes the same error when it rejects the session during activation and when the session reaches its three-minute limit. Release any references to the session when the system calls this method.
 
 ## Parameters
 

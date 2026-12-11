@@ -7,6 +7,7 @@
 Result of an authorization request.
 
 **Availability**:
+- macOS
 - visionOS
 
 ## Declaration

@@ -7,6 +7,7 @@
 An anchor representing the device’s position and orientation.
 
 **Availability**:
+- macOS
 - visionOS
 
 ## Declaration

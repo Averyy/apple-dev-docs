@@ -6,7 +6,7 @@
     },
     "https://developer.apple.com/documentation/apple-school-and-business-manager-api/apple-school-manager-and-apple-business-api-changelog": {
       "file_path": "documentation/apple-school-and-business-manager-api/apple-school-manager-and-apple-business-api-changelog.md",
-      "hash": "c53501d61bd962d6478e4b8df6d081d5eb10caa53c6dedd34166fb7873baab2f"
+      "hash": "9a24ada0e9223b28177792cbc06286653b97330953679522fec01393111bec50"
     },
     "https://developer.apple.com/documentation/apple-school-and-business-manager-api/implementing-oauth-for-the-apple-school-manager-and-apple-business-api": {
       "file_path": "documentation/apple-school-and-business-manager-api/implementing-oauth-for-the-apple-school-manager-and-apple-business-api.md",
@@ -22,7 +22,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-school-and-business-manager-api/apple-school-manager-and-apple-business-api-changelog.json": {
       "file_path": "documentation/apple-school-and-business-manager-api/apple-school-manager-and-apple-business-api-changelog.md",
-      "hash": "c53501d61bd962d6478e4b8df6d081d5eb10caa53c6dedd34166fb7873baab2f"
+      "hash": "9a24ada0e9223b28177792cbc06286653b97330953679522fec01393111bec50"
     },
     "https://developer.apple.com/tutorials/data/documentation/apple-school-and-business-manager-api/implementing-oauth-for-the-apple-school-manager-and-apple-business-api.json": {
       "file_path": "documentation/apple-school-and-business-manager-api/implementing-oauth-for-the-apple-school-manager-and-apple-business-api.md",
@@ -39,16 +39,15 @@
       "appleschoolmanagerapi": {}
     },
     "gone_links": [
-      "https://developer.apple.com/documentation/applebusinessapi/get-all-user-ids-for-an-organizationalunit"
+      "https://developer.apple.com/documentation/apple-school-and-business-manager-api/implementing-oauth-for-the-apple-school-and-business-manager-api",
+      "https://developer.apple.com/documentation/appleschoolmanagerapi/get-all-apple-care-coverage-for-an-orgdevice"
     ],
     "render": {
       "version": 4
     },
     "text_links": {
       "https://developer.apple.com/tutorials/data/documentation/apple-school-and-business-manager-api/apple-school-manager-and-apple-business-api-changelog.json": [
-        "https://developer.apple.com/documentation/apple-school-and-business-manager-api/implementing-oauth-for-the-apple-school-and-business-manager-api",
-        "https://developer.apple.com/documentation/applebusinessapi/understanding-apple-business-api-webhook-events",
-        "https://developer.apple.com/documentation/appleschoolmanagerapi/get-all-apple-care-coverage-for-an-orgdevice"
+        "https://developer.apple.com/documentation/applebusinessapi/get-all-user-ids-for-an-organizationalunit"
       ]
     },
     "total_pages": 8

@@ -338,7 +338,7 @@
     },
     "https://developer.apple.com/documentation/updates/wwdc2023": {
       "file_path": "documentation/Updates/wwdc2023.md",
-      "hash": "82e6228027322c94afb1c4bf9f36ef33ac2cad97de211364a4c3357f57396d3c"
+      "hash": "fcd65b96c8dfdf66046c53a9cb680bedebd0df0fd26cd63613966c17d13d45c7"
     },
     "https://developer.apple.com/documentation/updates/wwdc2024": {
       "file_path": "documentation/Updates/wwdc2024.md",
@@ -350,7 +350,7 @@
     },
     "https://developer.apple.com/documentation/updates/xcode": {
       "file_path": "documentation/Updates/xcode.md",
-      "hash": "60eea0e212f60953300672ace081096551fff3c3c2da388849ee66fa96c294a2"
+      "hash": "2ffa625875f448496e7bb8df07889d4d1091f6ff2a6547705ae3facbe56c40fe"
     },
     "https://developer.apple.com/documentation/updates/xcuiautomation": {
       "file_path": "documentation/Updates/xcuiautomation.md",
@@ -698,7 +698,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/updates/wwdc2023.json": {
       "file_path": "documentation/Updates/wwdc2023.md",
-      "hash": "82e6228027322c94afb1c4bf9f36ef33ac2cad97de211364a4c3357f57396d3c"
+      "hash": "fcd65b96c8dfdf66046c53a9cb680bedebd0df0fd26cd63613966c17d13d45c7"
     },
     "https://developer.apple.com/tutorials/data/documentation/updates/wwdc2024.json": {
       "file_path": "documentation/Updates/wwdc2024.md",
@@ -710,7 +710,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/updates/xcode.json": {
       "file_path": "documentation/Updates/xcode.md",
-      "hash": "60eea0e212f60953300672ace081096551fff3c3c2da388849ee66fa96c294a2"
+      "hash": "2ffa625875f448496e7bb8df07889d4d1091f6ff2a6547705ae3facbe56c40fe"
     },
     "https://developer.apple.com/tutorials/data/documentation/updates/xcuiautomation.json": {
       "file_path": "documentation/Updates/xcuiautomation.md",

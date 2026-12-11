@@ -510,11 +510,11 @@
     },
     "https://developer.apple.com/documentation/livecommunicationkit/liveassistance": {
       "file_path": "documentation/LiveCommunicationKit/liveassistance.md",
-      "hash": "d9b6db56c7012f42c80876292ece493bea2277e76e1fc5db89ddd598aa6bb1df"
+      "hash": "fb7b8ac97ff19b86f024e094143abdf5bb9d339681676e166ea7541d675cf50e"
     },
     "https://developer.apple.com/documentation/livecommunicationkit/liveassistance/containerapplaunchactivitytype": {
       "file_path": "documentation/LiveCommunicationKit/liveassistance/containerapplaunchactivitytype.md",
-      "hash": "1e48e6b0246de3a017cb735618db6e7edb3d7b7e6d40e01868ce040a620edcdd"
+      "hash": "54b54cac8fc2f137e296a805b99d0deb49f77162478b130e2f89513e8bd3f26a"
     },
     "https://developer.apple.com/documentation/livecommunicationkit/liveassistance/containerapplaunchreasonkey": {
       "file_path": "documentation/LiveCommunicationKit/liveassistance/containerapplaunchreasonkey.md",
@@ -530,7 +530,7 @@
     },
     "https://developer.apple.com/documentation/livecommunicationkit/liveassistance/returntocall(requestid:)": {
       "file_path": "documentation/LiveCommunicationKit/liveassistance/returntocall(requestid).md",
-      "hash": "27209f7014150ee341385f4c9e71e7f1a5e2062736a641f4f6b6561543df2ef6"
+      "hash": "a352987b3c24f141ee59c008723bf68e4f647a38c0b9fd3fd4a9b07bc0572639"
     },
     "https://developer.apple.com/documentation/livecommunicationkit/liveassistancecaptioning": {
       "file_path": "documentation/LiveCommunicationKit/liveassistancecaptioning.md",
@@ -1294,11 +1294,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/livecommunicationkit/liveassistance.json": {
       "file_path": "documentation/LiveCommunicationKit/liveassistance.md",
-      "hash": "d9b6db56c7012f42c80876292ece493bea2277e76e1fc5db89ddd598aa6bb1df"
+      "hash": "fb7b8ac97ff19b86f024e094143abdf5bb9d339681676e166ea7541d675cf50e"
     },
     "https://developer.apple.com/tutorials/data/documentation/livecommunicationkit/liveassistance/containerapplaunchactivitytype.json": {
       "file_path": "documentation/LiveCommunicationKit/liveassistance/containerapplaunchactivitytype.md",
-      "hash": "1e48e6b0246de3a017cb735618db6e7edb3d7b7e6d40e01868ce040a620edcdd"
+      "hash": "54b54cac8fc2f137e296a805b99d0deb49f77162478b130e2f89513e8bd3f26a"
     },
     "https://developer.apple.com/tutorials/data/documentation/livecommunicationkit/liveassistance/containerapplaunchreasonkey.json": {
       "file_path": "documentation/LiveCommunicationKit/liveassistance/containerapplaunchreasonkey.md",
@@ -1314,7 +1314,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/livecommunicationkit/liveassistance/returntocall(requestid:).json": {
       "file_path": "documentation/LiveCommunicationKit/liveassistance/returntocall(requestid).md",
-      "hash": "27209f7014150ee341385f4c9e71e7f1a5e2062736a641f4f6b6561543df2ef6"
+      "hash": "a352987b3c24f141ee59c008723bf68e4f647a38c0b9fd3fd4a9b07bc0572639"
     },
     "https://developer.apple.com/tutorials/data/documentation/livecommunicationkit/liveassistancecaptioning.json": {
       "file_path": "documentation/LiveCommunicationKit/liveassistancecaptioning.md",

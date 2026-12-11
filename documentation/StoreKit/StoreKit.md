@@ -89,7 +89,7 @@ The StoreKit framework also provides functionality for [External Purchase](./ext
 - [Supporting subscription offer codes in your app](./supporting-subscription-offer-codes-in-your-app.md)
   Provide subscription service for customers who redeem offer codes through the App Store or within your app.
 - [Using StoreKit in Unity](./using-storekit-in-unity.md)
-  Provide in-app purchases in Unity-based games using C#.
+  Provide Apple In-App Purchases in Unity-based games using C#.
 ### Structures
 - [struct RedeemOption](./redeemoption.md)
   An option that customizes the behavior of an offer code redemption.

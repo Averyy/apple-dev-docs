@@ -7,6 +7,7 @@
 An anchor that can gain and lose its tracking state over the course of a session.
 
 **Availability**:
+- macOS
 - visionOS
 
 ## Declaration

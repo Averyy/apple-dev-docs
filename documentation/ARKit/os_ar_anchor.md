@@ -7,6 +7,7 @@
 The identity, location, and orientation of an object in world space.
 
 **Availability**:
+- macOS
 - visionOS
 
 ## Declaration

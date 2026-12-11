@@ -23,6 +23,16 @@ struct AccessoryWorker
 
 An *accessory worker* exchanges information with your accessory in the background, without waiting for a person to open your app. Create an instance of this structure in the `extensionPoint` of your [`AccessoryDataProvider`](./accessorydataprovider.md) extension, and open sessions from your transport extension with [`makeFeatureSession(_:)`](./accessorytransportsession/makefeaturesession%28_%29.md) in response to events from your accessory. Your app defines the data format, and the Accessory Transport Extension framework treats the data as opaque, with no additional encryption. Enroll the feature for each accessory with [`requestAuthorization(for:)`](./accessoryworker/requestauthorization%28for%29.md). For more information, see [Sending data to an accessory in the background](./sending-data-to-an-accessory-in-the-background.md).
 
+> ❗ **Important**: Don’t use `AccessoryWorker` for tasks unrelated to servicing your app’s connected accessory.
+
+## Run tasks within system constraints
+
+Each accessory worker task is one feature session. Your app’s extension can run as many tasks as it needs because the system doesn’t throttle accessory worker tasks, cap their number, or limit how long each task runs. Stop each task as soon as its work finishes to protect the device’s resources and battery life.
+
+The system applies memory and thermal constraints to accessory worker tasks, and can pause or stop a task when the device is under pressure. Build your extension to tolerate interruptions.
+
+> **Note**: Use [`AccessoryGPUWorker`](./accessorygpuworker.md) for intensive tasks. The system applies separate limits to GPU worker tasks. When another app shares your accessory, the system applies that app’s limits independently of yours.
+
 ## Topics
 
 ### Handling data-provider sessions

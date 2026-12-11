@@ -10,7 +10,7 @@ Creates an expectation with custom observation options that a KVO change fulfill
 - iOS - Deprecated in 17.0
 - iPadOS - Deprecated in 17.0
 - Mac Catalyst - Deprecated in 17.0
-- macOS - Deprecated in 27.0
+- macOS - Deprecated in 14.0
 - tvOS - Deprecated in 17.0
 - visionOS - Deprecated in 1.0
 - watchOS - Deprecated in 26.0

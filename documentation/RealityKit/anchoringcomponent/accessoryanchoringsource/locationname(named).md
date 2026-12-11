@@ -13,6 +13,14 @@
 func locationName(named: String) -> AnchoringComponent.AccessoryLocation?
 ```
 
+## See Also
+
+### Inspecting the accessory
+- [var underlyingAccessory: Accessory?](./underlyingaccessory.md)
+  A reference to the root accessory object.
+- [var accessoryLocations: [AnchoringComponent.AccessoryLocation]](./accessorylocations.md)
+  The list of anchor-able locations for this accessory.
+
 
 ---
 

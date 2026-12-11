@@ -7,6 +7,7 @@
 Gets the current status of data coming from a data provider.
 
 **Availability**:
+- macOS 26.0+
 - visionOS 1.0+
 
 ## Declaration

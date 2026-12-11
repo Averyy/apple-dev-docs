@@ -7,7 +7,7 @@
 Attributes that describe the webhook you’re creating.
 
 **Availability**:
-- Apple Business API 2.8+
+- Apple Business API 2.9+
 
 ## Declaration
 

@@ -9,6 +9,8 @@ Whether the speed of cloth bodies should be limited to improve self-collision ro
 **Availability**:
 - iOS 27.0+
 - iPadOS 27.0+
+- Mac Catalyst 27.0+
+- macOS 27.0+
 - visionOS 27.0+
 
 ## Declaration
@@ -26,7 +28,6 @@ When enabled, the simulation limits particle displacement per time step to reduc
 ### Accessing speed limits
 - [static var unlimited: ClothSimulationComponent.SpeedLimit](./speedlimit-swift.struct/unlimited.md)
   No speed limit, cloth bodies can move at arbitrarily fast speeds.
-### Type Properties
 - [static var automatic: ClothSimulationComponent.SpeedLimit](./speedlimit-swift.struct/automatic.md)
   Automatically configured speed limit, which limits particle displacement per time step to reduce self-collision tunneling. The limit is proportionate to the particle density of the simulation; a higher density produces a more aggressive speed cap.
 

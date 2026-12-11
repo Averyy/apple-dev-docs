@@ -26,6 +26,9 @@ Use this type to read the current playback position of an animation clip the gra
 
 ## Topics
 
+### Identifying the node
+- [let name: String](./activeclipnode/name.md)
+  The author-supplied name of the node from the graph definition.
 ### Inspecting playback state
 - [let id: Int](./activeclipnode/id.md)
   The unique identifier of the node within the compiled graph.
@@ -33,9 +36,6 @@ Use this type to read the current playback position of an animation clip the gra
   The current playback cycle of the clip.
 - [var wasReset: Bool](./activeclipnode/wasreset.md)
   A Boolean value that indicates whether the node was reset during the last evaluation tick.
-### Instance Properties
-- [let name: String](./activeclipnode/name.md)
-  The author-supplied name of the node from the graph definition.
 
 ## Relationships
 

@@ -7,6 +7,7 @@
 Gets the error code associated with an error.
 
 **Availability**:
+- macOS 26.0+
 - visionOS 1.0+
 
 ## Declaration

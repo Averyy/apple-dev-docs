@@ -9,6 +9,7 @@ A set of methods for converting between different frames of reference on a scree
 **Availability**:
 - iOS
 - iPadOS
+- Mac Catalyst
 - tvOS
 - visionOS
 - watchOS

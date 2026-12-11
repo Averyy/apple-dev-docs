@@ -25,7 +25,6 @@ struct ObjectAnchoringSource
 ### Creating an object anchoring source
 - [init(referenceObject: Data)](./objectanchoringsource/init%28referenceobject%29.md)
   Creates the object anchoring source by reference object file data.
-### Initializers
 - [init(URL)](./objectanchoringsource/init%28_%29.md)
   Creates the object anchoring source by reference object file URL.
 - [init(group: String, name: String)](./objectanchoringsource/init%28group,name%29.md)

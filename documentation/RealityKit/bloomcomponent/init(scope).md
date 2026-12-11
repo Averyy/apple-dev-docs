@@ -24,6 +24,12 @@ init(scope: BloomComponent.BloomScope = .unbounded)
 
 - `scope`: The bloom scope. Defaults to [`unbounded`](./bloomscope/unbounded.md).
 
+## See Also
+
+### Creating a bloom component
+- [init()](./init%28%29.md)
+  Creates a Bloom Component.
+
 
 ---
 

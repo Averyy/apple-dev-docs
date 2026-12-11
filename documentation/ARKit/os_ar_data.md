@@ -7,6 +7,7 @@
 A container for binary data.
 
 **Availability**:
+- macOS
 - visionOS
 
 ## Declaration

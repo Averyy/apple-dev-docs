@@ -7,6 +7,7 @@
 The device anchor query failed.
 
 **Availability**:
+- macOS
 - visionOS
 
 ## Declaration

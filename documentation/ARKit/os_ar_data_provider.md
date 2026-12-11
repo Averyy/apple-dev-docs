@@ -7,6 +7,7 @@
 A source of live data from ARKit.
 
 **Availability**:
+- macOS
 - visionOS
 
 ## Declaration

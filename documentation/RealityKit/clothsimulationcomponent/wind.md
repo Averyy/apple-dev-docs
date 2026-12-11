@@ -9,6 +9,8 @@ The wind force affecting all the cloth bodies in the simulation, in Newtons.
 **Availability**:
 - iOS 27.0+
 - iPadOS 27.0+
+- Mac Catalyst 27.0+
+- macOS 27.0+
 - visionOS 27.0+
 
 ## Declaration

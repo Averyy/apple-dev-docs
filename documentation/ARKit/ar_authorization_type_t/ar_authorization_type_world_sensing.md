@@ -7,6 +7,7 @@
 The authorization for access to plane detection, scene reconstruction, and image tracking.
 
 **Availability**:
+- macOS
 - visionOS
 
 ## Declaration

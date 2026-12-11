@@ -7,6 +7,7 @@
 Transforms are corrected to render over physical objects in passthrough displays.
 
 **Availability**:
+- macOS
 - visionOS
 
 ## Declaration

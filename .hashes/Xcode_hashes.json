@@ -78,7 +78,7 @@
     },
     "https://developer.apple.com/documentation/xcode/addressing-missing-framework-crashes": {
       "file_path": "documentation/Xcode/addressing-missing-framework-crashes.md",
-      "hash": "b755cf1d2efcf86b7e8961fba2d6df7bc4d3ca3abe344669a31d6dc4ee6fa258"
+      "hash": "5c5714fdac0b970d1efd275d3c3e62f0d58b4b91b2634070b31c36823fdf005a"
     },
     "https://developer.apple.com/documentation/xcode/addressing-watchdog-terminations": {
       "file_path": "documentation/Xcode/addressing-watchdog-terminations.md",
@@ -94,7 +94,7 @@
     },
     "https://developer.apple.com/documentation/xcode/analyzing-a-crash-report": {
       "file_path": "documentation/Xcode/analyzing-a-crash-report.md",
-      "hash": "e68739ed50a3c3ce63fc20fc6e68093c722fe932fe0c4f59f3d20740331d07d3"
+      "hash": "9a150885ab8079795a272636d618d063fc59d89a4634b89b9d3104050406e7e2"
     },
     "https://developer.apple.com/documentation/xcode/analyzing-apple-gpu-performance-using-a-visual-timeline": {
       "file_path": "documentation/Xcode/analyzing-apple-gpu-performance-using-a-visual-timeline.md",
@@ -194,7 +194,7 @@
     },
     "https://developer.apple.com/documentation/xcode/building-your-app-to-include-debugging-information": {
       "file_path": "documentation/Xcode/building-your-app-to-include-debugging-information.md",
-      "hash": "bf4afdd8342b6308f286eabc19d4a6297b305873d51416e132d1e129985eb2da"
+      "hash": "f9052ad0142528b9e015ab453941b12c1ae47092571e7cb15b47b2a97053695c"
     },
     "https://developer.apple.com/documentation/xcode/building-your-project-with-embedded-shader-sources": {
       "file_path": "documentation/Xcode/building-your-project-with-embedded-shader-sources.md",
@@ -206,7 +206,7 @@
     },
     "https://developer.apple.com/documentation/xcode/bundles-and-frameworks": {
       "file_path": "documentation/Xcode/bundles-and-frameworks.md",
-      "hash": "19457ed109a8b8c1be38cc46f3adc90ccefa84693d7dad69434709cccb18dccd"
+      "hash": "2db25e92cb04f7ac9bd35f9536339136922cfa0a2fb229f78a358c519e00ad93"
     },
     "https://developer.apple.com/documentation/xcode/bundling-resources-with-a-swift-package": {
       "file_path": "documentation/Xcode/bundling-resources-with-a-swift-package.md",
@@ -386,7 +386,7 @@
     },
     "https://developer.apple.com/documentation/xcode/configuring-your-project-to-use-mergeable-libraries": {
       "file_path": "documentation/Xcode/configuring-your-project-to-use-mergeable-libraries.md",
-      "hash": "b65c1d950b94ac8bc36191ca1a6ec2271e98a332855cff4acc24818ad5c3389e"
+      "hash": "0c3c547e0d2b626bc8efcda31beeec2bbe28e3650d5ea48d7ee373e1795c85e9"
     },
     "https://developer.apple.com/documentation/xcode/configuring-your-xcode-cloud-workflow-s-actions": {
       "file_path": "documentation/Xcode/configuring-your-xcode-cloud-workflow-s-actions.md",
@@ -428,9 +428,9 @@
       "file_path": "documentation/Xcode/connecting-xcode-cloud-to-slack.md",
       "hash": "c9fd3989792f8d9c338020e66cefc6b2240145b0fc6f71d455d0f7d3925d350c"
     },
-    "https://developer.apple.com/documentation/xcode/creating-a-multi-platform-binary-framework-bundle": {
-      "file_path": "documentation/Xcode/creating-a-multi-platform-binary-framework-bundle.md",
-      "hash": "73186c6568bfab0cbf798a4bafb3f8be79b2c8a8021058ee71457f86ba82e759"
+    "https://developer.apple.com/documentation/xcode/creating-a-multiplatform-binary-framework-bundle": {
+      "file_path": "documentation/Xcode/creating-a-multiplatform-binary-framework-bundle.md",
+      "hash": "76794b7be70884027bce3fb78bb153c54573c1d6293eaa3148f42138d4d68002"
     },
     "https://developer.apple.com/documentation/xcode/creating-a-spritekit-particle-emitter-in-xcode": {
       "file_path": "documentation/Xcode/creating-a-spritekit-particle-emitter-in-xcode.md",
@@ -442,11 +442,15 @@
     },
     "https://developer.apple.com/documentation/xcode/creating-a-static-framework": {
       "file_path": "documentation/Xcode/creating-a-static-framework.md",
-      "hash": "46171853638775673845ec7bd9fbe351bd2dfb8491dc9c477d48c740e2966d23"
+      "hash": "564a14122a6c1d864c279366a7ed4f0751b241b39ceca96a30c159e025fa8bee"
     },
     "https://developer.apple.com/documentation/xcode/creating-a-workflow-that-builds-your-app-for-distribution": {
       "file_path": "documentation/Xcode/creating-a-workflow-that-builds-your-app-for-distribution.md",
       "hash": "222f366dbd1c5808d44ac58929f87b12a5348d44750ecf4328732d2c207d3744"
+    },
+    "https://developer.apple.com/documentation/xcode/creating-an-archive-of-your-app": {
+      "file_path": "documentation/Xcode/creating-an-archive-of-your-app.md",
+      "hash": "86aea082709d5f583500cec2f21a944194ec61623d7519a47b77a626e4668dfb"
     },
     "https://developer.apple.com/documentation/xcode/creating-an-xcode-project-for-an-app": {
       "file_path": "documentation/Xcode/creating-an-xcode-project-for-an-app.md",
@@ -466,7 +470,7 @@
     },
     "https://developer.apple.com/documentation/xcode/creating-distribution-signed-code-for-the-mac": {
       "file_path": "documentation/Xcode/creating-distribution-signed-code-for-the-mac.md",
-      "hash": "20dc3cf2df87ce83595cd6d18ff8d3f475b7c1776289804e1a9e304975c4ba52"
+      "hash": "c1e78505d901d63bb8b6e10c80b5aabf625dd5f14d522ae4d555b7926f8f69f1"
     },
     "https://developer.apple.com/documentation/xcode/creating-enhanced-security-helper-extensions": {
       "file_path": "documentation/Xcode/creating-enhanced-security-helper-extensions.md",
@@ -495,6 +499,10 @@
     "https://developer.apple.com/documentation/xcode/customizing-the-build-schemes-for-a-project": {
       "file_path": "documentation/Xcode/customizing-the-build-schemes-for-a-project.md",
       "hash": "2687fb9590ac3cdc9f8eddbcf1c09539ebe4e2cadc2cffa8fc462afc2c3f9783"
+    },
+    "https://developer.apple.com/documentation/xcode/customizing-your-distribution-method": {
+      "file_path": "documentation/Xcode/customizing-your-distribution-method.md",
+      "hash": "05e220c0a3ab407a3f526b8f665d79b400baebaffa61288f7bc9da85e5979061"
     },
     "https://developer.apple.com/documentation/xcode/customizing-your-workspace-using-themes": {
       "file_path": "documentation/Xcode/customizing-your-workspace-using-themes.md",
@@ -570,11 +578,11 @@
     },
     "https://developer.apple.com/documentation/xcode/distributing-apps-to-your-development-devices": {
       "file_path": "documentation/Xcode/distributing-apps-to-your-development-devices.md",
-      "hash": "336f1e7b5eae5b82aac4a8bc78aefee0bc1cc15290a05e6c85ac3ce37a7bab86"
+      "hash": "ddb4990089990d59efb3624109899b4fc3b7c7af72dcf8c31ebda000ad52d322"
     },
     "https://developer.apple.com/documentation/xcode/distributing-binary-frameworks-as-swift-packages": {
       "file_path": "documentation/Xcode/distributing-binary-frameworks-as-swift-packages.md",
-      "hash": "d88d83ce16a8540d79089d17c869fcd4f5baa0e6927bef99180191bd6dc02931"
+      "hash": "6b2a74a8b415a96f2580428f106e244f84745779209315555411586c91c5e1d1"
     },
     "https://developer.apple.com/documentation/xcode/distributing-documentation-to-other-developers": {
       "file_path": "documentation/Xcode/distributing-documentation-to-other-developers.md",
@@ -582,7 +590,7 @@
     },
     "https://developer.apple.com/documentation/xcode/distributing-your-app-for-beta-testing-and-releases": {
       "file_path": "documentation/Xcode/distributing-your-app-for-beta-testing-and-releases.md",
-      "hash": "2d6164b2f8c37e976c2b7e6156a2707bd38881897c322eaca3841d34a5352b7e"
+      "hash": "041fc500ecd4ab8b0fb87c63766a755eb7849e847484f3efe5d339c0062ee012"
     },
     "https://developer.apple.com/documentation/xcode/distributing-your-xcode-cloud-builds-through-testflight": {
       "file_path": "documentation/Xcode/distributing-your-xcode-cloud-builds-through-testflight.md",
@@ -590,7 +598,7 @@
     },
     "https://developer.apple.com/documentation/xcode/distribution": {
       "file_path": "documentation/Xcode/distribution.md",
-      "hash": "fb63691d8ffb9ce1ba6694c065a812b5bb5d7e54ea2abcc452c3981094650a70"
+      "hash": "7b70328fdac727dea10f2d1fd32b0448426f0036b5daa3efc894a0f490c42487"
     },
     "https://developer.apple.com/documentation/xcode/division-by-zero": {
       "file_path": "documentation/Xcode/division-by-zero.md",
@@ -872,9 +880,13 @@
       "file_path": "documentation/Xcode/investigating-visual-artifacts.md",
       "hash": "bcb4c05984b4aab2d3527dbc80c8af863fbace084513da24e5bf90ff7ae4384b"
     },
+    "https://developer.apple.com/documentation/xcode/joining-the-apple-developer-program": {
+      "file_path": "documentation/Xcode/joining-the-apple-developer-program.md",
+      "hash": "56608a7ca03782ea1b14f3ec37f5770d48f564ecba95e2f29e26cab97f356e7f"
+    },
     "https://developer.apple.com/documentation/xcode/localization": {
       "file_path": "documentation/Xcode/localization.md",
-      "hash": "04f11128aec91963f214a350c1e0dc0bdea531376b95ef52517b42ff28bbd933"
+      "hash": "1138e9141ade978042fa65930ad9223296fecd886928433b9686e7c2184bed73"
     },
     "https://developer.apple.com/documentation/xcode/localization-friendly-layouts-in-macos": {
       "file_path": "documentation/Xcode/localization-friendly-layouts-in-macos.md",
@@ -902,7 +914,7 @@
     },
     "https://developer.apple.com/documentation/xcode/localizing-your-app-using-agents": {
       "file_path": "documentation/Xcode/localizing-your-app-using-agents.md",
-      "hash": "a1ae5f4c28e9ec0ef691d0910abd63c769609a30dc2b800928664a794a95905e"
+      "hash": "2543dfa788e436bf6a35a221ebb8e1290c15a218ec33db51e452dbf97b1897ed"
     },
     "https://developer.apple.com/documentation/xcode/locating-a-missing-debug-symbol-file": {
       "file_path": "documentation/Xcode/locating-a-missing-debug-symbol-file.md",
@@ -1026,7 +1038,7 @@
     },
     "https://developer.apple.com/documentation/xcode/packaging-mac-software-for-distribution": {
       "file_path": "documentation/Xcode/packaging-mac-software-for-distribution.md",
-      "hash": "5f93cf9b9357d34bee0836264953e57985d7dca8f1c81c79d29729fe7f15bd08"
+      "hash": "9aa4244e016398706049aab36adf766b6a92f55ebb9554e12d615e348db6c9fb"
     },
     "https://developer.apple.com/documentation/xcode/performance-and-metrics": {
       "file_path": "documentation/Xcode/performance-and-metrics.md",
@@ -1038,7 +1050,7 @@
     },
     "https://developer.apple.com/documentation/xcode/preparing-your-app-for-distribution": {
       "file_path": "documentation/Xcode/preparing-your-app-for-distribution.md",
-      "hash": "73a5c32f65365b625446e48001dabde3f26e776b9a16420b2a08a328217a7581"
+      "hash": "b7ed72ff63969b2a1444b88557aeafd9ad0713fec7b4b337feb2ae9f5530d7fe"
     },
     "https://developer.apple.com/documentation/xcode/preparing-your-app-to-be-the-default-browser": {
       "file_path": "documentation/Xcode/preparing-your-app-to-be-the-default-browser.md",
@@ -1308,13 +1320,9 @@
       "file_path": "documentation/Xcode/testing.md",
       "hash": "e93366fa6c961681427e594096840bf2d0dd323a9a6cf6fa0907be31fac887b0"
     },
-    "https://developer.apple.com/documentation/xcode/testing-a-beta-os": {
-      "file_path": "documentation/Xcode/testing-a-beta-os.md",
-      "hash": "99933b57c7f2355188b25b5f4d12cd8b467fd04396744f711cd7ae459d55224a"
-    },
     "https://developer.apple.com/documentation/xcode/testing-a-release-build": {
       "file_path": "documentation/Xcode/testing-a-release-build.md",
-      "hash": "4bf21fcf4f21d7becd3ab37297df8db25aa151dbd5fd82507f7e228c72d0eb8c"
+      "hash": "f5d9b0f5f975a366d441d6395d99ef15adaf95e8544eefa1f8b759eed12884e9"
     },
     "https://developer.apple.com/documentation/xcode/testing-in-app-purchases-with-storekit-transaction-manager-in-code": {
       "file_path": "documentation/Xcode/testing-in-app-purchases-with-storekit-transaction-manager-in-code.md",
@@ -1323,6 +1331,10 @@
     "https://developer.apple.com/documentation/xcode/testing-localizations-when-running-your-app": {
       "file_path": "documentation/Xcode/testing-localizations-when-running-your-app.md",
       "hash": "55a82eb191bb3f1881542a0cb7d1ea4931a3728d141b6c4e6f68fdd8d28d670d"
+    },
+    "https://developer.apple.com/documentation/xcode/testing-your-app-on-beta-software": {
+      "file_path": "documentation/Xcode/testing-your-app-on-beta-software.md",
+      "hash": "3f55a2e5483455254f9b1fee71d0a0deef896d6b205180f64cdc782f942a5995"
     },
     "https://developer.apple.com/documentation/xcode/thread-leaks": {
       "file_path": "documentation/Xcode/thread-leaks.md",
@@ -1414,7 +1426,7 @@
     },
     "https://developer.apple.com/documentation/xcode/viewing-and-responding-to-feedback": {
       "file_path": "documentation/Xcode/viewing-and-responding-to-feedback.md",
-      "hash": "876143aae53a6341b8b029c94b094efca5440c3b7ea9c1236d579beae29ae914"
+      "hash": "857156edce09e3d6d3c200f747c2f0d886088ac5208a7f835bfc8534a50f2d31"
     },
     "https://developer.apple.com/documentation/xcode/webhook-payload": {
       "file_path": "documentation/Xcode/webhook-payload.md",
@@ -1546,7 +1558,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/addressing-missing-framework-crashes.json": {
       "file_path": "documentation/Xcode/addressing-missing-framework-crashes.md",
-      "hash": "b755cf1d2efcf86b7e8961fba2d6df7bc4d3ca3abe344669a31d6dc4ee6fa258"
+      "hash": "5c5714fdac0b970d1efd275d3c3e62f0d58b4b91b2634070b31c36823fdf005a"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/addressing-watchdog-terminations.json": {
       "file_path": "documentation/Xcode/addressing-watchdog-terminations.md",
@@ -1562,7 +1574,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/analyzing-a-crash-report.json": {
       "file_path": "documentation/Xcode/analyzing-a-crash-report.md",
-      "hash": "e68739ed50a3c3ce63fc20fc6e68093c722fe932fe0c4f59f3d20740331d07d3"
+      "hash": "9a150885ab8079795a272636d618d063fc59d89a4634b89b9d3104050406e7e2"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/analyzing-apple-gpu-performance-using-a-visual-timeline.json": {
       "file_path": "documentation/Xcode/analyzing-apple-gpu-performance-using-a-visual-timeline.md",
@@ -1662,7 +1674,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/building-your-app-to-include-debugging-information.json": {
       "file_path": "documentation/Xcode/building-your-app-to-include-debugging-information.md",
-      "hash": "bf4afdd8342b6308f286eabc19d4a6297b305873d51416e132d1e129985eb2da"
+      "hash": "f9052ad0142528b9e015ab453941b12c1ae47092571e7cb15b47b2a97053695c"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/building-your-project-with-embedded-shader-sources.json": {
       "file_path": "documentation/Xcode/building-your-project-with-embedded-shader-sources.md",
@@ -1674,7 +1686,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/bundles-and-frameworks.json": {
       "file_path": "documentation/Xcode/bundles-and-frameworks.md",
-      "hash": "19457ed109a8b8c1be38cc46f3adc90ccefa84693d7dad69434709cccb18dccd"
+      "hash": "2db25e92cb04f7ac9bd35f9536339136922cfa0a2fb229f78a358c519e00ad93"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/bundling-resources-with-a-swift-package.json": {
       "file_path": "documentation/Xcode/bundling-resources-with-a-swift-package.md",
@@ -1854,7 +1866,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/configuring-your-project-to-use-mergeable-libraries.json": {
       "file_path": "documentation/Xcode/configuring-your-project-to-use-mergeable-libraries.md",
-      "hash": "b65c1d950b94ac8bc36191ca1a6ec2271e98a332855cff4acc24818ad5c3389e"
+      "hash": "0c3c547e0d2b626bc8efcda31beeec2bbe28e3650d5ea48d7ee373e1795c85e9"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/configuring-your-xcode-cloud-workflow-s-actions.json": {
       "file_path": "documentation/Xcode/configuring-your-xcode-cloud-workflow-s-actions.md",
@@ -1896,9 +1908,9 @@
       "file_path": "documentation/Xcode/connecting-xcode-cloud-to-slack.md",
       "hash": "c9fd3989792f8d9c338020e66cefc6b2240145b0fc6f71d455d0f7d3925d350c"
     },
-    "https://developer.apple.com/tutorials/data/documentation/xcode/creating-a-multi-platform-binary-framework-bundle.json": {
-      "file_path": "documentation/Xcode/creating-a-multi-platform-binary-framework-bundle.md",
-      "hash": "73186c6568bfab0cbf798a4bafb3f8be79b2c8a8021058ee71457f86ba82e759"
+    "https://developer.apple.com/tutorials/data/documentation/xcode/creating-a-multiplatform-binary-framework-bundle.json": {
+      "file_path": "documentation/Xcode/creating-a-multiplatform-binary-framework-bundle.md",
+      "hash": "76794b7be70884027bce3fb78bb153c54573c1d6293eaa3148f42138d4d68002"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/creating-a-spritekit-particle-emitter-in-xcode.json": {
       "file_path": "documentation/Xcode/creating-a-spritekit-particle-emitter-in-xcode.md",
@@ -1910,11 +1922,15 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/creating-a-static-framework.json": {
       "file_path": "documentation/Xcode/creating-a-static-framework.md",
-      "hash": "46171853638775673845ec7bd9fbe351bd2dfb8491dc9c477d48c740e2966d23"
+      "hash": "564a14122a6c1d864c279366a7ed4f0751b241b39ceca96a30c159e025fa8bee"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/creating-a-workflow-that-builds-your-app-for-distribution.json": {
       "file_path": "documentation/Xcode/creating-a-workflow-that-builds-your-app-for-distribution.md",
       "hash": "222f366dbd1c5808d44ac58929f87b12a5348d44750ecf4328732d2c207d3744"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/xcode/creating-an-archive-of-your-app.json": {
+      "file_path": "documentation/Xcode/creating-an-archive-of-your-app.md",
+      "hash": "86aea082709d5f583500cec2f21a944194ec61623d7519a47b77a626e4668dfb"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/creating-an-xcode-project-for-an-app.json": {
       "file_path": "documentation/Xcode/creating-an-xcode-project-for-an-app.md",
@@ -1934,7 +1950,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/creating-distribution-signed-code-for-the-mac.json": {
       "file_path": "documentation/Xcode/creating-distribution-signed-code-for-the-mac.md",
-      "hash": "20dc3cf2df87ce83595cd6d18ff8d3f475b7c1776289804e1a9e304975c4ba52"
+      "hash": "c1e78505d901d63bb8b6e10c80b5aabf625dd5f14d522ae4d555b7926f8f69f1"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/creating-enhanced-security-helper-extensions.json": {
       "file_path": "documentation/Xcode/creating-enhanced-security-helper-extensions.md",
@@ -1963,6 +1979,10 @@
     "https://developer.apple.com/tutorials/data/documentation/xcode/customizing-the-build-schemes-for-a-project.json": {
       "file_path": "documentation/Xcode/customizing-the-build-schemes-for-a-project.md",
       "hash": "2687fb9590ac3cdc9f8eddbcf1c09539ebe4e2cadc2cffa8fc462afc2c3f9783"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/xcode/customizing-your-distribution-method.json": {
+      "file_path": "documentation/Xcode/customizing-your-distribution-method.md",
+      "hash": "05e220c0a3ab407a3f526b8f665d79b400baebaffa61288f7bc9da85e5979061"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/customizing-your-workspace-using-themes.json": {
       "file_path": "documentation/Xcode/customizing-your-workspace-using-themes.md",
@@ -2038,11 +2058,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/distributing-apps-to-your-development-devices.json": {
       "file_path": "documentation/Xcode/distributing-apps-to-your-development-devices.md",
-      "hash": "336f1e7b5eae5b82aac4a8bc78aefee0bc1cc15290a05e6c85ac3ce37a7bab86"
+      "hash": "ddb4990089990d59efb3624109899b4fc3b7c7af72dcf8c31ebda000ad52d322"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/distributing-binary-frameworks-as-swift-packages.json": {
       "file_path": "documentation/Xcode/distributing-binary-frameworks-as-swift-packages.md",
-      "hash": "d88d83ce16a8540d79089d17c869fcd4f5baa0e6927bef99180191bd6dc02931"
+      "hash": "6b2a74a8b415a96f2580428f106e244f84745779209315555411586c91c5e1d1"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/distributing-documentation-to-other-developers.json": {
       "file_path": "documentation/Xcode/distributing-documentation-to-other-developers.md",
@@ -2050,7 +2070,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/distributing-your-app-for-beta-testing-and-releases.json": {
       "file_path": "documentation/Xcode/distributing-your-app-for-beta-testing-and-releases.md",
-      "hash": "2d6164b2f8c37e976c2b7e6156a2707bd38881897c322eaca3841d34a5352b7e"
+      "hash": "041fc500ecd4ab8b0fb87c63766a755eb7849e847484f3efe5d339c0062ee012"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/distributing-your-xcode-cloud-builds-through-testflight.json": {
       "file_path": "documentation/Xcode/distributing-your-xcode-cloud-builds-through-testflight.md",
@@ -2058,7 +2078,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/distribution.json": {
       "file_path": "documentation/Xcode/distribution.md",
-      "hash": "fb63691d8ffb9ce1ba6694c065a812b5bb5d7e54ea2abcc452c3981094650a70"
+      "hash": "7b70328fdac727dea10f2d1fd32b0448426f0036b5daa3efc894a0f490c42487"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/division-by-zero.json": {
       "file_path": "documentation/Xcode/division-by-zero.md",
@@ -2340,13 +2360,17 @@
       "file_path": "documentation/Xcode/investigating-visual-artifacts.md",
       "hash": "bcb4c05984b4aab2d3527dbc80c8af863fbace084513da24e5bf90ff7ae4384b"
     },
+    "https://developer.apple.com/tutorials/data/documentation/xcode/joining-the-apple-developer-program.json": {
+      "file_path": "documentation/Xcode/joining-the-apple-developer-program.md",
+      "hash": "56608a7ca03782ea1b14f3ec37f5770d48f564ecba95e2f29e26cab97f356e7f"
+    },
     "https://developer.apple.com/tutorials/data/documentation/xcode/localization-friendly-layouts-in-macos.json": {
       "file_path": "documentation/Xcode/localization-friendly-layouts-in-macos.md",
       "hash": "3dc52c788745a8e206c07f73c32eb410641cafb1bee4e76c3fd5f7770a998d3a"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/localization.json": {
       "file_path": "documentation/Xcode/localization.md",
-      "hash": "04f11128aec91963f214a350c1e0dc0bdea531376b95ef52517b42ff28bbd933"
+      "hash": "1138e9141ade978042fa65930ad9223296fecd886928433b9686e7c2184bed73"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/localizing-and-varying-text-with-a-string-catalog.json": {
       "file_path": "documentation/Xcode/localizing-and-varying-text-with-a-string-catalog.md",
@@ -2370,7 +2394,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/localizing-your-app-using-agents.json": {
       "file_path": "documentation/Xcode/localizing-your-app-using-agents.md",
-      "hash": "a1ae5f4c28e9ec0ef691d0910abd63c769609a30dc2b800928664a794a95905e"
+      "hash": "2543dfa788e436bf6a35a221ebb8e1290c15a218ec33db51e452dbf97b1897ed"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/locating-a-missing-debug-symbol-file.json": {
       "file_path": "documentation/Xcode/locating-a-missing-debug-symbol-file.md",
@@ -2494,7 +2518,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/packaging-mac-software-for-distribution.json": {
       "file_path": "documentation/Xcode/packaging-mac-software-for-distribution.md",
-      "hash": "5f93cf9b9357d34bee0836264953e57985d7dca8f1c81c79d29729fe7f15bd08"
+      "hash": "9aa4244e016398706049aab36adf766b6a92f55ebb9554e12d615e348db6c9fb"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/performance-and-metrics.json": {
       "file_path": "documentation/Xcode/performance-and-metrics.md",
@@ -2506,7 +2530,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/preparing-your-app-for-distribution.json": {
       "file_path": "documentation/Xcode/preparing-your-app-for-distribution.md",
-      "hash": "73a5c32f65365b625446e48001dabde3f26e776b9a16420b2a08a328217a7581"
+      "hash": "b7ed72ff63969b2a1444b88557aeafd9ad0713fec7b4b337feb2ae9f5530d7fe"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/preparing-your-app-to-be-the-default-browser.json": {
       "file_path": "documentation/Xcode/preparing-your-app-to-be-the-default-browser.md",
@@ -2772,13 +2796,9 @@
       "file_path": "documentation/Xcode/swift-packages.md",
       "hash": "84d5b344676f7d6ea23fdc2af933e4460785a5dfbcb1ad913303cec8fc82679b"
     },
-    "https://developer.apple.com/tutorials/data/documentation/xcode/testing-a-beta-os.json": {
-      "file_path": "documentation/Xcode/testing-a-beta-os.md",
-      "hash": "99933b57c7f2355188b25b5f4d12cd8b467fd04396744f711cd7ae459d55224a"
-    },
     "https://developer.apple.com/tutorials/data/documentation/xcode/testing-a-release-build.json": {
       "file_path": "documentation/Xcode/testing-a-release-build.md",
-      "hash": "4bf21fcf4f21d7becd3ab37297df8db25aa151dbd5fd82507f7e228c72d0eb8c"
+      "hash": "f5d9b0f5f975a366d441d6395d99ef15adaf95e8544eefa1f8b759eed12884e9"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/testing-in-app-purchases-with-storekit-transaction-manager-in-code.json": {
       "file_path": "documentation/Xcode/testing-in-app-purchases-with-storekit-transaction-manager-in-code.md",
@@ -2787,6 +2807,10 @@
     "https://developer.apple.com/tutorials/data/documentation/xcode/testing-localizations-when-running-your-app.json": {
       "file_path": "documentation/Xcode/testing-localizations-when-running-your-app.md",
       "hash": "55a82eb191bb3f1881542a0cb7d1ea4931a3728d141b6c4e6f68fdd8d28d670d"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/xcode/testing-your-app-on-beta-software.json": {
+      "file_path": "documentation/Xcode/testing-your-app-on-beta-software.md",
+      "hash": "3f55a2e5483455254f9b1fee71d0a0deef896d6b205180f64cdc782f942a5995"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/testing.json": {
       "file_path": "documentation/Xcode/testing.md",
@@ -2882,7 +2906,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/viewing-and-responding-to-feedback.json": {
       "file_path": "documentation/Xcode/viewing-and-responding-to-feedback.md",
-      "hash": "876143aae53a6341b8b029c94b094efca5440c3b7ea9c1236d579beae29ae914"
+      "hash": "857156edce09e3d6d3c200f747c2f0d886088ac5208a7f835bfc8534a50f2d31"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/webhook-payload.json": {
       "file_path": "documentation/Xcode/webhook-payload.md",
@@ -2952,6 +2976,6 @@
         "https://developer.apple.com/documentation/xcode/Print-pipeline-UIDs"
       ]
     },
-    "total_pages": 734
+    "total_pages": 740
   }
 }

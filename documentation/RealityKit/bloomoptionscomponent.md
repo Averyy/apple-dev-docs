@@ -28,6 +28,9 @@ It’s best to maintain a single BloomOptionsComponent in your scene. If more th
 
 ## Topics
 
+### Creating a bloom options component
+- [init()](./bloomoptionscomponent/init%28%29.md)
+  Creates a Bloom Options Component with default settings.
 ### Configuring the bloom effect
 - [var strength: Float](./bloomoptionscomponent/strength.md)
   The intensity of the bloom effect.
@@ -35,9 +38,6 @@ It’s best to maintain a single BloomOptionsComponent in your scene. If more th
   The brightness threshold for bloom activation.
 - [var blurRadius: Float](./bloomoptionscomponent/blurradius.md)
   The width of the bloom blur kernel as a percentage of viewport height
-### Initializers
-- [init()](./bloomoptionscomponent/init%28%29.md)
-  Creates a Bloom Options Component with default settings.
 
 ## Relationships
 

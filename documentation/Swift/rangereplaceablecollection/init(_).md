@@ -29,6 +29,8 @@ init<S>(_ elements: S) where S : Sequence, Self.Element == S.Element
 ## Default Implementations
 
 ### RangeReplaceableCollection Implementations
+- [init<C>(C)](./init%28_%29-22529.md)
+  Creates a collection containing the elements of a C++ container.
 - [init<S>(S)](./init%28_%29-2c3y1.md)
   Creates a new instance of a collection containing the elements of a sequence.
 

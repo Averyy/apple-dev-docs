@@ -7,6 +7,7 @@
 The values identifying hand chirality.
 
 **Availability**:
+- macOS
 - visionOS
 
 ## Declaration

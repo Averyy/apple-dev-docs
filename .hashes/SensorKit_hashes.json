@@ -1934,7 +1934,7 @@
     },
     "https://developer.apple.com/documentation/sensorkit/srphotoplethysmogramopticalsample": {
       "file_path": "documentation/SensorKit/srphotoplethysmogramopticalsample.md",
-      "hash": "118d88049fb0cf4ba9b435b671e5718f9831c5184194622af47c66eea75b0e99"
+      "hash": "eac5d777af800e1a489d444b565de560aa97bd9dd37108545d29111f6a641fc5"
     },
     "https://developer.apple.com/documentation/sensorkit/srphotoplethysmogramopticalsample/activephotodiodeindexes": {
       "file_path": "documentation/SensorKit/srphotoplethysmogramopticalsample/activephotodiodeindexes.md",
@@ -4646,7 +4646,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/sensorkit/srphotoplethysmogramopticalsample.json": {
       "file_path": "documentation/SensorKit/srphotoplethysmogramopticalsample.md",
-      "hash": "118d88049fb0cf4ba9b435b671e5718f9831c5184194622af47c66eea75b0e99"
+      "hash": "eac5d777af800e1a489d444b565de560aa97bd9dd37108545d29111f6a641fc5"
     },
     "https://developer.apple.com/tutorials/data/documentation/sensorkit/srphotoplethysmogramopticalsample/activephotodiodeindexes.json": {
       "file_path": "documentation/SensorKit/srphotoplethysmogramopticalsample/activephotodiodeindexes.md",

@@ -7,6 +7,7 @@
 Return status enum values for getting the device anchor at a specified timestamp from the world tracking provider.
 
 **Availability**:
+- macOS
 - visionOS
 
 ## Declaration

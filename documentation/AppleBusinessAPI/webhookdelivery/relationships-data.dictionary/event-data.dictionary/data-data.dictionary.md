@@ -7,7 +7,7 @@
 The type and ID of a related resource.
 
 **Availability**:
-- Apple Business API 2.8+
+- Apple Business API 2.9+
 
 ## Declaration
 

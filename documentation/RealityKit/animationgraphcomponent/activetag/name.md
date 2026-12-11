@@ -20,6 +20,12 @@ The author-supplied name of the tag from the graph definition.
 let name: String
 ```
 
+## See Also
+
+### Identifying the tag
+- [let id: Int](./id.md)
+  The unique identifier of the tag within the compiled graph.
+
 
 ---
 

@@ -9,6 +9,8 @@ The distance by which the vertices are extended outwards along the direction of 
 **Availability**:
 - iOS 27.0+
 - iPadOS 27.0+
+- Mac Catalyst 27.0+
+- macOS 27.0+
 - visionOS 27.0+
 
 ## Declaration

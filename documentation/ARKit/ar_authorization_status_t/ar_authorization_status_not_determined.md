@@ -7,6 +7,7 @@
 Permission for your app to use the associated kind of ARKit data is undetermined.
 
 **Availability**:
+- macOS
 - visionOS
 
 ## Declaration

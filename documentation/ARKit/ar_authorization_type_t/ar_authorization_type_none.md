@@ -7,6 +7,7 @@
 There isn’t an authorization type.
 
 **Availability**:
+- macOS
 - visionOS
 
 ## Declaration

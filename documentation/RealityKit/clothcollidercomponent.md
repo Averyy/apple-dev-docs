@@ -9,6 +9,8 @@ A component that adds a cloth-compatible collider to an entity.
 **Availability**:
 - iOS 27.0+
 - iPadOS 27.0+
+- Mac Catalyst 27.0+
+- macOS 27.0+
 - visionOS 27.0+
 
 ## Declaration
@@ -54,6 +56,9 @@ If the shape of a collider is a mesh and the same entity has a [`ModelComponent`
   The (simulation) shape of the collider.
 - [var materialNames: [String]](./clothcollidercomponent/materialnames.md)
   The names of the collider materials used by this collider.
+### Filtering collisions
+- [var collisionFilter: ClothCollisionFilter](./clothcollidercomponent/collisionfilter.md)
+  Defines the collision groups that the collider belongs to, and the mask used to determine which groups this collider affects.
 ### Managing collision response
 - [var isCollisionResponseEnabled: Bool](./clothcollidercomponent/iscollisionresponseenabled.md)
   Indicates whether this collider pushes away intersecting cloth body particles.
@@ -61,9 +66,6 @@ If the shape of a collider is a mesh and the same entity has a [`ModelComponent`
   Enables one-way collisions towards the selected groups.
 - [func disableCollisions(towards: ClothCollisionGroupSet)](./clothcollidercomponent/disablecollisions%28towards%29.md)
   Disables one-way collisions towards the selected groups.
-### Instance Properties
-- [var collisionFilter: ClothCollisionFilter](./clothcollidercomponent/collisionfilter.md)
-  Defines the collision groups that the collider belongs to, and the mask used to determine which groups this collider affects.
 
 ## Relationships
 

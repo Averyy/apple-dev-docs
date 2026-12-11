@@ -7,6 +7,7 @@
 Returns a Boolean value that indicates whether the current runtime environment supports world tracking providers.
 
 **Availability**:
+- macOS 26.0+
 - visionOS 1.0+
 
 ## Declaration

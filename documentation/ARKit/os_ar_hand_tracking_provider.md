@@ -7,6 +7,7 @@
 A source of live data about the position of a person’s hands and hand joints.
 
 **Availability**:
+- macOS
 - visionOS
 
 ## Declaration

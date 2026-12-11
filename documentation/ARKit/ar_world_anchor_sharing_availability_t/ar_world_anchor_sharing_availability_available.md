@@ -7,6 +7,7 @@
 Enumeration indicating the availability of world anchor sharing.
 
 **Availability**:
+- macOS
 - visionOS
 
 ## Declaration

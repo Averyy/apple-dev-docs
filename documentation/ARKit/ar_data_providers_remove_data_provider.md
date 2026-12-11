@@ -7,6 +7,7 @@
 Removes a data provider from a collection.
 
 **Availability**:
+- macOS 26.0+
 - visionOS 1.0+
 
 ## Declaration

@@ -9,6 +9,8 @@ The entity containing the mesh-shaped collider that the body will bind to.
 **Availability**:
 - iOS 27.0+
 - iPadOS 27.0+
+- Mac Catalyst 27.0+
+- macOS 27.0+
 - visionOS 27.0+
 
 ## Declaration

@@ -9,6 +9,8 @@ A component that grabs and drags particles of cloth bodies using either a ray or
 **Availability**:
 - iOS 27.0+
 - iPadOS 27.0+
+- Mac Catalyst 27.0+
+- macOS 27.0+
 - visionOS 27.0+
 
 ## Declaration
@@ -30,6 +32,9 @@ To smoothen the motion of particles dragged using a volume, `falloff` can be set
   Creates a cloth grab component with the given grab mode.
 - [ClothGrabComponent.GrabMode](./clothgrabcomponent/grabmode.md)
   Defines whether a grab component will select particles using a ray or a volume.
+### Configuring the grab mode
+- [var mode: ClothGrabComponent.GrabMode](./clothgrabcomponent/mode.md)
+  Mode that determines whether grabbing will be performed using a ray or a volume.
 ### Configuring the falloff
 - [var falloff: ClothGrabComponent.Falloff](./clothgrabcomponent/falloff-swift.property.md)
   Controls whether the grabbing strength falls off based on distance from the volume surface.
@@ -38,9 +43,6 @@ To smoothen the motion of particles dragged using a volume, `falloff` can be set
 ### Checking the grab state
 - [var isGrabbing: Bool](./clothgrabcomponent/isgrabbing.md)
   Indicates whether particles are currently being grabbed.
-### Instance Properties
-- [var mode: ClothGrabComponent.GrabMode](./clothgrabcomponent/mode.md)
-  Mode that determines whether grabbing will be performed using a ray or a volume.
 
 ## Relationships
 

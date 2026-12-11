@@ -36,7 +36,7 @@ Your iOS and CarPlay app share media state, and changes to one affect the other.
 
 Use the same audio objects in your iOS and CarPlay apps, and save your app’s audio state to disk when it transitions to the background. Save information about queued tracks, the currently playing track, and playback progress, which you can use to reconfigure your audio objects again. In addition, save any state information you need to reconfigure the [`CPNowPlayingTemplate`](./cpnowplayingtemplate.md) object. For example, if you display a shuffle button in the Now Playing interface, save your app’s current shuffle settings. The next time you configure the template, set the state of app-specific controls using the saved values.
 
-For an example of how to implement audio objects in a CarPlay app, see [Integrating CarPlay with Your Music App](./integrating-carplay-with-your-music-app.md).
+For an example of how to implement audio objects in a CarPlay app, see doc:integrating-carplay-with-your-music-app.
 
 ## Configure the Now Playing interface for sporting events
 
