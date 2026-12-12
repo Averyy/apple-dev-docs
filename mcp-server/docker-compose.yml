@@ -19,7 +19,7 @@ services:
     environment:
       - MCP_API_KEY=${MCP_API_KEY:-}
       - MEILI_MASTER_KEY=${MEILI_MASTER_KEY}
-      - MEILI_SEARCH_KEY=${MEILI_SEARCH_KEY}
+      - MEILI_SEARCH_KEY=${MEILI_SEARCH_KEY:-}
       - MEILI_ADMIN_KEY=${MEILI_ADMIN_KEY:-}
       - HTTP_PORT=${HTTP_PORT:-8000}
       - MEILI_HTTP_ADDR=${MEILI_HTTP_ADDR:-http://localhost:7700}

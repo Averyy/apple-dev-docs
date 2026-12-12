@@ -19,10 +19,13 @@ import re
 import sys
 import json
 import shutil
+import hashlib
 import argparse
+import posixpath
 import unicodedata
 from pathlib import Path
-from typing import Any, Callable, Dict, List, Optional, Set, Tuple
+from typing import Any, Callable, Dict, Iterable, List, Optional, Set, Tuple
+from urllib.parse import unquote
 from datetime import datetime, timedelta, timezone
 import time
 
@@ -44,7 +47,7 @@ sys.path.append(str(Path(__file__).parent.parent))
 # on sys.path whenever it runs, and one module name keeps each module loaded once
 from metadata_extractor import MetadataExtractor
 from document_processor import DocumentProcessor
-from scripts.utilities.hash_utils import compute_file_hash, write_text_atomic
+from scripts.utilities.hash_utils import write_text_atomic
 
 # Load environment variables
 load_dotenv()
@@ -83,7 +86,16 @@ TASK_TIMEOUT_MS = 10 * 60 * 1000
 #    summary (the HIG's "> **Updated …:**" banner was 108 pages' summary);
 #    api_name_unprefixed, a type's name without its prefix (metadata_extractor
 #    extract_unprefixed_name), filterable
-PROCESSOR_VERSION = 5
+# 6: imp on every document, the importance of its page (the pages that link to it: LinkGraph),
+#    sortable and the last ranking rule;
+#    inherited, whether the page is a package's copy of an inherited symbol (metadata_extractor);
+#    availability, the page's Availability list as one line (metadata_extractor
+#    extract_availability); chunk_index filterable (list_frameworks counts the pages by it);
+#    linked_by on the pages other frameworks link to, filterable (LinkGraph.linked_by);
+#    a page without an Availability list takes its framework module page's platforms, else
+#    none, not the ones its text names (metadata_extractor extract_platforms); a page whose
+#    Swift or DriverKit entry is deprecated is deprecated (extract_deprecated)
+PROCESSOR_VERSION = 6
 
 # The hash file is a flat map of file path -> content hash plus this one key, which no
 # .md path can be: the processor version and the createdAt of the live index the hashes
@@ -151,8 +163,44 @@ BUILD_DISK_FLOOR = 1024 ** 3
 # OOM-killed, supervisord restarts it within a second, and it then reopens its database
 MEILISEARCH_RECOVERY_SECONDS = 120
 
-# Documents per fetch when listing the documents an older indexer left (see update)
-UNSTAMPED_FETCH_LIMIT = 10000
+# Documents per fetch when listing the documents an older indexer left (see update) and when
+# reading the live documents' derived fields (see drifted_files)
+DOCUMENT_FETCH_LIMIT = 10000
+
+# The importance of a page: imp = link_x * 1000 + min(link_n, 999), where link_x is the number
+# of other frameworks whose pages link to it and link_n the number of pages that do (not its
+# parent's). Every document of a page carries it (0 for a page nothing links to). It is the
+# last ranking rule, so it orders only the pages that tie on every other rule: the same-name
+# pages (388 'init(from:)' pages), which Meilisearch then lists the most linked first within
+# the window the server ranks from. Placed before 'exactness' it decides which pages enter
+# that window, and a one-word title whose page few pages link to (isSecret, update,
+# App Store) fell out of the top 10.
+# Every run that reads the files (hash_files) builds the graph of all of them, so a file an
+# update sends gets the imp of the current links, a new page's included (without it, a new
+# page would rank last among its equals until the next rebuild). An update sends only new
+# and changed files, and a new page may have linked to a page it doesn't send: after the 6,221
+# files two scrapes changed, the link_x of 81 unchanged pages and the link_n of 389 differed.
+# Every update compares the live documents' imp with the graph's and sends those files again
+# (drifted_files), so imp is exact after each one.
+IMPORTANCE_ATTRIBUTE = 'imp'
+
+# The framework values (the framework field) of the pages in other frameworks that link to a
+# page, as a list on every document of it (LinkGraph.linked_by), filterable: the server brings
+# in a page a named framework links to even though it is outside the framework. Values, not
+# link_x's units: a Swift Package Index package is one unit ('SPI/swift-log') and has one value
+# per module ('swift-log/Logging'). 35,005 pairs on 18,410 pages of the 2026-12-11 docs (0.6 MB).
+LINKED_BY_ATTRIBUTE = 'linked_by'
+
+# The links the server turns into expand_result hints (apple_docs_mcp.py: LOCAL_LINK_RE,
+# URL_SCHEME_RE, DISAMBIGUATION_SUFFIX_RE, link_hints): the graph resolves a link as it does,
+# so a page's importance counts the pages the server's reader can reach it from
+LOCAL_LINK_RE = re.compile(r'\[((?:[^\[\]]|\[(?:[^\[\]]|\[[^\[\]]*\])*\])*)\]\(([^)\s]+?\.md)(#[^)\s]*)?\)')
+URL_SCHEME_RE = re.compile(r'[A-Za-z][A-Za-z0-9+.-]*://')
+DISAMBIGUATION_SUFFIX_RE = re.compile(r"^([^/-]+)-([a-z0-9]{4,6})\.md$")
+
+# The top-level directories whose pages are grouped in packages or roots, each of which counts
+# as one framework for link_x: SPI/<package>, Swift-Org/<root>
+GROUPED_DIRECTORIES = ('SPI', 'Swift-Org')
 
 # Applied to the build index before its documents, and to the live index only where they
 # differ from its current settings: a settings update queues a task (even one that
@@ -162,16 +210,18 @@ INDEX_SETTINGS: Dict[str, Any] = {
         'framework',
         'platforms',
         'kind',
-        'is_framework_main',
         'file_path',
         'api_name',
         'api_name_unprefixed',  # a type's name without its prefix (the server's name lookup)
         'is_chunk',
+        'chunk_index',  # 0 for a page's first document: list_frameworks counts pages by it
+        LINKED_BY_ATTRIBUTE,  # the frameworks whose pages link to a page
         INDEX_GEN_ATTRIBUTE,  # old documents are deleted by it
     ],
     'sortableAttributes': [
         'last_modified',
-        'file_size'
+        'file_size',
+        IMPORTANCE_ATTRIBUTE,  # the last ranking rule
     ],
     # Searchable attributes with priority
     # NOTE: content_cleaned was removed to reduce document size
@@ -181,6 +231,9 @@ INDEX_SETTINGS: Dict[str, Any] = {
         'overview',
         'content'
     ],
+    # Meilisearch's default rules, then the importance of a page (IMPORTANCE_ATTRIBUTE)
+    'rankingRules': ['words', 'typo', 'proximity', 'attributeRank', 'sort', 'wordPosition', 'exactness',
+                     f'{IMPORTANCE_ATTRIBUTE}:desc'],
     # Show all frameworks in facets
     'faceting': {
         'maxValuesPerFacet': 5000  # Every framework value (462 on 2026-10-26): list_frameworks and the no-results message read the full list
@@ -195,6 +248,11 @@ UNORDERED_SETTINGS = {'filterableAttributes', 'sortableAttributes'}
 # is a rebuild by swap (missing_index_attributes), never a settings task on the live index,
 # which would re-index every document in place while it serves
 INDEXED_ATTRIBUTE_SETTINGS = ('filterableAttributes', 'sortableAttributes', 'searchableAttributes')
+
+# The settings whose change makes Meilisearch re-index every document of an index (the
+# attributes above, and the ranking rules): the update that follows a failed rebuild leaves
+# them as they are (see apply_settings_if_changed)
+REINDEXING_SETTINGS = INDEXED_ATTRIBUTE_SETTINGS + ('rankingRules',)
 
 
 class TaskFailedError(Exception):
@@ -262,18 +320,31 @@ def settings_to_update(current: Dict[str, Any], desired: Dict[str, Any]) -> Dict
     return changes
 
 
+def listed_attributes(current: Dict[str, Any], name: str) -> Set[str]:
+    """The attributes of one of an index's current settings (name: 'filterableAttributes').
+    Meilisearch lists a filterable setting with features as {"attributePatterns": [...]}."""
+    have: Set[str] = set()
+    for item in current.get(name) or []:
+        if isinstance(item, str):
+            have.add(item)
+        elif isinstance(item, dict):
+            have.update(str(pattern) for pattern in item.get('attributePatterns') or [])
+    return have
+
+
+def lists_attribute(current: Dict[str, Any], attribute: str) -> bool:
+    """Whether an index's current settings list an attribute in each of the settings
+    INDEX_SETTINGS names it in"""
+    return all(attribute in (have := listed_attributes(current, name)) or '*' in have
+               for name in INDEXED_ATTRIBUTE_SETTINGS if attribute in INDEX_SETTINGS[name])
+
+
 def missing_index_attributes(current: Dict[str, Any]) -> List[str]:
     """The attributes INDEX_SETTINGS' INDEXED_ATTRIBUTE_SETTINGS name that an index's current
-    settings lack ('api_name_unprefixed (filterableAttributes)'). A '*' holds every attribute;
-    Meilisearch lists a filterable setting with features as {"attributePatterns": [...]}."""
+    settings lack ('api_name_unprefixed (filterableAttributes)'). A '*' holds every attribute."""
     missing: List[str] = []
     for name in INDEXED_ATTRIBUTE_SETTINGS:
-        have: Set[str] = set()
-        for item in current.get(name) or []:
-            if isinstance(item, str):
-                have.add(item)
-            elif isinstance(item, dict):
-                have.update(str(pattern) for pattern in item.get('attributePatterns') or [])
+        have = listed_attributes(current, name)
         if '*' not in have:
             missing += [f"{attribute} ({name})" for attribute in INDEX_SETTINGS[name] if attribute not in have]
     return missing
@@ -373,6 +444,159 @@ def find_invalid_document(documents: List[Dict[str, Any]]) -> Optional[str]:
     return None
 
 
+def without_disambiguation(path: str) -> str:
+    """A page path without the DocC disambiguation suffix ending its file name
+    ('…/text/init(_)-1a4oh.md' -> '…/text/init(_).md'), else path as it is: the page of the
+    preferred overload, which Apple's links name by a suffixed path (the server's
+    without_disambiguation)."""
+    folder, slash, name = path.rpartition("/")
+    match = DISAMBIGUATION_SUFFIX_RE.match(name)
+    if match and (match.group(1).endswith(")") or any(char.isdigit() for char in match.group(2))):
+        return f"{folder}{slash}{match.group(1)}.md"
+    return path
+
+
+def is_module_page(key: str) -> bool:
+    """Whether a page is named after its own directory, directly in it ('Kernel/Kernel.md'):
+    a framework's landing page. Every page of kind module is, and so are the ones that have no
+    **Kind**: module line and no Framework role (visionOS)."""
+    parts = key.split('/')
+    return len(parts) == 2 and parts[1][:-len('.md')].lower() == parts[0].lower()
+
+
+def framework_unit(key: str) -> str:
+    """What counts as a page's framework for link_x: its top-level directory, or for a Swift
+    Package Index package or a docs.swift.org root (GROUPED_DIRECTORIES) its directory and
+    the next ('SPI/CareKit')."""
+    parts = key.split('/')
+    return '/'.join(parts[:2]) if parts[0] in GROUPED_DIRECTORIES and len(parts) > 2 else parts[0]
+
+
+class LinkGraph:
+    """
+    The links between the docs' pages, and from them the importance of each (imp).
+
+    Pages are added one at a time, with their text, in any order (add), and importance and
+    linked_by read the result. Only what they need is kept, not the links.
+
+    Args:
+        keys: The path of every page, relative to the docs directory ('UIKit/uiview.md'),
+            whether or not it is added: a link leads only to a page in this list
+        framework_of: A page's framework value, as its documents hold it, from its path and
+            text; by default its unit
+    """
+
+    def __init__(self, keys: Iterable[str], framework_of: Optional[Callable[[str, str], str]] = None) -> None:
+        self.keys = list(keys)
+        self.framework_of = framework_of or (lambda key, text: framework_unit(key))
+        self.number = {key: number for number, key in enumerate(self.keys)}
+        # The framework directory by its lowercased name: links lowercase the framework of a
+        # page in another one (../swift/equatable.md)
+        self.directories = {key.split('/', 1)[0].lower(): key.split('/', 1)[0] for key in self.keys if '/' in key}
+        units: Dict[str, int] = {}
+        self.unit_of = [units.setdefault(framework_unit(key), len(units)) for key in self.keys]
+        self.unit_count = len(units)
+        # Per page: how many pages link to it (not its parent), and which frameworks do, as
+        # page number * unit_count + the number of each other framework
+        self.linked_from = [0] * len(self.keys)
+        self.framework_links: Set[int] = set()
+        # Per page: the framework values of the pages in other units that link to it
+        self.linking_values: Dict[int, Set[str]] = defaultdict(set)
+
+    def local_page(self, candidate: str) -> Optional[str]:
+        """The page a link candidate (a normalized path, documentation/<framework>/...) names,
+        with its framework directory in its case on disk, when it is one of the pages (the
+        server's local_page)"""
+        parts = candidate.split("/")
+        if len(parts) < 3 or parts[0] != "documentation":
+            return None
+        parts[1] = self.directories.get(parts[1].lower(), parts[1])
+        page = "/".join(parts[1:])
+        return page if page in self.number else None
+
+    def resolve(self, dest: str, key: str) -> Optional[str]:
+        """
+        The page a link to dest in the page key leads to, or None. A destination, percent-encoded
+        or not, is relative to the page's framework directory (the legacy base) or to the page
+        itself, and both are tried: a bare destination against the legacy base first, one
+        starting with '../' against the page first, and one starting with './' only against
+        the page. A suffixed path with no page falls back to the page of its group, which is
+        where Apple's preferred overload is (the server's link_hints).
+        """
+        parts = f"documentation/{key}".split("/")
+        target = unquote(dest)
+        candidates = [posixpath.normpath(posixpath.join("/".join(parts[:-1]), target))]
+        if len(parts) > 2 and not dest.startswith("./"):
+            legacy = posixpath.normpath(f"documentation/{parts[1]}/{target}")
+            candidates.insert(1 if dest.startswith("../") else 0, legacy)
+        for candidate in candidates:
+            page = self.local_page(candidate)
+            if page:
+                return page
+        for candidate in candidates:
+            unsuffixed = without_disambiguation(candidate)
+            page = self.local_page(unsuffixed) if unsuffixed != candidate else None
+            if page:
+                return page
+        return None
+
+    def add(self, key: str, text: str) -> None:
+        """Count the links of the page key (its text) to other pages, each page once"""
+        unit = self.unit_of[self.number[key]]
+        targets: Set[str] = set()
+        seen: Set[str] = set()
+        for match in LOCAL_LINK_RE.finditer(text):
+            dest = match.group(2)
+            if dest in seen or URL_SCHEME_RE.match(dest):
+                continue
+            seen.add(dest)
+            page = self.resolve(dest, key)
+            if page and page != key:
+                targets.add(page)
+        value: Optional[str] = None
+        for page in targets:
+            number = self.number[page]
+            if key != page.rpartition('/')[0] + '.md':
+                self.linked_from[number] += 1
+            if self.unit_of[number] != unit:
+                self.framework_links.add(number * self.unit_count + unit)
+                if value is None:
+                    value = self.framework_of(key, text)
+                self.linking_values[number].add(value)
+
+    def importance(self) -> Dict[str, int]:
+        """The imp of each page that a page links to (every other page has none: 0)"""
+        frameworks: Dict[int, int] = defaultdict(int)
+        for pair in self.framework_links:
+            frameworks[pair // self.unit_count] += 1
+        linked = {number for number, count in enumerate(self.linked_from) if count}
+        return {self.keys[number]: frameworks[number] * 1000 + min(self.linked_from[number], 999)
+                for number in set(frameworks) | linked}
+
+    def linked_by(self) -> Dict[str, List[str]]:
+        """
+        The framework values of the pages in other frameworks that link to each page that
+        any does (linked_by), sorted. A top-level page of a framework (directly in its
+        directory) also has those of the top-level pages of its name, case and arguments
+        aside: the 'predicate' struct and the 'predicate(_)' macro are one name to a reader,
+        and only the struct is linked.
+        """
+        by_name: Dict[Tuple[str, str], Set[str]] = defaultdict(set)
+        names: Dict[int, Tuple[str, str]] = {}
+        for number, key in enumerate(self.keys):
+            if key.count('/') == framework_unit(key).count('/') + 1:
+                directory, _, name = key.rpartition('/')
+                names[number] = (directory.lower(), re.sub(r'\(.*$', '', name[:-len('.md')]).lower())
+        for number, values in self.linking_values.items():
+            if number in names:
+                by_name[names[number]] |= values
+        found = {number: set(values) for number, values in self.linking_values.items()}
+        for number, group in names.items():
+            if group in by_name:
+                found.setdefault(number, set()).update(by_name[group])
+        return {self.keys[number]: sorted(values) for number, values in found.items()}
+
+
 class MeilisearchIndexer:
     """Handles indexing of Apple documentation to Meilisearch"""
     
@@ -407,6 +631,17 @@ class MeilisearchIndexer:
         # Stamped on every document this run sends (index_gen), so the documents a file
         # had before this run can be deleted by filter after its new ones are added
         self.index_gen = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S%fZ")
+
+        # What the last hash_files made of all the files, for the fields a document gets from
+        # the other pages: the importance of each page that other pages link to (imp), the
+        # framework values of the pages that link to each page in other frameworks
+        # (LINKED_BY_ATTRIBUTE), the platforms of each framework's module page by lowercased
+        # framework, and the framework (lowercased) of each page without an Availability list,
+        # which takes them (MetadataExtractor.extract_platforms)
+        self.importance: Dict[str, int] = {}
+        self.linked_by: Dict[str, List[str]] = {}
+        self.module_platforms: Dict[str, List[str]] = {}
+        self.inheriting: Dict[str, str] = {}
 
         # Meilisearch's database directory while a rebuild over a live index is building
         # (its free space is checked between batches), else None
@@ -468,9 +703,10 @@ class MeilisearchIndexer:
         if log:
             console.print(f"\n💾 Saved {len(hashes)} file hashes")
     
-    def compute_file_hash(self, file_path: Path) -> str:
-        """Compute SHA-256 hash of a file"""
-        return compute_file_hash(file_path)
+    def read_page(self, file_path: Path) -> Tuple[str, str]:
+        """A file's SHA-256 hash and its text (read once, for both)"""
+        data = file_path.read_bytes()
+        return hashlib.sha256(data).hexdigest(), data.decode('utf-8', errors='replace')
     
     def discover_markdown_files(self) -> List[Path]:
         """
@@ -683,9 +919,22 @@ class MeilisearchIndexer:
                 waited = True
             time.sleep(2)
 
-    def apply_settings_if_changed(self, index: Index, current: Dict[str, Any]) -> None:
-        """Update the live index's settings (current) only where they differ from INDEX_SETTINGS"""
+    def apply_settings_if_changed(self, index: Index, current: Dict[str, Any], in_place: bool = False) -> None:
+        """
+        Update the live index's settings (current) only where they differ from INDEX_SETTINGS.
+
+        Args:
+            in_place: The update after a failed rebuild, which is due because the live index
+                lacks a new attribute or rule: the settings that re-index every document
+                (REINDEXING_SETTINGS) would do so while the index serves and /health says
+                indexing, so none is changed but the filterable attributes gaining
+                index_gen, which the update's deletes need. The next rebuild brings them.
+        """
         changes = settings_to_update(current, INDEX_SETTINGS)
+        if in_place:
+            changes = {name: value for name, value in changes.items() if name not in REINDEXING_SETTINGS}
+            if f"{INDEX_GEN_ATTRIBUTE} (filterableAttributes)" in missing_index_attributes(current):
+                changes['filterableAttributes'] = list(current.get('filterableAttributes') or []) + [INDEX_GEN_ATTRIBUTE]
         if not changes:
             console.print("✅ Index settings unchanged")
             return
@@ -789,7 +1038,7 @@ class MeilisearchIndexer:
 
         if dry_run:
             # No Meilisearch: process and validate what an update would send
-            hashes = self.hash_files(files)
+            hashes = self.hash_files(files, all_files)
             to_index = self.changed_files(files, hashes, {} if force else stored_hashes)
             self.stats['skipped'] = len(hashes) - len(to_index)
             self.index_files(None, to_index, hashes)
@@ -836,11 +1085,15 @@ class MeilisearchIndexer:
 
         live_settings: Dict[str, Any] = self.client.index(self.index_name).get_settings() if live else {}
         reason = "--force" if force else self.rebuild_reason(live, state, live_settings)
-        hashes = self.hash_files(files)
+        hashes = self.hash_files(files, all_files)
         to_index = self.changed_files(files, hashes, stored_hashes)
         present = {self.relative_key(f) for f in all_files}
         removed = sorted(key for key in stored_hashes if key not in present)
         if reason is None:
+            # Before the 25% rule: the files it sends again count as changed. Not with --limit:
+            # the graph holds only some of the files, so every other page would look changed
+            if len(files) == file_count:
+                to_index = to_index + self.drifted_files(state, live_settings, hashes, to_index)
             changed = len(to_index) + len(removed)
             if changed > REBUILD_CHANGED_FRACTION * file_count:
                 reason = (f"{changed:,} of {file_count:,} files changed "
@@ -890,12 +1143,26 @@ class MeilisearchIndexer:
                         disk_floor_path=meilisearch_db_path())
             raise RebuildFailedError(str(e)) from e
 
-    def hash_files(self, files: List[Path]) -> Dict[str, str]:
+    def hash_files(self, files: List[Path], all_files: Optional[List[Path]] = None) -> Dict[str, str]:
         """
         Content hash of each file, by hash-file key. A file that can't be read is logged,
-        counted and left out.
+        counted and left out. The same read gives what a document takes from the other pages:
+        the links between them, which set self.importance and self.linked_by (LinkGraph), and
+        the platforms of the module pages (self.module_platforms, self.inheriting). Every run
+        that sends documents needs them, and one that sends none has already read the files
+        for their hashes.
+
+        Args:
+            all_files: Every page the links may lead to (files, when it is not given; a run
+                with --limit reads only some, and a page whose module page it doesn't read
+                has no platform)
         """
         hashes: Dict[str, str] = {}
+        extractor = self.metadata_extractor
+        graph = LinkGraph((self.relative_key(f) for f in (files if all_files is None else all_files)),
+                          lambda key, text: extractor.extract_framework(text, str(self.docs_path / key)))
+        module_platforms: Dict[str, Set[str]] = defaultdict(set)
+        self.inheriting = {}
         with Progress(
             SpinnerColumn(),
             TextColumn("[progress.description]{task.description}"),
@@ -906,12 +1173,36 @@ class MeilisearchIndexer:
             task = progress.add_task("Checking files...", total=len(files))
             for file_path in files:
                 try:
-                    hashes[self.relative_key(file_path)] = self.compute_file_hash(file_path)
+                    key = self.relative_key(file_path)
+                    hashes[key], text = self.read_page(file_path)
+                    graph.add(key, text)
+                    listed = extractor.extract_availability_platforms(text)
+                    if listed is None:
+                        self.inheriting[key] = extractor.extract_framework(text, str(file_path)).lower()
+                    elif is_module_page(key) or extractor.extract_kind(text) == 'module':
+                        module_platforms[extractor.extract_framework(text, str(file_path)).lower()] |= listed
                 except OSError as e:
                     console.print(f"[red]Error reading {escape(printable_path(file_path))}: {escape(str(e))}[/red]")
                     self.stats['errors'] += 1
                 progress.update(task, advance=1)
+        self.importance = graph.importance()
+        self.linked_by = graph.linked_by()
+        self.module_platforms = {framework: sorted(platforms) for framework, platforms in module_platforms.items()}
         return hashes
+
+    def stamp_documents(self, key: str, documents: List[Dict[str, Any]]) -> None:
+        """Set on every document of a page (key) what this run gives it besides its file's
+        content: index_gen, its importance, the frameworks whose pages link to it (none: no
+        field), and, for a page without an Availability list, its framework's module page's
+        platforms (none: no platform)"""
+        linked_by = self.linked_by.get(key)
+        for document in documents:
+            if key in self.inheriting:
+                document['platforms'] = self.module_platforms.get(self.inheriting[key], [])
+            document[INDEX_GEN_ATTRIBUTE] = self.index_gen
+            document[IMPORTANCE_ATTRIBUTE] = self.importance.get(key, 0)
+            if linked_by:
+                document[LINKED_BY_ATTRIBUTE] = list(linked_by)
 
     def index_files(self, index: Optional[Index], files: List[Path],
                     hashes: Dict[str, str], after_batch: Optional[Callable[[], None]] = None) -> Dict[str, str]:
@@ -951,8 +1242,7 @@ class MeilisearchIndexer:
                     console.print(f"[red]Skipping {escape(printable_path(relative_path))}: {escape(problem)}[/red]")
                     self.stats['invalid'] += 1
                 elif documents:
-                    for document in documents:
-                        document[INDEX_GEN_ATTRIBUTE] = self.index_gen
+                    self.stamp_documents(str(relative_path), documents)
                     pending_batch.extend(documents)
                     new_hashes[str(relative_path)] = hashes[str(relative_path)]
                     self.stats['processed'] += 1
@@ -1105,7 +1395,7 @@ class MeilisearchIndexer:
             results = index.get_documents({
                 "filter": f"{INDEX_GEN_ATTRIBUTE} NOT EXISTS",
                 "fields": ["file_path"],
-                "limit": UNSTAMPED_FETCH_LIMIT,
+                "limit": DOCUMENT_FETCH_LIMIT,
                 "offset": offset,
             })
             documents = [dict(document) for document in results.results]
@@ -1113,6 +1403,71 @@ class MeilisearchIndexer:
             offset += len(documents)
             if not documents or offset >= int(results.total):
                 return sorted(paths)
+
+    def drifted_files(self, state: Dict[str, Any], live_settings: Dict[str, Any],
+                      hashes: Dict[str, str], to_index: List[Path]) -> List[Path]:
+        """
+        The files, other than to_index, whose live documents differ from what an update
+        would send for them in the fields they take from the other pages: imp, linked_by, and
+        the platforms of a page without an Availability list (its module page's). An update
+        sends only new and changed files, so a page that new pages link to, or whose module
+        page changed its platforms, would keep its old values until the next rebuild; these
+        files are sent again, and the update's add-then-sweep replaces their documents. A
+        run with no such file queues no task: it only reads.
+
+        A field is compared only when the live documents hold it: they were built by this
+        processor version (the hash file records it) and the live settings list the field.
+        Never raises: a read that fails is logged, and the update goes on without these files
+        (the next start compares again).
+        """
+        fields = [field for field in (IMPORTANCE_ATTRIBUTE, LINKED_BY_ATTRIBUTE, 'platforms')
+                  if lists_attribute(live_settings, field)]
+        if state.get("processor_version") != PROCESSOR_VERSION or not fields:
+            return []
+        have = {self.relative_key(f) for f in to_index}
+        # Each key's file_path, built by prefix: file_path_value's Path parsing of 400K keys was
+        # half this comparison's time (the same value: a key is a normalized relative path)
+        prefix = self.file_path_value("_")[:-1]
+        by_value = {prefix + key: key for key in hashes if key not in have}
+        drifted: Dict[str, Set[str]] = {}
+        try:
+            index = self.client.index(self.index_name)
+            offset, total, moved = 0, None, False
+            while True:
+                results = index.get_documents({"fields": ["file_path"] + fields, "limit": DOCUMENT_FETCH_LIMIT,
+                                               "offset": offset})
+                documents = [dict(document) for document in results.results]
+                moved = moved or (total is not None and int(results.total) != total)
+                total = int(results.total)
+                offset += len(documents)
+                for document in documents:
+                    key = by_value.get(str(document.get("file_path")))
+                    if key is None:
+                        continue
+                    if (IMPORTANCE_ATTRIBUTE in fields
+                            and int(document.get(IMPORTANCE_ATTRIBUTE) or 0) != self.importance.get(key, 0)):
+                        drifted.setdefault(key, set()).add(IMPORTANCE_ATTRIBUTE)
+                    if (LINKED_BY_ATTRIBUTE in fields
+                            and sorted(document.get(LINKED_BY_ATTRIBUTE) or []) != self.linked_by.get(key, [])):
+                        drifted.setdefault(key, set()).add(LINKED_BY_ATTRIBUTE)
+                    if ('platforms' in fields and key in self.inheriting
+                            and sorted(document.get("platforms") or [])
+                            != self.module_platforms.get(self.inheriting[key], [])):
+                        drifted.setdefault(key, set()).add("platforms")
+                if not documents or offset >= total:
+                    break
+        except (MeilisearchError, ValueError, TypeError) as e:
+            console.print(f"[yellow]Could not compare the live documents' {', '.join(fields)} with the docs "
+                          f"({escape(str(e))}); updating without it[/yellow]")
+            return []
+        if moved:
+            console.print("[yellow]The live index changed while its documents were read: a file may be "
+                          "missed here; the next start compares again[/yellow]")
+        if drifted:
+            counts = {field: sum(field in changed for changed in drifted.values()) for field in fields}
+            console.print(f"Also re-indexing {len(drifted)} unchanged file(s) whose documents differ from the "
+                          f"docs ({', '.join(f'{field}: {count}' for field, count in counts.items())})")
+        return [self.docs_path / key for key in sorted(drifted)]
 
     def update(self, all_files: List[Path], to_index: List[Path], removed: List[str],
                hashes: Dict[str, str], stored_hashes: Dict[str, str], created_at: str,
@@ -1164,7 +1519,7 @@ class MeilisearchIndexer:
             self.save_hashes({**stored_hashes, **pending}, created_at, still_due, log=False)
 
         # Before any delete: they filter on index_gen
-        self.apply_settings_if_changed(index, live_settings)
+        self.apply_settings_if_changed(index, live_settings, in_place=still_due is not None)
 
         # An older indexer (a rollback) adds a changed file's documents without index_gen
         # and deletes nothing, so its old documents stay beside them, and the hash file it

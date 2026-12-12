@@ -5,7 +5,7 @@ description: Searches Apple developer documentation for Swift, SwiftUI, UIKit, A
 
 # Searching Apple Documentation
 
-400K+ pre-indexed documents: Apple's developer documentation (Swift and Objective-C APIs, HIG, the Swift book), docs.swift.org, Swift Package Index packages, MLX and the App Store Review Guidelines.
+400K+ pre-indexed pages: Apple's developer documentation (Swift and Objective-C APIs, web-service APIs, release notes), the Human Interface Guidelines, the Swift book, docs.swift.org, Swift Package Index packages, MLX and the App Store Review Guidelines.
 
 ## Default Workflow
 
@@ -17,7 +17,7 @@ apple-docs:search_apple_docs(
   summary_mode: true
 )
 ```
-→ Results include `Path: documentation/SwiftUI/navigationstack.md`
+→ Results include `Path: documentation/SwiftUI/navigationstack.md`. Without `summary_mode`, each result carries the page's content, and only the results that fit `token_budget` are shown (the reply says how many more). A page over 12 KB shows its best-matching section, after a note giving its `sections` name for `apple-docs:expand_result`
 
 **Step 2:** Expand using the path from results
 ```
@@ -34,12 +34,12 @@ That's it for most lookups. Add complexity only when needed.
 |------|---------|
 | `apple-docs:search_apple_docs` | Find symbols, search documentation |
 | `apple-docs:expand_result` | Get full documentation for a symbol or path (long pages come in parts) |
-| `apple-docs:list_frameworks` | Browse available frameworks |
+| `apple-docs:list_frameworks` | Browse frameworks and documentation sets, with page counts |
 
 ## When Search Fails
 
 **No results?**
-1. Check framework spelling with `apple-docs:list_frameworks`
+1. Check the framework name with `apple-docs:list_frameworks`
 2. Use exact Apple terminology (e.g., `NavigationStack` not "nav stack")
 3. Remove generic words, keep symbol names
 
@@ -67,11 +67,11 @@ That's it for most lookups. Add complexity only when needed.
 
 | Parameter | Default | Notes |
 |-----------|---------|-------|
-| `query` | *required* | Use exact symbol names; `@State`, `#Preview` and `Type.member` (`Product.purchase`) work as written |
-| `framework` | all | "SwiftUI", "UIKit", "Foundation", etc. |
-| `platform` | all | ios, macos, visionos, watchos, tvos |
-| `summary_mode` | false | **Use `true` for initial searches** |
-| `limit` | 10 | 1-20 |
+| `query` | *required* | Use exact symbol names; `@State`, `#Preview`, `Type.member` (`Product.purchase`), a call (`onChange(of:)`) and a pasted declaration (`init(from decoder: Decoder)`) work as written |
+| `framework` | all | "SwiftUI", "core location", "HIG", "Swift-Book", "App-Store", "Swift-Org" (docs.swift.org), a package ("CareKit", "swift-log") or its module ("CareKit/CareKitUI"); case, spaces and punctuation are ignored |
+| `platform` | all | ios, ipados, macos, mac catalyst, visionos, watchos, tvos. Availability shows that platform's entry, and Deprecated is judged for it (a Swift, DriverKit or summary-only deprecation holds everywhere). Pages that list no OS (Swift book, docs.swift.org, packages, MLX, web-service APIs) are always included |
+| `summary_mode` | false | **Use `true` for initial searches**: about 125 tokens a result, so all `limit` results fit |
+| `limit` | 10 | 1-20; fewer are shown when they don't fit `token_budget` |
 | `offset` | 0 | For pagination |
 | `token_budget` | 5000 | 1000-25000 |
 | `relevance_threshold` | 0.0 | 0.0-1.0, higher = stricter |
@@ -82,7 +82,7 @@ That's it for most lookups. Add complexity only when needed.
 |-----------|-------|
 | `file_path` | Path from search results (`documentation/SwiftUI/button.md`) or symbol name (`Button`, `@State`, `Product.purchase`) |
 | `sections` | Optional: `["declaration", "overview"]` to limit output (taken from the whole page) |
-| `framework` | Optional: framework for symbol lookups (`"SwiftUI"`); use it for common names like `List`, `Text`, `View` |
+| `framework` | Optional: framework for symbol lookups (`"SwiftUI"`, named as in `apple-docs:search_apple_docs`); use it for common names like `List`, `Text`, `View` |
 | `part` | Optional: part of a long page to start from (`5` for the fifth; the reply holds as many parts as fit); without it, the whole page, or from part 1 if it doesn't fit in one response |
 
 **Note:** Symbol-only lookups (e.g., `file_path: "Button"`) can match pages in several frameworks; the result lists the other frameworks. Pass `framework` (e.g., `framework: "SwiftUI"`) or use the full path from search results for precise lookups.
@@ -91,7 +91,7 @@ That's it for most lookups. Add complexity only when needed.
 
 | Parameter | Notes |
 |-----------|-------|
-| `query` | Optional filter: "UI", "Core", "Kit" |
+| `query` | Optional filter on the names: "UI", "Core", "Kit", "swift org" |
 
 ## Examples
 
@@ -106,7 +106,7 @@ apple-docs:expand_result(file_path: "documentation/SwiftUI/asyncimage.md")
 **Check platform availability:**
 ```
 apple-docs:search_apple_docs(query: "RealityView", platform: "visionos")
-→ Check "Availability" in results
+→ Each result's "Availability" shows only the visionOS entry
 ```
 
 **Find framework name:**

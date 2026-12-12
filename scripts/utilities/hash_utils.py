@@ -60,15 +60,6 @@ def compute_hash(content: str) -> str:
     return hashlib.sha256(content.encode('utf-8')).hexdigest()
 
 
-def compute_file_hash(file_path: Path) -> str:
-    """Compute SHA-256 hash of a file, reading in chunks for memory efficiency."""
-    sha256_hash = hashlib.sha256()
-    with open(file_path, "rb") as f:
-        for byte_block in iter(lambda: f.read(4096), b""):
-            sha256_hash.update(byte_block)
-    return sha256_hash.hexdigest()
-
-
 def read_hash_file(hash_file: Path) -> Tuple[Dict[str, Any], Dict[str, Any]]:
     """A hash file's hashes and metadata, as saved.
 

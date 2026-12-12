@@ -158,6 +158,56 @@ class TestHealthEndpoint:
             assert body["meilisearch"] == "disconnected"
 
     @pytest.mark.asyncio
+    async def test_unhealthy_when_meilisearch_stops_answering_after_startup(self):
+        """The client was created at startup; when Meilisearch then stops answering (or
+        answers a 5xx), /health is 503 'unhealthy' (not 'degraded' with 'connected'). A
+        reachable Meilisearch without the index (a fresh volume before its first build
+        is swapped in) stays 'degraded'."""
+        from meilisearch.errors import MeilisearchApiError, MeilisearchCommunicationError
+        import json
+        import requests
+
+        from apple_docs_mcp import health_check
+
+        with patch('apple_docs_mcp.meili_index') as mock_index, \
+             patch('apple_docs_mcp.meili_client') as mock_client, \
+             patch('apple_docs_mcp.get_index_metadata', return_value=None):
+            mock_index.search.return_value = {"facetDistribution": {}}
+            mock_client.get_tasks.return_value = MagicMock(results=[])
+
+            mock_client.health.side_effect = MeilisearchCommunicationError("connection refused")
+            mock_client.index.return_value.get_stats.side_effect = MeilisearchCommunicationError("connection refused")
+            response = await health_check(MagicMock())
+            body = json.loads(response.body)
+            assert response.status_code == 503
+            assert body["status"] == "unhealthy"
+            assert body["meilisearch"] == "unreachable"
+
+            # a connection cut mid-response is a bare requests error
+            mock_client.index.return_value.get_stats.side_effect = requests.exceptions.ChunkedEncodingError("reset")
+            response = await health_check(MagicMock())
+            assert response.status_code == 503
+            assert json.loads(response.body)["status"] == "unhealthy"
+
+            def api_error(status: int, code: str) -> MeilisearchApiError:
+                return MeilisearchApiError("x", MagicMock(status_code=status, text=json.dumps({"code": code})))
+
+            mock_client.index.return_value.get_stats.side_effect = api_error(500, "internal")
+            response = await health_check(MagicMock())
+            body = json.loads(response.body)
+            assert response.status_code == 503
+            assert body["status"] == "unhealthy"
+            assert body["meilisearch"] == "error"
+
+            mock_client.index.return_value.get_stats.side_effect = api_error(404, "index_not_found")
+            response = await health_check(MagicMock())
+            body = json.loads(response.body)
+            assert response.status_code == 503
+            assert body["status"] == "degraded"
+            assert body["meilisearch"] == "connected"
+            assert body["documents"] == 0
+
+    @pytest.mark.asyncio
     async def test_timestamps_come_from_actual_sources(self):
         """Verify timestamps are passed through from their actual sources."""
         from apple_docs_mcp import MINIMUM_EXPECTED_DOCS
@@ -373,18 +423,38 @@ def test_connecting_reads_the_document_count_through_its_own_index_object() -> N
     """init_meilisearch also reconnects while searches run (after a timeout or a failed
     health check). The client keeps one headers dict per index object, and a GET drops its
     Content-Type, so a GET on the index the searches share could send a search without
-    one (415): the count goes through an index object of its own."""
+    one (415): the count goes through an index object of its own, and multi-searches
+    through a client of their own that no GET uses."""
     import apple_docs_mcp
-    client = MagicMock()
-    client.health.return_value = {"status": "available"}
-    client.index.side_effect = lambda uid: MagicMock()
-    with patch.object(apple_docs_mcp.meilisearch, "Client", return_value=client), \
+    clients = [MagicMock(), MagicMock()]
+    for client in clients:
+        client.health.return_value = {"status": "available"}
+        client.index.side_effect = lambda uid: MagicMock()
+    with patch.object(apple_docs_mcp.meilisearch, "Client", side_effect=clients) as make, \
          patch.object(apple_docs_mcp, "meili_client", None), \
          patch.object(apple_docs_mcp, "meili_index", None), \
+         patch.object(apple_docs_mcp, "meili_search_client", None), \
          patch.object(apple_docs_mcp, "_last_health_check", 0.0):
         assert apple_docs_mcp.init_meilisearch() is True
         apple_docs_mcp.meili_index.get_stats.assert_not_called()
-        assert client.index.call_count == 2
+        assert clients[0].index.call_count == 2
+        assert apple_docs_mcp.meili_search_client is not apple_docs_mcp.meili_client
+        clients[1].multi_search.return_value = {"results": [{"hits": []}]}
+        with patch.object(apple_docs_mcp, "ensure_meilisearch_connection", lambda: True):
+            assert apple_docs_mcp.safe_multi_search([("a", {})]) == [{"hits": []}]
+        clients[1].multi_search.assert_called_once()
+        clients[0].multi_search.assert_not_called()
+        # Replies are uncompressed from a Meilisearch on this host
+        assert make.call_args.kwargs["custom_headers"] == {"Accept-Encoding": "identity"}
+
+
+def test_a_remote_meilisearch_keeps_compressed_replies() -> None:
+    import apple_docs_mcp
+    for url, loopback in (("http://localhost:7700", True), ("http://127.0.0.1:7700", True),
+                          ("http://[::1]:7700", True), ("https://meili.example.com", False),
+                          ("http://10.0.0.5:7700", False)):
+        with patch.object(apple_docs_mcp, "MEILISEARCH_URL", url):
+            assert (apple_docs_mcp.meilisearch_headers() is not None) is loopback, url
 
 
 if __name__ == "__main__":

@@ -1,0 +1,40 @@
+# xdocs
+
+> xdocs is a public, read-only MCP server that searches a copy of Apple's developer documentation (400+ frameworks and modules, 400K+ pages) and related Swift and Apple open-source docs, refreshed twice a week. It is an independent project, not affiliated with Apple.
+
+### Connection
+
+- MCP endpoint: https://xdocs.dev/mcp
+- Transport: Streamable HTTP, stateless (POST; `GET /mcp` returns 405)
+- Authentication: none
+- Rate limit: 120 POST requests per minute per IP address; 1000 per minute per address in Claude's and ChatGPT's published connector ranges. Over the limit: HTTP 429 with a `Retry-After` header (seconds)
+- CORS: `Access-Control-Allow-Origin: *` on `/mcp` and `/health`
+- stdio-only clients: `npx -y mcp-remote https://xdocs.dev/mcp`
+- Status: https://xdocs.dev/health (JSON; 200 when healthy, 503 otherwise)
+
+### Tools
+
+- `search_apple_docs(query, framework="", platform="all", limit=10, offset=0, token_budget=5000, summary_mode=false, relevance_threshold=0.0)`: searches the docs, one result per page. `query` up to 256 characters; `limit` 1-20; `token_budget` 1000-25000; `platform` one of ios, ipados, macos, mac catalyst, tvos, watchos, visionos, all; `framework` takes a framework or documentation set (`SwiftUI`, `HIG`, `Swift-Book`, `App-Store`, `Swift-Org`, a package such as `CareKit`); pages that list no OS (Swift book, docs.swift.org, packages, MLX, web-service APIs) are always included under `platform`; without `summary_mode` only the results whose content fits `token_budget` are shown; `*` and `?` are wildcards in one-word queries.
+- `expand_result(file_path, framework="", sections=null, part=0)`: a page's full text, by a path from search results or a symbol name (`Button`, `Text.font`, `@State`). Replies hold up to about 20K tokens; longer pages come in numbered parts.
+- `list_frameworks(query="")`: frameworks and documentation sets with page counts, filtered by name.
+- `get_version()`: server version, search backend status, framework and page counts.
+
+### Coverage
+
+- Apple developer documentation: Swift and Objective-C/C APIs of 400+ frameworks and modules
+- Web-service APIs (App Store Connect API and others), Xcode and OS release notes
+- Human Interface Guidelines
+- The Swift Programming Language book and the C++ interoperability guide
+- docs.swift.org: Swift 6 migration guide, Swift Package Manager, compiler diagnostics, Embedded Swift, DocC, API Design Guidelines and other guides
+- Swift Package Index packages: CareKit, MLX Swift, MLX Swift LM, Swift Argument Parser, SwiftLog, Swift Async Algorithms, Swift OpenAPI Generator, Swift Configuration
+- MLX, Core ML Tools, the Foundation Models Python SDK
+- container, SourceKit-LSP, swift-format, Game Porting Toolkit
+- App Store Review Guidelines and Apple's app privacy pages
+
+## Docs
+
+- [README](https://raw.githubusercontent.com/Averyy/apple-dev-docs/main/README.md): client setup, tools and parameters, limits
+- [SKILL.md](https://xdocs.dev/SKILL.md): skill file for Claude describing the tools
+- [Privacy policy](https://xdocs.dev/privacy.html): what the hosted server logs and keeps
+- [GitHub repository](https://github.com/Averyy/apple-dev-docs): source code, MIT licence
+- [Self-hosting](https://raw.githubusercontent.com/Averyy/apple-dev-docs/main/mcp-server/README.md): running the server with Docker

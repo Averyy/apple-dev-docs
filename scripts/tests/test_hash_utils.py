@@ -11,7 +11,6 @@ from unittest import mock
 from utilities.hash_utils import (
     HashFileError,
     compute_hash,
-    compute_file_hash,
     has_content_changed,
     load_hashes,
     load_metadata,
@@ -62,36 +61,6 @@ class TestHashUtils(unittest.TestCase):
     def test_compute_hash_unicode(self):
         """Test hashing unicode content."""
         result = compute_hash("日本語テスト 🎉")
-        self.assertEqual(len(result), 64)
-
-    # ==========================================================================
-    # compute_file_hash tests
-    # ==========================================================================
-
-    def test_compute_file_hash_basic(self):
-        """Test file hashing."""
-        file_path = Path(self.temp_dir) / "test.txt"
-        file_path.write_text("test file content")
-
-        result = compute_file_hash(file_path)
-        self.assertEqual(len(result), 64)
-
-    def test_compute_file_hash_deterministic(self):
-        """Test that same file produces same hash."""
-        file_path = Path(self.temp_dir) / "test.txt"
-        file_path.write_text("consistent content")
-
-        hash1 = compute_file_hash(file_path)
-        hash2 = compute_file_hash(file_path)
-        self.assertEqual(hash1, hash2)
-
-    def test_compute_file_hash_large_file(self):
-        """Test hashing a file larger than chunk size (4KB)."""
-        file_path = Path(self.temp_dir) / "large.txt"
-        # Create 10KB file
-        file_path.write_text("x" * 10240)
-
-        result = compute_file_hash(file_path)
         self.assertEqual(len(result), 64)
 
     # ==========================================================================

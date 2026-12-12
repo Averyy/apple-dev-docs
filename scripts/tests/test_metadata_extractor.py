@@ -74,6 +74,13 @@ class TestMetadataExtractor(unittest.TestCase):
         metadata = self.extractor.extract_metadata(content, file_path)
         self.assertEqual((metadata["api_name"], metadata["api_name_unprefixed"]), ("UIButton", "Button"))
 
+    def test_extract_metadata_marks_a_package_copy_of_an_inherited_symbol(self) -> None:
+        copy = "# sheet(isPresented:)\n\n**Kind**: method\n\nInherited from `View`.\n\nPresents a sheet.\n"
+        own = "# sheet(isPresented:)\n\n**Kind**: method\n\nPresents a sheet. Inherited from `View` too.\n"
+        for content, expected in ((copy, True), (own, False)):
+            file_path = self.create_test_file(content, "documentation/SPI/pkg/Mod/sheet.md")
+            self.assertIs(self.extractor.extract_metadata(content, file_path)["inherited"], expected)
+
     def test_extract_api_name_ignores_names_in_code_and_prose(self) -> None:
         """A declaration or sample code naming another type doesn't become the API name."""
         content = """# isResponding
@@ -141,21 +148,14 @@ struct ShopView: View {
         result = self.extractor.extract_framework(content, "test.md")
         self.assertEqual(result, "Foundation")
     
-    def test_extract_platforms(self):
-        """Test platform extraction."""
-        test_cases = [
-            ("Available on: iOS 15+, macOS 12+", ["iOS", "macOS"]),
-            ("Platforms: iOS, tvOS, watchOS", ["iOS", "tvOS", "watchOS"]),
-            ("@available(iOS 14, macOS 11, *)", ["iOS", "macOS"]),
-            ("![iOS](badge-ios.png) ![macOS](badge-macos.png)", ["iOS", "macOS"]),
-            ("`iOS 15.0+` `macOS 12.0+` `Mac Catalyst 15.0+`", ["Mac Catalyst", "iOS", "macOS"]),
-        ]
-        
-        for content, expected in test_cases:
+    def test_a_page_without_an_availability_list_has_no_platform(self) -> None:
+        """Its text says nothing reliable (an article about replacing UIWebView names iPadOS): the
+        indexer gives it its module page's platforms."""
+        for content in ("Platforms: iOS, tvOS, watchOS", "@available(iOS 14, macOS 11, *)",
+                        "Supported on iOS and iPadOS devices.", "`iOS 15.0+` `macOS 12.0+`"):
             with self.subTest(content=content):
-                result = self.extractor.extract_platforms(content)
-                self.assertEqual(sorted(result), sorted(expected))
-    
+                self.assertEqual(self.extractor.extract_platforms(content), [])
+
     def test_extract_platforms_from_availability(self) -> None:
         """Apple pages: the **Availability** list, whatever the text mentions."""
         content = """# IOServiceOpen(_:_:_:_:)
@@ -202,6 +202,22 @@ Creates a connection to the IOService. See IOSurface for iOS-style surfaces.
         content = "# Get an App\n\nUse it from iOS apps.\n\n**Availability**:\n- App Store Connect API 1.0+\n"
         self.assertEqual(self.extractor.extract_platforms(content), [])
 
+    def test_extract_availability(self) -> None:
+        """The Availability list as one line: platforms sharing a version, beta mark and
+        deprecation are named together."""
+        listed = ("# a\n\n**Availability**:\n- iOS 16.0+\n- iPadOS 16.0+\n- macOS 13.0+ - Deprecated in 15.0\n"
+                  "- tvOS 17.0+ (Beta)\n- watchOS 9.0+ - Deprecated in 100000.0\n- visionOS - Deprecated\n"
+                  "- Mac Catalyst\n- Xcode 14.0+\n\n## Declaration\n")
+        self.assertEqual(self.extractor.extract_availability(listed),
+                         "iOS, iPadOS 16.0+; macOS 13.0+ (deprecated 15.0); tvOS 17.0+ (beta); "
+                         "watchOS 9.0+ (deprecated); visionOS (deprecated); Mac Catalyst; Xcode 14.0+")
+        # The page's list only: a later section's, or none, gives nothing
+        self.assertIsNone(self.extractor.extract_availability("# a\n\n## Topics\n\n**Availability**:\n- iOS 2.0+\n"))
+        self.assertIsNone(self.extractor.extract_availability("# Scheduling\n\nCreate one.\n"))
+        # extract_metadata carries it (every chunk of a long page gets it)
+        self.assertEqual(self.extractor.extract_metadata(listed, "documentation/UIKit/a.md")["availability"],
+                         self.extractor.extract_availability(listed))
+
     def test_extract_deprecated(self) -> None:
         """Deprecated: Apple's summary before the page's first section, or every listed platform."""
         summary = ("# scheduleLocalNotification(_:)\n\n**Framework**: UIKit  \n**Kind**: method\n\n"
@@ -221,6 +237,10 @@ Creates a connection to the IOService. See IOSurface for iOS-style surfaces.
             ("# a\n\n**Availability**:\n- iOS 15.0+\n\n## Declaration\n", False),
             ("# Scheduling a notification\n\n**Framework**: User Notifications\n\nCreate one.\n\n#### Overview\n\nText.\n",
              False),
+            # A Swift (or DriverKit) mark holds on every platform, with no summary
+            ("# a\n\n**Availability**:\n- iOS 8.0+\n- macOS 10.10+\n- Swift 4.1+ - Deprecated in 4.1\n\n"
+             "## Declaration\n", True),
+            ("# a\n\n**Availability**:\n- iOS 8.0+\n- Swift 4.1+\n\n## Declaration\n", False),
             # A quote or a list in a later section isn't the page's
             ("# a\n\n**Availability**:\n- iOS 15.0+\n\n## Discussion\n\n> **Deprecated**: quoted in the text\n", False),
             ("# a\n\n## Topics\n\n**Availability**:\n- iOS 2.0+ - Deprecated\n", False),
@@ -250,15 +270,6 @@ Creates a connection to the IOService. See IOSurface for iOS-style surfaces.
                 self.assertIsNone(self.extractor.extract_deprecation(content))
                 self.assertNotIn("deprecation", self.extractor.extract_metadata(content, "documentation/UIKit/a.md"))
 
-    def test_platform_scan_matches_whole_words_only(self) -> None:
-        """Without an Availability list, IOService or IOSurface don't name iOS."""
-        self.assertEqual(self.extractor.extract_platforms("Registers an IOService with the IOSurface."), [])
-        self.assertEqual(self.extractor.extract_platforms("Uses AVAudioSession in scenarios like UPL_IOSYNC."), [])
-        self.assertEqual(self.extractor.extract_platforms("Supported on iOS and iPadOS devices."), ["iOS", "iPadOS"])
-        # A version right after the name
-        self.assertEqual(self.extractor.extract_platforms("Deployable on iOS15+ and tvOS15+ (ct.target.macOS13)."),
-                         ["iOS", "macOS", "tvOS"])
-    
     def test_extract_kind(self):
         """Test API kind extraction: the **Kind** line, normalized."""
         test_cases = [
@@ -315,7 +326,8 @@ Creates a connection to the IOService. See IOSurface for iOS-style surfaces.
         for content in test_cases:
             with self.subTest(content=content):
                 self.assertEqual(self.extractor.extract_kind(content), "article")
-        roles = [("API Collection", "collection"), ("Sample Code", "sample-code"), ("Article", "article")]
+        roles = [("API Collection", "collection"), ("Sample Code", "sample-code"), ("Article", "article"),
+                 ("Framework", "module"), ("Technology", "module")]
         for role, expected in roles:
             with self.subTest(role=role):
                 content = (f"# Title\n\n**Framework**: Kit  \n**Role**: {role}  \n"
@@ -517,19 +529,6 @@ A Boolean value that indicates a response is being generated.
         self.assertEqual(len({self.extractor.generate_document_id(p) for p in paths}), 2)
         self.assertEqual(self.extractor.normalize_file_path("test.md"), "test.md")
 
-    def test_is_framework_main_page(self):
-        """Test framework main page detection."""
-        # Test index file
-        self.assertTrue(self.extractor.is_framework_main_page("", "documentation/SwiftUI/index.md"))
-        self.assertTrue(self.extractor.is_framework_main_page("", "documentation/UIKit/README.md"))
-        
-        # Test content-based detection
-        content = "# SwiftUI Framework\n\nOverview of SwiftUI"
-        self.assertTrue(self.extractor.is_framework_main_page(content, "test.md"))
-        
-        # Test non-main page
-        self.assertFalse(self.extractor.is_framework_main_page("class View {}", "View.md"))
-    
     def test_complete_metadata_extraction(self):
         """Test complete metadata extraction."""
         content = """# View
@@ -583,7 +582,6 @@ struct MyView: View {
         self.assertEqual(metadata["platforms"], ["iOS", "macOS", "tvOS", "watchOS"])
         # Overview should come from the Overview section, not the first paragraph
         self.assertIn("You create custom views", metadata["overview"])
-        self.assertFalse(metadata["is_framework_main"])
         self.assertEqual(metadata["url"], "https://developer.apple.com/documentation/swiftui/view")
         self.assertEqual(metadata["file_path"], "documentation/SwiftUI/View.md")
 

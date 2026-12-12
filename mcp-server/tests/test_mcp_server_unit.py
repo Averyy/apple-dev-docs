@@ -22,7 +22,8 @@ sys.path.insert(0, str(Path(__file__).parent.parent))
 import apple_docs_mcp
 from apple_docs_mcp import (
     EXPAND_FIELDS, EXPAND_TOKEN_CAP, FILE_CHUNKS_LIMIT, cut_text, escape_filter_value,
-    estimate_tokens, expand_result, get_file_chunks, search_apple_docs, RateLimitMiddleware, load_platform_networks,
+    estimate_tokens, expand_result, get_file_chunks, list_frameworks, search_apple_docs, RateLimitMiddleware,
+    load_platform_networks,
 )
 
 
@@ -352,8 +353,11 @@ class TestLoadPlatformNetworks(unittest.TestCase):
 
 
 _FILTER_RE = re.compile(r'(\w+) = "((?:[^"\\]|\\.)*)"')
+_NUMBER_FILTER_RE = re.compile(r'(\w+) = (-?\d+)(?![\w.])')
 _IN_FILTER_RE = re.compile(r'(\w+) IN \[([^\]]*)\]')
 _STARTS_WITH_FILTER_RE = re.compile(r'(\w+) STARTS WITH "((?:[^"\\]|\\.)*)"')
+_IS_EMPTY_FILTER_RE = re.compile(r'(\w+) IS EMPTY')
+_OR_GROUP_RE = re.compile(r'\(((?:"(?:[^"\\]|\\.)*"|[^()"])+ OR (?:"(?:[^"\\]|\\.)*"|[^()"])+)\)')
 _QUOTED_RE = re.compile(r'"((?:[^"\\]|\\.)*)"')
 
 
@@ -378,29 +382,49 @@ class FakeIndex:
     list order (their rank), filtered, made distinct and limited; with showRankingScore,
     a hit's _rankingScore is its document's (default 1.0); with facets, the
     facetDistribution of every match. get_documents: the documents the filter matches. A
-    filter (=, IN, STARTS WITH, joined by AND) compares values ignoring case, as
-    Meilisearch does, and matches an escaped backslash or quote literally, as v1.60 does in
-    searches and documents fetches alike (a search parses its filter, renders it and parses
-    it again, and since v1.50 the render escapes each value again; v1.49's left a backslash
-    unescaped, so a search failed on one or misread it).
+    filter (=, IN, STARTS WITH, IS EMPTY, (a OR b), joined by AND) compares values ignoring
+    case (= matches any item of a list), as Meilisearch does, and matches an escaped
+    backslash or quote literally, as v1.60 does in searches and documents fetches alike (a
+    search parses its filter, renders it and parses it again, and since v1.50 the render
+    escapes each value again; v1.49's left a backslash unescaped, so a search failed on one
+    or misread it). Unlike Meilisearch, a field a document lacks counts as empty (IS EMPTY).
     """
 
     def __init__(self, documents: List[Dict[str, Any]]) -> None:
         self.documents = documents
         self.searches: List[Dict[str, Any]] = []
         self.fetches: List[Dict[str, Any]] = []
+        self.multi_searches: List[List[Dict[str, Any]]] = []  # the queries of each /multi-search request
+
+    @staticmethod
+    def _values(doc: Dict[str, Any], field: str) -> List[str]:
+        """The values a document has in a field (each item of a list), lowercased."""
+        value = doc.get(field, "")
+        return [str(item).lower() for item in (value if isinstance(value, list) else [value])]
 
     @staticmethod
     def _matches(doc: Dict[str, Any], filter_expr: Optional[str]) -> bool:
         expr = filter_expr or ""
+        # (a OR b): one of its clauses
+        for group in _OR_GROUP_RE.findall(expr):
+            if not any(FakeIndex._matches(doc, clause) for clause in group.split(" OR ")):
+                return False
+        expr = _OR_GROUP_RE.sub("", expr)
+        for field in _IS_EMPTY_FILTER_RE.findall(expr):
+            if doc.get(field):
+                return False
         for field, values in _IN_FILTER_RE.findall(expr):
-            if str(doc.get(field, "")).lower() not in [_unescape(v) for v in _QUOTED_RE.findall(values)]:
+            # (a list field matches when any of its items does)
+            if not set(FakeIndex._values(doc, field)) & {_unescape(v) for v in _QUOTED_RE.findall(values)}:
                 return False
         for field, value in _STARTS_WITH_FILTER_RE.findall(expr):
             if not str(doc.get(field, "")).lower().startswith(_unescape(value)):
                 return False
+        for field, number in _NUMBER_FILTER_RE.findall(expr):
+            if number not in FakeIndex._values(doc, field):
+                return False
         for field, value in _FILTER_RE.findall(_IN_FILTER_RE.sub("", expr)):
-            if str(doc.get(field, "")).lower() != _unescape(value):
+            if _unescape(value) not in FakeIndex._values(doc, field):
                 return False
         return True
 
@@ -429,6 +453,12 @@ class FakeIndex:
             for hit, doc in zip(projected, hits):
                 hit["_rankingScore"] = doc.get("_rankingScore", 1.0)
         return {"hits": projected, **({"facetDistribution": facets} if facets else {})}
+
+    def multi_search(self, queries: List[Dict[str, Any]]) -> Dict[str, Any]:
+        """A /multi-search request: each query searched in turn, as search does."""
+        self.multi_searches.append(queries)
+        return {"results": [self.search(query["q"], {k: v for k, v in query.items() if k not in ("q", "indexUid")})
+                            for query in queries]}
 
     def get_documents(self, params: Dict[str, Any]) -> SimpleNamespace:
         self.fetches.append(dict(params))
@@ -460,8 +490,8 @@ LONG_PIECES = [f"## Section {i}\n\n" + body for i, body in enumerate(LONG_BODIES
 
 
 # The fields the indexer makes filterable (scripts/index_to_meilisearch.py INDEX_SETTINGS)
-FILTERABLE = ["framework", "platforms", "kind", "is_framework_main", "file_path", "api_name",
-              "api_name_unprefixed", "is_chunk", "index_gen"]
+FILTERABLE = ["framework", "platforms", "kind", "file_path", "api_name",
+              "api_name_unprefixed", "linked_by", "is_chunk", "chunk_index", "index_gen"]
 
 
 class ToolTestCase(unittest.TestCase):
@@ -489,7 +519,8 @@ class ToolTestCase(unittest.TestCase):
         index = FakeIndex(documents)
         # The framework counts are this index's (get_framework_counts caches them), and it
         # filters on every field the indexer makes filterable
-        for name, value in (("meili_index", index), ("ensure_meilisearch_connection", lambda: True),
+        for name, value in (("meili_index", index), ("meili_search_client", index),
+                            ("ensure_meilisearch_connection", lambda: True),
                             ("_frameworks_cache", None), ("filterable_attributes", lambda: FILTERABLE)):
             patcher = patch.object(apple_docs_mcp, name, value)
             patcher.start()
@@ -522,6 +553,27 @@ class TestSearchDistinct(ToolTestCase):
         # A page indexed as one document has no part
         self.assertRegex(result, r"(?m)^Framework: Swift \| Type: struct$")
 
+    def test_availability_ends_the_framework_line_and_a_platform_shows_its_own(self) -> None:
+        pieces = ["# Concurrency\n\nasync let intro\n", "## Async let\n\nasync let details\n"]
+        availability = "iOS, iPadOS 16.0+; macOS 13.0+ (deprecated 15.0)"
+        chunks = [dict(chunk, availability=availability, platforms=["ios", "ipados", "macos"])
+                  for chunk in page_documents(PATH, pieces)]
+        bare = dict(symbol_doc("documentation/Swift/task.md", "Task", "Swift", kind="struct"))
+        self.use_index([chunks[1], bare])
+
+        result = search_apple_docs("async let", summary_mode=True)
+        self.assertRegex(result, rf"(?m)^Framework: Swift-Book \| Type: article \| Part 2 of 2"
+                                 rf" \| Availability: {re.escape(availability)}$")
+        # Without availability the line is as before
+        self.assertRegex(search_apple_docs("Task", summary_mode=True), r"(?m)^Framework: Swift \| Type: struct$")
+        # A platform's own entry only, whatever the case it is given in
+        # (the page has no deprecation of its own: the macOS entry's mark makes it deprecated there)
+        for platform, shown, label in (("macOS", "macOS 13.0+ (deprecated 15.0)", " \\| Deprecated"),
+                                       ("iPadOS", "iPadOS 16.0+", "")):
+            self.assertRegex(search_apple_docs("async let", platform=platform, summary_mode=True),
+                             rf"(?m)^Framework: Swift-Book \| Type: article{label} \| Part 2 of 2"
+                             rf" \| Availability: {re.escape(shown)}$")
+
 
 ALL_PLATFORMS = ["iOS", "iPadOS", "Mac Catalyst", "macOS", "tvOS", "visionOS", "watchOS"]
 
@@ -544,8 +596,8 @@ def result_titles(result: str) -> List[str]:
 
 
 def name_searches(index: "FakeIndex") -> List[Dict[str, Any]]:
-    """The searches an index got, without get_framework_counts' (a query of several words
-    looks up the frameworks it names: named_frameworks)."""
+    """The searches an index got, without get_framework_counts' (any query looks up the
+    frameworks it names: named_frameworks, NamedPages.join_module; so does a framework parameter)."""
     return [search for search in index.searches if not (search["q"] == "" and search.get("limit") == 0)]
 
 
@@ -627,6 +679,19 @@ class TestRanking(ToolTestCase):
         self.assertEqual(result_titles(search_apple_docs("withAnimation", summary_mode=True)),
                          ["withAnimation(_:_:)", "Animating views with withAnimation"])
 
+    def test_the_page_a_file_name_query_names_comes_first(self) -> None:
+        key = "com.apple.developer.associated-domains"
+        page = dict(symbol_doc(f"documentation/BundleResources/Entitlements/{key}.md", "Associated Domains Entitlement",
+                               "BundleResources", kind="property", rank=0.9), content=key)
+        other = dict(symbol_doc("documentation/Xcode/configuring-domains.md", "Configuring domains", "Xcode",
+                                kind="article", rank=1.0), content=key)
+        self.use_index([other, page])
+        self.assertEqual(result_titles(search_apple_docs(key, summary_mode=True)),
+                         ["Associated Domains Entitlement", "Configuring domains"])
+        # Words are no file name
+        self.assertLess(apple_docs_mcp.calculate_relevance_score(dict(page, _rankingScore=0.9), "associated domains"),
+                        0.9 * 0.8 + apple_docs_mcp.TITLE_EXACT_BOOST)
+
     def test_scores_stay_between_0_and_1(self) -> None:
         exact = apple_docs_mcp.calculate_relevance_score({"title": "Text", "_rankingScore": 1.0}, "Text")
         self.assertEqual(exact, 1.0)
@@ -641,15 +706,17 @@ class TestRanking(ToolTestCase):
                    "class to schedule local notifications instead.")
         method = {"title": "scheduleLocalNotification(_:)", "api_name": "scheduleLocalNotification",
                   "kind": "method", "deprecated": True, "deprecation": summary, "_rankingScore": 1.0}
-        # (Its name holds the words: title_words_boost)
+        # Its name holds the words, but a deprecated page gets no title_words_boost (a current one does)
         words = apple_docs_mcp.TITLE_WORDS_BOOST
-        self.assertEqual(score(method, "schedule local notification"), round(0.8 * factor + words, 6))
+        self.assertEqual(score(dict(method, deprecated=False, deprecation=None), "schedule local notification"),
+                         round(0.8 + words, 6))
+        self.assertEqual(score(method, "schedule local notification"), round(0.8 * factor, 6))
         # A word the summary doesn't hold: the page's own text matched
-        self.assertEqual(score(method, "schedule local notification delivery"), round(0.8 + words * 3 / 4, 6))
+        self.assertEqual(score(method, "schedule local notification delivery"), 0.8)
         # A link's destination isn't the summary's text
         self.assertEqual(score(method, "unusernotificationcenter md"), 0.8)
         # Deprecated without a summary, or named by the query (a title or named-symbol boost)
-        self.assertEqual(score(dict(method, deprecation=None), "schedule local notification"), round(0.8 + words, 6))
+        self.assertEqual(score(dict(method, deprecation=None), "schedule local notification"), 0.8)
         self.assertEqual(score(method, "scheduleLocalNotification"), 0.9)
         self.assertEqual(score(dict(method, title="UILocalNotification", api_name="UILocalNotification"),
                                "UILocalNotification schedule local notification"), 0.9)
@@ -657,7 +724,7 @@ class TestRanking(ToolTestCase):
         alert = {"title": "Alert", "api_name": "Alert", "kind": "struct", "deprecated": True,
                  "deprecation": "Use a [`View`](./view.md) modifier like [`alert(_:isPresented:actions:)`]"
                                 "(./view/alert%28_,ispresented,actions%29-8584l.md) instead.", "_rankingScore": 1.0}
-        self.assertEqual(score(alert, "show an alert"), round(0.8 + words / 2, 6))
+        self.assertEqual(score(alert, "show an alert"), 0.8)
         # The current page outranks the deprecated one the search scored higher, which is
         # marked deprecated with what to use instead
         deprecated = dict(symbol_doc("documentation/UIKit/uiapplication/schedulelocalnotification(_).md",
@@ -687,7 +754,7 @@ class TestRanking(ToolTestCase):
         paths = re.findall(r"^Path: `([^`]+)`$", result, re.MULTILINE)
         self.assertEqual(paths, [swiftui["file_path"], uikit["file_path"], article["file_path"]])
         self.assertIn("## 1. Button (95%)", result)
-        self.assertIn("## 2. Button (86%)", result)
+        self.assertIn("## 2. Button (89%)", result)
 
     def test_a_query_naming_the_framework_in_several_words(self) -> None:
         container = symbol_doc("documentation/CoreData/nspersistentcontainer.md", "NSPersistentContainer",
@@ -780,13 +847,15 @@ class TestRanking(ToolTestCase):
         self.assertEqual(index.searches[1]["filter"],
                          f'framework = "AVFAudio" AND api_name = "Data" AND {apple_docs_mcp.TYPE_KINDS_FILTER}')
         # A query of several words is no name (only the name its words spell is searched
-        # for: TestSpelledNames); top matches that weren't cut hold every match (with a
-        # framework, the types named so after a prefix are looked up: TestUnprefixedNames)
+        # for: TestSpelledNames, and the types it spells without a prefix: TestUnprefixedNames);
+        # top matches that weren't cut hold every match (with a framework, the types named so
+        # after a prefix are looked up too)
         index = self.use_index([dict(doc, content="data stream") for doc in properties] + [data])
         search_apple_docs("data stream", summary_mode=True)
         search_apple_docs("Data", framework="Foundation", summary_mode=True)
         self.assertEqual([(s["q"], s.get("filter")) for s in name_searches(index)],
                          [("data stream", None), ("datastream", 'api_name = "datastream"'),
+                          ("", 'api_name_unprefixed IN ["datastream"] AND ' + apple_docs_mcp.TYPE_KINDS_FILTER),
                           ("Data", 'framework = "Foundation"'),
                           ("", 'framework = "Foundation" AND api_name_unprefixed IN ["Data"] AND '
                                + apple_docs_mcp.TYPE_KINDS_FILTER)])
@@ -818,7 +887,7 @@ class TestRanking(ToolTestCase):
         self.use_index([dict(doc, content="Concurrency Task") for doc in (article, tasks, task)])
         result = search_apple_docs("Concurrency Task", summary_mode=True)
         self.assertEqual(result_titles(result), ["Task", "Concurrency", "TaskGroup"])
-        self.assertIn("## 1. Task (82%)", result)
+        self.assertIn("## 1. Task (89%)", result)
         score = apple_docs_mcp.calculate_relevance_score
         boosted = {"title": "Task", "api_name": "Task", "kind": "struct", "_rankingScore": 1.0}
         self.assertEqual(score(boosted, "async Task"), 0.9)
@@ -883,6 +952,24 @@ class TestQuestionQueries(ToolTestCase):
         self.assertEqual(terms("What?", "What?"), "What?")
         self.assertEqual(terms("What is it?", "What is it"), "What is it")
 
+    def test_a_comparison_is_searched_without_its_vs(self) -> None:
+        terms = apple_docs_mcp.question_terms
+        for query, searched in (("opaque types some vs any", "opaque types some any"),
+                                ("@StateObject vs @Observable migration", "@StateObject @Observable migration"),
+                                ("UIView versus CALayer", "UIView CALayer"), ("UIView vs. CALayer", "UIView CALayer")):
+            self.assertEqual(terms(query, query), searched, query)
+        # "VS Code" is a name: only the lower case "vs" is a comparison, with two other words left
+        for query in ("Swift VS Code extension", "UIView Vs CALayer", "UIView vs", "vs versus", "vs"):
+            self.assertEqual(terms(query, query), query, query)
+
+    def test_a_selector_or_key_path_is_searched_by_its_name(self) -> None:
+        terms = apple_docs_mcp.question_terms
+        for query, searched in (("#selector(UIView.layoutSubviews)", "UIView.layoutSubviews"),
+                                ("#selector(getter: UIView.frame)", "UIView.frame"),
+                                ("#keyPath(Person.name)", "Person.name"),
+                                ("#selector(setValue(_:forKey:))", "setValue(_:forKey:)")):
+            self.assertEqual(terms(query, query), searched, query)
+
     def test_search_sends_the_subject(self) -> None:
         index = self.use_index([symbol_doc("documentation/SwiftUI/navigationstack.md", "NavigationStack",
                                            "SwiftUI", kind="struct")])
@@ -909,7 +996,7 @@ class TestSpelledNames(ToolTestCase):
                                + [framework])
         result = search_apple_docs("vision entitlement services", summary_mode=True)
         self.assertEqual(result_titles(result), ["VisionEntitlementServices", "Entitlements", "WWDC25"])
-        self.assertIn("## 1. VisionEntitlementServices (95%)", result)
+        self.assertIn("## 1. VisionEntitlementServices (100%)", result)
         name = name_searches(index)[1]
         self.assertEqual((name["q"], name["filter"], name["limit"], name["distinct"], name["showRankingScore"]),
                          ("visionentitlementservices", 'api_name = "visionentitlementservices"',
@@ -926,7 +1013,7 @@ class TestSpelledNames(ToolTestCase):
         self.use_index([dict(doc, content="vision entitlement services") for doc in (entitlements, framework)])
         result = search_apple_docs("vision entitlement services", summary_mode=True)
         self.assertEqual(result_titles(result), ["VisionEntitlementServices", "Entitlements"])
-        self.assertIn("## 1. VisionEntitlementServices (95%)", result)
+        self.assertIn("## 1. VisionEntitlementServices (100%)", result)
         self.assertIn("Showing 1-2 of 2 results\n", result)
 
     def test_a_named_page_past_the_top_matches_says_so(self) -> None:
@@ -980,13 +1067,15 @@ class TestSpelledNames(ToolTestCase):
                                   kind="article", rank=0.99), content="Swift Data")
         index = self.use_index([article, data])
         result = search_apple_docs("What is Swift Data?", summary_mode=True)
-        self.assertEqual([s["q"] for s in name_searches(index)], ["Swift Data", "SwiftData"])
+        # (Then the types it spells without a prefix, and the module page of the framework it
+        # names: NamedPages.join_unprefixed, join_module)
+        self.assertEqual([s["q"] for s in name_searches(index)], ["Swift Data", "SwiftData", "", ""])
         self.assertEqual(result_titles(result), ["SwiftData", "Adding and editing"])
         # The search's filters apply to the name's too
         index.searches.clear()
         search_apple_docs("swift data", framework="SwiftData", platform="ios", summary_mode=True)
         self.assertEqual(name_searches(index)[1]["filter"],
-                         'framework = "SwiftData" AND platforms = "ios" AND api_name = "swiftdata"')
+                         'framework = "SwiftData" AND (platforms = "ios" OR platforms IS EMPTY) AND api_name = "swiftdata"')
 
     def test_only_a_query_of_plain_words_spells_a_name(self) -> None:
         index = self.use_index([symbol_doc("documentation/SwiftUI/state.md", "State", "SwiftUI", kind="struct"),
@@ -1055,8 +1144,8 @@ class TestWildcards(ToolTestCase):
              "UIAlertController", "UIButton"]
 
     def uikit(self) -> List[Dict[str, Any]]:
-        return [symbol_doc(f"documentation/UIKit/{name.lower()}.md", name) for name in self.NAMES] + \
-            [symbol_doc("documentation/AppKit/nsviewcontroller.md", "NSViewController", "AppKit")]
+        return [symbol_doc(f"documentation/UIKit/{name.lower()}.md", name, platforms=["iOS"]) for name in self.NAMES] + \
+            [symbol_doc("documentation/AppKit/nsviewcontroller.md", "NSViewController", "AppKit", platforms=["macOS"])]
 
     def test_infix_pattern_lists_names_by_prefix(self) -> None:
         index = self.use_index(self.uikit())
@@ -1219,6 +1308,123 @@ class TestSummaries(ToolTestCase):
         self.assertEqual(expand_result(readme["file_path"], sections=["overview"]).splitlines()[0], "# README")
 
 
+class TestPlatformFilter(ToolTestCase):
+    """A platform filter keeps the pages that list no platforms (the Swift book, docs.swift.org)."""
+
+    def test_pages_without_platforms_pass_a_platform_filter(self) -> None:
+        book = symbol_doc("documentation/Swift-Book/concurrency.md", "Concurrency", "Swift-Book", kind="article",
+                          platforms=[])
+        ios = symbol_doc("documentation/SwiftUI/concurrent.md", "Concurrent", "SwiftUI", kind="struct",
+                         platforms=["iOS", "macOS"])
+        mac = symbol_doc("documentation/AppKit/concurrency.md", "Concurrency", "AppKit", kind="class",
+                         platforms=["macOS"])
+        index = self.use_index([book, ios, mac])
+
+        def paths(query: str) -> List[str]:
+            result = search_apple_docs(query, platform="iOS", summary_mode=True)
+            return sorted(re.findall(r"^Path: `([^`]+)`$", result, re.MULTILINE))
+
+        # The macOS-only page is filtered out, a page of no platforms isn't; in a wildcard too
+        self.assertEqual(paths("Concurrency"), [book["file_path"]])
+        self.assertEqual(index.searches[0]["filter"], '(platforms = "ios" OR platforms IS EMPTY)')
+        self.assertEqual(paths("Concur*"), sorted([book["file_path"], ios["file_path"]]))
+        self.assertEqual(index.fetches[-1]["filter"],
+                         '(platforms = "ios" OR platforms IS EMPTY) AND api_name STARTS WITH "Concur"')
+
+
+class TestLongPageDisplay(ToolTestCase):
+    """A default (full) reply shows a page over 12 KB from its section that best matches the query."""
+
+    @staticmethod
+    def long_page(file_path: str, **fields: Any) -> Dict[str, Any]:
+        sections = [f"## Section {i}\n\n" + f"filler{i} text. " * 150 for i in range(10)]
+        sections[7] = "## Gesture handling\n\nThe pinch recognizer reports its scale. " + "more. " * 100
+        return dict(symbol_doc(file_path, "Gestures", "UIKit", kind="article"),
+                    content="# Gestures\n\nIntro.\n\n" + "\n\n".join(sections), **fields)
+
+    def test_the_section_that_matches_is_shown_with_the_name_expand_result_reads_it_by(self) -> None:
+        page = self.long_page("documentation/UIKit/gestures.md")
+        self.assertGreater(len(page["content"].encode()), 12000)
+        self.use_index([page])
+
+        result = search_apple_docs("pinch recognizer")
+
+        # The window holding the match (sections 6 to 9) is shown from its start
+        self.assertIn('\n\n[Section 4 of 5 of this page: Section 6 (expand_result sections=["section_6"]); '
+                      "expand_result has the whole page]\n\n## Section 6\n", result)
+        self.assertIn("The pinch recognizer", result)
+        self.assertNotIn("Intro.", result)
+        self.assertLessEqual(len(result), 7000)
+        # The section's name is the one expand_result takes
+        self.assertIn("filler6", expand_result(page["file_path"], sections=["section_6"]))
+
+    def test_a_wildcard_result_is_windowed_too(self) -> None:
+        page = dict(self.long_page("documentation/UIKit/pinchgestures.md"), title="PinchGestures",
+                    api_name="PinchGestures")
+        self.use_index([page])
+        # The pattern's words are the query: only the section on the pinch recognizer holds "pinch"
+        result = search_apple_docs("Pinch*")
+        self.assertIn("[Section 4 of 5 of this page: Section 6", result)
+        self.assertNotIn("Intro.", result)
+
+    def test_the_note_names_the_heading_and_gives_a_sections_key_only_for_a_unique_one(self) -> None:
+        # A heading that occurs twice would read the earlier section: no key. A part's first window
+        # starts with its own heading, which is named like any other
+        page = self.long_page("documentation/UIKit/gestures.md", chunk_index=1, total_chunks=2)
+        page["content"] = page["content"].replace("# Gestures\n\nIntro.", "## Introduction\n\nIntro.")
+        self.use_index([page])
+        self.assertIn('[Section 1 of 5 of this part: Introduction (expand_result sections=["introduction"]);',
+                      search_apple_docs("intro"))
+        page["content"] = page["content"].replace("## Section 8\n", "## Introduction\n")
+        self.assertIn("[Section 1 of 5 of this part: Introduction; expand_result has the whole page]",
+                      search_apple_docs("intro"))
+
+    def test_a_page_of_up_to_12_kb_and_summary_mode_show_as_before(self) -> None:
+        short = self.long_page("documentation/UIKit/gestures.md")
+        short["content"] = "# Gestures\n\nThe pinch recognizer.\n\n" + short["content"][:11000].rstrip()
+        self.use_index([short])
+        result = search_apple_docs("pinch recognizer")
+        self.assertIn("\n\n" + short["content"] + "\n", result)
+        self.assertNotIn("[Section", result)
+        long = self.long_page("documentation/UIKit/gestures.md")
+        self.use_index([long])
+        self.assertNotIn("[Section", search_apple_docs("pinch recognizer", summary_mode=True))
+
+    def test_a_part_of_a_page_counts_its_own_sections(self) -> None:
+        part = self.long_page("documentation/UIKit/gestures.md", chunk_index=2, total_chunks=3)
+        self.use_index([part])
+        result = search_apple_docs("pinch recognizer")
+        self.assertIn("| Part 3 of 3", result)
+        self.assertIn("[Section 4 of 5 of this part: Section 6", result)
+
+
+class TestPlatformDeprecation(ToolTestCase):
+    """With a platform, a page is deprecated only where its own entry is marked."""
+
+    def test_the_label_follows_the_platforms_entry(self) -> None:
+        def page(name: str, availability: str, deprecated: bool = True, **fields: Any) -> Dict[str, Any]:
+            return dict(symbol_doc(f"documentation/Foundation/{name.lower()}.md", name, "Foundation", kind="method"),
+                        availability=availability, deprecated=deprecated, **fields)
+
+        mac_only = page("legacyStore", "iOS 13.0+; macOS 10.15+ (deprecated 12.0)")
+        on_ios = page("legacyView", "iOS 8.0+ (deprecated 15.0); visionOS 1.0+", deprecated=False)
+        swift = page("legacyFlat", "iOS 8.0+; macOS 10.10+; Swift (deprecated 4.1)",
+                     deprecation="Use compactMap(_:).")
+        blanket = page("legacyBlanket", "iOS 8.0+; macOS 10.10+", deprecation="Use something else.")
+        self.use_index([mac_only, on_ios, swift, blanket])
+
+        def labels(platform: str) -> Dict[str, str]:
+            result = search_apple_docs("legacy", platform=platform, summary_mode=True)
+            return {re.search(r"Path: `[^`]*/(\w+)\.md`", block).group(1): "Deprecated" in block.split("Path:")[0]
+                    for block in result.split("\n---\n") if "Path:" in block}
+
+        self.assertEqual(labels("ios"), {"legacystore": False, "legacyview": True, "legacyflat": True, "legacyblanket": True})
+        self.assertEqual(labels("macos"), {"legacystore": True, "legacyview": False, "legacyflat": True, "legacyblanket": True})
+        # The Swift entry stays in the Availability line with the platform's
+        self.assertIn("Availability: iOS 8.0+; Swift (deprecated 4.1)",
+                      search_apple_docs("legacyFlat", platform="ios", summary_mode=True))
+
+
 class TestNoResults(ToolTestCase):
     """A filter nothing can match says why: a framework the index doesn't have (with close
     names and list_frameworks), a platform that isn't one (with the platforms)."""
@@ -1251,7 +1457,8 @@ class TestNoResults(ToolTestCase):
         # Every platform a page can have is filtered on, in any case
         for platform in ALL_PLATFORMS + ["IOS", "mac catalyst"]:
             search_apple_docs("Button", platform=platform, summary_mode=True)
-            self.assertEqual(index.searches[-1]["filter"], f'platforms = "{platform.lower()}"', platform)
+            self.assertEqual(name_searches(index)[-1]["filter"],
+                             f'(platforms = "{platform.lower()}" OR platforms IS EMPTY)', platform)
 
 
 class TestSymbolLookup(ToolTestCase):
@@ -1260,12 +1467,12 @@ class TestSymbolLookup(ToolTestCase):
     def test_candidates_come_from_three_searches(self) -> None:
         index = self.use_index([symbol_doc("documentation/Foundation/data.md", "Data", "Foundation", kind="struct")])
         apple_docs_mcp.symbol_candidates("Data", "Foundation")
-        filters = [s.get("filter") for s in index.searches]
+        filters = [s.get("filter") for s in name_searches(index)]
         kinds = ", ".join(f'"{k}"' for k in apple_docs_mcp.TYPE_KINDS)
         self.assertEqual(filters, [f'framework = "Foundation" AND api_name = "Data" AND kind IN [{kinds}]',
                                    'framework = "Foundation" AND api_name = "Data"',
                                    'framework = "Foundation"'])
-        for search in index.searches:
+        for search in name_searches(index):
             self.assertEqual((search["limit"], search["distinct"]), (apple_docs_mcp.SYMBOL_CANDIDATES, "file_path"))
         # Without a framework, the pages named so also give every framework they're in
         index.searches.clear()
@@ -1281,12 +1488,13 @@ class TestSymbolLookup(ToolTestCase):
                                 symbol_doc("documentation/Foundation/key.md", "key\\", "Foundation", kind="struct")])
         self.assertTrue(expand_result("key\\").startswith("# key\\\n"))
         self.assertIn('api_name = "key\\\\"', index.searches[0]["filter"])
-        self.assertEqual(expand_result("Data", framework="Foundation\\"),
-                         "Symbol 'Data' not found in framework 'Foundation\\'")
+        # (A framework is named by its letters and digits: 'Foundation\\' would be Foundation)
+        self.assertEqual(expand_result("Data", framework="Nowhere\\"),
+                         "Symbol 'Data' not found in framework 'Nowhere\\'")
         index.searches.clear()
-        self.assertEqual(search_apple_docs("Data", framework="Foundation\\").splitlines()[0],
+        self.assertEqual(search_apple_docs("Data", framework="Nowhere\\").splitlines()[0],
                          "No results found for 'Data'")
-        self.assertIn('framework = "Foundation\\\\"', index.searches[0]["filter"])
+        self.assertIn('framework = "Nowhere\\\\"', index.searches[0]["filter"])
         self.assertEqual(search_apple_docs("Data", platform="ios\\").splitlines()[0], "No results found for 'Data'")
 
     def test_a_type_found_past_the_top_matches(self) -> None:
@@ -1337,6 +1545,20 @@ class TestSymbolLookup(ToolTestCase):
         exact = symbol_doc("documentation/SwiftUI/list.md", "List", "SwiftUI", kind="property")
         self.assertIs(pick([lower, exact], "List"), exact)
         self.assertIsNone(pick([lower], "Grid"))
+
+    def test_pick_prefers_the_page_more_pages_link_to_over_the_more_general_one(self) -> None:
+        pick = apple_docs_mcp.pick_symbol
+        # 'init(from:)': the same title and kind, and the shallowest path is a type's own
+        own = symbol_doc("documentation/Foundation/date/init(from:).md", "init(from:)", "Foundation", kind="init")
+        decodable = dict(symbol_doc("documentation/Swift/decodable/init(from:).md", "init(from:)", "Swift", kind="init"),
+                         imp=14005)
+        deep = symbol_doc("documentation/Swift/a/b/c/init(from:).md", "init(from:)", "Swift", kind="init")
+        self.assertIs(pick([own, deep, decodable], "init(from:)"), decodable)
+        # A page without it counts as 0 (an index built before the field), and a title that
+        # is shorter still comes first
+        self.assertIs(pick([deep, own], "init(from:)"), own)
+        short = dict(symbol_doc("documentation/X/a/b/init.md", "init()", "X", kind="init"), imp=0)
+        self.assertIs(pick([decodable, short], "init"), short)
 
     def test_ambiguity_note_names_at_most_8_frameworks(self) -> None:
         others = [symbol_doc(f"documentation/Kit{i}/view.md", "view", f"Kit{i}", kind="property") for i in range(10)]
@@ -1527,7 +1749,7 @@ class TestExpandResult(ToolTestCase):
         # The sections it has come as before, the missing ones are named after them
         result = expand_result(button, sections=["overview", "Platform considerations", "returns", "see_also"])
         self.assertTrue(result.startswith("# Button\n\n## Overview\nCreate a button.\n\n"
-                                          "## Platform Considerations\nNone.\n\n---\n"
+                                          "## Platform considerations\nNone.\n\n---\n"
                                           "No section 'returns', 'see_also' in "), result)
         # A page without sections says so
         self.use_index(page_documents(PATH, ["# Concurrency\n\nJust text.\n"]))
@@ -1538,6 +1760,18 @@ class TestExpandResult(ToolTestCase):
         many = "# Many\n\n" + "".join(f"## S{i}\n\nText.\n\n" for i in range(apple_docs_mcp.SECTIONS_LISTED + 2))
         self.use_index(page_documents(PATH, [many], title="Many"))
         self.assertTrue(expand_result(PATH, sections=["x"]).endswith(", s29 and 2 more."))
+
+    def test_every_section_the_page_lists_can_be_read(self) -> None:
+        path = "documentation/Xcode/build-settings-reference.md"
+        page = ("# Settings\n\n## BUILT_PRODUCTS_DIR\n\nThe build folder.\n\n## Server update  \u2014 2026/05/05\n\n"
+                "A changelog.\n\n## Overview\n\nText.\n")
+        self.use_index(page_documents(path, [page], title="Settings", framework="Xcode"))
+        names = apple_docs_mcp.page_sections(page)
+        self.assertEqual(names, ["built_products_dir", "server_update_\u2014_2026/05/05", "overview"])
+        for name, body in zip(names, ("The build folder.", "A changelog.", "Text.")):
+            self.assertIn(body, expand_result(path, sections=[name]))
+        # Under the heading as the page writes it, not the name asked for title-cased
+        self.assertIn("## BUILT_PRODUCTS_DIR\nThe build folder.", expand_result(path, sections=["built_products_dir"]))
 
     def test_symbol_lookup_returns_the_whole_page_of_its_best_chunk(self) -> None:
         button = page_documents("documentation/SwiftUI/button.md", ["# Button\n\nA control.\n", "## Topics\n"],
@@ -1550,6 +1784,9 @@ class TestExpandResult(ToolTestCase):
 
         self.assertEqual(index.searches[0]["distinct"], "file_path")
         self.assertNotIn("content", index.searches[0]["attributesToRetrieve"])
+        # The three candidate searches are one request
+        self.assertEqual(len(index.multi_searches), 1)
+        self.assertEqual(len(index.multi_searches[0]), 3)
         self.assertEqual(index.fetches[0]["filter"], 'file_path = "documentation/SwiftUI/button.md"')
         self.assertEqual(result, "# Button\n\nA control.\n\n## Topics\n\n\n---\nNote: 'Button' also matches "
                          "pages in AppKit; showing SwiftUI. Pass framework (e.g. framework=\"AppKit\") "
@@ -1963,23 +2200,32 @@ class TestHTTPApp(ToolTestCase):
         self.assertNotIn("SecretFramework", "\n".join(logs.output))
 
     def test_tools_list_as_3_5_3_published_it(self) -> None:
-        """Tools, descriptions, argument schemas and annotations as 3.5.3 (fastmcp) published
-        them (tests/tools_list_3.5.3.json), but for what the switch to MCPServer changed on
-        purpose: fastmcp's _meta is gone, the schemas gained titles, and get_version's
-        description lost its Returns text."""
+        """Tools, argument schemas (names, types, defaults, limits) and annotations as 3.5.3
+        (fastmcp) published them (tests/tools_list_3.5.3.json), but for what changed on purpose:
+        fastmcp's _meta is gone, and since 3.8.0 the descriptions are rewritten (so none is
+        compared) while the schemas carry no pydantic "title" keys, as fastmcp's didn't. Every
+        tool and argument still has a description."""
         request = {"jsonrpc": "2.0", "id": 1, "method": "tools/list"}
         headers = dict(MCP_HEADERS, **{"MCP-Protocol-Version": "2025-06-18"})
         tools = mcp_message(self.client().post("/mcp", json=request, headers=headers))["result"]["tools"]
-        for published in tools:
-            del published["inputSchema"]["title"]
-            for argument in published["inputSchema"]["properties"].values():
-                del argument["title"]
         expected = json.loads(Path(__file__).with_name("tools_list_3.5.3.json").read_text())
-        for old in expected:
-            del old["_meta"]
-            if old["name"] == "get_version":
-                old["description"] = old["description"].split("\n\nReturns:")[0]
-        self.assertEqual(tools, expected)
+
+        def without_descriptions(listed: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
+            kept = []
+            for item in listed:
+                item = {key: value for key, value in item.items() if key not in ("_meta", "description")}
+                schema = dict(item["inputSchema"])
+                schema["properties"] = {
+                    name: {key: value for key, value in argument.items() if key != "description"}
+                    for name, argument in schema["properties"].items()}
+                kept.append(dict(item, inputSchema=schema))
+            return kept
+
+        self.assertEqual(without_descriptions(tools), without_descriptions(expected))
+        for published in tools:
+            self.assertTrue(published["description"])
+            for name, argument in published["inputSchema"]["properties"].items():
+                self.assertTrue(argument["description"], f"{published['name']}.{name}")
 
     def test_rate_limit(self) -> None:
         """Past the limit a POST gets 429 and how long to wait; the API key bypasses the
@@ -2066,6 +2312,29 @@ class TestSigils(ToolTestCase):
         self.assertEqual(result_titles(search_apple_docs("@Model", summary_mode=True))[0], "Model()")
         self.assertEqual(apple_docs_mcp.calculate_relevance_score(dict(properties[0], _rankingScore=1.0), "@State"),
                          0.8)
+
+    def test_a_symbol_named_with_a_sigil_or_punctuation_is_named(self) -> None:
+        # '#Preview macro' is no sentence starting with a capital, and '~Copyable' names Copyable
+        # (The fake index matches the query as typed; Meilisearch drops the sigil)
+        other = dict(symbol_doc("documentation/Xcode/debugging.md", "Debugging in Xcode", "Xcode", kind="article",
+                                rank=0.9), content="#Preview macro noncopyable types ~Copyable")
+        preview = dict(symbol_doc("documentation/SwiftUI/preview(_:body).md", "Preview(_:body:)", "SwiftUI",
+                                  kind="macro", api_name="Preview", rank=0.8), content="#Preview macro")
+        copyable = dict(symbol_doc("documentation/Swift/copyable.md", "Copyable", "Swift", kind="protocol",
+                                   rank=0.8), content="noncopyable types ~Copyable")
+        self.use_index([other, preview])
+        self.assertEqual(result_titles(search_apple_docs("#Preview macro", summary_mode=True))[0], "Preview(_:body:)")
+        self.use_index([other, copyable])
+        self.assertEqual(result_titles(search_apple_docs("noncopyable types ~Copyable", summary_mode=True))[0],
+                         "Copyable")
+        # A sentence's first word is still no name, and one word alone isn't named among others
+        boost = apple_docs_mcp.named_symbol_boost
+        hit = {"api_name": "Preview", "kind": "macro"}
+        self.assertEqual(boost(hit, ["Preview", "macro"], "Preview macro"), 0.0)
+        self.assertEqual(boost(hit, ["(Preview)"], "(Preview)"), 0.0)
+        # ...and a comparison's "vs" doesn't make it a sentence
+        self.assertEqual(boost(dict(hit, api_name="Text"), ["Text", "vs", "Label"], "Text vs Label"),
+                         apple_docs_mcp.NAMED_SYMBOL_BOOST)
 
     def test_a_builtin_attribute_is_searched_in_the_swift_book(self) -> None:
         attributes = dict(symbol_doc("documentation/Swift-Book/ReferenceManual/Attributes.md", "Attributes",
@@ -2159,6 +2428,213 @@ class TestNamedFrameworks(ToolTestCase):
                       [(s["q"], s.get("filter")) for s in index.searches])
 
 
+class TestFrameworkNames(ToolTestCase):
+    """The framework a tool is given names its value by its letters and digits, a group of
+    nested modules, or one of their parts; an exact value wins (unlike a query's names)."""
+
+    FRAMEWORKS = ["CareKit/CareKitStore", "CareKit/CareKitUI", "CoreData", "SwiftUI", "Swift-Org/Migration",
+                  "Vision", "Accessibility", "AppIntents"]
+
+    def use_frameworks(self, documents: List[Dict[str, Any]]) -> FakeIndex:
+        stubs = [symbol_doc(f"documentation/{name}/{name.split('/')[-1].lower()}.md", name.split("/")[-1], name,
+                            kind="module") for name in self.FRAMEWORKS]
+        return self.use_index(documents + stubs)
+
+    def test_search_resolves_the_framework(self) -> None:
+        task = symbol_doc("documentation/CareKit/CareKitStore/ocktask.md", "OCKTask", "CareKit/CareKitStore",
+                          kind="struct")
+        ui = symbol_doc("documentation/CareKit/CareKitUI/ocktaskview.md", "OCKTaskView", "CareKit/CareKitUI",
+                        kind="class")
+        migration = symbol_doc("documentation/Swift-Org/Migration/task.md", "Task migration", "Swift-Org/Migration",
+                               kind="article")
+        data = symbol_doc("documentation/CoreData/task.md", "Task entity", "CoreData", kind="class")
+        self.use_frameworks([task, ui, migration, data])
+        # A group is all of its values (a part is only itself), a name with spaces or case is the value
+        for framework, titles in (("CareKit", ["OCKTask", "OCKTaskView"]), ("carekitui", ["OCKTaskView"]),
+                                  ("Swift Org", ["Task migration"]), ("Core Data", ["Task entity"])):
+            result = search_apple_docs("task", framework=framework, summary_mode=True)
+            self.assertEqual(sorted(t for t in result_titles(result) if t not in self.FRAMEWORKS), sorted(titles),
+                             framework)
+        # The header names the values a name resolved to, and a name no value has is still an unknown framework
+        header = search_apple_docs("OCKTask", framework="CareKit", summary_mode=True)
+        self.assertIn("Framework: CareKit (CareKit/CareKitStore, CareKit/CareKitUI)\n", header)
+        self.assertIn("Framework: swiftui\n", search_apple_docs("Task", framework="swiftui", summary_mode=True))
+        missing = search_apple_docs("Qqq", framework="CareKit", summary_mode=True)
+        self.assertNotIn("is not a framework", missing)
+        self.assertIn("'Carekat' is not a framework", search_apple_docs("Qqq", framework="Carekat", summary_mode=True))
+
+    def test_list_frameworks_counts_pages_not_chunks(self) -> None:
+        self.use_index(page_documents(PATH, ["# One\n", "## Two\n", "## Three\n"])
+                       + [symbol_doc("documentation/Swift/task.md", "Task", "Swift", kind="struct")])
+        listed = list_frameworks()
+        self.assertIn("Swift-Book", listed)
+        self.assertRegex(listed, r"Swift-Book\s+\(1 page\)")
+
+    def test_an_index_built_before_chunk_index_is_filterable_counts_without_the_filter(self) -> None:
+        index = self.use_index(page_documents(PATH, ["# One\n", "## Two\n"]))
+        without = [name for name in FILTERABLE if name != "chunk_index"]
+        with patch.object(apple_docs_mcp, "filterable_attributes", lambda: without):
+            listed = list_frameworks()
+        # A filter on it would fail the search: the counts are its documents'
+        self.assertNotIn("filter", index.searches[0])
+        self.assertRegex(listed, r"Swift-Book\s+\(2 pages\)")
+
+    def test_expand_result_and_list_frameworks_resolve_it_too(self) -> None:
+        self.use_frameworks([symbol_doc("documentation/CareKit/CareKitStore/ocktask.md", "OCKTask",
+                                        "CareKit/CareKitStore", kind="struct")])
+        self.assertTrue(expand_result("OCKTask", framework="CareKit").startswith("# OCKTask\n"))
+        self.assertTrue(expand_result("OCKTask", framework="Care Kit Store").startswith("# OCKTask\n"))
+        listed = list_frameworks(query="swift org")
+        self.assertIn("Frameworks matching 'swift org' (1 of 8):", listed)
+        self.assertIn("Swift-Org/Migration", listed)
+
+
+class TestModulePages(ToolTestCase):
+    """A query that is a framework's name, alone or with 'framework', 'docs'…, joins its module page."""
+
+    FRAMEWORKS = ["Vision", "Accessibility", "AppIntents", "CareKit/CareKitStore", "CareKit/CareKitUI"]
+
+    def use_frameworks(self, documents: List[Dict[str, Any]]) -> FakeIndex:
+        # The module pages are titled as the framework (no spaces): Meilisearch ranks them by the words
+        stubs = [dict(symbol_doc(f"documentation/{name}/{name.split('/')[-1].lower()}.md", name.split("/")[-1],
+                                 name, kind="module", rank=0.5), content="") for name in self.FRAMEWORKS]
+        return self.use_index(documents + stubs)
+
+    def test_a_framework_name_with_a_descriptor_word_gets_its_module_page(self) -> None:
+        # The top matches are pages about the name; the module page, ranked 0.5 by Meilisearch, joins them
+        pages = [dict(symbol_doc(f"documentation/Vision/article{i}.md", f"Vision article {i}", "Vision",
+                                 kind="article", rank=0.9), content="vision framework") for i in range(3)]
+        self.use_frameworks(pages)
+        for query in ("Vision framework", "vision docs", "Vision", "vision API overview"):
+            self.assertEqual(result_titles(search_apple_docs(query, summary_mode=True))[0], "Vision", query)
+        # One word the framework is written as ('AppIntents' for 'App Intents'), and the nested ones' group
+        self.assertEqual(result_titles(search_apple_docs("App Intents framework", summary_mode=True)), ["AppIntents"])
+        self.assertEqual(sorted(result_titles(search_apple_docs("CareKit", summary_mode=True))),
+                         ["CareKitStore", "CareKitUI"])
+        # Words that name no framework change nothing
+        self.assertNotIn("Vision", result_titles(search_apple_docs("framework article", summary_mode=True)))
+
+    def test_a_page_titled_as_typed_stays_first(self) -> None:
+        article = dict(symbol_doc("documentation/Accessibility/accessibility-api.md", "Accessibility API",
+                                  "Accessibility", kind="article"), content="accessibility api")
+        self.use_frameworks([article])
+        self.assertEqual(result_titles(search_apple_docs("Accessibility API", summary_mode=True))[:2],
+                         ["Accessibility API", "Accessibility"])
+
+    def test_a_group_name_keeps_the_page_titled_with_it_first(self) -> None:
+        # CareKit names no framework value itself, only the group of CareKitStore and CareKitUI
+        title = symbol_doc("documentation/HIG/carekit.md", "CareKit", "HIG", kind="article")
+        self.use_frameworks([dict(title, content="carekit")])
+        titles = result_titles(search_apple_docs("CareKit", summary_mode=True))
+        self.assertEqual((titles[0], sorted(titles[1:])), ("CareKit", ["CareKitStore", "CareKitUI"]))
+
+    def test_the_explicit_framework_and_a_sigil_are_respected(self) -> None:
+        pages = [dict(symbol_doc("documentation/AppIntents/intent.md", "Intent", "AppIntents", kind="struct"),
+                      content="vision framework")]
+        self.use_frameworks(pages)
+        self.assertNotIn("Vision", result_titles(search_apple_docs("Vision framework", framework="AppIntents",
+                                                                    summary_mode=True)))
+        self.assertNotIn("Vision", result_titles(search_apple_docs("@Vision", summary_mode=True)))
+
+
+class TestCallSyntax(ToolTestCase):
+    """A call written as in Swift finds the initializer or member it calls."""
+
+    @staticmethod
+    def docs() -> List[Dict[str, Any]]:
+        def init(path: str, title: str, content: str = "") -> Dict[str, Any]:
+            return dict(symbol_doc(path, title, "Foundation", kind="init", api_name="init"), content=content)
+
+        return [
+            symbol_doc("documentation/UIKit/uiimage.md", "UIImage", "UIKit", kind="class", rank=0.5),
+            init("documentation/UIKit/uiimage/init(systemname).md", "init(systemName:)", "UIImage systemName"),
+            init("documentation/UIKit/uiimage/init(systemname,withconfiguration).md",
+                 "init(systemName:withConfiguration:)", "UIImage systemName"),
+            init("documentation/UIKit/uiimage/init(named).md", "init(named:)", "UIImage"),
+            symbol_doc("documentation/UIKit/uiimageview/image.md", "image", kind="property", rank=0.99),
+            symbol_doc("documentation/Swift/int.md", "Int", "Swift", kind="struct", rank=0.5),
+            init("documentation/Swift/int/init(_).md", "init(_:)"),
+            init("documentation/Swift/int/init(_,radix).md", "init(_:radix:)"),
+            init("documentation/Swift/double/init(_).md", "init(_:)"),
+            symbol_doc("documentation/Foundation/url.md", "URL", "Foundation", kind="struct", rank=0.5),
+            init("documentation/Foundation/url/init(string).md", "init?(string:)", "URL init string"),
+            init("documentation/Foundation/url/init(string,encodinginvalidcharacters).md",
+                 "init?(string:encodingInvalidCharacters:)", "URL init string"),
+            init("documentation/Foundation/nsurl/init(string).md", "init(string:)", "URL init string"),
+            # A type whose directory has a hash suffix; a generic's arguments hold parentheses
+            symbol_doc("documentation/Swift/array-4hs2q.md", "Array", "Swift", kind="struct", rank=0.5),
+            init("documentation/Swift/array-4hs2q/init(repeating).md", "init(repeating:)", "Array"),
+            symbol_doc("documentation/SwiftUI/button.md", "Button", "SwiftUI", kind="struct", rank=0.5),
+            init("documentation/SwiftUI/button/init(_).md", "init(_:)", "Button SwiftUI"),
+            # Types of one name, the framework's own after more nested ones than are looked up
+            *[symbol_doc(f"documentation/Kit/type{i}/label.md", "Label", "Kit", kind="struct") for i in range(9)],
+            symbol_doc("documentation/SwiftUI/label.md", "Label", "SwiftUI", kind="struct", rank=0.5),
+            init("documentation/SwiftUI/label/init(_,systemimage).md", "init(_:systemImage:)", "Label systemImage"),
+        ]
+
+    def test_a_call_finds_the_initializers_of_its_type(self) -> None:
+        index = self.use_index(self.docs())
+        # The labels are those of the call: 'systemName:' is a full match, an initializer
+        # that has more labels follows, and one that has none of them is left out
+        result = search_apple_docs('UIImage(systemName: "star")', summary_mode=True)
+        self.assertEqual(result_titles(result)[:2], ["init(systemName:)", "init(systemName:withConfiguration:)"])
+        self.assertIn("## 1. init(systemName:) (100%)", result)
+        self.assertNotIn("init(named:)", result_titles(result)[:3])
+        # The main search isn't rewritten: its query is the one typed
+        self.assertEqual(index.searches[0]["q"], 'UIImage(systemName: "star")')
+        # An argument without a label is '_': Int's initializer, not Double's of the same title
+        result = search_apple_docs("Int(_:)", summary_mode=True)
+        self.assertEqual(re.findall(r"^Path: `([^`]+)`$", result, re.MULTILINE)[0], "documentation/Swift/int/init(_).md")
+        # A failable initializer's '?' is no wildcard; the type's own pages, not those of the
+        # same title under another type (NSURL's)
+        result = search_apple_docs("URL.init?(string:)", summary_mode=True)
+        self.assertEqual(re.findall(r"^Path: `([^`]+)`$", result, re.MULTILINE)[:2],
+                         ["documentation/Foundation/url/init(string).md",
+                          "documentation/Foundation/url/init(string,encodinginvalidcharacters).md"])
+        # A type whose directory ends in a hash, a generic with parentheses, the labels of the call
+        # (an argument's '->' or '>' closes nothing)
+        result = search_apple_docs("Array<(Int, String)>(repeating: (0, \"a\"))", summary_mode=True)
+        self.assertEqual(result_titles(result)[0], "init(repeating:)")
+        self.assertIn("## 1. init(repeating:) (100%)", result)
+        result = search_apple_docs("Label(_:systemImage:)", summary_mode=True)
+        self.assertIn("## 1. init(_:systemImage:) (100%)", result)
+        # A parenthetical after a name is no call: the type stays first
+        self.assertEqual(result_titles(search_apple_docs("Button (SwiftUI)", summary_mode=True))[0], "Button")
+        # A name that is no type looks nothing up
+        index.searches.clear()
+        search_apple_docs("print(_:)", summary_mode=True)
+        self.assertEqual([s["filter"] for s in index.searches if "STARTS WITH" in s.get("filter", "")], [])
+
+
+class TestPluralNames(ToolTestCase):
+    """A plural name also finds the type named by its singular."""
+
+    def test_a_type_by_the_singular_of_a_name(self) -> None:
+        optional = dict(symbol_doc("documentation/Swift/optional.md", "Optional", "Swift", kind="enum", rank=0.5),
+                        content="A type that represents either a wrapped value or the absence of a value")
+        properties = [dict(symbol_doc(f"documentation/Swift/type{i}/optionalstring.md", "optionalString", "Swift",
+                                      kind="property", rank=0.9), content="optionals") for i in range(3)]
+        tips = dict(symbol_doc("documentation/TipKit/tips.md", "Tips", "TipKit", kind="enum"),
+                    content="TipKit tips")
+        tip = symbol_doc("documentation/TipKit/tip.md", "Tip", "TipKit", kind="protocol")
+        # (the types named so, within the frameworks the query names)
+        other = symbol_doc("documentation/Other/optional.md", "Optional", "Other", kind="enum", rank=0.5)
+        stubs = [symbol_doc(f"documentation/{name}/{name.lower()}.md", name, name, kind="module")
+                 for name in ("Swift", "TipKit", "Other")]
+        index = self.use_index([optional, other, tips, tip] + properties + stubs)
+        result = search_apple_docs("Swift optionals", summary_mode=True)
+        self.assertEqual(result_titles(result)[0], "Optional")
+        self.assertEqual(re.findall(r"^Path: `([^`]+)`$", result, re.MULTILINE)[0], "documentation/Swift/optional.md")
+        # Below the page titled with the plural itself, as the singular scores
+        result = search_apple_docs("TipKit tips", summary_mode=True)
+        self.assertEqual(result_titles(result)[:2], ["Tips", "Tip"])
+        self.assertIn("## 2. Tip (97%)", result)
+        # A word that isn't a plural (ending in 'us') adds no request
+        index.searches.clear()
+        search_apple_docs("Swift status", summary_mode=True)
+        self.assertFalse([s for s in index.searches if s.get("q") == "statu"])
+
+
 class TestDottedNames(ToolTestCase):
     """'Type.member' finds the member's page under its type."""
 
@@ -2198,6 +2674,15 @@ class TestDottedNames(ToolTestCase):
         self.assertEqual(score(dict(member, _rankingScore=1.0, _dotted="whole"), "Product.purchase"), 0.95)
         self.assertEqual(score(dict(member, _rankingScore=1.0, _dotted="part"), "StoreKit Product.purchase"), 0.9)
 
+    def test_a_failable_init_is_no_wildcard(self) -> None:
+        init = dict(symbol_doc("documentation/Foundation/url/init(string).md", "init(string:)", "Foundation",
+                               kind="init", api_name="init"), content="URL.init(string:)")
+        index = self.use_index([init])
+        result = search_apple_docs("URL.init?(string:)", summary_mode=True)
+        self.assertEqual(result_titles(result), ["init(string:)"])
+        self.assertEqual(index.searches[0]["q"], "URL.init(string:)")
+        self.assertIn("Search Results: URL.init?(string:)", result)
+
     def test_a_query_of_many_dotted_names_is_capped(self) -> None:
         member = dict(symbol_doc("documentation/StoreKit/product/purchase(options).md", "purchase(options:)",
                                  "StoreKit", kind="method", api_name="purchase"), content="a b c Product purchase")
@@ -2207,7 +2692,6 @@ class TestDottedNames(ToolTestCase):
         self.assertEqual(len(candidates), apple_docs_mcp.DOTTED_NAMES_MAX)
         # The candidates' paths only: their pages are fetched by the second search
         self.assertEqual({tuple(s["attributesToRetrieve"]) for s in candidates}, {("file_path",)})
-        self.assertFalse([s for s in candidates if "attributesToHighlight" in s])
 
     def test_expand_result_reads_a_dotted_name(self) -> None:
         member = symbol_doc("documentation/StoreKit/product/purchase(options).md", "purchase(options:)", "StoreKit",
@@ -2237,6 +2721,67 @@ class TestTieBreaks(ToolTestCase):
         paths = re.findall(r"^Path: `([^`]+)`$", search_apple_docs("accessibilityLabel", summary_mode=True),
                            re.MULTILINE)
         self.assertEqual(paths, [current["file_path"], deprecated["file_path"]])
+
+    def test_pages_of_one_title_go_the_most_linked_first(self) -> None:
+        # 'init(from:)' titles 388 pages: they tie, the shallower path wins, unless a page
+        # more pages link to (its imp) is of the same title
+        shallow = symbol_doc("documentation/Foundation/init(from:).md", "init(from:)", "Foundation", kind="init")
+        linked = dict(symbol_doc("documentation/Swift/decodable/init(from:).md", "init(from:)", "Swift", kind="init"),
+                      imp=7005)
+        deeper = symbol_doc("documentation/Foundation/a/b/init(from:).md", "init(from:)", "Foundation", kind="init")
+        self.use_index([shallow, deeper, linked])
+        paths = lambda: re.findall(r"^Path: `([^`]+)`$", search_apple_docs("init(from:)", summary_mode=True),
+                                   re.MULTILINE)
+        self.assertEqual(paths(), [linked["file_path"], shallow["file_path"], deeper["file_path"]])
+        # Only the pages of one title: a page of another title that scores alike stays behind
+        # the more general ones, however much is linked to it
+        first = symbol_doc("documentation/UIKit/a/sheet(a).md", "sheet(a)", "UIKit", kind="method")
+        second = dict(symbol_doc("documentation/UIKit/a/b/c/sheet(b).md", "sheet(b)", "UIKit", kind="method"), imp=9005)
+        self.use_index([second, first])
+        self.assertEqual(result_titles(search_apple_docs("sheet", summary_mode=True)), ["sheet(a)", "sheet(b)"])
+
+    def test_the_overloads_of_one_symbol_stay_together_with_the_preferred_one_first(self) -> None:
+        # A suffixed overload more pages link to must not outrank DocC's preferred (unsuffixed) page,
+        # and the family goes by its most linked page, ahead of another symbol's page of that title
+        preferred = dict(symbol_doc("documentation/SwiftUI/view/onchange(of,initial,_).md", "onChange(of:initial:_:)",
+                                    "SwiftUI", kind="method"), imp=1001)
+        overload = dict(symbol_doc("documentation/SwiftUI/view/onchange(of,initial,_)-4psgg.md",
+                                   "onChange(of:initial:_:)", "SwiftUI", kind="method"), imp=9005)
+        other = dict(symbol_doc("documentation/SwiftUI/scene/onchange(of,initial,_).md", "onChange(of:initial:_:)",
+                                "SwiftUI", kind="method"), imp=5005)
+        self.use_index([overload, other, preferred])
+        paths = re.findall(r"^Path: `([^`]+)`$", search_apple_docs("onChange(of:initial:_:)", summary_mode=True),
+                           re.MULTILINE)
+        self.assertEqual(paths, [preferred["file_path"], overload["file_path"], other["file_path"]])
+        self.assertIs(apple_docs_mcp.pick_symbol([overload, other, preferred], "onChange"), preferred)
+
+    def test_types_of_one_name_go_the_most_linked_first(self) -> None:
+        # 'view controller' spells UIViewController, AppKit's and AuthenticationServices' types
+        def view_controller(framework: str, prefix: str, imp: int, platforms: List[str]) -> Dict[str, Any]:
+            return dict(symbol_doc(f"documentation/{framework}/{prefix.lower()}viewcontroller.md",
+                                   f"{prefix}ViewController", framework, kind="class", rank=0.5,
+                                   platforms=platforms), api_name_unprefixed="ViewController", imp=imp)
+        self.use_index([view_controller("AuthenticationServices", "AS", 12, ALL_PLATFORMS),
+                        view_controller("UIKit", "UI", 36012, ["iOS"]),
+                        view_controller("AppKit", "NS", 21004, ["macOS"])])
+        self.assertEqual(result_titles(search_apple_docs("view controller", summary_mode=True)),
+                         ["UIViewController", "NSViewController", "ASViewController"])
+
+    def test_a_package_copy_of_an_inherited_symbol_is_left_out_unless_searched_within_its_package(self) -> None:
+        original = symbol_doc("documentation/SwiftUI/view/sheet.md", "sheet(isPresented:content:)", "SwiftUI",
+                              kind="method")
+        copies = [dict(symbol_doc(f"documentation/SPI/CareKit/CareKitUI/{name}/sheet.md", "sheet(isPresented:content:)",
+                                  "CareKit/CareKitUI", kind="method"), inherited=True)
+                  for name in ("linkview", "headerview")]
+        # A copy of a symbol no page of the results has stays: it is the only one
+        lone = dict(symbol_doc("documentation/SPI/CareKit/CareKitUI/linkview/tint.md", "tint(_:)",
+                               "CareKit/CareKitUI", kind="method"), inherited=True)
+        self.use_index([original, *copies, lone])
+        self.assertEqual(result_titles(search_apple_docs("sheet", summary_mode=True)), ["sheet(isPresented:content:)"])
+        self.assertEqual(result_titles(search_apple_docs("tint", summary_mode=True)), ["tint(_:)"])
+        result = search_apple_docs("sheet", framework="CareKit/CareKitUI", summary_mode=True)
+        self.assertEqual(result_titles(result), ["sheet(isPresented:content:)"] * 2)
+        self.assertEqual(re.findall(r"^Path: `([^`]+)`$", result, re.MULTILINE), [c["file_path"] for c in copies])
 
 
 class TestTitleWords(ToolTestCase):
@@ -2286,6 +2831,10 @@ class TestParts(ToolTestCase):
         self.assertIn("| Part 2 of 3", result)
         part_searches = [(s["q"], s["limit"]) for s in index.searches if s.get("filter", "").startswith("file_path =")]
         self.assertEqual(part_searches, [("review guidelines purchase", 3), ("purchase", 3)])
+        # Both part searches are one request
+        self.assertEqual([[q["q"] for q in request] for request in index.multi_searches
+                          if request[0].get("filter", "").startswith("file_path =")],
+                         [["review guidelines purchase", "purchase"]])
         # Only the title's words: nothing tells the parts apart, Meilisearch's stays
         index.searches.clear()
         self.assertIn("| Part 3 of 3", search_apple_docs("review guidelines", summary_mode=True))
@@ -2354,6 +2903,52 @@ class TestUnprefixedNames(ToolTestCase):
         with patch.object(apple_docs_mcp, "filterable_attributes", lambda: ["framework", "api_name"]):
             search_apple_docs("Button", framework="UIKit", summary_mode=True)
         self.assertFalse([s for s in index.searches if "api_name_unprefixed" in s.get("filter", "")])
+
+    def test_a_spoken_name_without_a_framework(self) -> None:
+        # 'table view delegate' spells UITableViewDelegate and NSTableViewDelegate, whichever
+        # framework: no framework is given or named, so every one is searched
+        uikit = dict(symbol_doc("documentation/UIKit/uitableviewdelegate.md", "UITableViewDelegate", "UIKit",
+                                kind="protocol", rank=0.5), api_name_unprefixed="TableViewDelegate")
+        appkit = dict(symbol_doc("documentation/AppKit/nstableviewdelegate.md", "NSTableViewDelegate", "AppKit",
+                                 kind="protocol", rank=0.5), api_name_unprefixed="TableViewDelegate")
+        members = [dict(symbol_doc(f"documentation/UIKit/uitableviewcontroller/tableview{i}.md", f"tableView{i}",
+                                   kind="method", rank=0.9), content="table view delegate") for i in range(3)]
+        index = self.use_index(members + [uikit, appkit])
+        result = search_apple_docs("table view delegate", summary_mode=True)
+        self.assertEqual(sorted(result_titles(result)[:2]), ["NSTableViewDelegate", "UITableViewDelegate"])
+        self.assertIn("(95%)", result)
+        self.assertIn(("", 'api_name_unprefixed IN ["tableviewdelegate"] AND ' + apple_docs_mcp.TYPE_KINDS_FILTER),
+                      [(s["q"], s.get("filter")) for s in index.searches])
+        # The pages the words spell and the types named after a prefix are looked up in one
+        # request (and each only once)
+        self.assertEqual([[q["q"] for q in request] for request in index.multi_searches],
+                         [["tableviewdelegate", ""]])
+        self.assertEqual(len([s for s in index.searches if "api_name_unprefixed" in s.get("filter", "")]), 1)
+        # A failing request fails the search as a failing search does
+        with patch.object(index, "multi_search", side_effect=Exception("invalid filter")), \
+                self.assertRaises(apple_docs_mcp.ToolError):
+            search_apple_docs("table view delegate", summary_mode=True)
+        # A name of one word is no spoken name: no lookup without a framework
+        index.searches.clear()
+        search_apple_docs("Delegate", summary_mode=True)
+        self.assertFalse([s for s in index.searches if "api_name_unprefixed" in s.get("filter", "")])
+
+    def test_a_name_the_named_framework_has_no_page_for(self) -> None:
+        # 'container' is a framework's name, which has no page 'persistent container'; the
+        # name is a type of another framework
+        persistent = dict(symbol_doc("documentation/CoreData/nspersistentcontainer.md", "NSPersistentContainer",
+                                     "CoreData", kind="class", rank=0.5), api_name_unprefixed="PersistentContainer")
+        members = [dict(symbol_doc(f"documentation/CoreData/nspersistentstore{i}/persistentcontainer.md",
+                                   f"persistentContainer{i}", "CoreData", kind="property", rank=0.9),
+                        content="persistent container") for i in range(3)]
+        framework = symbol_doc("documentation/container/container.md", "container", "container", kind="module")
+        self.use_index(members + [persistent, framework])
+        self.assertEqual(result_titles(search_apple_docs("persistent container", summary_mode=True))[0],
+                         "NSPersistentContainer")
+        # With a framework the parameter gives, a word of the query that names another one
+        # ('container') doesn't leave the lookups with no pages: the parameter's framework applies
+        self.assertEqual(result_titles(search_apple_docs("persistent container", framework="CoreData",
+                                                         summary_mode=True))[0], "NSPersistentContainer")
 
     def test_a_lowercase_name_ranks_its_types_first(self) -> None:
         # 'Metal device': the query's framework word scores the device properties of
@@ -2504,6 +3099,154 @@ class TestPreferredOverloads(ToolTestCase):
                       "of its own): showing `documentation/SwiftUI/text/init(_).md`", result)
         self.assertEqual(expand_result("documentation/SwiftUI/text/font(_)-1a4oh.md"),
                          "File not found: documentation/SwiftUI/text/font(_)-1a4oh.md")
+
+
+class TestNamedIdentifiers(ToolTestCase):
+    """An identifier typed in a query, a pasted declaration, a bare call or a member after its type."""
+
+    def test_a_typed_identifier_ranks_as_a_full_match_even_when_the_top_matches_missed_it(self) -> None:
+        article = dict(symbol_doc("documentation/SwiftUI/migrating.md", "Migrating navigation", "SwiftUI",
+                                  kind="article", rank=0.5), content="replacement for NavigationView layoutSubviews")
+        view = symbol_doc("documentation/SwiftUI/navigationview.md", "NavigationView", "SwiftUI", kind="struct", rank=0.1)
+        member = symbol_doc("documentation/UIKit/uiview/layoutsubviews().md", "layoutSubviews()", "UIKit",
+                            kind="method", rank=0.1, api_name="layoutSubviews")
+        index = self.use_index([article, view, member])
+        # Not in the top matches (they hold none of the query as a phrase), found by its name
+        result = search_apple_docs("replacement for NavigationView", summary_mode=True)
+        self.assertEqual(result_titles(result), ["NavigationView", "Migrating navigation"])
+        # A member too, and in the same request as the spelled name's other lookups
+        index.multi_searches.clear()
+        result = search_apple_docs("view update cycle layoutSubviews", summary_mode=True)
+        self.assertEqual(result_titles(result)[0], "layoutSubviews()")
+        self.assertIn("api_name IN", json.dumps(index.multi_searches))
+        # A name typed in lower case is no identifier: nothing is looked up
+        index.searches.clear()
+        search_apple_docs("replacement for navigationview", summary_mode=True)
+        self.assertEqual([s for s in index.searches if "api_name IN" in s.get("filter", "")], [])
+
+    def test_a_platforms_name_is_no_page_named_by_the_query(self) -> None:
+        article = dict(symbol_doc("documentation/WidgetKit/complications.md", "Migrating complications", "WidgetKit",
+                                  kind="article", rank=0.9), content="complications watchOS")
+        platform = dict(symbol_doc("documentation/Updates/watchos.md", "watchOS", "Updates", kind="struct", rank=0.3),
+                        content="complications watchOS")
+        self.use_index([platform, article])
+        self.assertEqual(result_titles(search_apple_docs("complications watchOS", summary_mode=True))[0],
+                         "Migrating complications")
+
+    def test_the_words_of_an_acronym_prefixed_title_count(self) -> None:
+        picker = dict(symbol_doc("documentation/UIKit/uidocumentpickerviewcontroller.md", "UIDocumentPickerViewController",
+                                 kind="class", rank=0.5), content="document picker")
+        article = dict(symbol_doc("documentation/Files/files.md", "Files", "Files", kind="article", rank=0.54),
+                       content="document picker")
+        self.use_index([article, picker])
+        self.assertEqual(result_titles(search_apple_docs("document picker", summary_mode=True))[0],
+                         "UIDocumentPickerViewController")
+
+    def test_a_pasted_declaration_is_searched_as_its_selector(self) -> None:
+        init = symbol_doc("documentation/Swift/decodable/init(from).md", "init(from:)", "Swift", kind="init", api_name="init")
+        cell = symbol_doc("documentation/UIKit/uitableviewdatasource/tableview(_,cellforrowat).md",
+                          "tableView(_:cellForRowAt:)", "UIKit", kind="method", api_name="tableView")
+        coder = symbol_doc("documentation/UIKit/uiview/init(coder).md", "init(coder:)", "UIKit", kind="init", api_name="init")
+        index = self.use_index([init, cell, coder])
+        for typed, selector in (("init(from decoder: Decoder)", "init(from:)"),
+                                ("required init?(coder: NSCoder)", "init(coder:)"),
+                                ("func tableView(_ tableView: UITableView, cellForRowAt indexPath: IndexPath) -> UITableViewCell",
+                                 "tableView(_:cellForRowAt:)")):
+            index.searches.clear()
+            result = search_apple_docs(typed, summary_mode=True)
+            self.assertEqual(name_searches(index)[0]["q"], selector)
+            # The reply names the query as typed (as for a '#selector(...)')
+            self.assertEqual(result.splitlines()[0], f"Search Results: {typed}")
+        # A call with arguments, or a capitalised word before the declaration, is no declaration
+        for typed in ("init(x)", "UIView init(from decoder: Decoder)", "init(from decoder: Decoder) Codable",
+                      "func tableView(_ tableView: UITableView) -> UITableViewCell returns the wrong cell"):
+            index.searches.clear()
+            search_apple_docs(typed, summary_mode=True)
+            self.assertEqual(name_searches(index)[0]["q"], typed)
+
+    def test_a_bare_call_finds_the_pages_with_more_labels(self) -> None:
+        def page(title: str, deprecated: bool = False, rank: float = 0.3) -> Dict[str, Any]:
+            return dict(symbol_doc(f"documentation/SwiftUI/view/{title}.md", title, "SwiftUI", kind="method",
+                                   rank=rank, api_name=title.split("(")[0]), deprecated=deprecated, content="of")
+        old, new = page("onChange(of:perform:)", True), page("onChange(of:initial:_:)")
+        other = page("onChange(of:value:)", rank=0.9)
+        unrelated = page("onChange(initial:)")
+        # (View's page: the type the member call looks under)
+        view = symbol_doc("documentation/SwiftUI/view.md", "View", "SwiftUI", kind="protocol", rank=0.1)
+        overlay = page("overlay(alignment:content:)")
+        # A page of that name with more rank but no label of the call
+        others = dict(page("overlay(_:alignment:)", rank=0.9), content="content")
+        self.use_index([old, new, other, unrelated, view, overlay, others])
+        # The call leaves out the labels that have a default: every page that has the call's, the
+        # deprecated one after the current one
+        titles = result_titles(search_apple_docs("onChange(of:)", summary_mode=True))
+        self.assertEqual(set(titles[:3]), {"onChange(of:initial:_:)", "onChange(of:value:)", "onChange(of:perform:)"})
+        self.assertEqual(titles[2], "onChange(of:perform:)")
+        # A member of a type, called the same way
+        search = search_apple_docs("View.overlay(content:)", summary_mode=True)
+        self.assertEqual(result_titles(search)[0], "overlay(alignment:content:)")
+
+    def test_a_member_typed_after_its_type_goes_before_it(self) -> None:
+        view = dict(symbol_doc("documentation/UIKit/uiimageview.md", "UIImageView", "UIKit", kind="class", rank=0.9),
+                    content="UIImageView contentMode")
+        member = dict(symbol_doc("documentation/UIKit/uiimageview/contentmode.md", "contentMode", "UIKit",
+                                 kind="property", rank=0.9, api_name="contentMode"), content="UIImageView contentMode")
+        other = dict(symbol_doc("documentation/UIKit/uiimageview/image.md", "image", "UIKit", kind="property",
+                                rank=0.9, api_name="image"), content="UIImageView contentMode")
+        self.use_index([view, member, other])
+        self.assertEqual(result_titles(search_apple_docs("UIImageView contentMode", summary_mode=True))[:2],
+                         ["contentMode", "UIImageView"])
+        # Only a member the rest of the query names
+        self.assertEqual(result_titles(search_apple_docs("UIImageView", summary_mode=True))[0], "UIImageView")
+
+
+class TestLinkedPages(ToolTestCase):
+    """A framework named also brings the pages of the name it links to in other frameworks."""
+
+    FRAMEWORKS = ["SwiftData", "Foundation", "OtherKit", "HIG"]
+
+    def docs(self) -> List[Dict[str, Any]]:
+        stubs = [symbol_doc(f"documentation/{name}/{name.lower()}.md", name, name, kind="module") for name in self.FRAMEWORKS]
+        article = dict(symbol_doc("documentation/SwiftData/filtering.md", "Filtering data", "SwiftData", kind="article",
+                                  rank=0.9), content="SwiftData #Predicate")
+        linked = dict(symbol_doc("documentation/Foundation/predicate(_).md", "Predicate()", "Foundation", kind="macro",
+                                 rank=0.1, api_name="Predicate"), linked_by=["SwiftData"])
+        unlinked = symbol_doc("documentation/OtherKit/predicate(_).md", "Predicate()", "OtherKit", kind="macro",
+                              rank=0.1, api_name="Predicate")
+        button = dict(symbol_doc("documentation/Foundation/button.md", "Button", "Foundation", kind="struct", rank=0.1),
+                      linked_by=["HIG"])
+        buttons = dict(symbol_doc("documentation/HIG/buttons.md", "Buttons", "HIG", kind="article", rank=0.1),
+                       content="HIG Button")
+        fields = dict(symbol_doc("documentation/HIG/text-fields.md", "Text fields", "HIG", kind="article", rank=0.1),
+                      content="HIG TextField")
+        text_field = symbol_doc("documentation/SwiftUI/textfield.md", "TextField", "SwiftUI", kind="struct", rank=0.1)
+        return stubs + [article, linked, unlinked, button, buttons, fields, text_field]
+
+    def test_the_pages_a_named_framework_links_to_join(self) -> None:
+        index = self.use_index(self.docs())
+        result = search_apple_docs("SwiftData #Predicate", summary_mode=True)
+        # The linked page, not the other framework's page of that name
+        self.assertEqual(re.findall(r"^Path: `([^`]+)`$", result, re.MULTILINE)[0],
+                         "documentation/Foundation/predicate(_).md")
+        self.assertNotIn("OtherKit", result)
+        # Not when a framework named has a page titled with the name ('Buttons' is HIG's page for Button)
+        result = search_apple_docs("HIG Button", summary_mode=True)
+        self.assertEqual(result_titles(result)[0], "Buttons")
+        self.assertNotIn("Foundation", result)
+        # The same for a type typed inside the query (N1): 'Text fields' is HIG's TextField
+        self.assertEqual(result_titles(search_apple_docs("HIG TextField", summary_mode=True)), ["Text fields"])
+
+    def test_an_index_without_the_field_serves_as_before(self) -> None:
+        index = self.use_index(self.docs())
+        patcher = patch.object(apple_docs_mcp, "filterable_attributes",
+                               lambda: [name for name in FILTERABLE if name != "linked_by"])
+        patcher.start()
+        self.addCleanup(patcher.stop)
+        result = search_apple_docs("SwiftData #Predicate", summary_mode=True)
+        self.assertNotIn("Foundation", result)
+        self.assertEqual(result_titles(result), ["Filtering data"])
+        # No search was sent on the field, and none to find out
+        self.assertEqual([s for s in index.searches if "linked_by" in s.get("filter", "")], [])
 
 
 class TestCutText(unittest.TestCase):

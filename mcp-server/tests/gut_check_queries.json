@@ -1,0 +1,3218 @@
+[
+  {
+    "query": "URLSession.dataTask",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/foundation/urlsession/datatask(with:)-10dy7",
+      "https://developer.apple.com/documentation/foundation/urlsession/datatask(with:)-7jpys",
+      "https://developer.apple.com/documentation/foundation/urlsession/datatask(with:completionhandler:)-e6xv"
+    ]
+  },
+  {
+    "query": "UIViewController viewDidLoad",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/uikit/uiviewcontroller",
+      "https://developer.apple.com/documentation/uikit/uiviewcontroller/viewdidload()"
+    ]
+  },
+  {
+    "query": "UICollectionViewDiffableDataSource",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/uikit/uicollectionviewdiffabledatasource-9tqpa"
+    ]
+  },
+  {
+    "query": "@MainActor",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swift/mainactor"
+    ]
+  },
+  {
+    "query": "@Observable",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/observation/observable()",
+      "https://developer.apple.com/documentation/observation/observable"
+    ]
+  },
+  {
+    "query": "AVAudioSession setCategory",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/avfaudio/avaudiosession/setcategory(_:mode:options:)",
+      "https://developer.apple.com/documentation/avfaudio/avaudiosession/setcategory(_:options:)",
+      "https://developer.apple.com/documentation/avfaudio/avaudiosession/setcategory(_:)"
+    ]
+  },
+  {
+    "query": "NSAttributedString.Key.foregroundColor",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/foundation/nsattributedstring/key/foregroundcolor"
+    ]
+  },
+  {
+    "query": "Task.detached",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swift/task/detached(name:priority:operation:)-795w1",
+      "https://developer.apple.com/documentation/swift/task/detached(name:priority:operation:)-9xki7",
+      "https://developer.apple.com/documentation/swift/task/detached(name:executorpreference:priority:operation:)-6r16s"
+    ]
+  },
+  {
+    "query": "TaskGroup addTask",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swift/taskgroup/addtask(priority:operation:)",
+      "https://developer.apple.com/documentation/swift/taskgroup",
+      "https://developer.apple.com/documentation/swift/taskgroup/addtask(name:priority:operation:)"
+    ]
+  },
+  {
+    "query": "JSONDecoder.keyDecodingStrategy",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/foundation/jsondecoder/keydecodingstrategy-swift.property",
+      "https://developer.apple.com/documentation/foundation/jsondecoder/keydecodingstrategy-swift.enum"
+    ]
+  },
+  {
+    "query": "UNUserNotificationCenter.current()",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/usernotifications/unusernotificationcenter/current()",
+      "https://developer.apple.com/documentation/usernotifications/unusernotificationcenter"
+    ]
+  },
+  {
+    "query": "sheet(isPresented:onDismiss:content:)",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/view/sheet(ispresented:ondismiss:content:)"
+    ]
+  },
+  {
+    "query": "Array.sorted(by:)",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swift/array/sorted(by:)"
+    ]
+  },
+  {
+    "query": "Dictionary.merge",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swift/dictionary/merge(_:uniquingkeyswith:)-1u8be",
+      "https://developer.apple.com/documentation/swift/dictionary/merge(_:uniquingkeyswith:)-84ffe"
+    ]
+  },
+  {
+    "query": "dispatch_async",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/dispatch/dispatch_async"
+    ]
+  },
+  {
+    "query": "NSLock",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/foundation/nslock"
+    ]
+  },
+  {
+    "query": "kSecAttrAccessible",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/security/ksecattraccessible"
+    ]
+  },
+  {
+    "query": "UIImage(systemName:)",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/uikit/uiimage/init(systemname:)"
+    ]
+  },
+  {
+    "query": "NavigationPath",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/navigationpath"
+    ]
+  },
+  {
+    "query": "ModelContext.fetch",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftdata/modelcontext/fetch(_:)",
+      "https://developer.apple.com/documentation/swiftdata/modelcontext/fetch(_:batchsize:)"
+    ]
+  },
+  {
+    "query": "how do I request camera permission",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/avfoundation/requesting-authorization-to-capture-and-save-media"
+    ]
+  },
+  {
+    "query": "how to save data to the keychain",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/security/adding-a-password-to-the-keychain",
+      "https://developer.apple.com/documentation/security/secitemadd(_:_:)"
+    ]
+  },
+  {
+    "query": "how to dismiss keyboard in SwiftUI",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/view/scrolldismisseskeyboard(_:)",
+      "https://developer.apple.com/documentation/swiftui/focusstate"
+    ]
+  },
+  {
+    "query": "how do I schedule a local notification",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/usernotifications/scheduling-a-notification-locally-from-your-app"
+    ]
+  },
+  {
+    "query": "how to run code in the background iOS",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/backgroundtasks/bgtaskscheduler",
+      "https://developer.apple.com/documentation/backgroundtasks/choosing-background-strategies-for-your-app"
+    ]
+  },
+  {
+    "query": "how to open a URL in Safari from app",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/uikit/uiapplication/open(_:options:completionhandler:)",
+      "https://developer.apple.com/documentation/safariservices/sfsafariviewcontroller"
+    ]
+  },
+  {
+    "query": "how to share a file with a share sheet",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/sharelink",
+      "https://developer.apple.com/documentation/uikit/uiactivityviewcontroller"
+    ]
+  },
+  {
+    "query": "how to play audio in background",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/avfoundation/configuring-your-app-for-media-playback"
+    ]
+  },
+  {
+    "query": "how to create a widget",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/widgetkit/building-widgets-using-widgetkit-and-swiftui",
+      "https://developer.apple.com/documentation/widgetkit/creating-a-widget-extension"
+    ]
+  },
+  {
+    "query": "how do I implement Sign in with Apple",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/signinwithapple/authenticating-users-with-sign-in-with-apple",
+      "https://developer.apple.com/documentation/xcode/configuring-sign-in-with-apple"
+    ]
+  },
+  {
+    "query": "how to add in-app purchases with StoreKit 2",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/storekit/in-app-purchase",
+      "https://developer.apple.com/documentation/storekit/choosing-a-storekit-api-for-in-app-purchases",
+      "https://developer.apple.com/documentation/storekit/getting-started-with-in-app-purchases-using-storekit-views"
+    ]
+  },
+  {
+    "query": "how to detect if device is offline",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/network/nwpathmonitor"
+    ]
+  },
+  {
+    "query": "how to generate a PDF",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/uikit/uigraphicspdfrenderer",
+      "https://developer.apple.com/documentation/PDFKit"
+    ]
+  },
+  {
+    "query": "how to use Face ID authentication",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/localauthentication/logging-a-user-into-your-app-with-face-id-or-touch-id",
+      "https://developer.apple.com/documentation/localauthentication/lacontext"
+    ]
+  },
+  {
+    "query": "App Transport Security has blocked a cleartext HTTP",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/security/preventing-insecure-network-connections",
+      "https://developer.apple.com/documentation/security/identifying-the-source-of-blocked-connections"
+    ]
+  },
+  {
+    "query": "This app has crashed because it attempted to access privacy-sensitive data without a usage description",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/uikit/requesting-access-to-protected-resources"
+    ]
+  },
+  {
+    "query": "Capture of non-sendable type in @Sendable closure",
+    "expected_top3": [
+      "https://docs.swift.org/latest/documentation/diagnostics/sendable-closure-captures"
+    ]
+  },
+  {
+    "query": "errSecItemNotFound",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/security/errsecitemnotfound"
+    ]
+  },
+  {
+    "query": "NSURLErrorDomain -1009",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/foundation/urlerror/notconnectedtointernet"
+    ]
+  },
+  {
+    "query": "Sendable protocol conformance",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swift/sendable"
+    ]
+  },
+  {
+    "query": "SwiftData lightweight migration",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftdata/migrationstage/lightweight(fromversion:toversion:)",
+      "https://developer.apple.com/documentation/swiftdata/migrationstage",
+      "https://developer.apple.com/documentation/swiftdata/schemamigrationplan"
+    ]
+  },
+  {
+    "query": "SwiftData schema migration plan",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftdata/schemamigrationplan",
+      "https://developer.apple.com/documentation/swiftdata/migrationstage"
+    ]
+  },
+  {
+    "query": "memory management ARC retain cycle weak self",
+    "expected_top3": [
+      "https://github.com/swiftlang/swift-book/blob/main/TSPL.docc/LanguageGuide/AutomaticReferenceCounting.md"
+    ]
+  },
+  {
+    "query": "property wrappers",
+    "expected_top3": [
+      "https://github.com/swiftlang/swift-book/blob/main/TSPL.docc/LanguageGuide/Properties.md",
+      "https://github.com/swiftlang/swift-book/blob/main/TSPL.docc/ReferenceManual/Attributes.md"
+    ]
+  },
+  {
+    "query": "result builders",
+    "expected_top3": [
+      "https://github.com/swiftlang/swift-book/blob/main/TSPL.docc/ReferenceManual/Attributes.md"
+    ]
+  },
+  {
+    "query": "Swift macros",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swift/macros",
+      "https://github.com/swiftlang/swift-book/blob/main/TSPL.docc/LanguageGuide/Macros.md"
+    ]
+  },
+  {
+    "query": "main thread checker",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/xcode/diagnosing-memory-thread-and-crash-issues-early"
+    ]
+  },
+  {
+    "query": "view update cycle layoutSubviews",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/uikit/uiview/layoutsubviews()"
+    ]
+  },
+  {
+    "query": "global actor",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swift/globalactor"
+    ]
+  },
+  {
+    "query": "visionOS immersive space",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/visionos/creating-immersive-spaces-in-visionos-with-swiftui",
+      "https://developer.apple.com/documentation/swiftui/immersivespace"
+    ]
+  },
+  {
+    "query": "visionOS hand tracking",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/visionos/tracking-and-visualizing-hand-movement",
+      "https://developer.apple.com/documentation/arkit/handtrackingprovider"
+    ]
+  },
+  {
+    "query": "watchOS complications",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/widgetkit/creating-accessory-widgets-and-watch-complications",
+      "https://developer.apple.com/documentation/widgetkit/widgets-and-complications-collection"
+    ]
+  },
+  {
+    "query": "tvOS focus engine",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/uikit/about-focus-interactions-for-apple-tv",
+      "https://developer.apple.com/documentation/uikit/adding-user-focusable-elements-to-a-tvos-app"
+    ]
+  },
+  {
+    "query": "macOS menu bar app",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/menubarextra",
+      "https://developer.apple.com/documentation/swiftui/building-and-customizing-the-menu-bar-with-swiftui",
+      "https://developer.apple.com/design/human-interface-guidelines/the-menu-bar"
+    ]
+  },
+  {
+    "query": "Mac Catalyst",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/uikit/mac-catalyst",
+      "https://developer.apple.com/design/human-interface-guidelines/mac-catalyst"
+    ]
+  },
+  {
+    "query": "ornaments visionOS",
+    "expected_top3": [
+      "https://developer.apple.com/design/human-interface-guidelines/ornaments",
+      "https://developer.apple.com/documentation/swiftui/view/ornament(visibility:attachmentanchor:contentalignment:ornament:)"
+    ]
+  },
+  {
+    "query": "replacement for NavigationView",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/navigationview",
+      "https://developer.apple.com/documentation/swiftui/navigationstack"
+    ]
+  },
+  {
+    "query": "onChange deprecated iOS 17",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/view/onchange(of:initial:_:)",
+      "https://developer.apple.com/documentation/swiftui/view/onchange(of:perform:)"
+    ]
+  },
+  {
+    "query": "@StateObject vs @Observable migration",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/migrating-from-the-observable-object-protocol-to-the-observable-macro"
+    ]
+  },
+  {
+    "query": "iOS 26 Liquid Glass",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/technologyoverviews/liquid-glass",
+      "https://developer.apple.com/documentation/technologyoverviews/adopting-liquid-glass",
+      "https://developer.apple.com/documentation/swiftui/view/glasseffect(_:in:)"
+    ]
+  },
+  {
+    "query": "macOS 15 Sequoia new features",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/macos-release-notes/macos-15-release-notes"
+    ]
+  },
+  {
+    "query": "HIG buttons",
+    "expected_top3": [
+      "https://developer.apple.com/design/human-interface-guidelines/buttons"
+    ]
+  },
+  {
+    "query": "when to use a sheet vs popover",
+    "expected_top3": [
+      "https://developer.apple.com/design/human-interface-guidelines/sheets",
+      "https://developer.apple.com/design/human-interface-guidelines/popovers"
+    ]
+  },
+  {
+    "query": "onboarding design",
+    "expected_top3": [
+      "https://developer.apple.com/design/human-interface-guidelines/onboarding"
+    ]
+  },
+  {
+    "query": "dark mode design guidance",
+    "expected_top3": [
+      "https://developer.apple.com/design/human-interface-guidelines/dark-mode"
+    ]
+  },
+  {
+    "query": "typography Dynamic Type sizes",
+    "expected_top3": [
+      "https://developer.apple.com/design/human-interface-guidelines/typography",
+      "https://developer.apple.com/documentation/swiftui/dynamictypesize"
+    ]
+  },
+  {
+    "query": "SF Symbols",
+    "expected_top3": [
+      "https://developer.apple.com/design/human-interface-guidelines/sf-symbols"
+    ]
+  },
+  {
+    "query": "haptic feedback guidelines",
+    "expected_top3": [
+      "https://developer.apple.com/design/human-interface-guidelines/playing-haptics"
+    ]
+  },
+  {
+    "query": "App Store Review Guidelines in-app purchase",
+    "expected_top3": [
+      "https://developer.apple.com/app-store/review/guidelines/",
+      "https://developer.apple.com/design/human-interface-guidelines/apple-in-app-purchase"
+    ]
+  },
+  {
+    "query": "App Store guideline 4.2 minimum functionality",
+    "expected_top3": [
+      "https://developer.apple.com/app-store/review/guidelines/"
+    ]
+  },
+  {
+    "query": "generics where clause",
+    "expected_top3": [
+      "https://github.com/swiftlang/swift-book/blob/main/TSPL.docc/LanguageGuide/Generics.md"
+    ]
+  },
+  {
+    "query": "opaque types some vs any",
+    "expected_top3": [
+      "https://github.com/swiftlang/swift-book/blob/main/TSPL.docc/LanguageGuide/OpaqueTypes.md"
+    ]
+  },
+  {
+    "query": "existential any keyword",
+    "expected_top3": [
+      "https://docs.swift.org/latest/documentation/diagnostics/existential-any",
+      "https://github.com/swiftlang/swift-book/blob/main/TSPL.docc/LanguageGuide/OpaqueTypes.md"
+    ]
+  },
+  {
+    "query": "protocol extensions default implementation",
+    "expected_top3": [
+      "https://github.com/swiftlang/swift-book/blob/main/TSPL.docc/LanguageGuide/Protocols.md"
+    ]
+  },
+  {
+    "query": "closures capture list",
+    "expected_top3": [
+      "https://github.com/swiftlang/swift-book/blob/main/TSPL.docc/LanguageGuide/Closures.md",
+      "https://github.com/swiftlang/swift-book/blob/main/TSPL.docc/ReferenceManual/Expressions.md"
+    ]
+  },
+  {
+    "query": "enum associated values",
+    "expected_top3": [
+      "https://github.com/swiftlang/swift-book/blob/main/TSPL.docc/LanguageGuide/Enumerations.md"
+    ]
+  },
+  {
+    "query": "access control open public internal",
+    "expected_top3": [
+      "https://github.com/swiftlang/swift-book/blob/main/TSPL.docc/LanguageGuide/AccessControl.md"
+    ]
+  },
+  {
+    "query": "string interpolation",
+    "expected_top3": [
+      "https://github.com/swiftlang/swift-book/blob/main/TSPL.docc/LanguageGuide/StringsAndCharacters.md",
+      "https://developer.apple.com/documentation/swift/expressiblebystringinterpolation"
+    ]
+  },
+  {
+    "query": "Swift Testing @Test",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/testing/test(_:_:)",
+      "https://developer.apple.com/documentation/testing/test(_:_:arguments:_:)",
+      "https://developer.apple.com/documentation/testing/definingtests"
+    ]
+  },
+  {
+    "query": "typed throws",
+    "expected_top3": [
+      "https://github.com/swiftlang/swift-book/blob/main/TSPL.docc/LanguageGuide/ErrorHandling.md"
+    ]
+  },
+  {
+    "query": "NSCameraUsageDescription",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/bundleresources/information-property-list/nscamerausagedescription"
+    ]
+  },
+  {
+    "query": "NSLocationWhenInUseUsageDescription",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/bundleresources/information-property-list/nslocationwheninuseusagedescription"
+    ]
+  },
+  {
+    "query": "com.apple.developer.associated-domains",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/bundleresources/entitlements/com.apple.developer.associated-domains"
+    ]
+  },
+  {
+    "query": "App Sandbox entitlements com.apple.security.app-sandbox",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/bundleresources/entitlements/com.apple.security.app-sandbox"
+    ]
+  },
+  {
+    "query": "NSAppTransportSecurity exceptions",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/bundleresources/information-property-list/nsapptransportsecurity"
+    ]
+  },
+  {
+    "query": "UIApplicationSceneManifest",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/bundleresources/information-property-list/uiapplicationscenemanifest"
+    ]
+  },
+  {
+    "query": "com.apple.security.files.user-selected.read-write",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/bundleresources/entitlements/com.apple.security.files.user-selected.read-write"
+    ]
+  },
+  {
+    "query": "keychain-access-groups",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/bundleresources/entitlements/keychain-access-groups"
+    ]
+  },
+  {
+    "query": "SwiftUI overview",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/SwiftUI"
+    ]
+  },
+  {
+    "query": "Vision framework",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/Vision"
+    ]
+  },
+  {
+    "query": "WidgetKit",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/WidgetKit"
+    ]
+  },
+  {
+    "query": "MapKit",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/MapKit"
+    ]
+  },
+  {
+    "query": "Network framework",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/Network"
+    ]
+  },
+  {
+    "query": "AVFoundation",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/AVFoundation"
+    ]
+  },
+  {
+    "query": "Combine",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/Combine"
+    ]
+  },
+  {
+    "query": "Loading and displaying a large data set",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/loading-and-displaying-a-large-data-feed"
+    ]
+  },
+  {
+    "query": "Migrating from the Observable Object protocol to the Observable macro",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/migrating-from-the-observable-object-protocol-to-the-observable-macro"
+    ]
+  },
+  {
+    "query": "Adopting strict concurrency in Swift 6 apps",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swift/adoptingswift6"
+    ]
+  },
+  {
+    "query": "Fruta sample app",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/appclip/fruta-building-a-feature-rich-app-with-swiftui"
+    ]
+  },
+  {
+    "query": "Landmarks sample app",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/landmarks-building-an-app-with-liquid-glass"
+    ]
+  },
+  {
+    "query": "Creating a custom container view",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/creating-custom-container-views",
+      "https://developer.apple.com/documentation/uikit/creating-a-custom-container-view-controller"
+    ]
+  },
+  {
+    "query": "FoundationModels LanguageModelSession",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/foundationmodels/languagemodelsession"
+    ]
+  },
+  {
+    "query": "on-device LLM prompt",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/foundationmodels/prompting-an-on-device-foundation-model",
+      "https://developer.apple.com/documentation/FoundationModels",
+      "https://developer.apple.com/documentation/foundationmodels/generating-content-and-performing-tasks-with-foundation-models"
+    ]
+  },
+  {
+    "query": "App Intents AppEntity",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/appintents/appentity"
+    ]
+  },
+  {
+    "query": "AppShortcutsProvider",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/appintents/appshortcutsprovider"
+    ]
+  },
+  {
+    "query": "TipKit tips",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/TipKit",
+      "https://developer.apple.com/documentation/tipkit/tip"
+    ]
+  },
+  {
+    "query": "SwiftData @Query predicate",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftdata/query",
+      "https://developer.apple.com/documentation/swiftdata/filtering-and-sorting-persistent-data"
+    ]
+  },
+  {
+    "query": "SwiftData CloudKit sync",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftdata/syncing-model-data-across-a-persons-devices"
+    ]
+  },
+  {
+    "query": "Translation framework",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/Translation"
+    ]
+  },
+  {
+    "query": "StoreKit 2 Product.purchase",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/storekit/product/purchase(options:)",
+      "https://developer.apple.com/documentation/storekit/product/purchase(confirmin:options:)-6dj6y"
+    ]
+  },
+  {
+    "query": "Writing Tools API",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/uikit/writing-tools",
+      "https://developer.apple.com/documentation/appkit/writing-tools"
+    ]
+  },
+  {
+    "query": "Button",
+    "framework": "SwiftUI",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/button"
+    ]
+  },
+  {
+    "query": "Button",
+    "framework": "UIKit",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/uikit/uibutton"
+    ]
+  },
+  {
+    "query": "Button",
+    "platform": "watchos",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/button"
+    ]
+  },
+  {
+    "query": "List",
+    "framework": "SwiftUI",
+    "platform": "tvos",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/list"
+    ]
+  },
+  {
+    "query": "present",
+    "framework": "UIKit",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/uikit/uiviewcontroller/present(_:animated:completion:)"
+    ]
+  },
+  {
+    "query": "model",
+    "framework": "SwiftData",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftdata/model()",
+      "https://developer.apple.com/documentation/swiftdata/persistentmodel"
+    ]
+  },
+  {
+    "query": "tab bar",
+    "platform": "visionos",
+    "expected_top3": [
+      "https://developer.apple.com/design/human-interface-guidelines/tab-bars"
+    ]
+  },
+  {
+    "query": "NSFetchedResultsController",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/coredata/nsfetchedresultscontroller"
+    ]
+  },
+  {
+    "query": "init(from decoder: Decoder)",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swift/decodable/init(from:)"
+    ]
+  },
+  {
+    "query": "withCheckedThrowingContinuation",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swift/withcheckedthrowingcontinuation(function:_:)-13yf6",
+      "https://developer.apple.com/documentation/swift/withcheckedthrowingcontinuation(function:_:)-2k46m",
+      "https://developer.apple.com/documentation/swift/withcheckedthrowingcontinuation(isolation:function:_:)"
+    ]
+  },
+  {
+    "query": "@Bindable",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/bindable"
+    ]
+  },
+  {
+    "query": "#Preview macro",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/preview(_:body:)",
+      "https://developer.apple.com/documentation/swiftui/preview(_:traits:_:body:)"
+    ]
+  },
+  {
+    "query": "CLLocationManager requestWhenInUseAuthorization",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/corelocation/cllocationmanager/requestwheninuseauthorization()",
+      "https://developer.apple.com/documentation/corelocation/cllocationmanager"
+    ]
+  },
+  {
+    "query": "String.Index",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swift/string/index"
+    ]
+  },
+  {
+    "query": "SecItemAdd",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/security/secitemadd(_:_:)"
+    ]
+  },
+  {
+    "query": "CGAffineTransform",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/coregraphics/cgaffinetransform",
+      "https://developer.apple.com/documentation/corefoundation/cgaffinetransform"
+    ]
+  },
+  {
+    "query": "how to make a network request in Swift",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/foundation/fetching-website-data-into-memory",
+      "https://developer.apple.com/documentation/foundation/urlsession"
+    ]
+  },
+  {
+    "query": "how to persist data with SwiftData",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftdata/adding-and-editing-persistent-data-in-your-app",
+      "https://developer.apple.com/documentation/swiftdata/preserving-your-apps-model-data-across-launches"
+    ]
+  },
+  {
+    "query": "how to detect dark mode",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/uikit/supporting-dark-mode-in-your-interface",
+      "https://developer.apple.com/documentation/uikit/uitraitcollection/userinterfacestyle",
+      "https://developer.apple.com/documentation/swiftui/environmentvalues/colorscheme"
+    ]
+  },
+  {
+    "query": "how to use Core Data with SwiftUI",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/fetchrequest",
+      "https://developer.apple.com/documentation/swiftui/loading-and-displaying-a-large-data-feed"
+    ]
+  },
+  {
+    "query": "how to animate a view transition in SwiftUI",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/transition"
+    ]
+  },
+  {
+    "query": "how to read a file from the app bundle",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/foundation/bundle/url(forresource:withextension:)"
+    ]
+  },
+  {
+    "query": "Sending 'self' risks causing data races",
+    "expected_top3": [
+      "https://docs.swift.org/latest/documentation/diagnostics/sending-risks-data-race",
+      "https://docs.swift.org/latest/documentation/diagnostics/sending-closure-risks-data-race"
+    ]
+  },
+  {
+    "query": "Thread 1: EXC_BAD_ACCESS",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/xcode/identifying-the-cause-of-common-crashes"
+    ]
+  },
+  {
+    "query": "Swift concurrency actors",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swift/actor",
+      "https://github.com/swiftlang/swift-book/blob/main/TSPL.docc/LanguageGuide/Concurrency.md"
+    ]
+  },
+  {
+    "query": "structured concurrency",
+    "expected_top3": [
+      "https://github.com/swiftlang/swift-book/blob/main/TSPL.docc/LanguageGuide/Concurrency.md",
+      "https://developer.apple.com/documentation/swift/concurrency"
+    ]
+  },
+  {
+    "query": "app lifecycle",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/uikit/managing-your-app-s-life-cycle"
+    ]
+  },
+  {
+    "query": "data race safety Swift 6",
+    "expected_top3": [
+      "https://docs.swift.org/latest/documentation/swift-6-concurrency-migration-guide/dataracesafety",
+      "https://developer.apple.com/documentation/swift/adoptingswift6"
+    ]
+  },
+  {
+    "query": "watchOS complication WidgetKit",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/widgetkit/creating-accessory-widgets-and-watch-complications",
+      "https://developer.apple.com/documentation/widgetkit/converting-a-clockkit-app"
+    ]
+  },
+  {
+    "query": "CarPlay navigation app template",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/carplay/integrating-carplay-with-your-navigation-app",
+      "https://developer.apple.com/documentation/carplay/navigation-apps"
+    ]
+  },
+  {
+    "query": "Dynamic Island Live Activities",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/activitykit/displaying-live-data-with-live-activities",
+      "https://developer.apple.com/design/human-interface-guidelines/live-activities"
+    ]
+  },
+  {
+    "query": "iOS 18 new APIs",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/ios-ipados-release-notes/ios-ipados-18-release-notes"
+    ]
+  },
+  {
+    "query": "replacement for UIWebView",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/webkit/replacing-uiwebview-in-your-app"
+    ]
+  },
+  {
+    "query": "minimum tap target size",
+    "expected_top3": [
+      "https://developer.apple.com/design/human-interface-guidelines/accessibility",
+      "https://developer.apple.com/design/human-interface-guidelines/buttons"
+    ]
+  },
+  {
+    "query": "human interface guidelines tab bar",
+    "expected_top3": [
+      "https://developer.apple.com/design/human-interface-guidelines/tab-bars"
+    ]
+  },
+  {
+    "query": "app icon design guidelines",
+    "expected_top3": [
+      "https://developer.apple.com/design/human-interface-guidelines/app-icons"
+    ]
+  },
+  {
+    "query": "color contrast accessibility guidelines",
+    "expected_top3": [
+      "https://developer.apple.com/design/human-interface-guidelines/color",
+      "https://developer.apple.com/design/human-interface-guidelines/accessibility"
+    ]
+  },
+  {
+    "query": "Swift error handling try catch",
+    "expected_top3": [
+      "https://github.com/swiftlang/swift-book/blob/main/TSPL.docc/LanguageGuide/ErrorHandling.md",
+      "https://developer.apple.com/documentation/swift/error"
+    ]
+  },
+  {
+    "query": "Swift optionals",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swift/optional",
+      "https://github.com/swiftlang/swift-book/blob/main/TSPL.docc/LanguageGuide/TheBasics.md"
+    ]
+  },
+  {
+    "query": "noncopyable types ~Copyable",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swift/copyable"
+    ]
+  },
+  {
+    "query": "Swift package manager dependencies Package.swift",
+    "expected_top3": [
+      "https://docs.swift.org/latest/documentation/packagemanagerdocs/addingdependencies"
+    ]
+  },
+  {
+    "query": "UIBackgroundModes",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/bundleresources/information-property-list/uibackgroundmodes"
+    ]
+  },
+  {
+    "query": "aps-environment entitlement",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/bundleresources/entitlements/aps-environment",
+      "https://developer.apple.com/documentation/bundleresources/entitlements/com.apple.developer.aps-environment"
+    ]
+  },
+  {
+    "query": "ITSAppUsesNonExemptEncryption",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/bundleresources/information-property-list/itsappusesnonexemptencryption"
+    ]
+  },
+  {
+    "query": "Core ML",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/CoreML"
+    ]
+  },
+  {
+    "query": "HealthKit",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/HealthKit"
+    ]
+  },
+  {
+    "query": "CloudKit",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/CloudKit"
+    ]
+  },
+  {
+    "query": "sample code building a document-based app",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/building-a-document-based-app-with-swiftui",
+      "https://developer.apple.com/documentation/swiftui/building-a-document-based-app-using-swiftdata"
+    ]
+  },
+  {
+    "query": "Managing model data in your app",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/managing-model-data-in-your-app"
+    ]
+  },
+  {
+    "query": "Foundation Models guided generation @Generable",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/foundationmodels/generating-swift-data-structures-with-guided-generation",
+      "https://developer.apple.com/documentation/foundationmodels/generable",
+      "https://developer.apple.com/documentation/foundationmodels/generable(description:)"
+    ]
+  },
+  {
+    "query": "SwiftData #Predicate",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/foundation/predicate(_:)",
+      "https://developer.apple.com/documentation/foundation/predicate"
+    ]
+  },
+  {
+    "query": "Observation framework withObservationTracking",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/observation/withobservationtracking(_:onchange:)"
+    ]
+  },
+  {
+    "query": "Swift Charts",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/Charts"
+    ]
+  },
+  {
+    "query": "RealityKit entity component system",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/realitykit/entity",
+      "https://developer.apple.com/documentation/realitykit/component",
+      "https://developer.apple.com/documentation/realitykit/system"
+    ]
+  },
+  {
+    "query": "Button",
+    "platform": "visionos",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/button"
+    ]
+  },
+  {
+    "query": "navigation",
+    "framework": "CarPlay",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/carplay/navigation-apps",
+      "https://developer.apple.com/documentation/carplay/integrating-carplay-with-your-navigation-app"
+    ]
+  },
+  {
+    "query": "text field focus",
+    "framework": "SwiftUI",
+    "platform": "ios",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/focusstate",
+      "https://developer.apple.com/documentation/swiftui/view/focused(_:equals:)"
+    ]
+  },
+  {
+    "query": "how do I dismiss a sheet in SwiftUI",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/environmentvalues/dismiss",
+      "https://developer.apple.com/documentation/swiftui/dismissaction"
+    ]
+  },
+  {
+    "query": "navigationDestination(for:destination:)",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/view/navigationdestination(for:destination:)"
+    ]
+  },
+  {
+    "query": "LazyVGrid adaptive columns",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/lazyvgrid",
+      "https://developer.apple.com/documentation/swiftui/griditem"
+    ]
+  },
+  {
+    "query": "@Bindable property wrapper",
+    "framework": "SwiftUI",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/bindable"
+    ]
+  },
+  {
+    "query": "migrate from ObservableObject to the Observable macro",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/migrating-from-the-observable-object-protocol-to-the-observable-macro"
+    ]
+  },
+  {
+    "query": "swipe to delete list row",
+    "framework": "SwiftUI",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/view/swipeactions(edge:allowsfullswipe:content:)"
+    ]
+  },
+  {
+    "query": "pull to refresh a list",
+    "platform": "ios",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/view/refreshable(action:)"
+    ]
+  },
+  {
+    "query": "liquid glass effect for custom views",
+    "framework": "SwiftUI",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/view/glasseffect(_:in:)",
+      "https://developer.apple.com/documentation/swiftui/applying-liquid-glass-to-custom-views"
+    ]
+  },
+  {
+    "query": "Tab struct in TabView",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/tab",
+      "https://developer.apple.com/documentation/swiftui/tabview"
+    ]
+  },
+  {
+    "query": "add a search bar to a list with searchable",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/view/searchable(text:placement:prompt:)",
+      "https://developer.apple.com/documentation/swiftui/search"
+    ]
+  },
+  {
+    "query": "haptic feedback when a button is tapped",
+    "platform": "ios",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/view/sensoryfeedback(_:trigger:)",
+      "https://developer.apple.com/documentation/swiftui/sensoryfeedback"
+    ]
+  },
+  {
+    "query": "handle a deep link URL opening my app",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/view/onopenurl(perform:)",
+      "https://developer.apple.com/documentation/swiftui/openurlaction"
+    ]
+  },
+  {
+    "query": "move keyboard focus to a text field programmatically",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/focusstate",
+      "https://developer.apple.com/documentation/swiftui/view/focused(_:equals:)"
+    ]
+  },
+  {
+    "query": "embed a UIKit view controller in SwiftUI",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/uiviewcontrollerrepresentable"
+    ]
+  },
+  {
+    "query": "onChange(of:initial:_:)",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/view/onchange(of:initial:_:)"
+    ]
+  },
+  {
+    "query": "UITableView reusing cells",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/uikit/uitableview/dequeuereusablecell(withidentifier:for:)",
+      "https://developer.apple.com/documentation/uikit/uitableview"
+    ]
+  },
+  {
+    "query": "diffable data source for a collection view",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/uikit/updating-collection-views-using-diffable-data-sources",
+      "https://developer.apple.com/documentation/uikit/uicollectionviewdiffabledatasource-9tqpa"
+    ]
+  },
+  {
+    "query": "compositional layout with a horizontally scrolling section",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/uikit/uicollectionviewcompositionallayout"
+    ]
+  },
+  {
+    "query": "bottom half sheet with medium and large detents",
+    "platform": "ios",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/uikit/uisheetpresentationcontroller"
+    ]
+  },
+  {
+    "query": "menu bar app with a status item",
+    "platform": "macos",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/appkit/nsstatusitem",
+      "https://developer.apple.com/documentation/appkit/nsstatusbar"
+    ]
+  },
+  {
+    "query": "application(_:didFinishLaunchingWithOptions:)",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/uikit/uiapplicationdelegate/application(_:didfinishlaunchingwithoptions:)"
+    ]
+  },
+  {
+    "query": "URLSession data(from:) async await",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/foundation/urlsession/data(from:delegate:)"
+    ]
+  },
+  {
+    "query": "decode JSON with snake_case keys",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/foundation/jsondecoder/keydecodingstrategy-swift.enum",
+      "https://developer.apple.com/documentation/foundation/jsondecoder/keydecodingstrategy-swift.property"
+    ]
+  },
+  {
+    "query": "where do I save a file in the documents directory",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/foundation/filemanager/url(for:in:appropriatefor:create:)",
+      "https://developer.apple.com/documentation/foundation/filemanager/urls(for:in:)"
+    ]
+  },
+  {
+    "query": "download a file while the app is in the background",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/foundation/downloading-files-in-the-background"
+    ]
+  },
+  {
+    "query": "custom Codable encode(to:) and init(from:)",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/foundation/encoding-and-decoding-custom-types"
+    ]
+  },
+  {
+    "query": "Task.sleep(for:)",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swift/task/sleep(for:tolerance:clock:)"
+    ]
+  },
+  {
+    "query": "AsyncStream continuation yield",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swift/asyncstream"
+    ]
+  },
+  {
+    "query": "convert a completion handler API to async await",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swift/withcheckedthrowingcontinuation(isolation:function:_:)",
+      "https://developer.apple.com/documentation/swift/withcheckedcontinuation(isolation:function:_:)"
+    ]
+  },
+  {
+    "query": "Sendable conformance for a class",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swift/sendable"
+    ]
+  },
+  {
+    "query": "sending value risks causing data races",
+    "expected_top3": [
+      "https://docs.swift.org/latest/documentation/diagnostics/sending-risks-data-race"
+    ]
+  },
+  {
+    "query": "static property is not concurrency-safe because it is nonisolated global shared mutable state",
+    "expected_top3": [
+      "https://docs.swift.org/latest/documentation/diagnostics/mutable-global-variable"
+    ]
+  },
+  {
+    "query": "use of protocol as a type must be written with any",
+    "expected_top3": [
+      "https://docs.swift.org/latest/documentation/diagnostics/existential-any"
+    ]
+  },
+  {
+    "query": "migrate an app to Swift 6 language mode step by step",
+    "expected_top3": [
+      "https://docs.swift.org/latest/documentation/swift-6-concurrency-migration-guide/migrationstrategy",
+      "https://docs.swift.org/latest/documentation/swift-6-concurrency-migration-guide/incrementaladoption"
+    ]
+  },
+  {
+    "query": "Swift API design guidelines how to name boolean properties",
+    "expected_top3": [
+      "https://docs.swift.org/latest/documentation/apiguidelines/boolean-assertions"
+    ]
+  },
+  {
+    "query": "Embedded Swift ESP32 getting started",
+    "expected_top3": [
+      "https://docs.swift.org/latest/documentation/embeddedswift/esp32guide"
+    ]
+  },
+  {
+    "query": "how to document a Swift package with DocC",
+    "expected_top3": [
+      "https://docs.swift.org/latest/documentation/docc/documenting-a-swift-framework-or-package"
+    ]
+  },
+  {
+    "query": "weak and unowned references retain cycle",
+    "expected_top3": [
+      "https://github.com/swiftlang/swift-book/blob/main/TSPL.docc/LanguageGuide/AutomaticReferenceCounting.md"
+    ]
+  },
+  {
+    "query": "opaque types some keyword return type",
+    "expected_top3": [
+      "https://github.com/swiftlang/swift-book/blob/main/TSPL.docc/LanguageGuide/OpaqueTypes.md"
+    ]
+  },
+  {
+    "query": "generic where clause",
+    "expected_top3": [
+      "https://github.com/swiftlang/swift-book/blob/main/TSPL.docc/LanguageGuide/Generics.md"
+    ]
+  },
+  {
+    "query": "swift macros freestanding and attached",
+    "expected_top3": [
+      "https://github.com/swiftlang/swift-book/blob/main/TSPL.docc/LanguageGuide/Macros.md"
+    ]
+  },
+  {
+    "query": "access control open vs public vs package",
+    "expected_top3": [
+      "https://github.com/swiftlang/swift-book/blob/main/TSPL.docc/LanguageGuide/AccessControl.md"
+    ]
+  },
+  {
+    "query": "throwing functions try catch do",
+    "expected_top3": [
+      "https://github.com/swiftlang/swift-book/blob/main/TSPL.docc/LanguageGuide/ErrorHandling.md"
+    ]
+  },
+  {
+    "query": "swift-log which log level should I use",
+    "expected_top3": [
+      "https://swiftpackageindex.com/apple/swift-log/main/documentation/logging/001-choosingloglevels"
+    ]
+  },
+  {
+    "query": "swift argument parser subcommands",
+    "expected_top3": [
+      "https://swiftpackageindex.com/apple/swift-argument-parser/main/documentation/argumentparser/commandsandsubcommands"
+    ]
+  },
+  {
+    "query": "AsyncChannel",
+    "expected_top3": [
+      "https://swiftpackageindex.com/apple/swift-async-algorithms/main/documentation/asyncalgorithms/asyncchannel"
+    ]
+  },
+  {
+    "query": "debounce an async sequence",
+    "expected_top3": [
+      "https://swiftpackageindex.com/apple/swift-async-algorithms/main/documentation/asyncalgorithms/debounce"
+    ]
+  },
+  {
+    "query": "MLXArray",
+    "expected_top3": [
+      "https://swiftpackageindex.com/ml-explore/mlx-swift/main/documentation/mlx/mlxarray"
+    ]
+  },
+  {
+    "query": "mlx.nn.Linear",
+    "expected_top3": [
+      "https://ml-explore.github.io/mlx/build/html/python/nn/_autosummary/mlx.nn.Linear.html"
+    ]
+  },
+  {
+    "query": "coremltools palettization to compress a model",
+    "expected_top3": [
+      "https://apple.github.io/coremltools/docs-guides/source/opt-palettization-overview.html",
+      "https://apple.github.io/coremltools/docs-guides/source/opt-palettization.html"
+    ]
+  },
+  {
+    "query": "coremltools ML program vs neural network format",
+    "expected_top3": [
+      "https://apple.github.io/coremltools/docs-guides/source/comparing-ml-programs-and-neural-networks.html"
+    ]
+  },
+  {
+    "query": "coremltools flexible input shapes",
+    "expected_top3": [
+      "https://apple.github.io/coremltools/docs-guides/source/flexible-inputs.html"
+    ]
+  },
+  {
+    "query": "my app crashes when requesting location, which Info.plist key is needed",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/bundleresources/information-property-list/nslocationwheninuseusagedescription",
+      "https://developer.apple.com/documentation/corelocation/requesting-authorization-to-use-location-services"
+    ]
+  },
+  {
+    "query": "allow HTTP requests App Transport Security exception",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/bundleresources/information-property-list/nsapptransportsecurity"
+    ]
+  },
+  {
+    "query": "push notification entitlement aps-environment",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/bundleresources/entitlements/aps-environment"
+    ]
+  },
+  {
+    "query": "App Sandbox entitlement for a Mac app",
+    "platform": "macos",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/bundleresources/entitlements/com.apple.security.app-sandbox",
+      "https://developer.apple.com/documentation/xcode/configuring-the-macos-app-sandbox"
+    ]
+  },
+  {
+    "query": "which background modes can I declare in my app",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/bundleresources/information-property-list/uibackgroundmodes"
+    ]
+  },
+  {
+    "query": "register a custom URL scheme for my app",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/bundleresources/information-property-list/cfbundleurltypes"
+    ]
+  },
+  {
+    "query": "shared container between app and extension app groups",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/bundleresources/entitlements/com.apple.security.application-groups",
+      "https://developer.apple.com/documentation/foundation/filemanager/containerurl(forsecurityapplicationgroupidentifier:)"
+    ]
+  },
+  {
+    "query": "support universal links associated domains",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/xcode/supporting-universal-links-in-your-app",
+      "https://developer.apple.com/documentation/xcode/supporting-associated-domains"
+    ]
+  },
+  {
+    "query": "App Store review guidelines account deletion requirement",
+    "expected_top3": [
+      "https://developer.apple.com/app-store/review/guidelines/"
+    ]
+  },
+  {
+    "query": "app privacy details nutrition label data types",
+    "expected_top3": [
+      "https://developer.apple.com/app-store/app-privacy-details/"
+    ]
+  },
+  {
+    "query": "will my app be rejected for minimum functionality or being a web clip",
+    "expected_top3": [
+      "https://developer.apple.com/app-store/review/guidelines/"
+    ]
+  },
+  {
+    "query": "when should I use a tab bar versus a sidebar",
+    "expected_top3": [
+      "https://developer.apple.com/design/human-interface-guidelines/tab-bars",
+      "https://developer.apple.com/design/human-interface-guidelines/sidebars"
+    ]
+  },
+  {
+    "query": "app icon design guidelines and sizes",
+    "expected_top3": [
+      "https://developer.apple.com/design/human-interface-guidelines/app-icons"
+    ]
+  },
+  {
+    "query": "typography and Dynamic Type text styles",
+    "expected_top3": [
+      "https://developer.apple.com/design/human-interface-guidelines/typography"
+    ]
+  },
+  {
+    "query": "onboarding best practices for a new app",
+    "expected_top3": [
+      "https://developer.apple.com/design/human-interface-guidelines/onboarding"
+    ]
+  },
+  {
+    "query": "SF Symbols rendering modes and variable color",
+    "expected_top3": [
+      "https://developer.apple.com/design/human-interface-guidelines/sf-symbols"
+    ]
+  },
+  {
+    "query": "widget design guidelines",
+    "expected_top3": [
+      "https://developer.apple.com/design/human-interface-guidelines/widgets"
+    ]
+  },
+  {
+    "query": "design for the Dynamic Island and Live Activities",
+    "expected_top3": [
+      "https://developer.apple.com/design/human-interface-guidelines/live-activities"
+    ]
+  },
+  {
+    "query": "ornaments in visionOS",
+    "platform": "visionos",
+    "expected_top3": [
+      "https://developer.apple.com/design/human-interface-guidelines/ornaments"
+    ]
+  },
+  {
+    "query": "how to ask permission for location or camera access in a user friendly way",
+    "expected_top3": [
+      "https://developer.apple.com/design/human-interface-guidelines/privacy"
+    ]
+  },
+  {
+    "query": "menu bar items and keyboard shortcuts on Mac",
+    "platform": "macos",
+    "expected_top3": [
+      "https://developer.apple.com/design/human-interface-guidelines/the-menu-bar"
+    ]
+  },
+  {
+    "query": "@Generable macro and guided generation",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/foundationmodels/generable",
+      "https://developer.apple.com/documentation/foundationmodels/generating-swift-data-structures-with-guided-generation"
+    ]
+  },
+  {
+    "query": "let the on-device model call my own function with tool calling",
+    "framework": "FoundationModels",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/foundationmodels/expanding-generation-with-tool-calling",
+      "https://developer.apple.com/documentation/foundationmodels/tool",
+      "https://developer.apple.com/documentation/foundationmodels/languagemodelsession"
+    ]
+  },
+  {
+    "query": "schedule an alarm that rings through silent mode",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/alarmkit/scheduling-an-alarm-with-alarmkit",
+      "https://developer.apple.com/documentation/alarmkit/alarmmanager"
+    ]
+  },
+  {
+    "query": "start and update a Live Activity",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/activitykit/displaying-live-data-with-live-activities",
+      "https://developer.apple.com/documentation/activitykit/starting-and-updating-live-activities-with-activitykit-push-notifications"
+    ]
+  },
+  {
+    "query": "add a control to Control Center",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/widgetkit/creating-controls-to-perform-actions-across-the-system",
+      "https://developer.apple.com/documentation/widgetkit/controlwidgetbutton"
+    ]
+  },
+  {
+    "query": "Swift Charts pie chart SectorMark",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/charts/sectormark"
+    ]
+  },
+  {
+    "query": "#expect macro assertion",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/testing/expect(_:_:sourcelocation:)"
+    ]
+  },
+  {
+    "query": "async test with XCTestExpectation wait for fulfillment",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/xctest/xctestexpectation"
+    ]
+  },
+  {
+    "query": "TipKit show a tip with rules",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/tipkit/tip",
+      "https://developer.apple.com/documentation/tipkit/highlightingappfeatureswithtipkit"
+    ]
+  },
+  {
+    "query": "translate text on device",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/translation/translating-text-within-your-app"
+    ]
+  },
+  {
+    "query": "WeatherService weather for location",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/weatherkit/weatherservice"
+    ]
+  },
+  {
+    "query": "hand tracking in visionOS ARKitSession",
+    "platform": "visionos",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/arkit/handtrackingprovider"
+    ]
+  },
+  {
+    "query": "RealityKit custom component and system",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/realitykit/component",
+      "https://developer.apple.com/documentation/realitykit/system"
+    ]
+  },
+  {
+    "query": "age range declared by the user for child safety",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/declaredagerange/agerangeservice",
+      "https://developer.apple.com/documentation/DeclaredAgeRange"
+    ]
+  },
+  {
+    "query": "NSPersistentContainer loadPersistentStores",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/coredata/nspersistentcontainer/loadpersistentstores(completionhandler:)"
+    ]
+  },
+  {
+    "query": "workout session on Apple Watch",
+    "platform": "watchos",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/healthkit/hkworkoutsession",
+      "https://developer.apple.com/documentation/healthkit/running-workout-sessions"
+    ]
+  },
+  {
+    "query": "play a video in SwiftUI",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/avkit/videoplayer"
+    ]
+  },
+  {
+    "query": "pick photos from the library without asking for permission",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/photosui/phpickerviewcontroller",
+      "https://developer.apple.com/documentation/photosui/photospicker"
+    ]
+  },
+  {
+    "query": "authenticate with Face ID LAContext",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/localauthentication/lacontext/evaluatepolicy(_:localizedreason:reply:)",
+      "https://developer.apple.com/documentation/localauthentication/lacontext",
+      "https://developer.apple.com/documentation/localauthentication/logging-a-user-into-your-app-with-face-id-or-touch-id"
+    ]
+  },
+  {
+    "query": "hash data with SHA256",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/cryptokit/sha256"
+    ]
+  },
+  {
+    "query": "check network connectivity NWPathMonitor",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/network/nwpathmonitor"
+    ]
+  },
+  {
+    "query": "BGTaskScheduler register(forTaskWithIdentifier:)",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/backgroundtasks/bgtaskscheduler/register(fortaskwithidentifier:using:launchhandler:)"
+    ]
+  },
+  {
+    "query": "reload widget timelines from the app",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/widgetkit/widgetcenter/reloadalltimelines()",
+      "https://developer.apple.com/documentation/widgetkit/keeping-a-widget-up-to-date"
+    ]
+  },
+  {
+    "query": "register for remote notifications device token",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/usernotifications/registering-your-app-with-apns",
+      "https://developer.apple.com/documentation/uikit/uiapplicationdelegate/application(_:didregisterforremotenotificationswithdevicetoken:)"
+    ]
+  },
+  {
+    "query": "access a file outside the sandbox with a security-scoped bookmark",
+    "platform": "macos",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/foundation/url/startaccessingsecurityscopedresource()"
+    ]
+  },
+  {
+    "query": "apply a Gaussian blur to an image with Core Image",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/coreimage/cigaussianblur"
+    ]
+  },
+  {
+    "query": "compute shader on the GPU with Metal",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/metal/performing-calculations-on-a-gpu"
+    ]
+  },
+  {
+    "query": "SpeechAnalyzer transcribe audio",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/speech/speechanalyzer"
+    ]
+  },
+  {
+    "query": "MapKit SwiftUI Map with markers",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/mapkit/map",
+      "https://developer.apple.com/documentation/mapkit/mapkit-for-swiftui"
+    ]
+  },
+  {
+    "query": "SwiftData filter and sort with a predicate",
+    "framework": "SwiftData",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftdata/filtering-and-sorting-persistent-data"
+    ]
+  },
+  {
+    "query": "HealthKit entitlement",
+    "platform": "ios",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/bundleresources/entitlements/com.apple.developer.healthkit"
+    ]
+  },
+  {
+    "query": "sample code building an app with Liquid Glass",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/landmarks-building-an-app-with-liquid-glass"
+    ]
+  },
+  {
+    "query": "set up HealthKit and request authorization to read steps",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/healthkit/setting-up-healthkit",
+      "https://developer.apple.com/documentation/healthkit/authorizing-access-to-health-data"
+    ]
+  },
+  {
+    "query": "NSManagedObjectContext save",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/coredata/nsmanagedobjectcontext/save()"
+    ]
+  },
+  {
+    "query": "glassEffect in shape",
+    "framework": "SwiftUI",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/view/glasseffect(_:in:)"
+    ]
+  },
+  {
+    "query": "GlassEffectContainer spacing",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/glasseffectcontainer/init(spacing:content:)",
+      "https://developer.apple.com/documentation/swiftui/glasseffectcontainer"
+    ]
+  },
+  {
+    "query": "glassEffectID morph",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/view/glasseffectid(_:in:)",
+      "https://developer.apple.com/documentation/swiftui/applying-liquid-glass-to-custom-views"
+    ]
+  },
+  {
+    "query": "buttonStyle glassProminent",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/primitivebuttonstyle/glassprominent",
+      "https://developer.apple.com/documentation/swiftui/glassprominentbuttonstyle"
+    ]
+  },
+  {
+    "query": "tabBarMinimizeBehavior onScrollDown",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/view/tabbarminimizebehavior(_:)",
+      "https://developer.apple.com/documentation/swiftui/tabbarminimizebehavior/onscrolldown",
+      "https://developer.apple.com/documentation/swiftui/tabbarminimizebehavior"
+    ]
+  },
+  {
+    "query": "tabViewBottomAccessory",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/view/tabviewbottomaccessory(content:)",
+      "https://developer.apple.com/documentation/swiftui/view/tabviewbottomaccessory(isenabled:content:)"
+    ]
+  },
+  {
+    "query": "ToolbarSpacer",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/toolbarspacer",
+      "https://developer.apple.com/documentation/swiftui/toolbarspacer/init(_:placement:)"
+    ]
+  },
+  {
+    "query": "presentationDetents custom height",
+    "framework": "SwiftUI",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/presentationdetent/height(_:)",
+      "https://developer.apple.com/documentation/swiftui/presentationdetent/custom(_:)",
+      "https://developer.apple.com/documentation/swiftui/custompresentationdetent"
+    ]
+  },
+  {
+    "query": "presentationBackgroundInteraction enabled upThrough",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/presentationbackgroundinteraction/enabled(upthrough:)",
+      "https://developer.apple.com/documentation/swiftui/view/presentationbackgroundinteraction(_:)"
+    ]
+  },
+  {
+    "query": "sheet selected detent binding",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/view/presentationdetents(_:selection:)"
+    ]
+  },
+  {
+    "query": "presentationContentInteraction scrolls",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/presentationcontentinteraction/scrolls",
+      "https://developer.apple.com/documentation/swiftui/view/presentationcontentinteraction(_:)"
+    ]
+  },
+  {
+    "query": "scrollContentBackground hidden",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/view/scrollcontentbackground(_:)"
+    ]
+  },
+  {
+    "query": "safeAreaInset bottom",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/view/safeareainset(edge:alignment:spacing:content:)-4s51l"
+    ]
+  },
+  {
+    "query": "safeAreaPadding",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/view/safeareapadding(_:)",
+      "https://developer.apple.com/documentation/swiftui/view/safeareapadding(_:)-6nbmg",
+      "https://developer.apple.com/documentation/swiftui/view/safeareapadding(_:_:)"
+    ]
+  },
+  {
+    "query": "ignoresSafeArea container edges",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/view/ignoressafearea(_:edges:)",
+      "https://developer.apple.com/documentation/swiftui/safearearegions/container"
+    ]
+  },
+  {
+    "query": "ScaledMetric relativeTo",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/scaledmetric/init(wrappedvalue:relativeto:)",
+      "https://developer.apple.com/documentation/swiftui/scaledmetric"
+    ]
+  },
+  {
+    "query": "UIFontMetrics scaledValue",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/uikit/uifontmetrics/scaledvalue(for:)",
+      "https://developer.apple.com/documentation/uikit/uifontmetrics/scaledvalue(for:compatiblewith:)"
+    ]
+  },
+  {
+    "query": "monospacedDigit",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/view/monospaceddigit()",
+      "https://developer.apple.com/documentation/swiftui/text/monospaceddigit()",
+      "https://developer.apple.com/documentation/swiftui/font/monospaceddigit()"
+    ]
+  },
+  {
+    "query": "contentTransition numericText",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/contenttransition/numerictext(countsdown:)",
+      "https://developer.apple.com/documentation/swiftui/contenttransition/numerictext(value:)",
+      "https://developer.apple.com/documentation/swiftui/view/contenttransition(_:)"
+    ]
+  },
+  {
+    "query": "Text timerInterval countsDown",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/text/init(timerinterval:pausetime:countsdown:showshours:)"
+    ]
+  },
+  {
+    "query": "TimelineView periodic",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/timelineschedule/periodic(from:by:)",
+      "https://developer.apple.com/documentation/swiftui/periodictimelineschedule",
+      "https://developer.apple.com/documentation/swiftui/timelineview"
+    ]
+  },
+  {
+    "query": "sensoryFeedback",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/view/sensoryfeedback(_:trigger:)",
+      "https://developer.apple.com/documentation/swiftui/view/sensoryfeedback(_:trigger:condition:)",
+      "https://developer.apple.com/documentation/swiftui/view/sensoryfeedback(trigger:_:)"
+    ]
+  },
+  {
+    "query": "symbolEffect bounce",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/view/symboleffect(_:options:value:)",
+      "https://developer.apple.com/documentation/symbols/symboleffect/bounce",
+      "https://developer.apple.com/documentation/symbols/bouncesymboleffect"
+    ]
+  },
+  {
+    "query": "ViewThatFits",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/viewthatfits",
+      "https://developer.apple.com/documentation/swiftui/viewthatfits/init(in:content:)"
+    ]
+  },
+  {
+    "query": "@State macro used before being initialized",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/technotes/tn3211-resolving-swiftui-source-incompatibilities-for-state-and-contentbuilder"
+    ]
+  },
+  {
+    "query": "onChange initial",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/view/onchange(of:initial:_:)",
+      "https://developer.apple.com/documentation/swiftui/view/onchange(of:initial:_:)-4psgg",
+      "https://developer.apple.com/documentation/swiftui/view/onchange(of:initial:_:)-8wgw9"
+    ]
+  },
+  {
+    "query": "task id cancellation",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/view/task(id:name:priority:file:line:_:)",
+      "https://developer.apple.com/documentation/swiftui/view/task(id:name:executorpreference:priority:file:line:_:)"
+    ]
+  },
+  {
+    "query": "@Observable environment",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/view/environment(_:)",
+      "https://developer.apple.com/documentation/swiftui/environment/init(_:)-7pint",
+      "https://developer.apple.com/documentation/swiftui/managing-model-data-in-your-app"
+    ]
+  },
+  {
+    "query": "@Entry environment value",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/entry()",
+      "https://developer.apple.com/documentation/swiftui/environmentvalues"
+    ]
+  },
+  {
+    "query": "ForEach id stable identity",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/foreach/init(_:id:content:)-67eeu",
+      "https://developer.apple.com/documentation/swiftui/foreach"
+    ]
+  },
+  {
+    "query": "Map annotation custom view",
+    "framework": "MapKit",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/mapkit/annotation",
+      "https://developer.apple.com/documentation/mapkit/annotation/init(_:coordinate:anchor:content:)-2w242",
+      "https://developer.apple.com/documentation/mapkit/annotation/init(_:coordinate:anchor:content:)-6wnoh"
+    ]
+  },
+  {
+    "query": "MapCameraPosition region",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/mapkit/mapcameraposition/region(_:)",
+      "https://developer.apple.com/documentation/mapkit/mapcameraposition/region",
+      "https://developer.apple.com/documentation/mapkit/mapcameraposition"
+    ]
+  },
+  {
+    "query": "onMapCameraChange frequency",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/view/onmapcamerachange(frequency:_:)",
+      "https://developer.apple.com/documentation/swiftui/view/onmapcamerachange(frequency:_:)-2pcga",
+      "https://developer.apple.com/documentation/mapkit/mapcameraupdatefrequency"
+    ]
+  },
+  {
+    "query": "mapControls MapUserLocationButton MapCompass",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/view/mapcontrols(_:)",
+      "https://developer.apple.com/documentation/mapkit/mapuserlocationbutton",
+      "https://developer.apple.com/documentation/mapkit/mapcompass"
+    ]
+  },
+  {
+    "query": "MapStyle standard pointsOfInterest excludingAll",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/mapkit/mapstyle/standard(elevation:emphasis:pointsofinterest:showstraffic:)",
+      "https://developer.apple.com/documentation/mapkit/pointofinterestcategories/excludingall"
+    ]
+  },
+  {
+    "query": "Annotation anchor bottom",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/mapkit/annotation/init(_:coordinate:anchor:content:)-2w242",
+      "https://developer.apple.com/documentation/mapkit/annotation/init(_:coordinate:anchor:content:)-6wnoh",
+      "https://developer.apple.com/documentation/mapkit/annotation/init(coordinate:anchor:content:label:)"
+    ]
+  },
+  {
+    "query": "mapCameraKeyframeAnimator",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/view/mapcamerakeyframeanimator(trigger:keyframes:)"
+    ]
+  },
+  {
+    "query": "MapReader convert screen point to coordinate",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/mapkit/mapproxy/convert(_:from:)",
+      "https://developer.apple.com/documentation/mapkit/mapreader",
+      "https://developer.apple.com/documentation/mapkit/mapproxy"
+    ]
+  },
+  {
+    "query": "MKMapView cameraBoundary",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/mapkit/mkmapview/cameraboundary-swift.property",
+      "https://developer.apple.com/documentation/mapkit/mkmapview/cameraboundary-swift.class",
+      "https://developer.apple.com/documentation/mapkit/mkmapview/setcameraboundary(_:animated:)"
+    ]
+  },
+  {
+    "query": "MKMarkerAnnotationView clustering",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/mapkit/mkannotationview/clusteringidentifier",
+      "https://developer.apple.com/documentation/mapkit/decluttering-a-map-with-mapkit-annotation-clustering",
+      "https://developer.apple.com/documentation/mapkit/mkclusterannotation"
+    ]
+  },
+  {
+    "query": "MKCoordinateRegion fit annotations",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/mapkit/mkmapview/showannotations(_:animated:)",
+      "https://developer.apple.com/documentation/mapkit/mapcameraposition/automatic"
+    ]
+  },
+  {
+    "query": "CLLocationUpdate liveUpdates",
+    "framework": "Core Location",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/corelocation/cllocationupdate/liveupdates(_:)",
+      "https://developer.apple.com/documentation/corelocation/cllocationupdate"
+    ]
+  },
+  {
+    "query": "CLServiceSession",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/corelocation/clservicesession-pt7n"
+    ]
+  },
+  {
+    "query": "CLMonitor CircularGeographicCondition",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/corelocation/clmonitor-2r51v/circulargeographiccondition",
+      "https://developer.apple.com/documentation/corelocation/clmonitor-2r51v/circulargeographiccondition/init(center:radius:)"
+    ]
+  },
+  {
+    "query": "requestWhenInUseAuthorization",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/corelocation/cllocationmanager/requestwheninuseauthorization()",
+      "https://developer.apple.com/documentation/corelocation/requesting-authorization-to-use-location-services"
+    ]
+  },
+  {
+    "query": "CLLocation distance from",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/corelocation/cllocation/distance(from:)"
+    ]
+  },
+  {
+    "query": "URLSessionWebSocketTask receive",
+    "framework": "Foundation",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/foundation/urlsessionwebsockettask/receive(completionhandler:)",
+      "https://developer.apple.com/documentation/foundation/urlsessionwebsockettask/receive()"
+    ]
+  },
+  {
+    "query": "URLSessionWebSocketTask sendPing",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/foundation/urlsessionwebsockettask/sendping(pongreceivehandler:)"
+    ]
+  },
+  {
+    "query": "NWPathMonitor",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/network/nwpathmonitor"
+    ]
+  },
+  {
+    "query": "JSONDecoder iso8601 fractional seconds",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/foundation/iso8601dateformatter/options/withfractionalseconds",
+      "https://developer.apple.com/documentation/foundation/date/iso8601formatstyle/includingfractionalseconds",
+      "https://developer.apple.com/documentation/foundation/jsondecoder/datedecodingstrategy-swift.enum/custom(_:)"
+    ]
+  },
+  {
+    "query": "scenePhase background",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/environmentvalues/scenephase",
+      "https://developer.apple.com/documentation/swiftui/scenephase/background",
+      "https://developer.apple.com/documentation/swiftui/scenephase"
+    ]
+  },
+  {
+    "query": "Activity request pushType token",
+    "framework": "ActivityKit",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/activitykit/activity/request(attributes:content:pushtype:)",
+      "https://developer.apple.com/documentation/activitykit/pushtype/token",
+      "https://developer.apple.com/documentation/activitykit/starting-and-updating-live-activities-with-activitykit-push-notifications"
+    ]
+  },
+  {
+    "query": "pushTokenUpdates",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/activitykit/activity/pushtokenupdates-swift.property",
+      "https://developer.apple.com/documentation/activitykit/activity/pushtokenupdates-swift.struct"
+    ]
+  },
+  {
+    "query": "pushToStartTokenUpdates",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/activitykit/activity/pushtostarttokenupdates"
+    ]
+  },
+  {
+    "query": "ActivityContent staleDate",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/activitykit/activitycontent/staledate",
+      "https://developer.apple.com/documentation/activitykit/activitycontent/init(state:staledate:relevancescore:)"
+    ]
+  },
+  {
+    "query": "ActivityUIDismissalPolicy after",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/activitykit/activityuidismissalpolicy/after(_:)",
+      "https://developer.apple.com/documentation/activitykit/activityuidismissalpolicy"
+    ]
+  },
+  {
+    "query": "AlertConfiguration live activity",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/activitykit/alertconfiguration",
+      "https://developer.apple.com/documentation/activitykit/alertconfiguration/init(title:body:sound:)",
+      "https://developer.apple.com/documentation/activitykit/activity/update(_:alertconfiguration:)"
+    ]
+  },
+  {
+    "query": "NSSupportsLiveActivitiesFrequentUpdates",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/bundleresources/information-property-list/nssupportsliveactivitiesfrequentupdates",
+      "https://developer.apple.com/documentation/activitykit/starting-and-updating-live-activities-with-activitykit-push-notifications"
+    ]
+  },
+  {
+    "query": "activityBackgroundTint",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/view/activitybackgroundtint(_:)"
+    ]
+  },
+  {
+    "query": "DynamicIsland compactLeading minimal",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/widgetkit/dynamicisland/init(expanded:compactleading:compacttrailing:minimal:)",
+      "https://developer.apple.com/documentation/widgetkit/dynamicisland"
+    ]
+  },
+  {
+    "query": "ActivityAuthorizationInfo areActivitiesEnabled",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/activitykit/activityauthorizationinfo/areactivitiesenabled"
+    ]
+  },
+  {
+    "query": "TimelineProvider reload policy",
+    "framework": "WidgetKit",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/widgetkit/timelinereloadpolicy",
+      "https://developer.apple.com/documentation/widgetkit/timeline/init(entries:policy:)",
+      "https://developer.apple.com/documentation/widgetkit/keeping-a-widget-up-to-date"
+    ]
+  },
+  {
+    "query": "AppIntentConfiguration widget",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/widgetkit/appintentconfiguration",
+      "https://developer.apple.com/documentation/widgetkit/appintentconfiguration/init(kind:intent:provider:content:)"
+    ]
+  },
+  {
+    "query": "WidgetConfigurationIntent",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/appintents/widgetconfigurationintent"
+    ]
+  },
+  {
+    "query": "WidgetCenter reloadTimelines ofKind",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/widgetkit/widgetcenter/reloadtimelines(ofkind:)"
+    ]
+  },
+  {
+    "query": "containerBackground for widget",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/view/containerbackground(_:for:)",
+      "https://developer.apple.com/documentation/swiftui/view/containerbackground(for:alignment:content:)",
+      "https://developer.apple.com/documentation/swiftui/containerbackgroundplacement/widget"
+    ]
+  },
+  {
+    "query": "widgetRenderingMode accented",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/widgetkit/widgetrenderingmode/accented",
+      "https://developer.apple.com/documentation/swiftui/environmentvalues/widgetrenderingmode",
+      "https://developer.apple.com/documentation/widgetkit/widgetrenderingmode"
+    ]
+  },
+  {
+    "query": "accessoryRectangular",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/widgetkit/widgetfamily/accessoryrectangular"
+    ]
+  },
+  {
+    "query": "UserDefaults suiteName app group",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/foundation/userdefaults/init(suitename:)",
+      "https://developer.apple.com/documentation/xcode/configuring-app-groups",
+      "https://developer.apple.com/documentation/bundleresources/entitlements/com.apple.security.application-groups"
+    ]
+  },
+  {
+    "query": "UNUserNotificationCenter willPresent",
+    "framework": "UserNotifications",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/usernotifications/unusernotificationcenterdelegate/usernotificationcenter(_:willpresent:withcompletionhandler:)"
+    ]
+  },
+  {
+    "query": "UNNotificationServiceExtension didReceive",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/usernotifications/unnotificationserviceextension/didreceive(_:withcontenthandler:)",
+      "https://developer.apple.com/documentation/usernotifications/unnotificationserviceextension",
+      "https://developer.apple.com/documentation/usernotifications/modifying-content-in-newly-delivered-notifications"
+    ]
+  },
+  {
+    "query": "interruptionLevel timeSensitive",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/usernotifications/unnotificationinterruptionlevel/timesensitive",
+      "https://developer.apple.com/documentation/usernotifications/unmutablenotificationcontent/interruptionlevel",
+      "https://developer.apple.com/documentation/usernotifications/unnotificationcontent/interruptionlevel"
+    ]
+  },
+  {
+    "query": "threadIdentifier",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/usernotifications/unmutablenotificationcontent/threadidentifier",
+      "https://developer.apple.com/documentation/usernotifications/unnotificationcontent/threadidentifier"
+    ]
+  },
+  {
+    "query": "apns-collapse-id",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/usernotifications/sending-notification-requests-to-apns"
+    ]
+  },
+  {
+    "query": "registerForRemoteNotifications mac catalyst",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/uikit/uiapplication/registerforremotenotifications()",
+      "https://developer.apple.com/documentation/usernotifications/registering-your-app-with-apns"
+    ]
+  },
+  {
+    "query": "UNNotificationAttachment",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/usernotifications/unnotificationattachment",
+      "https://developer.apple.com/documentation/usernotifications/unnotificationattachment/init(identifier:url:options:)-83grx"
+    ]
+  },
+  {
+    "query": "CPTemplateApplicationSceneDelegate",
+    "framework": "CarPlay",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/carplay/cptemplateapplicationscenedelegate"
+    ]
+  },
+  {
+    "query": "CPPointOfInterestTemplate",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/carplay/cppointofinteresttemplate"
+    ]
+  },
+  {
+    "query": "CPListTemplate updateSections",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/carplay/cplisttemplate/updatesections(_:)"
+    ]
+  },
+  {
+    "query": "CPInformationTemplate",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/carplay/cpinformationtemplate"
+    ]
+  },
+  {
+    "query": "CPMapTemplate",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/carplay/cpmaptemplate"
+    ]
+  },
+  {
+    "query": "carplay driving task entitlement",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/bundleresources/entitlements/com.apple.developer.carplay-driving-task",
+      "https://developer.apple.com/documentation/carplay/preparing-your-ios-app-for-carplay-development",
+      "https://developer.apple.com/documentation/carplay/driving-task"
+    ]
+  },
+  {
+    "query": "CPTemplateApplicationDashboardScene",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/carplay/cptemplateapplicationdashboardscene"
+    ]
+  },
+  {
+    "query": "AppEntity EntityQuery suggestedEntities",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/appintents/entityquery/suggestedentities()",
+      "https://developer.apple.com/documentation/appintents/entityquery"
+    ]
+  },
+  {
+    "query": "AppEnum caseDisplayRepresentations",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/appintents/casedisplayrepresentable/casedisplayrepresentations",
+      "https://developer.apple.com/documentation/appintents/appenum"
+    ]
+  },
+  {
+    "query": "supportedModes IntentModes",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/appintents/appintent/supportedmodes",
+      "https://developer.apple.com/documentation/appintents/intentmodes",
+      "https://developer.apple.com/documentation/appintents/appintent/supportedmodes-5zhmb"
+    ]
+  },
+  {
+    "query": "openAppWhenRun deprecated",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/appintents/appintent/openappwhenrun",
+      "https://developer.apple.com/documentation/appintents/appintent/supportedmodes"
+    ]
+  },
+  {
+    "query": "SnippetIntent",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/appintents/snippetintent"
+    ]
+  },
+  {
+    "query": "IntentDialog",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/appintents/intentdialog"
+    ]
+  },
+  {
+    "query": "targetEnvironment macCatalyst",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/uikit/creating-a-mac-version-of-your-ipad-app",
+      "https://github.com/swiftlang/swift-book/blob/main/TSPL.docc/ReferenceManual/Statements.md"
+    ]
+  },
+  {
+    "query": "UIApplication.shared.connectedScenes",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/uikit/uiapplication/connectedscenes"
+    ]
+  },
+  {
+    "query": "windowResizability",
+    "platform": "macOS",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/scene/windowresizability(_:)",
+      "https://developer.apple.com/documentation/swiftui/windowresizability"
+    ]
+  },
+  {
+    "query": "horizontalSizeClass compact",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/environmentvalues/horizontalsizeclass",
+      "https://developer.apple.com/documentation/swiftui/userinterfacesizeclass/compact",
+      "https://developer.apple.com/documentation/uikit/uitraitcollection/horizontalsizeclass"
+    ]
+  },
+  {
+    "query": "UIWindowScene effectiveGeometry",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/uikit/uiwindowscene/effectivegeometry",
+      "https://developer.apple.com/documentation/uikit/uiwindowscene/geometry"
+    ]
+  },
+  {
+    "query": "String Catalog plural variations",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/xcode/localizing-and-varying-text-with-a-string-catalog"
+    ]
+  },
+  {
+    "query": "LocalizedStringResource",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/foundation/localizedstringresource"
+    ]
+  },
+  {
+    "query": "Text verbatim",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/text/init(verbatim:)"
+    ]
+  },
+  {
+    "query": "accessibilityElement children combine",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/view/accessibilityelement(children:)",
+      "https://developer.apple.com/documentation/swiftui/accessibilitychildbehavior/combine"
+    ]
+  },
+  {
+    "query": "accessibilityAddTraits isHeader",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/view/accessibilityaddtraits(_:)",
+      "https://developer.apple.com/documentation/swiftui/accessibilitytraits/isheader"
+    ]
+  },
+  {
+    "query": "BGAppRefreshTaskRequest",
+    "framework": "BackgroundTasks",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/backgroundtasks/bgapprefreshtaskrequest",
+      "https://developer.apple.com/documentation/backgroundtasks/bgapprefreshtaskrequest/init(identifier:)"
+    ]
+  },
+  {
+    "query": "LanguageModelSession",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/foundationmodels/languagemodelsession"
+    ],
+    "framework": "FoundationModels"
+  },
+  {
+    "query": "SystemLanguageModel availability",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/foundationmodels/systemlanguagemodel/availability-swift.property",
+      "https://developer.apple.com/documentation/foundationmodels/systemlanguagemodel/availability-swift.enum",
+      "https://developer.apple.com/documentation/foundationmodels/generating-content-and-performing-tasks-with-foundation-models"
+    ],
+    "framework": "FoundationModels"
+  },
+  {
+    "query": "deviceNotEligible appleIntelligenceNotEnabled modelNotReady",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/foundationmodels/systemlanguagemodel/availability-swift.enum/unavailablereason",
+      "https://developer.apple.com/documentation/foundationmodels/systemlanguagemodel/availability-swift.enum"
+    ]
+  },
+  {
+    "query": "foundation models context window size",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/foundationmodels/managing-the-context-window",
+      "https://developer.apple.com/documentation/foundationmodels/systemlanguagemodel/contextsize",
+      "https://developer.apple.com/documentation/foundationmodels/generating-content-and-performing-tasks-with-foundation-models"
+    ]
+  },
+  {
+    "query": "how many tokens is the on-device model context",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/foundationmodels/generating-content-and-performing-tasks-with-foundation-models",
+      "https://developer.apple.com/documentation/foundationmodels/detecting-available-apple-foundation-models",
+      "https://developer.apple.com/documentation/foundationmodels/systemlanguagemodel/contextsize"
+    ]
+  },
+  {
+    "query": "exceededContextWindowSize",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/foundationmodels/languagemodelsession/generationerror/exceededcontextwindowsize(_:)"
+    ]
+  },
+  {
+    "query": "Generable macro guided generation",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/foundationmodels/generable(description:)",
+      "https://developer.apple.com/documentation/foundationmodels/generating-swift-data-structures-with-guided-generation",
+      "https://developer.apple.com/documentation/foundationmodels/generable"
+    ]
+  },
+  {
+    "query": "Guide macro range constraint",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/foundationmodels/guide(description:_:)-7yim5",
+      "https://developer.apple.com/documentation/foundationmodels/generationguide",
+      "https://developer.apple.com/documentation/foundationmodels/generationguide/range(_:)-1es6b"
+    ],
+    "framework": "FoundationModels"
+  },
+  {
+    "query": "DynamicGenerationSchema anyOf",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/foundationmodels/dynamicgenerationschema/init(name:description:anyof:)-14d08",
+      "https://developer.apple.com/documentation/foundationmodels/dynamicgenerationschema/init(name:description:anyof:)",
+      "https://developer.apple.com/documentation/foundationmodels/dynamicgenerationschema"
+    ]
+  },
+  {
+    "query": "GenerationSchema dynamic enum choices at runtime",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/foundationmodels/dynamicgenerationschema",
+      "https://developer.apple.com/documentation/foundationmodels/generating-swift-data-structures-with-guided-generation",
+      "https://developer.apple.com/documentation/foundationmodels/dynamicgenerationschema/init(name:description:anyof:)-14d08"
+    ]
+  },
+  {
+    "query": "Tool protocol call arguments",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/foundationmodels/tool",
+      "https://developer.apple.com/documentation/foundationmodels/tool/call(arguments:)",
+      "https://developer.apple.com/documentation/foundationmodels/tool/arguments"
+    ],
+    "framework": "FoundationModels"
+  },
+  {
+    "query": "how many tools can a LanguageModelSession have",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/foundationmodels/managing-the-context-window"
+    ]
+  },
+  {
+    "query": "supportsLocale",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/foundationmodels/systemlanguagemodel/supportslocale(_:)",
+      "https://developer.apple.com/documentation/foundationmodels/privatecloudcomputelanguagemodel/supportslocale(_:)",
+      "https://developer.apple.com/documentation/foundationmodels/supporting-languages-and-locales-with-foundation-models"
+    ]
+  },
+  {
+    "query": "SystemLanguageModel supportedLanguages",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/foundationmodels/systemlanguagemodel/supportedlanguages",
+      "https://developer.apple.com/documentation/foundationmodels/supporting-languages-and-locales-with-foundation-models"
+    ]
+  },
+  {
+    "query": "permissiveContentTransformations guardrails",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/foundationmodels/systemlanguagemodel/guardrails/permissivecontenttransformations",
+      "https://developer.apple.com/documentation/foundationmodels/systemlanguagemodel/guardrails",
+      "https://developer.apple.com/documentation/foundationmodels/improving-the-safety-of-generative-model-output"
+    ]
+  },
+  {
+    "query": "foundation models guardrail violation error",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/foundationmodels/languagemodelsession/generationerror/guardrailviolation(_:)",
+      "https://developer.apple.com/documentation/foundationmodels/languagemodelerror/guardrailviolation(_:)",
+      "https://developer.apple.com/documentation/foundationmodels/improving-the-safety-of-generative-model-output"
+    ]
+  },
+  {
+    "query": "prewarm session",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/foundationmodels/languagemodelsession/prewarm(promptprefix:)"
+    ]
+  },
+  {
+    "query": "streamResponse PartiallyGenerated",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/foundationmodels/generable/partiallygenerated",
+      "https://developer.apple.com/documentation/foundationmodels/languagemodelsession/responsestream/snapshot",
+      "https://developer.apple.com/documentation/foundationmodels/adding-intelligent-app-features-with-generative-models"
+    ]
+  },
+  {
+    "query": "GenerationOptions sampling temperature",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/foundationmodels/generationoptions",
+      "https://developer.apple.com/documentation/foundationmodels/generationoptions/temperature",
+      "https://developer.apple.com/documentation/foundationmodels/generationoptions/sampling"
+    ]
+  },
+  {
+    "query": "Instructions prompt best practices on-device model",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/foundationmodels/prompting-an-on-device-foundation-model",
+      "https://developer.apple.com/documentation/foundationmodels/instructions"
+    ]
+  },
+  {
+    "query": "foundation models limitations math reasoning",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/foundationmodels/generating-content-and-performing-tasks-with-foundation-models",
+      "https://developer.apple.com/documentation/foundationmodels/prompting-an-on-device-foundation-model"
+    ]
+  },
+  {
+    "query": "SystemLanguageModel UseCase contentTagging",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/foundationmodels/systemlanguagemodel/usecase/contenttagging",
+      "https://developer.apple.com/documentation/foundationmodels/categorizing-and-organizing-data-with-content-tags",
+      "https://developer.apple.com/documentation/foundationmodels/systemlanguagemodel/usecase"
+    ]
+  },
+  {
+    "query": "Transcript restore session history",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/foundationmodels/languagemodelsession/init(model:tools:transcript:)",
+      "https://developer.apple.com/documentation/foundationmodels/languagemodelsession/init(model:tools:transcript:)-7dxeh",
+      "https://developer.apple.com/documentation/foundationmodels/transcript"
+    ]
+  },
+  {
+    "query": "tokenCount prompt",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/foundationmodels/systemlanguagemodel/tokencount(for:)-9qgvw",
+      "https://developer.apple.com/documentation/foundationmodels/managing-the-context-window"
+    ],
+    "framework": "FoundationModels"
+  },
+  {
+    "query": "PrivateCloudComputeLanguageModel",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/foundationmodels/privatecloudcomputelanguagemodel",
+      "https://developer.apple.com/documentation/foundationmodels/adding-server-side-intelligence-with-private-cloud-compute"
+    ]
+  },
+  {
+    "query": "private cloud compute entitlement daily limit",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/foundationmodels/adding-server-side-intelligence-with-private-cloud-compute",
+      "https://developer.apple.com/documentation/bundleresources/entitlements/com.apple.developer.private-cloud-compute",
+      "https://developer.apple.com/documentation/foundationmodels/privatecloudcomputelanguagemodel/quotausage-swift.struct"
+    ]
+  },
+  {
+    "query": "Attachment image prompt",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/foundationmodels/attachment",
+      "https://developer.apple.com/documentation/foundationmodels/analyzing-images-with-multimodal-prompting"
+    ],
+    "framework": "FoundationModels"
+  },
+  {
+    "query": "OCRTool",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/vision/ocrtool"
+    ]
+  },
+  {
+    "query": "Evaluations framework",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/Evaluations"
+    ]
+  },
+  {
+    "query": "what's new foundation models iOS 27",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/updates/foundationmodels"
+    ]
+  },
+  {
+    "query": "if #available iOS 27",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/xcode/running-code-on-a-specific-version",
+      "https://github.com/swiftlang/swift-book/blob/main/TSPL.docc/LanguageGuide/ControlFlow.md",
+      "https://github.com/swiftlang/swift-book/blob/main/TSPL.docc/ReferenceManual/Statements.md"
+    ]
+  },
+  {
+    "query": "SwiftData CloudKit sync requirements",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftdata/syncing-model-data-across-a-persons-devices"
+    ]
+  },
+  {
+    "query": "ModelConfiguration cloudKitDatabase",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftdata/modelconfiguration/cloudkitdatabase-swift.property",
+      "https://developer.apple.com/documentation/swiftdata/modelconfiguration/cloudkitdatabase-swift.struct",
+      "https://developer.apple.com/documentation/swiftdata/modelconfiguration/init(_:schema:isstoredinmemoryonly:allowssave:groupcontainer:cloudkitdatabase:)"
+    ]
+  },
+  {
+    "query": "Unique attribute CloudKit SwiftData",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftdata/syncing-model-data-across-a-persons-devices"
+    ]
+  },
+  {
+    "query": "SwiftData VersionedSchema migration plan",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftdata/versionedschema",
+      "https://developer.apple.com/documentation/swiftdata/schemamigrationplan",
+      "https://developer.apple.com/documentation/swiftdata/migrationstage"
+    ]
+  },
+  {
+    "query": "SwiftData Index macro",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftdata/index(_:)-74ia2",
+      "https://developer.apple.com/documentation/swiftdata/index(_:)-7d4z0"
+    ]
+  },
+  {
+    "query": "FetchDescriptor fetchLimit",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftdata/fetchdescriptor/fetchlimit",
+      "https://developer.apple.com/documentation/swiftdata/fetchdescriptor"
+    ],
+    "framework": "SwiftData"
+  },
+  {
+    "query": "Query predicate date range",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftdata/filtering-and-sorting-persistent-data"
+    ],
+    "framework": "SwiftData"
+  },
+  {
+    "query": "SwiftData history tracking deleted",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftdata/fetching-and-filtering-time-based-model-changes",
+      "https://developer.apple.com/documentation/swiftdata/defaulthistorydelete",
+      "https://developer.apple.com/documentation/swiftdata/schema/attribute/option/preservevalueondeletion"
+    ]
+  },
+  {
+    "query": "CKSyncEngine",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/cloudkit/cksyncengine-5sie5",
+      "https://developer.apple.com/documentation/cloudkit/cksyncengine-4b4w9"
+    ]
+  },
+  {
+    "query": "CKSyncEngine pending record zone changes delete",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/cloudkit/cksyncengine-5sie5/pendingrecordzonechange/deleterecord(_:)",
+      "https://developer.apple.com/documentation/cloudkit/cksyncengine-5sie5/state-swift.class/add(pendingrecordzonechanges:)",
+      "https://developer.apple.com/documentation/cloudkit/cksyncengine-5sie5/pendingrecordzonechange"
+    ]
+  },
+  {
+    "query": "CloudKit record size limit",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/cloudkit/ckrecord"
+    ]
+  },
+  {
+    "query": "ModelConfiguration allowsSave false read only store",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftdata/modelconfiguration/allowssave",
+      "https://developer.apple.com/documentation/swiftdata/modelconfiguration/init(_:schema:url:allowssave:cloudkitdatabase:)",
+      "https://developer.apple.com/documentation/swiftdata/modelconfiguration/init(_:schema:isstoredinmemoryonly:allowssave:groupcontainer:cloudkitdatabase:)"
+    ]
+  },
+  {
+    "query": "Background Assets asset pack download",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/backgroundassets/downloading-apple-hosted-asset-packs",
+      "https://developer.apple.com/documentation/backgroundassets/assetpackmanager/ensurelocalavailability(of:)",
+      "https://developer.apple.com/documentation/backgroundassets/assetpackmanager"
+    ],
+    "framework": "BackgroundAssets"
+  },
+  {
+    "query": "AssetPackManager",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/backgroundassets/assetpackmanager",
+      "https://developer.apple.com/documentation/backgroundassets/baassetpackmanager"
+    ]
+  },
+  {
+    "query": "BGAppRefreshTask schedule",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/uikit/using-background-tasks-to-update-your-app",
+      "https://developer.apple.com/documentation/backgroundtasks/bgapprefreshtaskrequest",
+      "https://developer.apple.com/documentation/backgroundtasks/bgtaskscheduler"
+    ]
+  },
+  {
+    "query": "isExcludedFromBackupKey",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/foundation/urlresourcekey/isexcludedfrombackupkey",
+      "https://developer.apple.com/documentation/foundation/urlresourcevalues/isexcludedfrombackup",
+      "https://developer.apple.com/documentation/foundation/optimizing-your-app-s-data-for-icloud-backup"
+    ]
+  },
+  {
+    "query": "NSFileProtectionCompleteUntilFirstUserAuthentication",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/foundation/fileprotectiontype/completeuntilfirstuserauthentication",
+      "https://developer.apple.com/documentation/foundation/urlfileprotection/completeuntilfirstuserauthentication",
+      "https://developer.apple.com/documentation/uikit/encrypting-your-app-s-files"
+    ]
+  },
+  {
+    "query": "Calendar startOfDay",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/foundation/calendar/startofday(for:)",
+      "https://developer.apple.com/documentation/foundation/nscalendar/startofday(for:)"
+    ]
+  },
+  {
+    "query": "NSCalendarDayChanged",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/foundation/nsnotification/name-swift.struct/nscalendardaychanged"
+    ]
+  },
+  {
+    "query": "significantTimeChangeNotification",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/uikit/uiapplication/significanttimechangenotification"
+    ]
+  },
+  {
+    "query": "TimeZone autoupdatingCurrent",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/foundation/timezone/autoupdatingcurrent"
+    ]
+  },
+  {
+    "query": "DataScannerViewController barcode",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/visionkit/scanning-data-with-the-camera",
+      "https://developer.apple.com/documentation/visionkit/datascannerviewcontroller/recognizeddatatype/barcode(symbologies:)",
+      "https://developer.apple.com/documentation/visionkit/datascannerviewcontroller"
+    ],
+    "framework": "VisionKit"
+  },
+  {
+    "query": "DataScannerViewController isSupported isAvailable",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/visionkit/datascannerviewcontroller/issupported",
+      "https://developer.apple.com/documentation/visionkit/datascannerviewcontroller/isavailable",
+      "https://developer.apple.com/documentation/visionkit/scanning-data-with-the-camera"
+    ]
+  },
+  {
+    "query": "RecognizedItem barcode payloadStringValue",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/visionkit/recognizeditem/barcode/payloadstringvalue",
+      "https://developer.apple.com/documentation/visionkit/recognizeditem/barcode"
+    ]
+  },
+  {
+    "query": "DetectBarcodesRequest",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/vision/detectbarcodesrequest"
+    ],
+    "framework": "Vision"
+  },
+  {
+    "query": "VNBarcodeSymbology ean13 upce",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/vision/vnbarcodesymbology",
+      "https://developer.apple.com/documentation/vision/vnbarcodesymbology/ean13-7gb2d",
+      "https://developer.apple.com/documentation/vision/vnbarcodesymbology/upce-1jtoc"
+    ]
+  },
+  {
+    "query": "AVCaptureMetadataOutput barcode",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/avfoundation/avcapturemetadataoutput",
+      "https://developer.apple.com/documentation/avfoundation/avcambarcode-detecting-barcodes-and-faces",
+      "https://developer.apple.com/documentation/avfoundation/avmetadatamachinereadablecodeobject"
+    ]
+  },
+  {
+    "query": "safeAreaInset pinned header",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/view/safeareainset(edge:alignment:spacing:content:)-4s51l"
+    ],
+    "framework": "SwiftUI"
+  },
+  {
+    "query": "horizontal ScrollView buttons chips",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/scrollview",
+      "https://developer.apple.com/documentation/swiftui/scrollview/init(_:content:)"
+    ],
+    "framework": "SwiftUI"
+  },
+  {
+    "query": "searchable searchSuggestions",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/suggesting-search-terms",
+      "https://developer.apple.com/documentation/swiftui/view/searchsuggestions(_:)",
+      "https://developer.apple.com/documentation/swiftui/view/searchsuggestions(_:for:)"
+    ],
+    "framework": "SwiftUI"
+  },
+  {
+    "query": "searchCompletion",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/view/searchcompletion(_:)",
+      "https://developer.apple.com/documentation/swiftui/view/searchcompletion(_:)-e0pr",
+      "https://developer.apple.com/documentation/swiftui/suggesting-search-terms"
+    ]
+  },
+  {
+    "query": "ContentUnavailableView.search",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/contentunavailableview/search",
+      "https://developer.apple.com/documentation/swiftui/contentunavailableview/search(text:)"
+    ]
+  },
+  {
+    "query": "presentationDetents",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/view/presentationdetents(_:)",
+      "https://developer.apple.com/documentation/swiftui/view/presentationdetents(_:selection:)",
+      "https://developer.apple.com/documentation/swiftui/presentationdetent"
+    ]
+  },
+  {
+    "query": "TextField format number decimal",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/textfield/init(_:value:format:prompt:)-3fh51",
+      "https://developer.apple.com/documentation/swiftui/textfield/init(_:value:format:prompt:)-7flsn",
+      "https://developer.apple.com/documentation/swiftui/textfield/init(_:value:format:prompt:)"
+    ],
+    "framework": "SwiftUI"
+  },
+  {
+    "query": "keyboardType decimalPad",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/uikit/uikeyboardtype/decimalpad",
+      "https://developer.apple.com/documentation/swiftui/view/keyboardtype(_:)",
+      "https://developer.apple.com/documentation/uikit/uitextinputtraits/keyboardtype"
+    ],
+    "platform": "ios"
+  },
+  {
+    "query": "FocusState keyboard toolbar done",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/toolbaritemplacement/keyboard",
+      "https://developer.apple.com/documentation/swiftui/focusstate"
+    ]
+  },
+  {
+    "query": "Gauge accessoryCircularCapacity",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/gaugestyle/accessorycircularcapacity",
+      "https://developer.apple.com/documentation/swiftui/accessorycircularcapacitygaugestyle"
+    ]
+  },
+  {
+    "query": "ProgressView value total tint",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/progressview/init(value:total:)",
+      "https://developer.apple.com/documentation/swiftui/progressview"
+    ]
+  },
+  {
+    "query": "List swipeActions",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/view/swipeactions(edge:allowsfullswipe:content:)",
+      "https://developer.apple.com/documentation/swiftui/view/swipeactions(edge:allowsfullswipe:content:onpresentationchanged:)"
+    ],
+    "framework": "SwiftUI"
+  },
+  {
+    "query": "BarMark",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/charts/barmark"
+    ],
+    "framework": "Charts"
+  },
+  {
+    "query": "RuleMark target line",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/charts/rulemark"
+    ]
+  },
+  {
+    "query": "human interface guidelines searching",
+    "expected_top3": [
+      "https://developer.apple.com/design/human-interface-guidelines/searching",
+      "https://developer.apple.com/design/human-interface-guidelines/search-fields"
+    ]
+  },
+  {
+    "query": "HIG generative AI",
+    "expected_top3": [
+      "https://developer.apple.com/design/human-interface-guidelines/generative-ai"
+    ]
+  },
+  {
+    "query": "HIG charting data",
+    "expected_top3": [
+      "https://developer.apple.com/design/human-interface-guidelines/charting-data"
+    ]
+  },
+  {
+    "query": "HIG entering data",
+    "expected_top3": [
+      "https://developer.apple.com/design/human-interface-guidelines/entering-data"
+    ]
+  },
+  {
+    "query": "String Catalog plural variants",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/xcode/localizing-and-varying-text-with-a-string-catalog"
+    ]
+  },
+  {
+    "query": "Measurement UnitEnergy kilocalories",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/foundation/unitenergy/kilocalories",
+      "https://developer.apple.com/documentation/foundation/unitenergy"
+    ]
+  },
+  {
+    "query": "UnitMass grams formatted",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/foundation/measurement/formatted(_:)",
+      "https://developer.apple.com/documentation/foundation/measurement/formatted()",
+      "https://developer.apple.com/documentation/foundation/measurement/formatstyle"
+    ]
+  },
+  {
+    "query": "FloatingPointFormatStyle precision fractionLength",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/foundation/floatingpointformatstyle/precision(_:)",
+      "https://developer.apple.com/documentation/foundation/numberformatstyleconfiguration/precision/fractionlength(_:)-3wkd9",
+      "https://developer.apple.com/documentation/foundation/numberformatstyleconfiguration/precision/fractionlength(_:)-w6fk"
+    ]
+  },
+  {
+    "query": "String folding diacriticInsensitive",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swift/stringprotocol/folding(options:locale:)",
+      "https://developer.apple.com/documentation/foundation/nsstring/folding(options:locale:)",
+      "https://developer.apple.com/documentation/foundation/nsstring/compareoptions/diacriticinsensitive"
+    ]
+  },
+  {
+    "query": "localizedStandardContains",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swift/stringprotocol/localizedstandardcontains(_:)",
+      "https://developer.apple.com/documentation/foundation/nsstring/localizedstandardcontains(_:)"
+    ]
+  },
+  {
+    "query": "Locale preferredLanguages french canada",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/foundation/locale/preferredlanguages",
+      "https://developer.apple.com/documentation/foundation/nslocale/preferredlanguages"
+    ]
+  },
+  {
+    "query": "NLTokenizer",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/naturallanguage/nltokenizer"
+    ],
+    "framework": "NaturalLanguage"
+  },
+  {
+    "query": "NLEmbedding word similarity",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/naturallanguage/finding-similarities-between-pieces-of-text",
+      "https://developer.apple.com/documentation/naturallanguage/nlembedding",
+      "https://developer.apple.com/documentation/naturallanguage/nlembedding/distance(between:and:distancetype:)"
+    ]
+  },
+  {
+    "query": "Translation framework TranslationSession",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/translation/translationsession",
+      "https://developer.apple.com/documentation/translation/translating-text-within-your-app",
+      "https://developer.apple.com/documentation/Translation"
+    ]
+  },
+  {
+    "query": "fileExporter csv",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/swiftui/view/fileexporter(ispresented:item:contenttypes:defaultfilename:oncompletion:oncancellation:)",
+      "https://developer.apple.com/documentation/swiftui/view/fileexporter(ispresented:document:contenttype:defaultfilename:oncompletion:oncancellation:)",
+      "https://developer.apple.com/documentation/swiftui/view/fileexporter(ispresented:document:contenttype:defaultfilename:oncompletion:)"
+    ],
+    "framework": "SwiftUI"
+  },
+  {
+    "query": "ShareLink Transferable FileRepresentation",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/coretransferable/filerepresentation",
+      "https://developer.apple.com/documentation/swiftui/sharelink",
+      "https://developer.apple.com/documentation/coretransferable/choosing-a-transfer-representation-for-a-model-type"
+    ]
+  },
+  {
+    "query": "UTType commaSeparatedText",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/uniformtypeidentifiers/uttype-swift.struct/commaseparatedtext"
+    ]
+  },
+  {
+    "query": "privacy manifest required reason api UserDefaults",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/bundleresources/app-privacy-configuration/nsprivacyaccessedapitypes/nsprivacyaccessedapitype",
+      "https://developer.apple.com/documentation/bundleresources/describing-use-of-required-reason-api",
+      "https://developer.apple.com/documentation/technotes/tn3183-adding-required-reason-api-entries-to-your-privacy-manifest"
+    ]
+  },
+  {
+    "query": "NSPrivacyAccessedAPICategoryFileTimestamp",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/bundleresources/app-privacy-configuration/nsprivacyaccessedapitypes/nsprivacyaccessedapitype",
+      "https://developer.apple.com/documentation/technotes/tn3183-adding-required-reason-api-entries-to-your-privacy-manifest"
+    ]
+  },
+  {
+    "query": "AppIntent parameter entity query",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/appintents/entityquery",
+      "https://developer.apple.com/documentation/appintents/entity-queries",
+      "https://developer.apple.com/documentation/appintents/defining-app-entities-for-your-custom-data-types"
+    ]
+  },
+  {
+    "query": "WidgetKit timeline reload midnight",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/widgetkit/keeping-a-widget-up-to-date",
+      "https://developer.apple.com/documentation/widgetkit/timelinereloadpolicy/after(_:)",
+      "https://developer.apple.com/documentation/widgetkit/timelinereloadpolicy"
+    ]
+  },
+  {
+    "query": "Swift Testing parameterized tests",
+    "expected_top3": [
+      "https://developer.apple.com/documentation/testing/parameterizedtesting",
+      "https://developer.apple.com/documentation/testing/test(_:_:arguments:)-8kn7a",
+      "https://developer.apple.com/documentation/testing/test(_:_:arguments:_:)"
+    ]
+  }
+]

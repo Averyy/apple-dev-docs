@@ -13,12 +13,21 @@ from datetime import datetime
 from urllib.parse import unquote
 
 # The kind of an Apple page without a **Kind** line, by its **Role** line (Apple's
-# roleHeading); any other role, or none, is an article. A Framework role always comes
-# with **Kind**: module.
-ROLE_KINDS = {"Article": "article", "API Collection": "collection", "Sample Code": "sample-code"}
+# roleHeading); any other role, or none, is an article. The landing page of a framework,
+# technology or web service is a module whether or not it has a **Kind**: module line
+# (12 pages of the 2026-12-11 docs have none: Kernel, IOKit, SiriKit, PhotoKit...).
+ROLE_KINDS = {"Article": "article", "API Collection": "collection", "Sample Code": "sample-code",
+              "Framework": "module", "Technology": "module", "Web Service": "module"}
 
 # An overview's most characters (extract_overview); the cut never falls inside a link
 OVERVIEW_MAX_CHARS = 500
+
+# How the overview of a package's copy of an inherited symbol starts (6,996 pages of the Swift
+# Package Index and docs.swift.org, no first-party page): its text is the original's
+INHERITED_OVERVIEW_PREFIX = "Inherited from `"
+
+# The version Apple writes for a deprecation it has given none yet ("Deprecated in 100000.0")
+UNSPECIFIED_DEPRECATION_VERSION = "100000"
 
 # A type's name after its prefix (extract_unprefixed_name): the prefix is the name's
 # leading capitals but the last, 2-4 of them, letters or digits after the first (UI, NS,
@@ -191,33 +200,19 @@ class MetadataExtractor:
         # another DocC site's its own name (e.g. "View on docs.swift.org")
         self._footer_pattern = re.compile(r'^\*\[View on [^\]\n]+\]\((https?://\S+)\)\*$')
 
-        # Platform extraction patterns
         # Apple's **Availability** list, one platform per item:
         # "- <platform>[ <version>+][ (Beta)][ - Deprecated[ in <version>][: <message>]]".
         # The version is anything up to its "+" (legacy pages have "?+").
         self._availability_list_pattern = re.compile(
             r'^\*\*Availability\*\*:[ \t]*\n((?:- [^\n]*(?:\n|\Z))+)', re.MULTILINE)
         self._availability_item_pattern = re.compile(
-            r'^- (?P<platform>.+?)(?: (?P<intro>[^\s+]+)\+)?(?: \(Beta\))?'
+            r'^- (?P<platform>.+?)(?: (?P<intro>[^\s+]+)\+)?(?P<beta> \(Beta\))?'
             r'(?P<deprecated> - Deprecated(?: in (?P<dep>[\w.]+))?(?:: .*| \(renamed: .*\))?)?$')
         # Apple's deprecation summary (markdown_converter.py): a "> **Deprecated**: …" quote
         # (and its "> " lines) after the abstract and the **Availability** list, before the
         # page's first section
         self._deprecation_summary_pattern = re.compile(r'^> \*\*Deprecated\*\*:[^\n]*(?:\n>[^\n]*)*', re.MULTILINE)
         self._section_heading_pattern = re.compile(r'^#{2,6}\s', re.MULTILINE)
-        self._platform_patterns = [
-            re.compile(r'(?:Platforms?|Available on|Supported on):\s*([^\n]+)', re.IGNORECASE),
-            re.compile(r'!\[.*?\]\(.*?badge.*?(ios|macos|tvos|watchos|visionos|catalyst).*?\)', re.IGNORECASE),
-            re.compile(r'`(?:iOS|macOS|tvOS|watchOS|visionOS|Mac Catalyst)(?:\s+[\d.]+)?`', re.IGNORECASE),
-            re.compile(r'@available\s*\(([^)]+)\)', re.IGNORECASE),
-        ]
-        self._platform_split_pattern = re.compile(r'[,;|]')
-
-        # Combined platform detection pattern for content scanning (single pass). Whole
-        # words only, "IOService" and "IOSurface" don't name iOS, but a version may follow
-        # ("iOS18", "macOS12+")
-        platform_keys = '|'.join(re.escape(k) for k in self.platform_mappings.keys())
-        self._platform_scan_pattern = re.compile(rf'(?<!\w)({platform_keys})(?![^\W\d])', re.IGNORECASE)
 
         # Overview extraction: a section heading, never the page's title (a symbol named
         # description or summary would get its header lines as its overview)
@@ -232,14 +227,6 @@ class MetadataExtractor:
             r'!?\[(?:[^\[\]]|\[(?:[^\[\]]|\[[^\[\]]*\])*\])*\]\((?:[^()\s]|\([^()\s]*\))*\)')
         self._whitespace_pattern = re.compile(r'\s+')
         self._word_pattern = re.compile(r'\w')
-
-        # Framework main page indicators
-        self._framework_indicator_patterns = [
-            re.compile(r'^\s*#\s+\w+\s+Framework', re.IGNORECASE | re.MULTILINE),
-            re.compile(r'^\s*#\s+\w+\s+Module', re.IGNORECASE | re.MULTILINE),
-            re.compile(r'^\s*#\s+About\s+\w+', re.IGNORECASE | re.MULTILINE),
-            re.compile(r'^\s*#\s+\w+\s+Overview', re.IGNORECASE | re.MULTILINE),
-        ]
 
     def parse_yaml_frontmatter(self, content: str) -> Dict[str, Any]:
         """Parse YAML frontmatter from markdown content.
@@ -285,6 +272,7 @@ class MetadataExtractor:
 
         api_name = self.extract_api_name(content, file_path)
         kind = self.extract_kind(content)
+        overview = self.extract_overview(content)
         metadata = {
             "id": self.generate_document_id(file_path),
             "file_path": self.normalize_file_path(file_path),
@@ -293,11 +281,14 @@ class MetadataExtractor:
             "api_name_unprefixed": self.extract_unprefixed_name(api_name, kind),
             "title": self.extract_title(content, file_path),
             "platforms": self.extract_platforms(content),
+            "availability": self.extract_availability(content),
             "kind": kind,
             "deprecated": self.extract_deprecated(content),
             "deprecation": self.extract_deprecation(content),
-            "overview": self.extract_overview(content),
-            "is_framework_main": self.is_framework_main_page(content, file_path),
+            "overview": overview,
+            # A package's copy of an inherited symbol: the server leaves it out of a search
+            # when the symbol's own page is in the results
+            "inherited": overview.startswith(INHERITED_OVERVIEW_PREFIX),
             "last_modified": self.get_file_modified_time(file_path),
             "url": frontmatter.get("url") or self.extract_source_url(content) or self.generate_url(file_path),
             "file_size": os.path.getsize(file_path) if os.path.exists(file_path) else 0
@@ -487,37 +478,14 @@ class MetadataExtractor:
 
     def extract_platforms(self, content: str) -> List[str]:
         """
-        Extract supported platforms: those of the page's **Availability** list when it has
-        one (Apple pages), otherwise the platforms its text names.
+        Extract supported platforms: those of the page's **Availability** list, or none when
+        it has no list: a page's text says nothing reliable (an article about replacing
+        UIWebView names iPadOS), and the indexer gives such a page its framework module
+        page's platforms (MeilisearchIndexer.stamp_documents). A page with no platform
+        passes every platform filter.
         """
-        listed = self.extract_availability_platforms(content)
-        if listed is not None:
-            return sorted(listed)
+        return sorted(self.extract_availability_platforms(content) or [])
 
-        platforms = set()
-
-        # Look for platform badges or lists using pre-compiled patterns
-        for pattern in self._platform_patterns:
-            matches = pattern.findall(content)
-            for match in matches:
-                if isinstance(match, tuple):
-                    match = match[0]
-
-                # Parse platform list
-                for part in self._platform_split_pattern.split(match):
-                    part = part.strip().lower()
-                    for key, value in self.platform_mappings.items():
-                        if key in part:
-                            platforms.add(value)
-
-        # Single-pass scan for platform keywords in content
-        for match in self._platform_scan_pattern.finditer(content):
-            key = match.group(1).lower()
-            if key in self.platform_mappings:
-                platforms.add(self.platform_mappings[key])
-
-        return sorted(list(platforms))
-    
     def extract_availability_platforms(self, content: str) -> Optional[Set[str]]:
         """
         The platforms of the page's **Availability** list, or None when it has none. A
@@ -536,12 +504,51 @@ class MetadataExtractor:
                     platforms.add(platform)
         return platforms
 
+    def extract_availability(self, content: str) -> Optional[str]:
+        """
+        The page's **Availability** list as one line the server shows with each result:
+        the platforms that share an introduced version, beta mark and deprecation are
+        named together, the groups separated by "; " ("iOS, iPadOS 16.0+; macOS 13.0+
+        (deprecated 15.0)", "iOS 26.0+ (beta)"). A deprecation without a version, or with
+        Apple's "no version yet" one (100000.0), is "(deprecated)". None when the page
+        has no list.
+        """
+        block = self._availability_list_pattern.search(self._head(content))
+        if not block:
+            return None
+        groups: Dict[Tuple[Optional[str], bool, str], List[str]] = {}
+        for item in block.group(1).splitlines():
+            match = self._availability_item_pattern.match(item.rstrip())
+            if not match:
+                continue
+            version = match.group('dep')
+            if not match.group('deprecated'):
+                deprecation = ''
+            elif version and not version.startswith(UNSPECIFIED_DEPRECATION_VERSION):
+                deprecation = f"deprecated {version}"
+            else:
+                deprecation = 'deprecated'
+            key = (match.group('intro'), bool(match.group('beta')), deprecation)
+            groups.setdefault(key, []).append(match.group('platform').strip())
+        parts = []
+        for (introduced, beta, deprecation), names in groups.items():
+            part = ', '.join(names)
+            if introduced:
+                part += f" {introduced}+"
+            if beta:
+                part += " (beta)"
+            if deprecation:
+                part += f" ({deprecation})"
+            parts.append(part)
+        return '; '.join(parts) or None
+
     def extract_deprecated(self, content: str) -> bool:
         """
         Whether the page is deprecated: it has Apple's deprecation summary ("> **Deprecated**:
         …", before its first section), or every platform of its **Availability** list is
-        deprecated (" - Deprecated[ in <version>]"). A page deprecated on some platforms
-        only, without a summary, is not.
+        deprecated (" - Deprecated[ in <version>]"), or an entry that is no OS (Swift,
+        DriverKit) is: a language deprecation holds on every platform. A page deprecated on
+        some OS platforms only, without a summary, is not.
         """
         if self._deprecation_summary(content):
             return True
@@ -549,6 +556,9 @@ class MetadataExtractor:
         if not block:
             return False
         items = [self._availability_item_pattern.match(item.rstrip()) for item in block.group(1).splitlines()]
+        if any(match and match.group('deprecated') and match.group('platform').strip().lower() not in self.platform_mappings
+               for match in items):
+            return True
         return bool(items) and all(match is not None and match.group('deprecated') for match in items)
 
     def extract_deprecation(self, content: str) -> Optional[str]:
@@ -733,25 +743,6 @@ class MetadataExtractor:
             return ""
         return paragraph
 
-    def is_framework_main_page(self, content: str, file_path: str) -> bool:
-        """Check if this is a framework's main page."""
-        path = Path(file_path)
-
-        # Check if it's an index file
-        if path.stem.lower() in ['index', 'readme', 'overview']:
-            return True
-
-        # Check if file name matches framework name
-        if path.parent.name == "documentation" and path.stem == path.parent.parent.name:
-            return True
-
-        # Check content for framework-level indicators using pre-compiled patterns
-        for pattern in self._framework_indicator_patterns:
-            if pattern.search(content):
-                return True
-
-        return False
-    
     def get_file_modified_time(self, file_path: str) -> str:
         """Get file modification time."""
         try:

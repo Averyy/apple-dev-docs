@@ -25,7 +25,7 @@ import logging
 import math
 import unicodedata
 from collections import defaultdict
-from typing import Annotated, Callable, Dict, List, Optional, Any, Tuple, TypeVar
+from typing import Annotated, Callable, Dict, List, NamedTuple, Optional, Any, Tuple, TypeVar
 from pathlib import Path
 from urllib.parse import quote, unquote, urlsplit
 
@@ -49,6 +49,7 @@ logging.getLogger("mcp.server.streamable_http").setLevel(logging.WARNING)
 # Import meilisearch
 try:
     import meilisearch
+    import requests  # the Meilisearch client's own HTTP library; /health catches its errors
 except ImportError:
     logger.error("meilisearch not installed. Run: pip install meilisearch")
     sys.exit(1)
@@ -64,9 +65,10 @@ from mcp.types import ToolAnnotations
 # =============================================================================
 
 MEILISEARCH_URL = os.getenv("MEILI_HTTP_ADDR", "http://localhost:7700")
-MEILISEARCH_API_KEY = os.getenv("MEILI_SEARCH_KEY", os.getenv("MEILI_MASTER_KEY", ""))
+# An empty MEILI_SEARCH_KEY is unset (docker-compose.yml passes it even when it isn't), so the master key serves
+MEILISEARCH_API_KEY = os.getenv("MEILI_SEARCH_KEY") or os.getenv("MEILI_MASTER_KEY", "")
 INDEX_NAME = "apple-docs"
-SERVER_VERSION = "3.7.0"
+SERVER_VERSION = "3.8.0"
 HTTP_PORT = int(os.getenv("HTTP_PORT", "8000"))
 BUILD_TIME = os.getenv("BUILD_TIME", "unknown")
 DOCS_UPDATED = os.getenv("DOCS_UPDATED", "unknown")
@@ -132,8 +134,18 @@ URL_SAFE_CHARACTERS = "!#$%&'()*+,/:;=?@[]~"
 # (scripts/metadata_extractor.py platform_mappings), matched ignoring case
 PLATFORMS = ("iOS", "iPadOS", "Mac Catalyst", "macOS", "tvOS", "visionOS", "watchOS")
 
+# A group of a page's availability line (platform_availability): the platforms' names, then what
+# they share, the version ("16.0+"), beta mark or deprecation
+AVAILABILITY_GROUP_PATTERN = re.compile(r"(?P<names>.*?)(?P<rest>(?: \d[^\s+]*\+| \((?:beta|deprecated)).*)?$")
+
 # A summary_mode result's overview is cut to this many characters (summary_text)
 SUMMARY_CHARS = 400
+# A result's content over twice this many bytes (DISPLAY_WINDOW_BYTES) shows the part of the
+# page that best matches the query, not its start (windowed_content): its sections are merged
+# into windows of at most this many bytes, and the window chosen is shown from its start, cut
+# to this many characters (about 1,500 tokens: a default reply holds about three such results).
+# A page of up to twice this size shows whole, as before
+DISPLAY_WINDOW_BYTES = 6000
 # Close framework names a search for an unknown framework suggests (difflib), and the
 # sections an expand_result naming one its page doesn't have lists before "and N more"
 FRAMEWORK_SUGGESTIONS = 3
@@ -173,6 +185,10 @@ TITLE_BOOST_MAX = 0.2
 TITLE_EXACT_BOOST = 0.2  # the title is the name, case and all (any case for a lowercase name)
 TITLE_NOCASE_BOOST = 0.15  # the same but for case
 TITLE_FUNCTION_BOOST = 0.1  # a function of that name: name(...)
+# A query that is one identifier-shaped token with a dot or hyphen
+# ('com.apple.developer.associated-domains', an entitlement or Info.plist key) names the page
+# whose file is that name: the title says what it is for, not its key (calculate_relevance_score)
+FILE_NAME_QUERY_RE = re.compile(r"[A-Za-z0-9_]+(?:[.\-][A-Za-z0-9_]+)+")
 # A symbol page (not an article) named by one word of a longer query, a word typed with a
 # capital as a symbol name is ("Concurrency Task", "date formatting DateFormatter",
 # "Core Graphics CGPoint"): Meilisearch ranks the articles holding more of the words
@@ -180,6 +196,9 @@ TITLE_FUNCTION_BOOST = 0.1  # a function of that name: name(...)
 # a sentence when only its first letter is a capital: that may just start the sentence
 # ("Color picker in SwiftUI")
 NAMED_SYMBOL_BOOST = 0.1
+# The punctuation around a word that names a symbol ('~Copyable', 'Sendable,', '(View)'),
+# left off when it is compared with api_names (named_symbol_boost)
+NAME_EDGE_CHARS = "~!?.,:;()[]{}\"'`"
 # A deprecated page whose deprecation summary (the indexer's deprecation) holds every word
 # of the query ranks with its Meilisearch score scaled by this, unless the query names it
 # (a title or named-symbol boost): the summary tells what to use instead, so it holds the
@@ -221,8 +240,13 @@ DOTTED_NAMES_MAX = 3
 KIND_DIRECTORY_SUFFIX_RE = re.compile(r"-(?:swift|c|objc)\.[a-z.]+$")
 # A prefixed type typed without its prefix ('Button' in UIKit for UIButton, 'Metal device'
 # for MTLDevice, 'Speech recognizer' for SFSpeechRecognizer): the indexer's
-# api_name_unprefixed (scripts/metadata_extractor.py). Looked up only within a framework
-# the search filters on or the query names, where few types share it, and ranked as a
+# api_name_unprefixed (scripts/metadata_extractor.py). Looked up within a framework the
+# search filters on or the query names, where few types share it; for a name typed as words
+# ('table view delegate' -> UITableViewDelegate), also in every framework when none is
+# given or named, or when the ones named have no page by the name ('persistent container':
+# 'container' is a framework's name, NSPersistentContainer is CoreData's), since the
+# spelling of several words is shared by few types (a name of one word, 'Button', is
+# looked up only within a framework: it names too many). Ranked as a
 # title that is the name but for case (TITLE_NOCASE_BOOST) with a full score: after a
 # page titled with the name itself, before every other page. A one-word name typed in
 # lower case says nothing about case (TITLE_EXACT_BOOST for every page titled so), and so
@@ -235,6 +259,24 @@ KIND_DIRECTORY_SUFFIX_RE = re.compile(r"-(?:swift|c|objc)\.[a-z.]+$")
 # PHPhotoLibrary: singular_compound)
 UNPREFIXED_NAME_FIELD = "api_name_unprefixed"
 UNPREFIXED_NAME_BOOST = TITLE_NOCASE_BOOST
+# The frameworks whose pages link to a page, the indexer's linked_by (scripts/index_to_meilisearch.py:
+# LINKED_BY_ATTRIBUTE; the framework values of the linking pages in other frameworks, on the pages
+# of a name every one of them, so a type's macro has its links). A framework named with a page of
+# some type ('SwiftUI @Query', 'SwiftData #Predicate', 'SwiftUI UIView') that it has no page of
+# also brings the pages of that name it links to (NamedPages.join_linked); an index built before
+# the field has none of them
+LINKED_BY_FIELD = "linked_by"
+# The importance of a page, from the pages that link to it: the indexer's imp
+# (scripts/index_to_meilisearch.py: IMPORTANCE_ATTRIBUTE; the number of other frameworks
+# that link to it * 1000 + the number of pages that do, up to 999). The index ranks pages that
+# tie on every text rule by it, and rank_hits and pick_symbol use it to choose among pages
+# of one name ('init(from:)' names 388 pages, Decodable's the one most linked). Not a ranking
+# signal otherwise: in the sort key it lost three dev queries
+IMPORTANCE_FIELD = "imp"
+# Whether a page is a package's copy of an inherited symbol (6,996 pages of the Swift Package
+# Index and docs.swift.org, no first-party page), as the indexer finds it from its overview
+# (scripts/metadata_extractor.py: INHERITED_OVERVIEW_PREFIX): its text is the original's
+INHERITED_FIELD = "inherited"
 # A file name ending in a DocC disambiguation suffix ('init(_)-1a4oh.md', 'frame-2ifgd.md'):
 # a symbol's name (no '-': an article's name is words joined by '-', 'init-action-label')
 # and a hash of 4-6 lowercase letters and digits, which holds a digit unless the name is a
@@ -259,6 +301,50 @@ QUESTION_STOP_WORDS = frozenset({
     "a", "an", "the", "this", "that", "these", "those",
     "to", "of", "in", "on", "at", "by", "for", "with", "from", "into", "about", "between", "and", "or",
 })
+
+# The "vs" of a comparison ("opaque types some vs any"): a word no page's name holds, which
+# only lowers the rank of the pages holding the names; searched without it (question_terms)
+# when it is written in lower case (the "VS" of "VS Code" is a name) and two other words
+# remain. A selector or key path written as used in Swift ('#selector(getter: UIView.frame)')
+# is searched by the name it holds
+COMPARISON_WORDS = ("vs", "versus")
+SELECTOR_RE = re.compile(r"\s*[#@](?:selector|keyPath)\(\s*(?:(?:getter|setter)\s*:\s*)?(.+?)\s*\)\s*")
+# 'init?(' and 'init!(' are Swift's failable initializers, not wildcards: 'init(' for the search
+FAILABLE_INIT_RE = re.compile(r"\binit[?!](?=\()")
+# A call written as in Swift: 'Type(args)' and 'Type<Generic>(args)' name the type's initializers,
+# 'Type.member(args)' (also 'Type.init(args)') the member's pages under the type
+# (NamedPages.join_call). The arguments' labels are what the call writes before each ':'
+# ('UIImage(systemName: "star")'), '_' for an argument with none, so the labels of a
+# call are those of the page's title ('init(systemName:)', 'init(_:)')
+# (no space before the '<' or '(': Swift writes none, and "Button (SwiftUI)" is no call)
+CALL_RE = re.compile(r"\s*([A-Za-z_]\w*)(?:<(?:[^()]|\([^()]*\))*>)?\((.*)\)\s*")
+MEMBER_CALL_RE = re.compile(r"\s*([A-Za-z_]\w*(?:\.[A-Za-z_]\w*)*)\.([A-Za-z_]\w*)\((.*)\)\s*")
+SIGNATURE_LABELS_RE = re.compile(r"\s*(?:[A-Za-z_]\w*\s*:\s*)+")  # 'systemName:', '_:id:content:'
+# A Swift declaration pasted as the query ('init(from decoder: Decoder)', 'func tableView(_ tableView:
+# UITableView, cellForRowAt indexPath: IndexPath) -> UITableViewCell') is searched as the selector it
+# declares ('init(from:)', 'tableView(_:cellForRowAt:)': declaration_selector): optional attributes and
+# lowercase modifiers ('@objc', 'override'; a capitalised word is a type the query names, so the query
+# is no bare declaration), 'func name' or 'init' ('init?', 'init!'), the parameter clause, then only
+# effects and one result type (result_type_end) and nothing after it
+DECLARATION_HEAD_RE = re.compile(
+    r"^\s*(?:@\w+(?:\([^()]*\))?\s+|[a-z]+\s+)*?(?:func\s+([A-Za-z_]\w*)|(init)[?!]?)\s*(?:<[^()]*>)?\s*\(")
+DECLARATION_TAIL_RE = re.compile(r"\s*(?:(?:async|throws|rethrows|reasync)\b\s*)*(->)?")
+RESULT_TYPE_PREFIX_RE = re.compile(r"\s*(?:(?:some|any)\s+)?")
+RESULT_TYPE_SUFFIX_RE = re.compile(r"\.[A-Za-z_]\w*|[?!]")
+PARAMETER_TWO_NAMES_RE = re.compile(r"^\s*([A-Za-z_]\w*)\s+[A-Za-z_]\w*\s*:(?!:)")  # 'from decoder: Decoder'
+PARAMETER_ONE_NAME_RE = re.compile(r"^\s*([A-Za-z_]\w*)\s*:(?!:)")  # 'name: String'
+# The most types of one name whose initializers are looked up (a name like 'View' is a
+# type of many frameworks: file paths in one filter are limited, MAX_FILTER_VALUE_BYTES each)
+CALL_TYPES_MAX = 8
+# A plural name's singular, as a type has it ('Swift optionals' -> Optional, 'TipKit tips'
+# -> Tip): the types so named score as that name times this, below a page titled with the
+# plural itself and above one titled so but for case (NamedPages.join_singular)
+SINGULAR_FACTOR = 0.97
+# The relevance of a page a call names with its labels: a full score, as a title that is the name
+CALL_RELEVANCE = round((1 - TITLE_BOOST_MAX) + TITLE_EXACT_BOOST, 6)
+# The relevance of one whose title has more labels than the call ('init(_:red:green:blue:opacity:)'
+# for 'Color(red:green:blue:)'): a title that is a function of that name
+CALL_LABELS_RELEVANCE = round((1 - TITLE_BOOST_MAX) + TITLE_FUNCTION_BOOST, 6)
 
 # A wildcard pattern that starts with this many literal characters ('UI*Controller') is
 # matched against the pages whose api_name starts with them (ignoring case), besides the
@@ -310,6 +396,10 @@ MEILI_MAX_RETRIES = int(os.getenv("MEILI_MAX_RETRIES", "2"))
 # Meilisearch connection (initialized on startup)
 meili_client: Optional[meilisearch.Client] = None
 meili_index: Optional[Any] = None
+# For multi-searches only (safe_multi_search): a client no GET goes through, since a GET
+# drops the Content-Type of the headers a client's requests share (see health_check), and
+# meili_client's health check is a GET
+meili_search_client: Optional[meilisearch.Client] = None
 
 # Framework cache (refreshed after the TTL, so counts taken while the index
 # was still building don't stick for the life of the process)
@@ -344,15 +434,34 @@ _last_health_check: float = 0
 _health_check_interval: float = 30  # seconds
 
 
+def meilisearch_headers() -> Optional[Dict[str, str]]:
+    """The extra headers of the Meilisearch clients: uncompressed replies when Meilisearch
+    is on this host (every shipped setup), where gzipping a search's reply (1-4 MB) costs
+    more than sending it; none for a remote one, where compression saves the transfer."""
+    host = urlsplit(MEILISEARCH_URL).hostname or ""
+    try:
+        loopback = ipaddress.ip_address(host).is_loopback
+    except ValueError:
+        loopback = host.lower() == "localhost"
+    return {"Accept-Encoding": "identity"} if loopback else None
+
+
 def init_meilisearch() -> bool:
     """Initialize Meilisearch client with timeout configuration."""
-    global meili_client, meili_index, _last_health_check
+    global meili_client, meili_index, meili_search_client, _last_health_check
     try:
-        # Create client with timeout
+        # Create clients with timeout
         meili_client = meilisearch.Client(
             MEILISEARCH_URL,
             MEILISEARCH_API_KEY,
-            timeout=MEILI_TIMEOUT
+            timeout=MEILI_TIMEOUT,
+            custom_headers=meilisearch_headers(),
+        )
+        meili_search_client = meilisearch.Client(
+            MEILISEARCH_URL,
+            MEILISEARCH_API_KEY,
+            timeout=MEILI_TIMEOUT,
+            custom_headers=meilisearch_headers(),
         )
         meili_index = meili_client.index(INDEX_NAME)
 
@@ -436,6 +545,7 @@ def _with_retries(operation: str, call: Callable[[], T], retries: int) -> T:
     call reads meili_index when it runs, so a retry uses the reconnected index.
     """
     last_error = None
+    attempts = 0
 
     for attempt in range(retries + 1):
         try:
@@ -453,6 +563,7 @@ def _with_retries(operation: str, call: Callable[[], T], retries: int) -> T:
 
         except Exception as e:
             last_error = e
+            attempts = attempt + 1
             is_retryable = _is_retryable_error(e)
             logger.warning(
                 f"Meilisearch {operation} failed (attempt {attempt + 1}/{retries + 1}): {e} "
@@ -468,7 +579,7 @@ def _with_retries(operation: str, call: Callable[[], T], retries: int) -> T:
                 break
 
     # All retries exhausted
-    raise Exception(f"Meilisearch {operation} failed after {retries + 1} attempts: {last_error}")
+    raise Exception(f"Meilisearch {operation} failed after {attempts} attempt{'s' if attempts != 1 else ''}: {last_error}")
 
 
 def _connected_index() -> Any:
@@ -483,6 +594,20 @@ def safe_search(query: str, params: dict, retries: int = MEILI_MAX_RETRIES) -> d
     return _with_retries("search", lambda: _connected_index().search(query, params), retries)
 
 
+def safe_multi_search(searches: List[Tuple[str, Dict[str, Any]]],
+                      retries: int = MEILI_MAX_RETRIES) -> List[Dict[str, Any]]:
+    """Several searches (query, params) in one request (/multi-search), their results in
+    order, as safe_search gives each. One failing fails them all."""
+    queries = [dict(params, q=query, indexUid=INDEX_NAME) for query, params in searches]
+
+    def call() -> List[Dict[str, Any]]:
+        if meili_search_client is None:
+            raise MeilisearchSetupError("Meilisearch client not initialized")
+        return list(meili_search_client.multi_search(queries)["results"])
+
+    return _with_retries("search", call, retries)
+
+
 def safe_get_documents(params: dict, retries: int = MEILI_MAX_RETRIES) -> Any:
     """Fetch documents (a DocumentsResults) with error handling and retry logic.
 
@@ -493,7 +618,7 @@ def safe_get_documents(params: dict, retries: int = MEILI_MAX_RETRIES) -> Any:
 
 
 def get_framework_counts() -> Dict[str, int]:
-    """Get framework counts with caching (TTL; empty results aren't cached,
+    """Get the pages of each framework with caching (TTL; empty results aren't cached,
     and a failed refresh keeps serving the last good counts)."""
     global _frameworks_cache, _frameworks_cache_time
 
@@ -505,7 +630,12 @@ def get_framework_counts() -> Dict[str, int]:
             logger.warning("Cannot get framework counts: Meilisearch not connected")
             return _frameworks_cache or {}
 
-        results = safe_search("", {"facets": ["framework"], "limit": 0})
+        params: Dict[str, Any] = {"facets": ["framework"], "limit": 0}
+        if "chunk_index" in filterable_attributes():
+            # Pages, not documents: a long page's chunks (chunk_index 1 and up) aren't counted
+            # (an index built before PROCESSOR_VERSION 6 can't filter on it: its counts are documents)
+            params["filter"] = "chunk_index = 0"
+        results = safe_search("", params)
         counts: Dict[str, int] = results.get("facetDistribution", {}).get("framework", {})
         if counts:
             _frameworks_cache = counts
@@ -583,6 +713,74 @@ def framework_names(framework: str) -> List[str]:
     return [framework] + (framework.split("/") if "/" in framework else [])
 
 
+class FrameworkKeys(NamedTuple):
+    """The framework values by the keys (framework_key) of the names they are called by:
+    the value itself ('CoreData', 'CareKit/CareKitStore'), the group before its slash
+    ('CareKit'), the parts after it ('CareKitStore'), and every name (framework_names)."""
+    values: Dict[str, List[str]]
+    groups: Dict[str, List[str]]
+    parts: Dict[str, List[str]]
+    names: Dict[str, List[str]]
+
+
+# The keys of the frameworks in one get_framework_counts() result (built once per result)
+_framework_keys_cache: Optional[Tuple[Dict[str, int], FrameworkKeys]] = None
+
+
+def framework_keys() -> FrameworkKeys:
+    """The FrameworkKeys of the frameworks in the index (get_framework_counts)."""
+    global _framework_keys_cache
+    counts = get_framework_counts()
+    if _framework_keys_cache is not None and _framework_keys_cache[0] is counts:
+        return _framework_keys_cache[1]
+    keys = FrameworkKeys({}, {}, {}, {})
+
+    def add(table: Dict[str, List[str]], text: str, value: str) -> None:
+        key = framework_key(text)
+        if key and value not in table.setdefault(key, []):
+            table[key].append(value)
+
+    for value in counts:
+        add(keys.values, value, value)
+        if "/" in value:
+            group, *parts = value.split("/")
+            add(keys.groups, group, value)
+            for part in parts:
+                add(keys.parts, part, value)
+        for name in framework_names(value):
+            add(keys.names, name, value)
+    _framework_keys_cache = (counts, keys)
+    return keys
+
+
+def framework_values(framework: str) -> List[str]:
+    """The framework values a framework parameter names (letters and digits compared, ignoring
+    case): the values it is, and every 'group/…' value when it is a group ('CareKit', 'Swift-Org', 'mlx-swift'); else the values with a part after the slash
+    that it is ('CareKitUI'); else itself, which no page has. An exact value wins, unlike a
+    query's names (named_frameworks): framework='MLX' is only MLX, not also 'mlx-swift/MLX'."""
+    key = framework_key(framework)
+    keys = framework_keys()
+    found = list(dict.fromkeys(keys.values.get(key, []) + keys.groups.get(key, [])))
+    return found or keys.parts.get(key) or [framework]
+
+
+def framework_param_filter(framework: str) -> str:
+    """The filter for the pages of the framework a framework parameter names."""
+    values = framework_values(framework)
+    return f'framework = "{escape_filter_value(values[0])}"' if len(values) == 1 else framework_filter(values)[0]
+
+
+def framework_param_label(framework: str) -> str:
+    """The framework a framework parameter was given as, with the values it names when they
+    are others ('CareKit (CareKit/CareKitStore, CareKit/CareKitUI)')."""
+    values = framework_values(framework)
+    if len(values) == 1 and values[0].lower() == framework.lower():
+        return framework
+    shown = ", ".join(values[:AMBIGUITY_FRAMEWORKS_SHOWN])
+    more = f" and {len(values) - AMBIGUITY_FRAMEWORKS_SHOWN} more" if len(values) > AMBIGUITY_FRAMEWORKS_SHOWN else ""
+    return f"{framework} ({shown}{more})"
+
+
 def without_framework_words(query: str, framework: str) -> str:
     """query without the words that name framework (framework_names), in one word or
     several ('SwiftUI' for SwiftUI, 'Core Data' for CoreData, 'App Intents' for AppIntents,
@@ -620,6 +818,14 @@ def _without_name_words(query: str, name_key: str) -> str:
 # The most words a framework's name is typed in ('Core Data', 'App Intents',
 # 'Swift Argument Parser' for swift-argument-parser)
 FRAMEWORK_NAME_MAX_WORDS = 4
+# Words that, after a framework's name, still ask for the framework ('Vision framework',
+# 'SwiftUI overview', 'Network docs'): its module page joins the results (NamedPages.join_module)
+MODULE_DESCRIPTOR_WORDS = ("framework", "frameworks", "overview", "documentation", "docs", "api", "apis")
+# The relevance of a module page joined for a query that is the framework's name alone (a
+# full score, as a title that is the name), and for one with a descriptor word as well: just
+# below, so a page titled exactly as typed ('Accessibility API') stays first
+MODULE_RELEVANCE = round((1 - TITLE_BOOST_MAX) + TITLE_EXACT_BOOST, 6)
+MODULE_DESCRIBED_RELEVANCE = round(MODULE_RELEVANCE - 0.001, 6)
 
 
 def named_frameworks(query: str) -> Tuple[str, List[str]]:
@@ -633,11 +839,7 @@ def named_frameworks(query: str) -> Tuple[str, List[str]]:
     words = query.split()
     if len(words) < 2:
         return query, []
-    names: Dict[str, List[str]] = defaultdict(list)
-    for value in get_framework_counts():
-        for name in framework_names(value):
-            if framework_key(name):
-                names[framework_key(name)].append(value)
+    names = framework_keys().names
     keys = [framework_key(word) for word in words]
     kept: List[str] = []
     named: List[str] = []
@@ -703,21 +905,35 @@ def title_boost(title: str, name: str, kind: str = "", sigil: Tuple[str, ...] = 
 def named_symbol_boost(hit: Dict, words: List[str], typed: str = "") -> float:
     """NAMED_SYMBOL_BOOST for a symbol page (not an article, API collection or sample code,
     NON_SYMBOL_KINDS) whose api_name is one of several query words, a word with a capital
-    letter, case and all; else 0.
+    letter, case and all; else 0. A word is also compared without the punctuation around it
+    (NAME_EDGE_CHARS: '~Copyable', 'Sendable,', '(View)').
 
-    typed is the query as typed. When it reads as a sentence (another of its words starts
-    in lower case), the capital of its first word may only start it ("Color picker in
-    SwiftUI", "Error handling Swift"): that word names a symbol only with another capital
-    after its first letter ("NavigationView navigationBarTitle"). "Button SwiftUI" is no
-    sentence."""
+    typed is the query as typed, sigils kept. When it reads as a sentence (another of its
+    words starts in lower case), the capital of its first word may only start it ("Color
+    picker in SwiftUI", "Error handling Swift"): that word names a symbol only with another
+    capital after its first letter ("NavigationView navigationBarTitle"). "Button SwiftUI"
+    is no sentence, and a first word written '@Name' or '#Name' is no sentence's start
+    ("#Preview macro")."""
     name = str(hit.get("api_name", ""))
-    if len(words) > 1 and hit.get("kind") not in NON_SYMBOL_KINDS and name in words and name != name.lower():
+    if (len(words) > 1 and hit.get("kind") not in NON_SYMBOL_KINDS and name != name.lower()
+            and (name in words or name in [word.strip(NAME_EDGE_CHARS) for word in words])):
         typed_words = typed.split()
-        if (typed_words and name == typed_words[0].rstrip("?!.,:;") and name[1:] == name[1:].lower()
-                and any(word[:1].islower() for word in typed_words[1:])):
+        if (typed_words and not SIGIL_RE.match(typed_words[0]) and name == typed_words[0].rstrip("?!.,:;")
+                and name[1:] == name[1:].lower()
+                and any(strip_sigils(word)[:1].islower() for word in typed_words[1:]
+                        if word.rstrip(".") not in COMPARISON_WORDS)):
             return 0.0
         return NAMED_SYMBOL_BOOST
     return 0.0
+
+
+PLATFORM_NAMES = frozenset(name.lower() for name in PLATFORMS)
+
+
+def is_platform_name(hit: Dict) -> bool:
+    """Whether a page's api_name is a platform's name (PLATFORMS: the 'watchOS' and 'macOS'
+    pages): a query that names a platform asks for the platform, which is no page's name."""
+    return str(hit.get("api_name", "")).lower() in PLATFORM_NAMES
 
 
 def deprecation_matches(deprecation: str, query: str) -> bool:
@@ -735,7 +951,8 @@ def calculate_relevance_score(hit: Dict, query: str, asked: str = "") -> float:
     """A search hit's relevance (0.0-1.0): Meilisearch's _rankingScore (from its ranking
     rules: matched words, typos, proximity, attribute, position, exactness), plus a
     boost when the page's title is the name asked for, or a smaller one when the page is
-    the symbol one word of a longer query names (named_symbol_boost).
+    the symbol one word of a longer query names (named_symbol_boost), which then scores as
+    a full match for that name (a platform's name excepted: is_platform_name).
 
     The query may also name the page's framework ("Button SwiftUI", "Core Data
     NSPersistentContainer"): the title is compared with the rest of it. asked is the query
@@ -750,7 +967,10 @@ def calculate_relevance_score(hit: Dict, query: str, asked: str = "") -> float:
     title_boost). A member the query names after its type ('Product.purchase': the hit's
     '_dotted', NamedPages) is boosted as a title that is the name but for case when that
     is the whole query, else as a named symbol. A multi-word query that names no page
-    gives the pages whose title holds most of its words a small boost (title_words_boost).
+    gives the pages whose title holds most of its words a small boost (title_words_boost; not
+    a deprecated page).
+    A page whose file is named by the query (FILE_NAME_QUERY_RE) is boosted as a title that is
+    the name.
     """
     ranking = float(hit.get("_rankingScore") or 0.0)
     title = str(hit.get("title", ""))
@@ -760,16 +980,31 @@ def calculate_relevance_score(hit: Dict, query: str, asked: str = "") -> float:
     boost = title_boost(title, rest, kind, sigil)
     if asked.strip():
         boost = max(boost, title_boost(title.rstrip("?"), strip_sigils(asked.strip().rstrip("?")), kind, sigil))
+    # A symbol the query names by a word or a member's name, not by its title (named_symbol_boost,
+    # '_dotted' 'part'): a page of the kinds a sigil name can be, when the query has one
+    named = not boost and not (sigil and kind not in sigil)
     if hit.get("_dotted"):
         boost = max(boost, TITLE_NOCASE_BOOST if hit["_dotted"] == "whole" else NAMED_SYMBOL_BOOST)
+    named = named and hit.get("_dotted") == "part"
+    file_name = (asked.strip() or query.strip()).lower()
+    if (FILE_NAME_QUERY_RE.fullmatch(file_name)
+            and str(hit.get("file_path", "")).lower().rsplit("/", 1)[-1] == file_name + ".md"):
+        boost = max(boost, TITLE_EXACT_BOOST)
     if not boost and not (sigil and kind not in sigil):
-        boost = named_symbol_boost(hit, rest.split(), strip_sigils(asked.strip() or query))
+        boost = named_symbol_boost(hit, rest.split(), asked.strip() or query)
+        named = boost > 0
     if not boost and deprecation_matches(str(hit.get("deprecation") or ""), query):
         ranking *= DEPRECATED_RANKING_FACTOR
     if not boost and len(query.split()) > 1:
         boost = title_words_boost(hit, rest)
     # Rounded, so that hits Meilisearch ranks alike compare equal (see rank_hits)
-    return round(ranking * (1 - TITLE_BOOST_MAX) + boost, 6)
+    relevance = round(ranking * (1 - TITLE_BOOST_MAX) + boost, 6)
+    if named and not is_platform_name(hit):
+        # The page is a full match for the name it is named by: its _rankingScore comes from
+        # every word of the query, of which the name is one (about 1/n of them), so it only
+        # orders the pages the query names among themselves
+        relevance = max(relevance, round((1 - TITLE_BOOST_MAX) + NAMED_SYMBOL_BOOST * float(hit.get("_rankingScore") or 0.0), 6))
+    return relevance
 
 
 def title_word_match(query_word: str, title_word: str) -> bool:
@@ -785,18 +1020,27 @@ def title_word_match(query_word: str, title_word: str) -> bool:
 def title_words_share(title: str, query: str) -> float:
     """The share of a query's words (QUESTION_STOP_WORDS left out; 0 for fewer than two)
     that title holds (title_word_match), its CamelCase names split into words
-    ('TimelineProvider' holds 'timeline' and 'provider')."""
+    ('TimelineProvider' holds 'timeline' and 'provider'), also after an acronym
+    ('UIDocumentPicker' holds 'ui', 'document' and 'picker', not 'uidocument')."""
     words = [word for word in re.findall(r"\w+", query.lower()) if word not in QUESTION_STOP_WORDS]
     if len(words) < 2:
         return 0.0
-    title_words = re.findall(r"[a-z0-9_]+", re.sub(r"([a-z0-9])([A-Z])", r"\1 \2", title).lower())
+    split = re.sub(r"([A-Z]+)([A-Z][a-z])", r"\1 \2", re.sub(r"([a-z0-9])([A-Z])", r"\1 \2", title))
+    title_words = re.findall(r"[a-z0-9_]+", split.lower())
     return sum(any(title_word_match(word, title_word) for title_word in title_words) for word in words) / len(words)
 
 
 def title_words_boost(hit: Dict, query: str) -> float:
     """TITLE_WORDS_BOOST times the share of query's words the hit's title holds
     (title_words_share), when that is at least TITLE_WORDS_MIN_SHARE; a symbol's title is
-    its api_name ('requestWhenInUseAuthorization', not its argument labels), else 0."""
+    its api_name ('requestWhenInUseAuthorization', not its argument labels), else 0.
+
+    A deprecated page gets none: this boost is for a page the query describes, not names,
+    and a query describing a task ("schedule a local notification") is answered by the
+    current API, which the deprecated page's summary points to. One the query names keeps
+    its title boost ('UILocalNotification')."""
+    if hit.get("deprecated"):
+        return 0.0
     kind = str(hit.get("kind", ""))
     title = str(hit.get("title", ""))
     name = title if kind in NON_SYMBOL_KINDS else str(hit.get("api_name") or title)
@@ -822,6 +1066,22 @@ def spells_title(title: str, spelled: str) -> bool:
     return title[:1].isupper() and not re.search(r"\s", title) and title.lower() == spelled.lower()
 
 
+def titled_with(title: str, name: str) -> bool:
+    """Whether title is a type's name (a capital first, as for spells_title: a member's
+    lowerCamelCase name is left out) that name is, ignoring case, its words also in the
+    singular and joined: HIG's "Buttons", "Tab views" and "Text fields" are the pages for
+    Button, TabView and TextField."""
+    return bool(name) and title[:1].isupper() and "".join(singular_word(word) for word in title.split()).lower() == name.lower()
+
+
+def is_identifier(word: str) -> bool:
+    """Whether a word is plainly an identifier, one a developer typed as a name: letters, digits
+    and '_' with a capital after its first character and a lower case letter somewhere
+    ('NavigationView', 'layoutSubviews', 'UITableView'; not 'Button', 'URL' or 'view')."""
+    return (len(word) >= 2 and re.fullmatch(r"[A-Za-z_][A-Za-z0-9_]*", word) is not None
+            and re.search(r"[A-Z]", word[1:]) is not None and re.search(r"[a-z]", word) is not None)
+
+
 def spelled_relevance(hit: Dict) -> float:
     """The relevance of a page whose name a query's words spell: as for a title that is the
     name but for case (TITLE_NOCASE_BOOST), from the _rankingScore of the name's own search
@@ -832,7 +1092,8 @@ def spelled_relevance(hit: Dict) -> float:
 
 def question_terms(original_query: str, query: str) -> str:
     """The words to search for: query without QUESTION_STOP_WORDS when original_query is a
-    question (all of query when every word is one), else query unchanged.
+    question (all of query when every word is one), and without the COMPARISON_WORDS of a
+    comparison; else query unchanged. A selector or key path is its name (SELECTOR_RE).
 
     A question ends with "?", or starts with one of QUESTION_START_WORDS and has another of
     QUESTION_STOP_WORDS ("how do I present a sheet"); a title like "What’s New" is not one.
@@ -840,14 +1101,19 @@ def question_terms(original_query: str, query: str) -> str:
     def plain(word: str) -> str:
         return re.sub(r"[^\w']", "", word.lower().replace("\u2019", "'"))
 
+    selector = SELECTOR_RE.fullmatch(query)
+    if selector:
+        original_query = query = selector.group(1)
     words = query.split()
     original_words = [plain(word) for word in original_query.split()]
     is_question = original_query.rstrip().endswith("?") or (
         bool(original_words) and original_words[0] in QUESTION_START_WORDS
         and any(word in QUESTION_STOP_WORDS for word in original_words[1:]))
-    if len(words) < 2 or not is_question:
-        return query
-    return " ".join(w for w in words if plain(w) not in QUESTION_STOP_WORDS) or query
+    if len(words) >= 2 and is_question:
+        query = " ".join(w for w in words if plain(w) not in QUESTION_STOP_WORDS) or query
+    words = query.split()
+    kept = [w for w in words if w.rstrip(".") not in COMPARISON_WORDS]
+    return " ".join(kept) if len(kept) >= 2 and len(kept) < len(words) else query
 
 
 def wildcard_prefix(pattern: str) -> str:
@@ -880,11 +1146,11 @@ def wildcard_matches(hits: List[Dict], pattern: "re.Pattern[str]", same_case: "r
 
 def list_names_by_prefix(prefix: str, filters: List[str]) -> Tuple[List[Dict[str, Any]], int]:
     """The pages whose api_name starts with prefix (ignoring case), within the filters: at
-    most WILDCARD_NAME_LIMIT of their documents (file_path, title, api_name and platforms,
-    for rank_hits), and how many documents there are."""
+    most WILDCARD_NAME_LIMIT of their documents (file_path, title, api_name, platforms,
+    importance and whether a package's copy, for rank_hits), and how many documents there are."""
     params = {
         "filter": " AND ".join(filters + [f'api_name STARTS WITH "{escape_filter_value(prefix)}"']),
-        "fields": ["file_path", "title", "api_name", "platforms"],
+        "fields": ["file_path", "title", "api_name", "platforms", IMPORTANCE_FIELD, INHERITED_FIELD],
         "limit": WILDCARD_NAME_LIMIT,
     }
     results = safe_get_documents(params)
@@ -909,7 +1175,7 @@ def api_name_filter(name: str) -> str:
 
 
 # The fields of a symbol lookup's candidates (symbol_candidates)
-SYMBOL_FIELDS = ["title", "framework", "kind", "url", "file_path", "api_name", "platforms"]
+SYMBOL_FIELDS = ["title", "framework", "kind", "url", "file_path", "api_name", "platforms", IMPORTANCE_FIELD]
 
 
 def symbol_candidates(name: str, framework: str = "",
@@ -919,12 +1185,13 @@ def symbol_candidates(name: str, framework: str = "",
     so, then the top matches for name (SYMBOL_CANDIDATES of each), within framework when
     given. Also, without a framework, every framework that has a page whose api_name is
     name (its pages can outnumber the candidates: 'init' names ~24,000)."""
-    base = [f'framework = "{escape_filter_value(framework)}"'] if framework else []
+    base = [framework_param_filter(framework)] if framework else []
     named = api_name_filter(name)
     searches = [base + [named, kinds_filter], base + [named], base]
     candidates: List[Dict[str, Any]] = []
     frameworks: List[str] = []
     seen = set()
+    queries: List[Tuple[str, Dict[str, Any]]] = []
     for filters in searches:
         params: Dict[str, Any] = {
             "limit": SYMBOL_CANDIDATES,
@@ -937,7 +1204,9 @@ def symbol_candidates(name: str, framework: str = "",
         if filters == [named]:
             # Without a framework: every framework that has a page of that name, for the note
             params["facets"] = ["framework"]
-        results = safe_search(name, params)
+        queries.append((name, params))
+    # The searches need only the name: one request
+    for (_, params), results in zip(queries, safe_multi_search(queries)):
         if "facets" in params:
             frameworks = sorted(results.get("facetDistribution", {}).get("framework", {}))
         for hit in results.get("hits", []):
@@ -965,8 +1234,10 @@ def pick_symbol(candidates: List[Dict[str, Any]], name: str,
     In order: an exact, case-sensitive title ('Button' over 'Button tags'), that name's
     function page ('withAnimation' -> 'withAnimation(_:_:)'), then the looser
     case-insensitive matches. Among the candidates of the first of these that has any: a
-    type before a member, then the shortest title (the simplest overload), then the more
-    general page (generality), then the candidates' order.
+    type before a member, then the shortest title (the simplest overload), then the page
+    more pages link to (importance: 'init(from:)' -> Decodable's, of 388 pages of that title;
+    an overload family counts at its most linked page, so its preferred overload stays
+    first), then the more general page (generality), then the candidates' order.
 
     sigil: the kinds name can be when it was written '@Name' or '#Name' (sigil_kinds):
     only a candidate of these can be its page, and a macro titled 'Name(…)' is the exact
@@ -986,9 +1257,78 @@ def pick_symbol(candidates: List[Dict[str, Any]], name: str,
     for tier in tiers:
         matches = [h for h in candidates if tier(h)]
         if matches:
+            best = family_importance(matches)
             return min(matches, key=lambda h: (h.get("kind") not in TYPE_KINDS, len(h.get("title", "")),
+                                               -best[overload_family(h)],
                                                *generality(h)))
     return None
+
+
+def importance(hit: Dict[str, Any]) -> int:
+    """How much of the docs links to a page (its IMPORTANCE_FIELD: the frameworks, then the
+    pages that link to it), 0 for a page without it (an index built before the field)."""
+    return int(hit.get(IMPORTANCE_FIELD) or 0)
+
+
+def overload_family(hit: Dict[str, Any]) -> str:
+    """The path of a page's overload family: its file_path without a disambiguation suffix
+    (without_disambiguation), the path of DocC's preferred overload."""
+    return without_disambiguation(str(hit.get("file_path", "")))
+
+
+def family_importance(hits: List[Dict[str, Any]]) -> Dict[str, int]:
+    """The importance of each overload family among hits (overload_family): that of its most
+    linked page. The overloads of one symbol are one unit, not rivals: a suffixed overload
+    that more pages link to must not outrank DocC's preferred one, the unsuffixed page."""
+    best: Dict[str, int] = {}
+    for hit in hits:
+        best[overload_family(hit)] = max(best.get(overload_family(hit), 0), importance(hit))
+    return best
+
+
+def is_package_copy(hit: Dict[str, Any]) -> bool:
+    """Whether a page is a package's copy of a symbol it inherits (a Swift Package Index or
+    docs.swift.org page whose overview starts 'Inherited from `Type`'): its text is the
+    original's. False for a page of an index built before the field."""
+    return bool(hit.get(INHERITED_FIELD))
+
+
+def tied_rank(hit: Dict[str, Any]) -> Tuple[Any, ...]:
+    """What rank_hits ranks a hit by before the tie-breaks: hits with the same value tie."""
+    return hit.get('_case_rank', 0), hit['_relevance'], bool(hit.get("deprecated")), not hit.get("_leveled")
+
+
+def prefer_important(hits: List[Dict[str, Any]], group: Callable[[Dict[str, Any]], Optional[str]]) -> List[Dict[str, Any]]:
+    """The hits (ranked), with the members of each group within a run of equally ranked hits
+    (a '_case_rank', '_relevance', deprecation and '_leveled' alike) ordered by importance,
+    the most linked first, in the slots those members held. The overloads of one symbol
+    (family_importance) go together at their most linked one's importance, in their order
+    (the preferred overload first, generality). group gives a hit's group, or None for none;
+    hits in no group, and hits of other runs, keep their places."""
+    ordered: List[Dict[str, Any]] = []
+    start = 0
+    while start < len(hits):
+        end = start + 1
+        while end < len(hits) and tied_rank(hits[end]) == tied_rank(hits[start]):
+            end += 1
+        run = hits[start:end]
+        slots: Dict[str, List[int]] = {}
+        for position, hit in enumerate(run):
+            name = group(hit)
+            if name is not None:
+                slots.setdefault(name, []).append(position)
+        for positions in slots.values():
+            members = [run[position] for position in positions]
+            best = family_importance(members)
+            first: Dict[str, int] = {}
+            for number, member in enumerate(members):
+                first.setdefault(overload_family(member), number)
+            for position, hit in zip(positions, sorted(
+                    members, key=lambda member: (-best[overload_family(member)], first[overload_family(member)]))):
+                run[position] = hit
+        ordered += run
+        start = end
+    return ordered
 
 
 def rank_hits(hits: List[Dict]) -> List[Dict]:
@@ -996,10 +1336,58 @@ def rank_hits(hits: List[Dict]) -> List[Dict]:
     pattern's case after those that are (its '_case_rank', wildcard_matches). Equally
     relevant hits go a deprecated page after the others (RealityKit's deprecated
     accessibilityLabel after the current ones), then a type level_types raised before the
-    other pages, then the more general page first
-    (generality), then in Meilisearch's order."""
-    return sorted(hits, key=lambda hit: (hit.get('_case_rank', 0), -hit['_relevance'], bool(hit.get("deprecated")),
-                                         not hit.get("_leveled"), *generality(hit)))
+    other pages, then the more general page first (generality), then in Meilisearch's order.
+
+    A package's copy of an inherited symbol (is_package_copy) is left out when a page that is
+    no copy has its title: 'sheet(isPresented:…)' once, not once per package that inherits
+    it. A search within the package keeps its copies. Among equally ranked hits, the pages
+    with one title go the most linked first (importance: Decodable's 'init(from:)' before
+    the 387 others), and the types of one name (the same type in other prefixes) too
+    ('view controller': UIViewController before AUViewController). The importance is not part
+    of the sort key: a hit that is no tie must not move for it."""
+    ranked = sorted(hits, key=lambda hit: (hit.get('_case_rank', 0), -hit['_relevance'], bool(hit.get("deprecated")),
+                                           not hit.get("_leveled"), *generality(hit)))
+    originals = {hit.get("title") for hit in ranked if not is_package_copy(hit)}
+    ranked = [hit for hit in ranked if not is_package_copy(hit) or hit.get("title") not in originals]
+    ranked = prefer_important(ranked, lambda hit: str(hit.get("title")))
+    return prefer_important(ranked, lambda hit: str(hit.get("_unprefixed") or hit.get("api_name") or "").lower()
+                            if hit.get("kind") in TYPE_KINDS else None)
+
+
+def member_before_type(hits: List[Dict], query: str, asked: str = "") -> List[Dict]:
+    """hits (rank_hits' order) where a member a query names after its type goes first: for a
+    type the query names by a word ('Image resizable', 'Task init(priority:operation:)'), when
+    the rest of the query is the name of one of its members (a page under the type's
+    directory) and then labels of that member's title, the member takes the type's place and
+    the type goes right behind it (the member is what is asked for; the type, its context).
+    Only a member that ranks after the type moves."""
+    typed = asked.strip() or query
+    sigil = sigil_kinds(query)
+    moves = []
+    for page in hits[:SYMBOL_CANDIDATES]:
+        name = str(page.get("api_name", ""))
+        if page.get("kind") in NON_SYMBOL_KINDS or not name or name not in typed or is_platform_name(page):
+            continue
+        rest = strip_sigils(without_framework_words(query, str(page.get("framework", ""))))
+        if (sigil and page.get("kind") not in sigil) or named_symbol_boost(page, rest.split(), typed) <= 0:
+            continue
+        # What the query asks for besides the type: a member's name, then its argument labels
+        other = [word for word in re.findall(r"\w+", rest.lower()) if word not in QUESTION_STOP_WORDS and word != name.lower()]
+        directory = str(page.get("file_path", "")).lower().removesuffix(".md") + "/"
+        for member in hits if other else []:
+            if str(member.get("file_path", "")).lower().startswith(directory) and (
+                    other[0] == str(member.get("api_name", "")).lower()):
+                labels = [label.lower() for label in re.findall(r"(\w+):", str(member.get("title", ""))) if label != "_"]
+                if all(word in labels for word in other[1:]):
+                    moves.append((page, member))
+                    break
+    ranked = list(hits)
+    for page, member in moves:
+        at = next(i for i, hit in enumerate(ranked) if hit is page)
+        member_at = next(i for i, hit in enumerate(ranked) if hit is member)
+        if at < member_at:
+            ranked.insert(at, ranked.pop(member_at))
+    return ranked
 
 
 def parent_name(file_path: str) -> str:
@@ -1036,20 +1424,28 @@ def dotted_member_pages(token: str, filters: List[str], params: Dict[str, Any]) 
                                          filter=" AND ".join(filters + [f"file_path IN [{values}]"]))).get("hits", []))
 
 
-def unprefixed_type_pages(names: List[str], filters: List[str], params: Dict[str, Any]) -> List[Dict[str, Any]]:
-    """The types whose name without its prefix (UNPREFIXED_NAME_FIELD) is one of names,
-    ignoring case, within the filters (at most SYMBOL_CANDIDATES; params: the search's
-    other parameters), each with its UNPREFIXED_NAME_FIELD."""
+def unprefixed_search(names: List[str], filters: List[str],
+                      params: Dict[str, Any]) -> Optional[Tuple[str, Dict[str, Any]]]:
+    """The search (query, params) for the types whose name without its prefix
+    (UNPREFIXED_NAME_FIELD) is one of names, ignoring case, within the filters (at most
+    SYMBOL_CANDIDATES; params: the search's other parameters), each hit with its
+    UNPREFIXED_NAME_FIELD; None when there is nothing to look up."""
     names = [name for name in dict.fromkeys(names) if name]
     if not names or UNPREFIXED_NAME_FIELD not in filterable_attributes():
         # (An index built before the field: none of its types is found so)
-        return []
+        return None
     values = ", ".join(f'"{escape_filter_value(name, max_length=None)}"' for name in names)
     flt = " AND ".join(filters + [f"{UNPREFIXED_NAME_FIELD} IN [{values}]", TYPE_KINDS_FILTER])
     # With the name each was found by (the type's own spelling: 'ContactStore')
     attrs = list(params.get("attributesToRetrieve") or []) + [UNPREFIXED_NAME_FIELD]
-    return list(safe_search("", dict(params, limit=SYMBOL_CANDIDATES, filter=flt,
-                                     attributesToRetrieve=attrs)).get("hits", []))
+    return "", dict(params, limit=SYMBOL_CANDIDATES, filter=flt, attributesToRetrieve=attrs)
+
+
+def unprefixed_type_pages(names: List[str], filters: List[str], params: Dict[str, Any],
+                          run: Callable[[str, Dict[str, Any]], Dict[str, Any]] = safe_search) -> List[Dict[str, Any]]:
+    """The hits of unprefixed_search, run by run (a search)."""
+    search = unprefixed_search(names, filters, params)
+    return list(run(*search).get("hits", [])) if search else []
 
 
 def singular_compound(words: List[str]) -> str:
@@ -1062,6 +1458,214 @@ def singular_compound(words: List[str]) -> str:
     singular = [word[:-1] if len(word) > 3 and word.lower().endswith("s") and not word.lower().endswith("ss")
                 else word for word in words[:-1]]
     return "".join(singular + words[-1:]) if singular != words[:-1] else ""
+
+
+def singular_word(word: str) -> str:
+    """A plural word's singular, as a type is named ('optionals' -> 'optional', 'Tips' ->
+    'Tip'): -ies to -y, -ss/-x/-ch/-sh/-z plus 'es' without the 'es', else a final 's'
+    dropped, in the word's case (lower case or capitalized). A word that isn't letters
+    only, is in mixed case, has fewer than four letters or ends in os, ss, us or is
+    ('status', 'class', 'analysis', 'macOS') is returned as it is."""
+    if not re.fullmatch(r"[A-Za-z]+", word) or not (word.islower() or word[0].isupper() and word[1:].islower()):
+        return word
+    lower = word.lower()
+    if len(lower) < 4 or lower.endswith(("os", "ss", "us", "is")):
+        return word
+    if lower.endswith("ies") and len(lower) > 4:
+        singular = lower[:-3] + "y"
+    elif re.search(r"(?:ss|x|ch|sh|z)es$", lower):
+        singular = lower[:-2]
+    elif lower.endswith("s"):
+        singular = lower[:-1]
+    else:
+        return word
+    return singular if word.islower() else singular.capitalize()
+
+
+def split_arguments(text: str) -> List[str]:
+    """The arguments of a call's text, split at its top-level commas (not those inside
+    brackets, angle brackets or a quoted string)."""
+    arguments: List[str] = []
+    current, depth, quote = "", 0, ""
+    for char in text:
+        if quote:
+            quote = "" if char == quote else quote
+        elif char in "\"'":
+            quote = char
+        # '<' opens a generic only after a name ('a < b' is no bracket), '>' closes one (not '->')
+        elif char in "([{" or char == "<" and current[-1:].isalnum():
+            depth += 1
+        elif char in ")]}" or char == ">" and depth > 0 and current[-1:] != "-":
+            depth -= 1
+        elif char == "," and depth == 0:
+            arguments.append(current)
+            current = ""
+            continue
+        current += char
+    return arguments + [current] if current.strip() else arguments
+
+
+def call_labels(arguments: str) -> List[str]:
+    """The argument labels of a call or signature's text, as Swift writes them: a labelled
+    argument gives its label, an unlabelled one '_' ('systemName: "star"', '_:'), and no
+    argument none ('Date()')."""
+    if not arguments.strip():
+        return []
+    if SIGNATURE_LABELS_RE.fullmatch(arguments):
+        return re.findall(r"([A-Za-z_]\w*)\s*:", arguments)
+    labels = []
+    for argument in split_arguments(arguments):
+        labelled = re.match(r"\s*([A-Za-z_]\w*)\s*:(?!:)", argument)
+        labels.append(labelled.group(1) if labelled else "_")
+    return labels
+
+
+def parse_call(query: str) -> Optional[Tuple[str, str, List[str]]]:
+    """The type, member and argument labels a query that is a call names: 'Type(args)' and
+    'Type<Generic>(args)' (member '': its initializers), 'Type.member(args)'; None for any
+    other query. A failable initializer ('init?(') reads as 'init('."""
+    query = FAILABLE_INIT_RE.sub("init", query)
+    call = CALL_RE.fullmatch(query)
+    if call:
+        return call.group(1), "", call_labels(call.group(2))
+    member = MEMBER_CALL_RE.fullmatch(query)
+    if member:
+        return member.group(1).split(".")[-1], member.group(2), call_labels(member.group(3))
+    return None
+
+
+def bracket_end(text: str, start: int) -> int:
+    """The index after the bracket (parenthesis, square or angle) that text opens at start,
+    with what it holds ('->' closes nothing); -1 when it isn't closed."""
+    depth = 0
+    for i in range(start, len(text)):
+        if text[i] in "([<":
+            depth += 1
+        elif text[i] in ")]" or text[i] == ">" and text[i - 1] != "-":
+            depth -= 1
+            if depth == 0:
+                return i + 1
+    return -1
+
+
+def result_type_end(text: str, start: int) -> int:
+    """The index after the Swift type written at start (a name with its dots, generic
+    arguments and '?'/'!', a tuple, array or dictionary, 'some'/'any' before it, a function
+    type or a composition with '->' / '&' after it), -1 when none is."""
+    prefix = RESULT_TYPE_PREFIX_RE.match(text, start)
+    i = prefix.end() if prefix else start
+    name = re.compile(r"[A-Za-z_]\w*").match(text, i)
+    if text[i:i + 1] and text[i] in "([":
+        i = bracket_end(text, i)
+    elif name:
+        i = name.end()
+    else:
+        return -1
+    while i >= 0:
+        suffix = RESULT_TYPE_SUFFIX_RE.match(text, i)
+        if suffix:
+            i = suffix.end()
+        elif text[i:i + 1] == "<":
+            i = bracket_end(text, i)
+        else:
+            break
+    if i < 0:
+        return -1
+    joined = re.compile(r"\s*(?:->|&)").match(text, i)
+    return result_type_end(text, joined.end()) if joined else i
+
+
+def declaration_selector(query: str) -> str:
+    """The selector a query that is a Swift function or initializer declaration declares
+    ('init(from decoder: Decoder)' -> 'init(from:)'; DECLARATION_HEAD_RE), '' for any other
+    query. A parameter's label is the first of the names written before its colon ('_ tableView:
+    UITableView' is '_'), and a parameter that is no 'name: Type' makes the query no declaration
+    ('init(x)', as a call writes it)."""
+    head = DECLARATION_HEAD_RE.match(query)
+    if not head:
+        return ""
+    opening = head.end() - 1
+    depth, closing = 0, -1
+    for i in range(opening, len(query)):
+        depth += {"(": 1, ")": -1}.get(query[i], 0)
+        if depth == 0:
+            closing = i
+            break
+    if closing < 0:
+        return ""
+    tail = DECLARATION_TAIL_RE.match(query, closing + 1)
+    end = (result_type_end(query, tail.end()) if tail.group(1) else tail.end()) if tail else -1
+    if end < 0 or query[end:].strip():
+        return ""
+    labels = []
+    for parameter in split_arguments(query[opening + 1:closing]):
+        label = PARAMETER_TWO_NAMES_RE.match(parameter) or PARAMETER_ONE_NAME_RE.match(parameter)
+        if not label:
+            return ""
+        labels.append(label.group(1))
+    return f"{head.group(1) or head.group(2)}(" + "".join(f"{label}:" for label in labels) + ")"
+
+
+def type_directories(name: str, filters: List[str]) -> List[str]:
+    """The directories of the types whose api_name is name, case and all (a type's members
+    are in the directory named as its file, without '.md': 'documentation/UIKit/uiimage/'),
+    at most CALL_TYPES_MAX of a size a filter value can have, the most linked first
+    (importance: a framework's own 'Label' before a nested one, of a collection or an error
+    type), then those closest to their framework's root, within the filters."""
+    params = {"limit": SYMBOL_CANDIDATES, "attributesToRetrieve": ["api_name", "file_path", IMPORTANCE_FIELD],
+              "distinct": "file_path", "filter": " AND ".join(filters + [api_name_filter(name), TYPE_KINDS_FILTER])}
+    pages = [hit for hit in safe_search(name, params).get("hits", []) if hit.get("api_name") == name]
+    pages.sort(key=lambda hit: (-importance(hit), str(hit.get("file_path", "")).count("/")))
+    directories = [str(hit.get("file_path", ""))[:-3] + "/" for hit in pages if str(hit.get("file_path", "")).endswith(".md")]
+    return [path for path in directories if filter_value_bytes(path) <= MAX_FILTER_VALUE_BYTES][:CALL_TYPES_MAX]
+
+
+def call_relevance(hit: Dict[str, Any], directories: List[str], member: str, labels: List[str]) -> float:
+    """The relevance of a page a call names, else 0.0. A page named for the call (the
+    member's, or an initializer's, api_name) directly under one of the type's directories
+    (type_directories; a directory may end in a hash: 'uitableviewdiffabledatasource-2euir'), titled with
+    the call's labels ('init(systemName:)' for 'UIImage(systemName: "star")', a failable
+    'init?(string:)' as 'init(string:)') is a full match (CALL_RELEVANCE). One whose labels
+    hold the call's in order scores below it (CALL_LABELS_RELEVANCE: 'Color(red:green:blue:)'
+    -> 'init(_:red:green:blue:opacity:)'; an initializer, by the number of labels more)."""
+    name = member or "init"
+    if hit.get("api_name") != name or str(hit.get("file_path", "")).rsplit("/", 1)[0] + "/" not in directories:
+        return 0.0
+    title = FAILABLE_INIT_RE.sub("init", str(hit.get("title", "")))
+    relevance = title_call_relevance(title, name, labels)
+    if relevance == CALL_LABELS_RELEVANCE and not member:
+        extra = len(re.findall(r"(\w+):", title)) - len(labels)
+        return round(CALL_LABELS_RELEVANCE - 0.001 * extra, 6)
+    return relevance
+
+
+def title_call_relevance(title: str, name: str, labels: List[str]) -> float:
+    """The relevance of a page whose title is name's call with the labels: CALL_RELEVANCE for
+    exactly those ('onChange(of:)'), CALL_LABELS_RELEVANCE when its labels hold the call's in
+    order ('onChange(of:initial:_:)'; the arguments the call leaves out have a default),
+    else 0.0."""
+    if title == f"{name}(" + "".join(f"{label}:" for label in labels) + ")":
+        return CALL_RELEVANCE
+    title_labels = iter(re.findall(r"(\w+):", title))
+    if labels and all(any(label == other for other in title_labels) for label in labels):
+        return CALL_LABELS_RELEVANCE
+    return 0.0
+
+
+def bare_call_relevance(hit: Dict[str, Any], name: str, labels: List[str]) -> float:
+    """The relevance of a page of a function called by its name alone (NamedPages.join_bare_call):
+    title_call_relevance of its title. Pages that tie on it go by rank_hits' tie-breaks (a
+    deprecated one after the others, then the more general), as the pages of a name's
+    labels do."""
+    return title_call_relevance(FAILABLE_INIT_RE.sub("init", str(hit.get("title", ""))), name, labels)
+
+
+def singular_relevance(hit: Dict[str, Any]) -> float:
+    """The relevance of a type found by the singular of a plural name ('_singular': the
+    singular and the hit's _rankingScore in the search for it): as the page named so would
+    score for that name, times SINGULAR_FACTOR."""
+    singular, ranking = hit["_singular"]
+    return round(calculate_relevance_score(dict(hit, _rankingScore=ranking), singular, singular) * SINGULAR_FACTOR, 6)
 
 
 def level_types(hits: List[Dict[str, Any]], word: str, query: str) -> None:
@@ -1116,9 +1720,10 @@ def choose_part(hit: Dict[str, Any], query: str, with_content: bool) -> None:
     params: Dict[str, Any] = {"limit": total, "filter": f'file_path = "{escape_filter_value(path, max_length=None)}"',
                               "showRankingScore": True, "attributesToRetrieve": ["chunk_index", "id"]}
     try:
-        parts = safe_search(query, params).get("hits", [])
+        found, found_rest = safe_multi_search([(query, params), (" ".join(words), params)])
+        parts = found.get("hits", [])
         rest = {part.get("chunk_index"): float(part.get("_rankingScore") or 0.0)
-                for part in safe_search(" ".join(words), params).get("hits", [])}
+                for part in found_rest.get("hits", [])}
         if not parts:
             return
         best = max(parts, key=lambda part: (round(float(part.get("_rankingScore") or 0.0), 2),
@@ -1261,6 +1866,13 @@ def summary_text(overview: str, file_path: str, max_chars: int = SUMMARY_CHARS) 
     return UNCLOSED_LINK_RE.sub("", text.rstrip()).rstrip()
 
 
+def heading_words(text: str) -> str:
+    """A heading's text, or the section name asked for, as extract_section compares them: lowercased,
+    with '_' and runs of whitespace as one space (a name of page_sections, 'built_products_dir', is
+    the heading 'BUILT_PRODUCTS_DIR')."""
+    return " ".join(text.lower().replace("_", " ").split())
+
+
 def extract_section(content: str, section_name: str) -> str:
     """A section of a page: the text under its heading, a line of level 2-6 (the '# ' line
     is the page's title: a property named 'parameters' would give its whole page), up to
@@ -1271,12 +1883,26 @@ def extract_section(content: str, section_name: str) -> str:
     '## Topics' its '###' groups, HIG's '## Platform considerations' its '### macOS' and
     '#### …' (every DocC page is in the layout of render version 4, where Apple's content
     headings are at their own level)."""
-    name = re.escape(section_name.replace('_', ' ').title())
-    heading = re.search(rf'^(#{{2,6}})[ \t]*{name}[ \t]*$', content, re.MULTILINE | re.IGNORECASE)
+    wanted = heading_words(section_name)
+    heading = None
+    fence = ""  # the open code block's fence character, "" outside one
+    end = 0
+    for line in content.split("\n"):
+        end += len(line) + 1
+        fence_match = FENCE_RE.match(line)
+        if fence_match:
+            marker = fence_match.group(1)[0]
+            fence = "" if fence == marker else fence or marker
+            continue
+        found = None if fence else HEADING_LINE_RE.match(line)
+        if found and heading_words(found.group(2)) == wanted:
+            heading = found
+            end -= 1
+            break
     if not heading:
         return ""
     level = len(heading.group(1))
-    body = content[heading.end():]
+    body = content[end:]
     stop = re.search(rf'^#{{2,{level}}}\s', body, re.MULTILINE)
     return (body[:stop.start()] if stop else body).strip()
 
@@ -1383,11 +2009,11 @@ def page_title(hit: Dict[str, Any]) -> str:
     return str(hit.get("title") or "") or name or "Untitled"
 
 
-def page_sections(content: str) -> List[str]:
-    """The sections of a page expand_result's sections can name: its headings of level
-    2-6 outside code, lowercased with '_' for spaces (as in 'platform_considerations'),
-    each once, in page order."""
-    names: List[str] = []
+def page_headings(content: str) -> List[Tuple[str, str]]:
+    """The headings of a page of level 2-6 outside code, in page order: each one's text and
+    the section name expand_result's sections takes for it (the text lowercased with '_'
+    for spaces, as in 'platform_considerations')."""
+    headings: List[Tuple[str, str]] = []
     fence = ""  # the open code block's fence character, "" outside one
     for line in content.split("\n"):
         fence_match = FENCE_RE.match(line)
@@ -1397,10 +2023,87 @@ def page_sections(content: str) -> List[str]:
             continue
         heading = None if fence else HEADING_LINE_RE.match(line)
         if heading:
-            name = "_".join(heading.group(2).lower().split())
-            if name not in names:
-                names.append(name)
-    return names
+            headings.append((heading.group(2), "_".join(heading.group(2).lower().split())))
+    return headings
+
+
+def page_sections(content: str) -> List[str]:
+    """The sections of a page expand_result's sections can name: the names of its headings
+    (page_headings), each once, in page order."""
+    return list(dict.fromkeys(name for _, name in page_headings(content)))
+
+
+def split_before_headings(text: str, level: int) -> List[str]:
+    """text cut before each of its headings of exactly this level outside code; the pieces
+    joined with '\\n' are text."""
+    pieces: List[str] = []
+    current: List[str] = []
+    fence = ""  # the open code block's fence character, "" outside one
+    for line in text.split("\n"):
+        fence_match = FENCE_RE.match(line)
+        if fence_match:
+            marker = fence_match.group(1)[0]
+            fence = "" if fence == marker else fence or marker
+        elif not fence and current and line.startswith("#" * level + " "):
+            pieces.append("\n".join(current))
+            current = []
+        current.append(line)
+    pieces.append("\n".join(current))
+    return pieces
+
+
+def section_windows(text: str) -> List[str]:
+    """text in windows, in order, joined with '\\n' they are text: its '##' sections, and
+    those over DISPLAY_WINDOW_BYTES split at their '###' ones, merged while a window stays
+    within DISPLAY_WINDOW_BYTES (a section over it stays whole)."""
+    pieces = [text]
+    for level in (2, 3):
+        pieces = [part for piece in pieces
+                  for part in (split_before_headings(piece, level) if len(piece.encode()) > DISPLAY_WINDOW_BYTES
+                               else [piece])]
+    windows: List[str] = []
+    current: List[str] = []
+    size = 0
+    for piece in pieces:
+        piece_size = len(piece.encode()) + 1
+        if current and size + piece_size > DISPLAY_WINDOW_BYTES:
+            windows.append("\n".join(current))
+            current, size = [], 0
+        current.append(piece)
+        size += piece_size
+    windows.append("\n".join(current))
+    return windows
+
+
+def windowed_content(content: str, query: str, part: bool) -> str:
+    """The content a default (full) result shows. A page of up to twice DISPLAY_WINDOW_BYTES
+    shows whole. A longer one shows the text from the start of its window (section_windows)
+    holding most of the query's words (the first of those that hold as many), cut to
+    DISPLAY_WINDOW_BYTES characters, after a note naming the section and what expand_result
+    reads it with. part: content is one part of a page (a result of a page in several)."""
+    if len(content.encode()) <= 2 * DISPLAY_WINDOW_BYTES:
+        return content
+    windows = section_windows(content)
+    if len(windows) < 2:
+        return content
+    words = [word for word in re.findall(r"\w+", strip_sigils(query).lower()) if word not in QUESTION_STOP_WORDS]
+
+    def matched(window: str) -> int:
+        tokens = set(re.findall(r"\w+", window.lower()))
+        return sum(any(token == word or (len(word) >= TITLE_WORD_MIN and token.startswith(word))
+                       for token in tokens) for word in words)
+
+    best = max(range(len(windows)), key=lambda index: (matched(windows[index]), -index))
+    # A window starts with a heading but the page's first (its title, at the page's start): named, and
+    # expand_result's sections reads it when no other heading of the content is the same
+    first = HEADING_LINE_RE.match(windows[best].split("\n", 1)[0])
+    note = f"[Section {best + 1} of {len(windows)} of this {'part' if part else 'page'}"
+    if first:
+        note += f": {first.group(2)}"
+        if [heading_words(text) for text, _ in page_headings(content)].count(heading_words(first.group(2))) == 1:
+            note += f" (expand_result sections=[\"{'_'.join(first.group(2).lower().split())}\"])"
+    start = sum(len(window) + 1 for window in windows[:best])
+    return f"{note}; expand_result has the whole page]\n\n" + cut_text(content[start:], DISPLAY_WINDOW_BYTES)
 
 
 def link_label(url: str) -> str:
@@ -1436,10 +2139,32 @@ class NamedPages:
       attribute, which Swift's book documents, so 'name attribute' is searched instead;
     - 'Type.member' ('Product.purchase', 'DispatchQueue.main.async'): the member's pages
       under the type (dotted_member_pages; '_dotted' for calculate_relevance_score);
+    - a query that is a framework's name, alone or with a descriptor word
+      (MODULE_DESCRIPTOR_WORDS: 'Vision framework', 'AppIntents'): that framework's module
+      page ('_module' for its relevance: MODULE_RELEVANCE);
+    - a call as written in Swift ('UIImage(systemName:)', 'Int(_:)', 'Array<Int>(repeating:
+      count:)', 'Decodable.init(from:)'): the pages of the type's initializers, or of the
+      member, with those labels (parse_call; '_call', call_relevance);
+    - a plural name of one word ('Swift optionals', 'TipKit tips'): the types named by its
+      singular (singular_word; '_singular', singular_relevance), after a page titled with
+      the plural itself;
     - with a framework (the search's or named), the types named so without their prefix
       ('Button' in UIKit -> UIButton; 'Contacts store' -> CNContactStore, the words
       before the last also in the singular: singular_compound; '_unprefixed',
-      unprefixed_relevance; level_types for a one-word name in lower case).
+      unprefixed_relevance; level_types for a one-word name in lower case); a name typed
+      as words also without a framework, in every one ('table view delegate'), and when the
+      frameworks named have no page by the name ('persistent container');
+    - an identifier typed inside a longer query ('replacement for NavigationView', 'view
+      update cycle layoutSubviews'): the pages whose api_name it is, of any kind, join with
+      a _rankingScore of 0 (join_identifiers; calculate_relevance_score ranks them last
+      among the pages the query names), except a type of another framework when a framework
+      named has a page titled with the name ('HIG TextField': its 'Text fields');
+    - a bare call that leaves out arguments with a default ('onChange(of:)',
+      'tableView(_:cellForRowAt:)'): the pages of that name whose labels hold the call's in
+      order (join_bare_call; '_call');
+    - a framework named that has no page of a type's name, but whose pages link to pages of
+      that name in other frameworks ('SwiftData #Predicate', 'SwiftUI UIView'): those pages
+      (join_linked; '_outside': scored as the name).
 
     hits: the top matches, joined by the pages found; added: what joined them, for the
     results' total; attribute_search: the search run instead, if any."""
@@ -1459,13 +2184,34 @@ class NamedPages:
         self.sigil = sigil_kinds(self.rest)
         self.in_frameworks = self.filters + framework_filter(self.frameworks)
         self.position = {hit.get("file_path"): i for i, hit in enumerate(hits)}
+        self.prefetched: Dict[str, Dict[str, Any]] = {}
 
-    def search(self, query: str, filters: List[str], limit: int = SYMBOL_CANDIDATES) -> List[Dict[str, Any]]:
+    def search_request(self, query: str, filters: List[str],
+                       limit: int = SYMBOL_CANDIDATES) -> Tuple[str, Dict[str, Any]]:
+        """The search (query, params) of search."""
         params = dict(self.search_params, limit=limit)
         params.pop("filter", None)
         if filters:
             params["filter"] = " AND ".join(filters)
-        return list(safe_search(query, params).get("hits", []))
+        return query, params
+
+    def run(self, query: str, params: Dict[str, Any]) -> Dict[str, Any]:
+        """A search's result: the one sent ahead by prefetch, else the search itself."""
+        result = self.prefetched.pop(json.dumps((query, params), sort_keys=True), None)
+        return result if result is not None else safe_search(query, params)
+
+    def prefetch(self, searches: List[Optional[Tuple[str, Dict[str, Any]]]]) -> None:
+        """Send searches that need only the query (none depends on the top matches or on
+        another's result) as one request, so the lookups that run them take their results
+        from it (run): the replies are the same as if each were sent when it is needed.
+        A lookup is None when nothing is to be looked up."""
+        batch = [search for search in searches if search]
+        if len(batch) > 1:
+            for (query, params), result in zip(batch, safe_multi_search(batch)):
+                self.prefetched[json.dumps((query, params), sort_keys=True)] = result
+
+    def search(self, query: str, filters: List[str], limit: int = SYMBOL_CANDIDATES) -> List[Dict[str, Any]]:
+        return list(self.run(*self.search_request(query, filters, limit)).get("hits", []))
 
     def join(self, hit: Dict[str, Any], replace: bool = False) -> bool:
         """Add hit unless its page is there (replace: put it in that page's place);
@@ -1482,6 +2228,17 @@ class NamedPages:
     def join_all(self, window_full: bool) -> None:
         # Words with an '@' spell no name (spelled_name), as words with any other character
         spelled = spelled_name(self.rest)
+        spelled_names = [spelled, singular_compound(self.rest.split())]
+        identifiers = self.typed_identifiers()
+        if spelled and not (self.framework_given or self.frameworks):
+            # A name typed as words ('table view delegate'), no framework given or named:
+            # the pages it spells (join_spelled), the types it names after a prefix
+            # (join_unprefixed below) and the identifiers it holds (join_identifiers) are
+            # all looked up, by the query alone
+            self.prefetch([
+                self.search_request(spelled, self.in_frameworks + [api_name_filter(spelled)]),
+                unprefixed_search(spelled_names, self.in_frameworks, self.search_params),
+                self.identifier_search(identifiers)])
         one_word = bool(re.fullmatch(r"\w+", self.name))
         if one_word and (window_full or self.frameworks):
             self.join_types()
@@ -1494,14 +2251,165 @@ class NamedPages:
             self.attribute_instead()
         for token in list(dict.fromkeys(DOTTED_NAME_RE.findall(self.name)))[:DOTTED_NAMES_MAX]:
             self.join_dotted(token)
+        self.join_call()
+        singular = singular_word(self.name) if not self.sigil else self.name
+        if singular != self.name:
+            self.join_singular(singular)
         if self.framework_given or self.frameworks:
             names = [self.name if one_word else spelled] + ([whole] if self.frameworks else [])
-            names += [singular_compound(self.rest.split()) if spelled else ""]
+            names += [spelled_names[1] if spelled else ""]
             names += [singular_compound(self.query.split()) if self.frameworks and whole else ""]
             # A name written '@Name' asks for the kinds it can be (sigil_kinds), which the
             # pages titled with it may not be: no leveling (level_types)
             self.unprefixed_word = self.name if one_word and not self.sigil else ""
             self.join_unprefixed([name for name in names if name])
+            if self.frameworks and whole and not any(
+                    hit.get("_unprefixed") or hit.get("_spelled") for hit in self.hits):
+                # No page named what the words spell within the frameworks they name: the
+                # name may be one a word of it only looks like the framework's ('persistent
+                # container' is NSPersistentContainer, not a page of the container framework)
+                self.join_unprefixed([whole, singular_compound(self.query.split())], self.filters)
+        elif spelled:
+            # A name typed as words ('table view delegate'), no framework given or named
+            self.join_unprefixed(spelled_names)
+        self.join_module()
+        self.join_identifiers(identifiers)
+        self.join_bare_call()
+        self.join_linked()
+
+    def typed_identifiers(self) -> List[str]:
+        """The words of a query of several words (none written '@Name' or '#Name') that are
+        plainly identifiers (is_identifier), compared without the punctuation around them
+        (NAME_EDGE_CHARS), neither a framework's name ('SwiftUI') nor a platform's."""
+        words = self.query.split()
+        if len(words) < 2 or SIGIL_RE.search(self.query):
+            return []
+        names = framework_keys().names
+        return [word for word in dict.fromkeys(word.strip(NAME_EDGE_CHARS) for word in words)
+                if is_identifier(word) and not names.get(framework_key(word)) and word.lower() not in PLATFORM_NAMES]
+
+    def identifier_search(self, identifiers: List[str]) -> Optional[Tuple[str, Dict[str, Any]]]:
+        """The search (query, params) for the pages whose api_name is one of identifiers
+        (case and all), of any kind, within the search's filters; None without any."""
+        if not identifiers:
+            return None
+        values = ", ".join(f'"{escape_filter_value(name, max_length=None)}"' for name in identifiers)
+        return self.search_request(" ".join(identifiers), self.filters + [f"api_name IN [{values}]"])
+
+    def join_identifiers(self, identifiers: List[str]) -> None:
+        # A name typed among other words ('NavigationView' in 'replacement for
+        # NavigationView') is one word of the query, which Meilisearch matches like any other:
+        # its page can be past the top matches. It joins them with a _rankingScore of 0 (it
+        # matched none of the other words within them), which calculate_relevance_score
+        # ranks last among the pages named so
+        search = self.identifier_search(identifiers)
+        if not search:
+            return
+        joined = False
+        for hit in self.run(*search).get("hits", []):
+            if hit.get("api_name") not in identifiers or hit.get("file_path") in self.position:
+                continue
+            # A type of another framework doesn't join when a framework named has the page for
+            # that name ('HIG TextField' is HIG's 'Text fields', not SwiftUI's TextField)
+            if self.frameworks and hit.get("framework") not in self.frameworks and self.has_titled_page(
+                    str(hit.get("api_name"))):
+                continue
+            hit["_rankingScore"] = 0.0
+            joined = self.join(hit) or joined
+        if joined:
+            self.added.append("the pages named " + " or ".join(f"'{name}'" for name in identifiers))
+
+    def has_titled_page(self, name: str) -> bool:
+        """Whether a page of a framework named is titled with name (titled_with)."""
+        return any(hit.get("framework") in self.frameworks and titled_with(str(hit.get("title", "")), name)
+                   for hit in self.hits)
+
+    def join_bare_call(self) -> None:
+        # 'onChange(of:)', 'tableView(_:cellForRowAt:)': a function called by its name with
+        # the labels of the arguments that have no default. Its pages are titled with more
+        # labels ('onChange(of:initial:_:)'), which Meilisearch finds no better than any
+        # page holding the words, so the pages of that name are searched for apart from the
+        # query (join_call looks only under a type's directory)
+        call = parse_call(self.query)
+        if not call:
+            return
+        name, member, labels = call
+        if member or not labels or not name[:1].islower() or name == "init" or any(
+                hit.get("_call") for hit in self.hits):
+            return
+        words = " ".join(label for label in labels if label != "_") or name
+        joined = False
+        for hit in self.search(words, self.filters + [api_name_filter(name)]):
+            relevance = bare_call_relevance(hit, name, labels)
+            if not relevance:
+                continue
+            if hit.get("file_path") in self.position:
+                hit = self.hits[self.position[hit.get("file_path")]]
+            else:
+                joined = self.join(hit) or joined
+            hit["_call"] = relevance
+        if joined:
+            self.added.append(f"the '{name}' pages with those labels")
+
+    def join_linked(self) -> None:
+        # A framework named ('SwiftData #Predicate', 'SwiftUI UIView') that has no page of
+        # the name asked for ('Predicate' is Foundation's) is not the whole answer: its pages
+        # link to the pages of that name in other frameworks (LINKED_BY_FIELD), which join as
+        # the name (the query's other words don't matter to them: '_outside'). Not when it
+        # has the page (or the page that is that name's in its own words: 'HIG Button' is
+        # HIG's 'Buttons'), nor for a name typed in lower case, which names no type
+        if not self.frameworks or not re.fullmatch(r"\w+", self.name) or self.rest == self.rest.lower():
+            return
+        kinds = self.sigil or TYPE_KINDS
+        name = self.name.lower()
+        if any(hit.get("framework") in self.frameworks and hit.get("kind") in kinds
+               and name in (str(hit.get("api_name", "")).lower(), str(hit.get("_unprefixed", "")).lower())
+               for hit in self.hits) or self.has_titled_page(self.name):
+            return
+        if LINKED_BY_FIELD not in filterable_attributes():
+            # (An index built before the field: no page is found so)
+            return
+        values = ", ".join(f'"{escape_filter_value(value, max_length=None)}"' for value in self.frameworks)
+        kind_filter = kinds_filter(self.sigil) if self.sigil else TYPE_KINDS_FILTER
+        joined = False
+        for hit in self.search(self.name, self.filters + [api_name_filter(self.name), kind_filter,
+                                                         f"{LINKED_BY_FIELD} IN [{values}]"]):
+            if hit.get("framework") not in self.frameworks:
+                hit["_outside"] = self.rest
+                joined = self.join(hit, replace=True) or joined
+        if joined:
+            self.added.append(f"the pages named '{self.name}' that the frameworks named link to")
+
+    def join_module(self) -> None:
+        # The module page is titled with the name's words ('Vision', 'App Intents'), and a
+        # query that holds the name once its framework words are removed
+        # (without_framework_words) compares that title with only the rest ('framework'):
+        # the page gets no title boost and ranks below pages about the name
+        if SIGIL_RE.search(self.query):
+            return
+        words = self.query.split()
+        core = [word for word in words if framework_key(word) not in MODULE_DESCRIPTOR_WORDS]
+        names = framework_keys().names
+        for spelled, bare in ((words, True), (core, False)):
+            key = framework_key("".join(spelled))
+            values = names.get(key, []) if 0 < len(spelled) <= FRAMEWORK_NAME_MAX_WORDS else []
+            if values:
+                break
+        else:
+            return
+        # The values the name is (the value, or its last part: 'MLX-Swift', 'CareKit/CareKit')
+        # as opposed to those it is only the group of ('mlx-swift/MLX'): a page titled with
+        # the name itself ('MLX Swift') stays before the modules of the group
+        named = {value for value in values if framework_key(value.rsplit("/", 1)[-1]) == key}
+        found = False
+        for hit in self.search("", self.filters + framework_filter(values) + ['kind = "module"'], limit=len(values) * 2):
+            full = bare and hit.get("framework") in named
+            hit["_module"] = MODULE_RELEVANCE if full else MODULE_DESCRIBED_RELEVANCE
+            # A bare name goes before the pages it ties with (rank_hits)
+            hit["_leveled"] = full
+            found = self.join(hit, replace=True) or found
+        if found:
+            self.added.append("the module pages of the frameworks named")
 
     def join_types(self) -> None:
         # Meilisearch scores every page with the word as its title alike, in index order:
@@ -1512,6 +2420,45 @@ class NamedPages:
             self.name, self.in_frameworks + [api_name_filter(self.name), kinds])]
         if any(joined):
             self.added.append(f"the {'symbols' if self.sigil else 'types'} named '{self.name}'")
+
+    def join_singular(self, singular: str) -> None:
+        # A plural name ('Swift optionals', 'TipKit tips') can be the plural of a type's name.
+        # Searched apart from the plural: its search doesn't return the pages that hold only
+        # the singular, which the one for the singular scores by their title
+        joined = False
+        for found in self.search(singular, self.in_frameworks + [api_name_filter(singular), TYPE_KINDS_FILTER]):
+            path = found.get("file_path")
+            hit = self.hits[self.position[path]] if path in self.position else found
+            hit["_singular"] = (singular, float(found.get("_rankingScore") or 0.0))
+            joined = self.join(hit) or joined
+        if joined:
+            self.added.append(f"the types named '{singular}'")
+
+    def join_call(self) -> None:
+        # 'UIImage(systemName:)', 'Int(_:)', 'Array<Int>(repeating:count:)', 'Decodable.init(from:)':
+        # Meilisearch matches the type's name and the labels as words, which every page
+        # holding them apart scores alike ('Int(_:)' has no word but 'Int'). So the pages of
+        # that name under the types' directories are searched for, apart from the query
+        call = parse_call(self.query)
+        directories = type_directories(call[0], self.filters) if call else []
+        if not call or not directories:
+            return
+        type_name, member, labels = call
+        starts = " OR ".join(f'file_path STARTS WITH "{escape_filter_value(path, max_length=None)}"'
+                             for path in directories)
+        words = " ".join(label for label in labels if label != "_") or member or "init"
+        joined = False
+        for hit in self.search(words, self.filters + [f"({starts})", api_name_filter(member or "init")]):
+            relevance = call_relevance(hit, directories, member, labels)
+            path = hit.get("file_path")
+            if path in self.position:
+                hit = self.hits[self.position[path]]
+            else:
+                joined = self.join(hit) or joined
+            if relevance:
+                hit["_call"] = relevance
+        if joined:
+            self.added.append(f"the initializers of '{type_name}'" if not member else f"the '{member}' pages of '{type_name}'")
 
     def join_spelled(self, spelled: str, filters: List[str]) -> None:
         # A name typed as words ('vision entitlement services', 'async image') is one word
@@ -1559,11 +2506,12 @@ class NamedPages:
         if joined:
             self.added.append(f"the members '{token}' names")
 
-    def join_unprefixed(self, names: List[str]) -> None:
+    def join_unprefixed(self, names: List[str], filters: Optional[List[str]] = None) -> None:
         # The note names what the joined types matched, in their own spelling ('ContactStore'),
         # not every spelling looked up ('Contactsstore', 'Contactstore')
         matched: List[str] = []
-        for hit in unprefixed_type_pages(names, self.in_frameworks, self.search_params):
+        for hit in unprefixed_type_pages(names, self.in_frameworks if filters is None else filters,
+                                         self.search_params, self.run):
             path = hit.get("file_path")
             spelling = str(hit.get(UNPREFIXED_NAME_FIELD) or hit.get("api_name", ""))
             if path in self.position:
@@ -1575,6 +2523,62 @@ class NamedPages:
         if matched:
             self.added.append("the types named " + " or ".join(f"'{name}'" for name in dict.fromkeys(matched))
                               + " after a prefix")
+
+
+def platform_availability(availability: str, platform: str) -> str:
+    """A page's availability line (scripts/metadata_extractor.py extract_availability: groups
+    of platforms sharing a version, "iOS, iPadOS 16.0+; macOS 13.0+ (deprecated 15.0)") cut
+    to what a search for one platform (lowercase) shows: that platform's entry ("iOS 16.0+"),
+    and the deprecated entries of what is no platform (Swift, DriverKit: "Swift (deprecated
+    4.1)"), which hold on every platform (platform_deprecation).
+    The whole line when the search names no platform, or the page lists none of that name
+    (a page that lists no platforms passes the filter)."""
+    if not platform:
+        return availability
+    entries = []
+    others = []
+    for group in availability.split("; "):
+        match = AVAILABILITY_GROUP_PATTERN.match(group)
+        if match:
+            rest = match.group("rest") or ""
+            names = match.group("names").split(", ")
+            entries += [name + rest for name in names if name.lower() == platform]
+            others += [name + rest for name in names if name.lower() not in PLATFORM_NAMES and "(deprecated" in rest]
+    return "; ".join(entries + others) if entries else availability
+
+
+def availability_marks(availability: str) -> Dict[str, bool]:
+    """Whether each entry of a page's availability line (lowercase name) is marked deprecated."""
+    marks: Dict[str, bool] = {}
+    for group in availability.split("; "):
+        match = AVAILABILITY_GROUP_PATTERN.match(group)
+        if match:
+            deprecated = "(deprecated" in (match.group("rest") or "")
+            for name in match.group("names").split(", "):
+                marks[name.lower()] = marks.get(name.lower(), False) or deprecated
+    return marks
+
+
+def platform_deprecation(hit: Dict[str, Any], platform: str) -> None:
+    """With a search's platform (lowercase), a hit whose availability marks some entries
+    deprecated is deprecated if that platform's entry is marked ('deprecated' in the index
+    is true for a summary, or for every entry marked), so a page deprecated on macOS only
+    shows no label in a search for iOS, and one deprecated on iOS but not on visionOS has one.
+    A page stays as the index has it when it:
+    - has no entry for the platform, or only a deprecation summary and no marks;
+    - has a deprecated entry that is no platform (Swift, DriverKit: 'flatMap(_:)'): that
+      holds on every platform."""
+    availability = str(hit.get("availability") or "")
+    if not platform or "(deprecated" not in availability:
+        return
+    marks = availability_marks(availability)
+    if platform not in marks or not any(marks.values()):
+        return
+    if any(deprecated for name, deprecated in marks.items() if name not in PLATFORM_NAMES):
+        return
+    hit["deprecated"] = marks[platform]
+    if not marks[platform]:
+        hit["deprecation"] = None
 
 
 def part_label(hit: Dict[str, Any]) -> str:
@@ -1756,8 +2760,9 @@ with keep_root_logging():
         # The tool list never changes: no 2026 subscriptions/listen streams (each would hold a
         # connection against uvicorn's limit_concurrency, like a GET stream, and carry nothing)
         subscriptions=False,
-        instructions=f"""Read-only search over a copy of Apple's developer documentation, the Human Interface
-Guidelines, the Swift docs and other Apple open-source documentation, refreshed twice a week.
+        instructions=f"""Read-only search over a copy of Apple's developer documentation (APIs, articles, sample code,
+web-service APIs, Xcode and OS release notes), the Human Interface Guidelines, the App Store guidelines,
+the Swift book, docs.swift.org and Apple's open-source packages (MLX, swift-log, ...), refreshed twice a week.
 No authentication. Rate limit: {RATE_LIMIT_REQUESTS} requests per minute per IP address ({PLATFORM_RATE_LIMIT} for
 the published addresses Claude and ChatGPT call connectors from).""",
     )
@@ -1781,6 +2786,10 @@ def tool(annotations: ToolAnnotations) -> Callable[[_ToolFn], _ToolFn]:
         model.model_config["extra"] = "forbid"
         model.model_rebuild(force=True)
         registered.parameters = model.model_json_schema(by_alias=True)  # additionalProperties: false
+        # Pydantic's generated titles ("Query", "Framework") only repeat the argument names
+        registered.parameters.pop("title", None)
+        for argument in registered.parameters.get("properties", {}).values():
+            argument.pop("title", None)
         return fn
     return register
 
@@ -1807,40 +2816,49 @@ def search_apple_docs(
     summary_mode: bool = False,
     offset: int = 0
 ) -> str:
-    """Search Apple Developer Documentation.
+    """Search Apple's developer documentation (APIs, articles, sample code, web services, release
+    notes), the HIG, the Swift book, docs.swift.org and Apple's open-source packages.
 
-    With summary_mode=true each result is its title, framework, path, link and a short
-    summary instead of its content; expand_result returns a page's full text.
-
-    Returns one result per page. A result from a long page shows which part of it matched
-    (e.g. 'Part 3 of 6'): expand_result with that part reads the page from there.
+    Returns one result per page: title, framework, type, availability, path, link and an excerpt.
+    With summary_mode=true the excerpt is the page's summary (about 125 tokens a result);
+    otherwise each result carries the page's content, so only the results that fit token_budget
+    are shown. A page over 12 KB shows its best-matching section, after a note naming it for
+    expand_result's sections. A result from a very long page names its part ('Part 3 of 6'),
+    which expand_result's part reads from.
 
     Args:
         query: Search query (e.g., 'Button', 'async await', 'NavigationStack', or a question).
-            Wildcards: '*' matches any characters and '?' one character in single-word queries
-            (e.g., 'UIView*', 'UI*Controller', 'Button?'), ignoring case, names in the pattern's
-            case first (unless it is all lowercase). A pattern is matched against the top
-            matches for its literal text and, when it starts with 2+ literal characters, every
-            API name starting with them (the first 10,000 when there are more); the results say
-            when either was cut
-        framework: Only return results from this framework (e.g., 'SwiftUI', 'UIKit', 'CarPlay')
-        strict_framework: Deprecated, no effect (framework always filters); accepted for older clients
-        platform: Filter by platform: 'ios', 'ipados', 'macos', 'mac catalyst', 'tvos', 'watchos',
-            'visionos', or 'all'
-        limit: Number of results (1-20, default: 10)
+            In a single word, '*' matches any characters and '?' one character ('UIView*',
+            'UI*Controller', 'Button?'); '@' or '#' before a name asks for attributes and macros
+            ('@State', '#Preview'); a Swift call ('onChange(of:)') or declaration ('init(from
+            decoder: Decoder)') is searched by its name and argument labels
+        framework: Only results from this framework or documentation set (list_frameworks lists
+            them), ignoring case, spaces and punctuation: 'SwiftUI', 'core location', 'HIG' (Human
+            Interface Guidelines), 'Swift-Book', 'App-Store', 'Swift-Org' (docs.swift.org), a
+            package ('CareKit', 'swift-log') or its module ('CareKit/CareKitUI')
+        strict_framework: Ignored; accepted for older clients
+        platform: Only pages available on this platform: 'ios', 'ipados', 'macos', 'mac catalyst',
+            'tvos', 'watchos', 'visionos', or 'all'. Availability shows that platform's entry, and
+            Deprecated is judged for it (a Swift, DriverKit or summary-only deprecation holds
+            everywhere). Pages that list no OS (Swift book, docs.swift.org, packages, MLX,
+            web-service APIs) are always included
+        limit: Number of results to show (1-20); fewer when they don't fit token_budget
         relevance_threshold: Minimum relevance score (0.0-1.0)
-        token_budget: Response size limit in tokens (1000-25000, default: 5000)
-        summary_mode: Return condensed summaries instead of full content
+        token_budget: Response size limit in tokens (1000-25000)
+        summary_mode: Each result shows a short summary instead of the page's content
         offset: Skip N results for pagination
 
     Returns:
-        Formatted search results, one per page, with relevance scores and documentation content
+        Formatted search results, one per page, with relevance scores
     """
     # Validate connection
     if not ensure_meilisearch_connection():
         raise ToolError("Unable to connect to search backend. Please try again in a moment.")
 
+    # A pasted declaration is searched as the selector it declares
     original_query = query.strip()
+    # A failable initializer ('URL.init?(string:)') is no wildcard
+    query = FAILABLE_INIT_RE.sub("init", declaration_selector(query) or query)
     # '?' is a one-character wildcard only in single-word queries ('Button?');
     # in a multi-word query it's a question mark ('What is NavigationStack?')
     if '?' in query and len(query.split()) > 1:
@@ -1888,16 +2906,18 @@ def search_apple_docs(
     # Build Meilisearch filter
     filters = []
     if framework:
-        filters.append(f'framework = "{escape_filter_value(framework)}"')
+        filters.append(framework_param_filter(framework))
     if platform_filter:
-        filters.append(f'platforms = "{escape_filter_value(platform_filter)}"')
+        # A page that lists no platforms (the Swift book, docs.swift.org, packages) is on every one
+        filters.append(f'(platforms = "{escape_filter_value(platform_filter)}" OR platforms IS EMPTY)')
     if platform_filter and platform_filter not in [name.lower() for name in PLATFORMS]:
         # A platform no page has matches nothing (the reply names the platforms)
         return _build_no_results_response(original_query, framework, platform if platform_filter else "", has_wildcards)
 
     # Search attributes
     attrs = ["title", "framework", "api_name", "overview", "url", "platforms", "kind", "deprecated",
-             "deprecation", "file_path", "chunk_index", "total_chunks"]
+             "deprecation", "file_path", "chunk_index", "total_chunks", "availability", IMPORTANCE_FIELD,
+             INHERITED_FIELD]
     if not summary_mode:
         attrs.append("content")
 
@@ -1905,9 +2925,6 @@ def search_apple_docs(
     search_params = {
         "limit": window,
         "attributesToRetrieve": attrs,
-        "attributesToHighlight": ["title", "api_name"],
-        "highlightPreTag": "**",
-        "highlightPostTag": "**",
         "showRankingScore": True,
         # One hit per file: its best-matching chunk, not every chunk of a long page
         "distinct": "file_path",
@@ -1950,6 +2967,9 @@ def search_apple_docs(
     if not hits:
         return _build_no_results_response(original_query, framework, platform if platform_filter else "", has_wildcards)
 
+    for hit in hits:
+        platform_deprecation(hit, platform_filter)
+
     # Score and filter results (framework is already a hard filter in the
     # search, so strict_framework has nothing left to do). A wildcard match's
     # relevance is how closely its name fits the pattern (wildcard_matches).
@@ -1962,6 +2982,16 @@ def search_apple_docs(
             hit['_relevance'] = calculate_relevance_score(hit, query, original_query)
             if hit.get('_unprefixed'):
                 hit['_relevance'] = max(hit['_relevance'], unprefixed_relevance())
+            if hit.get('_module'):
+                hit['_relevance'] = max(hit['_relevance'], hit['_module'])
+            if hit.get('_call'):
+                hit['_relevance'] = max(hit['_relevance'], hit['_call'])
+            if hit.get('_singular'):
+                hit['_relevance'] = max(hit['_relevance'], singular_relevance(hit))
+            if hit.get('_outside'):
+                # A page of another framework a framework named links to: the name it is, as the
+                # query's rest names it
+                hit['_relevance'] = max(hit['_relevance'], calculate_relevance_score(hit, hit['_outside']))
     level_types(hits, unprefixed_word, query)
     scored_hits = [hit for hit in hits if hit['_relevance'] >= relevance_threshold]
 
@@ -1971,6 +3001,8 @@ def search_apple_docs(
         return _build_no_results_response(original_query, framework, platform if platform_filter else "", has_wildcards)
 
     scored_hits = rank_hits(scored_hits)
+    if not has_wildcards:
+        scored_hits = member_before_type(scored_hits, query, original_query)
     total_text = f"{len(scored_hits)} results"
     names_capped = names_total is not None and names_total > WILDCARD_NAME_LIMIT
     if names_total:
@@ -1999,12 +3031,13 @@ def search_apple_docs(
         for hit in paginated:
             if hit.get("_listed"):
                 hit.update(details.get(str(hit.get("file_path")), {}))
+                platform_deprecation(hit, platform_filter)
 
     # Build output ("Showing" line is filled in once we know what fit the budget)
     output = [f"Search Results: {original_query}", ""]
 
     if framework:
-        output.append(f"Framework: {framework}")
+        output.append(f"Framework: {framework_param_label(framework)}")
     if platform_filter:
         output.append(f"Platform: {platform}")
     if attribute_search:
@@ -2035,9 +3068,11 @@ def search_apple_docs(
         result_lines.append(f"## {rank}. {page_title(hit)} ({int(relevance * 100)}%)")
         # A hit from a long page is one of its parts: expand_result's part reads it
         part = part_label(hit)
+        availability = platform_availability(str(hit.get("availability") or ""), platform_filter)
         result_lines.append(f"Framework: {hit.get('framework', 'Unknown')} | Type: {hit.get('kind', '')}"
                             + (" | Deprecated" if hit.get("deprecated") else "")
-                            + (f" | {part}" if part else ""))
+                            + (f" | {part}" if part else "")
+                            + (f" | Availability: {availability}" if availability else ""))
         if hit.get("file_path"):
             result_lines.append(f"Path: `{hit.get('file_path')}`")
         if hit.get("url"):
@@ -2046,7 +3081,10 @@ def search_apple_docs(
 
         body = ""
         if not summary_mode and hit.get("content"):
-            body = transform_internal_links(hit.get("content", ""), str(hit.get("file_path", "")))
+            # A long page shows the part of it that matches the query (windowed_content); a
+            # wildcard pattern's literal words are the query's
+            body = transform_internal_links(windowed_content(hit.get("content", ""), query, bool(part)),
+                                            str(hit.get("file_path", "")))
         elif hit.get("overview"):
             # Its links as hints, as the content's and the deprecation's
             body = summary_text(str(hit["overview"]), str(hit.get("file_path", "")))
@@ -2091,7 +3129,7 @@ def _build_no_results_response(query: str, framework: str, platform: str, has_wi
     """Build helpful response when no results found."""
     lines = [f"No results found for '{query}'"]
     if framework:
-        lines.append(f"   Framework: {framework}")
+        lines.append(f"   Framework: {framework_param_label(framework)}")
     if platform and platform != "all":
         lines.append(f"   Platform: {platform}")
     lines.append("")
@@ -2108,7 +3146,7 @@ def _build_no_results_response(query: str, framework: str, platform: str, has_wi
         lines.append("   - Use wildcards: Button* or NSTable*")
     if framework:
         names = {name.lower(): name for name in get_framework_counts()}
-        if names and framework.lower() not in names:
+        if names and not any(value.lower() in names for value in framework_values(framework)):
             # A name no page has (no names: the counts are unavailable, so nothing is said)
             close = difflib.get_close_matches(framework.lower(), list(names), n=FRAMEWORK_SUGGESTIONS)
             lines.append(f"   - '{framework}' is not a framework in the index"
@@ -2148,8 +3186,8 @@ def expand_result(
         sections: Specific sections to include (e.g., ['overview', 'declaration']), taken from the
             whole page (part is ignored); a name the page has no section for is reported with
             the names it has
-        framework: Framework to look a symbol up in (e.g., 'SwiftUI'); use it for names that exist
-            in many frameworks, like 'List', 'Text' or 'View'. Ignored for file paths
+        framework: Framework to look a symbol up in, named as in search_apple_docs ('SwiftUI',
+            'CareKit'), for names in many frameworks ('List', 'Text', 'View'). Ignored for file paths
         part: Part of a long page to start from, from 1 (a search result from a long page shows
             its part, e.g. 'Part 3 of 6'); the reply holds it and as many of the next parts as
             fit. Default 0: the whole page if it fits in one response, else from part 1
@@ -2185,7 +3223,7 @@ def expand_result(
             if not match and not sigil and DOTTED_NAME_RE.fullmatch(name):
                 # 'Product.purchase': the member under its type (a dotted title, such as
                 # 'Publishers.Map', is matched above)
-                members = dotted_member_pages(name, [f'framework = "{escape_filter_value(framework)}"']
+                members = dotted_member_pages(name, [framework_param_filter(framework)]
                                               if framework else [], {"attributesToRetrieve": SYMBOL_FIELDS,
                                                                      "distinct": "file_path"})
                 name = name.rsplit(".", 1)[1]
@@ -2265,11 +3303,16 @@ def expand_result(
         content = "\n".join(pieces)
         output = [f"# {page_title(chunks[0])}", ""]
         available = page_sections(content)
+        # Each section's heading as the page writes it ('BUILT_PRODUCTS_DIR', not 'Built_Products_Dir'):
+        # the first of its name, the one extract_section reads
+        written: Dict[str, str] = {}
+        for text, _ in page_headings(content):
+            written.setdefault(heading_words(text), text)
         missing = []
         for section in sections:
             section_content = transform_internal_links(extract_section(content, section), doc_path)
             if section_content:
-                output.append(f"## {section.title()}")
+                output.append(f"## {written.get(heading_words(section), section.title())}")
                 output.append(section_content)
                 output.append("")
             elif "_".join(section.lower().replace("_", " ").split()) not in available:
@@ -2333,13 +3376,13 @@ def expand_result(
     open_world_hint=False,
 ))
 def list_frameworks(query: Annotated[str, Field(max_length=256)] = "") -> str:
-    """List available Apple frameworks with document counts.
+    """List the frameworks and documentation sets (e.g. HIG, Swift-Book, Swift packages) with their page counts.
 
     Args:
-        query: Optional filter to search framework names (e.g., 'UI', 'Core')
+        query: Only names containing this, ignoring case and punctuation (e.g., 'UI', 'swift org')
 
     Returns:
-        Formatted list of frameworks with document counts
+        Formatted list of frameworks with page counts
     """
     # Validate connection first
     if not ensure_meilisearch_connection():
@@ -2350,7 +3393,11 @@ def list_frameworks(query: Annotated[str, Field(max_length=256)] = "") -> str:
         return "No frameworks found. The search index may be rebuilding - please try again in a moment."
 
     if query:
-        filtered = {k: v for k, v in framework_counts.items() if query.lower() in k.lower()}
+        # By the name as typed, or as a query names a framework (letters and digits compared:
+        # 'swift org' is Swift-Org, 'core data' CoreData)
+        query_key = framework_key(query)
+        filtered = {k: v for k, v in framework_counts.items()
+                    if query.lower() in k.lower() or (query_key and query_key in framework_key(k))}
     else:
         filtered = framework_counts
 
@@ -2364,7 +3411,7 @@ def list_frameworks(query: Annotated[str, Field(max_length=256)] = "") -> str:
     output.append("")
 
     for i, (fw, count) in enumerate(sorted_frameworks, 1):
-        output.append(f"   {i:3d}. {fw:<30} ({count:,} docs)")
+        output.append(f"   {i:3d}. {fw:<30} ({count:,} {'page' if count == 1 else 'pages'})")
 
     output.extend(["", "Use: search_apple_docs(query=\"Button\", framework=\"SwiftUI\")"])
     return "\n".join(output)
@@ -2386,7 +3433,7 @@ def get_version() -> str:
     # Check connection status
     connection_ok = ensure_meilisearch_connection()
     counts = get_framework_counts() if connection_ok else {}
-    total_docs = sum(counts.values())
+    total_pages = sum(counts.values())
 
     status = "Connected" if connection_ok and meili_index else "Disconnected"
     if not connection_ok:
@@ -2397,7 +3444,7 @@ def get_version() -> str:
 **Status:**
    Meilisearch: {status}
    Frameworks: {len(counts)}
-   Documents: {total_docs:,}
+   Pages: {total_pages:,}
 
 **Tools:** search_apple_docs, expand_result, list_frameworks, get_version"""
 
@@ -2600,6 +3647,7 @@ async def health_check(request: Request) -> Response:
     total_docs = 0
     has_pending_tasks = False
     framework_count = 0
+    meilisearch_state = "connected"
 
     if meili_index and meili_client:
         try:
@@ -2647,14 +3695,31 @@ async def health_check(request: Request) -> Response:
                 framework_count = len(facets)
             except Exception:
                 framework_count = 0
+        except meilisearch.errors.MeilisearchApiError as e:
+            if e.code == "index_not_found":
+                # It answers without the index (a fresh volume before its first build is
+                # swapped in): degraded, 0 documents
+                logger.warning(f"Failed to get Meilisearch stats: {e}")
+            else:
+                # An error response (5xx, a rejected key) is no answer to rely on
+                logger.warning(f"Meilisearch answers with an error: {e}")
+                meilisearch_state = "error"
+        except (meilisearch.errors.MeilisearchCommunicationError,
+                meilisearch.errors.MeilisearchTimeoutError,
+                requests.RequestException) as e:
+            # Not answering: down, restarting, too slow, or a connection cut mid-response
+            # (a bare requests error, which the client doesn't wrap)
+            logger.warning(f"Meilisearch isn't answering: {e}")
+            meilisearch_state = "unreachable"
         except Exception as e:
             logger.warning(f"Failed to get Meilisearch stats: {e}")
 
-    # Get index metadata
-    metadata = get_index_metadata()
+    # Get index metadata (not from a Meilisearch that isn't answering: it would wait out
+    # its own timeout again, past the container healthcheck's)
+    metadata = get_index_metadata() if meilisearch_state == "connected" else None
 
     # Determine status based on state
-    if not meili_index:
+    if not meili_index or meilisearch_state != "connected":
         status = "unhealthy"
     elif has_pending_tasks:
         status = "indexing"
@@ -2667,7 +3732,7 @@ async def health_check(request: Request) -> Response:
         "status": status,
         "service": "apple-docs-mcp",
         "version": SERVER_VERSION,
-        "meilisearch": "connected" if meili_index else "disconnected",
+        "meilisearch": meilisearch_state if meili_index else "disconnected",
         "frameworks": framework_count,
         "documents": total_docs
     }

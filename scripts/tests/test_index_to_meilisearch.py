@@ -16,6 +16,7 @@ import io
 import json
 import os
 import re
+import sys
 import time
 import unicodedata
 from datetime import datetime, timedelta, timezone
@@ -132,13 +133,21 @@ class FakeIndex:
         return dict(docs[doc_id])
 
     def get_documents(self, parameters: Dict[str, Any]) -> SimpleNamespace:
-        """The documents fetch (POST /documents/fetch), for the only filter the indexer uses"""
+        """The documents fetch (POST /documents/fetch): every document, or the ones without
+        index_gen (the only filter the indexer uses)"""
         self.client.check_up()
-        assert parameters["filter"] == "index_gen NOT EXISTS", parameters
-        if "index_gen" not in self.client.settings[self.uid]["filterableAttributes"]:
-            raise api_error("invalid_document_filter", 400)
-        self.client.older_fetches += 1
-        matching = [doc for doc in self.client.indexes[self.uid].values() if "index_gen" not in doc]
+        flt = parameters.get("filter")
+        assert flt in (None, "index_gen NOT EXISTS"), parameters
+        if flt is None:
+            if self.client.get_documents_error is not None:
+                raise self.client.get_documents_error
+            self.client.listed_fetches += 1
+            matching = list(self.client.indexes[self.uid].values())
+        else:
+            if "index_gen" not in self.client.settings[self.uid]["filterableAttributes"]:
+                raise api_error("invalid_document_filter", 400)
+            self.client.older_fetches += 1
+            matching = [doc for doc in self.client.indexes[self.uid].values() if "index_gen" not in doc]
         offset, limit = parameters.get("offset", 0), parameters.get("limit", 20)
         page = [{field: doc[field] for field in parameters["fields"] if field in doc}
                 for doc in matching[offset:offset + limit]]
@@ -184,6 +193,8 @@ class FakeClient:
         self.crash_outage = 3
         self.health_checks = 0
         self.older_fetches = 0
+        self.listed_fetches = 0
+        self.get_documents_error: Optional[Exception] = None
 
     def check_up(self) -> None:
         if self.outage:
@@ -375,6 +386,11 @@ def write_doc(root: Path, name: str, body: str = "") -> Path:
     path.write_text(f"# {path.stem}\n\n**Framework**: {path.parts[-2]}\n\n{body or 'Some text.'}\n",
                     encoding="utf-8")
     return path
+
+
+def file_hash(path: Path) -> str:
+    """The content hash the indexer records for a file"""
+    return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
 def id_of(name: str) -> str:
@@ -967,7 +983,7 @@ def run_older_indexer(docs_root: Path, client: FakeClient, changed: List[str]) -
             # its ids were made from the path (e.g. swiftui_big_chunk_1), not sha1s
             document["id"] = "legacy_" + re.sub(r"\W", "_", name) + f"_{document.get('chunk_index', 0)}"
             client.indexes[LIVE][document["id"]] = document
-        data[name] = index_to_meilisearch.compute_file_hash(docs_root / name)
+        data[name] = file_hash(docs_root / name)
     hash_file.write_text(json.dumps(data, indent=2))
 
 
@@ -1130,7 +1146,7 @@ def test_older_documents_are_listed_past_one_fetch(corpus: Path, monkeypatch: py
     for name in changed:
         write_doc(corpus, name, "Changed while rolled back.")
     run_older_indexer(corpus, client, changed)
-    monkeypatch.setattr(index_to_meilisearch, "UNSTAMPED_FETCH_LIMIT", 2)
+    monkeypatch.setattr(index_to_meilisearch, "DOCUMENT_FETCH_LIMIT", 2)
     monkeypatch.setenv("DOC_FILE_COUNT", "41")
     client.always_fail = {("indexCreation", BUILD)}
     indexer = make_indexer(corpus, client)
@@ -1497,6 +1513,18 @@ def test_limit_updates_only_its_files_when_no_rebuild_is_due(corpus: Path) -> No
     assert "Changed text" not in client.docs()[id_of("UIKit/thing5.md")]["content"]
 
 
+def test_a_limited_update_does_not_compare_the_live_documents_with_a_partial_graph(corpus: Path) -> None:
+    write_doc(corpus, "SwiftUI/linker.md", "[t](../UIKit/thing19.md)")
+    client = FakeClient()
+    run(corpus, client)
+    assert field_of(client, "UIKit/thing19.md", "imp") == [1001]
+    write_doc(corpus, "SwiftUI/item0.md", "Changed text.")
+    client.reset_log()
+    assert run(corpus, client, limit=5) == 0          # its graph holds 5 files: the link isn't among them
+    assert client.listed_fetches == 0
+    assert field_of(client, "UIKit/thing19.md", "imp") == [1001]
+
+
 # ---------------------------------------------------------------------------
 # Image completeness (DOC_FILE_COUNT)
 # ---------------------------------------------------------------------------
@@ -1702,6 +1730,29 @@ def test_the_delete_waits_for_index_gen_to_be_filterable(corpus: Path) -> None:
     assert "documentation/UIKit/thing7.md" not in client.paths()
 
 
+def test_the_update_after_a_failed_rebuild_leaves_the_settings_that_reindex_alone(corpus: Path) -> None:
+    # A live index of an older indexer lacks a new sortable attribute and ranking rule, which
+    # is why a rebuild is due. When it fails, the update applies in place only what it needs:
+    # those settings would re-index every live document while the index serves (503 on /health)
+    client = FakeClient()
+    run(corpus, client)
+    client.settings[LIVE]["sortableAttributes"].remove("imp")
+    client.settings[LIVE]["rankingRules"] = ["words", "typo", "proximity", "attributeRank", "sort", "wordPosition",
+                                              "exactness"]
+    write_doc(corpus, "SwiftUI/item0.md", "Scraped change.")
+    client.always_fail = {("documentAdditionOrUpdate", BUILD)}
+    client.reset_log()
+    assert run(corpus, client) == 1
+    assert "Scraped change" in client.docs()[id_of("SwiftUI/item0.md")]["content"]
+    assert ("settingsUpdate", LIVE) not in client.enqueued
+    assert "imp" not in client.settings[LIVE]["sortableAttributes"]
+    # the rebuild that follows has them
+    client.always_fail = set()
+    assert run(corpus, client) == 0 and rebuilt(client)
+    assert "imp" in client.settings[LIVE]["sortableAttributes"]
+    assert client.settings[LIVE]["rankingRules"] == INDEX_SETTINGS["rankingRules"]
+
+
 def test_settings_are_applied_to_the_live_index_only_where_they_differ(corpus: Path) -> None:
     client = FakeClient()
     run(corpus, client)
@@ -1751,8 +1802,11 @@ def test_settings_comparison() -> None:
     current["filterableAttributes"].reverse()
     current["sortableAttributes"].sort()
     current["faceting"]["sortFacetValuesBy"] = {"*": "alpha"}
-    current["rankingRules"] = ["words"]
+    current["typoTolerance"] = {"enabled": True}  # a setting of Meilisearch's own the indexer leaves alone
     assert settings_to_update(current, INDEX_SETTINGS) == {}
+    current["rankingRules"] = ["words", "typo", "proximity", "attributeRank", "sort", "wordPosition", "exactness"]
+    assert settings_to_update(current, INDEX_SETTINGS) == {"rankingRules": INDEX_SETTINGS["rankingRules"]}
+    current["rankingRules"] = INDEX_SETTINGS["rankingRules"]
     current["searchableAttributes"].reverse()  # its order is the ranking priority
     assert settings_to_update(current, INDEX_SETTINGS) == {"searchableAttributes": INDEX_SETTINGS["searchableAttributes"]}
     del current["faceting"]
@@ -1851,7 +1905,7 @@ def test_a_file_from_a_stopped_update_is_sent_again_though_reverted(corpus: Path
     let_runs_succeed(client)
     assert run(corpus, client) == 0
     assert "Interim text" not in client.docs()[id_of("SwiftUI/item0.md")]["content"]
-    assert (saved_hashes(corpus) or {})["SwiftUI/item0.md"] == index_to_meilisearch.compute_file_hash(item0)
+    assert (saved_hashes(corpus) or {})["SwiftUI/item0.md"] == file_hash(item0)
     let_runs_succeed(client)
     assert run(corpus, client) == 0 and client.enqueued == [("documentAdditionOrUpdate", META)]
 
@@ -1992,7 +2046,7 @@ def test_bad_files_are_skipped_and_counted_but_the_run_succeeds(corpus: Path) ->
     write_doc(corpus, "Zz/good.md")
 
     real_process: Callable[..., List[Dict[str, Any]]] = index_to_meilisearch.DocumentProcessor.process_document
-    real_hash: Callable[..., str] = MeilisearchIndexer.compute_file_hash
+    real_read: Callable[..., Tuple[str, str]] = MeilisearchIndexer.read_page
 
     def process(self: Any, file_path: str) -> List[Dict[str, Any]]:
         documents = real_process(self, file_path)
@@ -2000,15 +2054,15 @@ def test_bad_files_are_skipped_and_counted_but_the_run_succeeds(corpus: Path) ->
             documents[0]["id"] = "x" * 512
         return documents
 
-    def file_hash(self: Any, file_path: Path) -> str:
+    def read_page(self: Any, file_path: Path) -> Tuple[str, str]:
         if file_path.name == "unreadable.md":
             raise PermissionError(13, "Permission denied")
-        return real_hash(self, file_path)
+        return real_read(self, file_path)
 
     client.reset_log()
     indexer = make_indexer(corpus, client)
     with mock.patch.object(index_to_meilisearch.DocumentProcessor, "process_document", process), \
-            mock.patch.object(MeilisearchIndexer, "compute_file_hash", file_hash):
+            mock.patch.object(MeilisearchIndexer, "read_page", read_page):
         assert indexer.run() == 0
 
     assert indexer.stats["errors"] == 2      # broken.md, unreadable.md
@@ -2039,17 +2093,17 @@ def test_a_file_name_that_is_not_utf8_is_left_out_on_a_strict_stdout(corpus: Pat
     bad = corpus.resolve() / "Zz" / "a\udcff.md"
     real_discover: Callable[..., List[Path]] = MeilisearchIndexer.discover_markdown_files
     real_process: Callable[..., List[Dict[str, Any]]] = index_to_meilisearch.DocumentProcessor.process_document
-    real_hash: Callable[..., str] = MeilisearchIndexer.compute_file_hash
+    real_read: Callable[..., Tuple[str, str]] = MeilisearchIndexer.read_page
 
     def discover(self: Any) -> List[Path]:
         return real_discover(self) + [bad]
 
-    def file_hash(self: Any, file_path: Path) -> str:
+    def read_page(self: Any, file_path: Path) -> Tuple[str, str]:
         if file_path == bad:
             if failing_step == "read":
                 raise PermissionError(13, "Permission denied", str(file_path))
-            return "0" * 64
-        return real_hash(self, file_path)
+            return "0" * 64, ""
+        return real_read(self, file_path)
 
     def process(self: Any, file_path: str) -> List[Dict[str, Any]]:
         if file_path == str(bad):
@@ -2063,7 +2117,7 @@ def test_a_file_name_that_is_not_utf8_is_left_out_on_a_strict_stdout(corpus: Pat
     client = FakeClient()
     indexer = make_indexer(corpus, client)
     with mock.patch.object(MeilisearchIndexer, "discover_markdown_files", discover), \
-            mock.patch.object(MeilisearchIndexer, "compute_file_hash", file_hash), \
+            mock.patch.object(MeilisearchIndexer, "read_page", read_page), \
             mock.patch.object(index_to_meilisearch.DocumentProcessor, "process_document", process), \
             mock.patch.object(index_to_meilisearch, "console", Console(file=strict, width=200)):
         assert indexer.run() == 0
@@ -2083,12 +2137,12 @@ def test_markup_in_a_path_or_error_is_printed_verbatim(corpus: Path, failing_ste
     # run while the file existed, and a "[word]" vanished, so the line named the wrong file
     bad = write_doc(corpus, f"Zz/q[/x]/w[red]{failing_step}.md").resolve()
     real_process: Callable[..., List[Dict[str, Any]]] = index_to_meilisearch.DocumentProcessor.process_document
-    real_hash: Callable[..., str] = MeilisearchIndexer.compute_file_hash
+    real_read: Callable[..., Tuple[str, str]] = MeilisearchIndexer.read_page
 
-    def file_hash(self: Any, file_path: Path) -> str:
+    def read_page(self: Any, file_path: Path) -> Tuple[str, str]:
         if file_path == bad and failing_step == "read":
             raise PermissionError(13, "Permission denied", str(file_path))
-        return real_hash(self, file_path)
+        return real_read(self, file_path)
 
     def process(self: Any, file_path: str) -> List[Dict[str, Any]]:
         documents = real_process(self, file_path)
@@ -2101,7 +2155,7 @@ def test_markup_in_a_path_or_error_is_printed_verbatim(corpus: Path, failing_ste
     out = io.StringIO()
     client = FakeClient()
     indexer = make_indexer(corpus, client)
-    with mock.patch.object(MeilisearchIndexer, "compute_file_hash", file_hash), \
+    with mock.patch.object(MeilisearchIndexer, "read_page", read_page), \
             mock.patch.object(index_to_meilisearch.DocumentProcessor, "process_document", process), \
             mock.patch.object(index_to_meilisearch, "console", Console(file=out, width=1000)):
         assert indexer.run() == 0
@@ -2114,6 +2168,245 @@ def test_markup_in_a_path_or_error_is_printed_verbatim(corpus: Path, failing_ste
     assert indexer.stats["errors" if failing_step != "validate" else "invalid"] == 1
     assert indexer.stats["processed"] == 40
     assert len(saved_hashes(corpus) or {}) == 40
+
+
+# ---------------------------------------------------------------------------
+# Page importance (imp)
+# ---------------------------------------------------------------------------
+
+def link_corpus(root: Path) -> None:
+    """Pages linking to UIKit/uiview/frame.md in the ways links are written"""
+    write_doc(root, "UIKit/uiview.md", "[frame](uiview/frame.md)")                     # its parent: not counted
+    write_doc(root, "UIKit/uiview/frame.md")
+    write_doc(root, "UIKit/uilabel.md", "[frame](uiview/frame.md#discussion)")         # from the framework's directory
+    write_doc(root, "UIKit/uiview/bounds.md", "[frame](frame.md) [self](bounds.md)")   # from the page's directory
+    write_doc(root, "SwiftUI/text.md", "[frame](../UIKit/uiview/frame.md)")             # another framework
+    write_doc(root, "MapKit/map.md", "[frame](../uikit/uiview/frame.md) [again](../UIKit/uiview/frame.md)"
+                                     " [web](https://example.com/frame.md)")             # lower case, twice, a URL
+    write_doc(root, "SPI/pkgA/ModA/page.md", "[frame](../../../UIKit/uiview/frame.md)")   # packages count as frameworks
+    write_doc(root, "SPI/pkgA/ModB/page.md", "[frame](../../../UIKit/uiview/frame.md)")   # ... one per package
+    write_doc(root, "SPI/pkgB/ModA/page.md", "[frame](../../../UIKit/uiview/frame.md)")
+    write_doc(root, "UIKit/uiview/init(_).md")
+    write_doc(root, "UIKit/uicontrol.md", "[init](uiview/init%28_%29-1a4oh.md) [gone](uiview/gone-2ifgd.md)")  # the group's page
+    write_doc(root, "UIKit/lonely.md")
+
+
+def imps(client: FakeClient) -> Dict[str, List[int]]:
+    """The imp of every document of each file, by file_path"""
+    found: Dict[str, List[int]] = {}
+    for document in client.docs().values():
+        found.setdefault(document["file_path"], []).append(document["imp"])
+    return found
+
+
+def test_a_page_has_the_importance_of_the_pages_that_link_to_it(corpus: Path) -> None:
+    link_corpus(corpus)
+    write_doc(corpus, "UIKit/biglinked.md", big_body(4))
+    write_doc(corpus, "SwiftUI/bigsource.md", "[big](../UIKit/biglinked.md)")
+    client = FakeClient()
+    assert run(corpus, client) == 0
+    found = imps(client)
+    # 4 frameworks (SwiftUI, MapKit, SPI/pkgA, SPI/pkgB) * 1000, and 7 pages (not the parent,
+    # not itself, MapKit's two links count once, nor the URL)
+    assert found["documentation/UIKit/uiview/frame.md"] == [4007]
+    assert found["documentation/UIKit/uiview/init(_).md"] == [1]     # an overload no page was written for
+    assert found["documentation/UIKit/lonely.md"] == [0]
+    assert found["documentation/SwiftUI/text.md"] == [0]
+    # every chunk of a long page carries it
+    assert len(found["documentation/UIKit/biglinked.md"]) > 1
+    assert set(found["documentation/UIKit/biglinked.md"]) == {1001}
+    assert client.settings[LIVE]["rankingRules"][-1] == "imp:desc" and "imp" in client.settings[LIVE]["sortableAttributes"]
+
+
+def test_an_update_gives_a_new_page_the_importance_from_the_whole_graph(corpus: Path) -> None:
+    # Pages that link to it already exist, unchanged: only the new file is sent, with the
+    # imp of the graph of every file, or it would rank last among its equals until the
+    # next rebuild
+    write_doc(corpus, "UIKit/linker.md", "[new](newpage.md)")
+    write_doc(corpus, "SwiftUI/linker.md", "[new](../UIKit/newpage.md)")
+    client = FakeClient()
+    assert run(corpus, client) == 0
+    write_doc(corpus, "UIKit/newpage.md")
+    client.reset_log()
+    assert run(corpus, client) == 0 and not rebuilt(client)
+    assert imps(client)["documentation/UIKit/newpage.md"] == [1002]
+    # The pages it links to (none here) keep the imp they were sent with
+    assert imps(client)["documentation/UIKit/linker.md"] == [0]
+
+
+def test_link_resolution_matches_the_servers_hints(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    # A page's importance counts the pages that link to it by the rules of the server's
+    # link hints (mcp-server/apple_docs_mcp.py link_hints): they must not drift apart
+    mcp_server = str(Path(__file__).resolve().parents[2] / "mcp-server")
+    monkeypatch.setattr(sys, "path", sys.path + [mcp_server])  # last: its scripts/ must not hide ours
+    server = pytest.importorskip("apple_docs_mcp")
+    files = ["SwiftUI/button.md", "SwiftUI/togglestyle/button.md", "SwiftUI/togglestyle/makebody-configuration.md",
+             "Swift/equatable.md", "SwiftUI/text/init(_).md", "SwiftUI/text.md", "SPI/pkg/Mod/page.md",
+             "SPI/pkg/Mod/sibling.md"]
+    for name in files:
+        write_doc(tmp_path / "documentation", name)
+    monkeypatch.setattr(server, "DOCUMENTATION_PATH", str(tmp_path / "documentation"))
+    graph = index_to_meilisearch.LinkGraph(files)
+    toggle = "SwiftUI/togglestyle/makebody-configuration.md"
+    cases = [(toggle, "button.md"), (toggle, "./button.md"), (toggle, "../button.md"),
+             (toggle, "../../Swift/equatable.md#x"), (toggle, "../../swift/equatable.md"),
+             (toggle, "../swift/equatable.md"), (toggle, "missing.md"),
+             ("SwiftUI/text.md", "text/init%28_%29-1a4oh.md"), ("SwiftUI/text.md", "text/font%28_%29-1a4oh.md"),
+             ("SPI/pkg/Mod/page.md", "sibling.md"), ("SPI/pkg/Mod/page.md", "./sibling.md")]
+    for page, dest in cases:
+        hint = server.transform_internal_links(f"[x]({dest})", f"documentation/{page}")
+        expected = hint.partition("-> expand_result: documentation/")[2].rstrip(")") or None
+        assert graph.resolve(dest.partition("#")[0], page) == expected, (page, dest, hint)  # (add drops a #fragment)
+
+
+# ---------------------------------------------------------------------------
+# What a document takes from the other pages: linked_by, a module page's platforms
+# ---------------------------------------------------------------------------
+
+def write_page(root: Path, name: str, text: str) -> Path:
+    path = root / name
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(text, encoding="utf-8")
+    return path
+
+
+def field_of(client: FakeClient, name: str, field: str) -> List[Any]:
+    """The field of every document of a file (the key doesn't hold it: None)"""
+    return [document.get(field) for document in client.docs().values()
+            if document["file_path"] == f"documentation/{name}"]
+
+
+def test_a_page_lists_the_frameworks_whose_pages_link_to_it(corpus: Path) -> None:
+    write_doc(corpus, "UIKit/predicate.md", "The struct.")
+    write_doc(corpus, "UIKit/predicate(_).md", "The macro, which nothing links to.")
+    write_doc(corpus, "UIKit/predicate/evaluate.md")
+    write_doc(corpus, "UIKit/big.md", big_body(3))
+    write_doc(corpus, "SwiftUI/a.md", "[p](../UIKit/predicate.md) [m](../UIKit/predicate/evaluate.md) [b](../UIKit/big.md)")
+    write_doc(corpus, "UIKit/own.md", "[p](predicate.md)")                    # its own framework: not a link from another
+    # A package's value is its module's, from its front matter ('SPI/pkg' is one unit, for imp)
+    write_page(corpus, "SPI/pkg/Mod/page.md",
+               "---\nframework: pkg/Mod\n---\n\n# page\n\n[p](../../../UIKit/predicate.md) [b](../../../UIKit/big.md)\n")
+    client = FakeClient()
+    assert run(corpus, client) == 0
+    assert field_of(client, "UIKit/predicate.md", "linked_by") == [["SwiftUI", "pkg/Mod"]]
+    assert field_of(client, "UIKit/predicate(_).md", "linked_by") == [["SwiftUI", "pkg/Mod"]]   # the name's pages share them
+    assert field_of(client, "UIKit/predicate/evaluate.md", "linked_by") == [["SwiftUI"]]        # a member: its own
+    assert set(map(tuple, field_of(client, "UIKit/big.md", "linked_by"))) == {("SwiftUI", "pkg/Mod")} and len(
+        field_of(client, "UIKit/big.md", "linked_by")) > 1                                      # every chunk
+    assert field_of(client, "UIKit/own.md", "linked_by") == [None]                              # no link: no field
+    assert "linked_by" in client.settings[LIVE]["filterableAttributes"]
+
+
+def test_a_page_without_an_availability_list_takes_its_module_pages_platforms(corpus: Path) -> None:
+    write_page(corpus, "UIKit/UIKit.md", "# UIKit\n\n**Framework**: UIKit  \n**Kind**: module\n\n"
+                                          "**Availability**:\n- iOS 2.0+\n- Mac Catalyst 13.0+\n- Xcode 1.0+\n")
+    write_page(corpus, "UIKit/article.md", "# Replacing UIWebView\n\nUse WKWebView on macOS and tvOS too.\n")
+    write_page(corpus, "UIKit/listed.md", "# listed\n\n**Availability**:\n- tvOS 9.0+\n\n## Declaration\n")
+    write_page(corpus, "SwiftUI/SwiftUI.md", "# SwiftUI\n\n**Kind**: module\n")             # a module page without a list
+    write_page(corpus, "SwiftUI/article.md", "# An article\n\nFor iOS.\n")
+    write_page(corpus, "Lonely/article.md", "# Alone\n\nFor macOS.\n")                       # no module page
+    # A landing page with no Kind line (Kernel's has a Framework role, visionOS's no role), named like its directory
+    write_page(corpus, "Kernel/Kernel.md", "# Kernel\n\n**Role**: Framework\n\n**Availability**:\n- macOS 10.0+\n")
+    write_page(corpus, "Kernel/driver.md", "# A driver\n")
+    write_page(corpus, "visionOS/visionOS.md", "# visionOS\n\n**Availability**:\n- visionOS 1.0+\n")
+    write_page(corpus, "visionOS/app.md", "# An app\n")
+    client = FakeClient()
+    assert run(corpus, client) == 0
+    assert field_of(client, "UIKit/article.md", "platforms") == [["Mac Catalyst", "iOS"]]
+    assert field_of(client, "UIKit/listed.md", "platforms") == [["tvOS"]]
+    assert field_of(client, "SwiftUI/article.md", "platforms") == [[]]
+    assert field_of(client, "Lonely/article.md", "platforms") == [[]]
+    assert field_of(client, "Kernel/driver.md", "platforms") == [["macOS"]]
+    assert field_of(client, "visionOS/app.md", "platforms") == [["visionOS"]]
+    assert field_of(client, "Kernel/Kernel.md", "kind") == ["module"]
+
+
+def test_an_update_sends_again_the_unchanged_pages_whose_derived_fields_changed(corpus: Path) -> None:
+    write_page(corpus, "Kit/Kit.md", "# Kit\n\n**Kind**: module\n\n**Availability**:\n- iOS 2.0+\n")
+    write_page(corpus, "Kit/article.md", "# An article\n")
+    client = FakeClient()
+    assert run(corpus, client) == 0
+    # A new page links to an unchanged one, and another's module page gains a platform
+    write_doc(corpus, "SwiftUI/linker.md", "[t](../UIKit/thing3.md)")
+    write_page(corpus, "Kit/Kit.md", "# Kit\n\n**Kind**: module\n\n**Availability**:\n- iOS 2.0+\n- macOS 10.0+\n")
+    client.reset_log()
+    assert run(corpus, client) == 0 and not rebuilt(client)
+    assert field_of(client, "UIKit/thing3.md", "imp") == [1001]
+    assert field_of(client, "UIKit/thing3.md", "linked_by") == [["SwiftUI"]]
+    assert field_of(client, "Kit/article.md", "platforms") == [["iOS", "macOS"]]
+    assert field_of(client, "UIKit/thing4.md", "imp") == [0]
+    # Sent again, so the old documents are swept; the hash file still has each file's hash
+    assert len(client.docs()) == 43 and saved_hashes(corpus)["Kit/article.md"] == file_hash(corpus / "Kit" / "article.md")
+    # The next start finds nothing to send, and queues no task on the live index
+    client.reset_log()
+    reads = client.listed_fetches
+    assert run(corpus, client) == 0
+    assert client.enqueued == [("documentAdditionOrUpdate", META)] and client.listed_fetches == reads + 1
+
+
+def test_the_comparison_runs_only_on_an_update(corpus: Path) -> None:
+    client = FakeClient()
+    assert run(corpus, client) == 0                      # a fresh volume
+    assert run(corpus, client, dry_run=True) == 0
+    assert run(corpus, client, force=True) == 0          # a rebuild
+    write_doc(corpus, "SwiftUI/item0.md", "Changed.")
+    run(corpus, client, now=client.clock + timedelta(days=7))    # the weekly rebuild
+    assert client.listed_fetches == 0
+    client.reset_log()
+    assert run(corpus, client) == 0 and client.listed_fetches == 1
+
+
+def test_a_failed_comparison_does_not_stop_the_update(corpus: Path, capsys: pytest.CaptureFixture[str]) -> None:
+    client = FakeClient()
+    run(corpus, client)
+    write_doc(corpus, "SwiftUI/item0.md", "Changed.")
+    client.get_documents_error = MeilisearchCommunicationError("Connection refused")
+    capsys.readouterr()
+    assert run(corpus, client) == 0
+    assert "Could not compare the live documents" in normalized_output(capsys)
+    assert field_of(client, "SwiftUI/item0.md", "content")[0].endswith("Changed.\n")
+
+
+def test_a_comparison_notes_that_the_index_changed_under_its_reads(
+        corpus: Path, monkeypatch: pytest.MonkeyPatch, capsys: pytest.CaptureFixture[str]) -> None:
+    client = FakeClient()
+    run(corpus, client)
+    monkeypatch.setattr(index_to_meilisearch, "DOCUMENT_FETCH_LIMIT", 15)
+    docs = client.docs()
+    fetch = FakeIndex.get_documents
+
+    def fetch_then_delete(self: FakeIndex, parameters: Dict[str, Any]) -> SimpleNamespace:
+        result = fetch(self, parameters)
+        docs.pop(next(iter(docs)), None)    # a delete between two reads
+        return result
+
+    monkeypatch.setattr(FakeIndex, "get_documents", fetch_then_delete)
+    capsys.readouterr()
+    assert run(corpus, client) == 0
+    assert "changed while its documents were read" in normalized_output(capsys)
+
+
+@pytest.mark.parametrize("recorded, lacks, drifts", [(PROCESSOR_VERSION - 1, None, False),
+                                                      (PROCESSOR_VERSION, "linked_by", False),
+                                                      (PROCESSOR_VERSION, None, True)])
+def test_a_field_is_compared_only_where_the_live_documents_hold_it(
+        corpus: Path, recorded: int, lacks: Optional[str], drifts: bool) -> None:
+    # Documents of another processor version, or an index whose settings lack the field, differ
+    # in it from every file: that is a rebuild's job, not a re-send of them all. (index_or_rebuild
+    # only gets here when neither holds, as rebuild_reason fires first; the check is the
+    # comparison's own, so it is called directly.) Only linked_by differs, so the field that
+    # isn't listed is the only reason for no file.
+    client = FakeClient()
+    run(corpus, client)
+    if lacks:
+        client.settings[LIVE]["filterableAttributes"].remove(lacks)
+    for document in client.docs().values():
+        document["linked_by"] = ["X"]
+    indexer = make_indexer(corpus, client)
+    files = indexer.discover_markdown_files()
+    hashes = indexer.hash_files(files)
+    found = indexer.drifted_files({"processor_version": recorded}, client.index(LIVE).get_settings(), hashes, [])
+    assert len(found) == (len(files) if drifts else 0)
 
 
 def test_dry_run_validates_without_meilisearch(docs_root: Path) -> None:
