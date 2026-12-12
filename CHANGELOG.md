@@ -1,10 +1,10 @@
 # Changelog
 
-Release notes for the xdocs MCP server (`mcp-server/`), its indexer and its deployment, newest first. Versions are `SERVER_VERSION` in `mcp-server/apple_docs_mcp.py`; up to 3.7.0, most releases are also a commit titled `MCP server <version>: …` (`git log --grep '^MCP server'`). The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
+Release notes for the xdocs MCP server (`mcp-server/`), its indexer and its deployment, newest first. Versions are `SERVER_VERSION` in `mcp-server/apple_docs_mcp.py`; most releases are also a commit titled `MCP server <version>: …` (`git log --grep '^MCP server'`). The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
-## [Unreleased] - 3.8.0
+## [3.8.0] - 2026-12-12
 
-Not deployed yet. `PROCESSOR_VERSION` 6: the first start after the deploy rebuilds the index by swap.
+`PROCESSOR_VERSION` 6: the first start after the deploy rebuilt the index by swap, about 28 minutes after the container started (407,953 documents); the old index served meanwhile. On production, the golden, dev, holdout and gut-check sets rank every query as the local runs did.
 
 ### Search
 - A query naming a framework ("Vision framework") also returns its module page.
@@ -17,7 +17,7 @@ Not deployed yet. `PROCESSOR_VERSION` 6: the first start after the deploy rebuil
 - Spoken type names ("table view delegate") are looked up in all frameworks, also when a named framework has none ("persistent container" → `NSPersistentContainer`).
 - Title words split after an acronym: "document picker" matches `UIDocumentPickerViewController`.
 - An identifier inside a longer query ("replacement for NavigationView") is looked up by `api_name` and scores as a full name match; a platform name ("watchOS") doesn't count. Skipped when a named framework has a page titled with it ("HIG TextField" → HIG's "Text fields").
-- A member typed after its type ("UIImageView contentMode") ranks before the type.
+- A member typed after its type ("AsyncImagePhase failure") ranks before the type, when the type's own member of that name is in the results.
 - A named framework with no page of the name also returns the outside pages its docs link to, through `linked_by` ("SwiftData #Predicate" → Foundation's `#Predicate`). Off on an index without the field.
 - Deprecated pages get no title-words boost, so "How do I schedule a local notification?" no longer ranks `UILocalNotification` second. Naming one still boosts it.
 - Ties are ordered by page importance (`imp`). Package copies ("Inherited from…") are hidden when the original is in the results.
