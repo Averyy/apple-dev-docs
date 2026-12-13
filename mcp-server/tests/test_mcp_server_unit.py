@@ -3199,6 +3199,66 @@ class TestNamedIdentifiers(ToolTestCase):
         # Only a member the rest of the query names
         self.assertEqual(result_titles(search_apple_docs("UIImageView", summary_mode=True))[0], "UIImageView")
 
+    def test_a_member_a_type_inherits_goes_before_it(self) -> None:
+        image = dict(symbol_doc("documentation/UIKit/uiimageview.md", "UIImageView"),
+                     content="UIImageView contentMode", ancestors=[["UIKit/uiview"]])
+        prop = symbol_doc("documentation/UIKit/uiview/contentmode-swift.property.md", "contentMode", kind="property")
+        enum = symbol_doc("documentation/UIKit/uiview/contentmode-swift.enum.md", "ContentMode", kind="enum")
+        button = dict(symbol_doc("documentation/UIKit/uibutton.md", "UIButton"), ancestors=[["UIKit/uiview"]])
+        own = symbol_doc("documentation/UIKit/uibutton/frame.md", "frame", kind="property")
+        inherited = symbol_doc("documentation/UIKit/uiview/frame.md", "frame", kind="property")
+        label = dict(symbol_doc("documentation/UIKit/uilabel.md", "UILabel"), content="UILabel backgroundColor")
+        color = symbol_doc("documentation/UIKit/uiview/backgroundcolor.md", "backgroundColor", kind="property")
+        index = self.use_index([image, enum, prop, button, inherited, own, label, color])
+        result = search_apple_docs("UIImageView contentMode", summary_mode=True)
+        self.assertEqual(result_titles(result)[:3], ["contentMode", "UIImageView", "ContentMode"])
+        self.assertIn("file_path STARTS WITH", json.dumps(index.multi_searches))
+        index.documents.extend(dict(symbol_doc(f"documentation/Kit/{i}.md", f"Article {i}", kind="article", rank=0.1),
+                                    content="UIButton frame") for i in range(apple_docs_mcp.SYMBOL_CANDIDATES))
+        result = search_apple_docs("UIButton frame", summary_mode=True)
+        self.assertEqual(result_titles(result)[:2], ["frame", "UIButton"])
+        self.assertIn(own["file_path"], result)
+        self.assertNotIn(inherited["file_path"], result)
+        index.searches.clear()
+        self.assertEqual(result_titles(search_apple_docs("UILabel backgroundColor", summary_mode=True)), ["UILabel"])
+        self.assertEqual([path for search in index.searches
+                          for path in re.findall(r'file_path STARTS WITH "([^"]+)"', search.get("filter", ""))],
+                         ["documentation/UIKit/uilabel/"])
+
+    def test_an_inherited_member_goes_right_behind_its_type(self) -> None:
+        nested = dict(symbol_doc("documentation/Kit/output/droppedframereplacementpolicy.md",
+                                 "DroppedFrameReplacementPolicy", "Kit", kind="enum"),
+                      content="DroppedFrameReplacementPolicy hashValue example", ancestors=[["Swift/hashable"]])
+        value = symbol_doc("documentation/Swift/hashable/hashvalue.md", "hashValue", "Swift", kind="property")
+        view = dict(symbol_doc("documentation/MapKit/mkmapview.md", "MKMapView", "MapKit"),
+                    content="MKMapView frame", ancestors=[["AppKit/nsview", "UIKit/uiview"]])
+        mac = dict(symbol_doc("documentation/AppKit/nsview/frame.md", "frame", "AppKit", kind="property",
+                              platforms=["macOS"]), imp=1012)
+        ios = dict(symbol_doc("documentation/UIKit/uiview/frame.md", "frame", kind="property",
+                              platforms=["iOS"]), imp=5016)
+        self.use_index([nested, value, view, mac, ios])
+        result = search_apple_docs("DroppedFrameReplacementPolicy hashValue example", summary_mode=True)
+        self.assertEqual(result_titles(result)[:2], ["DroppedFrameReplacementPolicy", "hashValue"])
+        for platform, wanted, other in (("", ios, mac), ("macos", mac, ios)):
+            result = search_apple_docs("MKMapView frame", platform=platform, summary_mode=True)
+            self.assertEqual(result_titles(result)[:2], ["frame", "MKMapView"])
+            self.assertIn(wanted["file_path"], result)
+            self.assertNotIn(other["file_path"], result)
+
+    def test_a_call_or_dotted_name_finds_an_inherited_member(self) -> None:
+        label = dict(symbol_doc("documentation/UIKit/uilabel.md", "UILabel"), ancestors=[["UIKit/uiview"]])
+        init = symbol_doc("documentation/UIKit/uiview/init(frame).md", "init(frame:)", kind="init")
+        image = dict(symbol_doc("documentation/UIKit/uiimageview.md", "UIImageView"),
+                     content="UIImageView.contentMode", ancestors=[["UIKit/uiview"]])
+        prop = symbol_doc("documentation/UIKit/uiview/contentmode.md", "contentMode", kind="property")
+        method = symbol_doc("documentation/UIKit/uiview/layoutifneeded.md", "layoutIfNeeded()", kind="method")
+        index = self.use_index([label, init, image, prop, method])
+        self.assertEqual(result_titles(search_apple_docs("UILabel(frame:)"))[:1], ["init(frame:)"])
+        self.assertEqual(result_titles(search_apple_docs("UIImageView.layoutIfNeeded()"))[:1], ["layoutIfNeeded()"])
+        self.assertEqual(len([s for s in index.searches if "file_path STARTS WITH" in s.get("filter", "")]), 2)
+        self.assertEqual(result_titles(search_apple_docs("UIImageView.contentMode"))[:1], ["contentMode"])
+        self.assertTrue(expand_result("UIImageView.contentMode").startswith("# contentMode\n"))
+
 
 class TestLinkedPages(ToolTestCase):
     """A framework named also brings the pages of the name it links to in other frameworks."""

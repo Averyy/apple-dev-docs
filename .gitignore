@@ -108,3 +108,4 @@ local-tools/
 !documentation/**/
 !documentation/**/*.md
 documentation/**/._*
+.dobby/

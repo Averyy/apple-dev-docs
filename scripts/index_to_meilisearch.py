@@ -45,7 +45,7 @@ sys.path.append(str(Path(__file__).parent.parent))
 
 # Plain names, as document_processor and the tests import them: the script's own directory is
 # on sys.path whenever it runs, and one module name keeps each module loaded once
-from metadata_extractor import MetadataExtractor
+from metadata_extractor import MetadataExtractor, TYPE_KINDS
 from document_processor import DocumentProcessor
 from scripts.utilities.hash_utils import write_text_atomic
 
@@ -95,7 +95,7 @@ TASK_TIMEOUT_MS = 10 * 60 * 1000
 #    a page without an Availability list takes its framework module page's platforms, else
 #    none, not the ones its text names (metadata_extractor extract_platforms); a page whose
 #    Swift or DriverKit entry is deprecated is deprecated (extract_deprecated)
-PROCESSOR_VERSION = 6
+PROCESSOR_VERSION = 7
 
 # The hash file is a flat map of file path -> content hash plus this one key, which no
 # .md path can be: the processor version and the createdAt of the live index the hashes
@@ -190,6 +190,11 @@ IMPORTANCE_ATTRIBUTE = 'imp'
 # link_x's units: a Swift Package Index package is one unit ('SPI/swift-log') and has one value
 # per module ('swift-log/Logging'). 35,005 pairs on 18,410 pages of the 2026-12-11 docs (0.6 MB).
 LINKED_BY_ATTRIBUTE = 'linked_by'
+
+ANCESTORS_ATTRIBUTE = 'ancestors'
+RELATIONSHIPS_HEADING = 'Relationships'
+INHERITS_HEADING = 'Inherits From'
+CONFORMS_HEADING = 'Conforms To'
 
 # The links the server turns into expand_result hints (apple_docs_mcp.py: LOCAL_LINK_RE,
 # URL_SCHEME_RE, DISAMBIGUATION_SUFFIX_RE, link_hints): the graph resolves a link as it does,
@@ -472,6 +477,51 @@ def framework_unit(key: str) -> str:
     return '/'.join(parts[:2]) if parts[0] in GROUPED_DIRECTORIES and len(parts) > 2 else parts[0]
 
 
+def relationship_links(text: str) -> Tuple[List[str], List[str]]:
+    """The local links under Inherits From and Conforms To in a page's Relationships.
+    A package's plain 'Swift.Decodable' or an absolute URL has no local destination."""
+    inherits: List[str] = []
+    conforms: List[str] = []
+    heading = re.search(rf'^## {RELATIONSHIPS_HEADING}[ \t]*$', text, re.MULTILINE)
+    if heading:
+        sections = {INHERITS_HEADING: inherits, CONFORMS_HEADING: conforms}
+        items = None
+        for line in text[heading.end():].splitlines():
+            if line.startswith('## '):
+                break
+            if line.startswith('### '):
+                items = sections.get(line[4:].rstrip())
+            elif items is not None and line.startswith('- '):
+                match = LOCAL_LINK_RE.search(line)
+                if match and not URL_SCHEME_RE.match(match.group(2)):
+                    items.append(match.group(2))
+    return inherits, conforms
+
+
+def ancestor_tiers(key: str, links: Dict[str, Tuple[List[str], List[str]]]) -> List[List[str]]:
+    """Resolved page keys in the order the server looks up members (ANCESTORS_ATTRIBUTE)."""
+    seen = {key}
+
+    def unseen(pages: Iterable[str]) -> List[str]:
+        result = []
+        for page in pages:
+            if page not in seen:
+                seen.add(page)
+                result.append(page)
+        return result
+
+    levels = [[key]]
+    while parents := unseen(parent for page in levels[-1] if page in links for parent in links[page][0]):
+        levels.append(parents)
+    protocols = unseen(proto for level in levels for page in level if page in links for proto in links[page][1])
+    for proto in protocols:
+        if proto in links:
+            protocols.extend(unseen(links[proto][0]))
+    if protocols:
+        levels.append(protocols)
+    return [[page[:-3] for page in level] for level in levels[1:]]
+
+
 class LinkGraph:
     """
     The links between the docs' pages, and from them the importance of each (imp).
@@ -642,6 +692,7 @@ class MeilisearchIndexer:
         self.linked_by: Dict[str, List[str]] = {}
         self.module_platforms: Dict[str, List[str]] = {}
         self.inheriting: Dict[str, str] = {}
+        self.ancestors: Dict[str, List[List[str]]] = {}
 
         # Meilisearch's database directory while a rebuild over a live index is building
         # (its free space is checked between batches), else None
@@ -1147,8 +1198,9 @@ class MeilisearchIndexer:
         """
         Content hash of each file, by hash-file key. A file that can't be read is logged,
         counted and left out. The same read gives what a document takes from the other pages:
-        the links between them, which set self.importance and self.linked_by (LinkGraph), and
-        the platforms of the module pages (self.module_platforms, self.inheriting). Every run
+        the links between them, which set self.importance and self.linked_by (LinkGraph),
+        the platforms of the module pages (self.module_platforms, self.inheriting), and
+        where each type page's inherited members are (self.ancestors). Every run
         that sends documents needs them, and one that sends none has already read the files
         for their hashes.
 
@@ -1163,6 +1215,9 @@ class MeilisearchIndexer:
                           lambda key, text: extractor.extract_framework(text, str(self.docs_path / key)))
         module_platforms: Dict[str, Set[str]] = defaultdict(set)
         self.inheriting = {}
+        self.ancestors = {}
+        relations: Dict[str, Tuple[List[str], List[str]]] = {}
+        types: Set[str] = set()
         with Progress(
             SpinnerColumn(),
             TextColumn("[progress.description]{task.description}"),
@@ -1176,6 +1231,12 @@ class MeilisearchIndexer:
                     key = self.relative_key(file_path)
                     hashes[key], text = self.read_page(file_path)
                     graph.add(key, text)
+                    if f'\n## {RELATIONSHIPS_HEADING}' in text:
+                        relations[key] = relationship_links(text)
+                        for group in relations[key]:
+                            group[:] = [page for dest in group if (page := graph.resolve(dest, key)) and page != key]
+                        if extractor.extract_kind(text) in TYPE_KINDS:
+                            types.add(key)
                     listed = extractor.extract_availability_platforms(text)
                     if listed is None:
                         self.inheriting[key] = extractor.extract_framework(text, str(file_path)).lower()
@@ -1185,6 +1246,7 @@ class MeilisearchIndexer:
                     console.print(f"[red]Error reading {escape(printable_path(file_path))}: {escape(str(e))}[/red]")
                     self.stats['errors'] += 1
                 progress.update(task, advance=1)
+        self.ancestors = {key: tiers for key in types if (tiers := ancestor_tiers(key, relations))}
         self.importance = graph.importance()
         self.linked_by = graph.linked_by()
         self.module_platforms = {framework: sorted(platforms) for framework, platforms in module_platforms.items()}
@@ -1193,9 +1255,10 @@ class MeilisearchIndexer:
     def stamp_documents(self, key: str, documents: List[Dict[str, Any]]) -> None:
         """Set on every document of a page (key) what this run gives it besides its file's
         content: index_gen, its importance, the frameworks whose pages link to it (none: no
-        field), and, for a page without an Availability list, its framework's module page's
-        platforms (none: no platform)"""
+        field), a type's ancestor tiers (none: no field), and, for a page without an
+        Availability list, its framework's module page's platforms (none: no platform)"""
         linked_by = self.linked_by.get(key)
+        tiers = self.ancestors.get(key)
         for document in documents:
             if key in self.inheriting:
                 document['platforms'] = self.module_platforms.get(self.inheriting[key], [])
@@ -1203,6 +1266,8 @@ class MeilisearchIndexer:
             document[IMPORTANCE_ATTRIBUTE] = self.importance.get(key, 0)
             if linked_by:
                 document[LINKED_BY_ATTRIBUTE] = list(linked_by)
+            if tiers:
+                document[ANCESTORS_ATTRIBUTE] = [list(tier) for tier in tiers]
 
     def index_files(self, index: Optional[Index], files: List[Path],
                     hashes: Dict[str, str], after_batch: Optional[Callable[[], None]] = None) -> Dict[str, str]:
@@ -1408,21 +1473,22 @@ class MeilisearchIndexer:
                       hashes: Dict[str, str], to_index: List[Path]) -> List[Path]:
         """
         The files, other than to_index, whose live documents differ from what an update
-        would send for them in the fields they take from the other pages: imp, linked_by, and
-        the platforms of a page without an Availability list (its module page's). An update
-        sends only new and changed files, so a page that new pages link to, or whose module
-        page changed its platforms, would keep its old values until the next rebuild; these
-        files are sent again, and the update's add-then-sweep replaces their documents. A
-        run with no such file queues no task: it only reads.
+        would send for them in the fields they take from the other pages: imp, linked_by,
+        the platforms of a page without an Availability list (its module page's) and
+        ancestors. A change to a linking page, a module page or a superclass can change
+        these values while the file itself stays the same. The update's add-then-sweep
+        replaces its documents too. A run with no such file queues no task: it only reads.
 
         A field is compared only when the live documents hold it: they were built by this
-        processor version (the hash file records it) and the live settings list the field.
+        processor version (the hash file records it) and, for an indexed field, the live
+        settings list it.
         Never raises: a read that fails is logged, and the update goes on without these files
         (the next start compares again).
         """
         fields = [field for field in (IMPORTANCE_ATTRIBUTE, LINKED_BY_ATTRIBUTE, 'platforms')
                   if lists_attribute(live_settings, field)]
-        if state.get("processor_version") != PROCESSOR_VERSION or not fields:
+        fields.append(ANCESTORS_ATTRIBUTE)
+        if state.get("processor_version") != PROCESSOR_VERSION:
             return []
         have = {self.relative_key(f) for f in to_index}
         # Each key's file_path, built by prefix: file_path_value's Path parsing of 400K keys was
@@ -1454,6 +1520,9 @@ class MeilisearchIndexer:
                             and sorted(document.get("platforms") or [])
                             != self.module_platforms.get(self.inheriting[key], [])):
                         drifted.setdefault(key, set()).add("platforms")
+                    if (ANCESTORS_ATTRIBUTE in fields
+                            and (document.get(ANCESTORS_ATTRIBUTE) or []) != self.ancestors.get(key, [])):
+                        drifted.setdefault(key, set()).add(ANCESTORS_ATTRIBUTE)
                 if not documents or offset >= total:
                     break
         except (MeilisearchError, ValueError, TypeError) as e:

@@ -8,10 +8,12 @@ services:
     container_name: apple-docs-mcp
     restart: unless-stopped
     ports:
-      # IPv4 only: an IPv6 connection to a published port reaches the container through
-      # docker-proxy from a private gateway address, so its X-Forwarded-For would be trusted
-      # as our proxy's (the rate limiter trusts it only from private addresses)
-      - "0.0.0.0:8001:8000"
+      # Loopback only: the reverse proxy reaches the server over the `web` network
+      # (apple-docs-mcp:8000), so the host port is for checks on the host itself. On a
+      # public address, callers would skip the proxy (and Docker's rules skip UFW). Never
+      # IPv6: docker-proxy would hand the container a private gateway address, whose
+      # X-Forwarded-For the rate limiter trusts as the proxy's
+      - "127.0.0.1:8001:8000"
     networks:
       - web
     # Note: BUILD_TIME, DOCS_UPDATED and DOC_FILE_COUNT are baked into image at build time

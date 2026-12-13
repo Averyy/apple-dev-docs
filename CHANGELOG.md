@@ -2,6 +2,24 @@
 
 Release notes for the xdocs MCP server (`mcp-server/`), its indexer and its deployment, newest first. Versions are `SERVER_VERSION` in `mcp-server/apple_docs_mcp.py`; most releases are also a commit titled `MCP server <version>: …` (`git log --grep '^MCP server'`). The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [3.9.0] - 2026-12-13
+
+`PROCESSOR_VERSION` 7 triggers one rebuild by swap. The old index serves searches until the swap.
+
+### Search
+- A type named with a member it inherits finds the member ("UIImageView contentMode" for UIView's, "NSTextField stringValue" for NSControl's, "VStack frame" for View's). Dotted names (`UIImageView.contentMode`) and calls (`UILabel(frame:)`) work too. `expand_result` also resolves inherited dotted names.
+- Search checks the type's own directory first, then superclasses level by level, then protocols. Within a level it prefers the spelling as typed, then the most linked member. "MKMapView frame" finds UIView's without a platform and NSView's with `platform="macos"`.
+- The member lookup shares the existing multi-search when possible. An index without `ancestors` searches only the type's own directory.
+
+### Indexer
+- The stored `ancestors` field comes from a type's Relationships links. Updates compare it and re-send unchanged files whose tiers changed.
+- A local rebuild took 38 minutes on a loaded Mac (407,953 documents, 0 errors).
+
+### Eval
+- Hand bench (92 type-plus-inherited-member queries), hit@3 / MRR without `platform`: 0.293/0.246 → 0.957/0.921; with `ios` 0.272 → 0.826, `macos` 0.174 → 0.620 (hit@3). No query ranks lower.
+- Golden, dev and holdout: no rank changes on any platform. Gut checks: one change per platform ("hash data with SHA256" puts `hash(data:)` first, `SHA256` second).
+- Requests per search: +0.01 to +0.08.
+
 ## [3.8.0] - 2026-12-12
 
 `PROCESSOR_VERSION` 6: the first start after the deploy rebuilt the index by swap, about 28 minutes after the container started (407,953 documents); the old index served meanwhile. On production, the golden, dev, holdout and gut-check sets rank every query as the local runs did.
@@ -50,6 +68,7 @@ Release notes for the xdocs MCP server (`mcp-server/`), its indexer and its depl
 
 ### Self-hosting
 - An empty `MEILI_SEARCH_KEY` falls back to the master key.
+- Deploy (2026-12-13, after the release commit): port 8001 is published on `127.0.0.1` only (was `0.0.0.0`, reachable from the internet around Caddy, Cloudflare and UFW). Caddy reaches the container over the `web` network.
 
 ### Eval
 - hit@3 / MRR without `platform`, 3.7.0 → 3.8.0: golden 0.912/0.885 → 0.912/0.898, dev 0.763/0.718 → 0.856/0.791, holdout 0.720/0.668 → 0.760/0.737, gut checks 0.751/0.669 → 0.812/0.741.

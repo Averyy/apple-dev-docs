@@ -101,6 +101,7 @@ Query forms:
 - A symbol name: `NavigationStack`, `URLSession`. A name in lower case matches any case (`color` finds `Color`).
 - A framework name in the query searches within it: `SwiftUI Button`, `CareKit OCKTask`, `Metal device` (finds `MTLDevice`)
 - `Type.member`: `Product.purchase`, `DispatchQueue.main.async`
+- Search for a member the type inherits with `UIImageView contentMode` (UIView's `contentMode`) or `UILabel(frame:)`.
 - A call without its default arguments, or a declaration pasted as written: `onChange(of:)`, `product(name:condition:)`, `init(from decoder: Decoder)` (searched as `init(from:)`)
 - Swift attributes and macros: `@State`, `@Model`, `#Preview`
 - Wildcards, in a one-word query: `*` matches any characters, `?` one (`UIView*`, `UI*Controller`, `Button?`). Matching ignores case; names in the pattern's case come first unless it is all lower case.

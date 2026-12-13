@@ -25,7 +25,7 @@ import logging
 import math
 import unicodedata
 from collections import defaultdict
-from typing import Annotated, Callable, Dict, List, NamedTuple, Optional, Any, Tuple, TypeVar
+from typing import Annotated, Callable, Dict, Hashable, List, NamedTuple, Optional, Any, Tuple, TypeVar
 from pathlib import Path
 from urllib.parse import quote, unquote, urlsplit
 
@@ -68,7 +68,7 @@ MEILISEARCH_URL = os.getenv("MEILI_HTTP_ADDR", "http://localhost:7700")
 # An empty MEILI_SEARCH_KEY is unset (docker-compose.yml passes it even when it isn't), so the master key serves
 MEILISEARCH_API_KEY = os.getenv("MEILI_SEARCH_KEY") or os.getenv("MEILI_MASTER_KEY", "")
 INDEX_NAME = "apple-docs"
-SERVER_VERSION = "3.8.0"
+SERVER_VERSION = "3.9.0"
 HTTP_PORT = int(os.getenv("HTTP_PORT", "8000"))
 BUILD_TIME = os.getenv("BUILD_TIME", "unknown")
 DOCS_UPDATED = os.getenv("DOCS_UPDATED", "unknown")
@@ -277,6 +277,7 @@ IMPORTANCE_FIELD = "imp"
 # Index and docs.swift.org, no first-party page), as the indexer finds it from its overview
 # (scripts/metadata_extractor.py: INHERITED_OVERVIEW_PREFIX): its text is the original's
 INHERITED_FIELD = "inherited"
+ANCESTORS_FIELD = "ancestors"
 # A file name ending in a DocC disambiguation suffix ('init(_)-1a4oh.md', 'frame-2ifgd.md'):
 # a symbol's name (no '-': an article's name is words joined by '-', 'init-action-label')
 # and a hash of 4-6 lowercase letters and digits, which holds a digit unless the name is a
@@ -1295,12 +1296,14 @@ def is_package_copy(hit: Dict[str, Any]) -> bool:
 
 def tied_rank(hit: Dict[str, Any]) -> Tuple[Any, ...]:
     """What rank_hits ranks a hit by before the tie-breaks: hits with the same value tie."""
-    return hit.get('_case_rank', 0), hit['_relevance'], bool(hit.get("deprecated")), not hit.get("_leveled")
+    return (hit.get('_case_rank', 0), hit['_relevance'], bool(hit.get("deprecated")),
+            not hit.get("_leveled"), bool(hit.get("_inherited_by")))
 
 
-def prefer_important(hits: List[Dict[str, Any]], group: Callable[[Dict[str, Any]], Optional[str]]) -> List[Dict[str, Any]]:
+def prefer_important(hits: List[Dict[str, Any]],
+                     group: Callable[[Dict[str, Any]], Optional[Hashable]]) -> List[Dict[str, Any]]:
     """The hits (ranked), with the members of each group within a run of equally ranked hits
-    (a '_case_rank', '_relevance', deprecation and '_leveled' alike) ordered by importance,
+    (tied_rank) ordered by importance,
     the most linked first, in the slots those members held. The overloads of one symbol
     (family_importance) go together at their most linked one's importance, in their order
     (the preferred overload first, generality). group gives a hit's group, or None for none;
@@ -1312,7 +1315,7 @@ def prefer_important(hits: List[Dict[str, Any]], group: Callable[[Dict[str, Any]
         while end < len(hits) and tied_rank(hits[end]) == tied_rank(hits[start]):
             end += 1
         run = hits[start:end]
-        slots: Dict[str, List[int]] = {}
+        slots: Dict[Hashable, List[int]] = {}
         for position, hit in enumerate(run):
             name = group(hit)
             if name is not None:
@@ -1336,51 +1339,121 @@ def rank_hits(hits: List[Dict]) -> List[Dict]:
     pattern's case after those that are (its '_case_rank', wildcard_matches). Equally
     relevant hits go a deprecated page after the others (RealityKit's deprecated
     accessibilityLabel after the current ones), then a type level_types raised before the
-    other pages, then the more general page first (generality), then in Meilisearch's order.
+    other pages, then a member joined for a type after it ('_inherited_by'), then the more
+    general page first (generality), then in Meilisearch's order.
 
     A package's copy of an inherited symbol (is_package_copy) is left out when a page that is
     no copy has its title: 'sheet(isPresented:…)' once, not once per package that inherits
     it. A search within the package keeps its copies. Among equally ranked hits, the pages
     with one title go the most linked first (importance: Decodable's 'init(from:)' before
     the 387 others), and the types of one name (the same type in other prefixes) too
-    ('view controller': UIViewController before AUViewController). The importance is not part
-    of the sort key: a hit that is no tie must not move for it."""
+    ('view controller': UIViewController before AUViewController), as do the overloads
+    joined for one type and member name. Importance only breaks ties."""
     ranked = sorted(hits, key=lambda hit: (hit.get('_case_rank', 0), -hit['_relevance'], bool(hit.get("deprecated")),
-                                           not hit.get("_leveled"), *generality(hit)))
+                                           not hit.get("_leveled"), bool(hit.get("_inherited_by")), *generality(hit)))
     originals = {hit.get("title") for hit in ranked if not is_package_copy(hit)}
     ranked = [hit for hit in ranked if not is_package_copy(hit) or hit.get("title") not in originals]
     ranked = prefer_important(ranked, lambda hit: str(hit.get("title")))
-    return prefer_important(ranked, lambda hit: str(hit.get("_unprefixed") or hit.get("api_name") or "").lower()
-                            if hit.get("kind") in TYPE_KINDS else None)
+    ranked = prefer_important(ranked, lambda hit: str(hit.get("_unprefixed") or hit.get("api_name") or "").lower()
+                              if hit.get("kind") in TYPE_KINDS else None)
+    return prefer_important(ranked, lambda hit: (hit["_inherited_by"][0], str(hit.get("api_name", "")).lower())
+                            if hit.get("_inherited_by") else None)
+
+
+def member_tiers(page: Dict) -> List[List[str]]:
+    """The type's own directory, then each tier of ancestors, as filter values.
+    A missing or malformed field gives only the type's own directory."""
+    own = str(page.get("file_path", "")).removesuffix(".md") + "/"
+    tiers = [[own] if filter_value_bytes(own) <= MAX_FILTER_VALUE_BYTES else []]
+    ancestors = page.get(ANCESTORS_FIELD)
+    if isinstance(ancestors, list) and all(isinstance(tier, list) and all(isinstance(key, str) for key in tier)
+                                           for tier in ancestors):
+        for tier in ancestors:
+            paths = [f"documentation/{key}/" for key in tier]
+            tiers.append([path for path in paths if filter_value_bytes(path) <= MAX_FILTER_VALUE_BYTES])
+    return tiers
+
+
+def combined_tiers(pages: List[Dict]) -> List[List[str]]:
+    """All types' own directories together, then all their first ancestors together, and so on."""
+    tiers: List[List[str]] = []
+    for page in pages:
+        for level, paths in enumerate(member_tiers(page)):
+            if level == len(tiers):
+                tiers.append([])
+            tiers[level].extend(paths)
+    return tiers
+
+
+def directory_filter(tiers: List[List[str]]) -> str:
+    paths = dict.fromkeys(path for tier in tiers for path in tier)
+    return " OR ".join(f'file_path STARTS WITH "{escape_filter_value(path, max_length=None)}"' for path in paths)
+
+
+def nearest_members(found: List[Dict], tiers: List[List[str]], member: str) -> List[Dict]:
+    """The matches in the first tier that has any. Under the type any descendant counts,
+    under an ancestor only a direct child does."""
+    candidates = [(hit, str(hit.get("file_path", "")).lower()) for hit in found
+                  if str(hit.get("api_name", "")).lower() == member]
+    for level, tier in enumerate(tiers):
+        paths = tuple(path.lower() for path in tier)
+        if level == 0:
+            matches = [hit for hit, path in candidates if path.startswith(paths)]
+        else:
+            matches = [hit for hit, path in candidates if path.rpartition("/")[0] + "/" in paths]
+        if matches:
+            return matches
+    return []
+
+
+def best_directory(matches: List[Dict], cased: str) -> List[Dict]:
+    """Keep one directory within a tier, even for a class with two superclasses."""
+    if not matches:
+        return []
+    best = family_importance(matches)
+    first = min(matches, key=lambda h: (h.get("api_name") != cased, -best[overload_family(h)], *generality(h)))
+    directory = first["file_path"].rpartition("/")[0]
+    return [hit for hit in matches if hit["file_path"].rpartition("/")[0] == directory]
+
+
+def best_tier_pages(found: List[Dict], tiers: List[List[str]], member: str, cased: str) -> List[Dict]:
+    """The member's pages in the best directory of the nearest matching tier."""
+    return best_directory(nearest_members(found, tiers, member), cased)
+
+
+def named_member(page: Dict, query: str, typed: str) -> Optional[Tuple[str, List[str], str]]:
+    """For a type named by a word, the rest of the query: member, labels and member as typed."""
+    name = str(page.get("api_name", ""))
+    if page.get("kind") in NON_SYMBOL_KINDS or not name or name not in typed or is_platform_name(page):
+        return None
+    rest = strip_sigils(without_framework_words(query, str(page.get("framework", ""))))
+    sigil = sigil_kinds(query)
+    if (sigil and page.get("kind") not in sigil) or named_symbol_boost(page, rest.split(), typed) <= 0:
+        return None
+    other = [word for word in re.findall(r"\w+", rest)
+             if word.lower() not in QUESTION_STOP_WORDS and word.lower() != name.lower()]
+    return (other[0].lower(), [word.lower() for word in other[1:]], other[0]) if other else None
 
 
 def member_before_type(hits: List[Dict], query: str, asked: str = "") -> List[Dict]:
-    """hits (rank_hits' order) where a member a query names after its type goes first: for a
-    type the query names by a word ('Image resizable', 'Task init(priority:operation:)'), when
-    the rest of the query is the name of one of its members (a page under the type's
-    directory) and then labels of that member's title, the member takes the type's place and
-    the type goes right behind it (the member is what is asked for; the type, its context).
-    Only a member that ranks after the type moves."""
+    """Move a member named with its type just ahead of it when the remaining words are
+    labels of the member. Look under the type first, then its ancestors, nearest first.
+    Within a tier prefer the name as typed, then rank order. Only a member that ranks
+    after the type moves."""
     typed = asked.strip() or query
-    sigil = sigil_kinds(query)
     moves = []
     for page in hits[:SYMBOL_CANDIDATES]:
-        name = str(page.get("api_name", ""))
-        if page.get("kind") in NON_SYMBOL_KINDS or not name or name not in typed or is_platform_name(page):
+        named = named_member(page, query, typed)
+        if not named:
             continue
-        rest = strip_sigils(without_framework_words(query, str(page.get("framework", ""))))
-        if (sigil and page.get("kind") not in sigil) or named_symbol_boost(page, rest.split(), typed) <= 0:
-            continue
-        # What the query asks for besides the type: a member's name, then its argument labels
-        other = [word for word in re.findall(r"\w+", rest.lower()) if word not in QUESTION_STOP_WORDS and word != name.lower()]
-        directory = str(page.get("file_path", "")).lower().removesuffix(".md") + "/"
-        for member in hits if other else []:
-            if str(member.get("file_path", "")).lower().startswith(directory) and (
-                    other[0] == str(member.get("api_name", "")).lower()):
-                labels = [label.lower() for label in re.findall(r"(\w+):", str(member.get("title", ""))) if label != "_"]
-                if all(word in labels for word in other[1:]):
-                    moves.append((page, member))
-                    break
+        name, words, cased = named
+        tiers = member_tiers(page)
+        matches = nearest_members(hits, tiers if page.get("kind") in TYPE_KINDS else tiers[:1], name)
+        for member in sorted(matches, key=lambda hit: hit.get("api_name") != cased):
+            labels = [label.lower() for label in re.findall(r"(\w+):", str(member.get("title", ""))) if label != "_"]
+            if all(word in labels for word in words):
+                moves.append((page, member))
+                break
     ranked = list(hits)
     for page, member in moves:
         at = next(i for i, hit in enumerate(ranked) if hit is page)
@@ -1401,7 +1474,25 @@ def parent_name(file_path: str) -> str:
     return KIND_DIRECTORY_SUFFIX_RE.sub("", parts[-2].lower())
 
 
-def dotted_member_pages(token: str, filters: List[str], params: Dict[str, Any]) -> List[Dict[str, Any]]:
+def inherited_dotted_pages(token: str, hits: List[Dict], filters: List[str], params: Dict[str, Any]) -> List[Dict]:
+    """On a miss for this token, look under its type and that type's ancestors.
+    In 'A.B.member' only a B under A can supply the member."""
+    parts = token.split(".")
+    member = parts[-1]
+    pages = [page for page in hits if page.get("kind") in TYPE_KINDS
+             and str(page.get("api_name", "")).lower() == parts[-2].lower()
+             and (len(parts) < 3 or parent_name(page["file_path"]) == parts[-3].lower())]
+    starts = directory_filter(combined_tiers(pages))
+    if not starts:
+        return []
+    flt = " AND ".join(filters + [api_name_filter(member), f"({starts})"])
+    found = safe_search(member, dict(params, filter=flt, limit=SYMBOL_CANDIDATES)).get("hits", [])
+    matches = [hit for page in pages for hit in best_tier_pages(found, member_tiers(page), member.lower(), member)]
+    return [hit for hit in matches if hit.get("api_name") == member] or matches
+
+
+def dotted_member_pages(token: str, filters: List[str], params: Dict[str, Any],
+                        expand: bool = False) -> List[Dict[str, Any]]:
     """The pages a dotted name names ('Product.purchase', 'DispatchQueue.main.async'): the
     pages whose api_name is its last component and whose directory (parent_name) is one
     of the others, from the top SYMBOL_CANDIDATES matches for its components as words,
@@ -1411,17 +1502,23 @@ def dotted_member_pages(token: str, filters: List[str], params: Dict[str, Any]) 
     parts = token.split(".")
     member, parents = parts[-1], {part.lower() for part in parts[:-1]}
     # Only their paths: the pages under a parent are fetched whole by the second search
-    candidates = safe_search(" ".join(parts), {"limit": SYMBOL_CANDIDATES, "attributesToRetrieve": ["file_path"],
-                                               "distinct": "file_path",
-                                               "filter": " AND ".join(filters + [api_name_filter(member)])})
+    query = " ".join(parts)
+    options = {"limit": SYMBOL_CANDIDATES, "attributesToRetrieve": ["file_path"], "distinct": "file_path",
+               "filter": " AND ".join(filters + [api_name_filter(member)])}
+    if expand:
+        candidates, types = safe_multi_search([(query, options), type_search(parts[-2], filters)])
+    else:
+        candidates = safe_search(query, options)
     paths = [str(hit.get("file_path", "")) for hit in candidates.get("hits", [])
              if parent_name(str(hit.get("file_path", ""))) in parents]
     paths = [path for path in paths if filter_value_bytes(path) <= MAX_FILTER_VALUE_BYTES]
-    if not paths:
-        return []
-    values = ", ".join(f'"{escape_filter_value(path, max_length=None)}"' for path in paths)
-    return list(safe_search(member, dict(params, limit=len(paths),
-                                         filter=" AND ".join(filters + [f"file_path IN [{values}]"]))).get("hits", []))
+    if paths:
+        values = ", ".join(f'"{escape_filter_value(path, max_length=None)}"' for path in paths)
+        flt = " AND ".join(filters + [f"file_path IN [{values}]"])
+        members = safe_search(member, dict(params, limit=len(paths), filter=flt)).get("hits", [])
+        if members:
+            return list(members)
+    return inherited_dotted_pages(token, types.get("hits", []), filters, params) if expand else []
 
 
 def unprefixed_search(names: List[str], filters: List[str],
@@ -1606,24 +1703,28 @@ def declaration_selector(query: str) -> str:
     return f"{head.group(1) or head.group(2)}(" + "".join(f"{label}:" for label in labels) + ")"
 
 
-def type_directories(name: str, filters: List[str]) -> List[str]:
-    """The directories of the types whose api_name is name, case and all (a type's members
-    are in the directory named as its file, without '.md': 'documentation/UIKit/uiimage/'),
-    at most CALL_TYPES_MAX of a size a filter value can have, the most linked first
-    (importance: a framework's own 'Label' before a nested one, of a collection or an error
-    type), then those closest to their framework's root, within the filters."""
-    params = {"limit": SYMBOL_CANDIDATES, "attributesToRetrieve": ["api_name", "file_path", IMPORTANCE_FIELD],
-              "distinct": "file_path", "filter": " AND ".join(filters + [api_name_filter(name), TYPE_KINDS_FILTER])}
-    pages = [hit for hit in safe_search(name, params).get("hits", []) if hit.get("api_name") == name]
-    pages.sort(key=lambda hit: (-importance(hit), str(hit.get("file_path", "")).count("/")))
-    directories = [str(hit.get("file_path", ""))[:-3] + "/" for hit in pages if str(hit.get("file_path", "")).endswith(".md")]
-    return [path for path in directories if filter_value_bytes(path) <= MAX_FILTER_VALUE_BYTES][:CALL_TYPES_MAX]
+def type_search(name: str, filters: List[str]) -> Tuple[str, Dict[str, Any]]:
+    """The types of a name and where their inherited members are."""
+    return name, {"limit": SYMBOL_CANDIDATES, "distinct": "file_path",
+                  "attributesToRetrieve": ["api_name", "kind", "file_path", IMPORTANCE_FIELD, ANCESTORS_FIELD],
+                  "filter": " AND ".join(filters + [api_name_filter(name), TYPE_KINDS_FILTER])}
+
+
+def type_pages(name: str, filters: List[str]) -> List[Dict]:
+    """The types a call names, case and all, within the filters. At most CALL_TYPES_MAX
+    with a directory that fits a filter value, the most linked first (importance), then
+    those closest to their framework's root."""
+    pages = [hit for hit in safe_search(*type_search(name, filters)).get("hits", []) if hit.get("api_name") == name
+             and str(hit.get("file_path", "")).endswith(".md")
+             and filter_value_bytes(hit["file_path"][:-3] + "/") <= MAX_FILTER_VALUE_BYTES]
+    pages.sort(key=lambda hit: (-importance(hit), hit["file_path"].count("/")))
+    return pages[:CALL_TYPES_MAX]
 
 
 def call_relevance(hit: Dict[str, Any], directories: List[str], member: str, labels: List[str]) -> float:
     """The relevance of a page a call names, else 0.0. A page named for the call (the
     member's, or an initializer's, api_name) directly under one of the type's directories
-    (type_directories; a directory may end in a hash: 'uitableviewdiffabledatasource-2euir'), titled with
+    (type_pages, a directory may end in a hash: 'uitableviewdiffabledatasource-2euir'), titled with
     the call's labels ('init(systemName:)' for 'UIImage(systemName: "star")', a failable
     'init?(string:)' as 'init(string:)') is a full match (CALL_RELEVANCE). One whose labels
     hold the call's in order scores below it (CALL_LABELS_RELEVANCE: 'Color(red:green:blue:)'
@@ -1689,6 +1790,15 @@ def level_types(hits: List[Dict[str, Any]], word: str, query: str) -> None:
                 id(hit) in titled and hit.get("kind") in TYPE_KINDS):
             hit["_relevance"] = max(float(hit["_relevance"]), best)
             hit["_leveled"] = True
+
+
+def level_inherited(hits: List[Dict[str, Any]]) -> None:
+    """A member joined for several types takes at least the best of their relevances."""
+    by_path = {hit.get("file_path"): hit for hit in hits}
+    for hit in hits:
+        for path in hit.get("_inherited_by") or []:
+            if path in by_path:
+                hit["_relevance"] = max(hit["_relevance"], by_path[path]["_relevance"])
 
 
 def framework_filter(frameworks: List[str]) -> List[str]:
@@ -2120,6 +2230,9 @@ def unprefixed_relevance() -> float:
     return round((1 - TITLE_BOOST_MAX) + UNPREFIXED_NAME_BOOST, 6)
 
 
+MemberWant = Tuple[Dict, str, List[str], str]
+
+
 class NamedPages:
     """The pages a (non-wildcard) query names that its top matches can miss, joined to them.
 
@@ -2139,6 +2252,10 @@ class NamedPages:
       attribute, which Swift's book documents, so 'name attribute' is searched instead;
     - 'Type.member' ('Product.purchase', 'DispatchQueue.main.async'): the member's pages
       under the type (dotted_member_pages; '_dotted' for calculate_relevance_score);
+    - a member the type inherits ('Type member', 'Type.member', a call including an
+      initializer): under the type, then its ancestors nearest first (member_tiers).
+      On an index without the field, only the type's own directory is searched.
+      Only explicit framework and platform filters restrict the ancestor lookup.
     - a query that is a framework's name, alone or with a descriptor word
       (MODULE_DESCRIPTOR_WORDS: 'Vision framework', 'AppIntents'): that framework's module
       page ('_module' for its relevance: MODULE_RELEVANCE);
@@ -2170,8 +2287,9 @@ class NamedPages:
     results' total; attribute_search: the search run instead, if any."""
 
     def __init__(self, hits: List[Dict[str, Any]], query: str, filters: List[str],
-                 search_params: Dict[str, Any], framework_given: bool) -> None:
+                 search_params: Dict[str, Any], framework_given: bool, asked: str = "") -> None:
         self.hits = hits
+        self.asked = asked
         self.query = query
         self.filters = filters
         self.search_params = search_params
@@ -2201,9 +2319,8 @@ class NamedPages:
         return result if result is not None else safe_search(query, params)
 
     def prefetch(self, searches: List[Optional[Tuple[str, Dict[str, Any]]]]) -> None:
-        """Send searches that need only the query (none depends on the top matches or on
-        another's result) as one request, so the lookups that run them take their results
-        from it (run): the replies are the same as if each were sent when it is needed.
+        """Send independent searches as one request. Each lookup takes its result from
+        the batch (run) as if the search were sent when needed.
         A lookup is None when nothing is to be looked up."""
         batch = [search for search in searches if search]
         if len(batch) > 1:
@@ -2230,6 +2347,9 @@ class NamedPages:
         spelled = spelled_name(self.rest)
         spelled_names = [spelled, singular_compound(self.rest.split())]
         identifiers = self.typed_identifiers()
+        wants = self.inherited_wants(set())
+        planned = {id(page) for page in self.hits}
+        inherited = self.inherited_search(wants)
         if spelled and not (self.framework_given or self.frameworks):
             # A name typed as words ('table view delegate'), no framework given or named:
             # the pages it spells (join_spelled), the types it names after a prefix
@@ -2238,7 +2358,9 @@ class NamedPages:
             self.prefetch([
                 self.search_request(spelled, self.in_frameworks + [api_name_filter(spelled)]),
                 unprefixed_search(spelled_names, self.in_frameworks, self.search_params),
-                self.identifier_search(identifiers)])
+                self.identifier_search(identifiers), inherited])
+        else:
+            self.prefetch([self.identifier_search(identifiers), inherited])
         one_word = bool(re.fullmatch(r"\w+", self.name))
         if one_word and (window_full or self.frameworks):
             self.join_types()
@@ -2276,6 +2398,57 @@ class NamedPages:
         self.join_identifiers(identifiers)
         self.join_bare_call()
         self.join_linked()
+        if not self.attribute_search:
+            self.join_inherited(wants, inherited)
+            late = self.inherited_wants(planned)
+            if late:
+                self.join_inherited(late, self.inherited_search(late))
+
+    def inherited_wants(self, planned: set[int]) -> List[MemberWant]:
+        """Types named with a member for which no direct child is already a hit."""
+        if len(self.query.split()) < 2 or self.query == self.query.lower():
+            return []
+        candidates = [page for page in self.hits if id(page) not in planned] if planned else self.hits
+        wants = []
+        for page in candidates[:SYMBOL_CANDIDATES]:
+            if page.get("kind") not in TYPE_KINDS:
+                continue
+            named = named_member(page, self.query, self.asked or self.query)
+            if not named or filter_value_bytes(named[0]) > MAX_FILTER_VALUE_BYTES:
+                continue
+            directory = str(page.get("file_path", "")).lower().removesuffix(".md")
+            if not any(str(hit.get("api_name", "")).lower() == named[0]
+                       and str(hit.get("file_path", "")).lower().rpartition("/")[0] == directory for hit in self.hits):
+                wants.append((page, *named))
+        return wants
+
+    def inherited_search(self, wants: List[MemberWant]) -> Optional[Tuple[str, Dict[str, Any]]]:
+        """One search under all the named types and their ancestors, including own
+        members that may be outside the top matches."""
+        if not wants:
+            return None
+        starts = directory_filter(combined_tiers([page for page, *_ in wants]))
+        if not starts:
+            return None
+        members = sorted({member for _, member, _, _ in wants})
+        names = ", ".join(f'"{escape_filter_value(name, max_length=None)}"' for name in members)
+        return self.search_request(" ".join(members), self.filters + [f"api_name IN [{names}]", f"({starts})"])
+
+    def join_inherited(self, wants: List[MemberWant], search: Optional[Tuple[str, Dict[str, Any]]]) -> None:
+        if not search:
+            return
+        found = self.run(*search).get("hits", [])
+        joined = False
+        for page, member, _, cased in wants:
+            for hit in best_tier_pages(found, member_tiers(page), member, cased):
+                if self.join(hit):
+                    hit["_rankingScore"] = 0.0
+                    joined = True
+                else:
+                    hit = self.hits[self.position[hit["file_path"]]]
+                hit.setdefault("_inherited_by", []).append(page["file_path"])
+        if joined:
+            self.added.append("the members the types named inherit")
 
     def typed_identifiers(self) -> List[str]:
         """The words of a query of several words (none written '@Name' or '#Name') that are
@@ -2329,7 +2502,7 @@ class NamedPages:
         # the labels of the arguments that have no default. Its pages are titled with more
         # labels ('onChange(of:initial:_:)'), which Meilisearch finds no better than any
         # page holding the words, so the pages of that name are searched for apart from the
-        # query (join_call looks only under a type's directory)
+        # query (join_call looks under the type and its ancestors)
         call = parse_call(self.query)
         if not call:
             return
@@ -2440,25 +2613,37 @@ class NamedPages:
         # holding them apart scores alike ('Int(_:)' has no word but 'Int'). So the pages of
         # that name under the types' directories are searched for, apart from the query
         call = parse_call(self.query)
-        directories = type_directories(call[0], self.filters) if call else []
-        if not call or not directories:
+        if not call:
             return
         type_name, member, labels = call
-        starts = " OR ".join(f'file_path STARTS WITH "{escape_filter_value(path, max_length=None)}"'
-                             for path in directories)
-        words = " ".join(label for label in labels if label != "_") or member or "init"
-        joined = False
-        for hit in self.search(words, self.filters + [f"({starts})", api_name_filter(member or "init")]):
-            relevance = call_relevance(hit, directories, member, labels)
-            path = hit.get("file_path")
-            if path in self.position:
-                hit = self.hits[self.position[path]]
-            else:
-                joined = self.join(hit) or joined
-            if relevance:
-                hit["_call"] = relevance
-        if joined:
-            self.added.append(f"the initializers of '{type_name}'" if not member else f"the '{member}' pages of '{type_name}'")
+        tiers = combined_tiers(type_pages(type_name, self.filters))
+        starts = directory_filter(tiers)
+        if not starts:
+            return
+        name = member or "init"
+        words = " ".join(label for label in labels if label != "_") or name
+        found = self.search(words, self.filters + [f"({starts})", api_name_filter(name)])
+        for level, directories in enumerate(tiers):
+            scored = []
+            for hit in found:
+                if relevance := call_relevance(hit, directories, member, labels):
+                    hit["_call"] = relevance
+                    scored.append(hit)
+            if not scored:
+                continue
+            joined = False
+            for hit in best_directory(scored, name):
+                if self.join(hit):
+                    joined = True
+                else:
+                    self.hits[self.position[hit["file_path"]]]["_call"] = hit["_call"]
+            if joined:
+                if level:
+                    self.added.append(f"the '{name}' pages {type_name} inherits")
+                else:
+                    self.added.append(f"the initializers of '{type_name}'" if not member
+                                      else f"the '{member}' pages of '{type_name}'")
+            break
 
     def join_spelled(self, spelled: str, filters: List[str]) -> None:
         # A name typed as words ('vision entitlement services', 'async image') is one word
@@ -2494,7 +2679,10 @@ class NamedPages:
         # ranks alike (Product.PurchaseError before purchase(options:))
         flag = "whole" if self.name.strip() == token else "part"
         joined = False
-        for hit in dotted_member_pages(token, self.in_frameworks, self.search_params):
+        members = dotted_member_pages(token, self.in_frameworks, self.search_params)
+        if not members and not (self.query.startswith(token + "(") and parse_call(self.query)):
+            members = inherited_dotted_pages(token, self.hits, self.filters, self.search_params)
+        for hit in members:
             path = hit.get("file_path")
             if path in self.position:
                 known = self.hits[self.position[path]]
@@ -2918,6 +3106,8 @@ def search_apple_docs(
     attrs = ["title", "framework", "api_name", "overview", "url", "platforms", "kind", "deprecated",
              "deprecation", "file_path", "chunk_index", "total_chunks", "availability", IMPORTANCE_FIELD,
              INHERITED_FIELD]
+    if not has_wildcards and ((len(query.split()) > 1 and query != query.lower()) or DOTTED_NAME_RE.search(query)):
+        attrs.append(ANCESTORS_FIELD)
     if not summary_mode:
         attrs.append("content")
 
@@ -2956,7 +3146,7 @@ def search_apple_docs(
                         seen.add(doc.get("file_path"))
                         hits.append(dict(doc, _listed=True))
         else:
-            named_pages = NamedPages(hits, query, filters, search_params, bool(framework))
+            named_pages = NamedPages(hits, query, filters, search_params, bool(framework), original_query)
             named_pages.join_all(window_full)
             hits, added, attribute_search = named_pages.hits, named_pages.added, named_pages.attribute_search
             unprefixed_word = named_pages.unprefixed_word
@@ -2993,6 +3183,8 @@ def search_apple_docs(
                 # query's rest names it
                 hit['_relevance'] = max(hit['_relevance'], calculate_relevance_score(hit, hit['_outside']))
     level_types(hits, unprefixed_word, query)
+    if not has_wildcards:
+        level_inherited(hits)
     scored_hits = [hit for hit in hits if hit['_relevance'] >= relevance_threshold]
 
     if not scored_hits:
@@ -3225,7 +3417,7 @@ def expand_result(
                 # 'Publishers.Map', is matched above)
                 members = dotted_member_pages(name, [framework_param_filter(framework)]
                                               if framework else [], {"attributesToRetrieve": SYMBOL_FIELDS,
-                                                                     "distinct": "file_path"})
+                                                                     "distinct": "file_path"}, expand=True)
                 name = name.rsplit(".", 1)[1]
                 match = pick_symbol(members, name)
                 if match:

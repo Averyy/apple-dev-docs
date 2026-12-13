@@ -2297,6 +2297,38 @@ def test_a_page_lists_the_frameworks_whose_pages_link_to_it(corpus: Path) -> Non
     assert "linked_by" in client.settings[LIVE]["filterableAttributes"]
 
 
+def test_a_type_page_lists_where_its_inherited_members_are(corpus: Path) -> None:
+    inherits = "**Kind**: class\n\n## Relationships\n### Inherits From\n"
+    write_page(corpus, "UIKit/uiimageview.md", "# UIImageView\n\n" + inherits +
+               "- [UIView](./uiview.md)\n### Conforms To\n- [Hashable](../Swift/hashable.md)\n"
+               "- [Missing](./missing.md)\n\n## See Also\n- [NSView](../AppKit/nsview.md)\n" + big_body(3))
+    write_page(corpus, "UIKit/uiview.md", "# UIView\n\n" + inherits + "- [UIResponder](./uiresponder.md)")
+    write_page(corpus, "UIKit/uiresponder.md", "# UIResponder\n\n" + inherits +
+               "- [NSObject](../ObjectiveC/nsobject.md)")
+    write_doc(corpus, "ObjectiveC/nsobject.md")
+    write_page(corpus, "MapKit/mkmapview.md", "# MKMapView\n\n" + inherits +
+               "- [NSView](../AppKit/nsview.md)\n- [UIView](../UIKit/uiview.md)")
+    write_page(corpus, "AppKit/nsview.md", "# NSView\n\n**Kind**: class")
+    write_page(corpus, "Swift/hashable.md", "# Hashable\n\n**Kind**: protocol\n\n## Relationships\n### Inherits From\n"
+               "- [Equatable](./equatable.md)")
+    write_doc(corpus, "Swift/equatable.md")
+    write_page(corpus, "Kit/a.md", "# A\n\n" + inherits + "- [B](./b.md)")
+    write_page(corpus, "Kit/b.md", "# B\n\n" + inherits + "- [A](./a.md)")
+    write_page(corpus, "Kit/object.md", "# Object\n\n**Kind**: dictionary\n\n## Relationships\n"
+               "### Inherits From\n- [A](./a.md)")
+    write_page(corpus, "SPI/pkg/Mod/item.md", "# Item\n\n" + inherits + "- Swift.Decodable")
+    client = FakeClient()
+    assert run(corpus, client) == 0
+    chunks = field_of(client, "UIKit/uiimageview.md", "ancestors")
+    assert len(chunks) > 1
+    assert chunks == [[["UIKit/uiview"], ["UIKit/uiresponder"], ["ObjectiveC/nsobject"],
+                       ["Swift/hashable", "Swift/equatable"]]] * len(chunks)
+    assert field_of(client, "MapKit/mkmapview.md", "ancestors")[0][0] == ["AppKit/nsview", "UIKit/uiview"]
+    assert field_of(client, "Kit/a.md", "ancestors") == [[["Kit/b"]]]
+    for name in ("Kit/object.md", "AppKit/nsview.md", "SPI/pkg/Mod/item.md"):
+        assert field_of(client, name, "ancestors") == [None]
+
+
 def test_a_page_without_an_availability_list_takes_its_module_pages_platforms(corpus: Path) -> None:
     write_page(corpus, "UIKit/UIKit.md", "# UIKit\n\n**Framework**: UIKit  \n**Kind**: module\n\n"
                                           "**Availability**:\n- iOS 2.0+\n- Mac Catalyst 13.0+\n- Xcode 1.0+\n")
@@ -2324,19 +2356,27 @@ def test_a_page_without_an_availability_list_takes_its_module_pages_platforms(co
 def test_an_update_sends_again_the_unchanged_pages_whose_derived_fields_changed(corpus: Path) -> None:
     write_page(corpus, "Kit/Kit.md", "# Kit\n\n**Kind**: module\n\n**Availability**:\n- iOS 2.0+\n")
     write_page(corpus, "Kit/article.md", "# An article\n")
+    inherits = "**Kind**: class\n\n## Relationships\n### Inherits From\n"
+    write_page(corpus, "UIKit/uiimageview.md", "# uiimageview\n\n" + inherits + "- [UIView](./uiview.md)")
+    write_page(corpus, "UIKit/uiview.md", "# uiview\n\n**Kind**: class")
+    write_page(corpus, "UIKit/uiresponder.md", "# uiresponder\n\n**Kind**: class")
     client = FakeClient()
     assert run(corpus, client) == 0
+    assert field_of(client, "UIKit/uiimageview.md", "ancestors") == [[["UIKit/uiview"]]]
+    write_page(corpus, "UIKit/uiview.md", "# uiview\n\n" + inherits + "- [UIResponder](./uiresponder.md)")
     # A new page links to an unchanged one, and another's module page gains a platform
     write_doc(corpus, "SwiftUI/linker.md", "[t](../UIKit/thing3.md)")
     write_page(corpus, "Kit/Kit.md", "# Kit\n\n**Kind**: module\n\n**Availability**:\n- iOS 2.0+\n- macOS 10.0+\n")
     client.reset_log()
     assert run(corpus, client) == 0 and not rebuilt(client)
+    assert field_of(client, "UIKit/uiimageview.md", "ancestors") == [[["UIKit/uiview"], ["UIKit/uiresponder"]]]
     assert field_of(client, "UIKit/thing3.md", "imp") == [1001]
     assert field_of(client, "UIKit/thing3.md", "linked_by") == [["SwiftUI"]]
     assert field_of(client, "Kit/article.md", "platforms") == [["iOS", "macOS"]]
     assert field_of(client, "UIKit/thing4.md", "imp") == [0]
     # Sent again, so the old documents are swept; the hash file still has each file's hash
-    assert len(client.docs()) == 43 and saved_hashes(corpus)["Kit/article.md"] == file_hash(corpus / "Kit" / "article.md")
+    assert len(client.docs()) == 46
+    assert saved_hashes(corpus)["Kit/article.md"] == file_hash(corpus / "Kit" / "article.md")
     # The next start finds nothing to send, and queues no task on the live index
     client.reset_log()
     reads = client.listed_fetches

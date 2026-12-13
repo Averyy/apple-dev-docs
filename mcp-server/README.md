@@ -2,7 +2,7 @@
 
 Running, deploying and developing the server behind `https://xdocs.dev/mcp`. For what it serves and how to connect, see the [root README](../README.md).
 
-**Version:** 3.8.0 (`SERVER_VERSION` in `apple_docs_mcp.py`; CI labels the image with it). Release notes are in [CHANGELOG.md](../CHANGELOG.md).
+**Version:** 3.9.0 (`SERVER_VERSION` in `apple_docs_mcp.py`; CI labels the image with it). Release notes are in [CHANGELOG.md](../CHANGELOG.md).
 
 ## Layout
 
@@ -24,7 +24,7 @@ Also here: `deploy.sh`, `docker-compose.yml` (production), `docker-compose.local
 
 ## Docker Deployment
 
-`docker-compose.yml` runs `ghcr.io/averyy/apple-dev-docs:latest`, publishes the server on host port 8001 (IPv4 only) and joins the external Docker network `web` (the reverse proxy's).
+`docker-compose.yml` runs `ghcr.io/averyy/apple-dev-docs:latest`, publishes the server on host port 8001 on `127.0.0.1` only and joins the external Docker network `web`, where the reverse proxy reaches it as `apple-docs-mcp:8000`.
 
 ```bash
 git clone https://github.com/Averyy/apple-dev-docs.git
@@ -76,7 +76,7 @@ Docker's `ENV` and the compose `environment` override the Python defaults. The d
 
 ¹ `docker-compose.yml` doesn't pass these to the container: in Docker they keep their defaults unless you add them to its `environment`.
 
-The proxy in front must send the client's address in `X-Forwarded-For`. The server trusts that header only from a private address and uses its last entry. Keep the port published on IPv4 only: over IPv6, docker-proxy hands the container a private address.
+The proxy in front must send the client's address in `X-Forwarded-For`. The server trusts that header only from a private address and uses its last entry. Keep the port published on `127.0.0.1` only: on a public address callers skip the proxy, and over IPv6 docker-proxy hands the container a private address.
 
 `MEILI_ADMIN_KEY` (in `docker-compose.yml` and `.env.example`) is not read by any code.
 
@@ -96,8 +96,8 @@ Other fields: `version`, `frameworks`, `documents`, `docs_updated` (last commit 
 
 `scripts/index_to_meilisearch.py` keeps the `apple-docs` index in step with `documentation/`. In Docker it runs on every container start and logs its mode and reasons to `/data/logs/startup-check.log`. The live index serves every search throughout.
 
-- **Update** (usual): adds new and changed files, and unchanged ones whose `imp`, `linked_by` or inherited platforms changed (it reads them from the live index), then deletes the documents of removed files and leftover chunks. No changes, no index task.
-- **Rebuild**: builds `apple-docs-build` and swaps it in atomically. Runs when there is no index yet, the hash file records another `PROCESSOR_VERSION` (6) or another index, an older indexer ran on the live index (a rollback), the live index is 6.5 days old or lacks an attribute the settings name, more than 25% of the files changed, or with `--force`.
+- **Update** (usual): adds new and changed files, and unchanged ones whose `imp`, `linked_by`, `ancestors` or inherited platforms changed (it reads them from the live index), then deletes the documents of removed files and leftover chunks. No changes, no index task.
+- **Rebuild**: builds `apple-docs-build` and swaps it in atomically. Runs when there is no index yet, the hash file records another `PROCESSOR_VERSION` (7) or another index, an older indexer ran on the live index (a rollback), the live index is 6.5 days old or lacks an attribute the settings name, more than 25% of the files changed, or with `--force`.
 - **Disk**: over a live index, a rebuild starts only with 1.2× the database's size on disk + 1 GiB free, and is stopped and deleted if free space falls under 1 GiB.
 - **A due rebuild that fails or can't start**: the run updates the live index instead, records the rebuild as due and exits 1; the next start retries it.
 - **Completeness**: when `DOC_FILE_COUNT` is set and the image holds another number of `.md` files, the run changes nothing and exits 1. Without it (local builds), the files must number at least 90% of the live index's documents. A rebuild is swapped in only with at least 90% as many documents as files.
