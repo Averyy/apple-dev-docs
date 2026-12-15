@@ -33,6 +33,14 @@ struct TrackingStateUpdate
 - [Sendable](../../Swift/sendable.md)
 - [SendableMetatype](../../Swift/sendablemetatype.md)
 
+## See Also
+
+### Detecting scene-level updates
+- [SceneEvents.Update](./update.md)
+  An event invoked once per frame interval that you can use to execute custom logic for each frame.
+- [SceneEvents.AnchoredStateChanged](./anchoredstatechanged.md)
+  An event invoked when the anchored state of an anchoring entity changes.
+
 
 ---
 

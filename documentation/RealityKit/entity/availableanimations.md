@@ -47,6 +47,7 @@ To play a particular animation resource from the list, call the [`playAnimation(
 - [func playAnimation(named: String, transitionDuration: TimeInterval, startsPaused: Bool, recursive: Bool) -> AnimationPlaybackController](./playanimation%28named,transitionduration,startspaused,recursive%29.md)
   Plays all the animations with the given name on the entity.
 - [var bindableValues: BindableValuesReference](./bindablevalues.md)
+- [static func animate(Animation, body: () -> Void, completion: (() -> Void)?)](./animate%28_,body,completion%29.md)
 - [subscript(BindTarget.EntityPath) -> Entity?](./subscript%28_%29.md)
   Resolves the entity from the given entity path.
 

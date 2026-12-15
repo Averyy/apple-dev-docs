@@ -75,6 +75,8 @@ let waiter = Task {
   The session completed a request successfully.
 - [PhotogrammetrySession.Output.processingCancelled](./output/processingcancelled.md)
   All pending requests are canceled.
+- [PhotogrammetrySession.Output.stitchingIncomplete](./output/stitchingincomplete.md)
+  The session reconstruction could not fully stitch all images of the object.
 ### Monitoring request status
 - [case requestProgress(PhotogrammetrySession.Request, fractionComplete: Double)](./output/requestprogress%28_,fractioncomplete%29.md)
   A progress update provided by the session.
@@ -82,6 +84,7 @@ let waiter = Task {
   The session finished handling all pending requests.
 - [case requestError(PhotogrammetrySession.Request, any Error)](./output/requesterror%28_,_%29.md)
   The session aborted a request due to an error.
+- [case requestProgressInfo(PhotogrammetrySession.Request, PhotogrammetrySession.Output.ProgressInfo)](./output/requestprogressinfo%28_,_%29.md)
 ### Monitoring data ingestion
 - [PhotogrammetrySession.Output.invalidSample(id:reason:)](./output/invalidsample%28id,reason%29.md)
   A provided sample was invalid.
@@ -95,14 +98,9 @@ let waiter = Task {
 ### Iterating outputs
 - [PhotogrammetrySession.Outputs](./outputs-swift.struct.md)
   An asynchronous sequence of session-related updates.
-### Structures
+### Describing progress
 - [PhotogrammetrySession.Output.ProgressInfo](./output/progressinfo.md)
   ProgressInfo includes the estimated remaining time and the progress stage during reconstruction.
-### Enumeration Cases
-- [case requestProgressInfo(PhotogrammetrySession.Request, PhotogrammetrySession.Output.ProgressInfo)](./output/requestprogressinfo%28_,_%29.md)
-- [PhotogrammetrySession.Output.stitchingIncomplete](./output/stitchingincomplete.md)
-  The session reconstruction could not fully stitch all images of the object.
-### Enumerations
 - [PhotogrammetrySession.Output.ProcessingStage](./output/processingstage.md)
   Processing stages during reconstruction.
 
@@ -121,6 +119,8 @@ let waiter = Task {
   The session is actively processing requests.
 - [var outputs: PhotogrammetrySession.Outputs](./outputs-swift.property.md)
   Returns the outputs message stream which can be asynchronously iterated on.
+- [PhotogrammetrySession.Outputs](./outputs-swift.struct.md)
+  An asynchronous sequence of session-related updates.
 
 
 ---

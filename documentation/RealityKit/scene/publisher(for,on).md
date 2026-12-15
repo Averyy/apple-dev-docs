@@ -39,6 +39,8 @@ A publisher for events of the specified type.
   Returns a `Publisher` for events of the specified type in a `Scene`.
 - [func subscribe<E>(to: E.Type, on: (any EventSource)?, componentType: (any Component.Type)?, (E) -> Void) -> any Cancellable](./subscribe%28to,on,componenttype,_%29.md)
   Subscribes to an event type, optionally limited to events affecting a source entity or scene, or limited to a specific component type for component events.
+- [struct Publisher](./publisher.md)
+  A publisher for the given event type in the scene.
 
 
 ---

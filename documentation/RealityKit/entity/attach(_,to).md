@@ -26,6 +26,12 @@ func attach(_ source: GeometricPin? = nil, to target: GeometricPin)
 - `source`: The optional source pin existed on the current entity
 - `target`: The target pin existed on the target entity
 
+## See Also
+
+### Connecting entities with pins
+- [var pins: EntityGeometricPins](./pins.md)
+  The entity’s geometric pins.
+
 
 ---
 

@@ -93,20 +93,6 @@ $ cp build/swift-blinky.uf2 /Volumes/RP2040  # or /Volumes/RP2350 for Pico 2 W
 
 The LED blinks the “SOS” pattern in Morse code repeatedly.
 
-## See Also
-
-### Raspberry Pi examples
-- [Blinking an LED on the Raspberry Pi 4B](./rpi4bblinkguide.md)
-  Run a baremetal Swift MMIO program that blinks the Raspberry Pi 4B’s status LED, with no SDK or operating system.
-- [Blinking an LED on the Raspberry Pi 5](./rpi5blinkguide.md)
-  Run a baremetal Swift MMIO program that blinks the Raspberry Pi 5’s status LED, with no SDK or operating system.
-- [Blinking an LED in Morse code on the Raspberry Pi Pico](./rpipicoblinkguide.md)
-  Run a baremetal Swift program on a Raspberry Pi Pico that spells “Hello Swift!” in Morse code on the onboard LED, with no SDK or operating system.
-- [Driving a NeoPixel LED on the Raspberry Pi Pico 2](./rpipico2neopixelguide.md)
-  Run a baremetal Swift program that drives a WS2812 NeoPixel RGB LED from an RP2350’s PIO block, with no SDK or operating system.
-- [Building Harmony, a Bluetooth speaker and ferrofluid visualizer](./harmonyguide.md)
-  Build and flash Harmony, a Raspberry Pi Pico W firmware in Swift that streams Bluetooth audio and drives a ferrofluid visualizer.
-
 
 ---
 

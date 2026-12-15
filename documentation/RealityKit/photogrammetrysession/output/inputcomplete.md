@@ -29,6 +29,8 @@ Once the session sends this messagae, processing on the actual requests begins. 
   The session completed a request successfully.
 - [PhotogrammetrySession.Output.processingCancelled](./processingcancelled.md)
   All pending requests are canceled.
+- [PhotogrammetrySession.Output.stitchingIncomplete](./stitchingincomplete.md)
+  The session reconstruction could not fully stitch all images of the object.
 
 
 ---

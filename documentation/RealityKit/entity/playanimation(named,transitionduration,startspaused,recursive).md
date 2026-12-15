@@ -57,6 +57,7 @@ The method plays all the animations in the [`availableAnimations`](./availablean
 - [Entity.ParameterSet](./parameterset.md)
   Represents a reference to the parameters for a particular entity.
 - [var bindableValues: BindableValuesReference](./bindablevalues.md)
+- [static func animate(Animation, body: () -> Void, completion: (() -> Void)?)](./animate%28_,body,completion%29.md)
 - [subscript(BindTarget.EntityPath) -> Entity?](./subscript%28_%29.md)
   Resolves the entity from the given entity path.
 

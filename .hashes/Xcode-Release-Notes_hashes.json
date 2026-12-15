@@ -2,7 +2,7 @@
   "hashes": {
     "https://developer.apple.com/documentation/Xcode-Release-Notes": {
       "file_path": "documentation/Xcode-Release-Notes/Xcode-Release-Notes.md",
-      "hash": "e5e9ae40aa1e30312429c832275dc3a55556ec3139ead4215f94e4b8868dfca2"
+      "hash": "eec6fb7b0148a8eff96a2f71038532fac9aa5955524f98faa2b7cd7f98cb5c7c"
     },
     "https://developer.apple.com/documentation/xcode-release-notes/build-system-release-notes-for-xcode-10": {
       "file_path": "documentation/Xcode-Release-Notes/build-system-release-notes-for-xcode-10.md",
@@ -258,23 +258,23 @@
     },
     "https://developer.apple.com/documentation/xcode-release-notes/xcode-27-release-notes": {
       "file_path": "documentation/Xcode-Release-Notes/xcode-27-release-notes.md",
-      "hash": "5ae7eb260a7c9bdc01f5c258e65ec7fffb68df0fa0d604d3eac31fa738204d88"
+      "hash": "a84c0abe192c3894c5947d21b3433b2cd0a6956e53cd261ce495b215c736a8b9"
     },
     "https://developer.apple.com/documentation/xcode-release-notes/xcode-27_1-release-notes": {
       "file_path": "documentation/Xcode-Release-Notes/xcode-27_1-release-notes.md",
-      "hash": "456fafec3a4165b684c92aa10f9ba02e7a09d30bea830d532e417a7268b7bf92"
+      "hash": "7e3ea8fe5b8e937c23b28c12bccffa6f5585ffe64571bae7f999693a2889716c"
     },
     "https://developer.apple.com/documentation/xcode-release-notes/xcode-27_2-release-notes": {
       "file_path": "documentation/Xcode-Release-Notes/xcode-27_2-release-notes.md",
-      "hash": "6a49b013c04d0164d155853db71209b94c34baff1c0a5e28c12c7e84c1bce022"
+      "hash": "5bac8df184caca12f3b90271fd54c671d1c9a6e07e69ac590d583940a1d07278"
     },
     "https://developer.apple.com/documentation/xcode-release-notes/xcode-27_3-release-notes": {
       "file_path": "documentation/Xcode-Release-Notes/xcode-27_3-release-notes.md",
-      "hash": "ba074aeb86a5a33b992ceb3cb7c8f0ade738b3609fd7b35e5f55e66ac4976b57"
+      "hash": "7e63372a9546654bb3b512640dd0482bf1e838c6001f0244b79b5ace7f77d4fb"
     },
     "https://developer.apple.com/tutorials/data/documentation/Xcode-Release-Notes.json": {
       "file_path": "documentation/Xcode-Release-Notes/Xcode-Release-Notes.md",
-      "hash": "e5e9ae40aa1e30312429c832275dc3a55556ec3139ead4215f94e4b8868dfca2"
+      "hash": "eec6fb7b0148a8eff96a2f71038532fac9aa5955524f98faa2b7cd7f98cb5c7c"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode-release-notes/build-system-release-notes-for-xcode-10.json": {
       "file_path": "documentation/Xcode-Release-Notes/build-system-release-notes-for-xcode-10.md",
@@ -530,19 +530,19 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode-release-notes/xcode-27-release-notes.json": {
       "file_path": "documentation/Xcode-Release-Notes/xcode-27-release-notes.md",
-      "hash": "5ae7eb260a7c9bdc01f5c258e65ec7fffb68df0fa0d604d3eac31fa738204d88"
+      "hash": "a84c0abe192c3894c5947d21b3433b2cd0a6956e53cd261ce495b215c736a8b9"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode-release-notes/xcode-27_1-release-notes.json": {
       "file_path": "documentation/Xcode-Release-Notes/xcode-27_1-release-notes.md",
-      "hash": "456fafec3a4165b684c92aa10f9ba02e7a09d30bea830d532e417a7268b7bf92"
+      "hash": "7e3ea8fe5b8e937c23b28c12bccffa6f5585ffe64571bae7f999693a2889716c"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode-release-notes/xcode-27_2-release-notes.json": {
       "file_path": "documentation/Xcode-Release-Notes/xcode-27_2-release-notes.md",
-      "hash": "6a49b013c04d0164d155853db71209b94c34baff1c0a5e28c12c7e84c1bce022"
+      "hash": "5bac8df184caca12f3b90271fd54c671d1c9a6e07e69ac590d583940a1d07278"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode-release-notes/xcode-27_3-release-notes.json": {
       "file_path": "documentation/Xcode-Release-Notes/xcode-27_3-release-notes.md",
-      "hash": "ba074aeb86a5a33b992ceb3cb7c8f0ade738b3609fd7b35e5f55e66ac4976b57"
+      "hash": "7e63372a9546654bb3b512640dd0482bf1e838c6001f0244b79b5ace7f77d4fb"
     }
   },
   "metadata": {

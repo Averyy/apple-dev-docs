@@ -36,6 +36,12 @@ func loadDepthData(contentsOf url: URL) async -> CVPixelBuffer? {
 }
 ```
 
+## See Also
+
+### Creating a sample
+- [init(id: Int, image: CVPixelBuffer)](./init%28id,image%29.md)
+  Creates a new sample.
+
 
 ---
 

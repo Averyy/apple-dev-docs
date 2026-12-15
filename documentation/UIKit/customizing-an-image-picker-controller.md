@@ -2,15 +2,15 @@
 
 **Framework**: UIKit  
 **Role**: Sample Code  
-**Download**: [CustomizingAnImagePickerController.zip](https://docs-assets.developer.apple.com/published/8a225e1270c0/CustomizingAnImagePickerController.zip)
+**Download**: [CustomizingAnImagePickerController.zip](https://docs-assets.developer.apple.com/published/83a70fe52441/CustomizingAnImagePickerController.zip)
 
 Manage user interactions and present custom information when taking pictures by adding an overlay view to your image picker.
 
 **Availability**:
-- iOS 10.0+
-- iPadOS 10.0+
-- Mac Catalyst 10.0+
-- Xcode 11.0+
+- iOS 17.0+
+- iPadOS 17.0+
+- Mac Catalyst 17.0+
+- Xcode 27.0+
 
 ## Overview
 

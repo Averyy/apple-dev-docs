@@ -99,18 +99,6 @@ $ cat .build/armv7em-apple-none-macho/release/Application.bin | wc -c
     1168
 ```
 
-## See Also
-
-### STM32 examples
-- [Echoing UART input on the STM32F746G-DISCO](./stm32uartechoguide.md)
-  Run a baremetal Swift program that echoes UART1 input on the STM32F746G-DISCO board, with no vendor SDKs or external toolchains.
-- [Driving a NeoPixel LED strip on the STM32F746G-DISCO](./stm32neopixelguide.md)
-  Run a baremetal Swift program that drives a NeoPixel WS2812 LED strip from the STM32F746G-DISCO board’s SPI peripheral, using DMA.
-- [Animating a Swift logo on the STM32F746G-DISCO’s LCD](./stm32lcdlogoguide.md)
-  Run a baremetal Swift program that drives the STM32F746G-DISCO’s onboard LCD panel, animating a bouncing Swift logo on a fading background.
-- [Running LVGL on the STM32F746G-DISCO](./stm32lvglguide.md)
-  Run a full graphical Swift firmware on the STM32F746G-DISCO board, driving an LVGL user interface on the onboard LCD with touch input.
-
 
 ---
 

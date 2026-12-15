@@ -2,15 +2,15 @@
 
 **Framework**: ClassKit  
 **Role**: Sample Code  
-**Download**: [IncorporatingClassKitIntoAnEducationalApp.zip](https://docs-assets.developer.apple.com/published/e9fc53147345/IncorporatingClassKitIntoAnEducationalApp.zip)
+**Download**: [IncorporatingClassKitIntoAnEducationalApp.zip](https://docs-assets.developer.apple.com/published/72e36666e573/IncorporatingClassKitIntoAnEducationalApp.zip)
 
 Walk through the process of setting up assignments and recording student progress.
 
 **Availability**:
-- iOS 11.3+
-- iPadOS 11.3+
-- Mac Catalyst 11.3+
-- Xcode 10.2+
+- iOS 17.0+
+- iPadOS 17.0+
+- Mac Catalyst 17.0+
+- Xcode 27.0+
 
 ## Overview
 

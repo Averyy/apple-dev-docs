@@ -73,7 +73,6 @@ Here are the texture map sizes generated for each detail level and the amount of
   A high-quality object with significant resource requirements.
 - [PhotogrammetrySession.Request.Detail.raw](./detail/raw.md)
   The raw-created object at the highest possible resolution.
-### Enumeration Cases
 - [PhotogrammetrySession.Request.Detail.custom](./detail/custom.md)
   A custom quality for the model, with specifics defined by the photogrammetry session.
 
@@ -95,6 +94,10 @@ Here are the texture map sizes generated for each detail level and the amount of
   An object-creation request saved to a USDZ file or a folder (for OBJ output).
 - [case modelEntity(detail: PhotogrammetrySession.Request.Detail, geometry: PhotogrammetrySession.Request.Geometry?)](./modelentity%28detail,geometry%29.md)
   An object-creation request stored in-memory for immediate display.
+- [PhotogrammetrySession.Request.pointCloud](./pointcloud.md)
+  The raw detected points from the pictures with no polygons connecting them.
+- [PhotogrammetrySession.Request.poses](./poses.md)
+  Requests the estimated pose of the camera in each shot (relative to the common estimated coordinate system shared with the `.bounds` request).
 - [PhotogrammetrySession.Request.bounds](./bounds.md)
   An object-creation request that returns a box the same size as the created model.
 

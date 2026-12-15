@@ -2,15 +2,15 @@
 
 **Framework**: Core ML  
 **Role**: Sample Code  
-**Download**: [PersonalizingAModelWithOnDeviceUpdates.zip](https://docs-assets.developer.apple.com/published/9a8ff1fea55d/PersonalizingAModelWithOnDeviceUpdates.zip)
+**Download**: [PersonalizingAModelWithOnDeviceUpdates.zip](https://docs-assets.developer.apple.com/published/f0e0839706fc/PersonalizingAModelWithOnDeviceUpdates.zip)
 
 Modify an updatable Core ML model by running an update task with labeled data.
 
 **Availability**:
-- iOS 13.0+
-- iPadOS 13.0+
-- Mac Catalyst 13.0+
-- Xcode 15.2+
+- iOS 17.0+
+- iPadOS 17.0+
+- Mac Catalyst 17.0+
+- Xcode 27.0+
 
 ## Overview
 
@@ -18,7 +18,7 @@ With the [Core ML](./CoreML.md) framework, you can customize an updatable model 
 
 This sample demonstrates how to update the drawing classifier with an [`MLUpdateTask`](./mlupdatetask.md). The app initiates an update task with the user’s drawings paired with a string label. Once the update is complete, the app uses the updated drawing classifier to recognize similar drawings from the user and convert each into its associated string label.
 
-> **Note**: Run this sample on a device or Simulator with iOS 13 or later, or iPadOS 13 or later.
+> **Note**: Run this sample on a device or Simulator with iOS 17 or later, or iPadOS 17 or later.
 
 ### Prepare your model update data
 

@@ -23,6 +23,12 @@ struct Iterator
 ### Conforms To
 - [AsyncIteratorProtocol](../../../Swift/asynciteratorprotocol.md)
 
+## See Also
+
+### Describing the sequence
+- [PhotogrammetrySession.Outputs.Element](./element.md)
+  The type of element used for Photogrammetry Session updates.
+
 
 ---
 

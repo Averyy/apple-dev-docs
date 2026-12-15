@@ -34,6 +34,16 @@ Call this when the user indicates they want to cancel the scan.  Calling this me
   Resumes object tracking algorithms after [`pause()`](./pause%28%29.md) is called.
 - [func startCapturing()](./startcapturing%28%29.md)
   Begins taking images for object capture.
+- [func start(imagesDirectory: URL, configuration: ObjectCaptureSession.Configuration)](./start%28imagesdirectory,configuration%29.md)
+  Starts the session with the provided output image directory and optional checkpoint directory.
+- [func startDetecting() -> Bool](./startdetecting%28%29.md)
+  Requests that the session should start detecting the object in the center of the camera.
+- [func resetDetection() -> Bool](./resetdetection%28%29.md)
+  Moves the session state from `.detecting` back to `.ready` to reset the bounding box and prepare to select a new one with a new call to `startDetecting()`.
+- [func beginNewScanPass()](./beginnewscanpass%28%29.md)
+  Resets the state of the capture dial such that the user will need to perform another complete scan pass to fill it and generate a new event in the published property [`userCompletedScanPass`](./usercompletedscanpass.md).
+- [func beginNewScanPassAfterFlip()](./beginnewscanpassafterflip%28%29.md)
+  Starts the capturing of a new side of the object, to be called after the object is scanned one side and flipped.
 
 
 ---

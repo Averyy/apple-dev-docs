@@ -47,6 +47,8 @@ For more information on using [`PhotogrammetrySession`](./photogrammetrysession.
   The session is actively processing requests.
 - [var outputs: PhotogrammetrySession.Outputs](./photogrammetrysession/outputs-swift.property.md)
   Returns the outputs message stream which can be asynchronously iterated on.
+- [PhotogrammetrySession.Outputs](./photogrammetrysession/outputs-swift.struct.md)
+  An asynchronous sequence of session-related updates.
 - [PhotogrammetrySession.Output](./photogrammetrysession/output.md)
   Status updates on the object-creation process.
 ### Controlling object creation
@@ -68,17 +70,14 @@ For more information on using [`PhotogrammetrySession`](./photogrammetrysession.
   A 6DOF pose relative to the estimated coordinate system.
 - [PhotogrammetrySession.Poses](./photogrammetrysession/poses.md)
   Once initial photogrammetric calculations are complete, a data structure mapping the sample ID (or index if a folder was used) to the 6DOF algorithmically estimated pose of that sample is returned.
-### Structures
+### Checking hardware limits
+- [static let limits: PhotogrammetrySession.Limits](./photogrammetrysession/limits-swift.type.property.md)
+  Observer for the device-specific constant hardware limits for reconstruction.
 - [PhotogrammetrySession.Limits](./photogrammetrysession/limits-swift.struct.md)
   Data structure to observe hardware limits for reconstruction.  Note that these are specific to the device on which the `PhotogrammetrySession` is run.
-- [PhotogrammetrySession.Outputs](./photogrammetrysession/outputs-swift.struct.md)
-  An asynchronous sequence of session-related updates.
 ### Initializers
 - [convenience(input:configuration:)](./photogrammetrysession/init%28input,configuration%29.md)
   Creates a session from a specified directory of images.
-### Type Properties
-- [static let limits: PhotogrammetrySession.Limits](./photogrammetrysession/limits-swift.type.property.md)
-  Observer for the device-specific constant hardware limits for reconstruction.
 
 ## Relationships
 

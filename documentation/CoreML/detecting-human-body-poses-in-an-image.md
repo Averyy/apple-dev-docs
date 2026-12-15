@@ -2,15 +2,15 @@
 
 **Framework**: Core ML  
 **Role**: Sample Code  
-**Download**: [DetectingHumanBodyPosesInAnImage.zip](https://docs-assets.developer.apple.com/published/3e1c865293a0/DetectingHumanBodyPosesInAnImage.zip)
+**Download**: [DetectingHumanBodyPosesInAnImage.zip](https://docs-assets.developer.apple.com/published/5afff66a5641/DetectingHumanBodyPosesInAnImage.zip)
 
 Locate people and the stance of their bodies by analyzing an image with a PoseNet model.
 
 **Availability**:
-- iOS 13.0+
-- iPadOS 13.0+
-- Mac Catalyst 13.0+
-- Xcode 15.2+
+- iOS 17.0+
+- iPadOS 17.0+
+- Mac Catalyst 17.0+
+- Xcode 27.0+
 
 ## Overview
 

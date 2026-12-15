@@ -598,7 +598,7 @@
     },
     "https://developer.apple.com/documentation/bundleresources/entitlements/com.apple.developer.identity-document-services.document-provider.verifiable-credential-types": {
       "file_path": "documentation/BundleResources/entitlements/com.apple.developer.identity-document-services.document-provider.verifiable-credential-types.md",
-      "hash": "8ac1393a6a420fb6deaf32597b1e744ff5b2d80eabc82e17d08744900c5baee7"
+      "hash": "f11d88318e465004b717274358a43ea89b6a346a8f2fd236b7df98e2c8ac2835"
     },
     "https://developer.apple.com/documentation/bundleresources/entitlements/com.apple.developer.in-app-identity-presentment": {
       "file_path": "documentation/BundleResources/entitlements/com.apple.developer.in-app-identity-presentment.md",
@@ -630,7 +630,7 @@
     },
     "https://developer.apple.com/documentation/bundleresources/entitlements/com.apple.developer.kernel.increased-memory-limit": {
       "file_path": "documentation/BundleResources/entitlements/com.apple.developer.kernel.increased-memory-limit.md",
-      "hash": "3f3cdde7b5104a27f80e9ee7cb137c0148a1bb92b15801efcce051fe6f9e24f9"
+      "hash": "58a8f055d9be33889407b992b0bcc29ab447e6fb44fb05a3e48e75c9db47deb7"
     },
     "https://developer.apple.com/documentation/bundleresources/entitlements/com.apple.developer.location.push": {
       "file_path": "documentation/BundleResources/entitlements/com.apple.developer.location.push.md",
@@ -4318,7 +4318,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/bundleresources/entitlements/com.apple.developer.identity-document-services.document-provider.verifiable-credential-types.json": {
       "file_path": "documentation/BundleResources/entitlements/com.apple.developer.identity-document-services.document-provider.verifiable-credential-types.md",
-      "hash": "8ac1393a6a420fb6deaf32597b1e744ff5b2d80eabc82e17d08744900c5baee7"
+      "hash": "f11d88318e465004b717274358a43ea89b6a346a8f2fd236b7df98e2c8ac2835"
     },
     "https://developer.apple.com/tutorials/data/documentation/bundleresources/entitlements/com.apple.developer.in-app-identity-presentment.json": {
       "file_path": "documentation/BundleResources/entitlements/com.apple.developer.in-app-identity-presentment.md",
@@ -4350,7 +4350,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/bundleresources/entitlements/com.apple.developer.kernel.increased-memory-limit.json": {
       "file_path": "documentation/BundleResources/entitlements/com.apple.developer.kernel.increased-memory-limit.md",
-      "hash": "3f3cdde7b5104a27f80e9ee7cb137c0148a1bb92b15801efcce051fe6f9e24f9"
+      "hash": "58a8f055d9be33889407b992b0bcc29ab447e6fb44fb05a3e48e75c9db47deb7"
     },
     "https://developer.apple.com/tutorials/data/documentation/bundleresources/entitlements/com.apple.developer.location.push.json": {
       "file_path": "documentation/BundleResources/entitlements/com.apple.developer.location.push.md",

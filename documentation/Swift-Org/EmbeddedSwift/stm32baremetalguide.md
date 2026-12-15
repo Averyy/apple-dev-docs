@@ -507,16 +507,6 @@ From here, you can expand the project to include more complex functionality like
 
 Happy embedded programming with Swift!
 
-## See Also
-
-### Essentials
-- [Trying out Embedded Swift on macOS](./macosguide.md)
-  Build a simple program for your host OS with Embedded Swift.
-- [Debugging with SVD2LLDB](./svd2lldbguide.md)
-  Debug Swift Embedded code on Raspberry Pi Pico boards using LLDB hardware debugging features.
-- [Blinking an LED on the Raspberry Pi Pico with the Pico SDK](./rpipicoguide.md)
-  Target a Raspberry Pi Pico as an embedded device that runs a simple Swift program.
-
 
 ---
 

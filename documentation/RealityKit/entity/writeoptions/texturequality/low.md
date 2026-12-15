@@ -22,6 +22,8 @@ static var low: Entity.WriteOptions.TextureQuality { get }
 ## See Also
 
 ### Choosing a quality level
+- [static var standard: Entity.WriteOptions.TextureQuality](./standard.md)
+  Reduces the texture file size while preserving most details.
 - [static var medium: Entity.WriteOptions.TextureQuality](./medium.md)
   Reduces more the texture file size. RealityKit might not preserve fine details to reach a small file size.
 

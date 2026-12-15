@@ -2,15 +2,15 @@
 
 **Framework**: Vision  
 **Role**: Sample Code  
-**Download**: [TrainingACreateMLModelToClassifyFlowers.zip](https://docs-assets.developer.apple.com/published/9050e3bd4a2b/TrainingACreateMLModelToClassifyFlowers.zip)
+**Download**: [TrainingACreateMLModelToClassifyFlowers.zip](https://docs-assets.developer.apple.com/published/7f30c3c866a1/TrainingACreateMLModelToClassifyFlowers.zip)
 
 Train a flower classifier using Create ML in Swift Playgrounds, and apply the resulting model to real-time image classification using Vision.
 
 **Availability**:
-- iOS 12.0+
-- iPadOS 12.0+
-- Mac Catalyst 12.0+
-- Xcode 11.3+
+- iOS 17.0+
+- iPadOS 17.0+
+- Mac Catalyst 17.0+
+- Xcode 27.0+
 
 ## Overview
 
@@ -26,8 +26,8 @@ To see Create ML in action, run the Swift Playground `Training/ImageClassifierPl
 
 The sample app, FlowerShop, requires the following:
 
-- Xcode 10.
-- An iOS device running iOS 12 or later.
+- Xcode 27.
+- An iOS device running iOS 17 or later.
 
 Because Xcode can’t access the camera, FlowerShop won’t work in Simulator.
 

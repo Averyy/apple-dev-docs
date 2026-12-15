@@ -254,18 +254,6 @@ Example compilation invocation:
 swift build --triple armv7em-none-eabi --toolset toolset.json
 ```
 
-## See Also
-
-### SDK support
-- [Integrating with embedded platforms](./integratingwithplatforms.md)
-  Learn the common patterns and approaches for integrating Swift with existing embedded systems.
-- [Bringing Embedded Swift to a new platform](./portingtonewplatforms.md)
-  Implement the small set of runtime entry points that Embedded Swift expects from any platform, hosted or baremetal.
-- [Integrating with the Raspberry Pi Pico SDK](./integratewithpico.md)
-  Set up a project that can seamlessly use C APIs from the Pico SDK.
-- [Integrating with the Zephyr RTOS SDK](./integratewithzephyr.md)
-  Integrate Swift with Zephyr RTOS for embedded systems development.
-
 
 ---
 

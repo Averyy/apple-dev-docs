@@ -2,16 +2,16 @@
 
 **Framework**: Core ML  
 **Role**: Sample Code  
-**Download**: [ClassifyingImagesWithVisionAndCoreML.zip](https://docs-assets.developer.apple.com/published/bd38aaabfb4e/ClassifyingImagesWithVisionAndCoreML.zip)
+**Download**: [ClassifyingImagesWithVisionAndCoreML.zip](https://docs-assets.developer.apple.com/published/17caa3380219/ClassifyingImagesWithVisionAndCoreML.zip)
 
 Crop and scale photos using the Vision framework and classify them with a Core ML model.
 
 **Availability**:
-- iOS 14.0+
-- iPadOS 14.0+
-- Mac Catalyst 14.0+
-- Xcode 13.4+
-- iPad 14.0+
+- iOS 17.0+
+- iPadOS 17.0+
+- Mac Catalyst 17.0+
+- Xcode 27.0+
+- iPad 17.0+
 
 ## Overview
 
@@ -29,7 +29,7 @@ Before you integrate a third-party model to solve a problem — which may increa
 
 ### Configure the sample code project
 
-The sample targets iOS 14 or later, but the MobileNet model in the project works with:
+The sample targets iOS 17 or later, but the MobileNet model in the project works with:
 
 - iOS 11 or later
 - macOS 10.13 or later

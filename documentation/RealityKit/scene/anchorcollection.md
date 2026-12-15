@@ -59,6 +59,8 @@ A collection of anchor entities.
 ### Manipulating indices
 - [Scene.AnchorCollection.Index](./anchorcollection/index.md)
   A type that represents a position in the collection.
+- [Scene.AnchorCollection.Indices](./anchorcollection/indices.md)
+  A type that represents the indices that are valid for subscripting the collection, in ascending order.
 - [var startIndex: Int](./anchorcollection/startindex.md)
   The position of the first element in a nonempty collection.
 - [var endIndex: Int](./anchorcollection/endindex.md)
@@ -73,9 +75,6 @@ A collection of anchor entities.
   Adds anchors from an array to the end of this collection.
 - [func replaceAll(_:)](./anchorcollection/replaceall%28_%29.md)
   Replaces the existing anchor collection with a provided collection.
-### Type Aliases
-- [Scene.AnchorCollection.Indices](./anchorcollection/indices.md)
-  A type that represents the indices that are valid for subscripting the collection, in ascending order.
 ### Default Implementations
 - [CustomStringConvertible Implementations](./anchorcollection/customstringconvertible-implementations.md)
 

@@ -2,11 +2,15 @@
   "hashes": {
     "https://developer.apple.com/documentation/MetalFX": {
       "file_path": "documentation/MetalFX/MetalFX.md",
-      "hash": "598ebd78446369b2997eb098f279b965975fda83079a5ae170bde75f70827486"
+      "hash": "2283a946bf81f457a9e4fe65185446857a764aa39bf46264ebb5ec7427ad6e8a"
     },
     "https://developer.apple.com/documentation/metalfx/applying-temporal-antialiasing-and-upscaling-using-metalfx": {
       "file_path": "documentation/MetalFX/applying-temporal-antialiasing-and-upscaling-using-metalfx.md",
-      "hash": "9883ea8431b7a056202301d14dfff5c89521cd317a7b38666ec0acfb07f573e6"
+      "hash": "42fd9be8a59efe4d484ed41df5f92e17ef01a6cb249a77ba0fd047ba824957f2"
+    },
+    "https://developer.apple.com/documentation/metalfx/interpolating-frames-with-metalfx": {
+      "file_path": "documentation/MetalFX/interpolating-frames-with-metalfx.md",
+      "hash": "b35521d732e0a2abe25d4fe150ea9cd2a9b6e68aca18d26f61c303e172841cbf"
     },
     "https://developer.apple.com/documentation/metalfx/mtl4fxframeinterpolator": {
       "file_path": "documentation/MetalFX/mtl4fxframeinterpolator.md",
@@ -1078,11 +1082,15 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/MetalFX.json": {
       "file_path": "documentation/MetalFX/MetalFX.md",
-      "hash": "598ebd78446369b2997eb098f279b965975fda83079a5ae170bde75f70827486"
+      "hash": "2283a946bf81f457a9e4fe65185446857a764aa39bf46264ebb5ec7427ad6e8a"
     },
     "https://developer.apple.com/tutorials/data/documentation/metalfx/applying-temporal-antialiasing-and-upscaling-using-metalfx.json": {
       "file_path": "documentation/MetalFX/applying-temporal-antialiasing-and-upscaling-using-metalfx.md",
-      "hash": "9883ea8431b7a056202301d14dfff5c89521cd317a7b38666ec0acfb07f573e6"
+      "hash": "42fd9be8a59efe4d484ed41df5f92e17ef01a6cb249a77ba0fd047ba824957f2"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/metalfx/interpolating-frames-with-metalfx.json": {
+      "file_path": "documentation/MetalFX/interpolating-frames-with-metalfx.md",
+      "hash": "b35521d732e0a2abe25d4fe150ea9cd2a9b6e68aca18d26f61c303e172841cbf"
     },
     "https://developer.apple.com/tutorials/data/documentation/metalfx/mtl4fxframeinterpolator.json": {
       "file_path": "documentation/MetalFX/mtl4fxframeinterpolator.md",
@@ -2157,6 +2165,6 @@
     "render": {
       "version": 4
     },
-    "total_pages": 538
+    "total_pages": 540
   }
 }

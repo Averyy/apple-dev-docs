@@ -79,16 +79,6 @@ HelloEmbedded:
 - The [Tools page](https://www.swift.org/tools/#editors) has guides for setting up Swift integration in your editor to enable features like indexing, autocomplete, jump-to-definition, and others.
 - The [Swift forums](https://forums.swift.org/) are the best place to ask questions, give feedback or share your cool projects.
 
-## See Also
-
-### Essentials
-- [Debugging with SVD2LLDB](./svd2lldbguide.md)
-  Debug Swift Embedded code on Raspberry Pi Pico boards using LLDB hardware debugging features.
-- [Blinking an LED on the Raspberry Pi Pico with the Pico SDK](./rpipicoguide.md)
-  Target a Raspberry Pi Pico as an embedded device that runs a simple Swift program.
-- [Setting up a baremetal STM32 project with Embedded Swift](./stm32baremetalguide.md)
-  Program a STM32 microcontroller directly with low-level Swift code.
-
 
 ---
 

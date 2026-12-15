@@ -224,6 +224,8 @@ The color of the cube changes from red back to blue, indicating that it’s in t
 ### Using a matrix
 - [func transformMatrix(relativeTo: Entity?) -> float4x4](./hastransform/transformmatrix%28relativeto%29.md)
   Gets the 4 x 4 transform matrix of an entity relative to the given entity.
+- [func setTransformMatrix(float4x4, relativeTo: Entity?)](./hastransform/settransformmatrix%28_,relativeto%29.md)
+  Sets the transform of the entity relative to the given reference entity using a 4x4 matrix representation.
 
 
 ---

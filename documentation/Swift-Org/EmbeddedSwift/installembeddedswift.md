@@ -37,12 +37,6 @@ Build config: +assertions
 
 > ⚠️ **Warning**: When using other shells, like one integrated into an IDE, be careful to verify that the version of Swift reported matches that of the shell you used to install Swift.
 
-## See Also
-
-### Installation and usage
-- [Examples](./examples.md)
-  Explore complete, step-by-step projects for popular embedded platforms.
-
 
 ---
 

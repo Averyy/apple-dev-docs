@@ -16,6 +16,16 @@
 case requestProgressInfo(PhotogrammetrySession.Request, PhotogrammetrySession.Output.ProgressInfo)
 ```
 
+## See Also
+
+### Monitoring request status
+- [case requestProgress(PhotogrammetrySession.Request, fractionComplete: Double)](./requestprogress%28_,fractioncomplete%29.md)
+  A progress update provided by the session.
+- [case requestComplete(PhotogrammetrySession.Request, PhotogrammetrySession.Result)](./requestcomplete%28_,_%29.md)
+  The session finished handling all pending requests.
+- [case requestError(PhotogrammetrySession.Request, any Error)](./requesterror%28_,_%29.md)
+  The session aborted a request due to an error.
+
 
 ---
 

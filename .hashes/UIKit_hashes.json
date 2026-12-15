@@ -102,7 +102,7 @@
     },
     "https://developer.apple.com/documentation/uikit/adopting-drag-and-drop-in-a-custom-view": {
       "file_path": "documentation/UIKit/adopting-drag-and-drop-in-a-custom-view.md",
-      "hash": "4a2348ab1207ef048b67148de3f599a0bb0b6a731d649e41fff2f16f5e56a806"
+      "hash": "801084d1c93ceeccc9e58dce2d155e289ba4f65560bf9ca362f90513c8dda189"
     },
     "https://developer.apple.com/documentation/uikit/adopting-drag-and-drop-in-a-table-view": {
       "file_path": "documentation/UIKit/adopting-drag-and-drop-in-a-table-view.md",
@@ -114,7 +114,7 @@
     },
     "https://developer.apple.com/documentation/uikit/adopting-ios-dark-mode": {
       "file_path": "documentation/UIKit/adopting-ios-dark-mode.md",
-      "hash": "29402c31b8c01fec1a1ed6dd5803ec556e3b44eed21eaa94ea241ca7f8ab1fdf"
+      "hash": "7fdd40c122cf4a77556cff86cfe9fc6200f24c58e2f4d7f49df6f19aa974ac1b"
     },
     "https://developer.apple.com/documentation/uikit/adopting-menus-and-uiactions-in-your-user-interface": {
       "file_path": "documentation/UIKit/adopting-menus-and-uiactions-in-your-user-interface.md",
@@ -158,7 +158,7 @@
     },
     "https://developer.apple.com/documentation/uikit/asynchronously-loading-images-into-table-and-collection-views": {
       "file_path": "documentation/UIKit/asynchronously-loading-images-into-table-and-collection-views.md",
-      "hash": "ff660a7eded4824d8e3f83446b93ba7a1692a93f169cf217afdc1fb0fd831b8e"
+      "hash": "84d6bce2fdd314e249bbafc9797db3863f94bb81ce777ba8ce617509cb97b92a"
     },
     "https://developer.apple.com/documentation/uikit/attaching-gesture-recognizers-to-uikit-controls": {
       "file_path": "documentation/UIKit/attaching-gesture-recognizers-to-uikit-controls.md",
@@ -366,7 +366,7 @@
     },
     "https://developer.apple.com/documentation/uikit/creating-self-sizing-table-view-cells": {
       "file_path": "documentation/UIKit/creating-self-sizing-table-view-cells.md",
-      "hash": "5a6b320f3a2825a8f9c0119dc8ea0d471449f9e20fda596c50adf49bd510991d"
+      "hash": "c59b619e60c52a957c8f8b0409038974b577b04d8fc05be8f4b28744f6f42652"
     },
     "https://developer.apple.com/documentation/uikit/customizing-a-document-based-app-s-launch-experience": {
       "file_path": "documentation/UIKit/customizing-a-document-based-app-s-launch-experience.md",
@@ -374,7 +374,7 @@
     },
     "https://developer.apple.com/documentation/uikit/customizing-an-image-picker-controller": {
       "file_path": "documentation/UIKit/customizing-an-image-picker-controller.md",
-      "hash": "4ecbb4cb374d7f95d5db0c28aca8c3c15812ccda803bfc39cc15095c45d3cd16"
+      "hash": "1aea363d4c6d4cb33f3900ced4fe90d29c6ca249502c010abc8db95cb9c452cf"
     },
     "https://developer.apple.com/documentation/uikit/customizing-and-resizing-sheets-in-uikit": {
       "file_path": "documentation/UIKit/customizing-and-resizing-sheets-in-uikit.md",
@@ -382,7 +382,7 @@
     },
     "https://developer.apple.com/documentation/uikit/customizing-collection-view-layouts": {
       "file_path": "documentation/UIKit/customizing-collection-view-layouts.md",
-      "hash": "e53ef45c4bc6c29064803cb3d6c9f4b5ee332a117f3eed57794ef5ba6f0909da"
+      "hash": "d2be473c49ad31dc8f2164ae140095b4703441311c2259c51d6d47605df9834a"
     },
     "https://developer.apple.com/documentation/uikit/customizing-drawings": {
       "file_path": "documentation/UIKit/customizing-drawings.md",
@@ -406,7 +406,7 @@
     },
     "https://developer.apple.com/documentation/uikit/data-delivery-with-drag-and-drop": {
       "file_path": "documentation/UIKit/data-delivery-with-drag-and-drop.md",
-      "hash": "83f7752914e096d81c30b0663a9622a54241a678e91f8dee3a8633640a77bf7b"
+      "hash": "b1618930e4118c3a2677bea7f3ea151e75276ec7f38a8e71612e058d78f07361"
     },
     "https://developer.apple.com/documentation/uikit/debugging-focus-issues-in-your-app": {
       "file_path": "documentation/UIKit/debugging-focus-issues-in-your-app.md",
@@ -426,7 +426,7 @@
     },
     "https://developer.apple.com/documentation/uikit/disabling-the-pull-down-gesture-for-a-sheet": {
       "file_path": "documentation/UIKit/disabling-the-pull-down-gesture-for-a-sheet.md",
-      "hash": "09c2cee5aefaf5036cc458be73fa10dd0f20b42753adb3cfd8ded3a6a409c750"
+      "hash": "e1f1e1c64252cadedd5d19395de62b3ecec94bb4790297bcf8977fdbac8eb0c6"
     },
     "https://developer.apple.com/documentation/uikit/dismissing-a-view-controller-with-an-unwind-segue": {
       "file_path": "documentation/UIKit/dismissing-a-view-controller-with-an-unwind-segue.md",
@@ -594,7 +594,7 @@
     },
     "https://developer.apple.com/documentation/uikit/illustrating-the-force-altitude-and-azimuth-properties-of-touch-input": {
       "file_path": "documentation/UIKit/illustrating-the-force-altitude-and-azimuth-properties-of-touch-input.md",
-      "hash": "da71912110d40952e02bc5a55a7f5783721e78901fea1e34dc67eb205f57dade"
+      "hash": "8a1a051a48ad964dc801ded02f72ede432cd0b87ddec7ecf9cfa4bd1122bed01"
     },
     "https://developer.apple.com/documentation/uikit/images-and-pdf": {
       "file_path": "documentation/UIKit/images-and-pdf.md",
@@ -622,7 +622,7 @@
     },
     "https://developer.apple.com/documentation/uikit/implementing-modern-collection-views": {
       "file_path": "documentation/UIKit/implementing-modern-collection-views.md",
-      "hash": "108633b4bf0c50d9940c9620f60311c2e7428082b4e5e30850daab85efea58e6"
+      "hash": "4d984e20fb8b841bf932a6b5f79dd43890140269cc198aea512db4ad07b70932"
     },
     "https://developer.apple.com/documentation/uikit/implementing-peek-and-pop": {
       "file_path": "documentation/UIKit/implementing-peek-and-pop.md",
@@ -658,7 +658,7 @@
     },
     "https://developer.apple.com/documentation/uikit/leveraging-touch-input-for-drawing-apps": {
       "file_path": "documentation/UIKit/leveraging-touch-input-for-drawing-apps.md",
-      "hash": "efddd616409c4cc1d7f620068c9480292eea08d99d6f516b308a890032436820"
+      "hash": "761ad7ba79497a548a2a8acc07b0768c3f3c4e29e6736f766676be5249b8d18a"
     },
     "https://developer.apple.com/documentation/uikit/mac-catalyst": {
       "file_path": "documentation/UIKit/mac-catalyst.md",
@@ -5574,7 +5574,7 @@
     },
     "https://developer.apple.com/documentation/uikit/prefetching-collection-view-data": {
       "file_path": "documentation/UIKit/prefetching-collection-view-data.md",
-      "hash": "b3116ab2bf90bf845d99676d3842c7567ecc15521d309f0a66db8600179a9107"
+      "hash": "2407f346080cba3e0cb5bafe9f99dccd4cea38e3bfbdc16bccb471073ff29fab"
     },
     "https://developer.apple.com/documentation/uikit/preparing-your-ui-to-run-in-the-background": {
       "file_path": "documentation/UIKit/preparing-your-ui-to-run-in-the-background.md",
@@ -51386,7 +51386,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/adopting-drag-and-drop-in-a-custom-view.json": {
       "file_path": "documentation/UIKit/adopting-drag-and-drop-in-a-custom-view.md",
-      "hash": "4a2348ab1207ef048b67148de3f599a0bb0b6a731d649e41fff2f16f5e56a806"
+      "hash": "801084d1c93ceeccc9e58dce2d155e289ba4f65560bf9ca362f90513c8dda189"
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/adopting-drag-and-drop-in-a-table-view.json": {
       "file_path": "documentation/UIKit/adopting-drag-and-drop-in-a-table-view.md",
@@ -51398,7 +51398,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/adopting-ios-dark-mode.json": {
       "file_path": "documentation/UIKit/adopting-ios-dark-mode.md",
-      "hash": "29402c31b8c01fec1a1ed6dd5803ec556e3b44eed21eaa94ea241ca7f8ab1fdf"
+      "hash": "7fdd40c122cf4a77556cff86cfe9fc6200f24c58e2f4d7f49df6f19aa974ac1b"
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/adopting-menus-and-uiactions-in-your-user-interface.json": {
       "file_path": "documentation/UIKit/adopting-menus-and-uiactions-in-your-user-interface.md",
@@ -51442,7 +51442,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/asynchronously-loading-images-into-table-and-collection-views.json": {
       "file_path": "documentation/UIKit/asynchronously-loading-images-into-table-and-collection-views.md",
-      "hash": "ff660a7eded4824d8e3f83446b93ba7a1692a93f169cf217afdc1fb0fd831b8e"
+      "hash": "84d6bce2fdd314e249bbafc9797db3863f94bb81ce777ba8ce617509cb97b92a"
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/attaching-gesture-recognizers-to-uikit-controls.json": {
       "file_path": "documentation/UIKit/attaching-gesture-recognizers-to-uikit-controls.md",
@@ -51650,7 +51650,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/creating-self-sizing-table-view-cells.json": {
       "file_path": "documentation/UIKit/creating-self-sizing-table-view-cells.md",
-      "hash": "5a6b320f3a2825a8f9c0119dc8ea0d471449f9e20fda596c50adf49bd510991d"
+      "hash": "c59b619e60c52a957c8f8b0409038974b577b04d8fc05be8f4b28744f6f42652"
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/customizing-a-document-based-app-s-launch-experience.json": {
       "file_path": "documentation/UIKit/customizing-a-document-based-app-s-launch-experience.md",
@@ -51658,7 +51658,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/customizing-an-image-picker-controller.json": {
       "file_path": "documentation/UIKit/customizing-an-image-picker-controller.md",
-      "hash": "4ecbb4cb374d7f95d5db0c28aca8c3c15812ccda803bfc39cc15095c45d3cd16"
+      "hash": "1aea363d4c6d4cb33f3900ced4fe90d29c6ca249502c010abc8db95cb9c452cf"
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/customizing-and-resizing-sheets-in-uikit.json": {
       "file_path": "documentation/UIKit/customizing-and-resizing-sheets-in-uikit.md",
@@ -51666,7 +51666,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/customizing-collection-view-layouts.json": {
       "file_path": "documentation/UIKit/customizing-collection-view-layouts.md",
-      "hash": "e53ef45c4bc6c29064803cb3d6c9f4b5ee332a117f3eed57794ef5ba6f0909da"
+      "hash": "d2be473c49ad31dc8f2164ae140095b4703441311c2259c51d6d47605df9834a"
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/customizing-drawings.json": {
       "file_path": "documentation/UIKit/customizing-drawings.md",
@@ -51690,7 +51690,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/data-delivery-with-drag-and-drop.json": {
       "file_path": "documentation/UIKit/data-delivery-with-drag-and-drop.md",
-      "hash": "83f7752914e096d81c30b0663a9622a54241a678e91f8dee3a8633640a77bf7b"
+      "hash": "b1618930e4118c3a2677bea7f3ea151e75276ec7f38a8e71612e058d78f07361"
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/debugging-focus-issues-in-your-app.json": {
       "file_path": "documentation/UIKit/debugging-focus-issues-in-your-app.md",
@@ -51710,7 +51710,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/disabling-the-pull-down-gesture-for-a-sheet.json": {
       "file_path": "documentation/UIKit/disabling-the-pull-down-gesture-for-a-sheet.md",
-      "hash": "09c2cee5aefaf5036cc458be73fa10dd0f20b42753adb3cfd8ded3a6a409c750"
+      "hash": "e1f1e1c64252cadedd5d19395de62b3ecec94bb4790297bcf8977fdbac8eb0c6"
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/dismissing-a-view-controller-with-an-unwind-segue.json": {
       "file_path": "documentation/UIKit/dismissing-a-view-controller-with-an-unwind-segue.md",
@@ -51878,7 +51878,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/illustrating-the-force-altitude-and-azimuth-properties-of-touch-input.json": {
       "file_path": "documentation/UIKit/illustrating-the-force-altitude-and-azimuth-properties-of-touch-input.md",
-      "hash": "da71912110d40952e02bc5a55a7f5783721e78901fea1e34dc67eb205f57dade"
+      "hash": "8a1a051a48ad964dc801ded02f72ede432cd0b87ddec7ecf9cfa4bd1122bed01"
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/images-and-pdf.json": {
       "file_path": "documentation/UIKit/images-and-pdf.md",
@@ -51906,7 +51906,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/implementing-modern-collection-views.json": {
       "file_path": "documentation/UIKit/implementing-modern-collection-views.md",
-      "hash": "108633b4bf0c50d9940c9620f60311c2e7428082b4e5e30850daab85efea58e6"
+      "hash": "4d984e20fb8b841bf932a6b5f79dd43890140269cc198aea512db4ad07b70932"
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/implementing-peek-and-pop.json": {
       "file_path": "documentation/UIKit/implementing-peek-and-pop.md",
@@ -51942,7 +51942,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/leveraging-touch-input-for-drawing-apps.json": {
       "file_path": "documentation/UIKit/leveraging-touch-input-for-drawing-apps.md",
-      "hash": "efddd616409c4cc1d7f620068c9480292eea08d99d6f516b308a890032436820"
+      "hash": "761ad7ba79497a548a2a8acc07b0768c3f3c4e29e6736f766676be5249b8d18a"
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/mac-catalyst.json": {
       "file_path": "documentation/UIKit/mac-catalyst.md",
@@ -56858,7 +56858,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/prefetching-collection-view-data.json": {
       "file_path": "documentation/UIKit/prefetching-collection-view-data.md",
-      "hash": "b3116ab2bf90bf845d99676d3842c7567ecc15521d309f0a66db8600179a9107"
+      "hash": "2407f346080cba3e0cb5bafe9f99dccd4cea38e3bfbdc16bccb471073ff29fab"
     },
     "https://developer.apple.com/tutorials/data/documentation/uikit/preparing-your-ui-to-run-in-the-background.json": {
       "file_path": "documentation/UIKit/preparing-your-ui-to-run-in-the-background.md",

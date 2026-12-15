@@ -40,6 +40,8 @@ struct Update
 ### Detecting scene-level updates
 - [SceneEvents.AnchoredStateChanged](./anchoredstatechanged.md)
   An event invoked when the anchored state of an anchoring entity changes.
+- [SceneEvents.TrackingStateUpdate](./trackingstateupdate.md)
+  An event type that signals a change of device tracking state.
 
 
 ---

@@ -6,7 +6,7 @@
     },
     "https://developer.apple.com/documentation/localauthentication/accessing-keychain-items-with-face-id-or-touch-id": {
       "file_path": "documentation/LocalAuthentication/accessing-keychain-items-with-face-id-or-touch-id.md",
-      "hash": "0f0df924010cf590a18805aa99ca687abd7b0e30c084766e873637759431f417"
+      "hash": "01f29ee3921f2d0ba70c66a2b29c3c853f362c8381c74828985ecd180e4c0ac2"
     },
     "https://developer.apple.com/documentation/localauthentication/klaaccesscontroloperationcreateitem": {
       "file_path": "documentation/LocalAuthentication/klaaccesscontroloperationcreateitem.md",
@@ -978,7 +978,7 @@
     },
     "https://developer.apple.com/documentation/localauthentication/logging-a-user-into-your-app-with-face-id-or-touch-id": {
       "file_path": "documentation/LocalAuthentication/logging-a-user-into-your-app-with-face-id-or-touch-id.md",
-      "hash": "4ffce17629d68dd6a441af07272816dbeca15408083eb09d67ed38e827a30747"
+      "hash": "3cb202e5a51f22bb32f540f50d7dcbbda86dfe7edd446fe56b9f98fc6c7c2faa"
     },
     "https://developer.apple.com/tutorials/data/documentation/LocalAuthentication.json": {
       "file_path": "documentation/LocalAuthentication/LocalAuthentication.md",
@@ -986,7 +986,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/localauthentication/accessing-keychain-items-with-face-id-or-touch-id.json": {
       "file_path": "documentation/LocalAuthentication/accessing-keychain-items-with-face-id-or-touch-id.md",
-      "hash": "0f0df924010cf590a18805aa99ca687abd7b0e30c084766e873637759431f417"
+      "hash": "01f29ee3921f2d0ba70c66a2b29c3c853f362c8381c74828985ecd180e4c0ac2"
     },
     "https://developer.apple.com/tutorials/data/documentation/localauthentication/klaaccesscontroloperationcreateitem.json": {
       "file_path": "documentation/LocalAuthentication/klaaccesscontroloperationcreateitem.md",
@@ -1958,7 +1958,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/localauthentication/logging-a-user-into-your-app-with-face-id-or-touch-id.json": {
       "file_path": "documentation/LocalAuthentication/logging-a-user-into-your-app-with-face-id-or-touch-id.md",
-      "hash": "4ffce17629d68dd6a441af07272816dbeca15408083eb09d67ed38e827a30747"
+      "hash": "3cb202e5a51f22bb32f540f50d7dcbbda86dfe7edd446fe56b9f98fc6c7c2faa"
     }
   },
   "metadata": {

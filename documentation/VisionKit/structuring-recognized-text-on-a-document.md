@@ -2,15 +2,15 @@
 
 **Framework**: VisionKit  
 **Role**: Sample Code  
-**Download**: [StructuringRecognizedTextOnADocument.zip](https://docs-assets.developer.apple.com/published/c5c850bf6ab8/StructuringRecognizedTextOnADocument.zip)
+**Download**: [StructuringRecognizedTextOnADocument.zip](https://docs-assets.developer.apple.com/published/7b394ecd7d38/StructuringRecognizedTextOnADocument.zip)
 
 Detect, recognize, and structure text on a business card or receipt using Vision and VisionKit.
 
 **Availability**:
-- iOS 13.0+
-- iPadOS 13.0+
-- Mac Catalyst 13.0+
-- Xcode 11.3+
+- iOS 17.0+
+- iPadOS 17.0+
+- Mac Catalyst 17.0+
+- Xcode 27.0+
 
 ## Overview
 

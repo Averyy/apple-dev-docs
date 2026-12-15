@@ -22,13 +22,12 @@ struct TextureQuality
 ## Topics
 
 ### Choosing a quality level
+- [static var standard: Entity.WriteOptions.TextureQuality](./texturequality/standard.md)
+  Reduces the texture file size while preserving most details.
 - [static var medium: Entity.WriteOptions.TextureQuality](./texturequality/medium.md)
   Reduces more the texture file size. RealityKit might not preserve fine details to reach a small file size.
 - [static var low: Entity.WriteOptions.TextureQuality](./texturequality/low.md)
   Aggressively reduces the texture file size. RealityKit can suppress some visual details to reach the smallest file size.
-### Type Properties
-- [static var standard: Entity.WriteOptions.TextureQuality](./texturequality/standard.md)
-  Reduces the texture file size while preserving most details.
 
 ## Relationships
 

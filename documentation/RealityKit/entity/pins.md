@@ -64,6 +64,12 @@ let myJointPinRaw = skeletalPoseEntity.pins.set(named: "myJointPinEscaped", skel
 
 > **Note**: Character escaping is only required for skeletal pose joints.
 
+## See Also
+
+### Connecting entities with pins
+- [func attach(GeometricPin?, to: GeometricPin)](./attach%28_,to%29.md)
+  Attach an entity to a target pin owned by another entity with an optional specified source pin This utility function has the same effect of adding an AttachedTransformComponent created with the same parameter to the entity you are calling upon
+
 
 ---
 

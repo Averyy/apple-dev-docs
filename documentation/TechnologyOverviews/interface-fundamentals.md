@@ -64,12 +64,16 @@ When making decisions about how to build your interface, the platform you target
 
 - [Preparing your app for iPhone Duo](./preparing-your-app-for-iphone-duo.md)
   Update your iOS app to dynamically resize for inner and outer displays, adjust your layout for the folding display, and adapt bars for vertical layout.
+- [Adjusting bar behavior on iPhone Duo](./adjusting-bar-behavior-on-iphone-duo.md)
+  Audit your app’s bars in each iPhone Duo pose, then manage where items appear so important actions stay visible and in predictable places.
 
 ## Topics
 
-### Interface design
+### iPhone Duo
 - [Preparing your app for iPhone Duo](./preparing-your-app-for-iphone-duo.md)
   Update your iOS app to dynamically resize for inner and outer displays, adjust your layout for the folding display, and adapt bars for vertical layout.
+- [Adjusting bar behavior on iPhone Duo](./adjusting-bar-behavior-on-iphone-duo.md)
+  Audit your app’s bars in each iPhone Duo pose, then manage where items appear so important actions stay visible and in predictable places.
 
 
 ---

@@ -30,6 +30,7 @@ case requestError(PhotogrammetrySession.Request, any Error)
   A progress update provided by the session.
 - [case requestComplete(PhotogrammetrySession.Request, PhotogrammetrySession.Result)](./requestcomplete%28_,_%29.md)
   The session finished handling all pending requests.
+- [case requestProgressInfo(PhotogrammetrySession.Request, PhotogrammetrySession.Output.ProgressInfo)](./requestprogressinfo%28_,_%29.md)
 
 
 ---

@@ -30,6 +30,12 @@ enum MeshPrimitive
 - [Sendable](../../../Swift/sendable.md)
 - [SendableMetatype](../../../Swift/sendablemetatype.md)
 
+## See Also
+
+### Configuring the mesh output
+- [var meshPrimitive: PhotogrammetrySession.Configuration.MeshPrimitive](./meshprimitive-swift.property.md)
+  On macOS, this property can be used to change the output geometry mesh primitive for all output geometry in the session, regardless of `Detail` setting. This will also change the mesh primitives in both OBJ and USD outputs. By default, triangle meshes are created.
+
 
 ---
 

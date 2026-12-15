@@ -30,7 +30,7 @@
     },
     "https://developer.apple.com/documentation/pdfkit/custom-graphics": {
       "file_path": "documentation/PDFKit/custom-graphics.md",
-      "hash": "e4c894481dedf99ec882cae879d322577c687a114c41fcf523b30a3e707e4ce5"
+      "hash": "3ed9618f825e5054431f7c60142fa50be37708caa18607812401abafb74b7d88"
     },
     "https://developer.apple.com/documentation/pdfkit/data-representations": {
       "file_path": "documentation/PDFKit/data-representations.md",
@@ -222,7 +222,7 @@
     },
     "https://developer.apple.com/documentation/pdfkit/pdf-widgets": {
       "file_path": "documentation/PDFKit/pdf-widgets.md",
-      "hash": "f511a510062b7b961a9f8476306bc330d1730c2ce214e821f6425dbbd742437a"
+      "hash": "963f447eb61709e4ec0120e8ca936e0666e9d6c1534eef3217f59f6f0d4e40d9"
     },
     "https://developer.apple.com/documentation/pdfkit/pdfaccesspermissions": {
       "file_path": "documentation/PDFKit/pdfaccesspermissions.md",
@@ -3302,7 +3302,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/pdfkit/custom-graphics.json": {
       "file_path": "documentation/PDFKit/custom-graphics.md",
-      "hash": "e4c894481dedf99ec882cae879d322577c687a114c41fcf523b30a3e707e4ce5"
+      "hash": "3ed9618f825e5054431f7c60142fa50be37708caa18607812401abafb74b7d88"
     },
     "https://developer.apple.com/tutorials/data/documentation/pdfkit/data-representations.json": {
       "file_path": "documentation/PDFKit/data-representations.md",
@@ -3494,7 +3494,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/pdfkit/pdf-widgets.json": {
       "file_path": "documentation/PDFKit/pdf-widgets.md",
-      "hash": "f511a510062b7b961a9f8476306bc330d1730c2ce214e821f6425dbbd742437a"
+      "hash": "963f447eb61709e4ec0120e8ca936e0666e9d6c1534eef3217f59f6f0d4e40d9"
     },
     "https://developer.apple.com/tutorials/data/documentation/pdfkit/pdfaccesspermissions.json": {
       "file_path": "documentation/PDFKit/pdfaccesspermissions.md",

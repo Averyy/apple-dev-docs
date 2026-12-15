@@ -22,6 +22,12 @@ This property configures the characteristics of the model’s precision and char
 
 > ❗ **Important**: The system checks this property only when processing a request with the [`PhotogrammetrySession.Request.Detail.custom`](../request/detail/custom.md) detail set.
 
+## See Also
+
+### Customizing detail
+- [PhotogrammetrySession.Configuration.CustomDetailSpecification](./customdetailspecification-swift.struct.md)
+  A structure for specifying various customizable options on the reconstructed model and textures.
+
 
 ---
 

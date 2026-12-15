@@ -41,6 +41,8 @@ To add content to the view’s scene, you first create and add one or more [`Anc
   Adds an anchor to the scene’s list of anchors.
 - [func removeAnchor(any HasAnchoring)](./scene/removeanchor%28_%29.md)
   Removes the specified anchor from the scene.
+- [struct AnchorCollection](./scene/anchorcollection.md)
+  A collection of anchor entities.
 ### Finding entities
 - [func findEntity(named: String) -> Entity?](./scene/findentity%28named%29.md)
   Searches the scene’s anchor entity hierarchies for an entity with the given name.
@@ -71,15 +73,12 @@ To add content to the view’s scene, you first create and add one or more [`Anc
   Returns a `Publisher` for events of the specified type in a `Scene`.
 - [func subscribe<E>(to: E.Type, on: (any EventSource)?, componentType: (any Component.Type)?, (E) -> Void) -> any Cancellable](./scene/subscribe%28to,on,componenttype,_%29.md)
   Subscribes to an event type, optionally limited to events affecting a source entity or scene, or limited to a specific component type for component events.
+- [struct Publisher](./scene/publisher.md)
+  A publisher for the given event type in the scene.
 ### Accessing the command queue
 - [var commandQueue: (any MTLCommandQueue)?](./scene/commandqueue.md)
   If this scene uses a MTLCommandQueue for rendering, returns it.
-### Structures
-- [struct AnchorCollection](./scene/anchorcollection.md)
-  A collection of anchor entities.
-- [struct Publisher](./scene/publisher.md)
-  A publisher for the given event type in the scene.
-### Instance Properties
+### Accessing the timebase
 - [var timebase: CMTimebase](./scene/timebase.md)
   The default timebase for the scene, useful for driving custom times managed by the user which are derived from the scene time.
 ### Default Implementations

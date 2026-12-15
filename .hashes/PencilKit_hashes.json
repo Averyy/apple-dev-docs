@@ -22,7 +22,7 @@
     },
     "https://developer.apple.com/documentation/pencilkit/drawing-with-pencilkit": {
       "file_path": "documentation/PencilKit/drawing-with-pencilkit.md",
-      "hash": "9f138175b77de84e94443696a23b1dd1edb86a3144b8bb52b6a9e7d89f3c1461"
+      "hash": "471c122d1fd1f96a3ff315f8b2b409acdaecac6203fe292bf963e39d492d524f"
     },
     "https://developer.apple.com/documentation/pencilkit/importing-external-drawing-data-into-pencilkit": {
       "file_path": "documentation/PencilKit/importing-external-drawing-data-into-pencilkit.md",
@@ -1710,7 +1710,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/pencilkit/drawing-with-pencilkit.json": {
       "file_path": "documentation/PencilKit/drawing-with-pencilkit.md",
-      "hash": "9f138175b77de84e94443696a23b1dd1edb86a3144b8bb52b6a9e7d89f3c1461"
+      "hash": "471c122d1fd1f96a3ff315f8b2b409acdaecac6203fe292bf963e39d492d524f"
     },
     "https://developer.apple.com/tutorials/data/documentation/pencilkit/importing-external-drawing-data-into-pencilkit.json": {
       "file_path": "documentation/PencilKit/importing-external-drawing-data-into-pencilkit.md",

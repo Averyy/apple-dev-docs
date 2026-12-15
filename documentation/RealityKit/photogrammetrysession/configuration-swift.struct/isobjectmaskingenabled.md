@@ -26,6 +26,12 @@ If this value is true and the request’s samples do include object masks, Reali
 
 If this value is false, RealityKit doesn’t attempt to separate the sample foreground from the background, even if the samples have object masks.
 
+## See Also
+
+### Configuring object masking
+- [var ignoreBoundingBox: Bool](./ignoreboundingbox.md)
+  Ignores any bounding box information embedded in the input images and instead returns all possible geometry that can be automatically estimated using the image set.  The resulting mesh will likely need post-processing. Note: to recover the entire scene geometry as well as ignore the box, `isObjectMaskingEnabled` should also be set to false.
+
 
 ---
 

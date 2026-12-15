@@ -45,6 +45,12 @@ struct CustomDetailSpecification
 - [Sendable](../../../Swift/sendable.md)
 - [SendableMetatype](../../../Swift/sendablemetatype.md)
 
+## See Also
+
+### Customizing detail
+- [var customDetailSpecification: PhotogrammetrySession.Configuration.CustomDetailSpecification](./customdetailspecification-swift.property.md)
+  Defines custom detail level specifications for a photogrammetry session with custom detail level.
+
 
 ---
 

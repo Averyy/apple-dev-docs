@@ -28,6 +28,18 @@ This property is a convenience that maps onto the more general [`clippingMode`](
 
 For new code, prefer [`clippingMode`](./clippingmode-swift.property.md) directly. It supports [`PortalComponent.ClippingMode.volume(_:)`](./clippingmode-swift.enum/volume%28_%29.md) for box-shaped clipping boundaries and pairs naturally with [`crossingMode`](./crossingmode-swift.property.md).
 
+## See Also
+
+### Defining the portal plane
+- [PortalComponent.Plane](./plane.md)
+  A representation of a portal as an infinite plane.
+- [PortalComponent.ClippingPlane](./clippingplane-swift.struct.md)
+  A representation of a portal as an infinite plane.
+- [PortalComponent.Options](./options.md)
+  Options to toggle the portal features on and off.
+- [PortalComponent.SurfaceStyle](./surfacestyle.md)
+  The size of the flat plane mesh that RealityKit generates for a portal.
+
 
 ---
 

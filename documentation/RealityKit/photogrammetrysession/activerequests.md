@@ -29,6 +29,8 @@ This property provides read-only access to the requests that the session activel
   The session is actively processing requests.
 - [var outputs: PhotogrammetrySession.Outputs](./outputs-swift.property.md)
   Returns the outputs message stream which can be asynchronously iterated on.
+- [PhotogrammetrySession.Outputs](./outputs-swift.struct.md)
+  An asynchronous sequence of session-related updates.
 - [PhotogrammetrySession.Output](./output.md)
   Status updates on the object-creation process.
 

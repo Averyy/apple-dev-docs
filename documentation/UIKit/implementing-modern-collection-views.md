@@ -2,7 +2,7 @@
 
 **Framework**: UIKit  
 **Role**: Sample Code  
-**Download**: [ImplementingModernCollectionViews.zip](https://docs-assets.developer.apple.com/published/76a6e639ef2e/ImplementingModernCollectionViews.zip)
+**Download**: [ImplementingModernCollectionViews.zip](https://docs-assets.developer.apple.com/published/f74b1c9c3648/ImplementingModernCollectionViews.zip)
 
 Bring compositional layouts to your app and simplify updating your user interface with diffable data sources.
 
@@ -10,8 +10,8 @@ Bring compositional layouts to your app and simplify updating your user interfac
 - iOS 18.0+
 - iPadOS 18.0+
 - Mac Catalyst 18.0+
-- macOS 11.0+
-- Xcode 16.0+
+- macOS 14.0+
+- Xcode 27.0+
 
 ## Overview
 

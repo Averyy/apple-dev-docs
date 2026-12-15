@@ -2,15 +2,15 @@
 
 **Framework**: PencilKit  
 **Role**: Sample Code  
-**Download**: [DrawingWithPencilKit.zip](https://docs-assets.developer.apple.com/published/d18940fcfc4f/DrawingWithPencilKit.zip)
+**Download**: [DrawingWithPencilKit.zip](https://docs-assets.developer.apple.com/published/251298e2d6d2/DrawingWithPencilKit.zip)
 
 Add expressive, low-latency drawing to your app using PencilKit.
 
 **Availability**:
-- iOS 13.0+
-- iPadOS 13.0+
-- Mac Catalyst 13.0+
-- Xcode 11.5+
+- iOS 17.0+
+- iPadOS 17.0+
+- Mac Catalyst 17.0+
+- Xcode 27.0+
 
 ## Overview
 

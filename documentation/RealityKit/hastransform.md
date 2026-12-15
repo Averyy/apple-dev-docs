@@ -56,6 +56,8 @@ All entities automatically adopt this protocol because the [`Entity`](./entity.m
   Move an entity between a volumetric window and an immersive space using coordinate space transformations.
 - [func transformMatrix(relativeTo: Entity?) -> float4x4](./hastransform/transformmatrix%28relativeto%29.md)
   Gets the 4 x 4 transform matrix of an entity relative to the given entity.
+- [func setTransformMatrix(float4x4, relativeTo: Entity?)](./hastransform/settransformmatrix%28_,relativeto%29.md)
+  Sets the transform of the entity relative to the given reference entity using a 4x4 matrix representation.
 ### Moving an entity
 - [func move(to: Transform, relativeTo: Entity?)](./hastransform/move%28to,relativeto%29-6lohd.md)
   Moves an entity instantly to a new location given by a transform.
@@ -97,8 +99,6 @@ All entities automatically adopt this protocol because the [`Entity`](./entity.m
   Moves an entity instantly to a new location given by a transform.
 - [func move(to:relativeTo:duration:timingFunction:)](./hastransform/move%28to,relativeto,duration,timingfunction%29.md)
   Moves an entity over a period of time to a new location given by a transform.
-- [func setTransformMatrix(float4x4, relativeTo: Entity?)](./hastransform/settransformmatrix%28_,relativeto%29.md)
-  Sets the transform of the entity relative to the given reference entity using a 4x4 matrix representation.
 
 ## Relationships
 

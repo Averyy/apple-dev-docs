@@ -2,15 +2,15 @@
 
 **Framework**: Local Authentication  
 **Role**: Sample Code  
-**Download**: [LoggingAUserIntoYourAppWithFaceIDOrTouchID.zip](https://docs-assets.developer.apple.com/published/a6e7eb261400/LoggingAUserIntoYourAppWithFaceIDOrTouchID.zip)
+**Download**: [LoggingAUserIntoYourAppWithFaceIDOrTouchID.zip](https://docs-assets.developer.apple.com/published/611db5ecc032/LoggingAUserIntoYourAppWithFaceIDOrTouchID.zip)
 
 Supplement your own authentication scheme with biometric authentication, making it easy for users to access sensitive parts of your app.
 
 **Availability**:
-- iOS 15.5+
-- iPadOS 15.5+
-- Mac Catalyst 15.5+
-- Xcode 13.1+
+- iOS 16.0+
+- iPadOS 16.0+
+- Mac Catalyst 16.0+
+- Xcode 27.0+
 
 ## Overview
 

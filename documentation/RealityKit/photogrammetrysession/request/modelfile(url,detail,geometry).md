@@ -29,6 +29,10 @@ case modelFile(url: URL, detail: PhotogrammetrySession.Request.Detail = .reduced
 ### Specifying the output
 - [case modelEntity(detail: PhotogrammetrySession.Request.Detail, geometry: PhotogrammetrySession.Request.Geometry?)](./modelentity%28detail,geometry%29.md)
   An object-creation request stored in-memory for immediate display.
+- [PhotogrammetrySession.Request.pointCloud](./pointcloud.md)
+  The raw detected points from the pictures with no polygons connecting them.
+- [PhotogrammetrySession.Request.poses](./poses.md)
+  Requests the estimated pose of the camera in each shot (relative to the common estimated coordinate system shared with the `.bounds` request).
 - [PhotogrammetrySession.Request.bounds](./bounds.md)
   An object-creation request that returns a box the same size as the created model.
 - [PhotogrammetrySession.Request.Detail](./detail.md)

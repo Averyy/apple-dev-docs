@@ -149,6 +149,7 @@ All entities inherit a few common components from the [`Entity`](./entity.md) ba
 - [func playAnimation(named: String, transitionDuration: TimeInterval, startsPaused: Bool, recursive: Bool) -> AnimationPlaybackController](./entity/playanimation%28named,transitionduration,startspaused,recursive%29.md)
   Plays all the animations with the given name on the entity.
 - [var bindableValues: BindableValuesReference](./entity/bindablevalues.md)
+- [static func animate(Animation, body: () -> Void, completion: (() -> Void)?)](./entity/animate%28_,body,completion%29.md)
 - [subscript(BindTarget.EntityPath) -> Entity?](./entity/subscript%28_%29.md)
   Resolves the entity from the given entity path.
 ### Animating and controlling characters
@@ -207,8 +208,23 @@ All entities inherit a few common components from the [`Entity`](./entity.md) ba
   A succinct label that identifies the purpose of the image.
 - [var accessibilityDescription: String?](./entity/accessibilitydescription.md)
   A longer description of the entity for use by assistive technologies.
+### Observing an entity
+- [var observable: Entity.Observable](./entity/observable-swift.property.md)
+  The version of the entity observable by Swift.
+- [Entity.Observable](./entity/observable-swift.struct.md)
+  An observable interface to an entity’s properties and components, enabling reactive updates using Swift’s Observation framework.
+### Connecting entities with pins
+- [var pins: EntityGeometricPins](./entity/pins.md)
+  The entity’s geometric pins.
+- [func attach(GeometricPin?, to: GeometricPin)](./entity/attach%28_,to%29.md)
+  Attach an entity to a target pin owned by another entity with an optional specified source pin This utility function has the same effect of adding an AttachedTransformComponent created with the same parameter to the entity you are calling upon
+### Triggering behaviors
+- [func applyTapForBehaviors() -> Bool](./entity/applytapforbehaviors%28%29.md)
+  Apply a tap to an Entity or one of its ancestors to trigger a RealityComposer behavior if one is present.
 ### Creating an entity from data
 - [convenience init(from: Data, named: String?, contentType: UTType) async throws](./entity/init%28from,named,contenttype%29.md)
+  Creates an entity by asynchronously loading it from the in-memory contents of a file stored in a Data object.
+- [convenience init(from: Data, named: String?) async throws](./entity/init%28from,named%29.md)
   Creates an entity by asynchronously loading it from the in-memory contents of a file stored in a Data object.
 ### Writing an entity to a file
 - [func write(to: URL, options: Entity.WriteOptions) async throws](./entity/write%28to,options%29.md)
@@ -219,26 +235,9 @@ All entities inherit a few common components from the [`Entity`](./entity.md) ba
 ### Playing spatial audio
 - [func playAudio(AudioResource, at: AVAudioTime) throws -> AudioPlaybackController](./entity/playaudio%28_,at%29.md)
   Asynchronously prepares and plays a new audio playback instance at a specified time on this entity.
-### Structures
-- [Entity.Observable](./entity/observable-swift.struct.md)
-  An observable interface to an entity’s properties and components, enabling reactive updates using Swift’s Observation framework.
 ### Initializers
 - [convenience(components:)](./entity/init%28components%29.md)
   Creates an entity with multiple components.
-- [convenience init(from: Data, named: String?) async throws](./entity/init%28from,named%29.md)
-  Creates an entity by asynchronously loading it from the in-memory contents of a file stored in a Data object.
-### Instance Properties
-- [var observable: Entity.Observable](./entity/observable-swift.property.md)
-  The version of the entity observable by Swift.
-- [var pins: EntityGeometricPins](./entity/pins.md)
-  The entity’s geometric pins.
-### Instance Methods
-- [func applyTapForBehaviors() -> Bool](./entity/applytapforbehaviors%28%29.md)
-  Apply a tap to an Entity or one of its ancestors to trigger a RealityComposer behavior if one is present.
-- [func attach(GeometricPin?, to: GeometricPin)](./entity/attach%28_,to%29.md)
-  Attach an entity to a target pin owned by another entity with an optional specified source pin This utility function has the same effect of adding an AttachedTransformComponent created with the same parameter to the entity you are calling upon
-### Type Methods
-- [static func animate(Animation, body: () -> Void, completion: (() -> Void)?)](./entity/animate%28_,body,completion%29.md)
 ### Default Implementations
 - [CustomDebugStringConvertible Implementations](./entity/customdebugstringconvertible-implementations.md)
 - [Equatable Implementations](./entity/equatable-implementations.md)

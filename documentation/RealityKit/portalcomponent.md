@@ -134,53 +134,53 @@ Different lighting environments light the portal crossing entities based on whic
 
 ## Topics
 
-### Defining the portal volume
-- [PortalComponent.Volume](./portalcomponent/volume.md)
-  A box-shaped region in portal-local space that defines a volumetric portal boundary.
-### Configuring lighting blend
-- [var lightingBlendDistance: Float](./portalcomponent/lightingblenddistance.md)
-  The distance over which crossing-entity lighting blends between the host scene and the portal world.
-### Structures
-- [PortalComponent.BoundaryStyle](./portalcomponent/boundarystyle.md)
-  The shape of a portal’s clipping and crossing boundary.
-- [PortalComponent.ClippingPlane](./portalcomponent/clippingplane-swift.struct.md)
-  A representation of a portal as an infinite plane.
-- [PortalComponent.Options](./portalcomponent/options.md)
-  Options to toggle the portal features on and off.
-- [PortalComponent.Plane](./portalcomponent/plane.md)
-  A representation of a portal as an infinite plane.
-- [PortalComponent.Portal](./portalcomponent/portal.md)
-  A pair of related entities that make up a configured portal.
-- [PortalComponent.SurfaceStyle](./portalcomponent/surfacestyle.md)
-  The size of the flat plane mesh that RealityKit generates for a portal.
-### Initializers
+### Creating a portal component
 - [init(target: Entity, clippingMode: PortalComponent.ClippingMode, crossingMode: PortalComponent.CrossingMode)](./portalcomponent/init%28target,clippingmode,crossingmode%29.md)
   Creates a portal component with a target entity, clipping mode, and crossing mode.
 - [init(target: Entity, clippingPlane: PortalComponent.ClippingPlane?)](./portalcomponent/init%28target,clippingplane%29.md)
   Creates a portal component with a target entity and an optional clipping plane.
 - [init(target: Entity, plane: PortalComponent.Plane, options: PortalComponent.Options)](./portalcomponent/init%28target,plane,options%29.md)
   Creates a portal component with a target entity, a single planar definition, and portal options.
-### Instance Properties
-- [var clippingMode: PortalComponent.ClippingMode](./portalcomponent/clippingmode-swift.property.md)
-  The clipping behavior of the portal component.
-- [var clippingPlane: PortalComponent.ClippingPlane?](./portalcomponent/clippingplane-swift.property.md)
-  The clipping plane of the portal, in the entity’s local coordinates.
-- [var crossingMode: PortalComponent.CrossingMode](./portalcomponent/crossingmode-swift.property.md)
-  The crossing behavior of the portal component.
+### Accessing the target world
 - [var targetEntity: Entity?](./portalcomponent/targetentity.md)
   The root entity for the portal’s target world.
-### Type Methods
-- [static func configure(world: Entity, portalEntity: Entity, surfaceStyle: PortalComponent.SurfaceStyle, boundaryStyle: PortalComponent.BoundaryStyle, boundaryMode: PortalComponent.BoundaryMode)](./portalcomponent/configure%28world,portalentity,surfacestyle,boundarystyle,boundarymode%29.md)
-  Configures an existing pair of entities as a portal and its target world.
-- [static func makePortal(surfaceStyle: PortalComponent.SurfaceStyle, boundaryStyle: PortalComponent.BoundaryStyle, boundaryMode: PortalComponent.BoundaryMode) -> PortalComponent.Portal](./portalcomponent/makeportal%28surfacestyle,boundarystyle,boundarymode%29.md)
-  Creates a portal entity and a world entity, and configures them.
-### Enumerations
-- [PortalComponent.BoundaryMode](./portalcomponent/boundarymode.md)
-  A combination of clipping and crossing behaviors to apply to a portal boundary.
+### Defining the portal volume
+- [PortalComponent.Volume](./portalcomponent/volume.md)
+  A box-shaped region in portal-local space that defines a volumetric portal boundary.
+### Configuring lighting blend
+- [var lightingBlendDistance: Float](./portalcomponent/lightingblenddistance.md)
+  The distance over which crossing-entity lighting blends between the host scene and the portal world.
+### Configuring clipping and crossing
+- [var clippingMode: PortalComponent.ClippingMode](./portalcomponent/clippingmode-swift.property.md)
+  The clipping behavior of the portal component.
 - [PortalComponent.ClippingMode](./portalcomponent/clippingmode-swift.enum.md)
   Specifies the mode of clipping for a portal.
+- [var crossingMode: PortalComponent.CrossingMode](./portalcomponent/crossingmode-swift.property.md)
+  The crossing behavior of the portal component.
 - [PortalComponent.CrossingMode](./portalcomponent/crossingmode-swift.enum.md)
   Specifies the mode of crossing for a portal.
+- [PortalComponent.BoundaryMode](./portalcomponent/boundarymode.md)
+  A combination of clipping and crossing behaviors to apply to a portal boundary.
+- [PortalComponent.BoundaryStyle](./portalcomponent/boundarystyle.md)
+  The shape of a portal’s clipping and crossing boundary.
+### Defining the portal plane
+- [PortalComponent.Plane](./portalcomponent/plane.md)
+  A representation of a portal as an infinite plane.
+- [PortalComponent.ClippingPlane](./portalcomponent/clippingplane-swift.struct.md)
+  A representation of a portal as an infinite plane.
+- [var clippingPlane: PortalComponent.ClippingPlane?](./portalcomponent/clippingplane-swift.property.md)
+  The clipping plane of the portal, in the entity’s local coordinates.
+- [PortalComponent.Options](./portalcomponent/options.md)
+  Options to toggle the portal features on and off.
+- [PortalComponent.SurfaceStyle](./portalcomponent/surfacestyle.md)
+  The size of the flat plane mesh that RealityKit generates for a portal.
+### Building a portal
+- [PortalComponent.Portal](./portalcomponent/portal.md)
+  A pair of related entities that make up a configured portal.
+- [static func makePortal(surfaceStyle: PortalComponent.SurfaceStyle, boundaryStyle: PortalComponent.BoundaryStyle, boundaryMode: PortalComponent.BoundaryMode) -> PortalComponent.Portal](./portalcomponent/makeportal%28surfacestyle,boundarystyle,boundarymode%29.md)
+  Creates a portal entity and a world entity, and configures them.
+- [static func configure(world: Entity, portalEntity: Entity, surfaceStyle: PortalComponent.SurfaceStyle, boundaryStyle: PortalComponent.BoundaryStyle, boundaryMode: PortalComponent.BoundaryMode)](./portalcomponent/configure%28world,portalentity,surfacestyle,boundarystyle,boundarymode%29.md)
+  Configures an existing pair of entities as a portal and its target world.
 
 ## Relationships
 

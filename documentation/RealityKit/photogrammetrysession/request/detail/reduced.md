@@ -29,6 +29,8 @@ case reduced
   A high-quality object with significant resource requirements.
 - [PhotogrammetrySession.Request.Detail.raw](./raw.md)
   The raw-created object at the highest possible resolution.
+- [PhotogrammetrySession.Request.Detail.custom](./custom.md)
+  A custom quality for the model, with specifics defined by the photogrammetry session.
 
 
 ---

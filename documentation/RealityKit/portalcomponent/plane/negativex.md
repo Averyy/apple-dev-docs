@@ -20,6 +20,20 @@ A portal plane sitting at the origin facing the negative x direction.
 static let negativeX: PortalComponent.Plane
 ```
 
+## See Also
+
+### Using predefined planes
+- [static let positiveX: PortalComponent.Plane](./positivex.md)
+  A portal plane sitting at the origin facing the positive x direction.
+- [static let positiveY: PortalComponent.Plane](./positivey.md)
+  A portal plane sitting at the origin facing the positive y direction.
+- [static let negativeY: PortalComponent.Plane](./negativey.md)
+  A portal plane sitting at the origin facing the negative y direction.
+- [static let positiveZ: PortalComponent.Plane](./positivez.md)
+  A portal plane sitting at the origin facing the positive z direction.
+- [static let negativeZ: PortalComponent.Plane](./negativez.md)
+  A portal plane sitting at the origin facing the negative z direction.
+
 
 ---
 

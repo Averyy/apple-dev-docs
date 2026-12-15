@@ -23,6 +23,7 @@ var transform: Transform
 ### Accessing geometry data
 - [var bounds: BoundingBox](./bounds.md)
   The bounding box for the created entity.
+- [var orientedBounds: OrientedBoundingBox](./orientedbounds.md)
 
 
 ---

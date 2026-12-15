@@ -9,6 +9,7 @@ A Boolean value that indicates whether core features of your app may perform bet
 **Availability**:
 - iOS 15.0+
 - iPadOS 15.0+
+- tvOS 27.3+
 - visionOS 2.5+
 
 ## Details

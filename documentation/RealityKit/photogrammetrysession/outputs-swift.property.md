@@ -29,6 +29,8 @@ var outputs: PhotogrammetrySession.Outputs { get }
   The session’s active request objects.
 - [var isProcessing: Bool](./isprocessing.md)
   The session is actively processing requests.
+- [PhotogrammetrySession.Outputs](./outputs-swift.struct.md)
+  An asynchronous sequence of session-related updates.
 - [PhotogrammetrySession.Output](./output.md)
   Status updates on the object-creation process.
 

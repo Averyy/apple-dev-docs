@@ -48,6 +48,12 @@ When you access properties in this structure, they participate in Observation. T
 - [var transform: Transform](./observable-swift.struct/transform.md)
   The entity’s position, rotation, and scale, enabling observation of its complete spatial state.
 
+## See Also
+
+### Observing an entity
+- [var observable: Entity.Observable](./observable-swift.property.md)
+  The version of the entity observable by Swift.
+
 
 ---
 

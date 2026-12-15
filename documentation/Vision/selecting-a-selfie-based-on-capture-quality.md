@@ -2,15 +2,15 @@
 
 **Framework**: Vision  
 **Role**: Sample Code  
-**Download**: [SelectingASelfieBasedOnCaptureQuality.zip](https://docs-assets.developer.apple.com/published/1a22def1b6eb/SelectingASelfieBasedOnCaptureQuality.zip)
+**Download**: [SelectingASelfieBasedOnCaptureQuality.zip](https://docs-assets.developer.apple.com/published/f33886f27fef/SelectingASelfieBasedOnCaptureQuality.zip)
 
 Compare face-capture quality in a set of images by using Vision.
 
 **Availability**:
-- iOS 13.0+
-- iPadOS 13.0+
-- Mac Catalyst 13.0+
-- Xcode 14.2+
+- iOS 17.0+
+- iPadOS 17.0+
+- Mac Catalyst 17.0+
+- Xcode 27.0+
 
 ## Overview
 
@@ -24,7 +24,7 @@ First the app creates and performs a `VNDetectFaceCaptureQualityRequest` and obt
 let faceDetectionRequest = VNDetectFaceCaptureQualityRequest()
 do {
     try handler.perform([faceDetectionRequest])
-    guard let faceObservations = faceDetectionRequest.results as? [VNFaceObservation] else {
+    guard let faceObservations = faceDetectionRequest.results else {
         return
     }
     displayFaceObservations(faceObservations)
@@ -42,7 +42,7 @@ Then the app passes the face observations to `saveFaceObservations(_:in:)`, wher
 let faceDetectionRequest = VNDetectFaceCaptureQualityRequest()
 do {
     try handler.perform([faceDetectionRequest])
-    guard let faceObservations = faceDetectionRequest.results as? [VNFaceObservation] else {
+    guard let faceObservations = faceDetectionRequest.results else {
         return
     }
     displayFaceObservations(faceObservations)
@@ -74,8 +74,8 @@ cell.label.text = "\(savedFace.qualityScore)"
 
 To run this sample app, you need the following:
 
-- Xcode 11 or later
-- iPhone with iOS 13 or later
+- Xcode 27 or later
+- iPhone with iOS 17 or later
 
 Connect the iPhone to the Mac over USB. The first time you run this sample app, the system prompts you to grant the app access to the camera. You must allow the sample app to access the camera for it to function correctly.
 

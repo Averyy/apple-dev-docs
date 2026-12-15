@@ -40,6 +40,10 @@ For more information on using [`PhotogrammetrySession`](../photogrammetrysession
   An object-creation request saved to a USDZ file or a folder (for OBJ output).
 - [case modelEntity(detail: PhotogrammetrySession.Request.Detail, geometry: PhotogrammetrySession.Request.Geometry?)](./request/modelentity%28detail,geometry%29.md)
   An object-creation request stored in-memory for immediate display.
+- [PhotogrammetrySession.Request.pointCloud](./request/pointcloud.md)
+  The raw detected points from the pictures with no polygons connecting them.
+- [PhotogrammetrySession.Request.poses](./request/poses.md)
+  Requests the estimated pose of the camera in each shot (relative to the common estimated coordinate system shared with the `.bounds` request).
 - [PhotogrammetrySession.Request.bounds](./request/bounds.md)
   An object-creation request that returns a box the same size as the created model.
 - [PhotogrammetrySession.Request.Detail](./request/detail.md)
@@ -47,11 +51,6 @@ For more information on using [`PhotogrammetrySession`](../photogrammetrysession
 ### Transforming the created model
 - [PhotogrammetrySession.Request.Geometry](./request/geometry.md)
   An object that holds a bounding box and transformation data for a request.
-### Enumeration Cases
-- [PhotogrammetrySession.Request.pointCloud](./request/pointcloud.md)
-  The raw detected points from the pictures with no polygons connecting them.
-- [PhotogrammetrySession.Request.poses](./request/poses.md)
-  Requests the estimated pose of the camera in each shot (relative to the common estimated coordinate system shared with the `.bounds` request).
 
 ## Relationships
 

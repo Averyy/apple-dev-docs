@@ -2,15 +2,15 @@
 
 **Framework**: UIKit  
 **Role**: Sample Code  
-**Download**: [LeveragingTouchInputForDrawingApps.zip](https://docs-assets.developer.apple.com/published/72f431f71f59/LeveragingTouchInputForDrawingApps.zip)
+**Download**: [LeveragingTouchInputForDrawingApps.zip](https://docs-assets.developer.apple.com/published/6635db8e7a4c/LeveragingTouchInputForDrawingApps.zip)
 
 Capture touches as a series of strokes and render them efficiently on a drawing canvas.
 
 **Availability**:
-- iOS 10.0+
-- iPadOS 10.0+
-- Mac Catalyst 10.0+
-- Xcode 11.3+
+- iOS 17.0+
+- iPadOS 17.0+
+- Mac Catalyst 17.0+
+- Xcode 27.0+
 
 ## Overview
 

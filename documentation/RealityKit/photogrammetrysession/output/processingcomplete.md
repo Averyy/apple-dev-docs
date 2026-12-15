@@ -30,6 +30,8 @@ case processingComplete
   The data ingestion portion of the process is complete.
 - [PhotogrammetrySession.Output.processingCancelled](./processingcancelled.md)
   All pending requests are canceled.
+- [PhotogrammetrySession.Output.stitchingIncomplete](./stitchingincomplete.md)
+  The session reconstruction could not fully stitch all images of the object.
 
 
 ---

@@ -2,15 +2,15 @@
 
 **Framework**: UIKit  
 **Role**: Sample Code  
-**Download**: [DataDeliveryWithDragAndDrop.zip](https://docs-assets.developer.apple.com/published/3c5ab9f0f457/DataDeliveryWithDragAndDrop.zip)
+**Download**: [DataDeliveryWithDragAndDrop.zip](https://docs-assets.developer.apple.com/published/546127d19f5e/DataDeliveryWithDragAndDrop.zip)
 
 Share data between iPad apps during a drag and drop operation using an item provider.
 
 **Availability**:
-- iOS 11.0+
-- iPadOS 11.0+
-- Mac Catalyst 11.0+
-- Xcode 11.0+
+- iOS 17.0+
+- iPadOS 17.0+
+- Mac Catalyst 17.0+
+- Xcode 27.0+
 
 ## Overview
 

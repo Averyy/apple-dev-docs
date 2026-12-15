@@ -2,15 +2,15 @@
 
 **Framework**: Core ML  
 **Role**: Sample Code  
-**Download**: [IntegratingACoreMLModelIntoYourApp.zip](https://docs-assets.developer.apple.com/published/daeacfd7a9fd/IntegratingACoreMLModelIntoYourApp.zip)
+**Download**: [IntegratingACoreMLModelIntoYourApp.zip](https://docs-assets.developer.apple.com/published/e6cfb56e342b/IntegratingACoreMLModelIntoYourApp.zip)
 
 Add a simple model to an app, pass input data to the model, and process the model’s predictions.
 
 **Availability**:
-- iOS 12.0+
-- iPadOS 12.0+
-- Mac Catalyst 12.0+
-- Xcode 15.2+
+- iOS 17.0+
+- iPadOS 17.0+
+- Mac Catalyst 17.0+
+- Xcode 27.0+
 
 ## Overview
 

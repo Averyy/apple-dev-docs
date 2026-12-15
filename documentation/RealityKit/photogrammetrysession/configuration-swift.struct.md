@@ -33,9 +33,12 @@ Use the default values in most instances. In some cases, you may improve the qua
 ### Creating a configuration
 - [init()](./configuration-swift.struct/init%28%29.md)
   Creates a configuration using default values.
+- [init(checkpointDirectory: URL)](./configuration-swift.struct/init%28checkpointdirectory%29.md)
 ### Configuring object masking
 - [var isObjectMaskingEnabled: Bool](./configuration-swift.struct/isobjectmaskingenabled.md)
   A Boolean value that indicates whether the session uses object masks.
+- [var ignoreBoundingBox: Bool](./configuration-swift.struct/ignoreboundingbox.md)
+  Ignores any bounding box information embedded in the input images and instead returns all possible geometry that can be automatically estimated using the image set.  The resulting mesh will likely need post-processing. Note: to recover the entire scene geometry as well as ignore the box, `isObjectMaskingEnabled` should also be set to false.
 ### Configuring sample ordering
 - [var sampleOrdering: PhotogrammetrySession.Configuration.SampleOrdering](./configuration-swift.struct/sampleordering-swift.property.md)
   The order of the image samples.
@@ -46,21 +49,17 @@ Use the default values in most instances. In some cases, you may improve the qua
   The precision of landmark detection.
 - [PhotogrammetrySession.Configuration.FeatureSensitivity](./configuration-swift.struct/featuresensitivity-swift.enum.md)
   The sensitivity to sample landmarks.
-### Structures
-- [PhotogrammetrySession.Configuration.CustomDetailSpecification](./configuration-swift.struct/customdetailspecification-swift.struct.md)
-  A structure for specifying various customizable options on the reconstructed model and textures.
-### Initializers
-- [init(checkpointDirectory: URL)](./configuration-swift.struct/init%28checkpointdirectory%29.md)
-### Instance Properties
+### Resuming from checkpoints
 - [var checkpointDirectory: URL?](./configuration-swift.struct/checkpointdirectory.md)
   The directory that a the photogrammetry session uses for checkpoints during reconstruction.
+### Customizing detail
 - [var customDetailSpecification: PhotogrammetrySession.Configuration.CustomDetailSpecification](./configuration-swift.struct/customdetailspecification-swift.property.md)
   Defines custom detail level specifications for a photogrammetry session with custom detail level.
-- [var ignoreBoundingBox: Bool](./configuration-swift.struct/ignoreboundingbox.md)
-  Ignores any bounding box information embedded in the input images and instead returns all possible geometry that can be automatically estimated using the image set.  The resulting mesh will likely need post-processing. Note: to recover the entire scene geometry as well as ignore the box, `isObjectMaskingEnabled` should also be set to false.
+- [PhotogrammetrySession.Configuration.CustomDetailSpecification](./configuration-swift.struct/customdetailspecification-swift.struct.md)
+  A structure for specifying various customizable options on the reconstructed model and textures.
+### Configuring the mesh output
 - [var meshPrimitive: PhotogrammetrySession.Configuration.MeshPrimitive](./configuration-swift.struct/meshprimitive-swift.property.md)
   On macOS, this property can be used to change the output geometry mesh primitive for all output geometry in the session, regardless of `Detail` setting. This will also change the mesh primitives in both OBJ and USD outputs. By default, triangle meshes are created.
-### Enumerations
 - [PhotogrammetrySession.Configuration.MeshPrimitive](./configuration-swift.struct/meshprimitive-swift.enum.md)
   The type of geometric mesh primitives to create in model output
 

@@ -1,13 +1,13 @@
-# Safari 27.3 Beta Release Notes
+# Safari 27.3 Release Notes
 
 **Framework**: Safari Release Notes  
 **Role**: Article
 
-Released December 7, 2026 — 27.3 beta (20626.1.29)
+Released December 14, 2026 — 27.3 (20626.1.29)
 
 ## Overview
 
-Safari 27.3 beta is available for iOS 27.3 beta, iPadOS 27.3 beta, visionOS 27.3 beta, macOS 27.3 beta, macOS 26, and macOS Sequoia.
+Safari 27.3 is available for iOS 27.3, iPadOS 27.3, visionOS 27.3, macOS 27.3, macOS 26, and macOS Sequoia.
 
 ### Accessibility
 
@@ -56,6 +56,7 @@ Safari 27.3 beta is available for iOS 27.3 beta, iPadOS 27.3 beta, visionOS 27.3
 
 #### New Features
 
+- Added support for new actions in Safari that let you ask Siri AI to move, sort, organize, and close tabs. Siri can also draw on the entire content of a web page — even content that is not currently in view — to answer a question or take action on a user’s behalf.  (179537833)
 - Vertical Tabs introduces a new vertical layout for navigating and managing tabs with a space-efficient design that maximizes webpage content.  (188851209)
 - Added Adaptive Dark Mode, which automatically adapts bright web pages that don’t natively support dark mode, giving users an optimized viewing experience when browsing at night or in dark environments.  (189226811)
 - Added support for opting out of Adaptive Dark Mode when `color-scheme: only light` is specified.  (191328852)
@@ -602,6 +603,12 @@ Safari 27.3 beta is available for iOS 27.3 beta, iPadOS 27.3 beta, visionOS 27.3
 
 - Removed the non-standard `DataTransferItemList.prototype.item()` method to match the HTML specification; use index access such as `items[0]` instead. (185019165)
 
+### Web Apps
+
+#### Resolved Issues
+
+- Fixed an issue where Home Screen web apps showed an overly pronounced blur at the top of the screen.  (190659242)
+
 ### Web Audio
 
 #### Resolved Issues
@@ -632,7 +639,6 @@ Safari 27.3 beta is available for iOS 27.3 beta, iPadOS 27.3 beta, visionOS 27.3
 - Fixed an issue where a high priority static declarativeNetRequest redirect rule was not favored over a low priority session redirect rule. (176176246)
 - Fixed an issue where `webRequest` events did not fire for loads blocked by a declarativeNetRequest rule. (176177851)
 - Fixed an issue where `webRequest` events did not fire for page loads created with `tabs.create`. (177727052)
-- Fixed an issue where an extension’s service worker lost its clients after being unloaded and reloaded, preventing it from finding an existing offscreen document. (186116488)
 
 ### Web Inspector
 
@@ -743,12 +749,6 @@ Safari 27.3 beta is available for iOS 27.3 beta, iPadOS 27.3 beta, visionOS 27.3
 
 - Fixed `WebPage.backForwardList` in the SwiftUI WebKit API not reflecting navigations, so the list now updates reliably and changes to it can be observed. (184634983)
 - Fixed an issue where `WKWebView.magnification` reported the pre-gesture scale for a few moments after a pinch-to-zoom gesture ended, instead of the scale about to commit. (185381317)
-
-### Web Apps
-
-#### Resolved Issues
-
-- Fixed an issue where Home Screen web apps showed an overly pronounced blur at the top of the screen. (190659242)
 
 ### WebRTC
 

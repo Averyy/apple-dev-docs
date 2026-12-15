@@ -358,7 +358,7 @@
     },
     "https://developer.apple.com/documentation/metal/managing-your-metal-app-window-in-ipados": {
       "file_path": "documentation/Metal/managing-your-metal-app-window-in-ipados.md",
-      "hash": "61a9277d0d5a8076a3c3489fb4522bbbed4115745f070ce6cb0ca674df233148"
+      "hash": "499e387d8633d3feb85a547df1bdd52da3afff90f2f4020a2f1d41f38241e18f"
     },
     "https://developer.apple.com/documentation/metal/manipulating-metal-binary-archives": {
       "file_path": "documentation/Metal/manipulating-metal-binary-archives.md",
@@ -16850,7 +16850,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/managing-your-metal-app-window-in-ipados.json": {
       "file_path": "documentation/Metal/managing-your-metal-app-window-in-ipados.md",
-      "hash": "61a9277d0d5a8076a3c3489fb4522bbbed4115745f070ce6cb0ca674df233148"
+      "hash": "499e387d8633d3feb85a547df1bdd52da3afff90f2f4020a2f1d41f38241e18f"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/manipulating-metal-binary-archives.json": {
       "file_path": "documentation/Metal/manipulating-metal-binary-archives.md",

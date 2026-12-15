@@ -18,6 +18,12 @@ Ignores any bounding box information embedded in the input images and instead re
 var ignoreBoundingBox: Bool
 ```
 
+## See Also
+
+### Configuring object masking
+- [var isObjectMaskingEnabled: Bool](./isobjectmaskingenabled.md)
+  A Boolean value that indicates whether the session uses object masks.
+
 
 ---
 

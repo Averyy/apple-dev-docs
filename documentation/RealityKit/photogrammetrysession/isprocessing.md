@@ -25,6 +25,8 @@ var isProcessing: Bool { get }
   The session’s active request objects.
 - [var outputs: PhotogrammetrySession.Outputs](./outputs-swift.property.md)
   Returns the outputs message stream which can be asynchronously iterated on.
+- [PhotogrammetrySession.Outputs](./outputs-swift.struct.md)
+  An asynchronous sequence of session-related updates.
 - [PhotogrammetrySession.Output](./output.md)
   Status updates on the object-creation process.
 

@@ -27,6 +27,12 @@ func unproject(_ keyPath: KeyPath<Value, CGPoint>, to realitySpace: some Reality
 - `keyPath`: A key path for a point on the gesture value.
 - `realitySpace`: The 3D coordinate space of the returned point.
 
+## See Also
+
+### Unprojecting gesture points
+- [func unproject(CGPoint, from: some CoordinateSpaceProtocol, to: some RealityCoordinateSpace) -> SIMD3<Float>?](./unproject%28_,from,to%29.md)
+  Unproject `point` from a 2D coordinate space into 3D world coordinates.
+
 
 ---
 

@@ -18,10 +18,15 @@ An array of strings that represent the types of verifiable credentials that an i
 ## Possible Values
 
 - `urn:eudi:pid:1`
+- `urn:eudi:pid:de:1`
 
 ## Discussion
 
-`urn:eudi:pid:1` is the category for a personal ID card for EU countries. Use this entitlement to enable your app to provide verifiable credentials during an identity document presentment to the web.
+`urn:eudi:pid:1`: The category for a personal ID card for EU countries.
+
+`urn:eudi:pid:de:1`: The category for a personal ID card for Germany.
+
+Use this entitlement to enable your app to provide verifiable credentials during an identity document presentment to the web.
 
 ## See Also
 

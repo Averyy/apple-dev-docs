@@ -20,7 +20,7 @@ Resizing is a key feature for your app on iPhone Duo. If your app already works 
 
 iPhone Duo presents navigation bars, toolbars, and tab bars together vertically on the side of the display in some poses. Review and organize your app’s bars to ensure frequently used controls stay visible, and less frequently used controls appear in an overflow menu when there’s limited space.
 
-![An image of iPhone Duo showing the outer display, with bars presented on the vertical axis. The image has callouts that identify the Dynamic Island, the status bar, toolbar, and tab bar from the top down.](https://developer.apple.com/tutorials/images/com.apple.TechnologyOverviews/preparing-your-app-for-iphone-duo-3@2x.png)
+![An image of iPhone Duo showing the outer display, with bars presented vertically on the side of the display. The image has callouts that identify the Dynamic Island, the status bar, toolbar, and tab bar.](https://developer.apple.com/tutorials/images/com.apple.TechnologyOverviews/preparing-your-app-for-iphone-duo-3@2x.png)
 
 Build your app with the latest version of Xcode to use all of the available screen space on iPhone Duo. When you build with Xcode 26 and earlier, your app doesn’t extend under the status bar and camera. For more information, see [Prepare your app for iPhone Duo](https://developer.apple.com/videos/play/tech-talks/111461?time=30). Then, take the first step in preparing your app for iPhone Duo by testing it in a simulator or on iPhone Duo. For more information, see [Running your app on simulated or physical devices](../Xcode/running-your-app-on-simulated-or-physical-devices.md).
 
@@ -36,6 +36,7 @@ Navigate through your app, checking each view, sheet, and popover to identify th
 - Inspect how the system presents your app’s navigation bars, toolbars, and tab bars vertically on the side of the display.
 - Identify any views, sheets, or popovers that position awkwardly when you fold or open iPhone Duo.
 - Identify elements or controls in your views that appear in the fold, and are difficult to see or interact with.
+- Test your app in multitasking configurations on the inner display, such as Split View in landscape with your app on either side, or a Picture in Picture video docked above your app in portrait.
 
 Follow these recommendations to avoid common issues, and improve your app’s resizability:
 
@@ -57,6 +58,8 @@ The system handles the selection of horizontal and vertical bar presentation dif
 - **Split views.** In a split view displaying multiple views, the system shows bars horizontally for the sidebar or content view, and vertically for the detail view.
 - **Sheets.** On the outer display, the system presents bars vertically for sheets by default. Use [`toolbarVerticalBehavior(_:)`](../SwiftUI/view/toolbarverticalbehavior%28_%29.md) in SwiftUI or [`preferredVerticalBarBehavior`](../UIKit/uiviewcontroller/preferredverticalbarbehavior.md) in UIKit to disable vertical presentation for your bars. For sheets on the inner display, the system presents the toolbar horizontally for centered or leading placements, and vertically for trailing placements. Set [`presentationPlacement(_:)`](../SwiftUI/view/presentationplacement%28_%29.md) in SwiftUI or [`preferredPlacement`](../UIKit/uisheetpresentationcontroller/preferredplacement.md) in UIKit to indicate where you want the system to place the sheet.
 
+For more information about testing your bars in each pose and adjusting how the system presents them, see [Adjusting bar behavior on iPhone Duo](./adjusting-bar-behavior-on-iphone-duo.md).
+
 In a custom view, you may need to know if the system presents bars vertically to adjust your layout. Use the [`toolbarVerticalEdge`](../SwiftUI/environmentvalues/toolbarverticaledge.md) environment value in SwiftUI or the [`verticalBarEdge`](../UIKit/uitraitcollection/verticalbaredge.md) trait in UIKit to determine if the system presents bars vertically.
 
 If your view has a hero or background image, extend it under a vertical bar using [`backgroundExtensionEffect()`](../SwiftUI/view/backgroundextensioneffect%28%29.md) in SwiftUI, or [`UIBackgroundExtensionView`](../UIKit/uibackgroundextensionview.md) in UIKit.
@@ -68,6 +71,8 @@ Organize your items for optimal placement when the system presents navigation ba
 Use semantic placements, such as [`ToolbarItemPlacement`](../SwiftUI/toolbaritemplacement.md) in SwiftUI, to organize toolbar items into related groups. Use [`topBarPinnedTrailing`](../SwiftUI/toolbaritemplacement/topbarpinnedtrailing.md) placement in SwiftUI for prominent navigation items such as a Done button, or [`pinnedTrailingGroup`](../UIKit/uinavigationitem/pinnedtrailinggroup.md) in UIKit. For a custom Back or Close button, create a [`ToolbarItem`](../SwiftUI/toolbaritem.md) with [`cancellationAction`](../SwiftUI/toolbaritemplacement/cancellationaction.md) placement in SwiftUI, or add an item in [`leadingItemGroups`](../UIKit/uinavigationitem/leadingitemgroups.md) in UIKit.
 
 Manage inclusion in vertical layouts with the [`axisBehavior(_:)`](../SwiftUI/toolbarcontent/axisbehavior%28_%29.md) modifier on your item in SwiftUI, or set [`axisBehavior`](../UIKit/uibarbuttonitem/axisbehavior-swift.property.md) on your item in UIKit. Manage the order in which the system selects items to go in the overflow menu with the [`visibilityPriority(_:)`](../SwiftUI/toolbarcontent/visibilitypriority%28_%29.md) modifier in SwiftUI or by setting [`visibilityPriority`](../UIKit/uibarbuttonitem/visibilitypriority.md) in UIKit. Put items directly in the overflow menu in SwiftUI with [`ToolbarOverflowMenu`](../SwiftUI/toolbaroverflowmenu.md), or [`additionalOverflowItems`](../UIKit/uinavigationitem/additionaloverflowitems.md) in UIKit.
+
+For examples of keeping related items together, choosing which bar compresses first, and changing which items overflow first, see [Adjusting bar behavior on iPhone Duo](./adjusting-bar-behavior-on-iphone-duo.md).
 
 When you create toolbar items, specify both an icon and a title for items that you want to have the most adaptability. iPhone Duo might present items vertically, horizontally, or in an overflow menu:
 
@@ -160,6 +165,8 @@ When iPhone Duo is fully open and capturing photos or video with the rear camera
 ### Related Documentation
 - [Designing for iPhone Duo](https://developer.apple.com/design/human-interface-guidelines/designing-for-iphone-duo)
   An app designed for iPhone Duo adapts seamlessly to both displays, providing a continuous experience as the device opens and closes.
+- [Adjusting bar behavior on iPhone Duo](./adjusting-bar-behavior-on-iphone-duo.md)
+  Audit your app’s bars in each iPhone Duo pose, then manage where items appear so important actions stay visible and in predictable places.
 - [TN3210: Optimizing your app for iPhone Mirroring](../Technotes/tn3210-optimizing-your-app-for-iphone-mirroring.md)
   Test your app and improve compatibility with iPhone Mirroring.
 - [Adopting Liquid Glass](./adopting-liquid-glass.md)

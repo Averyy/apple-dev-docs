@@ -30,6 +30,28 @@ struct Camera
 - [var transform: simd_float4x4](./camera-swift.struct/transform.md)
   The 4x4 homogeneous transform matrix consisting of rotation and translation factors that maps the local camera device coordinate system position and orientation into the world coordinate space tagged by  `sessionID`.
 
+## See Also
+
+### Describing the sample
+- [let image: CVPixelBuffer](./image.md)
+  The image data for this sample.
+- [var metadata: [String : Any]](./metadata.md)
+  An image’s EXIF metadata.
+- [var depthDataMap: CVPixelBuffer?](./depthdatamap.md)
+  The image’s depth data.
+- [var gravity: CMAcceleration?](./gravity.md)
+  An image’s gravity vector.
+- [var objectMask: CVPixelBuffer?](./objectmask.md)
+  The image’s object mask.
+- [var depthConfidenceMap: CVPixelBuffer?](./depthconfidencemap.md)
+  Depth confidence map associated with the `depthDataMap` if available. Pixel format is `kCVPixelFormatType_OneComponent8`.
+- [var orientation: CGImagePropertyOrientation](./orientation.md)
+  The orientation at which the `image` pixel buffer is intended to be displayed in a 2D UI.
+- [var boundingBox: simd_float4x4?](./boundingbox.md)
+  The bounding box of the scene or object being captured, represented as the transform of a unit cube centered at the origin into an oriented box in the session’s world coordinate system.  The transform can be factored as an SRT into the scale (axis length), orientation (rotation), and center (translation) using `Transform(matrix:)`.
+- [var camera: PhotogrammetrySample.Camera?](./camera-swift.property.md)
+  Optional information about the camera that captured the image.
+
 
 ---
 

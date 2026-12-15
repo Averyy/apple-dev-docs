@@ -2,15 +2,15 @@
 
 **Framework**: PDFKit  
 **Role**: Sample Code  
-**Download**: [PDFWidgets.zip](https://docs-assets.developer.apple.com/published/4fc71bae06c7/PDFWidgets.zip)
+**Download**: [PDFWidgets.zip](https://docs-assets.developer.apple.com/published/9a1cce67566e/PDFWidgets.zip)
 
 Demonstrates adding widgets—interactive form elements—to a PDF document.
 
 **Availability**:
-- iOS 11.0+
-- iPadOS 11.0+
-- Mac Catalyst 11.0+
-- Xcode 11.3+
+- iOS 17.0+
+- iPadOS 17.0+
+- Mac Catalyst 17.0+
+- Xcode 27.0+
 
 ## Overview
 

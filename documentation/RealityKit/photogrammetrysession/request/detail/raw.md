@@ -31,6 +31,8 @@ Use this option only for creating high-end production assets.. This will generat
   A medium-quality object with moderate resource requirements.
 - [PhotogrammetrySession.Request.Detail.full](./full.md)
   A high-quality object with significant resource requirements.
+- [PhotogrammetrySession.Request.Detail.custom](./custom.md)
+  A custom quality for the model, with specifics defined by the photogrammetry session.
 
 
 ---

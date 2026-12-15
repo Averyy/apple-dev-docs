@@ -2,15 +2,15 @@
 
 **Framework**: UIKit  
 **Role**: Sample Code  
-**Download**: [CustomizingCollectionViewLayouts.zip](https://docs-assets.developer.apple.com/published/ebe75d1feb4d/CustomizingCollectionViewLayouts.zip)
+**Download**: [CustomizingCollectionViewLayouts.zip](https://docs-assets.developer.apple.com/published/86ba4ffa07f8/CustomizingCollectionViewLayouts.zip)
 
 Customize a view layout by changing the size of cells in the flow or implementing a mosaic style.
 
 **Availability**:
-- iOS 12.0+
-- iPadOS 12.0+
-- Mac Catalyst 12.0+
-- Xcode 13.0+
+- iOS 17.0+
+- iPadOS 17.0+
+- Mac Catalyst 17.0+
+- Xcode 27.0+
 
 ## Overview
 

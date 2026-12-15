@@ -51,6 +51,12 @@ See [`init(named:in:)`](./init%28named,in%29.md) for an example of optimally loa
 - `data`: The Data object containing the in-memory contents of the file to load.
 - `contentType`: The format of `data`, expressed as a `UTType`. RealityKit uses this value to select a parser instead of guessing the file type from the data.
 
+## See Also
+
+### Creating an entity from data
+- [convenience init(from: Data, named: String?) async throws](./init%28from,named%29.md)
+  Creates an entity by asynchronously loading it from the in-memory contents of a file stored in a Data object.
+
 
 ---
 

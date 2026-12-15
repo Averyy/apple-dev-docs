@@ -378,6 +378,8 @@ try {
 
 Stored `var` and `let` properties are imported as getter/setter methods. Properties with `willSet` and `didSet` observers work transparently.
 
+In JNI mode, an actor-isolated property of an `actor` is imported with only an asynchronous getter returning a `CompletableFuture`. Swift does not allow actor-isolated state to be mutated from outside the actor, so no setter is generated. Expose an isolated method that performs the mutation instead. `nonisolated(unsafe)` properties keep their synchronous getter and setter.
+
 ### private(set) properties
 
 In JNI mode, properties declared `public private(set) var` are imported with only a getter on the Java side; the setter is omitted so the property’s write-access restriction is preserved across the language boundary. FFM mode does not yet apply this restriction.
@@ -1824,6 +1826,43 @@ try (var arena = SwiftArena.ofConfined()) {
 ```java
 // not supported yet
 ```
+
+#### Throwing closures
+
+Closures declared `throws`, escaping or not, are supported in JNI mode. The generated Java functional interface declares `throws Exception`, so a Java implementation can throw any exception, checked or unchecked. It is never mapped to a `java.util.function` interface, since those can’t throw checked exceptions.
+
+When the Java implementation throws, Swift receives the exception as a `Throwable` error. If the Swift function lets that error propagate, the Java caller gets the original exception object back, not a wrapper. If Swift catches the error, nothing reaches the Java caller.
+
+**Swift**:
+
+```symlink
+public func throwingClosureVoid(closure: () throws -> Void) throws {
+  try closure()
+}
+
+public func throwingClosureWithInt(input: Int64, closure: (Int64) throws -> Int64) throws -> Int64 {
+  try closure(input)
+}
+```
+
+**Java (JNI)**:
+
+```java
+IOException original = new IOException("Java closure failed");
+IOException thrown = assertThrows(IOException.class, () ->
+    MySwiftLibrary.throwingClosureVoid(() -> {
+        throw original;
+    })
+);
+```
+
+**Java (FFM): not supported**:
+
+```java
+// not supported yet
+```
+
+> **Note**: Closures with a typed `throws(E)` clause are not exported, since the Java exception is rethrown as a `Throwable` rather than `E`.
 
 ### Type extensions
 

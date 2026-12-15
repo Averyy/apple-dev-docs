@@ -18,7 +18,7 @@ Add a custom Gradle task to invoke `swift build` and copy the resulting `.so` in
 tasks.register<Exec>("buildSwiftLibrary") {
     workingDir = file("${rootDir}/swift")
     commandLine("swift", "build",
-        "--swift-sdk", "aarch64-unknown-linux-android28",
+        "--swift-sdk", "aarch64-unknown-linux-android23",
         "-c", "release", "--static-swift-stdlib")
 }
 ```
@@ -26,7 +26,7 @@ tasks.register<Exec>("buildSwiftLibrary") {
 ## Swift Package Manager
 
 ```shell
-$ swift build --swift-sdk aarch64-unknown-linux-android28
+$ swift build --swift-sdk aarch64-unknown-linux-android23
 ```
 
 ## Resources
@@ -41,6 +41,8 @@ $ swift build --swift-sdk aarch64-unknown-linux-android28
 ### Guides
 - [Porting Swift Packages to Android](./portingpackages.md)
   Adapt existing Swift packages to build and run on Android
+- [Testing on Android](./testing.md)
+  Build a package’s tests for Android and run them on a device or emulator
 
 
 ---

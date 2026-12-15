@@ -36,7 +36,7 @@ For typical room-sized portals where the box should enclose the portal surface, 
 ### Configuring the extents
 - [var extents: SIMD3<Float>](./volume/extents.md)
   The full lengths of the volume along the X, Y, and Z axes of portal-local space, in meters.
-### Instance Properties
+### Positioning the volume
 - [var position: SIMD3<Float>](./volume/position.md)
   The center of the volume in portal-local space, in meters.
 

@@ -789,16 +789,6 @@ Therefore, you must first call `disableI2C()` before configuring the bus. The ho
 
 By applying this last fix, the program should be fully fixed. Hooray!
 
-## See Also
-
-### Essentials
-- [Trying out Embedded Swift on macOS](./macosguide.md)
-  Build a simple program for your host OS with Embedded Swift.
-- [Blinking an LED on the Raspberry Pi Pico with the Pico SDK](./rpipicoguide.md)
-  Target a Raspberry Pi Pico as an embedded device that runs a simple Swift program.
-- [Setting up a baremetal STM32 project with Embedded Swift](./stm32baremetalguide.md)
-  Program a STM32 microcontroller directly with low-level Swift code.
-
 
 ---
 

@@ -23,6 +23,8 @@ typealias Index = Int
 ## See Also
 
 ### Manipulating indices
+- [Scene.AnchorCollection.Indices](./indices.md)
+  A type that represents the indices that are valid for subscripting the collection, in ascending order.
 - [var startIndex: Int](./startindex.md)
   The position of the first element in a nonempty collection.
 - [var endIndex: Int](./endindex.md)

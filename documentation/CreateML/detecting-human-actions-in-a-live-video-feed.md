@@ -2,15 +2,15 @@
 
 **Framework**: Create ML  
 **Role**: Sample Code  
-**Download**: [DetectingHumanActionsInALiveVideoFeed.zip](https://docs-assets.developer.apple.com/published/f1a45aa976a1/DetectingHumanActionsInALiveVideoFeed.zip)
+**Download**: [DetectingHumanActionsInALiveVideoFeed.zip](https://docs-assets.developer.apple.com/published/44993d952bf2/DetectingHumanActionsInALiveVideoFeed.zip)
 
 Identify body movements by sending a person’s pose data from a series of video frames to an action-classification model.
 
 **Availability**:
-- iOS 14.0+
-- iPadOS 14.0+
-- Mac Catalyst 14.0+
-- Xcode 12.3+
+- iOS 17.0+
+- iPadOS 17.0+
+- Mac Catalyst 17.0+
+- Xcode 27.0+
 
 ## Overview
 

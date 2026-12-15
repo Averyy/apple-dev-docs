@@ -8,6 +8,10 @@
       "file_path": "documentation/TechnologyOverviews/api-3d-content.md",
       "hash": "9b0da35a187f48cbba7fecd9195356e55b25cb6b6440cc6f7df0cc6d326d9c36"
     },
+    "https://developer.apple.com/documentation/technologyoverviews/adjusting-bar-behavior-on-iphone-duo": {
+      "file_path": "documentation/TechnologyOverviews/adjusting-bar-behavior-on-iphone-duo.md",
+      "hash": "38b59e49951db72ffa5ea387fb23e579f0fac9fdb91aa2404d9c9b8b36e833f6"
+    },
     "https://developer.apple.com/documentation/technologyoverviews/adopting-liquid-glass": {
       "file_path": "documentation/TechnologyOverviews/adopting-liquid-glass.md",
       "hash": "6ebae3d6b1486d33757ab6c7bff3c170df0874416287b08bc1576e44449d0909"
@@ -142,7 +146,7 @@
     },
     "https://developer.apple.com/documentation/technologyoverviews/interface-fundamentals": {
       "file_path": "documentation/TechnologyOverviews/interface-fundamentals.md",
-      "hash": "c50fdf4ca47de17e5d69fafd51cbcceaa475cd454c12796d1ff268cea2f679bd"
+      "hash": "517b4709a502020ee00ca17087b9f55f64420c76dd09807382852781fecb8313"
     },
     "https://developer.apple.com/documentation/technologyoverviews/liquid-glass": {
       "file_path": "documentation/TechnologyOverviews/liquid-glass.md",
@@ -162,7 +166,7 @@
     },
     "https://developer.apple.com/documentation/technologyoverviews/preparing-your-app-for-iphone-duo": {
       "file_path": "documentation/TechnologyOverviews/preparing-your-app-for-iphone-duo.md",
-      "hash": "e613bf40342d67bc2a3796f5291ca72219f2e703c902d84092b0951813078711"
+      "hash": "90e05b74fb952d73d86b27e4588c9b303b2b242ec2289c9578e10f1ce74c52af"
     },
     "https://developer.apple.com/documentation/technologyoverviews/shared-data": {
       "file_path": "documentation/TechnologyOverviews/shared-data.md",
@@ -207,6 +211,10 @@
     "https://developer.apple.com/tutorials/data/documentation/technologyoverviews/3d-content.json": {
       "file_path": "documentation/TechnologyOverviews/api-3d-content.md",
       "hash": "9b0da35a187f48cbba7fecd9195356e55b25cb6b6440cc6f7df0cc6d326d9c36"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/technologyoverviews/adjusting-bar-behavior-on-iphone-duo.json": {
+      "file_path": "documentation/TechnologyOverviews/adjusting-bar-behavior-on-iphone-duo.md",
+      "hash": "38b59e49951db72ffa5ea387fb23e579f0fac9fdb91aa2404d9c9b8b36e833f6"
     },
     "https://developer.apple.com/tutorials/data/documentation/technologyoverviews/adopting-liquid-glass.json": {
       "file_path": "documentation/TechnologyOverviews/adopting-liquid-glass.md",
@@ -338,7 +346,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/technologyoverviews/interface-fundamentals.json": {
       "file_path": "documentation/TechnologyOverviews/interface-fundamentals.md",
-      "hash": "c50fdf4ca47de17e5d69fafd51cbcceaa475cd454c12796d1ff268cea2f679bd"
+      "hash": "517b4709a502020ee00ca17087b9f55f64420c76dd09807382852781fecb8313"
     },
     "https://developer.apple.com/tutorials/data/documentation/technologyoverviews/interface.json": {
       "file_path": "documentation/TechnologyOverviews/interface.md",
@@ -362,7 +370,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/technologyoverviews/preparing-your-app-for-iphone-duo.json": {
       "file_path": "documentation/TechnologyOverviews/preparing-your-app-for-iphone-duo.md",
-      "hash": "e613bf40342d67bc2a3796f5291ca72219f2e703c902d84092b0951813078711"
+      "hash": "90e05b74fb952d73d86b27e4588c9b303b2b242ec2289c9578e10f1ce74c52af"
     },
     "https://developer.apple.com/tutorials/data/documentation/technologyoverviews/shared-data.json": {
       "file_path": "documentation/TechnologyOverviews/shared-data.md",
@@ -402,17 +410,17 @@
     }
   },
   "metadata": {
-    "gone_links": [
-      "https://developer.apple.com/documentation/technologyoverviews/documentation/security/notarizing-macos-software-before-distribution"
-    ],
     "render": {
       "version": 4
     },
     "text_links": {
       "https://developer.apple.com/tutorials/data/documentation/technologyoverviews/built-in-intelligence.json": [
         "https://developer.apple.com/documentation/technologyoverviews/documentation/Speech"
+      ],
+      "https://developer.apple.com/tutorials/data/documentation/technologyoverviews/distribution.json": [
+        "https://developer.apple.com/documentation/technologyoverviews/documentation/security/notarizing-macos-software-before-distribution"
       ]
     },
-    "total_pages": 100
+    "total_pages": 102
   }
 }

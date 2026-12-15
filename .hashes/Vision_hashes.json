@@ -14,7 +14,7 @@
     },
     "https://developer.apple.com/documentation/vision/analyzing-image-similarity-with-feature-print": {
       "file_path": "documentation/Vision/analyzing-image-similarity-with-feature-print.md",
-      "hash": "721b4248776d374cad6cb02b6f40905a354fcebbffbbea71cf11156adc056bff"
+      "hash": "41f497e5bf412363114048504417db3197593042ebe6dfe79bac41f9d45f21e5"
     },
     "https://developer.apple.com/documentation/vision/animalbodyposeobservation": {
       "file_path": "documentation/Vision/animalbodyposeobservation.md",
@@ -1062,7 +1062,7 @@
     },
     "https://developer.apple.com/documentation/vision/detecting-objects-in-still-images": {
       "file_path": "documentation/Vision/detecting-objects-in-still-images.md",
-      "hash": "367703bb6c649c1355b524efbf4184a6c2dfcce20fc444c1495775afe6d13512"
+      "hash": "8edb3ddca5afa19544f93eb0816414eb671259b629630041ca1a650393776dc4"
     },
     "https://developer.apple.com/documentation/vision/detectlenssmudgerequest": {
       "file_path": "documentation/Vision/detectlenssmudgerequest.md",
@@ -1474,7 +1474,7 @@
     },
     "https://developer.apple.com/documentation/vision/extracting-phone-numbers-from-text-in-images": {
       "file_path": "documentation/Vision/extracting-phone-numbers-from-text-in-images.md",
-      "hash": "dd92079339e9b69a05baaa4a3443c76906b3f9b24a14fcc2bd34bbf40738f27a"
+      "hash": "a48770ffe20dd1b40909a7dfb003090700f9710c31cc34434b0425656a7d95e0"
     },
     "https://developer.apple.com/documentation/vision/faceobservation": {
       "file_path": "documentation/Vision/faceobservation.md",
@@ -1898,7 +1898,7 @@
     },
     "https://developer.apple.com/documentation/vision/highlighting-areas-of-interest-in-an-image-using-saliency": {
       "file_path": "documentation/Vision/highlighting-areas-of-interest-in-an-image-using-saliency.md",
-      "hash": "0c451d9fc6cc9858116c8c82437d1b69522204aff09543c68701b7638daaf300"
+      "hash": "379623240e787f6f5b0fb7cd8260f6ee4daacb8f7fd873f3d6601036305a0f4f"
     },
     "https://developer.apple.com/documentation/vision/horizonobservation": {
       "file_path": "documentation/Vision/horizonobservation.md",
@@ -2630,7 +2630,7 @@
     },
     "https://developer.apple.com/documentation/vision/locating-and-displaying-recognized-text": {
       "file_path": "documentation/Vision/locating-and-displaying-recognized-text.md",
-      "hash": "7b3519699d9b55a5a08524a18e145429004d74e027ce76d5675610f71d928c58"
+      "hash": "f39934dc9ef89584bbdb9d940cce5effc82e7e899bd647250e508da3aa16f918"
     },
     "https://developer.apple.com/documentation/vision/normalizedcircle": {
       "file_path": "documentation/Vision/normalizedcircle.md",
@@ -3190,7 +3190,7 @@
     },
     "https://developer.apple.com/documentation/vision/recognizing-objects-in-live-capture": {
       "file_path": "documentation/Vision/recognizing-objects-in-live-capture.md",
-      "hash": "ac9bc8a526816502bc7dc910dee1b1992eaf026e5a46f8f7e51ca63f84ac1d42"
+      "hash": "39e57239526771cc39037da4ec8ff497c5ab67c2fd967a16e4aa8bb8486e5087"
     },
     "https://developer.apple.com/documentation/vision/recognizing-text-in-images": {
       "file_path": "documentation/Vision/recognizing-text-in-images.md",
@@ -3378,7 +3378,7 @@
     },
     "https://developer.apple.com/documentation/vision/selecting-a-selfie-based-on-capture-quality": {
       "file_path": "documentation/Vision/selecting-a-selfie-based-on-capture-quality.md",
-      "hash": "f5fc2e4eae17cc3e069d28dbfd8c6a19cc8316bdbf67f207d084370805635afc"
+      "hash": "e8526f6346273e5824048ada9d765a4f27a75a8522f9231922796eaf84dc2f34"
     },
     "https://developer.apple.com/documentation/vision/smudgeobservation": {
       "file_path": "documentation/Vision/smudgeobservation.md",
@@ -3510,11 +3510,11 @@
     },
     "https://developer.apple.com/documentation/vision/tracking-multiple-objects-or-rectangles-in-video": {
       "file_path": "documentation/Vision/tracking-multiple-objects-or-rectangles-in-video.md",
-      "hash": "dce8b0ae7a736878a55cd1113fe8392f0919c8d6ed7044ed8be7ea6d1049f538"
+      "hash": "51d5ba7dd0f27306754c1b8a87cd5b50430f06189a68014db475508a3c5eb0bf"
     },
     "https://developer.apple.com/documentation/vision/tracking-the-user-s-face-in-real-time": {
       "file_path": "documentation/Vision/tracking-the-user-s-face-in-real-time.md",
-      "hash": "6ae0809dc2fc493eaa99f3e4ed44cafc2ff0a82a9562af06fb1b27f1d6ecb1cf"
+      "hash": "f4d552fb89acda425092cd9cc4b4b66003e1da6004e88ffab1772bb0b781809b"
     },
     "https://developer.apple.com/documentation/vision/trackobjectrequest": {
       "file_path": "documentation/Vision/trackobjectrequest.md",
@@ -3670,7 +3670,7 @@
     },
     "https://developer.apple.com/documentation/vision/training-a-create-ml-model-to-classify-flowers": {
       "file_path": "documentation/Vision/training-a-create-ml-model-to-classify-flowers.md",
-      "hash": "2193d8d689e861e74dbaa4ab3cff78ebfdb51b7af5ecdb018c40eb48fb8ea8e8"
+      "hash": "b1d9d8856f9fd32a09e1089d6db6bdb8728691352ba3f50fdccf524dc6cde80a"
     },
     "https://developer.apple.com/documentation/vision/trajectoryobservation": {
       "file_path": "documentation/Vision/trajectoryobservation.md",
@@ -7658,7 +7658,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/vision/analyzing-image-similarity-with-feature-print.json": {
       "file_path": "documentation/Vision/analyzing-image-similarity-with-feature-print.md",
-      "hash": "721b4248776d374cad6cb02b6f40905a354fcebbffbbea71cf11156adc056bff"
+      "hash": "41f497e5bf412363114048504417db3197593042ebe6dfe79bac41f9d45f21e5"
     },
     "https://developer.apple.com/tutorials/data/documentation/vision/animalbodyposeobservation.json": {
       "file_path": "documentation/Vision/animalbodyposeobservation.md",
@@ -8706,7 +8706,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/vision/detecting-objects-in-still-images.json": {
       "file_path": "documentation/Vision/detecting-objects-in-still-images.md",
-      "hash": "367703bb6c649c1355b524efbf4184a6c2dfcce20fc444c1495775afe6d13512"
+      "hash": "8edb3ddca5afa19544f93eb0816414eb671259b629630041ca1a650393776dc4"
     },
     "https://developer.apple.com/tutorials/data/documentation/vision/detectlenssmudgerequest.json": {
       "file_path": "documentation/Vision/detectlenssmudgerequest.md",
@@ -9118,7 +9118,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/vision/extracting-phone-numbers-from-text-in-images.json": {
       "file_path": "documentation/Vision/extracting-phone-numbers-from-text-in-images.md",
-      "hash": "dd92079339e9b69a05baaa4a3443c76906b3f9b24a14fcc2bd34bbf40738f27a"
+      "hash": "a48770ffe20dd1b40909a7dfb003090700f9710c31cc34434b0425656a7d95e0"
     },
     "https://developer.apple.com/tutorials/data/documentation/vision/faceobservation.json": {
       "file_path": "documentation/Vision/faceobservation.md",
@@ -9542,7 +9542,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/vision/highlighting-areas-of-interest-in-an-image-using-saliency.json": {
       "file_path": "documentation/Vision/highlighting-areas-of-interest-in-an-image-using-saliency.md",
-      "hash": "0c451d9fc6cc9858116c8c82437d1b69522204aff09543c68701b7638daaf300"
+      "hash": "379623240e787f6f5b0fb7cd8260f6ee4daacb8f7fd873f3d6601036305a0f4f"
     },
     "https://developer.apple.com/tutorials/data/documentation/vision/horizonobservation.json": {
       "file_path": "documentation/Vision/horizonobservation.md",
@@ -10274,7 +10274,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/vision/locating-and-displaying-recognized-text.json": {
       "file_path": "documentation/Vision/locating-and-displaying-recognized-text.md",
-      "hash": "7b3519699d9b55a5a08524a18e145429004d74e027ce76d5675610f71d928c58"
+      "hash": "f39934dc9ef89584bbdb9d940cce5effc82e7e899bd647250e508da3aa16f918"
     },
     "https://developer.apple.com/tutorials/data/documentation/vision/normalizedcircle.json": {
       "file_path": "documentation/Vision/normalizedcircle.md",
@@ -10834,7 +10834,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/vision/recognizing-objects-in-live-capture.json": {
       "file_path": "documentation/Vision/recognizing-objects-in-live-capture.md",
-      "hash": "ac9bc8a526816502bc7dc910dee1b1992eaf026e5a46f8f7e51ca63f84ac1d42"
+      "hash": "39e57239526771cc39037da4ec8ff497c5ab67c2fd967a16e4aa8bb8486e5087"
     },
     "https://developer.apple.com/tutorials/data/documentation/vision/recognizing-text-in-images.json": {
       "file_path": "documentation/Vision/recognizing-text-in-images.md",
@@ -11022,7 +11022,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/vision/selecting-a-selfie-based-on-capture-quality.json": {
       "file_path": "documentation/Vision/selecting-a-selfie-based-on-capture-quality.md",
-      "hash": "f5fc2e4eae17cc3e069d28dbfd8c6a19cc8316bdbf67f207d084370805635afc"
+      "hash": "e8526f6346273e5824048ada9d765a4f27a75a8522f9231922796eaf84dc2f34"
     },
     "https://developer.apple.com/tutorials/data/documentation/vision/smudgeobservation.json": {
       "file_path": "documentation/Vision/smudgeobservation.md",
@@ -11154,11 +11154,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/vision/tracking-multiple-objects-or-rectangles-in-video.json": {
       "file_path": "documentation/Vision/tracking-multiple-objects-or-rectangles-in-video.md",
-      "hash": "dce8b0ae7a736878a55cd1113fe8392f0919c8d6ed7044ed8be7ea6d1049f538"
+      "hash": "51d5ba7dd0f27306754c1b8a87cd5b50430f06189a68014db475508a3c5eb0bf"
     },
     "https://developer.apple.com/tutorials/data/documentation/vision/tracking-the-user-s-face-in-real-time.json": {
       "file_path": "documentation/Vision/tracking-the-user-s-face-in-real-time.md",
-      "hash": "6ae0809dc2fc493eaa99f3e4ed44cafc2ff0a82a9562af06fb1b27f1d6ecb1cf"
+      "hash": "f4d552fb89acda425092cd9cc4b4b66003e1da6004e88ffab1772bb0b781809b"
     },
     "https://developer.apple.com/tutorials/data/documentation/vision/trackobjectrequest.json": {
       "file_path": "documentation/Vision/trackobjectrequest.md",
@@ -11314,7 +11314,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/vision/training-a-create-ml-model-to-classify-flowers.json": {
       "file_path": "documentation/Vision/training-a-create-ml-model-to-classify-flowers.md",
-      "hash": "2193d8d689e861e74dbaa4ab3cff78ebfdb51b7af5ecdb018c40eb48fb8ea8e8"
+      "hash": "b1d9d8856f9fd32a09e1089d6db6bdb8728691352ba3f50fdccf524dc6cde80a"
     },
     "https://developer.apple.com/tutorials/data/documentation/vision/trajectoryobservation.json": {
       "file_path": "documentation/Vision/trajectoryobservation.md",
@@ -15290,19 +15290,11 @@
     }
   },
   "metadata": {
+    "gone_links": [
+      "https://developer.apple.com/documentation/vision/vnrequest/2867238-results"
+    ],
     "render": {
       "version": 4
-    },
-    "text_links": {
-      "https://developer.apple.com/tutorials/data/documentation/vision/detecting-objects-in-still-images.json": [
-        "https://developer.apple.com/documentation/vision/vnrequest/2867238-results"
-      ],
-      "https://developer.apple.com/tutorials/data/documentation/vision/tracking-multiple-objects-or-rectangles-in-video.json": [
-        "https://developer.apple.com/documentation/vision/vnrequest/2867238-results"
-      ],
-      "https://developer.apple.com/tutorials/data/documentation/vision/tracking-the-user-s-face-in-real-time.json": [
-        "https://developer.apple.com/documentation/vision/vnrequest/2867238-results"
-      ]
     },
     "total_pages": 3822
   }

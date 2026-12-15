@@ -33,6 +33,16 @@ enum Origin
 - [Equatable](../../Swift/equatable.md)
 - [Hashable](../../Swift/hashable.md)
 
+## See Also
+
+### Managing the component
+- [var entityType: SceneUnderstandingComponent.EntityType?](./entitytype-swift.property.md)
+  The type of real-world objects that the component models.
+- [SceneUnderstandingComponent.EntityType](./entitytype-swift.enum.md)
+  Types of real-world objects that a scene-understanding component models.
+- [var origin: SceneUnderstandingComponent.Origin](./origin-swift.property.md)
+  The origin that RealityKit creates the component from.
+
 
 ---
 

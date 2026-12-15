@@ -18,6 +18,12 @@ The type of element used for Photogrammetry Session updates.
 typealias Element = PhotogrammetrySession.Output
 ```
 
+## See Also
+
+### Describing the sequence
+- [PhotogrammetrySession.Outputs.Iterator](./iterator.md)
+  An object for iterating over published output objects.
+
 
 ---
 

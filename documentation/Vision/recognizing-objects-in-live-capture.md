@@ -2,15 +2,15 @@
 
 **Framework**: Vision  
 **Role**: Sample Code  
-**Download**: [RecognizingObjectsInLiveCapture.zip](https://docs-assets.developer.apple.com/published/4b9f61bcb221/RecognizingObjectsInLiveCapture.zip)
+**Download**: [RecognizingObjectsInLiveCapture.zip](https://docs-assets.developer.apple.com/published/39de8fa6b199/RecognizingObjectsInLiveCapture.zip)
 
 Apply Vision algorithms to identify objects in real-time video.
 
 **Availability**:
-- iOS 12.0+
-- iPadOS 12.0+
-- Mac Catalyst 12.0+
-- Xcode 11.3+
+- iOS 17.0+
+- iPadOS 17.0+
+- Mac Catalyst 17.0+
+- Xcode 27.0+
 
 ## Overview
 

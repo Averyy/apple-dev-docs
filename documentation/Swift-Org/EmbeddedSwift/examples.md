@@ -61,12 +61,6 @@ These examples walk through complete projects for popular embedded boards, cover
 - [Blinking LEDs on NuttX RTOS with QEMU](./nuttxriscvblinkguide.md)
   Run a Swift LED-blink program on Apache NuttX RTOS, emulated on a RISC-V QEMU target.
 
-## See Also
-
-### Installation and usage
-- [Installing Embedded Swift](./installembeddedswift.md)
-  Get the tools needed to use Embedded Swift.
-
 
 ---
 

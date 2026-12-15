@@ -43,6 +43,18 @@ Use this type with [`init(target:plane:options:)`](./init%28target,plane,options
 - [RawRepresentable](../../Swift/rawrepresentable.md)
 - [SetAlgebra](../../Swift/setalgebra.md)
 
+## See Also
+
+### Defining the portal plane
+- [PortalComponent.Plane](./plane.md)
+  A representation of a portal as an infinite plane.
+- [PortalComponent.ClippingPlane](./clippingplane-swift.struct.md)
+  A representation of a portal as an infinite plane.
+- [var clippingPlane: PortalComponent.ClippingPlane?](./clippingplane-swift.property.md)
+  The clipping plane of the portal, in the entity’s local coordinates.
+- [PortalComponent.SurfaceStyle](./surfacestyle.md)
+  The size of the flat plane mesh that RealityKit generates for a portal.
+
 
 ---
 

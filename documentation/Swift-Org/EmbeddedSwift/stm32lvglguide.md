@@ -70,18 +70,6 @@ $ make simulator
 
 The ELF linking, linker script, and packaging scheme are described in detail inside the [linker script](https://github.com/swiftlang/swift-embedded-examples/blob/main/stm32-lvgl/Sources/Support/linkerscript.ld).
 
-## See Also
-
-### STM32 examples
-- [Blinking an LED on the STM32F746G-DISCO](./stm32blinkguide.md)
-  Run a baremetal Swift MMIO program that blinks an LED on the STM32F746G-DISCO board, with no vendor SDKs or external toolchains.
-- [Echoing UART input on the STM32F746G-DISCO](./stm32uartechoguide.md)
-  Run a baremetal Swift program that echoes UART1 input on the STM32F746G-DISCO board, with no vendor SDKs or external toolchains.
-- [Driving a NeoPixel LED strip on the STM32F746G-DISCO](./stm32neopixelguide.md)
-  Run a baremetal Swift program that drives a NeoPixel WS2812 LED strip from the STM32F746G-DISCO board’s SPI peripheral, using DMA.
-- [Animating a Swift logo on the STM32F746G-DISCO’s LCD](./stm32lcdlogoguide.md)
-  Run a baremetal Swift program that drives the STM32F746G-DISCO’s onboard LCD panel, animating a bouncing Swift logo on a fading background.
-
 
 ---
 

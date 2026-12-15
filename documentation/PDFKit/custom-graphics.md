@@ -2,15 +2,15 @@
 
 **Framework**: PDFKit  
 **Role**: Sample Code  
-**Download**: [CustomGraphics.zip](https://docs-assets.developer.apple.com/published/87e25620b08d/CustomGraphics.zip)
+**Download**: [CustomGraphics.zip](https://docs-assets.developer.apple.com/published/801ac77ccba1/CustomGraphics.zip)
 
 Demonstrates adding a watermark to a PDF page.
 
 **Availability**:
-- iOS 11.0+
-- iPadOS 11.0+
-- Mac Catalyst 11.0+
-- Xcode 11.3+
+- iOS 17.0+
+- iPadOS 17.0+
+- Mac Catalyst 17.0+
+- Xcode 27.0+
 
 ## Overview
 

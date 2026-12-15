@@ -17,6 +17,18 @@ Will be `true` only when a call to [`requestImageCapture()`](./requestimagecaptu
 var canRequestImageCapture: Bool { get }
 ```
 
+## See Also
+
+### Monitoring the session
+- [ObjectCaptureSession.CaptureState](./capturestate.md)
+  State of the capture session.
+- [ObjectCaptureSession.Error](./error.md)
+  Errors associated with the top-level computation of this class.
+- [var numberOfShotsTaken: Int](./numberofshotstaken.md)
+  The number of shots taken in the entire capture session so far, including both automatic capture and manual capture.
+- [var userCompletedScanPass: Bool](./usercompletedscanpass.md)
+  This property starts out `false` at the start of a capture and will switch to `true` when the user has moved the device in a full circular scan pass around the bounding box of the target object and captured enough data to fill completely the capture dial.
+
 
 ---
 

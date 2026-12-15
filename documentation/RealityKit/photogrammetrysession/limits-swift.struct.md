@@ -32,6 +32,12 @@ struct Limits
 - [Sendable](../../Swift/sendable.md)
 - [SendableMetatype](../../Swift/sendablemetatype.md)
 
+## See Also
+
+### Checking hardware limits
+- [static let limits: PhotogrammetrySession.Limits](./limits-swift.type.property.md)
+  Observer for the device-specific constant hardware limits for reconstruction.
+
 
 ---
 

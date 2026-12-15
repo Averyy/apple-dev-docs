@@ -42,29 +42,41 @@ See [`PortalComponent`](../portalcomponent.md) for example usage.
 ### Creating a plane
 - [init(position: SIMD3<Float>, normal: SIMD3<Float>)](./plane/init%28position,normal%29.md)
   Creates a portal plane with position and normal.
-### Instance Properties
-- [var normal: SIMD3<Float>](./plane/normal.md)
-  The normal of the portal plane, in entity local space.
+### Describing the plane
 - [var position: SIMD3<Float>](./plane/position.md)
   The position of the portal plane, in entity local space.
-### Type Properties
-- [static let negativeX: PortalComponent.Plane](./plane/negativex.md)
-  A portal plane sitting at the origin facing the negative x direction.
-- [static let negativeY: PortalComponent.Plane](./plane/negativey.md)
-  A portal plane sitting at the origin facing the negative y direction.
-- [static let negativeZ: PortalComponent.Plane](./plane/negativez.md)
-  A portal plane sitting at the origin facing the negative z direction.
+- [var normal: SIMD3<Float>](./plane/normal.md)
+  The normal of the portal plane, in entity local space.
+### Using predefined planes
 - [static let positiveX: PortalComponent.Plane](./plane/positivex.md)
   A portal plane sitting at the origin facing the positive x direction.
+- [static let negativeX: PortalComponent.Plane](./plane/negativex.md)
+  A portal plane sitting at the origin facing the negative x direction.
 - [static let positiveY: PortalComponent.Plane](./plane/positivey.md)
   A portal plane sitting at the origin facing the positive y direction.
+- [static let negativeY: PortalComponent.Plane](./plane/negativey.md)
+  A portal plane sitting at the origin facing the negative y direction.
 - [static let positiveZ: PortalComponent.Plane](./plane/positivez.md)
   A portal plane sitting at the origin facing the positive z direction.
+- [static let negativeZ: PortalComponent.Plane](./plane/negativez.md)
+  A portal plane sitting at the origin facing the negative z direction.
 
 ## Relationships
 
 ### Conforms To
 - [Equatable](../../Swift/equatable.md)
+
+## See Also
+
+### Defining the portal plane
+- [PortalComponent.ClippingPlane](./clippingplane-swift.struct.md)
+  A representation of a portal as an infinite plane.
+- [var clippingPlane: PortalComponent.ClippingPlane?](./clippingplane-swift.property.md)
+  The clipping plane of the portal, in the entity’s local coordinates.
+- [PortalComponent.Options](./options.md)
+  Options to toggle the portal features on and off.
+- [PortalComponent.SurfaceStyle](./surfacestyle.md)
+  The size of the flat plane mesh that RealityKit generates for a portal.
 
 
 ---

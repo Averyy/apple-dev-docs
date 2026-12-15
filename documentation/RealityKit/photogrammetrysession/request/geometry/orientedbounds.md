@@ -16,6 +16,14 @@
 var orientedBounds: OrientedBoundingBox { get set }
 ```
 
+## See Also
+
+### Accessing geometry data
+- [var bounds: BoundingBox](./bounds.md)
+  The bounding box for the created entity.
+- [var transform: Transform](./transform.md)
+  A transform applied to the created entity.
+
 
 ---
 

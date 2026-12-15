@@ -44,6 +44,20 @@ Pass this value to the factory entry points to configure [`clippingMode`](./clip
 - [Sendable](../../Swift/sendable.md)
 - [SendableMetatype](../../Swift/sendablemetatype.md)
 
+## See Also
+
+### Configuring clipping and crossing
+- [var clippingMode: PortalComponent.ClippingMode](./clippingmode-swift.property.md)
+  The clipping behavior of the portal component.
+- [PortalComponent.ClippingMode](./clippingmode-swift.enum.md)
+  Specifies the mode of clipping for a portal.
+- [var crossingMode: PortalComponent.CrossingMode](./crossingmode-swift.property.md)
+  The crossing behavior of the portal component.
+- [PortalComponent.CrossingMode](./crossingmode-swift.enum.md)
+  Specifies the mode of crossing for a portal.
+- [PortalComponent.BoundaryStyle](./boundarystyle.md)
+  The shape of a portal’s clipping and crossing boundary.
+
 
 ---
 

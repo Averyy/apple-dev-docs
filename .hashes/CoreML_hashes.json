@@ -10,7 +10,7 @@
     },
     "https://developer.apple.com/documentation/coreml/classifying-images-with-vision-and-core-ml": {
       "file_path": "documentation/CoreML/classifying-images-with-vision-and-core-ml.md",
-      "hash": "2df7e083c7868a8ef6ff9e4121086dbc6c652b837024ba153fb8ccd287fcdd8e"
+      "hash": "cabc1a3178137593e21df7d81c0ec3d09cd02d8d31f5936a4ffbea2cd6dae02e"
     },
     "https://developer.apple.com/documentation/coreml/coreml-enumerations": {
       "file_path": "documentation/CoreML/coreml-enumerations.md",
@@ -22,7 +22,7 @@
     },
     "https://developer.apple.com/documentation/coreml/detecting-human-body-poses-in-an-image": {
       "file_path": "documentation/CoreML/detecting-human-body-poses-in-an-image.md",
-      "hash": "4695388cc8a4197cda44ab490c615b771a8159c8f2819acf0572e423f7b6bcbf"
+      "hash": "722523e41407b5f5d70995aea6fd56e8c2d334bee76c01e61fd0be4e86221ea9"
     },
     "https://developer.apple.com/documentation/coreml/downloading-and-compiling-a-model-on-the-user-s-device": {
       "file_path": "documentation/CoreML/downloading-and-compiling-a-model-on-the-user-s-device.md",
@@ -46,7 +46,7 @@
     },
     "https://developer.apple.com/documentation/coreml/integrating-a-core-ml-model-into-your-app": {
       "file_path": "documentation/CoreML/integrating-a-core-ml-model-into-your-app.md",
-      "hash": "189a24ad58c45f34bdb758cdaae94d08238edc611d31332ad3116b248fe6fea1"
+      "hash": "5d558d3cc11e17a8c62ca798d1c67b37d49923755821c468616e35906965f218"
     },
     "https://developer.apple.com/documentation/coreml/making-predictions-with-a-sequence-of-inputs": {
       "file_path": "documentation/CoreML/making-predictions-with-a-sequence-of-inputs.md",
@@ -3410,7 +3410,7 @@
     },
     "https://developer.apple.com/documentation/coreml/personalizing-a-model-with-on-device-updates": {
       "file_path": "documentation/CoreML/personalizing-a-model-with-on-device-updates.md",
-      "hash": "de70fb503b6d0109a8a380dd54fe9a772d0841ff22b451f41fb1cdc6cfce16e1"
+      "hash": "ab660f5d0284d45bfc5e191f6117639ea9623c1479e6e1a35dc4d7f4067bbc38"
     },
     "https://developer.apple.com/documentation/coreml/pointwisemax(_:_:)": {
       "file_path": "documentation/CoreML/pointwisemax(_,_).md",
@@ -3442,7 +3442,7 @@
     },
     "https://developer.apple.com/documentation/coreml/understanding-a-dice-roll-with-vision-and-object-detection": {
       "file_path": "documentation/CoreML/understanding-a-dice-roll-with-vision-and-object-detection.md",
-      "hash": "50cb0a62cb7cc7bd2566fc14aab5fad6a9748f2c2014e1cbaadf5535e596e41f"
+      "hash": "842f687244baac41b8cf2403d436c1ed83fd1bc83889d9f42f36fd091d8b31d9"
     },
     "https://developer.apple.com/documentation/coreml/updating-a-model-file-to-a-model-package": {
       "file_path": "documentation/CoreML/updating-a-model-file-to-a-model-package.md",
@@ -3474,7 +3474,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/coreml/classifying-images-with-vision-and-core-ml.json": {
       "file_path": "documentation/CoreML/classifying-images-with-vision-and-core-ml.md",
-      "hash": "2df7e083c7868a8ef6ff9e4121086dbc6c652b837024ba153fb8ccd287fcdd8e"
+      "hash": "cabc1a3178137593e21df7d81c0ec3d09cd02d8d31f5936a4ffbea2cd6dae02e"
     },
     "https://developer.apple.com/tutorials/data/documentation/coreml/coreml-enumerations.json": {
       "file_path": "documentation/CoreML/coreml-enumerations.md",
@@ -3486,7 +3486,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/coreml/detecting-human-body-poses-in-an-image.json": {
       "file_path": "documentation/CoreML/detecting-human-body-poses-in-an-image.md",
-      "hash": "4695388cc8a4197cda44ab490c615b771a8159c8f2819acf0572e423f7b6bcbf"
+      "hash": "722523e41407b5f5d70995aea6fd56e8c2d334bee76c01e61fd0be4e86221ea9"
     },
     "https://developer.apple.com/tutorials/data/documentation/coreml/downloading-and-compiling-a-model-on-the-user-s-device.json": {
       "file_path": "documentation/CoreML/downloading-and-compiling-a-model-on-the-user-s-device.md",
@@ -3510,7 +3510,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/coreml/integrating-a-core-ml-model-into-your-app.json": {
       "file_path": "documentation/CoreML/integrating-a-core-ml-model-into-your-app.md",
-      "hash": "189a24ad58c45f34bdb758cdaae94d08238edc611d31332ad3116b248fe6fea1"
+      "hash": "5d558d3cc11e17a8c62ca798d1c67b37d49923755821c468616e35906965f218"
     },
     "https://developer.apple.com/tutorials/data/documentation/coreml/making-predictions-with-a-sequence-of-inputs.json": {
       "file_path": "documentation/CoreML/making-predictions-with-a-sequence-of-inputs.md",
@@ -6874,7 +6874,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/coreml/personalizing-a-model-with-on-device-updates.json": {
       "file_path": "documentation/CoreML/personalizing-a-model-with-on-device-updates.md",
-      "hash": "de70fb503b6d0109a8a380dd54fe9a772d0841ff22b451f41fb1cdc6cfce16e1"
+      "hash": "ab660f5d0284d45bfc5e191f6117639ea9623c1479e6e1a35dc4d7f4067bbc38"
     },
     "https://developer.apple.com/tutorials/data/documentation/coreml/pointwisemax(_:_:)-6dj1o.json": {
       "file_path": "documentation/CoreML/pointwisemax(_,_)-6dj1o.md",
@@ -6906,7 +6906,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/coreml/understanding-a-dice-roll-with-vision-and-object-detection.json": {
       "file_path": "documentation/CoreML/understanding-a-dice-roll-with-vision-and-object-detection.md",
-      "hash": "50cb0a62cb7cc7bd2566fc14aab5fad6a9748f2c2014e1cbaadf5535e596e41f"
+      "hash": "842f687244baac41b8cf2403d436c1ed83fd1bc83889d9f42f36fd091d8b31d9"
     },
     "https://developer.apple.com/tutorials/data/documentation/coreml/updating-a-model-file-to-a-model-package.json": {
       "file_path": "documentation/CoreML/updating-a-model-file-to-a-model-package.md",

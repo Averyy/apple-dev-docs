@@ -41,6 +41,8 @@ An object that represents the subscription to this event stream.
   Subscribes to an event type, optionally limited to events affecting a source entity or scene.
 - [func publisher<E>(for: E.Type, on: (any EventSource)?, componentType: (any Component.Type)?) -> Scene.Publisher<E>](./publisher%28for,on,componenttype%29.md)
   Returns a `Publisher` for events of the specified type in a `Scene`.
+- [struct Publisher](./publisher.md)
+  A publisher for the given event type in the scene.
 
 
 ---

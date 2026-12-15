@@ -51,6 +51,16 @@ During an object capture, many factors contribute to the session’s ability to 
   The current state of the capture session.
 - [var cameraTracking: ObjectCaptureSession.Tracking](./cameratracking.md)
   The current state of ARKit camera tracking.
+- [var configuration: ObjectCaptureSession.Configuration](./configuration-swift.property.md)
+  The read-only `Configuration` used to start the capture session.  The configuration can be set by passing it to the `start()` call and it remains immutable after the session is started successfully.
+- [ObjectCaptureSession.Configuration](./configuration-swift.struct.md)
+  The configuration options for the session which are passed into the `start(imagesDirectory:configuration:)` call.
+- [var isAutoCaptureEnabled: Bool](./isautocaptureenabled.md)
+  Enables/disables auto-capture system.  If disabled, only manually triggered shots are taken.
+- [var shouldPlayHaptics: Bool](./shouldplayhaptics.md)
+  Enables/disables haptics on devices that support it.
+- [var maximumNumberOfInputImages: Int](./maximumnumberofinputimages.md)
+  The maximum number of images that can be used for on-device reconstruction.
 
 
 ---

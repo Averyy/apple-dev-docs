@@ -2,15 +2,15 @@
 
 **Framework**: Local Authentication  
 **Role**: Sample Code  
-**Download**: [AccessingKeychainItemsWithFaceIDOrTouchID.zip](https://docs-assets.developer.apple.com/published/8f3df253eb87/AccessingKeychainItemsWithFaceIDOrTouchID.zip)
+**Download**: [AccessingKeychainItemsWithFaceIDOrTouchID.zip](https://docs-assets.developer.apple.com/published/ae91f294a8d2/AccessingKeychainItemsWithFaceIDOrTouchID.zip)
 
 Protect a keychain item with biometric authentication.
 
 **Availability**:
-- iOS 15.5+
-- iPadOS 15.5+
-- Mac Catalyst 15.5+
-- Xcode 13.1+
+- iOS 16.0+
+- iPadOS 16.0+
+- Mac Catalyst 16.0+
+- Xcode 27.0+
 
 ## Overview
 

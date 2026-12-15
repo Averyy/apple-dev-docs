@@ -2,15 +2,15 @@
 
 **Framework**: Vision  
 **Role**: Sample Code  
-**Download**: [TrackingTheUsersFaceInRealTime.zip](https://docs-assets.developer.apple.com/published/16781da1bbec/TrackingTheUsersFaceInRealTime.zip)
+**Download**: [TrackingTheUsersFaceInRealTime.zip](https://docs-assets.developer.apple.com/published/fd46168a16aa/TrackingTheUsersFaceInRealTime.zip)
 
 Detect and track faces from the selfie cam feed in real time.
 
 **Availability**:
-- iOS 12.0+
-- iPadOS 12.0+
-- Mac Catalyst 12.0+
-- Xcode 11.3+
+- iOS 17.0+
+- iPadOS 17.0+
+- Mac Catalyst 17.0+
+- Xcode 27.0+
 
 ## Overview
 
@@ -20,7 +20,7 @@ This sample shows how to create requests to track human faces and interpret the 
 
 The sample app applies computer vision algorithms to find a face in the provided image. Once it finds a face, it attempts to track that face across subsequent frames of the video. Finally, it draws a green box around the observed face, as well as yellow paths outlining facial features, on [Core Animation](../QuartzCore/QuartzCore.md) layers.
 
-To see this sample app in action, build and run the project on iOS 11.  Grant the app permission to use the camera.
+To see this sample app in action, build and run the project on iOS 17.  Grant the app permission to use the camera.
 
 ### Configure the Camera to Capture Video
 
@@ -35,7 +35,7 @@ Most of this code is boilerplate setup that enables you to handle video input pr
 
 ### Parse Face Detection Results
 
-You can provide a completion handler for a Vision request handler to execute when it finishes. The completion handler indicates whether the request succeeded or resulted in an error. If the request succeeded, its results property contains data specific to the type of request that you can use to identify the object’s location and bounding box.
+You can provide a completion handler for a Vision request handler to execute when it finishes. The completion handler indicates whether the request succeeded or resulted in an error. If the request succeeded, its [results](./vnrequest/api-2867238-results.md) property contains data specific to the type of request that you can use to identify the object’s location and bounding box.
 
 For face rectangle requests, the [VNFaceObservation](./vnfaceobservation.md) provided via callback includes a bounding box for each detected face. The sample uses this bounding box to draw paths around each of the detected face landmarks on top of the preview image.
 

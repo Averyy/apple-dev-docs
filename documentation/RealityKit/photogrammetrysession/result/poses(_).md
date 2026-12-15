@@ -18,6 +18,18 @@ Once initial photogrammetric calculations are complete, a data structure  mappin
 case poses(PhotogrammetrySession.Poses)
 ```
 
+## See Also
+
+### Types of output
+- [PhotogrammetrySession.Result.modelFile(_:)](./modelfile%28_%29.md)
+  The result of a request for a USDZ file.
+- [PhotogrammetrySession.Result.modelEntity(_:)](./modelentity%28_%29.md)
+  The result of a request for an in-memory entity.
+- [PhotogrammetrySession.Result.bounds(_:)](./bounds%28_%29.md)
+  The result of a request for a bounding box.
+- [case pointCloud(PhotogrammetrySession.PointCloud)](./pointcloud%28_%29.md)
+  The result of a request for a point cloud.
+
 
 ---
 

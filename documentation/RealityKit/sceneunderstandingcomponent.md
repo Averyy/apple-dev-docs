@@ -43,10 +43,8 @@ For more information about scene-understanding features, see [Implementing scene
   The type of real-world objects that the component models.
 - [SceneUnderstandingComponent.EntityType](./sceneunderstandingcomponent/entitytype-swift.enum.md)
   Types of real-world objects that a scene-understanding component models.
-### Instance Properties
 - [var origin: SceneUnderstandingComponent.Origin](./sceneunderstandingcomponent/origin-swift.property.md)
   The origin that RealityKit creates the component from.
-### Enumerations
 - [SceneUnderstandingComponent.Origin](./sceneunderstandingcomponent/origin-swift.enum.md)
   Types of scene-understanding origins this component lives in.
 

@@ -32,6 +32,14 @@ For new code, prefer [`init(target:clippingMode:crossingMode:)`](./init%28target
 - `plane`: A plane for configuring clipping and crossing features.
 - `options`: An option set that determines which clipping and crossing features to enable.
 
+## See Also
+
+### Creating a portal component
+- [init(target: Entity, clippingMode: PortalComponent.ClippingMode, crossingMode: PortalComponent.CrossingMode)](./init%28target,clippingmode,crossingmode%29.md)
+  Creates a portal component with a target entity, clipping mode, and crossing mode.
+- [init(target: Entity, clippingPlane: PortalComponent.ClippingPlane?)](./init%28target,clippingplane%29.md)
+  Creates a portal component with a target entity and an optional clipping plane.
+
 
 ---
 

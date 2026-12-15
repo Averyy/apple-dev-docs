@@ -2,16 +2,16 @@
 
 **Framework**: Vision  
 **Role**: Sample Code  
-**Download**: [HighlightingAreasOfInterestInAnImageUsingSaliency.zip](https://docs-assets.developer.apple.com/published/fd1b32ea151d/HighlightingAreasOfInterestInAnImageUsingSaliency.zip)
+**Download**: [HighlightingAreasOfInterestInAnImageUsingSaliency.zip](https://docs-assets.developer.apple.com/published/a6c66e6f8518/HighlightingAreasOfInterestInAnImageUsingSaliency.zip)
 
 Quantify and visualize where people are likely to look in an image.
 
 **Availability**:
-- iOS 13.0+
-- iPadOS 13.0+
-- Mac Catalyst 13.0+
-- macOS 11.0+
-- Xcode 11.0+
+- iOS 17.0+
+- iPadOS 17.0+
+- Mac Catalyst 17.0+
+- macOS 14.0+
+- Xcode 27.0+
 
 ## Overview
 

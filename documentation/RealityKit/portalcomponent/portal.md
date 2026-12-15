@@ -32,6 +32,14 @@ struct Portal
 - [let worldEntity: Entity](./portal/worldentity.md)
   The entity that has [`WorldComponent`](../worldcomponent.md). Add portal world content as descendants of this entity.
 
+## See Also
+
+### Building a portal
+- [static func makePortal(surfaceStyle: PortalComponent.SurfaceStyle, boundaryStyle: PortalComponent.BoundaryStyle, boundaryMode: PortalComponent.BoundaryMode) -> PortalComponent.Portal](./makeportal%28surfacestyle,boundarystyle,boundarymode%29.md)
+  Creates a portal entity and a world entity, and configures them.
+- [static func configure(world: Entity, portalEntity: Entity, surfaceStyle: PortalComponent.SurfaceStyle, boundaryStyle: PortalComponent.BoundaryStyle, boundaryMode: PortalComponent.BoundaryMode)](./configure%28world,portalentity,surfacestyle,boundarystyle,boundarymode%29.md)
+  Configures an existing pair of entities as a portal and its target world.
+
 
 ---
 

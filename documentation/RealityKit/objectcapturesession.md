@@ -46,11 +46,27 @@ Once a session enters the `.completed` state, your app can transfer the images t
   The current state of ARKit camera tracking.
 - [ObjectCaptureSession.Tracking](./objectcapturesession/tracking.md)
   A data structure that describes the current tracking state for the camera.
+- [var configuration: ObjectCaptureSession.Configuration](./objectcapturesession/configuration-swift.property.md)
+  The read-only `Configuration` used to start the capture session.  The configuration can be set by passing it to the `start()` call and it remains immutable after the session is started successfully.
+- [ObjectCaptureSession.Configuration](./objectcapturesession/configuration-swift.struct.md)
+  The configuration options for the session which are passed into the `start(imagesDirectory:configuration:)` call.
+- [var isAutoCaptureEnabled: Bool](./objectcapturesession/isautocaptureenabled.md)
+  Enables/disables auto-capture system.  If disabled, only manually triggered shots are taken.
+- [var shouldPlayHaptics: Bool](./objectcapturesession/shouldplayhaptics.md)
+  Enables/disables haptics on devices that support it.
+- [var maximumNumberOfInputImages: Int](./objectcapturesession/maximumnumberofinputimages.md)
+  The maximum number of images that can be used for on-device reconstruction.
 ### Monitoring the session
 - [ObjectCaptureSession.CaptureState](./objectcapturesession/capturestate.md)
   State of the capture session.
 - [ObjectCaptureSession.Error](./objectcapturesession/error.md)
   Errors associated with the top-level computation of this class.
+- [var canRequestImageCapture: Bool](./objectcapturesession/canrequestimagecapture.md)
+  Will be `true` only when a call to [`requestImageCapture()`](./objectcapturesession/requestimagecapture%28%29.md) is expected to be successful. It will be `false` when not in the `.capturing` state or if the session is too busy to currently process a new request. There is a period of time after requesting an image capture where this property will be `false` and a new call to [`requestImageCapture()`](./objectcapturesession/requestimagecapture%28%29.md)  will not produce a new image.
+- [var numberOfShotsTaken: Int](./objectcapturesession/numberofshotstaken.md)
+  The number of shots taken in the entire capture session so far, including both automatic capture and manual capture.
+- [var userCompletedScanPass: Bool](./objectcapturesession/usercompletedscanpass.md)
+  This property starts out `false` at the start of a capture and will switch to `true` when the user has moved the device in a full circular scan pass around the bounding box of the target object and captured enough data to fill completely the capture dial.
 ### Controlling the session
 - [func cancel()](./objectcapturesession/cancel%28%29.md)
   Requests that the capture session be canceled.
@@ -64,51 +80,33 @@ Once a session enters the `.completed` state, your app can transfer the images t
   Resumes object tracking algorithms after [`pause()`](./objectcapturesession/pause%28%29.md) is called.
 - [func startCapturing()](./objectcapturesession/startcapturing%28%29.md)
   Begins taking images for object capture.
-### Structures
-- [ObjectCaptureSession.Configuration](./objectcapturesession/configuration-swift.struct.md)
-  The configuration options for the session which are passed into the `start(imagesDirectory:configuration:)` call.
-- [ObjectCaptureSession.Updates](./objectcapturesession/updates.md)
-  Used to provide an `AsyncSequence` of change events for the observable properties.
-### Instance Properties
-- [var cameraTrackingUpdates: ObjectCaptureSession.Updates<ObjectCaptureSession.Tracking>](./objectcapturesession/cameratrackingupdates.md)
-  The `Updates` `AsyncSequence` for the `cameraTracking` property.
-- [var canRequestImageCapture: Bool](./objectcapturesession/canrequestimagecapture.md)
-  Will be `true` only when a call to [`requestImageCapture()`](./objectcapturesession/requestimagecapture%28%29.md) is expected to be successful. It will be `false` when not in the `.capturing` state or if the session is too busy to currently process a new request. There is a period of time after requesting an image capture where this property will be `false` and a new call to [`requestImageCapture()`](./objectcapturesession/requestimagecapture%28%29.md)  will not produce a new image.
-- [var canRequestImageCaptureUpdates: ObjectCaptureSession.Updates<Bool>](./objectcapturesession/canrequestimagecaptureupdates.md)
-  The `Updates` `AsyncSequence` for the `canRequestImagecapture` property.
-- [var configuration: ObjectCaptureSession.Configuration](./objectcapturesession/configuration-swift.property.md)
-  The read-only `Configuration` used to start the capture session.  The configuration can be set by passing it to the `start()` call and it remains immutable after the session is started successfully.
-- [var feedbackUpdates: ObjectCaptureSession.Updates<Set<ObjectCaptureSession.Feedback>>](./objectcapturesession/feedbackupdates.md)
-  The `Updates` `AsyncSequence` for the `feedback` property.
-- [var isAutoCaptureEnabled: Bool](./objectcapturesession/isautocaptureenabled.md)
-  Enables/disables auto-capture system.  If disabled, only manually triggered shots are taken.
-- [var isPausedUpdates: ObjectCaptureSession.Updates<Bool>](./objectcapturesession/ispausedupdates.md)
-  The `Updates` `AsyncSequence` for the `isPaused` property.
-- [var maximumNumberOfInputImages: Int](./objectcapturesession/maximumnumberofinputimages.md)
-  The maximum number of images that can be used for on-device reconstruction.
-- [var numberOfShotsTaken: Int](./objectcapturesession/numberofshotstaken.md)
-  The number of shots taken in the entire capture session so far, including both automatic capture and manual capture.
-- [var numberOfShotsTakenUpdates: ObjectCaptureSession.Updates<Int>](./objectcapturesession/numberofshotstakenupdates.md)
-  The `Updates` `AsyncSequence` for the `numberOfShotsTaken` property.
-- [var shouldPlayHaptics: Bool](./objectcapturesession/shouldplayhaptics.md)
-  Enables/disables haptics on devices that support it.
-- [var stateUpdates: ObjectCaptureSession.Updates<ObjectCaptureSession.CaptureState>](./objectcapturesession/stateupdates.md)
-  The `Updates` `AsyncSequence` for the `state` property.
-- [var userCompletedScanPass: Bool](./objectcapturesession/usercompletedscanpass.md)
-  This property starts out `false` at the start of a capture and will switch to `true` when the user has moved the device in a full circular scan pass around the bounding box of the target object and captured enough data to fill completely the capture dial.
-- [var userCompletedScanPassUpdates: ObjectCaptureSession.Updates<Bool>](./objectcapturesession/usercompletedscanpassupdates.md)
-  The `Updates` `AsyncSequence` for the `userCompletedScanPass` property.
-### Instance Methods
-- [func beginNewScanPass()](./objectcapturesession/beginnewscanpass%28%29.md)
-  Resets the state of the capture dial such that the user will need to perform another complete scan pass to fill it and generate a new event in the published property [`userCompletedScanPass`](./objectcapturesession/usercompletedscanpass.md).
-- [func beginNewScanPassAfterFlip()](./objectcapturesession/beginnewscanpassafterflip%28%29.md)
-  Starts the capturing of a new side of the object, to be called after the object is scanned one side and flipped.
-- [func resetDetection() -> Bool](./objectcapturesession/resetdetection%28%29.md)
-  Moves the session state from `.detecting` back to `.ready` to reset the bounding box and prepare to select a new one with a new call to `startDetecting()`.
 - [func start(imagesDirectory: URL, configuration: ObjectCaptureSession.Configuration)](./objectcapturesession/start%28imagesdirectory,configuration%29.md)
   Starts the session with the provided output image directory and optional checkpoint directory.
 - [func startDetecting() -> Bool](./objectcapturesession/startdetecting%28%29.md)
   Requests that the session should start detecting the object in the center of the camera.
+- [func resetDetection() -> Bool](./objectcapturesession/resetdetection%28%29.md)
+  Moves the session state from `.detecting` back to `.ready` to reset the bounding box and prepare to select a new one with a new call to `startDetecting()`.
+- [func beginNewScanPass()](./objectcapturesession/beginnewscanpass%28%29.md)
+  Resets the state of the capture dial such that the user will need to perform another complete scan pass to fill it and generate a new event in the published property [`userCompletedScanPass`](./objectcapturesession/usercompletedscanpass.md).
+- [func beginNewScanPassAfterFlip()](./objectcapturesession/beginnewscanpassafterflip%28%29.md)
+  Starts the capturing of a new side of the object, to be called after the object is scanned one side and flipped.
+### Observing session updates
+- [ObjectCaptureSession.Updates](./objectcapturesession/updates.md)
+  Used to provide an `AsyncSequence` of change events for the observable properties.
+- [var stateUpdates: ObjectCaptureSession.Updates<ObjectCaptureSession.CaptureState>](./objectcapturesession/stateupdates.md)
+  The `Updates` `AsyncSequence` for the `state` property.
+- [var feedbackUpdates: ObjectCaptureSession.Updates<Set<ObjectCaptureSession.Feedback>>](./objectcapturesession/feedbackupdates.md)
+  The `Updates` `AsyncSequence` for the `feedback` property.
+- [var cameraTrackingUpdates: ObjectCaptureSession.Updates<ObjectCaptureSession.Tracking>](./objectcapturesession/cameratrackingupdates.md)
+  The `Updates` `AsyncSequence` for the `cameraTracking` property.
+- [var isPausedUpdates: ObjectCaptureSession.Updates<Bool>](./objectcapturesession/ispausedupdates.md)
+  The `Updates` `AsyncSequence` for the `isPaused` property.
+- [var canRequestImageCaptureUpdates: ObjectCaptureSession.Updates<Bool>](./objectcapturesession/canrequestimagecaptureupdates.md)
+  The `Updates` `AsyncSequence` for the `canRequestImagecapture` property.
+- [var numberOfShotsTakenUpdates: ObjectCaptureSession.Updates<Int>](./objectcapturesession/numberofshotstakenupdates.md)
+  The `Updates` `AsyncSequence` for the `numberOfShotsTaken` property.
+- [var userCompletedScanPassUpdates: ObjectCaptureSession.Updates<Bool>](./objectcapturesession/usercompletedscanpassupdates.md)
+  The `Updates` `AsyncSequence` for the `userCompletedScanPass` property.
 
 ## Relationships
 

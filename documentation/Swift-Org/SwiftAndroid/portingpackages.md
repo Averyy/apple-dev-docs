@@ -36,6 +36,8 @@ import Glibc
 ## See Also
 
 ### Guides
+- [Testing on Android](./testing.md)
+  Build a package’s tests for Android and run them on a device or emulator
 - [Integration](./integration.md)
   Integrate Swift builds with Android tooling and frameworks
 

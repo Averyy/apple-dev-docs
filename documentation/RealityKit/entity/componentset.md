@@ -51,6 +51,9 @@ for component in entity.components {
   Gets or sets the component of the specified type.
 - [subscript(any Component.Type) -> (any Component)?](./componentset/subscript%28_%29-47rhg.md)
   Gets or sets the component with a specific dynamically supplied type.
+### Counting members
+- [var count: Int](./componentset/count.md)
+  The number of components in the collection.
 ### Checking for membership
 - [func has(any Component.Type) -> Bool](./componentset/has%28_%29.md)
   Returns a Boolean value that indicates whether the set contains a component of the given type.
@@ -67,9 +70,7 @@ for component in entity.components {
 ### Setting components by name
 - [func set(qualifiedComponentName: String, representation: some Encodable) throws](./componentset/set%28qualifiedcomponentname,representation%29.md)
   Adds component data to an entity that is written to a Reality file but has no other effect at author time.
-### Instance Properties
-- [var count: Int](./componentset/count.md)
-  The number of components in the collection.
+### Accessing the entity
 - [var entity: Entity](./componentset/entity.md)
 ### Instance Methods
 - [func set(_:)](./componentset/set%28_%29.md)

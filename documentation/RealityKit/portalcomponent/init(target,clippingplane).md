@@ -35,6 +35,14 @@ For new code, prefer [`init(target:clippingMode:crossingMode:)`](./init%28target
 - `target`: A target world entity the portal is looking into.
 - `clippingPlane`: A planar representation of a portal to enable the clipping feature. When `nil`, [`clippingMode`](./clippingmode-swift.property.md) is [`PortalComponent.ClippingMode.disabled`](./clippingmode-swift.enum/disabled.md).
 
+## See Also
+
+### Creating a portal component
+- [init(target: Entity, clippingMode: PortalComponent.ClippingMode, crossingMode: PortalComponent.CrossingMode)](./init%28target,clippingmode,crossingmode%29.md)
+  Creates a portal component with a target entity, clipping mode, and crossing mode.
+- [init(target: Entity, plane: PortalComponent.Plane, options: PortalComponent.Options)](./init%28target,plane,options%29.md)
+  Creates a portal component with a target entity, a single planar definition, and portal options.
+
 
 ---
 

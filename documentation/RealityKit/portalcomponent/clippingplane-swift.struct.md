@@ -35,6 +35,18 @@ Use this type with [`init(target:clippingPlane:)`](./init%28target,clippingplane
 - [var position: SIMD3<Float>](./clippingplane-swift.struct/position.md)
   The position of the clipping plane.
 
+## See Also
+
+### Defining the portal plane
+- [PortalComponent.Plane](./plane.md)
+  A representation of a portal as an infinite plane.
+- [var clippingPlane: PortalComponent.ClippingPlane?](./clippingplane-swift.property.md)
+  The clipping plane of the portal, in the entity’s local coordinates.
+- [PortalComponent.Options](./options.md)
+  Options to toggle the portal features on and off.
+- [PortalComponent.SurfaceStyle](./surfacestyle.md)
+  The size of the flat plane mesh that RealityKit generates for a portal.
+
 
 ---
 

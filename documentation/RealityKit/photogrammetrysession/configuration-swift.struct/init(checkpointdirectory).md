@@ -16,6 +16,12 @@
 init(checkpointDirectory: URL)
 ```
 
+## See Also
+
+### Creating a configuration
+- [init()](./init%28%29.md)
+  Creates a configuration using default values.
+
 
 ---
 

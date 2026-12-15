@@ -38,6 +38,14 @@ See [`PortalComponent`](../portalcomponent.md) for example usage.
 - `clippingMode`: A configuration for the portal’s clipping feature.
 - `crossingMode`: A configuration for the portal’s crossing feature.
 
+## See Also
+
+### Creating a portal component
+- [init(target: Entity, clippingPlane: PortalComponent.ClippingPlane?)](./init%28target,clippingplane%29.md)
+  Creates a portal component with a target entity and an optional clipping plane.
+- [init(target: Entity, plane: PortalComponent.Plane, options: PortalComponent.Options)](./init%28target,plane,options%29.md)
+  Creates a portal component with a target entity, a single planar definition, and portal options.
+
 
 ---
 

@@ -18,6 +18,16 @@ If captured with `ObjectCaptureSession`, this will contain the ID of the scan pa
 var scanPassID: Int? { get }
 ```
 
+## See Also
+
+### Identifying the sample
+- [let id: Int](./id.md)
+  Unique identifier for the sample.  This `id` *must* be in the domain [0, 2147483647].
+- [var captureTime: Date?](./capturetime.md)
+  The capture time of the sample.
+- [var sessionID: UUID?](./sessionid.md)
+  If captured with `ObjectCaptureSession`, this will contain a UUID associated with the session. Note that any `boundingBox` or camera pose information will only be in a consistent coordinate system if the `sessionID` for those samples is the same.  In this sense, the `sessionID` is a tag that defines the coordinate system of all poses and transforms when comparing samples from multiple captures.
+
 
 ---
 

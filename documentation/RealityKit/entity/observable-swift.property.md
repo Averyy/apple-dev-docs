@@ -21,6 +21,12 @@ The version of the entity observable by Swift.
 var observable: Entity.Observable { get set }
 ```
 
+## See Also
+
+### Observing an entity
+- [Entity.Observable](./observable-swift.struct.md)
+  An observable interface to an entity’s properties and components, enabling reactive updates using Swift’s Observation framework.
+
 
 ---
 

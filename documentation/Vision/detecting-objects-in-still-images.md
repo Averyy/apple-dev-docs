@@ -2,15 +2,15 @@
 
 **Framework**: Vision  
 **Role**: Sample Code  
-**Download**: [DetectingObjectsInStillImages.zip](https://docs-assets.developer.apple.com/published/b2d10dc7f8ea/DetectingObjectsInStillImages.zip)
+**Download**: [DetectingObjectsInStillImages.zip](https://docs-assets.developer.apple.com/published/708b95a4bdb0/DetectingObjectsInStillImages.zip)
 
 Locate and demarcate rectangles, faces, barcodes, and text in images using the Vision framework.
 
 **Availability**:
-- iOS 11.3+
-- iPadOS 11.3+
-- Mac Catalyst 11.3+
-- Xcode 11.3+
+- iOS 15.0+
+- iPadOS 15.0+
+- Mac Catalyst 15.0+
+- Xcode 27.0+
 
 ## Overview
 
@@ -18,7 +18,7 @@ The [Vision](./Vision.md) framework can detect rectangles, faces, text, and barc
 
 ![The left side shows a sample input image that the end user feeds into the app.  The right side shows the output image with the detected text and QR code.](https://developer.apple.com/tutorials/images/Vision/DevGiftCard.png)
 
-This sample code project runs on iOS 11. However, you can also use Vision in your own apps on macOS 10.13, iOS 11, or tvOS 11.
+This sample code project runs on iOS 15. However, you can also use Vision in your own apps on macOS 10.13, iOS 11, or tvOS 11.
 
 To see this sample in action, build and run the project, then use the toggle switches to choose which kinds of objects (any combination of rectangles, faces, barcodes, and text) to detect.  Tapping anywhere else prompts the sample to request a picture, which you either capture by camera or select from your photo library. The sample then applies computer vision algorithms to find the desired features in the provided image. Finally, the sample draws colored paths around observed features on [Core Animation](../QuartzCore/QuartzCore.md) layers.
 
@@ -79,11 +79,11 @@ DispatchQueue.global(qos: .userInitiated).async {
 
 ### Interpret Detection Results
 
-The method [`perform(_:)`](./vnimagerequesthandler/perform%28_%29.md) returns a Boolean representing whether the requests succeeded or resulted in an error. If it succeeded, its results property contains observation or tracking data, such as a detected object’s location and bounding box.
+The method [`perform(_:)`](./vnimagerequesthandler/perform%28_%29.md) returns a Boolean representing whether the requests succeeded or resulted in an error. If it succeeded, its [results](./vnrequest/api-2867238-results.md) property contains observation or tracking data, such as a detected object’s location and bounding box.
 
 You can access results in two ways:
 
-- Check the `results` property after calling [`perform(_:)`](./vnimagerequesthandler/perform%28_%29.md).
+- Check the [`results`](./vnrequest/api-2867238-results.md) property after calling [`perform(_:)`](./vnimagerequesthandler/perform%28_%29.md).
 - In the [VNImageBasedRequest](./vnimagebasedrequest.md) object’s completion handler, use the callback’s observation parameter to retrieve detection information.  The callback results may contain multiple observations, so loop through the observations array to process each one.
 
 For example, the sample uses facial observations and their landmarks’ bounding boxes to locate the features and draw a rectangle around them.

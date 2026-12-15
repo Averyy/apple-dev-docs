@@ -30,6 +30,7 @@ case requestProgress(PhotogrammetrySession.Request, fractionComplete: Double)
   The session finished handling all pending requests.
 - [case requestError(PhotogrammetrySession.Request, any Error)](./requesterror%28_,_%29.md)
   The session aborted a request due to an error.
+- [case requestProgressInfo(PhotogrammetrySession.Request, PhotogrammetrySession.Output.ProgressInfo)](./requestprogressinfo%28_,_%29.md)
 
 
 ---

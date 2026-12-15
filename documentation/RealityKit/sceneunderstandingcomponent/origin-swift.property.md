@@ -19,6 +19,16 @@ The origin that RealityKit creates the component from.
 var origin: SceneUnderstandingComponent.Origin { get }
 ```
 
+## See Also
+
+### Managing the component
+- [var entityType: SceneUnderstandingComponent.EntityType?](./entitytype-swift.property.md)
+  The type of real-world objects that the component models.
+- [SceneUnderstandingComponent.EntityType](./entitytype-swift.enum.md)
+  Types of real-world objects that a scene-understanding component models.
+- [SceneUnderstandingComponent.Origin](./origin-swift.enum.md)
+  Types of scene-understanding origins this component lives in.
+
 
 ---
 

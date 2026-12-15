@@ -24,6 +24,20 @@ var crossingMode: PortalComponent.CrossingMode { get set }
 
 Provide a [`PortalComponent.CrossingMode`](./crossingmode-swift.enum.md) to configure the crossing behaviors.
 
+## See Also
+
+### Configuring clipping and crossing
+- [var clippingMode: PortalComponent.ClippingMode](./clippingmode-swift.property.md)
+  The clipping behavior of the portal component.
+- [PortalComponent.ClippingMode](./clippingmode-swift.enum.md)
+  Specifies the mode of clipping for a portal.
+- [PortalComponent.CrossingMode](./crossingmode-swift.enum.md)
+  Specifies the mode of crossing for a portal.
+- [PortalComponent.BoundaryMode](./boundarymode.md)
+  A combination of clipping and crossing behaviors to apply to a portal boundary.
+- [PortalComponent.BoundaryStyle](./boundarystyle.md)
+  The shape of a portal’s clipping and crossing boundary.
+
 
 ---
 

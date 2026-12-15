@@ -20,6 +20,12 @@ The position of the portal plane, in entity local space.
 var position: SIMD3<Float>
 ```
 
+## See Also
+
+### Describing the plane
+- [var normal: SIMD3<Float>](./normal.md)
+  The normal of the portal plane, in entity local space.
+
 
 ---
 

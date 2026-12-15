@@ -39,6 +39,9 @@ Because the scaling effects take time to initialize, make an instance of either 
   An upscaling effect that generates a higher resolution texture in a render pass by analyzing multiple input textures over time.
 - [class MTLFXTemporalScalerDescriptor](./mtlfxtemporalscalerdescriptor.md)
   A set of properties that configure a temporal scaling effect, and a factory method that creates the effect.
+### Frame interpolation
+- [Interpolating frames with MetalFX](./interpolating-frames-with-metalfx.md)
+  Increase your app’s visual frame rate by generating extra frames between the ones it renders.
 ### Spatial scaling
 - [protocol MTLFXSpatialScaler](./mtlfxspatialscaler.md)
   An upscaling effect that generates a higher resolution texture in a render pass by spatially analyzing an input texture.

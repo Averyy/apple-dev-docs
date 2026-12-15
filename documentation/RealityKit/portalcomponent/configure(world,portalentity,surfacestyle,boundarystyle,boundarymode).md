@@ -45,6 +45,14 @@ To create both entities at once, use [`makePortal(surfaceStyle:boundaryStyle:bou
 - `boundaryStyle`: The shape of the clipping and crossing boundary. Defaults to [`infinitePlane()`](./boundarystyle/infiniteplane%28%29.md).
 - `boundaryMode`: The combination of clipping and crossing behaviors to enable. Defaults to [`PortalComponent.BoundaryMode.none`](./boundarymode/none.md).
 
+## See Also
+
+### Building a portal
+- [PortalComponent.Portal](./portal.md)
+  A pair of related entities that make up a configured portal.
+- [static func makePortal(surfaceStyle: PortalComponent.SurfaceStyle, boundaryStyle: PortalComponent.BoundaryStyle, boundaryMode: PortalComponent.BoundaryMode) -> PortalComponent.Portal](./makeportal%28surfacestyle,boundarystyle,boundarymode%29.md)
+  Creates a portal entity and a world entity, and configures them.
+
 
 ---
 

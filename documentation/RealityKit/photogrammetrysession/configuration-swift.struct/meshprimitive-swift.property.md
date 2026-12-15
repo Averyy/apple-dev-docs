@@ -16,6 +16,12 @@ On macOS, this property can be used to change the output geometry mesh primitive
 var meshPrimitive: PhotogrammetrySession.Configuration.MeshPrimitive
 ```
 
+## See Also
+
+### Configuring the mesh output
+- [PhotogrammetrySession.Configuration.MeshPrimitive](./meshprimitive-swift.enum.md)
+  The type of geometric mesh primitives to create in model output
+
 
 ---
 

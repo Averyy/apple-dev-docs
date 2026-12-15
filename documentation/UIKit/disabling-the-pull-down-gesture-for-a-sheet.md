@@ -2,15 +2,15 @@
 
 **Framework**: UIKit  
 **Role**: Sample Code  
-**Download**: [DisablingThePullDownGestureForASheet.zip](https://docs-assets.developer.apple.com/published/2afc84a1a7e9/DisablingThePullDownGestureForASheet.zip)
+**Download**: [DisablingThePullDownGestureForASheet.zip](https://docs-assets.developer.apple.com/published/6970c24f7c54/DisablingThePullDownGestureForASheet.zip)
 
 Ensure a positive user experience when presenting a view controller as a sheet.
 
 **Availability**:
-- iOS 13.0+
-- iPadOS 13.0+
-- Mac Catalyst 13.0+
-- Xcode 12.3+
+- iOS 17.0+
+- iPadOS 17.0+
+- Mac Catalyst 17.0+
+- Xcode 27.0+
 
 ## Overview
 

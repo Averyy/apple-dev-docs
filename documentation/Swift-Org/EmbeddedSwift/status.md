@@ -80,12 +80,6 @@ This status table describes which of the following Swift features can be used in
 | ObjC interop | No, intentionally unsupported long-term |
 | Library Evolution | No, intentionally unsupported long-term |
 
-## See Also
-
-### Compiler development and details
-- [Exploring Embedded Swift’s ABI](./abi.md)
-  Learn about the different ABI (Application Binary Interface) for Embedded Swift.
-
 
 ---
 

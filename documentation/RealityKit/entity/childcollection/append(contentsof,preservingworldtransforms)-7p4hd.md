@@ -45,6 +45,8 @@ Adds the specified list of entity as children to this entity.
   Adds the specified list of entity as children to this entity.
 - [func append(Entity, preservingWorldTransform: Bool)](./append%28_,preservingworldtransform%29.md)
   Adds the specified entity as a child to this entity.
+- [func append<S>(contentsOf: S)](./append%28contentsof%29.md)
+  Adds the specified list of entity as children to this entity.
 
 
 ---

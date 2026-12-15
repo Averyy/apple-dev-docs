@@ -47,6 +47,14 @@ To configure entities you already own — for example, a portal entity that has 
 - `boundaryStyle`: The shape of the clipping and crossing boundary. Defaults to [`infinitePlane()`](./boundarystyle/infiniteplane%28%29.md).
 - `boundaryMode`: The combination of clipping and crossing behaviors to enable. Defaults to [`PortalComponent.BoundaryMode.none`](./boundarymode/none.md).
 
+## See Also
+
+### Building a portal
+- [PortalComponent.Portal](./portal.md)
+  A pair of related entities that make up a configured portal.
+- [static func configure(world: Entity, portalEntity: Entity, surfaceStyle: PortalComponent.SurfaceStyle, boundaryStyle: PortalComponent.BoundaryStyle, boundaryMode: PortalComponent.BoundaryMode)](./configure%28world,portalentity,surfacestyle,boundarystyle,boundarymode%29.md)
+  Configures an existing pair of entities as a portal and its target world.
+
 
 ---
 

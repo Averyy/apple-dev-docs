@@ -30,6 +30,12 @@ struct ProgressInfo
 - [Sendable](../../../Swift/sendable.md)
 - [SendableMetatype](../../../Swift/sendablemetatype.md)
 
+## See Also
+
+### Describing progress
+- [PhotogrammetrySession.Output.ProcessingStage](./processingstage.md)
+  Processing stages during reconstruction.
+
 
 ---
 

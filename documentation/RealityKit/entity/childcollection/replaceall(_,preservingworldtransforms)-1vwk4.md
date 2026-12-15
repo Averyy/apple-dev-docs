@@ -38,6 +38,8 @@ Removes all children from this entity and adds the specified list of entities as
 ### Replacing entities
 - [func replaceAll([Entity], preservingWorldTransforms: Bool)](./replaceall%28_,preservingworldtransforms%29-4mgff.md)
   Removes all children from this entity and adds the specified list of entities as the new children.
+- [func replaceAll<S>(S)](./replaceall%28_%29.md)
+  Removes all children from this entity and adds the specified list of entities as the new children.
 
 
 ---

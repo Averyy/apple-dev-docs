@@ -109,12 +109,6 @@ $ cmake --build build -t distclean            # clean the NuttX build
 $ cmake --build build -t nuttx-libs           # export NuttX as a library
 ```
 
-## See Also
-
-### Other platform examples
-- [Blinking an LED on Nordic nRF with Zephyr](./nrfblinkguide.md)
-  Run a Swift LED-blink program on an Arm Cortex-M nRF board using the Zephyr RTOS SDK.
-
 
 ---
 

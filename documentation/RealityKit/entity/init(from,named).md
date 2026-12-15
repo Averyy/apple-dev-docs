@@ -39,6 +39,12 @@ See [`init(named:in:)`](./init%28named,in%29.md) for an example of optimally loa
 
 - `data`: The Data object containing the in-memory contents of the file to load.
 
+## See Also
+
+### Creating an entity from data
+- [convenience init(from: Data, named: String?, contentType: UTType) async throws](./init%28from,named,contenttype%29.md)
+  Creates an entity by asynchronously loading it from the in-memory contents of a file stored in a Data object.
+
 
 ---
 

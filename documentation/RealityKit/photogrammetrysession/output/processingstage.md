@@ -36,6 +36,12 @@ enum ProcessingStage
 - [Sendable](../../../Swift/sendable.md)
 - [SendableMetatype](../../../Swift/sendablemetatype.md)
 
+## See Also
+
+### Describing progress
+- [PhotogrammetrySession.Output.ProgressInfo](./progressinfo.md)
+  ProgressInfo includes the estimated remaining time and the progress stage during reconstruction.
+
 
 ---
 

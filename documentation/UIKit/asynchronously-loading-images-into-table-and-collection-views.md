@@ -2,15 +2,15 @@
 
 **Framework**: UIKit  
 **Role**: Sample Code  
-**Download**: [AsynchronouslyLoadingImagesIntoTableAndCollectionViews.zip](https://docs-assets.developer.apple.com/published/ddaa59c48206/AsynchronouslyLoadingImagesIntoTableAndCollectionViews.zip)
+**Download**: [AsynchronouslyLoadingImagesIntoTableAndCollectionViews.zip](https://docs-assets.developer.apple.com/published/8c42a02f10e9/AsynchronouslyLoadingImagesIntoTableAndCollectionViews.zip)
 
 Store and fetch images asynchronously to make your app more responsive.
 
 **Availability**:
-- iOS 17.0+
-- iPadOS 17.0+
-- Mac Catalyst 17.0+
-- Xcode 15.0+
+- iOS 17.6+
+- iPadOS 17.6+
+- Mac Catalyst 17.6+
+- Xcode 27.0+
 
 ## Overview
 

@@ -25,6 +25,7 @@ case requestComplete(PhotogrammetrySession.Request, PhotogrammetrySession.Result
   A progress update provided by the session.
 - [case requestError(PhotogrammetrySession.Request, any Error)](./requesterror%28_,_%29.md)
   The session aborted a request due to an error.
+- [case requestProgressInfo(PhotogrammetrySession.Request, PhotogrammetrySession.Output.ProgressInfo)](./requestprogressinfo%28_,_%29.md)
 
 
 ---

@@ -31,7 +31,6 @@ When [`PhotogrammetrySession`](../photogrammetrysession.md) completes a [`Photog
   The result of a request for an in-memory entity.
 - [PhotogrammetrySession.Result.bounds(_:)](./result/bounds%28_%29.md)
   The result of a request for a bounding box.
-### Enumeration Cases
 - [case pointCloud(PhotogrammetrySession.PointCloud)](./result/pointcloud%28_%29.md)
   The result of a request for a point cloud.
 - [case poses(PhotogrammetrySession.Poses)](./result/poses%28_%29.md)

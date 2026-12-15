@@ -2,16 +2,16 @@
 
 **Framework**: Core ML  
 **Role**: Sample Code  
-**Download**: [UnderstandingADiceRollWithVisionAndObjectDetection.zip](https://docs-assets.developer.apple.com/published/637284ef8498/UnderstandingADiceRollWithVisionAndObjectDetection.zip)
+**Download**: [UnderstandingADiceRollWithVisionAndObjectDetection.zip](https://docs-assets.developer.apple.com/published/6f318a3a515a/UnderstandingADiceRollWithVisionAndObjectDetection.zip)
 
 Detect dice position and values shown in a camera frame, and determine the end of a roll by leveraging a dice detection model.
 
 **Availability**:
-- iOS 13.0+
-- iPadOS 13.0+
-- Mac Catalyst 13.0+
-- Xcode 12.0+
-- iPad 13.0+
+- iOS 17.0+
+- iPadOS 17.0+
+- Mac Catalyst 17.0+
+- Xcode 27.0+
+- iPad 17.0+
 
 ## Overview
 
@@ -25,7 +25,7 @@ After you run the object detection model on camera frames through [Vision](../Vi
 
 Before you run the sample code project in Xcode, note the following:
 
-- You must run this sample code project on a physical device that uses iOS 13 or later. The project doesn’t work with Simulator.
+- You must run this sample code project on a physical device that uses iOS 17 or later. The project doesn’t work with Simulator.
 - The model works best on white dice with black pips. It may perform differently on dice that use other colors.
 
 ### Add inputs to the request

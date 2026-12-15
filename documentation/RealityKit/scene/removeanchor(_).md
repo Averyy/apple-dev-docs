@@ -31,6 +31,8 @@ Removes the specified anchor from the scene.
   The collection of anchors contained in the scene.
 - [func addAnchor(any HasAnchoring)](./addanchor%28_%29.md)
   Adds an anchor to the scene’s list of anchors.
+- [struct AnchorCollection](./anchorcollection.md)
+  A collection of anchor entities.
 
 
 ---

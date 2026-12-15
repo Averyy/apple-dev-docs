@@ -43,7 +43,7 @@ DragGesture(coordinateSpace: .global).targetedToEntity().updating($state) { stat
 - [var gestureValue: Value](./entitytargetvalue/gesturevalue.md)
   The gesture value updated by the gesture.
 - [subscript<T>(dynamicMember _: KeyPath<Value, T>) -> T](./entitytargetvalue/subscript%28dynamicmember%29.md)
-### Instance Methods
+### Unprojecting gesture points
 - [func unproject(CGPoint, from: some CoordinateSpaceProtocol, to: some RealityCoordinateSpace) -> SIMD3<Float>?](./entitytargetvalue/unproject%28_,from,to%29.md)
   Unproject `point` from a 2D coordinate space into 3D world coordinates.
 - [func unproject(KeyPath<Value, CGPoint>, to: some RealityCoordinateSpace) -> SIMD3<Float>?](./entitytargetvalue/unproject%28_,to%29.md)

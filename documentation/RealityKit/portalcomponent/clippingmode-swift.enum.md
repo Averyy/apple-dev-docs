@@ -35,9 +35,10 @@ With [`PortalComponent.ClippingMode.volume(_:)`](./clippingmode-swift.enum/volum
 ### Clipping to a volume
 - [PortalComponent.ClippingMode.volume(_:)](./clippingmode-swift.enum/volume%28_%29.md)
   Clips the contents within the portal to a box-shaped region.
-### Enumeration Cases
+### Disabling clipping
 - [PortalComponent.ClippingMode.disabled](./clippingmode-swift.enum/disabled.md)
   Disables clipping of the contents within the portal.
+### Clipping to a plane
 - [PortalComponent.ClippingMode.plane(_:)](./clippingmode-swift.enum/plane%28_%29.md)
   Clips the contents within the portal by the edge of the plane.
 
@@ -45,6 +46,20 @@ With [`PortalComponent.ClippingMode.volume(_:)`](./clippingmode-swift.enum/volum
 
 ### Conforms To
 - [Equatable](../../Swift/equatable.md)
+
+## See Also
+
+### Configuring clipping and crossing
+- [var clippingMode: PortalComponent.ClippingMode](./clippingmode-swift.property.md)
+  The clipping behavior of the portal component.
+- [var crossingMode: PortalComponent.CrossingMode](./crossingmode-swift.property.md)
+  The crossing behavior of the portal component.
+- [PortalComponent.CrossingMode](./crossingmode-swift.enum.md)
+  Specifies the mode of crossing for a portal.
+- [PortalComponent.BoundaryMode](./boundarymode.md)
+  A combination of clipping and crossing behaviors to apply to a portal boundary.
+- [PortalComponent.BoundaryStyle](./boundarystyle.md)
+  The shape of a portal’s clipping and crossing boundary.
 
 
 ---

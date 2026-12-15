@@ -38,6 +38,10 @@ enum EntityType
 ### Managing the component
 - [var entityType: SceneUnderstandingComponent.EntityType?](./entitytype-swift.property.md)
   The type of real-world objects that the component models.
+- [var origin: SceneUnderstandingComponent.Origin](./origin-swift.property.md)
+  The origin that RealityKit creates the component from.
+- [SceneUnderstandingComponent.Origin](./origin-swift.enum.md)
+  Types of scene-understanding origins this component lives in.
 
 
 ---

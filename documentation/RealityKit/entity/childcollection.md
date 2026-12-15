@@ -31,6 +31,8 @@ A collection of child entities.
   Adds the specified list of entity as children to this entity.
 - [func append(Entity, preservingWorldTransform: Bool)](./childcollection/append%28_,preservingworldtransform%29.md)
   Adds the specified entity as a child to this entity.
+- [func append<S>(contentsOf: S)](./childcollection/append%28contentsof%29.md)
+  Adds the specified list of entity as children to this entity.
 - [func append(contentsOf: [Entity], preservingWorldTransforms: Bool)](./childcollection/append%28contentsof,preservingworldtransforms%29-7p4hd.md)
   Adds the specified list of entity as children to this entity.
 ### Removing entities
@@ -41,10 +43,18 @@ A collection of child entities.
 - [func removeAll(preservingWorldTransforms: Bool)](./childcollection/removeall%28preservingworldtransforms%29.md)
 - [func removeAll(keepCapacity: Bool, preservingWorldTransforms: Bool)](./childcollection/removeall%28keepcapacity,preservingworldtransforms%29.md)
   Removes all children from this entity.
+- [func remove(Entity)](./childcollection/remove%28_%29.md)
+  Removes the specified child from this entity.
+- [func remove(at: Int)](./childcollection/remove%28at%29.md)
+  Removes the specified child from this entity.
+- [func removeAll()](./childcollection/removeall%28%29.md)
+  Removes all children from this entity.
 ### Replacing entities
 - [func replaceAll([Entity], preservingWorldTransforms: Bool)](./childcollection/replaceall%28_,preservingworldtransforms%29-4mgff.md)
   Removes all children from this entity and adds the specified list of entities as the new children.
 - [func replaceAll<S>(S, preservingWorldTransforms: Bool)](./childcollection/replaceall%28_,preservingworldtransforms%29-1vwk4.md)
+  Removes all children from this entity and adds the specified list of entities as the new children.
+- [func replaceAll<S>(S)](./childcollection/replaceall%28_%29.md)
   Removes all children from this entity and adds the specified list of entities as the new children.
 ### Iterating over collection of entities
 - [Entity.ChildCollection.IndexingIterator](./childcollection/indexingiterator.md)

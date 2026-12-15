@@ -2,16 +2,16 @@
 
 **Framework**: Vision  
 **Role**: Sample Code  
-**Download**: [AnalyzingImageSimilarityWithFeaturePrint.zip](https://docs-assets.developer.apple.com/published/cfefa2e36cc5/AnalyzingImageSimilarityWithFeaturePrint.zip)
+**Download**: [AnalyzingImageSimilarityWithFeaturePrint.zip](https://docs-assets.developer.apple.com/published/806322462e45/AnalyzingImageSimilarityWithFeaturePrint.zip)
 
 Generate a feature print to compute distance between images.
 
 **Availability**:
-- iOS 13.0+
-- iPadOS 13.0+
-- Mac Catalyst 13.0+
-- Xcode 11.0+
-- iPad 13.0+
+- iOS 17.0+
+- iPadOS 17.0+
+- Mac Catalyst 17.0+
+- Xcode 27.0+
+- iPad 17.0+
 
 ## Overview
 

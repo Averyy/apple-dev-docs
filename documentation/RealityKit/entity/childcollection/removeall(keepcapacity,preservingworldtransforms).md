@@ -34,6 +34,12 @@ Removes all children from this entity.
 - [func remove(at: Int, preservingWorldTransform: Bool)](./remove%28at,preservingworldtransform%29.md)
   Removes the specified child from this entity.
 - [func removeAll(preservingWorldTransforms: Bool)](./removeall%28preservingworldtransforms%29.md)
+- [func remove(Entity)](./remove%28_%29.md)
+  Removes the specified child from this entity.
+- [func remove(at: Int)](./remove%28at%29.md)
+  Removes the specified child from this entity.
+- [func removeAll()](./removeall%28%29.md)
+  Removes all children from this entity.
 
 
 ---

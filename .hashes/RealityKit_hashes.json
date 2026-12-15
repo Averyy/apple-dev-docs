@@ -7218,7 +7218,7 @@
     },
     "https://developer.apple.com/documentation/realitykit/entity": {
       "file_path": "documentation/RealityKit/entity.md",
-      "hash": "b6e99b99f48204189bb3fcba11ac42fd76926d99bfa8f5542b822ee0e183be98"
+      "hash": "7c37fd7384fda0ec9716a2e62725c59f156817c8a8721983d5f18ccfe678680f"
     },
     "https://developer.apple.com/documentation/realitykit/entity/==(_:_:)": {
       "file_path": "documentation/RealityKit/entity/eqeq(_,_).md",
@@ -7270,7 +7270,7 @@
     },
     "https://developer.apple.com/documentation/realitykit/entity/animate(_:body:completion:)": {
       "file_path": "documentation/RealityKit/entity/animate(_,body,completion).md",
-      "hash": "762d86c4e3493d423b66a89c236fbee9be69de31a89218946eee52141d4f0cf9"
+      "hash": "670556edecda9d3409148bb6a4a241e536b36ede191f96edf04ab59622b49917"
     },
     "https://developer.apple.com/documentation/realitykit/entity/applytapforbehaviors()": {
       "file_path": "documentation/RealityKit/entity/applytapforbehaviors().md",
@@ -7278,15 +7278,15 @@
     },
     "https://developer.apple.com/documentation/realitykit/entity/attach(_:to:)": {
       "file_path": "documentation/RealityKit/entity/attach(_,to).md",
-      "hash": "d1833631c0d4eda7a6c22dd4fae49cbcfb5586baf7689ebb6eb2c9271a604345"
+      "hash": "9a4c05fd9cf53f16e5998e57580b9197cb69304e4ec84a14b3312378c3f7d901"
     },
     "https://developer.apple.com/documentation/realitykit/entity/availableanimations": {
       "file_path": "documentation/RealityKit/entity/availableanimations.md",
-      "hash": "aa147c5f12f62bdb99ffd7de91911af2bce6d4fb912f119f30cc37b5d63b0712"
+      "hash": "455bf5f2e464cc7612c17b5ffbaa6867b544dec8b3d7b68ecf6d3395e953fc9b"
     },
     "https://developer.apple.com/documentation/realitykit/entity/bindablevalues": {
       "file_path": "documentation/RealityKit/entity/bindablevalues.md",
-      "hash": "71864f563400b0ba8d8e8be857b77d7c1d1e48c8c59c0fa30924e241febff0da"
+      "hash": "6c23cb108713f43a5220b3c636e769c05a5535f251503967d4ae9c318db3ed38"
     },
     "https://developer.apple.com/documentation/realitykit/entity/channelaudio": {
       "file_path": "documentation/RealityKit/entity/channelaudio.md",
@@ -7302,15 +7302,15 @@
     },
     "https://developer.apple.com/documentation/realitykit/entity/childcollection": {
       "file_path": "documentation/RealityKit/entity/childcollection.md",
-      "hash": "67219bb7671cf41bdc84aaf004d1d2246a7b15b4a260aa68fe633022cd1658f6"
+      "hash": "9e1b61eb682f94422b4907d63147bdef7eb34202f929f30b43172d67e6841034"
     },
     "https://developer.apple.com/documentation/realitykit/entity/childcollection/append(_:preservingworldtransform:)": {
       "file_path": "documentation/RealityKit/entity/childcollection/append(_,preservingworldtransform).md",
-      "hash": "6e2a1ae58507746777030f708c0d4469fdca877da9fcb026974b9ccf3113f18d"
+      "hash": "9967ea1e98124e0d2fe3a244ae41ed7e56f5d89f4d5c8f543ab14c104efc3bf2"
     },
     "https://developer.apple.com/documentation/realitykit/entity/childcollection/append(contentsof:)": {
       "file_path": "documentation/RealityKit/entity/childcollection/append(contentsof).md",
-      "hash": "b2799194ae7f2933cafa5f6a7a706c983b8296d87b13ca4ed360512db35a148f"
+      "hash": "dc1e7b79e94043fb31d931198c9455c08dca88c22b17d02f4bd3d16621f28701"
     },
     "https://developer.apple.com/documentation/realitykit/entity/childcollection/append(contentsof:preservingworldtransforms:)": {
       "file_path": "documentation/RealityKit/entity/childcollection/append(contentsof,preservingworldtransforms).md",
@@ -7322,11 +7322,11 @@
     },
     "https://developer.apple.com/documentation/realitykit/entity/childcollection/append(contentsof:preservingworldtransforms:)-7g61": {
       "file_path": "documentation/RealityKit/entity/childcollection/append(contentsof,preservingworldtransforms)-7g61.md",
-      "hash": "de411e0971cb17bf442bcae40434835d34143b2217e778f3d146648498fa211e"
+      "hash": "f413440e1d5b30e19b90b51f0768c4cfa1f0670c53069b67c9c003a7eaf77397"
     },
     "https://developer.apple.com/documentation/realitykit/entity/childcollection/append(contentsof:preservingworldtransforms:)-7p4hd": {
       "file_path": "documentation/RealityKit/entity/childcollection/append(contentsof,preservingworldtransforms)-7p4hd.md",
-      "hash": "c7e583065d40b6053bf173da48b964d3f49c16110e481563af022d78381f3741"
+      "hash": "6716d72544c37c39a9d46d321b1c796d82835a0c80093a2e379ae914203e2546"
     },
     "https://developer.apple.com/documentation/realitykit/entity/childcollection/customstringconvertible-implementations": {
       "file_path": "documentation/RealityKit/entity/childcollection/customstringconvertible-implementations.md",
@@ -7358,35 +7358,35 @@
     },
     "https://developer.apple.com/documentation/realitykit/entity/childcollection/remove(_:)": {
       "file_path": "documentation/RealityKit/entity/childcollection/remove(_).md",
-      "hash": "7983a541db14101ad5e7754ab6efc735072667b1082ea5ef4e70080514aab1bd"
+      "hash": "3a3717ee4f6dc4d332090429f493ae1ac631611d58b738581c06dc9a88d37462"
     },
     "https://developer.apple.com/documentation/realitykit/entity/childcollection/remove(_:preservingworldtransform:)": {
       "file_path": "documentation/RealityKit/entity/childcollection/remove(_,preservingworldtransform).md",
-      "hash": "084491005b599f4c4950290180debbc639665aafb566f9fa3e59fd4b446b5702"
+      "hash": "eae9cc0d0954f57768fe7eb7a9f814bc53503ae767d8c88e46636113b682f017"
     },
     "https://developer.apple.com/documentation/realitykit/entity/childcollection/remove(at:)": {
       "file_path": "documentation/RealityKit/entity/childcollection/remove(at).md",
-      "hash": "65eacf4fbc94bf33d19b4874675530d18d54a7b49e86be1dc483ea0ecdfd156f"
+      "hash": "7c750182afb0985e967b4cb1f14896bced462b8480e063ba6caf56601512ec3c"
     },
     "https://developer.apple.com/documentation/realitykit/entity/childcollection/remove(at:preservingworldtransform:)": {
       "file_path": "documentation/RealityKit/entity/childcollection/remove(at,preservingworldtransform).md",
-      "hash": "d1fe7f04497add98f267e4ae1fd07cc62fe6314babb3acc9adc7133f3700e039"
+      "hash": "78c6ef7d8f8a7ae1b9841b6c81a28372349f5e0618c0c9b9bc5bbc46e6e7be6c"
     },
     "https://developer.apple.com/documentation/realitykit/entity/childcollection/removeall()": {
       "file_path": "documentation/RealityKit/entity/childcollection/removeall().md",
-      "hash": "f86ed0b571bb082f944857bd3d1e50d1733fd22e5c2534ade6837d9b90e68ad8"
+      "hash": "8dbdf5180b0f46be04eaa120c0d187796b15635bba9f6834965f4193e7d4162e"
     },
     "https://developer.apple.com/documentation/realitykit/entity/childcollection/removeall(keepcapacity:preservingworldtransforms:)": {
       "file_path": "documentation/RealityKit/entity/childcollection/removeall(keepcapacity,preservingworldtransforms).md",
-      "hash": "15ebbe9cb2d9a0d980f251d4c78582a3b4c7d781cb5b23f245a2820457365993"
+      "hash": "6676fbbb4886b2824355681a8a55a61ead5ad5d287d72cd8a89b9a750aff7ac3"
     },
     "https://developer.apple.com/documentation/realitykit/entity/childcollection/removeall(preservingworldtransforms:)": {
       "file_path": "documentation/RealityKit/entity/childcollection/removeall(preservingworldtransforms).md",
-      "hash": "b1e6970b903425b2f3f6568d9455a4512385119bda7fed578181021adecb5715"
+      "hash": "7e96d7af887b25be1d13c0777425f8f0a9e53180b71a2c9cefe4b166dca478a7"
     },
     "https://developer.apple.com/documentation/realitykit/entity/childcollection/replaceall(_:)": {
       "file_path": "documentation/RealityKit/entity/childcollection/replaceall(_).md",
-      "hash": "1490910674f8c259157704723c218a9e72401c502d798f5f5a247cbd466cb39e"
+      "hash": "03fc422c61adde5fb9f0b1d01b366bb516c532ddc73966217ca99eaa278db989"
     },
     "https://developer.apple.com/documentation/realitykit/entity/childcollection/replaceall(_:preservingworldtransforms:)": {
       "file_path": "documentation/RealityKit/entity/childcollection/replaceall(_,preservingworldtransforms).md",
@@ -7394,11 +7394,11 @@
     },
     "https://developer.apple.com/documentation/realitykit/entity/childcollection/replaceall(_:preservingworldtransforms:)-1vwk4": {
       "file_path": "documentation/RealityKit/entity/childcollection/replaceall(_,preservingworldtransforms)-1vwk4.md",
-      "hash": "526686821187babf31225147e0fd06b3bac6c1bda5ee1bbe31aadbbaaf7caa9f"
+      "hash": "dd244bf8b1cbe39c13c3239ddab58129d25a1d8c01d872bcfa694bea6a828206"
     },
     "https://developer.apple.com/documentation/realitykit/entity/childcollection/replaceall(_:preservingworldtransforms:)-4mgff": {
       "file_path": "documentation/RealityKit/entity/childcollection/replaceall(_,preservingworldtransforms)-4mgff.md",
-      "hash": "43dd49afa453d3e601b6c7d71b77395a8dacb788f50ee94d9e481b79b4421386"
+      "hash": "b6f1de2d65f05003056c40f30c8f85c95904d00cd226dac375683f7bce19a922"
     },
     "https://developer.apple.com/documentation/realitykit/entity/childcollection/startindex": {
       "file_path": "documentation/RealityKit/entity/childcollection/startindex.md",
@@ -7418,7 +7418,7 @@
     },
     "https://developer.apple.com/documentation/realitykit/entity/componentset": {
       "file_path": "documentation/RealityKit/entity/componentset.md",
-      "hash": "cb515d9615f177657e7cdda9434e78fea7c9249243fda138f71dae6d6575726f"
+      "hash": "68d6266d0c892c28afba75170100791242d93f830182c1d29b601629363f2c49"
     },
     "https://developer.apple.com/documentation/realitykit/entity/componentset/count": {
       "file_path": "documentation/RealityKit/entity/componentset/count.md",
@@ -7614,7 +7614,7 @@
     },
     "https://developer.apple.com/documentation/realitykit/entity/defaultanimationclock": {
       "file_path": "documentation/RealityKit/entity/defaultanimationclock.md",
-      "hash": "c7c6898b3e7c1168ed69a86f1b042da4d1b614031230faa5fb5ecf72c1e522ce"
+      "hash": "d132d0b18aa5d3ae54e081f1b5c876cbba9a34dd389ba394560469268d74077f"
     },
     "https://developer.apple.com/documentation/realitykit/entity/didclone(from:)": {
       "file_path": "documentation/RealityKit/entity/didclone(from).md",
@@ -7682,11 +7682,11 @@
     },
     "https://developer.apple.com/documentation/realitykit/entity/init(from:named:)": {
       "file_path": "documentation/RealityKit/entity/init(from,named).md",
-      "hash": "65b92ca9102b1945be3625267d96f96354e262f805351a3fae63c6caceba3e34"
+      "hash": "e1add3f40e2815ec0ec2dd5c9c90b0de1455a0e375645478967d8d0b9a489805"
     },
     "https://developer.apple.com/documentation/realitykit/entity/init(from:named:contenttype:)": {
       "file_path": "documentation/RealityKit/entity/init(from,named,contenttype).md",
-      "hash": "210ecb5e98150d62b9223f4dd13f845f1b633c1ef753c4daf360469100fb7fd3"
+      "hash": "2feb775b3ca22eda2dd73faac48c9a312664bdc04c7278cfdac8c5bdeb4367cc"
     },
     "https://developer.apple.com/documentation/realitykit/entity/init(named:in:)": {
       "file_path": "documentation/RealityKit/entity/init(named,in).md",
@@ -7786,11 +7786,11 @@
     },
     "https://developer.apple.com/documentation/realitykit/entity/observable-swift.property": {
       "file_path": "documentation/RealityKit/entity/observable-swift.property.md",
-      "hash": "c2738ca573eeabe1e676f924d5a29dc4510726c360360537d00f4c02ea752cff"
+      "hash": "28be93f66a40f0fbd472546b26c4160928fe6ec0d4e6ed41bc5d5cf46c79bddc"
     },
     "https://developer.apple.com/documentation/realitykit/entity/observable-swift.struct": {
       "file_path": "documentation/RealityKit/entity/observable-swift.struct.md",
-      "hash": "ac6b014b4b3b70d47471807d0eb8f435a0a8c8cb06e6ec314f803c37642538cc"
+      "hash": "ed20bcf04b9b1b655a27321283983773700f014b3408cbf1cd719a45fab7c0ae"
     },
     "https://developer.apple.com/documentation/realitykit/entity/observable-swift.struct/children": {
       "file_path": "documentation/RealityKit/entity/observable-swift.struct/children.md",
@@ -7842,7 +7842,7 @@
     },
     "https://developer.apple.com/documentation/realitykit/entity/parameterset": {
       "file_path": "documentation/RealityKit/entity/parameterset.md",
-      "hash": "e3cb2622364df14557511d211438337c4ce2da23b232dbc7f4cb8d7aa5fc479b"
+      "hash": "e0df7a980d6b44118029e1a2b1f886afe59837dd64fca1aa4282f0b4e44aa1d6"
     },
     "https://developer.apple.com/documentation/realitykit/entity/parameterset/subscript(_:_:)": {
       "file_path": "documentation/RealityKit/entity/parameterset/subscript(_,_).md",
@@ -7850,23 +7850,23 @@
     },
     "https://developer.apple.com/documentation/realitykit/entity/pins": {
       "file_path": "documentation/RealityKit/entity/pins.md",
-      "hash": "d149dd31856e8cf8ed0a34cb123aa6f62074487a34f46d0652f2dda4a85390f5"
+      "hash": "73d0ad65157f81d2010559f223d763e9939afbdebade57b6c980fcaf849dc78f"
     },
     "https://developer.apple.com/documentation/realitykit/entity/playanimation(_:transitionduration:blendlayeroffset:separateanimatedvalue:startspaused:clock:)": {
       "file_path": "documentation/RealityKit/entity/playanimation(_,transitionduration,blendlayeroffset,separateanimatedvalue,startspaused,clock).md",
-      "hash": "878020c4a948deda07e5b9a6a0bf278345a312adafcb764e52cc799b1c86a7bf"
+      "hash": "d7394c04c34f2f334b389a6f50b5e35c22848215844980c1a79d3a24e8cc4d89"
     },
     "https://developer.apple.com/documentation/realitykit/entity/playanimation(_:transitionduration:blendlayeroffset:separateanimatedvalue:startspaused:clock:handofftype:)": {
       "file_path": "documentation/RealityKit/entity/playanimation(_,transitionduration,blendlayeroffset,separateanimatedvalue,startspaused,clock,handofftype).md",
-      "hash": "c95aff23fa48fe12f27ab62a5ffdbeedd51dc6dd63d1dfcd4c5fef8a46ba65fa"
+      "hash": "623b0d5fc943c1dc43ced6fc77ff4744af97828ccf087d333ab9581f8382a5bc"
     },
     "https://developer.apple.com/documentation/realitykit/entity/playanimation(_:transitionduration:startspaused:)": {
       "file_path": "documentation/RealityKit/entity/playanimation(_,transitionduration,startspaused).md",
-      "hash": "53bb2d064ba37a40c7dcc0907a1825dd53eabb9af4ece80d060e2643c835d504"
+      "hash": "330cf2d60749fa3ce2b77de898dd712cdde50491cb4df863291b00d76dbda44f"
     },
     "https://developer.apple.com/documentation/realitykit/entity/playanimation(named:transitionduration:startspaused:recursive:)": {
       "file_path": "documentation/RealityKit/entity/playanimation(named,transitionduration,startspaused,recursive).md",
-      "hash": "82157426b1af3963f0dc21407bbd0f55a0f96ed64ae1433decc2a718a81811ba"
+      "hash": "cf7b982cae54dc33f5cc199690c89d2c140dae882bd81b7d6f024b4f700b6875"
     },
     "https://developer.apple.com/documentation/realitykit/entity/playaudio(_:)": {
       "file_path": "documentation/RealityKit/entity/playaudio(_).md",
@@ -7898,7 +7898,7 @@
     },
     "https://developer.apple.com/documentation/realitykit/entity/stopallanimations(recursive:)": {
       "file_path": "documentation/RealityKit/entity/stopallanimations(recursive).md",
-      "hash": "d7a097a8cd30b525a71c76dd82739ad3f701366a25cfc2c058ab24f13de5ed8e"
+      "hash": "37391df5cce378797f1ef3be8c0b00881eed629c6fc1a13567aef1ea81f91165"
     },
     "https://developer.apple.com/documentation/realitykit/entity/stopallaudio()": {
       "file_path": "documentation/RealityKit/entity/stopallaudio().md",
@@ -7906,7 +7906,7 @@
     },
     "https://developer.apple.com/documentation/realitykit/entity/subscript(_:)": {
       "file_path": "documentation/RealityKit/entity/subscript(_).md",
-      "hash": "d9b07bf3219e58f9e6018b05e0e3ac751d62ed952860430bec1c1a10eca76e70"
+      "hash": "ae77b1285257b8ea45393ee781df6efa8160d989d72f58e533b3a08160cd1816"
     },
     "https://developer.apple.com/documentation/realitykit/entity/teleportcharacter(to:relativeto:)": {
       "file_path": "documentation/RealityKit/entity/teleportcharacter(to,relativeto).md",
@@ -7942,19 +7942,19 @@
     },
     "https://developer.apple.com/documentation/realitykit/entity/writeoptions/texturequality": {
       "file_path": "documentation/RealityKit/entity/writeoptions/texturequality.md",
-      "hash": "e1cb72ca8783e7784a8aa3b933fe5ba88c192568d7a4c1d9aaaeaef7e3b7e7de"
+      "hash": "ac3515fc2ba4bb5f396b28973e2f52e66541b8142235e11765fcb26f76f6406b"
     },
     "https://developer.apple.com/documentation/realitykit/entity/writeoptions/texturequality/low": {
       "file_path": "documentation/RealityKit/entity/writeoptions/texturequality/low.md",
-      "hash": "ca12e0459fe463569083799f4cf993b2d2d6d717b23c926a2d21c4b00a2730df"
+      "hash": "2239598f726f0fcef53fd1ea5ef7adae7b45862420b9b0cc2623452139ea4e04"
     },
     "https://developer.apple.com/documentation/realitykit/entity/writeoptions/texturequality/medium": {
       "file_path": "documentation/RealityKit/entity/writeoptions/texturequality/medium.md",
-      "hash": "e4cdfde0d80e61835d1922516822b460c344395a282039d171fbbdd6ee269836"
+      "hash": "6d37b7302698f2f7fac1da43bdbe91458cf0d7f0dfa5cf5fbb195f235f89f196"
     },
     "https://developer.apple.com/documentation/realitykit/entity/writeoptions/texturequality/standard": {
       "file_path": "documentation/RealityKit/entity/writeoptions/texturequality/standard.md",
-      "hash": "0a291c0173768327e7d2a1b6978f4303d7fb5931baccf4b14907ad3ad4df4ca9"
+      "hash": "9e65065214f30ed8d71c97b10c77c5ce2812c1cd030b2efc333875e0cdc732ee"
     },
     "https://developer.apple.com/documentation/realitykit/entityaction": {
       "file_path": "documentation/RealityKit/entityaction.md",
@@ -8198,7 +8198,7 @@
     },
     "https://developer.apple.com/documentation/realitykit/entitytargetvalue": {
       "file_path": "documentation/RealityKit/entitytargetvalue.md",
-      "hash": "ad62c11e3fd33d802c6728c3b00f812554fb34333a6b03b646874598ad2afb5a"
+      "hash": "8846bec70d9382008ae18caae06d6b03ee0d8e3e85db1fe129f48d19c5ba092f"
     },
     "https://developer.apple.com/documentation/realitykit/entitytargetvalue/entity": {
       "file_path": "documentation/RealityKit/entitytargetvalue/entity.md",
@@ -8214,11 +8214,11 @@
     },
     "https://developer.apple.com/documentation/realitykit/entitytargetvalue/unproject(_:from:to:)": {
       "file_path": "documentation/RealityKit/entitytargetvalue/unproject(_,from,to).md",
-      "hash": "9dbebc21f569b9929dc0e4079cc3b2e06b8cad3e9ba6080d1a08612f3ea4e223"
+      "hash": "ae38b5e020302cc3dc9e8025aa9029b4dc037154eb3cdd4669c188b8ec04b606"
     },
     "https://developer.apple.com/documentation/realitykit/entitytargetvalue/unproject(_:to:)": {
       "file_path": "documentation/RealityKit/entitytargetvalue/unproject(_,to).md",
-      "hash": "e0dc5113903eed554b04ebe1ed83f9db8edad636720b488bfd3d1bf5f06b401d"
+      "hash": "afcd0933720890cc562e8ef814a3a5fc9291d92193fbfaad4c9efd7fccf74b65"
     },
     "https://developer.apple.com/documentation/realitykit/entitytranslationgesturerecognizer": {
       "file_path": "documentation/RealityKit/entitytranslationgesturerecognizer.md",
@@ -9618,7 +9618,7 @@
     },
     "https://developer.apple.com/documentation/realitykit/hastransform": {
       "file_path": "documentation/RealityKit/hastransform.md",
-      "hash": "57ccbe6459f32bf8eea23babdcb752d4f67265d765aeebf2fb316abaf29a2f98"
+      "hash": "6798642329b2becfc7de2be23a32638b552764c82a9da52539a0d90ea9390fb8"
     },
     "https://developer.apple.com/documentation/realitykit/hastransform/align(_:to:)": {
       "file_path": "documentation/RealityKit/hastransform/align(_,to).md",
@@ -9726,7 +9726,7 @@
     },
     "https://developer.apple.com/documentation/realitykit/hastransform/settransformmatrix(_:relativeto:)": {
       "file_path": "documentation/RealityKit/hastransform/settransformmatrix(_,relativeto).md",
-      "hash": "a07d43e0dec85c4c635912b924ac0088ba1bc063608d38b87762f5929e6cd8f7"
+      "hash": "ad7c4d9bb502bf0b0f6c80fa4c7b11e192c348b144f541f0fe7b266aad51350b"
     },
     "https://developer.apple.com/documentation/realitykit/hastransform/transform": {
       "file_path": "documentation/RealityKit/hastransform/transform.md",
@@ -9734,7 +9734,7 @@
     },
     "https://developer.apple.com/documentation/realitykit/hastransform/transformmatrix(relativeto:)": {
       "file_path": "documentation/RealityKit/hastransform/transformmatrix(relativeto).md",
-      "hash": "31288a11e3c3d2c33d1818959c41de0a40add07c901513c31ee746bb4d654427"
+      "hash": "02fa9481446ecdec5469259ac78be6c5f87356d862bf863bf2c78c00d760ba98"
     },
     "https://developer.apple.com/documentation/realitykit/hastransform/visualbounds(recursive:relativeto:excludeinactive:)": {
       "file_path": "documentation/RealityKit/hastransform/visualbounds(recursive,relativeto,excludeinactive).md",
@@ -16734,39 +16734,39 @@
     },
     "https://developer.apple.com/documentation/realitykit/objectcapturesession": {
       "file_path": "documentation/RealityKit/objectcapturesession.md",
-      "hash": "111c18dfb44d547c83e5be7d4519f32b02044b03d01e00071c32a327e9c62fa7"
+      "hash": "e2da562202e36b590e0d2bf8cb0b0f48b33490765ee019a54aca87418f56fe67"
     },
     "https://developer.apple.com/documentation/realitykit/objectcapturesession/beginnewscanpass()": {
       "file_path": "documentation/RealityKit/objectcapturesession/beginnewscanpass().md",
-      "hash": "61f43b33c9f1912d35361bab3d85f977db2232b32f3b66663d443f0386c427d9"
+      "hash": "4be73ba25c7e4ed87910d10e904aa8b96108a12a4f4547aab97bd7144a862ecd"
     },
     "https://developer.apple.com/documentation/realitykit/objectcapturesession/beginnewscanpassafterflip()": {
       "file_path": "documentation/RealityKit/objectcapturesession/beginnewscanpassafterflip().md",
-      "hash": "29d67f6a81726a16b2ce245a0a7995c9630db4c40b342b934cd229dc8f36b11e"
+      "hash": "3b3111c88ebc40151bc83e7ea632d2ee210ba7ea0c7a1d231a262488f414e2e4"
     },
     "https://developer.apple.com/documentation/realitykit/objectcapturesession/cameratracking": {
       "file_path": "documentation/RealityKit/objectcapturesession/cameratracking.md",
-      "hash": "c2cf61bca8ae81854446c920ccab6a30de0e1aca64bdd64e6044f4dfd62c73ca"
+      "hash": "5a77f465d8f596aec5059eb37bd3e53fea89e523667ffa6fbac9ec5a6b0655f5"
     },
     "https://developer.apple.com/documentation/realitykit/objectcapturesession/cameratrackingupdates": {
       "file_path": "documentation/RealityKit/objectcapturesession/cameratrackingupdates.md",
-      "hash": "bd99dd29d35f507ba8fc035426752589f9aab2bd9c7a81586844210eba252bb4"
+      "hash": "3dfabf2514cf17e4a4d22ffcd519f29457d7f91115b4db33c0355daa6cd8c564"
     },
     "https://developer.apple.com/documentation/realitykit/objectcapturesession/cancel()": {
       "file_path": "documentation/RealityKit/objectcapturesession/cancel().md",
-      "hash": "4e66381a95520802b6e174806ff4f09fc812dc2888edd91d5e7fc737f72d3fb6"
+      "hash": "62730a54c362dfec45a3c8e1242b8a6a245a9a835d561aae1b91f21adbde5a81"
     },
     "https://developer.apple.com/documentation/realitykit/objectcapturesession/canrequestimagecapture": {
       "file_path": "documentation/RealityKit/objectcapturesession/canrequestimagecapture.md",
-      "hash": "4c6f603f10f264dd03e1d9fab3145d54da25b9b61c3cb86ede9d92b1a6ec646d"
+      "hash": "f522f10fdfcb3d3bd8270c373147e47c801e1f90e7f39bd58a76e3bbe48e7df7"
     },
     "https://developer.apple.com/documentation/realitykit/objectcapturesession/canrequestimagecaptureupdates": {
       "file_path": "documentation/RealityKit/objectcapturesession/canrequestimagecaptureupdates.md",
-      "hash": "734b00437ee3a9e57ef96bd86d979f5b866e3650d8d29aef8e3eae869df52794"
+      "hash": "066955d03a7e53e8c6e577f08d5672eed1f623945c21f43a896470515724e37a"
     },
     "https://developer.apple.com/documentation/realitykit/objectcapturesession/capturestate": {
       "file_path": "documentation/RealityKit/objectcapturesession/capturestate.md",
-      "hash": "7e85dcc2488c53645c9a4d113352eed4ee24dd5aeee5c7a5490435525c4635fd"
+      "hash": "5d89a50a3074548dc48e646e61da28407fd175766835c87a1979838353209764"
     },
     "https://developer.apple.com/documentation/realitykit/objectcapturesession/capturestate/==(_:_:)": {
       "file_path": "documentation/RealityKit/objectcapturesession/capturestate/eqeq(_,_).md",
@@ -16802,11 +16802,11 @@
     },
     "https://developer.apple.com/documentation/realitykit/objectcapturesession/configuration-swift.property": {
       "file_path": "documentation/RealityKit/objectcapturesession/configuration-swift.property.md",
-      "hash": "160b9b26ce6975c5b6cb8b5399be21b9be5e99922c99533f811dfb0d96fc27ed"
+      "hash": "a836083b5280789caa087d0b92553d1852c0b6161b4620c470c4a4fd50bb058c"
     },
     "https://developer.apple.com/documentation/realitykit/objectcapturesession/configuration-swift.struct": {
       "file_path": "documentation/RealityKit/objectcapturesession/configuration-swift.struct.md",
-      "hash": "b293072730cf5847a00ae0aadac3cb30ddabe86282f3c81d29bbd0f8d7a35dd7"
+      "hash": "4ea74eeb9168d2321db852f621aa18cacacfb97094aed3d25efaea691b885ad7"
     },
     "https://developer.apple.com/documentation/realitykit/objectcapturesession/configuration-swift.struct/checkpointdirectory": {
       "file_path": "documentation/RealityKit/objectcapturesession/configuration-swift.struct/checkpointdirectory.md",
@@ -16822,7 +16822,7 @@
     },
     "https://developer.apple.com/documentation/realitykit/objectcapturesession/error": {
       "file_path": "documentation/RealityKit/objectcapturesession/error.md",
-      "hash": "78e5d53696091dc9f62b06bf3e192cfb269483557bd449ac3dda9e1bc373bec6"
+      "hash": "f2bd69b73d8cbb66303de1e4d73821d96466c5eb89d115cf57ce44dcec15f319"
     },
     "https://developer.apple.com/documentation/realitykit/objectcapturesession/error/cancelled": {
       "file_path": "documentation/RealityKit/objectcapturesession/error/cancelled.md",
@@ -16850,7 +16850,7 @@
     },
     "https://developer.apple.com/documentation/realitykit/objectcapturesession/feedback-swift.enum": {
       "file_path": "documentation/RealityKit/objectcapturesession/feedback-swift.enum.md",
-      "hash": "f2c9f05cd5efdb886a15a2e4c2cbd8c31bdae212ce311e128d7c767a21847e41"
+      "hash": "1f7b459eec407009088c230171390de6e7dcf7a8b61dbaf498700ca7ae3360d2"
     },
     "https://developer.apple.com/documentation/realitykit/objectcapturesession/feedback-swift.enum/environmentlowlight": {
       "file_path": "documentation/RealityKit/objectcapturesession/feedback-swift.enum/environmentlowlight.md",
@@ -16890,15 +16890,15 @@
     },
     "https://developer.apple.com/documentation/realitykit/objectcapturesession/feedback-swift.property": {
       "file_path": "documentation/RealityKit/objectcapturesession/feedback-swift.property.md",
-      "hash": "cda9c61f5874210c7c1b7bdac04ae3277cd771fa6b4e73787eda3162dc1fc1bf"
+      "hash": "f3dc140063202b38e521933a007932cd0ae98b8e2f42cf2a2699985f3b835b84"
     },
     "https://developer.apple.com/documentation/realitykit/objectcapturesession/feedbackupdates": {
       "file_path": "documentation/RealityKit/objectcapturesession/feedbackupdates.md",
-      "hash": "7cacc466bdde9b6480b95a9583075d912f44390fbb149afcb02963d2b427a21e"
+      "hash": "a7b5897dd6378e1324f6b8a927e8d5cc9edf4ac866303d27521cf8c9eaf827a2"
     },
     "https://developer.apple.com/documentation/realitykit/objectcapturesession/finish()": {
       "file_path": "documentation/RealityKit/objectcapturesession/finish().md",
-      "hash": "b83955a1bad76fcb547ba4ac1855b04a6ecc080ffbd3773b30fb5c229491e6cd"
+      "hash": "fa90147c850027180fbf93153f170e3765f7935af83e98adae6034c7a259293a"
     },
     "https://developer.apple.com/documentation/realitykit/objectcapturesession/init()": {
       "file_path": "documentation/RealityKit/objectcapturesession/init().md",
@@ -16906,15 +16906,15 @@
     },
     "https://developer.apple.com/documentation/realitykit/objectcapturesession/isautocaptureenabled": {
       "file_path": "documentation/RealityKit/objectcapturesession/isautocaptureenabled.md",
-      "hash": "a4f93225b2698261663c84a7499ff5d2a07e1204ed08d2e761b2d1ad746aee92"
+      "hash": "39a783376732027d7fc07df51766cdbda6e7ce0c23a361ef394b05ce8a7a3ba1"
     },
     "https://developer.apple.com/documentation/realitykit/objectcapturesession/ispaused": {
       "file_path": "documentation/RealityKit/objectcapturesession/ispaused.md",
-      "hash": "e8cd41f036564d8e7bf8a33469af471958305ab57940a1a61bc3211fb228576d"
+      "hash": "28236885d4e11c5ddb4511997002a2498c24d859c67bd7bf2195ffb0421a1686"
     },
     "https://developer.apple.com/documentation/realitykit/objectcapturesession/ispausedupdates": {
       "file_path": "documentation/RealityKit/objectcapturesession/ispausedupdates.md",
-      "hash": "7ec09e5050a304224385c0c70b0280d9b5b95552f2463ee146e0dd164e5e64ea"
+      "hash": "0769650f890bec69c9570c467766402cb90673edf18e8bff10122d91b5c12808"
     },
     "https://developer.apple.com/documentation/realitykit/objectcapturesession/issupported": {
       "file_path": "documentation/RealityKit/objectcapturesession/issupported.md",
@@ -16922,59 +16922,59 @@
     },
     "https://developer.apple.com/documentation/realitykit/objectcapturesession/maximumnumberofinputimages": {
       "file_path": "documentation/RealityKit/objectcapturesession/maximumnumberofinputimages.md",
-      "hash": "d1930300fd0b22ed6abf0cfd84ea3a568518092694292f2e5255bfdac103ae99"
+      "hash": "5a93698a6270a7c9188cb131869e6c54bf0c787bfa9003c554ac67c2659ab98c"
     },
     "https://developer.apple.com/documentation/realitykit/objectcapturesession/numberofshotstaken": {
       "file_path": "documentation/RealityKit/objectcapturesession/numberofshotstaken.md",
-      "hash": "01000422c8942a1c41f9461f2da43dd998c282a7b803aa2a147d14f131c769cc"
+      "hash": "6a21fb33dd732caf63c8575ce270629a1ce2694ff9fe6420f1e88bccfce01c8e"
     },
     "https://developer.apple.com/documentation/realitykit/objectcapturesession/numberofshotstakenupdates": {
       "file_path": "documentation/RealityKit/objectcapturesession/numberofshotstakenupdates.md",
-      "hash": "ba63c3a119b403285ab2472a95b8bf309524052cbba0d0250efb5218631d91ff"
+      "hash": "90ae53b2c9f045beb004606e8ccc1f5fb5f57adcfbfc5c7b24b216e2e2f7b2d3"
     },
     "https://developer.apple.com/documentation/realitykit/objectcapturesession/pause()": {
       "file_path": "documentation/RealityKit/objectcapturesession/pause().md",
-      "hash": "d22adde6a1d4b542cd1e01eaf79b4003d3bc387f5a0da78ec5ed4c6c9b85f735"
+      "hash": "3ae5439a1a20f2cbd34fbdce28bf24d6671f0f7a4fea977a4d5349433c2f2b48"
     },
     "https://developer.apple.com/documentation/realitykit/objectcapturesession/requestimagecapture()": {
       "file_path": "documentation/RealityKit/objectcapturesession/requestimagecapture().md",
-      "hash": "eb650da6947286da77c0d2afcc4cb9c8b51ae7127545d3ff3c5936a41eefa8d4"
+      "hash": "0ce8e1e842993517ff42408161c0cf9bce9eef8d368cd53b1fe37461e34d37f8"
     },
     "https://developer.apple.com/documentation/realitykit/objectcapturesession/resetdetection()": {
       "file_path": "documentation/RealityKit/objectcapturesession/resetdetection().md",
-      "hash": "d037b1760ef9a4d117cdc3f457e813194e674402e54833887a47d1013133f263"
+      "hash": "d7826f057be55e5db546d7767efb655965c7a901786dff58a29323d4fb36198a"
     },
     "https://developer.apple.com/documentation/realitykit/objectcapturesession/resume()": {
       "file_path": "documentation/RealityKit/objectcapturesession/resume().md",
-      "hash": "1b5219690a207ad9c9cc99ba15a0596378ac446ef33734c9494ac748c49c2a6e"
+      "hash": "18b796e3313e43455282cd7102f26f8c7cfe9288091c5629ec46299f627fe5ad"
     },
     "https://developer.apple.com/documentation/realitykit/objectcapturesession/shouldplayhaptics": {
       "file_path": "documentation/RealityKit/objectcapturesession/shouldplayhaptics.md",
-      "hash": "5e58b0b90ca15091cbc771039dabe8dcbd011b025e71c45052d92712bc224dc7"
+      "hash": "35af850d57652bd02ddafdd3df3abadeb451b619d0f346cac8f4049102cfbf18"
     },
     "https://developer.apple.com/documentation/realitykit/objectcapturesession/start(imagesdirectory:configuration:)": {
       "file_path": "documentation/RealityKit/objectcapturesession/start(imagesdirectory,configuration).md",
-      "hash": "f5d59277a1fe679f702dd5959d79c0242344dad55abf6ebebaba87c0c552d02e"
+      "hash": "378baa209e2d00968894565e63d95d32a4f3f2da9e9f9cdf92fb83fb60a9358f"
     },
     "https://developer.apple.com/documentation/realitykit/objectcapturesession/startcapturing()": {
       "file_path": "documentation/RealityKit/objectcapturesession/startcapturing().md",
-      "hash": "e8e3a7490f4ce43d3c926b8adbc06e13f14c02e52436362f82e010c321e61958"
+      "hash": "3686bec66e617b6ce18abe3118dafc18cb5285d0c2b8103d0f7a74aa790fa5f0"
     },
     "https://developer.apple.com/documentation/realitykit/objectcapturesession/startdetecting()": {
       "file_path": "documentation/RealityKit/objectcapturesession/startdetecting().md",
-      "hash": "c0641ecb358efa6c89bd46183f9f708c67f07b05b2c83c7e697af5e41b1be868"
+      "hash": "8123f73ad5e19a07f48ba66421d5472da76a817b8c3e9d96a2bc91a9e30515aa"
     },
     "https://developer.apple.com/documentation/realitykit/objectcapturesession/state": {
       "file_path": "documentation/RealityKit/objectcapturesession/state.md",
-      "hash": "25ea810318ff279e46b0e5b0cce91d34e6e935e77c8e44da3cb3f2e1c8d50452"
+      "hash": "5ddff11187fef12c48688f814248825ee3b9c328365d85f69b3173cc1010ff12"
     },
     "https://developer.apple.com/documentation/realitykit/objectcapturesession/stateupdates": {
       "file_path": "documentation/RealityKit/objectcapturesession/stateupdates.md",
-      "hash": "cc28ea119c424873196215faaf392f1fb2a5e6dd416938551da1f5ccfee6f783"
+      "hash": "4046f48aa3f2b8e06d7ceb3ee115c3d12cc08b261bc3f7bd72cd054d262466ad"
     },
     "https://developer.apple.com/documentation/realitykit/objectcapturesession/tracking": {
       "file_path": "documentation/RealityKit/objectcapturesession/tracking.md",
-      "hash": "5f8b40691bbef49b368d7aa4d3a417a74b5f9cc72d2769beda5ec9e66dbc1946"
+      "hash": "ac40fbb489ac9b4589066c0f69dfecda85d708ab639d5e31e3165f4425879d6f"
     },
     "https://developer.apple.com/documentation/realitykit/objectcapturesession/tracking/limited(reason:)": {
       "file_path": "documentation/RealityKit/objectcapturesession/tracking/limited(reason).md",
@@ -17010,7 +17010,7 @@
     },
     "https://developer.apple.com/documentation/realitykit/objectcapturesession/updates": {
       "file_path": "documentation/RealityKit/objectcapturesession/updates.md",
-      "hash": "979394cc52507c25eddd0fb4ab762e5b4857c36eea417e8550bc1d5a5daca582"
+      "hash": "eac2dbe965c9ee5060f781cc14ce82d3788311478cda1710ed1caf4ae8885a37"
     },
     "https://developer.apple.com/documentation/realitykit/objectcapturesession/updates/iterator": {
       "file_path": "documentation/RealityKit/objectcapturesession/updates/iterator.md",
@@ -17018,11 +17018,11 @@
     },
     "https://developer.apple.com/documentation/realitykit/objectcapturesession/usercompletedscanpass": {
       "file_path": "documentation/RealityKit/objectcapturesession/usercompletedscanpass.md",
-      "hash": "febbcafd227200f86498d0f506b01dd4856119ab8aff7b676ec0bc5773b52c29"
+      "hash": "d8bbba47466c5e2fd024057e553aa39e9d11b825372f51bd37fecf0c7a5b6ad0"
     },
     "https://developer.apple.com/documentation/realitykit/objectcapturesession/usercompletedscanpassupdates": {
       "file_path": "documentation/RealityKit/objectcapturesession/usercompletedscanpassupdates.md",
-      "hash": "8129b7b4f5690fb6c7e312e3bee4808464820e2a822bc70ae824347aa8c90d61"
+      "hash": "a86eb3c461945b13f3d1df918ab3b8a177809c0c033e1a1559b7ea4e45888be7"
     },
     "https://developer.apple.com/documentation/realitykit/objectcaptureview": {
       "file_path": "documentation/RealityKit/objectcaptureview.md",
@@ -17942,19 +17942,19 @@
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysample": {
       "file_path": "documentation/RealityKit/photogrammetrysample.md",
-      "hash": "1541fa3841220a4b5bc6b6bd228d6a01717e83a6e235f4a5613902e5ab412430"
+      "hash": "25443d5a7f9f9f300f3356dbbf9162f27bb8345bfd34892e645a018d9f0ad5a4"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysample/boundingbox": {
       "file_path": "documentation/RealityKit/photogrammetrysample/boundingbox.md",
-      "hash": "3b8924574d74039df22c5a101808ef8a91bf304309e98f0252e67e048183340f"
+      "hash": "19383660558c79953f36771e7988413ed0b7d0221f36af54e44c4810a85dbccf"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysample/camera-swift.property": {
       "file_path": "documentation/RealityKit/photogrammetrysample/camera-swift.property.md",
-      "hash": "2dc7b06f5f8b2950d7079a656629da4f1282dbf868cd443c2d4bdcb5ae16c45e"
+      "hash": "e81af626616412bf9380a1913b49c5a5796d6d456cedc851f63e6fc372e952a3"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysample/camera-swift.struct": {
       "file_path": "documentation/RealityKit/photogrammetrysample/camera-swift.struct.md",
-      "hash": "dfafa507cd8c5a26ffbf02ed5d846afceabcb5e3baaca81ac3c35ed241884c5b"
+      "hash": "702ba827e7ee2b2376d46cc348d9812f59bf759c38197a4432f88b380aeefef6"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysample/camera-swift.struct/calibrationdata": {
       "file_path": "documentation/RealityKit/photogrammetrysample/camera-swift.struct/calibrationdata.md",
@@ -17974,31 +17974,31 @@
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysample/capturetime": {
       "file_path": "documentation/RealityKit/photogrammetrysample/capturetime.md",
-      "hash": "d35eaf3ccff92e9ed96e48c5b9de95f140b2493ec8e118f360012569a0a2e682"
+      "hash": "ec677329168caf4148160a3b4d7b2f681721141ec70370433c608bc8065eb1ee"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysample/depthconfidencemap": {
       "file_path": "documentation/RealityKit/photogrammetrysample/depthconfidencemap.md",
-      "hash": "d6507813f5c3bdb1c15516d84adc15e39f5c2cd75dcb9ff6f04331087c41be1d"
+      "hash": "e41247f8b7e8d119f3bebcf21d959868590f735aa725b81a19118b76b524d51b"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysample/depthdatamap": {
       "file_path": "documentation/RealityKit/photogrammetrysample/depthdatamap.md",
-      "hash": "143900ed471d70a2efbe508a74d07f3fd9cfa732f7a7ac299d4b66a88335c46d"
+      "hash": "9eb6096f492d597cd72b65e2a1fe8854a07a9d29e2ccacce7fcd90b764421155"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysample/gravity": {
       "file_path": "documentation/RealityKit/photogrammetrysample/gravity.md",
-      "hash": "5200d4f43394e3d2035f3a82d8072bcd56ad50fac71f46ade6e8c2c31b544a48"
+      "hash": "c5b3deeb4fe84860947333e3c4d5a90774be7ebd851f6c40b0930f43f846a9f9"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysample/id": {
       "file_path": "documentation/RealityKit/photogrammetrysample/id.md",
-      "hash": "b9d23a3b31ce329775d54402861b4b0466b95743e07ee0f594a2aaabc9adcc3c"
+      "hash": "0721487f5b9f222015bd4be6b99d9caf20c59d863cb8785f5c13bf40a97b0664"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysample/image": {
       "file_path": "documentation/RealityKit/photogrammetrysample/image.md",
-      "hash": "5cd5e20b568e614343fd1e8404e804880bd6122a73a4215ada803c5a00dd1ca4"
+      "hash": "99ab145656eec0c369e297890d77c22e75ceffb9a39779ede3defb6ad37e05f3"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysample/init(contentsof:)": {
       "file_path": "documentation/RealityKit/photogrammetrysample/init(contentsof).md",
-      "hash": "717d52877e4c752cd7df2232b52ee2bf56cf264700c51292c80b56bd82f4c1c7"
+      "hash": "d98acb07b2b220541e0a282e19d22d3925eeb509664b0967486a078ce4c3f770"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysample/init(contentsof:)-41l8i": {
       "file_path": "documentation/RealityKit/photogrammetrysample/init(contentsof)-41l8i.md",
@@ -18006,35 +18006,35 @@
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysample/init(id:image:)": {
       "file_path": "documentation/RealityKit/photogrammetrysample/init(id,image).md",
-      "hash": "40f3223074c26116b19630d2e3a124ac52537a0004c923e5c8fd05b5d73c33c7"
+      "hash": "da5cdb0a0b6de6aee4d6ce58bdd0d9414d7a9e15bd7f6c0d02453262fdf29f7f"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysample/metadata": {
       "file_path": "documentation/RealityKit/photogrammetrysample/metadata.md",
-      "hash": "f2025d4a1dcf21c393a5029a809e6eb1e95a288902149c29355fec9615b7e487"
+      "hash": "6d9c85629e738178540fc61c7bf78fecacff7f3d5ce582ec6d9476dc07f15418"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysample/objectmask": {
       "file_path": "documentation/RealityKit/photogrammetrysample/objectmask.md",
-      "hash": "8f2d482e1498942db4d7e63bce4cfecf344bb5dda90fcdc0f2ec45d4a0d73525"
+      "hash": "64c99aeb43f176d4ac7f9e6e74a48e904c889f12d2d8f49e1a6579e9aa9da174"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysample/orientation": {
       "file_path": "documentation/RealityKit/photogrammetrysample/orientation.md",
-      "hash": "2fe15767f2fc24f0cdd99664fb4f719937567347e0a5d5102ffde75054debc3d"
+      "hash": "10c411e4c14d692c1fe7a781f1646ef0622d3f6ce80ec4c70e433d5381093a07"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysample/scanpassid": {
       "file_path": "documentation/RealityKit/photogrammetrysample/scanpassid.md",
-      "hash": "7cbf610e4abba64f6be56aea7508fa83c1c51232a13201260b022947fa8dd287"
+      "hash": "89dd0ca3f100b051443df9b4df293b53712462351befe338231d369a101c3b80"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysample/sessionid": {
       "file_path": "documentation/RealityKit/photogrammetrysample/sessionid.md",
-      "hash": "604685fe3b9084a5761233f8918651be13926d20aeda132cc8833de0a2ea65f0"
+      "hash": "28193d97f9936b2371d66ca14c1710fad7e1d51fae883ffd00d2ff694e6eb006"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysession": {
       "file_path": "documentation/RealityKit/photogrammetrysession.md",
-      "hash": "5f8ee6d9831c0cb93c02dfd40e3fd02380426c7c94c3feba1e36639530027ef6"
+      "hash": "77866fb02c90eede6109eefd9ab1b61e1c2c82423c0adcc19c74c41d74bda106"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysession/activerequests": {
       "file_path": "documentation/RealityKit/photogrammetrysession/activerequests.md",
-      "hash": "279128aa302606ea0fb8fba45b9506edd263a6532e73568742237e20f25d4884"
+      "hash": "dda9d866f43866f7368fbde89ff4f1164a34cb0178eac5e8b988bd25b3bd2560"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysession/cancel()": {
       "file_path": "documentation/RealityKit/photogrammetrysession/cancel().md",
@@ -18046,7 +18046,7 @@
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysession/configuration-swift.struct": {
       "file_path": "documentation/RealityKit/photogrammetrysession/configuration-swift.struct.md",
-      "hash": "2ea418556c122ec6e4c766d1e74ccfc4758594e09e9d192c554e94b281bf8564"
+      "hash": "bf0ef094fd4697215e5efef29f7739421bf106c1cd10c3d7d27ae818813a8332"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysession/configuration-swift.struct/checkpointdirectory": {
       "file_path": "documentation/RealityKit/photogrammetrysession/configuration-swift.struct/checkpointdirectory.md",
@@ -18054,11 +18054,11 @@
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysession/configuration-swift.struct/customdetailspecification-swift.property": {
       "file_path": "documentation/RealityKit/photogrammetrysession/configuration-swift.struct/customdetailspecification-swift.property.md",
-      "hash": "592682c4438fe568f5235331b60a232c9ec14a353ae9f579f8ab7ff55d682c6f"
+      "hash": "2e761ee802b48ac18a91363d56f7e1d9c6f09e27b9a2bfc5c50c3d696c571e31"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysession/configuration-swift.struct/customdetailspecification-swift.struct": {
       "file_path": "documentation/RealityKit/photogrammetrysession/configuration-swift.struct/customdetailspecification-swift.struct.md",
-      "hash": "410106ca1bcf3346438f1967c446bd413c4242c43d855c2c28df6a4ce6665349"
+      "hash": "a16046f515668764f94eb85e6d50504a630899b54e50c8adb9f4ee7af0faec7f"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysession/configuration-swift.struct/customdetailspecification-swift.struct/init()": {
       "file_path": "documentation/RealityKit/photogrammetrysession/configuration-swift.struct/customdetailspecification-swift.struct/init().md",
@@ -18162,23 +18162,23 @@
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysession/configuration-swift.struct/ignoreboundingbox": {
       "file_path": "documentation/RealityKit/photogrammetrysession/configuration-swift.struct/ignoreboundingbox.md",
-      "hash": "9e2b89e35cc8d558c3f1995f25b5771c54110793513ca53dc77ea7dc6ded9afc"
+      "hash": "cf0775c917af27bdf1ff62b91240037506297bb8a2821dbbac365e3c6f85714f"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysession/configuration-swift.struct/init()": {
       "file_path": "documentation/RealityKit/photogrammetrysession/configuration-swift.struct/init().md",
-      "hash": "90219b23c528b6d5260fc5dd6c5ef0dbaf580851742d5e4e79fc0d71365921c2"
+      "hash": "43e3ff4280381d89e315eda7858b7c2971f1ff88ff94b22c402dbbc9482704d4"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysession/configuration-swift.struct/init(checkpointdirectory:)": {
       "file_path": "documentation/RealityKit/photogrammetrysession/configuration-swift.struct/init(checkpointdirectory).md",
-      "hash": "f464bbddd47232687292ab4b20cb3b0a66cdc309ab1d22ad78ebb1d38307c56d"
+      "hash": "f0838bb455df70072a4d3d75ca087d7fd96a5d7e6bdd8c0644a83808959279ef"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysession/configuration-swift.struct/isobjectmaskingenabled": {
       "file_path": "documentation/RealityKit/photogrammetrysession/configuration-swift.struct/isobjectmaskingenabled.md",
-      "hash": "4570a739b4691c00c025eb9e510739975f16446400507f11e71f1e6d1747013d"
+      "hash": "b3245bbfa6e260199824e8e95d6ce6454c91dd3f3b6e5a47196fd70f7fb74179"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysession/configuration-swift.struct/meshprimitive-swift.enum": {
       "file_path": "documentation/RealityKit/photogrammetrysession/configuration-swift.struct/meshprimitive-swift.enum.md",
-      "hash": "824ac734641ef8c311557ea34d09cd703dafbf310050ac79ddab3e6161b9b163"
+      "hash": "5b3c590c5ec74ab862803984c21456929c118a69d0acf6fa2aefab92901206b3"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysession/configuration-swift.struct/meshprimitive-swift.enum/quad": {
       "file_path": "documentation/RealityKit/photogrammetrysession/configuration-swift.struct/meshprimitive-swift.enum/quad.md",
@@ -18190,7 +18190,7 @@
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysession/configuration-swift.struct/meshprimitive-swift.property": {
       "file_path": "documentation/RealityKit/photogrammetrysession/configuration-swift.struct/meshprimitive-swift.property.md",
-      "hash": "7b48b874eb0782352ebd4b89e927727e7dcbba45330f51b8b813cc8a55ec398f"
+      "hash": "b7b21419b869a37d622c8dbeace8319df2ae6011eb97a7e55530c6cf572232d9"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysession/configuration-swift.struct/sampleordering-swift.enum": {
       "file_path": "documentation/RealityKit/photogrammetrysession/configuration-swift.struct/sampleordering-swift.enum.md",
@@ -18242,7 +18242,7 @@
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysession/isprocessing": {
       "file_path": "documentation/RealityKit/photogrammetrysession/isprocessing.md",
-      "hash": "8cace5995bf62af277800f4f1544ec5db2295f56f08819c2ca936d88706283d6"
+      "hash": "578d2bfd0bef92001c814103c5197157ef7f8ae3763f791301ff850de46ab4d6"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysession/issupported": {
       "file_path": "documentation/RealityKit/photogrammetrysession/issupported.md",
@@ -18250,7 +18250,7 @@
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysession/limits-swift.struct": {
       "file_path": "documentation/RealityKit/photogrammetrysession/limits-swift.struct.md",
-      "hash": "1c1eaa4d24b3c73a0382f219ce13b3e9d84a40046af353aaa69f3b963c80b20e"
+      "hash": "bd5bc038be232a5a38b4bb758c4c5ab92ac17151dc3d271149631436dcc43fdd"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysession/limits-swift.struct/maximuminputimagedimension": {
       "file_path": "documentation/RealityKit/photogrammetrysession/limits-swift.struct/maximuminputimagedimension.md",
@@ -18262,11 +18262,11 @@
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysession/limits-swift.type.property": {
       "file_path": "documentation/RealityKit/photogrammetrysession/limits-swift.type.property.md",
-      "hash": "9bbbc763c34b2a175a9a1ff3bb90061b55be33805d0bf824a5142783530f2160"
+      "hash": "7f5103ef8c74c0dfab2b60dc388b769a6c796ad14c5505471b473169db5d2448"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysession/output": {
       "file_path": "documentation/RealityKit/photogrammetrysession/output.md",
-      "hash": "e235c48f18c2c6d563bf7b376e4c1e7af668d9922846ab6e9592ad280f574841"
+      "hash": "998d2df1139f88976c73a50ae024ff85592862a8ff0e69e5c760e24f1bb4dae1"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysession/output/automaticdownsampling": {
       "file_path": "documentation/RealityKit/photogrammetrysession/output/automaticdownsampling.md",
@@ -18274,7 +18274,7 @@
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysession/output/inputcomplete": {
       "file_path": "documentation/RealityKit/photogrammetrysession/output/inputcomplete.md",
-      "hash": "3b616f323ce1d7cc9125805f6ad33868a7e5d0a8be75582120d99b21e88e91c9"
+      "hash": "87a84796ae851017ca7feae7f60e379afb8c3cb5bd17b4459fc3ab2a0ab1b0e1"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysession/output/invalidsample(id:reason:)": {
       "file_path": "documentation/RealityKit/photogrammetrysession/output/invalidsample(id,reason).md",
@@ -18286,15 +18286,15 @@
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysession/output/processingcancelled": {
       "file_path": "documentation/RealityKit/photogrammetrysession/output/processingcancelled.md",
-      "hash": "d79c695c6bba369291053b8e11bae061b0b97f5d5022ed079c97e555c188195c"
+      "hash": "3749020088212126e189c923991ad143582edb16bf80f91c6ad14ee86c8eaafb"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysession/output/processingcomplete": {
       "file_path": "documentation/RealityKit/photogrammetrysession/output/processingcomplete.md",
-      "hash": "27abfa89b4d0d7743e382f5f3e06a7567b8d6f72b4eda89eaa589cf7fc557dd9"
+      "hash": "12cb811d5ce3166ddfde4cd2e8b57ba3b1961134a574e4fca2877a03a2f45aa6"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysession/output/processingstage": {
       "file_path": "documentation/RealityKit/photogrammetrysession/output/processingstage.md",
-      "hash": "985433f4e3c8ac88e6446f00bf54627ea321ed6a52bd45e75c4e2eb50bbbd41e"
+      "hash": "547e883b80f5b17a421d2935667b9b79ab40108fcf6ecac894bf12ea040e2720"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysession/output/processingstage/imagealignment": {
       "file_path": "documentation/RealityKit/photogrammetrysession/output/processingstage/imagealignment.md",
@@ -18322,7 +18322,7 @@
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysession/output/progressinfo": {
       "file_path": "documentation/RealityKit/photogrammetrysession/output/progressinfo.md",
-      "hash": "251736524cf98dd8769cbb4840d3e79c47e0139e1429d4e214de3b4269ecffa2"
+      "hash": "df7b2f227b0dc70c27d317fd4c8da6a8ddd9e5bed3c87ad8a13bb55e79e1d941"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysession/output/progressinfo/estimatedremainingtime": {
       "file_path": "documentation/RealityKit/photogrammetrysession/output/progressinfo/estimatedremainingtime.md",
@@ -18334,19 +18334,19 @@
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysession/output/requestcomplete(_:_:)": {
       "file_path": "documentation/RealityKit/photogrammetrysession/output/requestcomplete(_,_).md",
-      "hash": "11ab1007afad3dd24ec8b53a645ea6dd8a4635ea26f0a2ec9c56fa3059a6d69a"
+      "hash": "eb7534006783679ac5d4fc44aa931fbf899312bbeb27fc8134340f616d3bf4f7"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysession/output/requesterror(_:_:)": {
       "file_path": "documentation/RealityKit/photogrammetrysession/output/requesterror(_,_).md",
-      "hash": "21814604771167abc52bda046973fd09a5b7c6e0e03b8230c6d4828009c1819a"
+      "hash": "26152e87998b63d3bf4721c83212fa05c60ea6016b8499af185ec5a94d37d805"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysession/output/requestprogress(_:fractioncomplete:)": {
       "file_path": "documentation/RealityKit/photogrammetrysession/output/requestprogress(_,fractioncomplete).md",
-      "hash": "836c9b628edd56243b9fe227d2714bc767de0c042ea683ef2de406ea1cd02792"
+      "hash": "c6468265215a4be145c4b31712369abc49fa6de4f9bd934b7338d6861c12308c"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysession/output/requestprogressinfo(_:_:)": {
       "file_path": "documentation/RealityKit/photogrammetrysession/output/requestprogressinfo(_,_).md",
-      "hash": "af12d12bc76002335805d91688883fa83b2f5c606e857e3a807580400a430c53"
+      "hash": "df9f57547f402562d56a9a808a68109541bd56654c8c58e29cefaad0726bd54e"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysession/output/skippedsample(id:)": {
       "file_path": "documentation/RealityKit/photogrammetrysession/output/skippedsample(id).md",
@@ -18354,23 +18354,23 @@
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysession/output/stitchingincomplete": {
       "file_path": "documentation/RealityKit/photogrammetrysession/output/stitchingincomplete.md",
-      "hash": "7484409ef526cbfac74872a07a65cf9557dd426f805e5d4d7106ae8facc9f98d"
+      "hash": "eaa1f6101f3166abe677201d8c1bfbfd80279d1f842cdd5802c6eded52097bbb"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysession/outputs-swift.property": {
       "file_path": "documentation/RealityKit/photogrammetrysession/outputs-swift.property.md",
-      "hash": "5eabdbce3c7a72030c1fc44f5f2f282b2faa1b1a5ad9c2704d8f9bc3d60ba0a0"
+      "hash": "4d7a7dc72dd795a81573d652b8178f9ce1cf453bb584910f5f85f6c8a7bd8887"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysession/outputs-swift.struct": {
       "file_path": "documentation/RealityKit/photogrammetrysession/outputs-swift.struct.md",
-      "hash": "af933b0f9d494f3cb620acb955c25abd516214d5eaa65f89d6c3b34a2b27d2db"
+      "hash": "cc98660102ab78f45a5a80f180486899c93fdf36ee21551521eadca099472742"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysession/outputs-swift.struct/element": {
       "file_path": "documentation/RealityKit/photogrammetrysession/outputs-swift.struct/element.md",
-      "hash": "580823706fed3f279a1561df6e01b7a89ad686394a6981c252bca4ce71b16ffb"
+      "hash": "8f1a8d9bd6018d9c10a15ac383b720ff4f5f17c07ec38a2c56707cc9144556e0"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysession/outputs-swift.struct/iterator": {
       "file_path": "documentation/RealityKit/photogrammetrysession/outputs-swift.struct/iterator.md",
-      "hash": "6d41395c1a75d0087d85e48d3ecaaa9580782d0bcb6329a526def969ba1010fd"
+      "hash": "3cf26d67c01fc7296d7559226b16184e141b73d24e923e40036c87689e5f86c7"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysession/outputs-swift.struct/makeasynciterator()": {
       "file_path": "documentation/RealityKit/photogrammetrysession/outputs-swift.struct/makeasynciterator().md",
@@ -18438,63 +18438,63 @@
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysession/request": {
       "file_path": "documentation/RealityKit/photogrammetrysession/request.md",
-      "hash": "8a25457325bb23b4ece7d96adb779bb4660c0ce92fcb7212b8f4524d75237cbe"
+      "hash": "22f79ba6df9fc586222dc7da9725b80afacde5bb17e6700f9d7570abdb4e4a66"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysession/request/bounds": {
       "file_path": "documentation/RealityKit/photogrammetrysession/request/bounds.md",
-      "hash": "22250ed4d92864cd9994497a3fe00567aa5849eafc956a797ae3a280af435b96"
+      "hash": "f626804fef3c1e6aacd29f614ab0fc7294763f99fe161d15d6fd6affd1cca980"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysession/request/detail": {
       "file_path": "documentation/RealityKit/photogrammetrysession/request/detail.md",
-      "hash": "de1fb2e16c81cb696a1b0f2e55f8a06576ccbf6cfe3defd1aa92a7e586aaaede"
+      "hash": "85f4b0c8acf68798fb6ee797d3a7712aecd3273ff838f3f75742d068f76a7c80"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysession/request/detail/custom": {
       "file_path": "documentation/RealityKit/photogrammetrysession/request/detail/custom.md",
-      "hash": "a62cbcfb70c0ff7ef1229cd4762b596d923942ff90cdccd7fd9ad7894004c250"
+      "hash": "0fb830d252525051d6ea1a609a60d65b5074bd163fce877e725fdf86d5f40f51"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysession/request/detail/full": {
       "file_path": "documentation/RealityKit/photogrammetrysession/request/detail/full.md",
-      "hash": "55ef9c7245e93146fcbc7dca3b793aa1c835e69d1d1493f121320f39ef425de6"
+      "hash": "f1d9f4d3389208eeacb048813419495f6405c12685ff2e6f0d1b4d56f0802b7f"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysession/request/detail/medium": {
       "file_path": "documentation/RealityKit/photogrammetrysession/request/detail/medium.md",
-      "hash": "3d6c63b16c7f539e4c319567ad82a709528879ff4622d31176a5059d541cde87"
+      "hash": "1954685c647c5b27d4ef63ba680d3e76b21135f97f4983752eeab51793867288"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysession/request/detail/preview": {
       "file_path": "documentation/RealityKit/photogrammetrysession/request/detail/preview.md",
-      "hash": "c867066367d0fdb956df5d4b82bb0f4813a3e73bde994de0262b0312c368b07b"
+      "hash": "3495e70203eaa0c72486a259d7bd8fb491d3704ca78dda6f4c0a23054f16b598"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysession/request/detail/raw": {
       "file_path": "documentation/RealityKit/photogrammetrysession/request/detail/raw.md",
-      "hash": "9e8bdec2588ece47d6327800addf821a0ee0576b1fbbd0828caecc5595618390"
+      "hash": "74ace466299b5d450ba3ea90d903c936719f478b6fa0312102ca20849ea22d25"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysession/request/detail/reduced": {
       "file_path": "documentation/RealityKit/photogrammetrysession/request/detail/reduced.md",
-      "hash": "fb802788a27fbc36128b57465300abbb8edb1ab36191084f0abdd86725a71cc4"
+      "hash": "e9e38f8fe4c661aade2513aabd694acc7deefad4a8d48bb543cf1afefcf699c9"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysession/request/geometry": {
       "file_path": "documentation/RealityKit/photogrammetrysession/request/geometry.md",
-      "hash": "de23dea490bde5856e9aaa75321c7ec87815b01a5b96be2bdfd2e82e72e73668"
+      "hash": "88f0696f76de81e956b47fc11fffb19bab873f5fce38d37afda8eb9fd69e8c53"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysession/request/geometry/bounds": {
       "file_path": "documentation/RealityKit/photogrammetrysession/request/geometry/bounds.md",
-      "hash": "ff1606d294c41059e11763a11efff8363c8ec88a13357598bdd81d21aa2d54d4"
+      "hash": "7e0846fdd7feed58e71b5dbc94dde31199413008bf34642239ace73eadf6f41d"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysession/request/geometry/init(bounds:transform:)": {
       "file_path": "documentation/RealityKit/photogrammetrysession/request/geometry/init(bounds,transform).md",
-      "hash": "2ca52d9ef0c598130502eb76738f087e8c966fe35b4032428f51e608deca46d8"
+      "hash": "f0f95f381473158dc793966ab73bca034bd024b48e1eb7788ed7a57ca7267d65"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysession/request/geometry/init(orientedbounds:transform:)": {
       "file_path": "documentation/RealityKit/photogrammetrysession/request/geometry/init(orientedbounds,transform).md",
-      "hash": "279ed66cc0db47ea8ab7377c760bebc182adbdc590c58b8ec27d9731968333be"
+      "hash": "51db86ad93312e351296f6633f88bb23921629bad16af07565d1c0a40d3bd08d"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysession/request/geometry/orientedbounds": {
       "file_path": "documentation/RealityKit/photogrammetrysession/request/geometry/orientedbounds.md",
-      "hash": "df6ee49ca32323eb38d3730cf7535eb6270e3afc89c333f25d3883afdc02e176"
+      "hash": "1ad4390e4ba448c72161585826f34f26665e61c3c57d0dfa4d7c3ca915248fe3"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysession/request/geometry/transform": {
       "file_path": "documentation/RealityKit/photogrammetrysession/request/geometry/transform.md",
-      "hash": "8e82fcc36c7f4fc8208f27087018659b47c396215769f0d85f8b3506e54b9e28"
+      "hash": "7a54ad3ce50b102c47b3126f66ceb5d514d44e501a0ed5097d6241b4bf960953"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysession/request/init(modelfile:)": {
       "file_path": "documentation/RealityKit/photogrammetrysession/request/init(modelfile).md",
@@ -18502,43 +18502,43 @@
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysession/request/modelentity(detail:geometry:)": {
       "file_path": "documentation/RealityKit/photogrammetrysession/request/modelentity(detail,geometry).md",
-      "hash": "c1521c6bd0795d3c37e2f5ea44e4879ec720bb861f896c31d57cd2b127379655"
+      "hash": "a77c77a7d61208b5bf542fe1740cba87925981224c008d5f45576a0eee04f1e5"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysession/request/modelfile(url:detail:geometry:)": {
       "file_path": "documentation/RealityKit/photogrammetrysession/request/modelfile(url,detail,geometry).md",
-      "hash": "0b076666977b52746847c64e51a1093e223d9c8e904e2699f1b53bb7cd9f2ea7"
+      "hash": "3100640aa4e4be64f249c7abc1c51823ec92c719c50afbbd5f07e479df32966c"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysession/request/pointcloud": {
       "file_path": "documentation/RealityKit/photogrammetrysession/request/pointcloud.md",
-      "hash": "f117a49ba3ad3a56c9bb78f75f0971e27846d6bff240d5d34069819fd6c37810"
+      "hash": "6da4c889c1ad29814ca11c1349a0057e0f8c41dd90fb62acbc5407ae2961f703"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysession/request/poses": {
       "file_path": "documentation/RealityKit/photogrammetrysession/request/poses.md",
-      "hash": "4248f66c81582c951ab2913c3dc2713a337c0a03e07bc68ac2761d4f760047c7"
+      "hash": "2ddc7bc20e4f59e2217233b385d558fbd61619529b59de410c77dec85247abc3"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysession/result": {
       "file_path": "documentation/RealityKit/photogrammetrysession/result.md",
-      "hash": "e6bdc701c08f256bff8e4a7d9c2617be7c88d94af7ce0aed4ff883160d387fa6"
+      "hash": "b8f333c12edd4da31207bf8bf2a698cc114342aba5237218215b88cb9717af64"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysession/result/bounds(_:)": {
       "file_path": "documentation/RealityKit/photogrammetrysession/result/bounds(_).md",
-      "hash": "2e0574ef65e3ea53ff328c5a28a942022b35a9c277af854e75cac89bc8c37d90"
+      "hash": "9f3115dbbb47400cebd2b4dbfff834f110cac176ddf341793564bf478d5d6c30"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysession/result/modelentity(_:)": {
       "file_path": "documentation/RealityKit/photogrammetrysession/result/modelentity(_).md",
-      "hash": "6abab29a7537a50f1ff5f10657097a44df00dc6ecb8fee7fa062a037d7f81088"
+      "hash": "a3cbe86d361b600dfab637f3756d9e1aec5afb99a80f3894c1b1d9b8f76684e9"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysession/result/modelfile(_:)": {
       "file_path": "documentation/RealityKit/photogrammetrysession/result/modelfile(_).md",
-      "hash": "10800a711af591e9a9659137b4c219fae06362cbbd4a355ffdabde589a1c070d"
+      "hash": "af81c1c7fd2d614aed6f2785cd0fdc91cb5630f6a847a7efd8cf29d32f6c7f2a"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysession/result/pointcloud(_:)": {
       "file_path": "documentation/RealityKit/photogrammetrysession/result/pointcloud(_).md",
-      "hash": "c8fef1c7d81493e74b4dc4ee160f50c8144d0e485ce4114eba769e5cdc573e24"
+      "hash": "966aef7eddea976627e0b20ffe24055e969818d4dda9cf0c7d8bba3b9a2261c8"
     },
     "https://developer.apple.com/documentation/realitykit/photogrammetrysession/result/poses(_:)": {
       "file_path": "documentation/RealityKit/photogrammetrysession/result/poses(_).md",
-      "hash": "96aa355feaa55305348f9dd2cafaa0d0dff24bc735ce69f9b51ac578a59ce569"
+      "hash": "3a43e45d136b4cc2dca05015589228ee5d3184306b5c4f52ec114bec2df1ea46"
     },
     "https://developer.apple.com/documentation/realitykit/physicallybaseddecalcomponent": {
       "file_path": "documentation/RealityKit/physicallybaseddecalcomponent.md",
@@ -19962,11 +19962,11 @@
     },
     "https://developer.apple.com/documentation/realitykit/portalcomponent": {
       "file_path": "documentation/RealityKit/portalcomponent.md",
-      "hash": "eecaa361895da1ad24efcaf380df990cb91ca8e08765dd9ce0a4ac733cf1757e"
+      "hash": "4d9165109930e932c54087150d1ac4d44b2d4e17256beb539e5b048020a03be7"
     },
     "https://developer.apple.com/documentation/realitykit/portalcomponent/boundarymode": {
       "file_path": "documentation/RealityKit/portalcomponent/boundarymode.md",
-      "hash": "11060506a99e8d1e6b42f61d9768387752706855c82cbcc10c774ee7f49d4327"
+      "hash": "f2be9f8254142c666dcfef70ca5976f37f4b0f90ab75d5af3c1672133e033958"
     },
     "https://developer.apple.com/documentation/realitykit/portalcomponent/boundarymode/clippingandcrossing": {
       "file_path": "documentation/RealityKit/portalcomponent/boundarymode/clippingandcrossing.md",
@@ -19986,7 +19986,7 @@
     },
     "https://developer.apple.com/documentation/realitykit/portalcomponent/boundarystyle": {
       "file_path": "documentation/RealityKit/portalcomponent/boundarystyle.md",
-      "hash": "194d9825294346f81ead45538f3bc6b8b927df1d3b8e7fc7d4aa27ab8f7ca7a6"
+      "hash": "3623c5f98de7c8aa15d24237e1151e032c2012d060a6bf57dc7e139ca9fa2c0b"
     },
     "https://developer.apple.com/documentation/realitykit/portalcomponent/boundarystyle/enclosingbox(depth:)": {
       "file_path": "documentation/RealityKit/portalcomponent/boundarystyle/enclosingbox(depth).md",
@@ -19998,7 +19998,7 @@
     },
     "https://developer.apple.com/documentation/realitykit/portalcomponent/clippingmode-swift.enum": {
       "file_path": "documentation/RealityKit/portalcomponent/clippingmode-swift.enum.md",
-      "hash": "1341861b8dc5e038756980bba4c1c6a8786c1d58af094e9be1d5e2789eb034d6"
+      "hash": "4c4c07bf750051325e18d4e8157cfb0dce0cca7090ba1008f7df2a9091a6fcba"
     },
     "https://developer.apple.com/documentation/realitykit/portalcomponent/clippingmode-swift.enum/disabled": {
       "file_path": "documentation/RealityKit/portalcomponent/clippingmode-swift.enum/disabled.md",
@@ -20014,15 +20014,15 @@
     },
     "https://developer.apple.com/documentation/realitykit/portalcomponent/clippingmode-swift.property": {
       "file_path": "documentation/RealityKit/portalcomponent/clippingmode-swift.property.md",
-      "hash": "1ea852d49fff8f92efa50b07529b0b33ab39e27cb66741204080b3d3339f42f4"
+      "hash": "fa2f0e38d2a6bd8310810096c3a08ec4ba361833743268c6781a28fcfde987fd"
     },
     "https://developer.apple.com/documentation/realitykit/portalcomponent/clippingplane-swift.property": {
       "file_path": "documentation/RealityKit/portalcomponent/clippingplane-swift.property.md",
-      "hash": "20b1bb274a1985a295035725dfed3cebaa56ca415cd150f645086c5e6b659828"
+      "hash": "61d935820b3e06610f4ae1f1316e278094bdcdda223bcd7346ab0bc92988201f"
     },
     "https://developer.apple.com/documentation/realitykit/portalcomponent/clippingplane-swift.struct": {
       "file_path": "documentation/RealityKit/portalcomponent/clippingplane-swift.struct.md",
-      "hash": "4ed7bc41001b0e93f79b49ec68cebf700252c5ccde00dd93b764dc6ccf409949"
+      "hash": "e5e53d4c57eedd7f71c8519283ee1eae6ebf6f4de9e1439e912431a04d59dc41"
     },
     "https://developer.apple.com/documentation/realitykit/portalcomponent/clippingplane-swift.struct/init(position:normal:)": {
       "file_path": "documentation/RealityKit/portalcomponent/clippingplane-swift.struct/init(position,normal).md",
@@ -20038,11 +20038,11 @@
     },
     "https://developer.apple.com/documentation/realitykit/portalcomponent/configure(world:portalentity:surfacestyle:boundarystyle:boundarymode:)": {
       "file_path": "documentation/RealityKit/portalcomponent/configure(world,portalentity,surfacestyle,boundarystyle,boundarymode).md",
-      "hash": "788c21333218b1e07985554a1fd9c8f810f8b428c163975f002058aff19e9ecb"
+      "hash": "758f4db01ce86a07bb8c0d4b8a22b46c44ad913d52a3ab0235c94425375b6cd1"
     },
     "https://developer.apple.com/documentation/realitykit/portalcomponent/crossingmode-swift.enum": {
       "file_path": "documentation/RealityKit/portalcomponent/crossingmode-swift.enum.md",
-      "hash": "9fc4dacfab85def03c05129c256225881e1edcad153e4f7853b0ca7dc9fcc92c"
+      "hash": "830cb8c8397f2d41193da56c8164243f0527a5a5d60ed551583e0021316bbaa4"
     },
     "https://developer.apple.com/documentation/realitykit/portalcomponent/crossingmode-swift.enum/disabled": {
       "file_path": "documentation/RealityKit/portalcomponent/crossingmode-swift.enum/disabled.md",
@@ -20058,19 +20058,19 @@
     },
     "https://developer.apple.com/documentation/realitykit/portalcomponent/crossingmode-swift.property": {
       "file_path": "documentation/RealityKit/portalcomponent/crossingmode-swift.property.md",
-      "hash": "11fe8a0ab7f0a96c780ee72dac5ba29a940928249106d75d7f499644faeeffe4"
+      "hash": "5ee37ac181ec7e3896efd6d959cbecd58b9693061efefa3f2444f62a314d456d"
     },
     "https://developer.apple.com/documentation/realitykit/portalcomponent/init(target:clippingmode:crossingmode:)": {
       "file_path": "documentation/RealityKit/portalcomponent/init(target,clippingmode,crossingmode).md",
-      "hash": "29b543bf7b2c78685fd435069d55daf51dccc5a5d0b111abaf0205e062c31116"
+      "hash": "c8773f69a9ae2595a8fc97571d4d75dd61b79cff8fb0c68b9ff319eb0ba25097"
     },
     "https://developer.apple.com/documentation/realitykit/portalcomponent/init(target:clippingplane:)": {
       "file_path": "documentation/RealityKit/portalcomponent/init(target,clippingplane).md",
-      "hash": "c57ef0937ef923d34c590cdbf3f75ab45e09291fb8a6a0c14c26299403012f51"
+      "hash": "fb82723cb660837940ac6bf12b996888fff1e9e423bc7e58d88dc2aef7dbc569"
     },
     "https://developer.apple.com/documentation/realitykit/portalcomponent/init(target:plane:options:)": {
       "file_path": "documentation/RealityKit/portalcomponent/init(target,plane,options).md",
-      "hash": "0bf49a99f4d622fce368a4f3d42a0a1c45c21928383cd9ebe82740c9acaa1ae3"
+      "hash": "488f495d48dd84e93e495c57544453094b8926cce18fe71f4a1e2c1a1c791bf8"
     },
     "https://developer.apple.com/documentation/realitykit/portalcomponent/lightingblenddistance": {
       "file_path": "documentation/RealityKit/portalcomponent/lightingblenddistance.md",
@@ -20078,11 +20078,11 @@
     },
     "https://developer.apple.com/documentation/realitykit/portalcomponent/makeportal(surfacestyle:boundarystyle:boundarymode:)": {
       "file_path": "documentation/RealityKit/portalcomponent/makeportal(surfacestyle,boundarystyle,boundarymode).md",
-      "hash": "450e78d4ecbf011d935629f24d88edab9ad4e59afe167dbcca5557e338f49bc3"
+      "hash": "f93c16924f5ba9fee321288ed780125eb25ffc6c7b70a00974e9aae65bab07e9"
     },
     "https://developer.apple.com/documentation/realitykit/portalcomponent/options": {
       "file_path": "documentation/RealityKit/portalcomponent/options.md",
-      "hash": "ecf0c3189f82776b73ee7ac95e53ed3335c88654e5928ee7093cb045294c7107"
+      "hash": "3651aeb3f084f854bee2a930b7408463ca6ae5df79bc4f852e4cabfccdf036ce"
     },
     "https://developer.apple.com/documentation/realitykit/portalcomponent/options/allowcrossing": {
       "file_path": "documentation/RealityKit/portalcomponent/options/allowcrossing.md",
@@ -20094,7 +20094,7 @@
     },
     "https://developer.apple.com/documentation/realitykit/portalcomponent/plane": {
       "file_path": "documentation/RealityKit/portalcomponent/plane.md",
-      "hash": "700f0942a346901248df8c93439055fbcae6e0b003108b637b00bc4522e51d1a"
+      "hash": "e91c987ecff1a6bcf81aa40ef3f732e47b8671eeeb41b50ba2eb217bbf31bd9a"
     },
     "https://developer.apple.com/documentation/realitykit/portalcomponent/plane/init(position:normal:)": {
       "file_path": "documentation/RealityKit/portalcomponent/plane/init(position,normal).md",
@@ -20102,39 +20102,39 @@
     },
     "https://developer.apple.com/documentation/realitykit/portalcomponent/plane/negativex": {
       "file_path": "documentation/RealityKit/portalcomponent/plane/negativex.md",
-      "hash": "53917bc902b1c74eda340be931faae38c6729cea7e598ae8510443c7d6a651a5"
+      "hash": "719aacdae19899e0ff431cf5336c862a586ee03570035f4d953abf09a7927c49"
     },
     "https://developer.apple.com/documentation/realitykit/portalcomponent/plane/negativey": {
       "file_path": "documentation/RealityKit/portalcomponent/plane/negativey.md",
-      "hash": "67a5c99df529d5f8dd60e4c27611b8957e08d60cb11a913ab593bcef5174c96b"
+      "hash": "9df634625e412928ca9c542cd7170461142ca07390583dbbd4da8779fdd2fe31"
     },
     "https://developer.apple.com/documentation/realitykit/portalcomponent/plane/negativez": {
       "file_path": "documentation/RealityKit/portalcomponent/plane/negativez.md",
-      "hash": "ce12494acbdcb696c0a42a8838fc96f840900e6f20d6e1a71f34dd4619a3ae26"
+      "hash": "de5021d28d3d3c44d79927295d44f3260beb9c91b43de166638c3f760daf5f9b"
     },
     "https://developer.apple.com/documentation/realitykit/portalcomponent/plane/normal": {
       "file_path": "documentation/RealityKit/portalcomponent/plane/normal.md",
-      "hash": "06981b7dc1148811287ce6ad21c5f09483778e3401c8d4f1cf73362ddb49f2e3"
+      "hash": "360a7ecdc493a786be72b5d7bde61b5c7d7aeadc3bebe318b9aab4a90bd99226"
     },
     "https://developer.apple.com/documentation/realitykit/portalcomponent/plane/position": {
       "file_path": "documentation/RealityKit/portalcomponent/plane/position.md",
-      "hash": "e44f4534c87b2e1e367c2625048f60ae67e16dcb7ed98a9e09f894128991ec08"
+      "hash": "cc76e399679c232aa038a0319ba828cbc0ae0d33d3b44e89ef9280be01cb50c0"
     },
     "https://developer.apple.com/documentation/realitykit/portalcomponent/plane/positivex": {
       "file_path": "documentation/RealityKit/portalcomponent/plane/positivex.md",
-      "hash": "db0131580d2fc8d73a58951821168d11eb35daf21584ced5e2aaed2c9a49ba34"
+      "hash": "43fedb4584d26a84fb699b335e3d1530725f9ad359a9aa84a24b7b19598d145b"
     },
     "https://developer.apple.com/documentation/realitykit/portalcomponent/plane/positivey": {
       "file_path": "documentation/RealityKit/portalcomponent/plane/positivey.md",
-      "hash": "76cfa914653036157adb297353c31ed0b01d6dc06c1f90fe03e5eb4fda1c05fb"
+      "hash": "cc609f73377f349053cd3b925dcbf9f8b720387b0e80ad080946d954364182ff"
     },
     "https://developer.apple.com/documentation/realitykit/portalcomponent/plane/positivez": {
       "file_path": "documentation/RealityKit/portalcomponent/plane/positivez.md",
-      "hash": "15ea17974d29defdb907dc0558b14d2760bee4b54938c231b55e823fc0e2e75f"
+      "hash": "017d5ed4356d968f914f9cbb6686b4de442858a4586590111c1392ed50ba9909"
     },
     "https://developer.apple.com/documentation/realitykit/portalcomponent/portal": {
       "file_path": "documentation/RealityKit/portalcomponent/portal.md",
-      "hash": "9d7e1bf3b87e6ace23de9f8e76adbeedf1d4155a89b193acb1d16471f010d365"
+      "hash": "18225038ce8e4840d072b27a2209c65b6bd4f05b7b544804c717452c8fa37b8a"
     },
     "https://developer.apple.com/documentation/realitykit/portalcomponent/portal/portalentity": {
       "file_path": "documentation/RealityKit/portalcomponent/portal/portalentity.md",
@@ -20146,7 +20146,7 @@
     },
     "https://developer.apple.com/documentation/realitykit/portalcomponent/surfacestyle": {
       "file_path": "documentation/RealityKit/portalcomponent/surfacestyle.md",
-      "hash": "91c2346448c40a4c5ffe161ae16eb38a7d251b4668eb99a1db63e265f212651d"
+      "hash": "15756b22f6e1662e0bb1607c6df9086b8cd303c5e0280a28f7f11df21ce94d7c"
     },
     "https://developer.apple.com/documentation/realitykit/portalcomponent/surfacestyle/height": {
       "file_path": "documentation/RealityKit/portalcomponent/surfacestyle/height.md",
@@ -20166,7 +20166,7 @@
     },
     "https://developer.apple.com/documentation/realitykit/portalcomponent/volume": {
       "file_path": "documentation/RealityKit/portalcomponent/volume.md",
-      "hash": "640ebbbd7f30b547eb26ddc07555b351a7b387431d5965ea70020885c92c2c01"
+      "hash": "ccba3f4270779557a1276c1570031ea8135467dd639c99a5d383f1b297219040"
     },
     "https://developer.apple.com/documentation/realitykit/portalcomponent/volume/extents": {
       "file_path": "documentation/RealityKit/portalcomponent/volume/extents.md",
@@ -21498,7 +21498,7 @@
     },
     "https://developer.apple.com/documentation/realitykit/scene": {
       "file_path": "documentation/RealityKit/scene.md",
-      "hash": "42153bc1c6943e276b65e501c476cdf897268c28cacfea910fab79ded06ee71e"
+      "hash": "ba9d56cb2f642a6e1eab38d746429f676d8eeaa3af41b102695ce639d28b1baf"
     },
     "https://developer.apple.com/documentation/realitykit/scene-content-anchors": {
       "file_path": "documentation/RealityKit/scene-content-anchors.md",
@@ -21546,11 +21546,11 @@
     },
     "https://developer.apple.com/documentation/realitykit/scene/addanchor(_:)": {
       "file_path": "documentation/RealityKit/scene/addanchor(_).md",
-      "hash": "fdc6984d86b98202a0a546aa6ff3af5f4c1a854e1dfac139c070461cd8bb108b"
+      "hash": "a695336f309433840a6235e906b5ae5e379150e05adf7ea567fc21a822230f44"
     },
     "https://developer.apple.com/documentation/realitykit/scene/anchorcollection": {
       "file_path": "documentation/RealityKit/scene/anchorcollection.md",
-      "hash": "c07834cb3f5dac56c5a445c6b2fcc31ec5ae26dbef0a62ba21adb73101af6a5a"
+      "hash": "f28e3d6751db99f129a5fbd21f614c575a2d27c194b3e4fba11b5f3ff78ae9dc"
     },
     "https://developer.apple.com/documentation/realitykit/scene/anchorcollection/append(_:)": {
       "file_path": "documentation/RealityKit/scene/anchorcollection/append(_).md",
@@ -21570,7 +21570,7 @@
     },
     "https://developer.apple.com/documentation/realitykit/scene/anchorcollection/customstringconvertible-implementations": {
       "file_path": "documentation/RealityKit/scene/anchorcollection/customstringconvertible-implementations.md",
-      "hash": "abab4ed826af18857ea187a86a14c7decc06331050b752f688bc19fe9b19aa28"
+      "hash": "a0e3ab9fd2cc97f3d1f55d7a518791350c5d66c9e46eff4c394f3275bbc402a1"
     },
     "https://developer.apple.com/documentation/realitykit/scene/anchorcollection/description": {
       "file_path": "documentation/RealityKit/scene/anchorcollection/description.md",
@@ -21582,19 +21582,19 @@
     },
     "https://developer.apple.com/documentation/realitykit/scene/anchorcollection/endindex": {
       "file_path": "documentation/RealityKit/scene/anchorcollection/endindex.md",
-      "hash": "e919b9d4d2f1ff58b8cd260c84c1877a3fb9868f2aa03bee90660b5b2f0499c1"
+      "hash": "4a4d60b431dcc060c2fe5119c53fa2c1cc24168257d31b4f86f78964446f0061"
     },
     "https://developer.apple.com/documentation/realitykit/scene/anchorcollection/index": {
       "file_path": "documentation/RealityKit/scene/anchorcollection/index.md",
-      "hash": "bb0b1bf7a11596426dc49caa395e8e812b7b90fa586f1eb649fd398fd47a4cd2"
+      "hash": "db6eada59c247185c96f561e95c83b7959b2b917e384c857772ac8b6a82ed31f"
     },
     "https://developer.apple.com/documentation/realitykit/scene/anchorcollection/index(after:)": {
       "file_path": "documentation/RealityKit/scene/anchorcollection/index(after).md",
-      "hash": "9aaa6bca4722394435faaf3cb22afc023f64d12c5960888e291f42f0692081d7"
+      "hash": "d6c28d4f3777d2cbbc2a285b8720b442a942585ec1e89db6b9e0ddc1d85e1667"
     },
     "https://developer.apple.com/documentation/realitykit/scene/anchorcollection/indices": {
       "file_path": "documentation/RealityKit/scene/anchorcollection/indices.md",
-      "hash": "703d9d027ab7370ccccb8dad7576f3f5052a79c39985a8e8e759766df5e1cf8a"
+      "hash": "7bc7bb6a802777d08ab4d226d87fd713d1cf4fe99ffa261bd0381401eff47386"
     },
     "https://developer.apple.com/documentation/realitykit/scene/anchorcollection/iterator": {
       "file_path": "documentation/RealityKit/scene/anchorcollection/iterator.md",
@@ -21634,7 +21634,7 @@
     },
     "https://developer.apple.com/documentation/realitykit/scene/anchorcollection/startindex": {
       "file_path": "documentation/RealityKit/scene/anchorcollection/startindex.md",
-      "hash": "41e9e4a44350b6e726a34df625ebdf95a745a84a57ae728368f8459075016f3f"
+      "hash": "28616dc412b92f94b8fc6a0c008c76834cbce6ca4acf0d398a82e4acb7d73e15"
     },
     "https://developer.apple.com/documentation/realitykit/scene/anchorcollection/subscript(_:)": {
       "file_path": "documentation/RealityKit/scene/anchorcollection/subscript(_).md",
@@ -21646,7 +21646,7 @@
     },
     "https://developer.apple.com/documentation/realitykit/scene/anchors": {
       "file_path": "documentation/RealityKit/scene/anchors.md",
-      "hash": "4fd9206431fb3bfe3412d97948c23a2c2543b5694e4fddff7276bb191847678a"
+      "hash": "eef55e14dc867dd76db8172ce84e98aaefebdbf5e5f643c46a8ad7c35b283056"
     },
     "https://developer.apple.com/documentation/realitykit/scene/commandqueue": {
       "file_path": "documentation/RealityKit/scene/commandqueue.md",
@@ -21698,11 +21698,11 @@
     },
     "https://developer.apple.com/documentation/realitykit/scene/publisher(for:on:)": {
       "file_path": "documentation/RealityKit/scene/publisher(for,on).md",
-      "hash": "573be5dd0cc807633a90ab4eb138e9db7e824a577f6487a5a2bfeea619aa8e62"
+      "hash": "27de6a6000d9e31fe3f9f2ad3bed6a2811f3fe0802350658aa459a3b17b33f6e"
     },
     "https://developer.apple.com/documentation/realitykit/scene/publisher(for:on:componenttype:)": {
       "file_path": "documentation/RealityKit/scene/publisher(for,on,componenttype).md",
-      "hash": "db7000a4932ade842846cad5f0ca66785c34de91bda6066732c33908fd422035"
+      "hash": "d96121cc6d0a1f5d96f34d12b1ac0f131cbe43ed0c178dba3fa5ce20bcde28ea"
     },
     "https://developer.apple.com/documentation/realitykit/scene/raycast(from:to:query:mask:relativeto:)": {
       "file_path": "documentation/RealityKit/scene/raycast(from,to,query,mask,relativeto).md",
@@ -21714,15 +21714,15 @@
     },
     "https://developer.apple.com/documentation/realitykit/scene/removeanchor(_:)": {
       "file_path": "documentation/RealityKit/scene/removeanchor(_).md",
-      "hash": "69a24f6f3754af349cee439323c09ce9df9bf966ba2f925a4ca7764f07cfad92"
+      "hash": "279949907673de2610dc46108d0536eead1aa5f5fbfd1e59d74b54b86c161b78"
     },
     "https://developer.apple.com/documentation/realitykit/scene/subscribe(to:on:_:)": {
       "file_path": "documentation/RealityKit/scene/subscribe(to,on,_).md",
-      "hash": "87d0ab2e28de0bc3b4c135dee25108ee3022608688089f7f3ec666914b94e570"
+      "hash": "380fe273a40744056081aab1ebe22b6a8c363a8414d8d50fe5e43cd34e810729"
     },
     "https://developer.apple.com/documentation/realitykit/scene/subscribe(to:on:componenttype:_:)": {
       "file_path": "documentation/RealityKit/scene/subscribe(to,on,componenttype,_).md",
-      "hash": "1766e5cd5c622a5ded51720fe759ffdced97f46b9d97f1901374c6f5d6bf34c5"
+      "hash": "74b4a1128dc4f04280884fc0bba7613192da36c3f2a5d700f461f203ec0d6282"
     },
     "https://developer.apple.com/documentation/realitykit/scene/synchronizationservice": {
       "file_path": "documentation/RealityKit/scene/synchronizationservice.md",
@@ -21734,11 +21734,11 @@
     },
     "https://developer.apple.com/documentation/realitykit/sceneevents": {
       "file_path": "documentation/RealityKit/sceneevents.md",
-      "hash": "8265bf36a88fab0abdd02ec42f64b9d18eb00f923f0297efe8c3a734cad6546f"
+      "hash": "41ee1b52780c4453f03e16457653ace8ca60b07e218bf39be6e38f0ef409fc7d"
     },
     "https://developer.apple.com/documentation/realitykit/sceneevents/anchoredstatechanged": {
       "file_path": "documentation/RealityKit/sceneevents/anchoredstatechanged.md",
-      "hash": "a87b46dad22a7aa75521c8e0ba1a290fa3578f37e511c8085fb215dab8748c15"
+      "hash": "0ffc4497817dba5e87b71d2a6712e6f43f2b965d407625819914546dcd5e3067"
     },
     "https://developer.apple.com/documentation/realitykit/sceneevents/anchoredstatechanged/anchor": {
       "file_path": "documentation/RealityKit/sceneevents/anchoredstatechanged/anchor.md",
@@ -21778,7 +21778,7 @@
     },
     "https://developer.apple.com/documentation/realitykit/sceneevents/trackingstateupdate": {
       "file_path": "documentation/RealityKit/sceneevents/trackingstateupdate.md",
-      "hash": "180eda9afd50003f33586a43bc13d140970121b5082156b036e3dcf18e673957"
+      "hash": "34d9d180835d40a2236942d582171f21751dab8ada456f355894972f94b094b9"
     },
     "https://developer.apple.com/documentation/realitykit/sceneevents/trackingstateupdate/current": {
       "file_path": "documentation/RealityKit/sceneevents/trackingstateupdate/current.md",
@@ -21806,7 +21806,7 @@
     },
     "https://developer.apple.com/documentation/realitykit/sceneevents/update": {
       "file_path": "documentation/RealityKit/sceneevents/update.md",
-      "hash": "950348e98010718b3cf0dd4350b46a5c161669f707768465376df824ffb11b0f"
+      "hash": "edf6553bb01b9c893b8c2fdb2c7ed1445eb212c4e4a262e5a094b7aa8800b794"
     },
     "https://developer.apple.com/documentation/realitykit/sceneevents/update/deltatime": {
       "file_path": "documentation/RealityKit/sceneevents/update/deltatime.md",
@@ -21842,11 +21842,11 @@
     },
     "https://developer.apple.com/documentation/realitykit/sceneunderstandingcomponent": {
       "file_path": "documentation/RealityKit/sceneunderstandingcomponent.md",
-      "hash": "fa1f9256d7c1186cda5eca11e627520a154c9fb2d1e98f2b9753c56974af4127"
+      "hash": "207d1bd709c89d0b0aa3c8450663680365c57647f83f13cefa9bbb1ddbdc9308"
     },
     "https://developer.apple.com/documentation/realitykit/sceneunderstandingcomponent/entitytype-swift.enum": {
       "file_path": "documentation/RealityKit/sceneunderstandingcomponent/entitytype-swift.enum.md",
-      "hash": "c7c46e9508b6687e6fe9718e9a96a23bfa504c8e36acb976debc139d350a2162"
+      "hash": "0e9d6f3396faed9776b8171beb437b7cf9a82fd44d4b017f8dad8389c2820fa0"
     },
     "https://developer.apple.com/documentation/realitykit/sceneunderstandingcomponent/entitytype-swift.enum/face": {
       "file_path": "documentation/RealityKit/sceneunderstandingcomponent/entitytype-swift.enum/face.md",
@@ -21858,7 +21858,7 @@
     },
     "https://developer.apple.com/documentation/realitykit/sceneunderstandingcomponent/entitytype-swift.property": {
       "file_path": "documentation/RealityKit/sceneunderstandingcomponent/entitytype-swift.property.md",
-      "hash": "b6004287fdb4ae35028f40b9c82184f5898e30c24930efab4a8a5787c74f68a5"
+      "hash": "cb97f2700c6edaf07b68c8c6de730f490bbeec21f37ee2914462ae72a8016c42"
     },
     "https://developer.apple.com/documentation/realitykit/sceneunderstandingcomponent/init()": {
       "file_path": "documentation/RealityKit/sceneunderstandingcomponent/init().md",
@@ -21870,7 +21870,7 @@
     },
     "https://developer.apple.com/documentation/realitykit/sceneunderstandingcomponent/origin-swift.enum": {
       "file_path": "documentation/RealityKit/sceneunderstandingcomponent/origin-swift.enum.md",
-      "hash": "1d74a276fc1f5ff0e2e2e5896c0b42e87d0796b52d35aa32425d7d2ac3573dc6"
+      "hash": "4358bb42b1037312c86a25db5691ae98e7731ac61014d4c28bddda37f670051d"
     },
     "https://developer.apple.com/documentation/realitykit/sceneunderstandingcomponent/origin-swift.enum/system": {
       "file_path": "documentation/RealityKit/sceneunderstandingcomponent/origin-swift.enum/system.md",
@@ -21882,11 +21882,11 @@
     },
     "https://developer.apple.com/documentation/realitykit/sceneunderstandingcomponent/origin-swift.property": {
       "file_path": "documentation/RealityKit/sceneunderstandingcomponent/origin-swift.property.md",
-      "hash": "a7efcde347c5b79374d9765dce462b2069ee5afa97b905213aab9fc28d232cc5"
+      "hash": "6223cd20b31a4984ee3a954f1b2643e218566258868b8da197522bb22363c466"
     },
     "https://developer.apple.com/documentation/realitykit/sceneupdatecontext": {
       "file_path": "documentation/RealityKit/sceneupdatecontext.md",
-      "hash": "c554a853906f0e17582114a2d5b2c8e752fbb97bbeb1dd6466c06a80739dba14"
+      "hash": "422d28fbee9630e8b82c4522a36ded090c5fa9b8d1aabb709cadd4182ed08c3d"
     },
     "https://developer.apple.com/documentation/realitykit/sceneupdatecontext/deltatime": {
       "file_path": "documentation/RealityKit/sceneupdatecontext/deltatime.md",
@@ -24506,7 +24506,7 @@
     },
     "https://developer.apple.com/documentation/realitykit/transforming-entities-between-realitykit-coordinate-spaces": {
       "file_path": "documentation/RealityKit/transforming-entities-between-realitykit-coordinate-spaces.md",
-      "hash": "177817aabda69697422acf50999b7d2ded47138af20082700bb49e8f7ab13b51"
+      "hash": "50497b267bb421e22202eb82f6a0fb284e6f3b0b0521d82d95cc373f30163d7c"
     },
     "https://developer.apple.com/documentation/realitykit/transforming-realitykit-entities-with-gestures": {
       "file_path": "documentation/RealityKit/transforming-realitykit-entities-with-gestures.md",
@@ -32466,7 +32466,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/entity.json": {
       "file_path": "documentation/RealityKit/entity.md",
-      "hash": "b6e99b99f48204189bb3fcba11ac42fd76926d99bfa8f5542b822ee0e183be98"
+      "hash": "7c37fd7384fda0ec9716a2e62725c59f156817c8a8721983d5f18ccfe678680f"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/entity/==(_:_:).json": {
       "file_path": "documentation/RealityKit/entity/eqeq(_,_).md",
@@ -32518,7 +32518,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/entity/animate(_:body:completion:).json": {
       "file_path": "documentation/RealityKit/entity/animate(_,body,completion).md",
-      "hash": "762d86c4e3493d423b66a89c236fbee9be69de31a89218946eee52141d4f0cf9"
+      "hash": "670556edecda9d3409148bb6a4a241e536b36ede191f96edf04ab59622b49917"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/entity/applytapforbehaviors().json": {
       "file_path": "documentation/RealityKit/entity/applytapforbehaviors().md",
@@ -32526,15 +32526,15 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/entity/attach(_:to:).json": {
       "file_path": "documentation/RealityKit/entity/attach(_,to).md",
-      "hash": "d1833631c0d4eda7a6c22dd4fae49cbcfb5586baf7689ebb6eb2c9271a604345"
+      "hash": "9a4c05fd9cf53f16e5998e57580b9197cb69304e4ec84a14b3312378c3f7d901"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/entity/availableanimations.json": {
       "file_path": "documentation/RealityKit/entity/availableanimations.md",
-      "hash": "aa147c5f12f62bdb99ffd7de91911af2bce6d4fb912f119f30cc37b5d63b0712"
+      "hash": "455bf5f2e464cc7612c17b5ffbaa6867b544dec8b3d7b68ecf6d3395e953fc9b"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/entity/bindablevalues.json": {
       "file_path": "documentation/RealityKit/entity/bindablevalues.md",
-      "hash": "71864f563400b0ba8d8e8be857b77d7c1d1e48c8c59c0fa30924e241febff0da"
+      "hash": "6c23cb108713f43a5220b3c636e769c05a5535f251503967d4ae9c318db3ed38"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/entity/channelaudio.json": {
       "file_path": "documentation/RealityKit/entity/channelaudio.md",
@@ -32550,15 +32550,15 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/entity/childcollection.json": {
       "file_path": "documentation/RealityKit/entity/childcollection.md",
-      "hash": "67219bb7671cf41bdc84aaf004d1d2246a7b15b4a260aa68fe633022cd1658f6"
+      "hash": "9e1b61eb682f94422b4907d63147bdef7eb34202f929f30b43172d67e6841034"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/entity/childcollection/append(_:preservingworldtransform:).json": {
       "file_path": "documentation/RealityKit/entity/childcollection/append(_,preservingworldtransform).md",
-      "hash": "6e2a1ae58507746777030f708c0d4469fdca877da9fcb026974b9ccf3113f18d"
+      "hash": "9967ea1e98124e0d2fe3a244ae41ed7e56f5d89f4d5c8f543ab14c104efc3bf2"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/entity/childcollection/append(contentsof:).json": {
       "file_path": "documentation/RealityKit/entity/childcollection/append(contentsof).md",
-      "hash": "b2799194ae7f2933cafa5f6a7a706c983b8296d87b13ca4ed360512db35a148f"
+      "hash": "dc1e7b79e94043fb31d931198c9455c08dca88c22b17d02f4bd3d16621f28701"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/entity/childcollection/append(contentsof:preservingworldtransforms:)-4cjpz.json": {
       "file_path": "documentation/RealityKit/entity/childcollection/append(contentsof,preservingworldtransforms)-4cjpz.md",
@@ -32566,11 +32566,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/entity/childcollection/append(contentsof:preservingworldtransforms:)-7g61.json": {
       "file_path": "documentation/RealityKit/entity/childcollection/append(contentsof,preservingworldtransforms)-7g61.md",
-      "hash": "de411e0971cb17bf442bcae40434835d34143b2217e778f3d146648498fa211e"
+      "hash": "f413440e1d5b30e19b90b51f0768c4cfa1f0670c53069b67c9c003a7eaf77397"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/entity/childcollection/append(contentsof:preservingworldtransforms:)-7p4hd.json": {
       "file_path": "documentation/RealityKit/entity/childcollection/append(contentsof,preservingworldtransforms)-7p4hd.md",
-      "hash": "c7e583065d40b6053bf173da48b964d3f49c16110e481563af022d78381f3741"
+      "hash": "6716d72544c37c39a9d46d321b1c796d82835a0c80093a2e379ae914203e2546"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/entity/childcollection/append(contentsof:preservingworldtransforms:).json": {
       "file_path": "documentation/RealityKit/entity/childcollection/append(contentsof,preservingworldtransforms).md",
@@ -32606,43 +32606,43 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/entity/childcollection/remove(_:).json": {
       "file_path": "documentation/RealityKit/entity/childcollection/remove(_).md",
-      "hash": "7983a541db14101ad5e7754ab6efc735072667b1082ea5ef4e70080514aab1bd"
+      "hash": "3a3717ee4f6dc4d332090429f493ae1ac631611d58b738581c06dc9a88d37462"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/entity/childcollection/remove(_:preservingworldtransform:).json": {
       "file_path": "documentation/RealityKit/entity/childcollection/remove(_,preservingworldtransform).md",
-      "hash": "084491005b599f4c4950290180debbc639665aafb566f9fa3e59fd4b446b5702"
+      "hash": "eae9cc0d0954f57768fe7eb7a9f814bc53503ae767d8c88e46636113b682f017"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/entity/childcollection/remove(at:).json": {
       "file_path": "documentation/RealityKit/entity/childcollection/remove(at).md",
-      "hash": "65eacf4fbc94bf33d19b4874675530d18d54a7b49e86be1dc483ea0ecdfd156f"
+      "hash": "7c750182afb0985e967b4cb1f14896bced462b8480e063ba6caf56601512ec3c"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/entity/childcollection/remove(at:preservingworldtransform:).json": {
       "file_path": "documentation/RealityKit/entity/childcollection/remove(at,preservingworldtransform).md",
-      "hash": "d1fe7f04497add98f267e4ae1fd07cc62fe6314babb3acc9adc7133f3700e039"
+      "hash": "78c6ef7d8f8a7ae1b9841b6c81a28372349f5e0618c0c9b9bc5bbc46e6e7be6c"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/entity/childcollection/removeall().json": {
       "file_path": "documentation/RealityKit/entity/childcollection/removeall().md",
-      "hash": "f86ed0b571bb082f944857bd3d1e50d1733fd22e5c2534ade6837d9b90e68ad8"
+      "hash": "8dbdf5180b0f46be04eaa120c0d187796b15635bba9f6834965f4193e7d4162e"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/entity/childcollection/removeall(keepcapacity:preservingworldtransforms:).json": {
       "file_path": "documentation/RealityKit/entity/childcollection/removeall(keepcapacity,preservingworldtransforms).md",
-      "hash": "15ebbe9cb2d9a0d980f251d4c78582a3b4c7d781cb5b23f245a2820457365993"
+      "hash": "6676fbbb4886b2824355681a8a55a61ead5ad5d287d72cd8a89b9a750aff7ac3"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/entity/childcollection/removeall(preservingworldtransforms:).json": {
       "file_path": "documentation/RealityKit/entity/childcollection/removeall(preservingworldtransforms).md",
-      "hash": "b1e6970b903425b2f3f6568d9455a4512385119bda7fed578181021adecb5715"
+      "hash": "7e96d7af887b25be1d13c0777425f8f0a9e53180b71a2c9cefe4b166dca478a7"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/entity/childcollection/replaceall(_:).json": {
       "file_path": "documentation/RealityKit/entity/childcollection/replaceall(_).md",
-      "hash": "1490910674f8c259157704723c218a9e72401c502d798f5f5a247cbd466cb39e"
+      "hash": "03fc422c61adde5fb9f0b1d01b366bb516c532ddc73966217ca99eaa278db989"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/entity/childcollection/replaceall(_:preservingworldtransforms:)-1vwk4.json": {
       "file_path": "documentation/RealityKit/entity/childcollection/replaceall(_,preservingworldtransforms)-1vwk4.md",
-      "hash": "526686821187babf31225147e0fd06b3bac6c1bda5ee1bbe31aadbbaaf7caa9f"
+      "hash": "dd244bf8b1cbe39c13c3239ddab58129d25a1d8c01d872bcfa694bea6a828206"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/entity/childcollection/replaceall(_:preservingworldtransforms:)-4mgff.json": {
       "file_path": "documentation/RealityKit/entity/childcollection/replaceall(_,preservingworldtransforms)-4mgff.md",
-      "hash": "43dd49afa453d3e601b6c7d71b77395a8dacb788f50ee94d9e481b79b4421386"
+      "hash": "b6f1de2d65f05003056c40f30c8f85c95904d00cd226dac375683f7bce19a922"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/entity/childcollection/replaceall(_:preservingworldtransforms:).json": {
       "file_path": "documentation/RealityKit/entity/childcollection/replaceall(_,preservingworldtransforms).md",
@@ -32666,7 +32666,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/entity/componentset.json": {
       "file_path": "documentation/RealityKit/entity/componentset.md",
-      "hash": "cb515d9615f177657e7cdda9434e78fea7c9249243fda138f71dae6d6575726f"
+      "hash": "68d6266d0c892c28afba75170100791242d93f830182c1d29b601629363f2c49"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/entity/componentset/count.json": {
       "file_path": "documentation/RealityKit/entity/componentset/count.md",
@@ -32862,7 +32862,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/entity/defaultanimationclock.json": {
       "file_path": "documentation/RealityKit/entity/defaultanimationclock.md",
-      "hash": "c7c6898b3e7c1168ed69a86f1b042da4d1b614031230faa5fb5ecf72c1e522ce"
+      "hash": "d132d0b18aa5d3ae54e081f1b5c876cbba9a34dd389ba394560469268d74077f"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/entity/didclone(from:).json": {
       "file_path": "documentation/RealityKit/entity/didclone(from).md",
@@ -32930,11 +32930,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/entity/init(from:named:).json": {
       "file_path": "documentation/RealityKit/entity/init(from,named).md",
-      "hash": "65b92ca9102b1945be3625267d96f96354e262f805351a3fae63c6caceba3e34"
+      "hash": "e1add3f40e2815ec0ec2dd5c9c90b0de1455a0e375645478967d8d0b9a489805"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/entity/init(from:named:contenttype:).json": {
       "file_path": "documentation/RealityKit/entity/init(from,named,contenttype).md",
-      "hash": "210ecb5e98150d62b9223f4dd13f845f1b633c1ef753c4daf360469100fb7fd3"
+      "hash": "2feb775b3ca22eda2dd73faac48c9a312664bdc04c7278cfdac8c5bdeb4367cc"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/entity/init(named:in:).json": {
       "file_path": "documentation/RealityKit/entity/init(named,in).md",
@@ -33034,11 +33034,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/entity/observable-swift.property.json": {
       "file_path": "documentation/RealityKit/entity/observable-swift.property.md",
-      "hash": "c2738ca573eeabe1e676f924d5a29dc4510726c360360537d00f4c02ea752cff"
+      "hash": "28be93f66a40f0fbd472546b26c4160928fe6ec0d4e6ed41bc5d5cf46c79bddc"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/entity/observable-swift.struct.json": {
       "file_path": "documentation/RealityKit/entity/observable-swift.struct.md",
-      "hash": "ac6b014b4b3b70d47471807d0eb8f435a0a8c8cb06e6ec314f803c37642538cc"
+      "hash": "ed20bcf04b9b1b655a27321283983773700f014b3408cbf1cd719a45fab7c0ae"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/entity/observable-swift.struct/children.json": {
       "file_path": "documentation/RealityKit/entity/observable-swift.struct/children.md",
@@ -33090,7 +33090,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/entity/parameterset.json": {
       "file_path": "documentation/RealityKit/entity/parameterset.md",
-      "hash": "e3cb2622364df14557511d211438337c4ce2da23b232dbc7f4cb8d7aa5fc479b"
+      "hash": "e0df7a980d6b44118029e1a2b1f886afe59837dd64fca1aa4282f0b4e44aa1d6"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/entity/parameterset/subscript(_:_:).json": {
       "file_path": "documentation/RealityKit/entity/parameterset/subscript(_,_).md",
@@ -33098,23 +33098,23 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/entity/pins.json": {
       "file_path": "documentation/RealityKit/entity/pins.md",
-      "hash": "d149dd31856e8cf8ed0a34cb123aa6f62074487a34f46d0652f2dda4a85390f5"
+      "hash": "73d0ad65157f81d2010559f223d763e9939afbdebade57b6c980fcaf849dc78f"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/entity/playanimation(_:transitionduration:blendlayeroffset:separateanimatedvalue:startspaused:clock:).json": {
       "file_path": "documentation/RealityKit/entity/playanimation(_,transitionduration,blendlayeroffset,separateanimatedvalue,startspaused,clock).md",
-      "hash": "878020c4a948deda07e5b9a6a0bf278345a312adafcb764e52cc799b1c86a7bf"
+      "hash": "d7394c04c34f2f334b389a6f50b5e35c22848215844980c1a79d3a24e8cc4d89"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/entity/playanimation(_:transitionduration:blendlayeroffset:separateanimatedvalue:startspaused:clock:handofftype:).json": {
       "file_path": "documentation/RealityKit/entity/playanimation(_,transitionduration,blendlayeroffset,separateanimatedvalue,startspaused,clock,handofftype).md",
-      "hash": "c95aff23fa48fe12f27ab62a5ffdbeedd51dc6dd63d1dfcd4c5fef8a46ba65fa"
+      "hash": "623b0d5fc943c1dc43ced6fc77ff4744af97828ccf087d333ab9581f8382a5bc"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/entity/playanimation(_:transitionduration:startspaused:).json": {
       "file_path": "documentation/RealityKit/entity/playanimation(_,transitionduration,startspaused).md",
-      "hash": "53bb2d064ba37a40c7dcc0907a1825dd53eabb9af4ece80d060e2643c835d504"
+      "hash": "330cf2d60749fa3ce2b77de898dd712cdde50491cb4df863291b00d76dbda44f"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/entity/playanimation(named:transitionduration:startspaused:recursive:).json": {
       "file_path": "documentation/RealityKit/entity/playanimation(named,transitionduration,startspaused,recursive).md",
-      "hash": "82157426b1af3963f0dc21407bbd0f55a0f96ed64ae1433decc2a718a81811ba"
+      "hash": "cf7b982cae54dc33f5cc199690c89d2c140dae882bd81b7d6f024b4f700b6875"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/entity/playaudio(_:).json": {
       "file_path": "documentation/RealityKit/entity/playaudio(_).md",
@@ -33146,7 +33146,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/entity/stopallanimations(recursive:).json": {
       "file_path": "documentation/RealityKit/entity/stopallanimations(recursive).md",
-      "hash": "d7a097a8cd30b525a71c76dd82739ad3f701366a25cfc2c058ab24f13de5ed8e"
+      "hash": "37391df5cce378797f1ef3be8c0b00881eed629c6fc1a13567aef1ea81f91165"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/entity/stopallaudio().json": {
       "file_path": "documentation/RealityKit/entity/stopallaudio().md",
@@ -33154,7 +33154,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/entity/subscript(_:).json": {
       "file_path": "documentation/RealityKit/entity/subscript(_).md",
-      "hash": "d9b07bf3219e58f9e6018b05e0e3ac751d62ed952860430bec1c1a10eca76e70"
+      "hash": "ae77b1285257b8ea45393ee781df6efa8160d989d72f58e533b3a08160cd1816"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/entity/teleportcharacter(to:relativeto:).json": {
       "file_path": "documentation/RealityKit/entity/teleportcharacter(to,relativeto).md",
@@ -33190,19 +33190,19 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/entity/writeoptions/texturequality.json": {
       "file_path": "documentation/RealityKit/entity/writeoptions/texturequality.md",
-      "hash": "e1cb72ca8783e7784a8aa3b933fe5ba88c192568d7a4c1d9aaaeaef7e3b7e7de"
+      "hash": "ac3515fc2ba4bb5f396b28973e2f52e66541b8142235e11765fcb26f76f6406b"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/entity/writeoptions/texturequality/low.json": {
       "file_path": "documentation/RealityKit/entity/writeoptions/texturequality/low.md",
-      "hash": "ca12e0459fe463569083799f4cf993b2d2d6d717b23c926a2d21c4b00a2730df"
+      "hash": "2239598f726f0fcef53fd1ea5ef7adae7b45862420b9b0cc2623452139ea4e04"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/entity/writeoptions/texturequality/medium.json": {
       "file_path": "documentation/RealityKit/entity/writeoptions/texturequality/medium.md",
-      "hash": "e4cdfde0d80e61835d1922516822b460c344395a282039d171fbbdd6ee269836"
+      "hash": "6d37b7302698f2f7fac1da43bdbe91458cf0d7f0dfa5cf5fbb195f235f89f196"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/entity/writeoptions/texturequality/standard.json": {
       "file_path": "documentation/RealityKit/entity/writeoptions/texturequality/standard.md",
-      "hash": "0a291c0173768327e7d2a1b6978f4303d7fb5931baccf4b14907ad3ad4df4ca9"
+      "hash": "9e65065214f30ed8d71c97b10c77c5ce2812c1cd030b2efc333875e0cdc732ee"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/entityaction.json": {
       "file_path": "documentation/RealityKit/entityaction.md",
@@ -33446,7 +33446,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/entitytargetvalue.json": {
       "file_path": "documentation/RealityKit/entitytargetvalue.md",
-      "hash": "ad62c11e3fd33d802c6728c3b00f812554fb34333a6b03b646874598ad2afb5a"
+      "hash": "8846bec70d9382008ae18caae06d6b03ee0d8e3e85db1fe129f48d19c5ba092f"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/entitytargetvalue/entity.json": {
       "file_path": "documentation/RealityKit/entitytargetvalue/entity.md",
@@ -33462,11 +33462,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/entitytargetvalue/unproject(_:from:to:).json": {
       "file_path": "documentation/RealityKit/entitytargetvalue/unproject(_,from,to).md",
-      "hash": "9dbebc21f569b9929dc0e4079cc3b2e06b8cad3e9ba6080d1a08612f3ea4e223"
+      "hash": "ae38b5e020302cc3dc9e8025aa9029b4dc037154eb3cdd4669c188b8ec04b606"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/entitytargetvalue/unproject(_:to:).json": {
       "file_path": "documentation/RealityKit/entitytargetvalue/unproject(_,to).md",
-      "hash": "e0dc5113903eed554b04ebe1ed83f9db8edad636720b488bfd3d1bf5f06b401d"
+      "hash": "afcd0933720890cc562e8ef814a3a5fc9291d92193fbfaad4c9efd7fccf74b65"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/entitytranslationgesturerecognizer.json": {
       "file_path": "documentation/RealityKit/entitytranslationgesturerecognizer.md",
@@ -34866,7 +34866,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/hastransform.json": {
       "file_path": "documentation/RealityKit/hastransform.md",
-      "hash": "57ccbe6459f32bf8eea23babdcb752d4f67265d765aeebf2fb316abaf29a2f98"
+      "hash": "6798642329b2becfc7de2be23a32638b552764c82a9da52539a0d90ea9390fb8"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/hastransform/align(_:to:).json": {
       "file_path": "documentation/RealityKit/hastransform/align(_,to).md",
@@ -34974,7 +34974,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/hastransform/settransformmatrix(_:relativeto:).json": {
       "file_path": "documentation/RealityKit/hastransform/settransformmatrix(_,relativeto).md",
-      "hash": "a07d43e0dec85c4c635912b924ac0088ba1bc063608d38b87762f5929e6cd8f7"
+      "hash": "ad7c4d9bb502bf0b0f6c80fa4c7b11e192c348b144f541f0fe7b266aad51350b"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/hastransform/transform.json": {
       "file_path": "documentation/RealityKit/hastransform/transform.md",
@@ -34982,7 +34982,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/hastransform/transformmatrix(relativeto:).json": {
       "file_path": "documentation/RealityKit/hastransform/transformmatrix(relativeto).md",
-      "hash": "31288a11e3c3d2c33d1818959c41de0a40add07c901513c31ee746bb4d654427"
+      "hash": "02fa9481446ecdec5469259ac78be6c5f87356d862bf863bf2c78c00d760ba98"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/hastransform/visualbounds(recursive:relativeto:excludeinactive:).json": {
       "file_path": "documentation/RealityKit/hastransform/visualbounds(recursive,relativeto,excludeinactive).md",
@@ -42002,39 +42002,39 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/objectcapturesession.json": {
       "file_path": "documentation/RealityKit/objectcapturesession.md",
-      "hash": "111c18dfb44d547c83e5be7d4519f32b02044b03d01e00071c32a327e9c62fa7"
+      "hash": "e2da562202e36b590e0d2bf8cb0b0f48b33490765ee019a54aca87418f56fe67"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/objectcapturesession/beginnewscanpass().json": {
       "file_path": "documentation/RealityKit/objectcapturesession/beginnewscanpass().md",
-      "hash": "61f43b33c9f1912d35361bab3d85f977db2232b32f3b66663d443f0386c427d9"
+      "hash": "4be73ba25c7e4ed87910d10e904aa8b96108a12a4f4547aab97bd7144a862ecd"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/objectcapturesession/beginnewscanpassafterflip().json": {
       "file_path": "documentation/RealityKit/objectcapturesession/beginnewscanpassafterflip().md",
-      "hash": "29d67f6a81726a16b2ce245a0a7995c9630db4c40b342b934cd229dc8f36b11e"
+      "hash": "3b3111c88ebc40151bc83e7ea632d2ee210ba7ea0c7a1d231a262488f414e2e4"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/objectcapturesession/cameratracking.json": {
       "file_path": "documentation/RealityKit/objectcapturesession/cameratracking.md",
-      "hash": "c2cf61bca8ae81854446c920ccab6a30de0e1aca64bdd64e6044f4dfd62c73ca"
+      "hash": "5a77f465d8f596aec5059eb37bd3e53fea89e523667ffa6fbac9ec5a6b0655f5"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/objectcapturesession/cameratrackingupdates.json": {
       "file_path": "documentation/RealityKit/objectcapturesession/cameratrackingupdates.md",
-      "hash": "bd99dd29d35f507ba8fc035426752589f9aab2bd9c7a81586844210eba252bb4"
+      "hash": "3dfabf2514cf17e4a4d22ffcd519f29457d7f91115b4db33c0355daa6cd8c564"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/objectcapturesession/cancel().json": {
       "file_path": "documentation/RealityKit/objectcapturesession/cancel().md",
-      "hash": "4e66381a95520802b6e174806ff4f09fc812dc2888edd91d5e7fc737f72d3fb6"
+      "hash": "62730a54c362dfec45a3c8e1242b8a6a245a9a835d561aae1b91f21adbde5a81"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/objectcapturesession/canrequestimagecapture.json": {
       "file_path": "documentation/RealityKit/objectcapturesession/canrequestimagecapture.md",
-      "hash": "4c6f603f10f264dd03e1d9fab3145d54da25b9b61c3cb86ede9d92b1a6ec646d"
+      "hash": "f522f10fdfcb3d3bd8270c373147e47c801e1f90e7f39bd58a76e3bbe48e7df7"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/objectcapturesession/canrequestimagecaptureupdates.json": {
       "file_path": "documentation/RealityKit/objectcapturesession/canrequestimagecaptureupdates.md",
-      "hash": "734b00437ee3a9e57ef96bd86d979f5b866e3650d8d29aef8e3eae869df52794"
+      "hash": "066955d03a7e53e8c6e577f08d5672eed1f623945c21f43a896470515724e37a"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/objectcapturesession/capturestate.json": {
       "file_path": "documentation/RealityKit/objectcapturesession/capturestate.md",
-      "hash": "7e85dcc2488c53645c9a4d113352eed4ee24dd5aeee5c7a5490435525c4635fd"
+      "hash": "5d89a50a3074548dc48e646e61da28407fd175766835c87a1979838353209764"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/objectcapturesession/capturestate/==(_:_:).json": {
       "file_path": "documentation/RealityKit/objectcapturesession/capturestate/eqeq(_,_).md",
@@ -42070,11 +42070,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/objectcapturesession/configuration-swift.property.json": {
       "file_path": "documentation/RealityKit/objectcapturesession/configuration-swift.property.md",
-      "hash": "160b9b26ce6975c5b6cb8b5399be21b9be5e99922c99533f811dfb0d96fc27ed"
+      "hash": "a836083b5280789caa087d0b92553d1852c0b6161b4620c470c4a4fd50bb058c"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/objectcapturesession/configuration-swift.struct.json": {
       "file_path": "documentation/RealityKit/objectcapturesession/configuration-swift.struct.md",
-      "hash": "b293072730cf5847a00ae0aadac3cb30ddabe86282f3c81d29bbd0f8d7a35dd7"
+      "hash": "4ea74eeb9168d2321db852f621aa18cacacfb97094aed3d25efaea691b885ad7"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/objectcapturesession/configuration-swift.struct/checkpointdirectory.json": {
       "file_path": "documentation/RealityKit/objectcapturesession/configuration-swift.struct/checkpointdirectory.md",
@@ -42090,7 +42090,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/objectcapturesession/error.json": {
       "file_path": "documentation/RealityKit/objectcapturesession/error.md",
-      "hash": "78e5d53696091dc9f62b06bf3e192cfb269483557bd449ac3dda9e1bc373bec6"
+      "hash": "f2bd69b73d8cbb66303de1e4d73821d96466c5eb89d115cf57ce44dcec15f319"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/objectcapturesession/error/cancelled.json": {
       "file_path": "documentation/RealityKit/objectcapturesession/error/cancelled.md",
@@ -42118,7 +42118,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/objectcapturesession/feedback-swift.enum.json": {
       "file_path": "documentation/RealityKit/objectcapturesession/feedback-swift.enum.md",
-      "hash": "f2c9f05cd5efdb886a15a2e4c2cbd8c31bdae212ce311e128d7c767a21847e41"
+      "hash": "1f7b459eec407009088c230171390de6e7dcf7a8b61dbaf498700ca7ae3360d2"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/objectcapturesession/feedback-swift.enum/environmentlowlight.json": {
       "file_path": "documentation/RealityKit/objectcapturesession/feedback-swift.enum/environmentlowlight.md",
@@ -42158,15 +42158,15 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/objectcapturesession/feedback-swift.property.json": {
       "file_path": "documentation/RealityKit/objectcapturesession/feedback-swift.property.md",
-      "hash": "cda9c61f5874210c7c1b7bdac04ae3277cd771fa6b4e73787eda3162dc1fc1bf"
+      "hash": "f3dc140063202b38e521933a007932cd0ae98b8e2f42cf2a2699985f3b835b84"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/objectcapturesession/feedbackupdates.json": {
       "file_path": "documentation/RealityKit/objectcapturesession/feedbackupdates.md",
-      "hash": "7cacc466bdde9b6480b95a9583075d912f44390fbb149afcb02963d2b427a21e"
+      "hash": "a7b5897dd6378e1324f6b8a927e8d5cc9edf4ac866303d27521cf8c9eaf827a2"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/objectcapturesession/finish().json": {
       "file_path": "documentation/RealityKit/objectcapturesession/finish().md",
-      "hash": "b83955a1bad76fcb547ba4ac1855b04a6ecc080ffbd3773b30fb5c229491e6cd"
+      "hash": "fa90147c850027180fbf93153f170e3765f7935af83e98adae6034c7a259293a"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/objectcapturesession/init().json": {
       "file_path": "documentation/RealityKit/objectcapturesession/init().md",
@@ -42174,15 +42174,15 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/objectcapturesession/isautocaptureenabled.json": {
       "file_path": "documentation/RealityKit/objectcapturesession/isautocaptureenabled.md",
-      "hash": "a4f93225b2698261663c84a7499ff5d2a07e1204ed08d2e761b2d1ad746aee92"
+      "hash": "39a783376732027d7fc07df51766cdbda6e7ce0c23a361ef394b05ce8a7a3ba1"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/objectcapturesession/ispaused.json": {
       "file_path": "documentation/RealityKit/objectcapturesession/ispaused.md",
-      "hash": "e8cd41f036564d8e7bf8a33469af471958305ab57940a1a61bc3211fb228576d"
+      "hash": "28236885d4e11c5ddb4511997002a2498c24d859c67bd7bf2195ffb0421a1686"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/objectcapturesession/ispausedupdates.json": {
       "file_path": "documentation/RealityKit/objectcapturesession/ispausedupdates.md",
-      "hash": "7ec09e5050a304224385c0c70b0280d9b5b95552f2463ee146e0dd164e5e64ea"
+      "hash": "0769650f890bec69c9570c467766402cb90673edf18e8bff10122d91b5c12808"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/objectcapturesession/issupported.json": {
       "file_path": "documentation/RealityKit/objectcapturesession/issupported.md",
@@ -42190,59 +42190,59 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/objectcapturesession/maximumnumberofinputimages.json": {
       "file_path": "documentation/RealityKit/objectcapturesession/maximumnumberofinputimages.md",
-      "hash": "d1930300fd0b22ed6abf0cfd84ea3a568518092694292f2e5255bfdac103ae99"
+      "hash": "5a93698a6270a7c9188cb131869e6c54bf0c787bfa9003c554ac67c2659ab98c"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/objectcapturesession/numberofshotstaken.json": {
       "file_path": "documentation/RealityKit/objectcapturesession/numberofshotstaken.md",
-      "hash": "01000422c8942a1c41f9461f2da43dd998c282a7b803aa2a147d14f131c769cc"
+      "hash": "6a21fb33dd732caf63c8575ce270629a1ce2694ff9fe6420f1e88bccfce01c8e"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/objectcapturesession/numberofshotstakenupdates.json": {
       "file_path": "documentation/RealityKit/objectcapturesession/numberofshotstakenupdates.md",
-      "hash": "ba63c3a119b403285ab2472a95b8bf309524052cbba0d0250efb5218631d91ff"
+      "hash": "90ae53b2c9f045beb004606e8ccc1f5fb5f57adcfbfc5c7b24b216e2e2f7b2d3"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/objectcapturesession/pause().json": {
       "file_path": "documentation/RealityKit/objectcapturesession/pause().md",
-      "hash": "d22adde6a1d4b542cd1e01eaf79b4003d3bc387f5a0da78ec5ed4c6c9b85f735"
+      "hash": "3ae5439a1a20f2cbd34fbdce28bf24d6671f0f7a4fea977a4d5349433c2f2b48"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/objectcapturesession/requestimagecapture().json": {
       "file_path": "documentation/RealityKit/objectcapturesession/requestimagecapture().md",
-      "hash": "eb650da6947286da77c0d2afcc4cb9c8b51ae7127545d3ff3c5936a41eefa8d4"
+      "hash": "0ce8e1e842993517ff42408161c0cf9bce9eef8d368cd53b1fe37461e34d37f8"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/objectcapturesession/resetdetection().json": {
       "file_path": "documentation/RealityKit/objectcapturesession/resetdetection().md",
-      "hash": "d037b1760ef9a4d117cdc3f457e813194e674402e54833887a47d1013133f263"
+      "hash": "d7826f057be55e5db546d7767efb655965c7a901786dff58a29323d4fb36198a"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/objectcapturesession/resume().json": {
       "file_path": "documentation/RealityKit/objectcapturesession/resume().md",
-      "hash": "1b5219690a207ad9c9cc99ba15a0596378ac446ef33734c9494ac748c49c2a6e"
+      "hash": "18b796e3313e43455282cd7102f26f8c7cfe9288091c5629ec46299f627fe5ad"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/objectcapturesession/shouldplayhaptics.json": {
       "file_path": "documentation/RealityKit/objectcapturesession/shouldplayhaptics.md",
-      "hash": "5e58b0b90ca15091cbc771039dabe8dcbd011b025e71c45052d92712bc224dc7"
+      "hash": "35af850d57652bd02ddafdd3df3abadeb451b619d0f346cac8f4049102cfbf18"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/objectcapturesession/start(imagesdirectory:configuration:).json": {
       "file_path": "documentation/RealityKit/objectcapturesession/start(imagesdirectory,configuration).md",
-      "hash": "f5d59277a1fe679f702dd5959d79c0242344dad55abf6ebebaba87c0c552d02e"
+      "hash": "378baa209e2d00968894565e63d95d32a4f3f2da9e9f9cdf92fb83fb60a9358f"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/objectcapturesession/startcapturing().json": {
       "file_path": "documentation/RealityKit/objectcapturesession/startcapturing().md",
-      "hash": "e8e3a7490f4ce43d3c926b8adbc06e13f14c02e52436362f82e010c321e61958"
+      "hash": "3686bec66e617b6ce18abe3118dafc18cb5285d0c2b8103d0f7a74aa790fa5f0"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/objectcapturesession/startdetecting().json": {
       "file_path": "documentation/RealityKit/objectcapturesession/startdetecting().md",
-      "hash": "c0641ecb358efa6c89bd46183f9f708c67f07b05b2c83c7e697af5e41b1be868"
+      "hash": "8123f73ad5e19a07f48ba66421d5472da76a817b8c3e9d96a2bc91a9e30515aa"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/objectcapturesession/state.json": {
       "file_path": "documentation/RealityKit/objectcapturesession/state.md",
-      "hash": "25ea810318ff279e46b0e5b0cce91d34e6e935e77c8e44da3cb3f2e1c8d50452"
+      "hash": "5ddff11187fef12c48688f814248825ee3b9c328365d85f69b3173cc1010ff12"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/objectcapturesession/stateupdates.json": {
       "file_path": "documentation/RealityKit/objectcapturesession/stateupdates.md",
-      "hash": "cc28ea119c424873196215faaf392f1fb2a5e6dd416938551da1f5ccfee6f783"
+      "hash": "4046f48aa3f2b8e06d7ceb3ee115c3d12cc08b261bc3f7bd72cd054d262466ad"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/objectcapturesession/tracking.json": {
       "file_path": "documentation/RealityKit/objectcapturesession/tracking.md",
-      "hash": "5f8b40691bbef49b368d7aa4d3a417a74b5f9cc72d2769beda5ec9e66dbc1946"
+      "hash": "ac40fbb489ac9b4589066c0f69dfecda85d708ab639d5e31e3165f4425879d6f"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/objectcapturesession/tracking/limited(reason:).json": {
       "file_path": "documentation/RealityKit/objectcapturesession/tracking/limited(reason).md",
@@ -42278,7 +42278,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/objectcapturesession/updates.json": {
       "file_path": "documentation/RealityKit/objectcapturesession/updates.md",
-      "hash": "979394cc52507c25eddd0fb4ab762e5b4857c36eea417e8550bc1d5a5daca582"
+      "hash": "eac2dbe965c9ee5060f781cc14ce82d3788311478cda1710ed1caf4ae8885a37"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/objectcapturesession/updates/iterator.json": {
       "file_path": "documentation/RealityKit/objectcapturesession/updates/iterator.md",
@@ -42286,11 +42286,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/objectcapturesession/usercompletedscanpass.json": {
       "file_path": "documentation/RealityKit/objectcapturesession/usercompletedscanpass.md",
-      "hash": "febbcafd227200f86498d0f506b01dd4856119ab8aff7b676ec0bc5773b52c29"
+      "hash": "d8bbba47466c5e2fd024057e553aa39e9d11b825372f51bd37fecf0c7a5b6ad0"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/objectcapturesession/usercompletedscanpassupdates.json": {
       "file_path": "documentation/RealityKit/objectcapturesession/usercompletedscanpassupdates.md",
-      "hash": "8129b7b4f5690fb6c7e312e3bee4808464820e2a822bc70ae824347aa8c90d61"
+      "hash": "a86eb3c461945b13f3d1df918ab3b8a177809c0c033e1a1559b7ea4e45888be7"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/objectcaptureview.json": {
       "file_path": "documentation/RealityKit/objectcaptureview.md",
@@ -43210,19 +43210,19 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysample.json": {
       "file_path": "documentation/RealityKit/photogrammetrysample.md",
-      "hash": "1541fa3841220a4b5bc6b6bd228d6a01717e83a6e235f4a5613902e5ab412430"
+      "hash": "25443d5a7f9f9f300f3356dbbf9162f27bb8345bfd34892e645a018d9f0ad5a4"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysample/boundingbox.json": {
       "file_path": "documentation/RealityKit/photogrammetrysample/boundingbox.md",
-      "hash": "3b8924574d74039df22c5a101808ef8a91bf304309e98f0252e67e048183340f"
+      "hash": "19383660558c79953f36771e7988413ed0b7d0221f36af54e44c4810a85dbccf"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysample/camera-swift.property.json": {
       "file_path": "documentation/RealityKit/photogrammetrysample/camera-swift.property.md",
-      "hash": "2dc7b06f5f8b2950d7079a656629da4f1282dbf868cd443c2d4bdcb5ae16c45e"
+      "hash": "e81af626616412bf9380a1913b49c5a5796d6d456cedc851f63e6fc372e952a3"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysample/camera-swift.struct.json": {
       "file_path": "documentation/RealityKit/photogrammetrysample/camera-swift.struct.md",
-      "hash": "dfafa507cd8c5a26ffbf02ed5d846afceabcb5e3baaca81ac3c35ed241884c5b"
+      "hash": "702ba827e7ee2b2376d46cc348d9812f59bf759c38197a4432f88b380aeefef6"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysample/camera-swift.struct/calibrationdata.json": {
       "file_path": "documentation/RealityKit/photogrammetrysample/camera-swift.struct/calibrationdata.md",
@@ -43242,27 +43242,27 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysample/capturetime.json": {
       "file_path": "documentation/RealityKit/photogrammetrysample/capturetime.md",
-      "hash": "d35eaf3ccff92e9ed96e48c5b9de95f140b2493ec8e118f360012569a0a2e682"
+      "hash": "ec677329168caf4148160a3b4d7b2f681721141ec70370433c608bc8065eb1ee"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysample/depthconfidencemap.json": {
       "file_path": "documentation/RealityKit/photogrammetrysample/depthconfidencemap.md",
-      "hash": "d6507813f5c3bdb1c15516d84adc15e39f5c2cd75dcb9ff6f04331087c41be1d"
+      "hash": "e41247f8b7e8d119f3bebcf21d959868590f735aa725b81a19118b76b524d51b"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysample/depthdatamap.json": {
       "file_path": "documentation/RealityKit/photogrammetrysample/depthdatamap.md",
-      "hash": "143900ed471d70a2efbe508a74d07f3fd9cfa732f7a7ac299d4b66a88335c46d"
+      "hash": "9eb6096f492d597cd72b65e2a1fe8854a07a9d29e2ccacce7fcd90b764421155"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysample/gravity.json": {
       "file_path": "documentation/RealityKit/photogrammetrysample/gravity.md",
-      "hash": "5200d4f43394e3d2035f3a82d8072bcd56ad50fac71f46ade6e8c2c31b544a48"
+      "hash": "c5b3deeb4fe84860947333e3c4d5a90774be7ebd851f6c40b0930f43f846a9f9"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysample/id.json": {
       "file_path": "documentation/RealityKit/photogrammetrysample/id.md",
-      "hash": "b9d23a3b31ce329775d54402861b4b0466b95743e07ee0f594a2aaabc9adcc3c"
+      "hash": "0721487f5b9f222015bd4be6b99d9caf20c59d863cb8785f5c13bf40a97b0664"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysample/image.json": {
       "file_path": "documentation/RealityKit/photogrammetrysample/image.md",
-      "hash": "5cd5e20b568e614343fd1e8404e804880bd6122a73a4215ada803c5a00dd1ca4"
+      "hash": "99ab145656eec0c369e297890d77c22e75ceffb9a39779ede3defb6ad37e05f3"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysample/init(contentsof:)-41l8i.json": {
       "file_path": "documentation/RealityKit/photogrammetrysample/init(contentsof)-41l8i.md",
@@ -43270,39 +43270,39 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysample/init(contentsof:).json": {
       "file_path": "documentation/RealityKit/photogrammetrysample/init(contentsof).md",
-      "hash": "717d52877e4c752cd7df2232b52ee2bf56cf264700c51292c80b56bd82f4c1c7"
+      "hash": "d98acb07b2b220541e0a282e19d22d3925eeb509664b0967486a078ce4c3f770"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysample/init(id:image:).json": {
       "file_path": "documentation/RealityKit/photogrammetrysample/init(id,image).md",
-      "hash": "40f3223074c26116b19630d2e3a124ac52537a0004c923e5c8fd05b5d73c33c7"
+      "hash": "da5cdb0a0b6de6aee4d6ce58bdd0d9414d7a9e15bd7f6c0d02453262fdf29f7f"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysample/metadata.json": {
       "file_path": "documentation/RealityKit/photogrammetrysample/metadata.md",
-      "hash": "f2025d4a1dcf21c393a5029a809e6eb1e95a288902149c29355fec9615b7e487"
+      "hash": "6d9c85629e738178540fc61c7bf78fecacff7f3d5ce582ec6d9476dc07f15418"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysample/objectmask.json": {
       "file_path": "documentation/RealityKit/photogrammetrysample/objectmask.md",
-      "hash": "8f2d482e1498942db4d7e63bce4cfecf344bb5dda90fcdc0f2ec45d4a0d73525"
+      "hash": "64c99aeb43f176d4ac7f9e6e74a48e904c889f12d2d8f49e1a6579e9aa9da174"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysample/orientation.json": {
       "file_path": "documentation/RealityKit/photogrammetrysample/orientation.md",
-      "hash": "2fe15767f2fc24f0cdd99664fb4f719937567347e0a5d5102ffde75054debc3d"
+      "hash": "10c411e4c14d692c1fe7a781f1646ef0622d3f6ce80ec4c70e433d5381093a07"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysample/scanpassid.json": {
       "file_path": "documentation/RealityKit/photogrammetrysample/scanpassid.md",
-      "hash": "7cbf610e4abba64f6be56aea7508fa83c1c51232a13201260b022947fa8dd287"
+      "hash": "89dd0ca3f100b051443df9b4df293b53712462351befe338231d369a101c3b80"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysample/sessionid.json": {
       "file_path": "documentation/RealityKit/photogrammetrysample/sessionid.md",
-      "hash": "604685fe3b9084a5761233f8918651be13926d20aeda132cc8833de0a2ea65f0"
+      "hash": "28193d97f9936b2371d66ca14c1710fad7e1d51fae883ffd00d2ff694e6eb006"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysession.json": {
       "file_path": "documentation/RealityKit/photogrammetrysession.md",
-      "hash": "5f8ee6d9831c0cb93c02dfd40e3fd02380426c7c94c3feba1e36639530027ef6"
+      "hash": "77866fb02c90eede6109eefd9ab1b61e1c2c82423c0adcc19c74c41d74bda106"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysession/activerequests.json": {
       "file_path": "documentation/RealityKit/photogrammetrysession/activerequests.md",
-      "hash": "279128aa302606ea0fb8fba45b9506edd263a6532e73568742237e20f25d4884"
+      "hash": "dda9d866f43866f7368fbde89ff4f1164a34cb0178eac5e8b988bd25b3bd2560"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysession/cancel().json": {
       "file_path": "documentation/RealityKit/photogrammetrysession/cancel().md",
@@ -43314,7 +43314,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysession/configuration-swift.struct.json": {
       "file_path": "documentation/RealityKit/photogrammetrysession/configuration-swift.struct.md",
-      "hash": "2ea418556c122ec6e4c766d1e74ccfc4758594e09e9d192c554e94b281bf8564"
+      "hash": "bf0ef094fd4697215e5efef29f7739421bf106c1cd10c3d7d27ae818813a8332"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysession/configuration-swift.struct/checkpointdirectory.json": {
       "file_path": "documentation/RealityKit/photogrammetrysession/configuration-swift.struct/checkpointdirectory.md",
@@ -43322,11 +43322,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysession/configuration-swift.struct/customdetailspecification-swift.property.json": {
       "file_path": "documentation/RealityKit/photogrammetrysession/configuration-swift.struct/customdetailspecification-swift.property.md",
-      "hash": "592682c4438fe568f5235331b60a232c9ec14a353ae9f579f8ab7ff55d682c6f"
+      "hash": "2e761ee802b48ac18a91363d56f7e1d9c6f09e27b9a2bfc5c50c3d696c571e31"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysession/configuration-swift.struct/customdetailspecification-swift.struct.json": {
       "file_path": "documentation/RealityKit/photogrammetrysession/configuration-swift.struct/customdetailspecification-swift.struct.md",
-      "hash": "410106ca1bcf3346438f1967c446bd413c4242c43d855c2c28df6a4ce6665349"
+      "hash": "a16046f515668764f94eb85e6d50504a630899b54e50c8adb9f4ee7af0faec7f"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysession/configuration-swift.struct/customdetailspecification-swift.struct/init().json": {
       "file_path": "documentation/RealityKit/photogrammetrysession/configuration-swift.struct/customdetailspecification-swift.struct/init().md",
@@ -43430,23 +43430,23 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysession/configuration-swift.struct/ignoreboundingbox.json": {
       "file_path": "documentation/RealityKit/photogrammetrysession/configuration-swift.struct/ignoreboundingbox.md",
-      "hash": "9e2b89e35cc8d558c3f1995f25b5771c54110793513ca53dc77ea7dc6ded9afc"
+      "hash": "cf0775c917af27bdf1ff62b91240037506297bb8a2821dbbac365e3c6f85714f"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysession/configuration-swift.struct/init().json": {
       "file_path": "documentation/RealityKit/photogrammetrysession/configuration-swift.struct/init().md",
-      "hash": "90219b23c528b6d5260fc5dd6c5ef0dbaf580851742d5e4e79fc0d71365921c2"
+      "hash": "43e3ff4280381d89e315eda7858b7c2971f1ff88ff94b22c402dbbc9482704d4"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysession/configuration-swift.struct/init(checkpointdirectory:).json": {
       "file_path": "documentation/RealityKit/photogrammetrysession/configuration-swift.struct/init(checkpointdirectory).md",
-      "hash": "f464bbddd47232687292ab4b20cb3b0a66cdc309ab1d22ad78ebb1d38307c56d"
+      "hash": "f0838bb455df70072a4d3d75ca087d7fd96a5d7e6bdd8c0644a83808959279ef"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysession/configuration-swift.struct/isobjectmaskingenabled.json": {
       "file_path": "documentation/RealityKit/photogrammetrysession/configuration-swift.struct/isobjectmaskingenabled.md",
-      "hash": "4570a739b4691c00c025eb9e510739975f16446400507f11e71f1e6d1747013d"
+      "hash": "b3245bbfa6e260199824e8e95d6ce6454c91dd3f3b6e5a47196fd70f7fb74179"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysession/configuration-swift.struct/meshprimitive-swift.enum.json": {
       "file_path": "documentation/RealityKit/photogrammetrysession/configuration-swift.struct/meshprimitive-swift.enum.md",
-      "hash": "824ac734641ef8c311557ea34d09cd703dafbf310050ac79ddab3e6161b9b163"
+      "hash": "5b3c590c5ec74ab862803984c21456929c118a69d0acf6fa2aefab92901206b3"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysession/configuration-swift.struct/meshprimitive-swift.enum/quad.json": {
       "file_path": "documentation/RealityKit/photogrammetrysession/configuration-swift.struct/meshprimitive-swift.enum/quad.md",
@@ -43458,7 +43458,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysession/configuration-swift.struct/meshprimitive-swift.property.json": {
       "file_path": "documentation/RealityKit/photogrammetrysession/configuration-swift.struct/meshprimitive-swift.property.md",
-      "hash": "7b48b874eb0782352ebd4b89e927727e7dcbba45330f51b8b813cc8a55ec398f"
+      "hash": "b7b21419b869a37d622c8dbeace8319df2ae6011eb97a7e55530c6cf572232d9"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysession/configuration-swift.struct/sampleordering-swift.enum.json": {
       "file_path": "documentation/RealityKit/photogrammetrysession/configuration-swift.struct/sampleordering-swift.enum.md",
@@ -43510,7 +43510,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysession/isprocessing.json": {
       "file_path": "documentation/RealityKit/photogrammetrysession/isprocessing.md",
-      "hash": "8cace5995bf62af277800f4f1544ec5db2295f56f08819c2ca936d88706283d6"
+      "hash": "578d2bfd0bef92001c814103c5197157ef7f8ae3763f791301ff850de46ab4d6"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysession/issupported.json": {
       "file_path": "documentation/RealityKit/photogrammetrysession/issupported.md",
@@ -43518,7 +43518,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysession/limits-swift.struct.json": {
       "file_path": "documentation/RealityKit/photogrammetrysession/limits-swift.struct.md",
-      "hash": "1c1eaa4d24b3c73a0382f219ce13b3e9d84a40046af353aaa69f3b963c80b20e"
+      "hash": "bd5bc038be232a5a38b4bb758c4c5ab92ac17151dc3d271149631436dcc43fdd"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysession/limits-swift.struct/maximuminputimagedimension.json": {
       "file_path": "documentation/RealityKit/photogrammetrysession/limits-swift.struct/maximuminputimagedimension.md",
@@ -43530,11 +43530,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysession/limits-swift.type.property.json": {
       "file_path": "documentation/RealityKit/photogrammetrysession/limits-swift.type.property.md",
-      "hash": "9bbbc763c34b2a175a9a1ff3bb90061b55be33805d0bf824a5142783530f2160"
+      "hash": "7f5103ef8c74c0dfab2b60dc388b769a6c796ad14c5505471b473169db5d2448"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysession/output.json": {
       "file_path": "documentation/RealityKit/photogrammetrysession/output.md",
-      "hash": "e235c48f18c2c6d563bf7b376e4c1e7af668d9922846ab6e9592ad280f574841"
+      "hash": "998d2df1139f88976c73a50ae024ff85592862a8ff0e69e5c760e24f1bb4dae1"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysession/output/automaticdownsampling.json": {
       "file_path": "documentation/RealityKit/photogrammetrysession/output/automaticdownsampling.md",
@@ -43542,7 +43542,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysession/output/inputcomplete.json": {
       "file_path": "documentation/RealityKit/photogrammetrysession/output/inputcomplete.md",
-      "hash": "3b616f323ce1d7cc9125805f6ad33868a7e5d0a8be75582120d99b21e88e91c9"
+      "hash": "87a84796ae851017ca7feae7f60e379afb8c3cb5bd17b4459fc3ab2a0ab1b0e1"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysession/output/invalidsample(id:reason:).json": {
       "file_path": "documentation/RealityKit/photogrammetrysession/output/invalidsample(id,reason).md",
@@ -43554,15 +43554,15 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysession/output/processingcancelled.json": {
       "file_path": "documentation/RealityKit/photogrammetrysession/output/processingcancelled.md",
-      "hash": "d79c695c6bba369291053b8e11bae061b0b97f5d5022ed079c97e555c188195c"
+      "hash": "3749020088212126e189c923991ad143582edb16bf80f91c6ad14ee86c8eaafb"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysession/output/processingcomplete.json": {
       "file_path": "documentation/RealityKit/photogrammetrysession/output/processingcomplete.md",
-      "hash": "27abfa89b4d0d7743e382f5f3e06a7567b8d6f72b4eda89eaa589cf7fc557dd9"
+      "hash": "12cb811d5ce3166ddfde4cd2e8b57ba3b1961134a574e4fca2877a03a2f45aa6"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysession/output/processingstage.json": {
       "file_path": "documentation/RealityKit/photogrammetrysession/output/processingstage.md",
-      "hash": "985433f4e3c8ac88e6446f00bf54627ea321ed6a52bd45e75c4e2eb50bbbd41e"
+      "hash": "547e883b80f5b17a421d2935667b9b79ab40108fcf6ecac894bf12ea040e2720"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysession/output/processingstage/imagealignment.json": {
       "file_path": "documentation/RealityKit/photogrammetrysession/output/processingstage/imagealignment.md",
@@ -43590,7 +43590,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysession/output/progressinfo.json": {
       "file_path": "documentation/RealityKit/photogrammetrysession/output/progressinfo.md",
-      "hash": "251736524cf98dd8769cbb4840d3e79c47e0139e1429d4e214de3b4269ecffa2"
+      "hash": "df7b2f227b0dc70c27d317fd4c8da6a8ddd9e5bed3c87ad8a13bb55e79e1d941"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysession/output/progressinfo/estimatedremainingtime.json": {
       "file_path": "documentation/RealityKit/photogrammetrysession/output/progressinfo/estimatedremainingtime.md",
@@ -43602,19 +43602,19 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysession/output/requestcomplete(_:_:).json": {
       "file_path": "documentation/RealityKit/photogrammetrysession/output/requestcomplete(_,_).md",
-      "hash": "11ab1007afad3dd24ec8b53a645ea6dd8a4635ea26f0a2ec9c56fa3059a6d69a"
+      "hash": "eb7534006783679ac5d4fc44aa931fbf899312bbeb27fc8134340f616d3bf4f7"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysession/output/requesterror(_:_:).json": {
       "file_path": "documentation/RealityKit/photogrammetrysession/output/requesterror(_,_).md",
-      "hash": "21814604771167abc52bda046973fd09a5b7c6e0e03b8230c6d4828009c1819a"
+      "hash": "26152e87998b63d3bf4721c83212fa05c60ea6016b8499af185ec5a94d37d805"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysession/output/requestprogress(_:fractioncomplete:).json": {
       "file_path": "documentation/RealityKit/photogrammetrysession/output/requestprogress(_,fractioncomplete).md",
-      "hash": "836c9b628edd56243b9fe227d2714bc767de0c042ea683ef2de406ea1cd02792"
+      "hash": "c6468265215a4be145c4b31712369abc49fa6de4f9bd934b7338d6861c12308c"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysession/output/requestprogressinfo(_:_:).json": {
       "file_path": "documentation/RealityKit/photogrammetrysession/output/requestprogressinfo(_,_).md",
-      "hash": "af12d12bc76002335805d91688883fa83b2f5c606e857e3a807580400a430c53"
+      "hash": "df9f57547f402562d56a9a808a68109541bd56654c8c58e29cefaad0726bd54e"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysession/output/skippedsample(id:).json": {
       "file_path": "documentation/RealityKit/photogrammetrysession/output/skippedsample(id).md",
@@ -43622,23 +43622,23 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysession/output/stitchingincomplete.json": {
       "file_path": "documentation/RealityKit/photogrammetrysession/output/stitchingincomplete.md",
-      "hash": "7484409ef526cbfac74872a07a65cf9557dd426f805e5d4d7106ae8facc9f98d"
+      "hash": "eaa1f6101f3166abe677201d8c1bfbfd80279d1f842cdd5802c6eded52097bbb"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysession/outputs-swift.property.json": {
       "file_path": "documentation/RealityKit/photogrammetrysession/outputs-swift.property.md",
-      "hash": "5eabdbce3c7a72030c1fc44f5f2f282b2faa1b1a5ad9c2704d8f9bc3d60ba0a0"
+      "hash": "4d7a7dc72dd795a81573d652b8178f9ce1cf453bb584910f5f85f6c8a7bd8887"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysession/outputs-swift.struct.json": {
       "file_path": "documentation/RealityKit/photogrammetrysession/outputs-swift.struct.md",
-      "hash": "af933b0f9d494f3cb620acb955c25abd516214d5eaa65f89d6c3b34a2b27d2db"
+      "hash": "cc98660102ab78f45a5a80f180486899c93fdf36ee21551521eadca099472742"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysession/outputs-swift.struct/element.json": {
       "file_path": "documentation/RealityKit/photogrammetrysession/outputs-swift.struct/element.md",
-      "hash": "580823706fed3f279a1561df6e01b7a89ad686394a6981c252bca4ce71b16ffb"
+      "hash": "8f1a8d9bd6018d9c10a15ac383b720ff4f5f17c07ec38a2c56707cc9144556e0"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysession/outputs-swift.struct/iterator.json": {
       "file_path": "documentation/RealityKit/photogrammetrysession/outputs-swift.struct/iterator.md",
-      "hash": "6d41395c1a75d0087d85e48d3ecaaa9580782d0bcb6329a526def969ba1010fd"
+      "hash": "3cf26d67c01fc7296d7559226b16184e141b73d24e923e40036c87689e5f86c7"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysession/outputs-swift.struct/makeasynciterator().json": {
       "file_path": "documentation/RealityKit/photogrammetrysession/outputs-swift.struct/makeasynciterator().md",
@@ -43706,63 +43706,63 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysession/request.json": {
       "file_path": "documentation/RealityKit/photogrammetrysession/request.md",
-      "hash": "8a25457325bb23b4ece7d96adb779bb4660c0ce92fcb7212b8f4524d75237cbe"
+      "hash": "22f79ba6df9fc586222dc7da9725b80afacde5bb17e6700f9d7570abdb4e4a66"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysession/request/bounds.json": {
       "file_path": "documentation/RealityKit/photogrammetrysession/request/bounds.md",
-      "hash": "22250ed4d92864cd9994497a3fe00567aa5849eafc956a797ae3a280af435b96"
+      "hash": "f626804fef3c1e6aacd29f614ab0fc7294763f99fe161d15d6fd6affd1cca980"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysession/request/detail.json": {
       "file_path": "documentation/RealityKit/photogrammetrysession/request/detail.md",
-      "hash": "de1fb2e16c81cb696a1b0f2e55f8a06576ccbf6cfe3defd1aa92a7e586aaaede"
+      "hash": "85f4b0c8acf68798fb6ee797d3a7712aecd3273ff838f3f75742d068f76a7c80"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysession/request/detail/custom.json": {
       "file_path": "documentation/RealityKit/photogrammetrysession/request/detail/custom.md",
-      "hash": "a62cbcfb70c0ff7ef1229cd4762b596d923942ff90cdccd7fd9ad7894004c250"
+      "hash": "0fb830d252525051d6ea1a609a60d65b5074bd163fce877e725fdf86d5f40f51"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysession/request/detail/full.json": {
       "file_path": "documentation/RealityKit/photogrammetrysession/request/detail/full.md",
-      "hash": "55ef9c7245e93146fcbc7dca3b793aa1c835e69d1d1493f121320f39ef425de6"
+      "hash": "f1d9f4d3389208eeacb048813419495f6405c12685ff2e6f0d1b4d56f0802b7f"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysession/request/detail/medium.json": {
       "file_path": "documentation/RealityKit/photogrammetrysession/request/detail/medium.md",
-      "hash": "3d6c63b16c7f539e4c319567ad82a709528879ff4622d31176a5059d541cde87"
+      "hash": "1954685c647c5b27d4ef63ba680d3e76b21135f97f4983752eeab51793867288"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysession/request/detail/preview.json": {
       "file_path": "documentation/RealityKit/photogrammetrysession/request/detail/preview.md",
-      "hash": "c867066367d0fdb956df5d4b82bb0f4813a3e73bde994de0262b0312c368b07b"
+      "hash": "3495e70203eaa0c72486a259d7bd8fb491d3704ca78dda6f4c0a23054f16b598"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysession/request/detail/raw.json": {
       "file_path": "documentation/RealityKit/photogrammetrysession/request/detail/raw.md",
-      "hash": "9e8bdec2588ece47d6327800addf821a0ee0576b1fbbd0828caecc5595618390"
+      "hash": "74ace466299b5d450ba3ea90d903c936719f478b6fa0312102ca20849ea22d25"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysession/request/detail/reduced.json": {
       "file_path": "documentation/RealityKit/photogrammetrysession/request/detail/reduced.md",
-      "hash": "fb802788a27fbc36128b57465300abbb8edb1ab36191084f0abdd86725a71cc4"
+      "hash": "e9e38f8fe4c661aade2513aabd694acc7deefad4a8d48bb543cf1afefcf699c9"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysession/request/geometry.json": {
       "file_path": "documentation/RealityKit/photogrammetrysession/request/geometry.md",
-      "hash": "de23dea490bde5856e9aaa75321c7ec87815b01a5b96be2bdfd2e82e72e73668"
+      "hash": "88f0696f76de81e956b47fc11fffb19bab873f5fce38d37afda8eb9fd69e8c53"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysession/request/geometry/bounds.json": {
       "file_path": "documentation/RealityKit/photogrammetrysession/request/geometry/bounds.md",
-      "hash": "ff1606d294c41059e11763a11efff8363c8ec88a13357598bdd81d21aa2d54d4"
+      "hash": "7e0846fdd7feed58e71b5dbc94dde31199413008bf34642239ace73eadf6f41d"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysession/request/geometry/init(bounds:transform:).json": {
       "file_path": "documentation/RealityKit/photogrammetrysession/request/geometry/init(bounds,transform).md",
-      "hash": "2ca52d9ef0c598130502eb76738f087e8c966fe35b4032428f51e608deca46d8"
+      "hash": "f0f95f381473158dc793966ab73bca034bd024b48e1eb7788ed7a57ca7267d65"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysession/request/geometry/init(orientedbounds:transform:).json": {
       "file_path": "documentation/RealityKit/photogrammetrysession/request/geometry/init(orientedbounds,transform).md",
-      "hash": "279ed66cc0db47ea8ab7377c760bebc182adbdc590c58b8ec27d9731968333be"
+      "hash": "51db86ad93312e351296f6633f88bb23921629bad16af07565d1c0a40d3bd08d"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysession/request/geometry/orientedbounds.json": {
       "file_path": "documentation/RealityKit/photogrammetrysession/request/geometry/orientedbounds.md",
-      "hash": "df6ee49ca32323eb38d3730cf7535eb6270e3afc89c333f25d3883afdc02e176"
+      "hash": "1ad4390e4ba448c72161585826f34f26665e61c3c57d0dfa4d7c3ca915248fe3"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysession/request/geometry/transform.json": {
       "file_path": "documentation/RealityKit/photogrammetrysession/request/geometry/transform.md",
-      "hash": "8e82fcc36c7f4fc8208f27087018659b47c396215769f0d85f8b3506e54b9e28"
+      "hash": "7a54ad3ce50b102c47b3126f66ceb5d514d44e501a0ed5097d6241b4bf960953"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysession/request/init(modelfile:).json": {
       "file_path": "documentation/RealityKit/photogrammetrysession/request/init(modelfile).md",
@@ -43770,43 +43770,43 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysession/request/modelentity(detail:geometry:).json": {
       "file_path": "documentation/RealityKit/photogrammetrysession/request/modelentity(detail,geometry).md",
-      "hash": "c1521c6bd0795d3c37e2f5ea44e4879ec720bb861f896c31d57cd2b127379655"
+      "hash": "a77c77a7d61208b5bf542fe1740cba87925981224c008d5f45576a0eee04f1e5"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysession/request/modelfile(url:detail:geometry:).json": {
       "file_path": "documentation/RealityKit/photogrammetrysession/request/modelfile(url,detail,geometry).md",
-      "hash": "0b076666977b52746847c64e51a1093e223d9c8e904e2699f1b53bb7cd9f2ea7"
+      "hash": "3100640aa4e4be64f249c7abc1c51823ec92c719c50afbbd5f07e479df32966c"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysession/request/pointcloud.json": {
       "file_path": "documentation/RealityKit/photogrammetrysession/request/pointcloud.md",
-      "hash": "f117a49ba3ad3a56c9bb78f75f0971e27846d6bff240d5d34069819fd6c37810"
+      "hash": "6da4c889c1ad29814ca11c1349a0057e0f8c41dd90fb62acbc5407ae2961f703"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysession/request/poses.json": {
       "file_path": "documentation/RealityKit/photogrammetrysession/request/poses.md",
-      "hash": "4248f66c81582c951ab2913c3dc2713a337c0a03e07bc68ac2761d4f760047c7"
+      "hash": "2ddc7bc20e4f59e2217233b385d558fbd61619529b59de410c77dec85247abc3"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysession/result.json": {
       "file_path": "documentation/RealityKit/photogrammetrysession/result.md",
-      "hash": "e6bdc701c08f256bff8e4a7d9c2617be7c88d94af7ce0aed4ff883160d387fa6"
+      "hash": "b8f333c12edd4da31207bf8bf2a698cc114342aba5237218215b88cb9717af64"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysession/result/bounds(_:).json": {
       "file_path": "documentation/RealityKit/photogrammetrysession/result/bounds(_).md",
-      "hash": "2e0574ef65e3ea53ff328c5a28a942022b35a9c277af854e75cac89bc8c37d90"
+      "hash": "9f3115dbbb47400cebd2b4dbfff834f110cac176ddf341793564bf478d5d6c30"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysession/result/modelentity(_:).json": {
       "file_path": "documentation/RealityKit/photogrammetrysession/result/modelentity(_).md",
-      "hash": "6abab29a7537a50f1ff5f10657097a44df00dc6ecb8fee7fa062a037d7f81088"
+      "hash": "a3cbe86d361b600dfab637f3756d9e1aec5afb99a80f3894c1b1d9b8f76684e9"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysession/result/modelfile(_:).json": {
       "file_path": "documentation/RealityKit/photogrammetrysession/result/modelfile(_).md",
-      "hash": "10800a711af591e9a9659137b4c219fae06362cbbd4a355ffdabde589a1c070d"
+      "hash": "af81c1c7fd2d614aed6f2785cd0fdc91cb5630f6a847a7efd8cf29d32f6c7f2a"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysession/result/pointcloud(_:).json": {
       "file_path": "documentation/RealityKit/photogrammetrysession/result/pointcloud(_).md",
-      "hash": "c8fef1c7d81493e74b4dc4ee160f50c8144d0e485ce4114eba769e5cdc573e24"
+      "hash": "966aef7eddea976627e0b20ffe24055e969818d4dda9cf0c7d8bba3b9a2261c8"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/photogrammetrysession/result/poses(_:).json": {
       "file_path": "documentation/RealityKit/photogrammetrysession/result/poses(_).md",
-      "hash": "96aa355feaa55305348f9dd2cafaa0d0dff24bc735ce69f9b51ac578a59ce569"
+      "hash": "3a43e45d136b4cc2dca05015589228ee5d3184306b5c4f52ec114bec2df1ea46"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/physicallybaseddecalcomponent.json": {
       "file_path": "documentation/RealityKit/physicallybaseddecalcomponent.md",
@@ -45230,11 +45230,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/portalcomponent.json": {
       "file_path": "documentation/RealityKit/portalcomponent.md",
-      "hash": "eecaa361895da1ad24efcaf380df990cb91ca8e08765dd9ce0a4ac733cf1757e"
+      "hash": "4d9165109930e932c54087150d1ac4d44b2d4e17256beb539e5b048020a03be7"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/portalcomponent/boundarymode.json": {
       "file_path": "documentation/RealityKit/portalcomponent/boundarymode.md",
-      "hash": "11060506a99e8d1e6b42f61d9768387752706855c82cbcc10c774ee7f49d4327"
+      "hash": "f2be9f8254142c666dcfef70ca5976f37f4b0f90ab75d5af3c1672133e033958"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/portalcomponent/boundarymode/clippingandcrossing.json": {
       "file_path": "documentation/RealityKit/portalcomponent/boundarymode/clippingandcrossing.md",
@@ -45254,7 +45254,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/portalcomponent/boundarystyle.json": {
       "file_path": "documentation/RealityKit/portalcomponent/boundarystyle.md",
-      "hash": "194d9825294346f81ead45538f3bc6b8b927df1d3b8e7fc7d4aa27ab8f7ca7a6"
+      "hash": "3623c5f98de7c8aa15d24237e1151e032c2012d060a6bf57dc7e139ca9fa2c0b"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/portalcomponent/boundarystyle/enclosingbox(depth:).json": {
       "file_path": "documentation/RealityKit/portalcomponent/boundarystyle/enclosingbox(depth).md",
@@ -45266,7 +45266,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/portalcomponent/clippingmode-swift.enum.json": {
       "file_path": "documentation/RealityKit/portalcomponent/clippingmode-swift.enum.md",
-      "hash": "1341861b8dc5e038756980bba4c1c6a8786c1d58af094e9be1d5e2789eb034d6"
+      "hash": "4c4c07bf750051325e18d4e8157cfb0dce0cca7090ba1008f7df2a9091a6fcba"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/portalcomponent/clippingmode-swift.enum/disabled.json": {
       "file_path": "documentation/RealityKit/portalcomponent/clippingmode-swift.enum/disabled.md",
@@ -45282,15 +45282,15 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/portalcomponent/clippingmode-swift.property.json": {
       "file_path": "documentation/RealityKit/portalcomponent/clippingmode-swift.property.md",
-      "hash": "1ea852d49fff8f92efa50b07529b0b33ab39e27cb66741204080b3d3339f42f4"
+      "hash": "fa2f0e38d2a6bd8310810096c3a08ec4ba361833743268c6781a28fcfde987fd"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/portalcomponent/clippingplane-swift.property.json": {
       "file_path": "documentation/RealityKit/portalcomponent/clippingplane-swift.property.md",
-      "hash": "20b1bb274a1985a295035725dfed3cebaa56ca415cd150f645086c5e6b659828"
+      "hash": "61d935820b3e06610f4ae1f1316e278094bdcdda223bcd7346ab0bc92988201f"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/portalcomponent/clippingplane-swift.struct.json": {
       "file_path": "documentation/RealityKit/portalcomponent/clippingplane-swift.struct.md",
-      "hash": "4ed7bc41001b0e93f79b49ec68cebf700252c5ccde00dd93b764dc6ccf409949"
+      "hash": "e5e53d4c57eedd7f71c8519283ee1eae6ebf6f4de9e1439e912431a04d59dc41"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/portalcomponent/clippingplane-swift.struct/init(position:normal:).json": {
       "file_path": "documentation/RealityKit/portalcomponent/clippingplane-swift.struct/init(position,normal).md",
@@ -45306,11 +45306,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/portalcomponent/configure(world:portalentity:surfacestyle:boundarystyle:boundarymode:).json": {
       "file_path": "documentation/RealityKit/portalcomponent/configure(world,portalentity,surfacestyle,boundarystyle,boundarymode).md",
-      "hash": "788c21333218b1e07985554a1fd9c8f810f8b428c163975f002058aff19e9ecb"
+      "hash": "758f4db01ce86a07bb8c0d4b8a22b46c44ad913d52a3ab0235c94425375b6cd1"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/portalcomponent/crossingmode-swift.enum.json": {
       "file_path": "documentation/RealityKit/portalcomponent/crossingmode-swift.enum.md",
-      "hash": "9fc4dacfab85def03c05129c256225881e1edcad153e4f7853b0ca7dc9fcc92c"
+      "hash": "830cb8c8397f2d41193da56c8164243f0527a5a5d60ed551583e0021316bbaa4"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/portalcomponent/crossingmode-swift.enum/disabled.json": {
       "file_path": "documentation/RealityKit/portalcomponent/crossingmode-swift.enum/disabled.md",
@@ -45326,19 +45326,19 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/portalcomponent/crossingmode-swift.property.json": {
       "file_path": "documentation/RealityKit/portalcomponent/crossingmode-swift.property.md",
-      "hash": "11fe8a0ab7f0a96c780ee72dac5ba29a940928249106d75d7f499644faeeffe4"
+      "hash": "5ee37ac181ec7e3896efd6d959cbecd58b9693061efefa3f2444f62a314d456d"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/portalcomponent/init(target:clippingmode:crossingmode:).json": {
       "file_path": "documentation/RealityKit/portalcomponent/init(target,clippingmode,crossingmode).md",
-      "hash": "29b543bf7b2c78685fd435069d55daf51dccc5a5d0b111abaf0205e062c31116"
+      "hash": "c8773f69a9ae2595a8fc97571d4d75dd61b79cff8fb0c68b9ff319eb0ba25097"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/portalcomponent/init(target:clippingplane:).json": {
       "file_path": "documentation/RealityKit/portalcomponent/init(target,clippingplane).md",
-      "hash": "c57ef0937ef923d34c590cdbf3f75ab45e09291fb8a6a0c14c26299403012f51"
+      "hash": "fb82723cb660837940ac6bf12b996888fff1e9e423bc7e58d88dc2aef7dbc569"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/portalcomponent/init(target:plane:options:).json": {
       "file_path": "documentation/RealityKit/portalcomponent/init(target,plane,options).md",
-      "hash": "0bf49a99f4d622fce368a4f3d42a0a1c45c21928383cd9ebe82740c9acaa1ae3"
+      "hash": "488f495d48dd84e93e495c57544453094b8926cce18fe71f4a1e2c1a1c791bf8"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/portalcomponent/lightingblenddistance.json": {
       "file_path": "documentation/RealityKit/portalcomponent/lightingblenddistance.md",
@@ -45346,11 +45346,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/portalcomponent/makeportal(surfacestyle:boundarystyle:boundarymode:).json": {
       "file_path": "documentation/RealityKit/portalcomponent/makeportal(surfacestyle,boundarystyle,boundarymode).md",
-      "hash": "450e78d4ecbf011d935629f24d88edab9ad4e59afe167dbcca5557e338f49bc3"
+      "hash": "f93c16924f5ba9fee321288ed780125eb25ffc6c7b70a00974e9aae65bab07e9"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/portalcomponent/options.json": {
       "file_path": "documentation/RealityKit/portalcomponent/options.md",
-      "hash": "ecf0c3189f82776b73ee7ac95e53ed3335c88654e5928ee7093cb045294c7107"
+      "hash": "3651aeb3f084f854bee2a930b7408463ca6ae5df79bc4f852e4cabfccdf036ce"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/portalcomponent/options/allowcrossing.json": {
       "file_path": "documentation/RealityKit/portalcomponent/options/allowcrossing.md",
@@ -45362,7 +45362,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/portalcomponent/plane.json": {
       "file_path": "documentation/RealityKit/portalcomponent/plane.md",
-      "hash": "700f0942a346901248df8c93439055fbcae6e0b003108b637b00bc4522e51d1a"
+      "hash": "e91c987ecff1a6bcf81aa40ef3f732e47b8671eeeb41b50ba2eb217bbf31bd9a"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/portalcomponent/plane/init(position:normal:).json": {
       "file_path": "documentation/RealityKit/portalcomponent/plane/init(position,normal).md",
@@ -45370,39 +45370,39 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/portalcomponent/plane/negativex.json": {
       "file_path": "documentation/RealityKit/portalcomponent/plane/negativex.md",
-      "hash": "53917bc902b1c74eda340be931faae38c6729cea7e598ae8510443c7d6a651a5"
+      "hash": "719aacdae19899e0ff431cf5336c862a586ee03570035f4d953abf09a7927c49"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/portalcomponent/plane/negativey.json": {
       "file_path": "documentation/RealityKit/portalcomponent/plane/negativey.md",
-      "hash": "67a5c99df529d5f8dd60e4c27611b8957e08d60cb11a913ab593bcef5174c96b"
+      "hash": "9df634625e412928ca9c542cd7170461142ca07390583dbbd4da8779fdd2fe31"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/portalcomponent/plane/negativez.json": {
       "file_path": "documentation/RealityKit/portalcomponent/plane/negativez.md",
-      "hash": "ce12494acbdcb696c0a42a8838fc96f840900e6f20d6e1a71f34dd4619a3ae26"
+      "hash": "de5021d28d3d3c44d79927295d44f3260beb9c91b43de166638c3f760daf5f9b"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/portalcomponent/plane/normal.json": {
       "file_path": "documentation/RealityKit/portalcomponent/plane/normal.md",
-      "hash": "06981b7dc1148811287ce6ad21c5f09483778e3401c8d4f1cf73362ddb49f2e3"
+      "hash": "360a7ecdc493a786be72b5d7bde61b5c7d7aeadc3bebe318b9aab4a90bd99226"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/portalcomponent/plane/position.json": {
       "file_path": "documentation/RealityKit/portalcomponent/plane/position.md",
-      "hash": "e44f4534c87b2e1e367c2625048f60ae67e16dcb7ed98a9e09f894128991ec08"
+      "hash": "cc76e399679c232aa038a0319ba828cbc0ae0d33d3b44e89ef9280be01cb50c0"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/portalcomponent/plane/positivex.json": {
       "file_path": "documentation/RealityKit/portalcomponent/plane/positivex.md",
-      "hash": "db0131580d2fc8d73a58951821168d11eb35daf21584ced5e2aaed2c9a49ba34"
+      "hash": "43fedb4584d26a84fb699b335e3d1530725f9ad359a9aa84a24b7b19598d145b"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/portalcomponent/plane/positivey.json": {
       "file_path": "documentation/RealityKit/portalcomponent/plane/positivey.md",
-      "hash": "76cfa914653036157adb297353c31ed0b01d6dc06c1f90fe03e5eb4fda1c05fb"
+      "hash": "cc609f73377f349053cd3b925dcbf9f8b720387b0e80ad080946d954364182ff"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/portalcomponent/plane/positivez.json": {
       "file_path": "documentation/RealityKit/portalcomponent/plane/positivez.md",
-      "hash": "15ea17974d29defdb907dc0558b14d2760bee4b54938c231b55e823fc0e2e75f"
+      "hash": "017d5ed4356d968f914f9cbb6686b4de442858a4586590111c1392ed50ba9909"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/portalcomponent/portal.json": {
       "file_path": "documentation/RealityKit/portalcomponent/portal.md",
-      "hash": "9d7e1bf3b87e6ace23de9f8e76adbeedf1d4155a89b193acb1d16471f010d365"
+      "hash": "18225038ce8e4840d072b27a2209c65b6bd4f05b7b544804c717452c8fa37b8a"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/portalcomponent/portal/portalentity.json": {
       "file_path": "documentation/RealityKit/portalcomponent/portal/portalentity.md",
@@ -45414,7 +45414,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/portalcomponent/surfacestyle.json": {
       "file_path": "documentation/RealityKit/portalcomponent/surfacestyle.md",
-      "hash": "91c2346448c40a4c5ffe161ae16eb38a7d251b4668eb99a1db63e265f212651d"
+      "hash": "15756b22f6e1662e0bb1607c6df9086b8cd303c5e0280a28f7f11df21ce94d7c"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/portalcomponent/surfacestyle/height.json": {
       "file_path": "documentation/RealityKit/portalcomponent/surfacestyle/height.md",
@@ -45434,7 +45434,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/portalcomponent/volume.json": {
       "file_path": "documentation/RealityKit/portalcomponent/volume.md",
-      "hash": "640ebbbd7f30b547eb26ddc07555b351a7b387431d5965ea70020885c92c2c01"
+      "hash": "ccba3f4270779557a1276c1570031ea8135467dd639c99a5d383f1b297219040"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/portalcomponent/volume/extents.json": {
       "file_path": "documentation/RealityKit/portalcomponent/volume/extents.md",
@@ -46806,7 +46806,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/scene.json": {
       "file_path": "documentation/RealityKit/scene.md",
-      "hash": "42153bc1c6943e276b65e501c476cdf897268c28cacfea910fab79ded06ee71e"
+      "hash": "ba9d56cb2f642a6e1eab38d746429f676d8eeaa3af41b102695ce639d28b1baf"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/scene/==(_:_:).json": {
       "file_path": "documentation/RealityKit/scene/eqeq(_,_).md",
@@ -46814,11 +46814,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/scene/addanchor(_:).json": {
       "file_path": "documentation/RealityKit/scene/addanchor(_).md",
-      "hash": "fdc6984d86b98202a0a546aa6ff3af5f4c1a854e1dfac139c070461cd8bb108b"
+      "hash": "a695336f309433840a6235e906b5ae5e379150e05adf7ea567fc21a822230f44"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/scene/anchorcollection.json": {
       "file_path": "documentation/RealityKit/scene/anchorcollection.md",
-      "hash": "c07834cb3f5dac56c5a445c6b2fcc31ec5ae26dbef0a62ba21adb73101af6a5a"
+      "hash": "f28e3d6751db99f129a5fbd21f614c575a2d27c194b3e4fba11b5f3ff78ae9dc"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/scene/anchorcollection/append(_:).json": {
       "file_path": "documentation/RealityKit/scene/anchorcollection/append(_).md",
@@ -46838,7 +46838,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/scene/anchorcollection/customstringconvertible-implementations.json": {
       "file_path": "documentation/RealityKit/scene/anchorcollection/customstringconvertible-implementations.md",
-      "hash": "abab4ed826af18857ea187a86a14c7decc06331050b752f688bc19fe9b19aa28"
+      "hash": "a0e3ab9fd2cc97f3d1f55d7a518791350c5d66c9e46eff4c394f3275bbc402a1"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/scene/anchorcollection/description.json": {
       "file_path": "documentation/RealityKit/scene/anchorcollection/description.md",
@@ -46850,19 +46850,19 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/scene/anchorcollection/endindex.json": {
       "file_path": "documentation/RealityKit/scene/anchorcollection/endindex.md",
-      "hash": "e919b9d4d2f1ff58b8cd260c84c1877a3fb9868f2aa03bee90660b5b2f0499c1"
+      "hash": "4a4d60b431dcc060c2fe5119c53fa2c1cc24168257d31b4f86f78964446f0061"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/scene/anchorcollection/index(after:).json": {
       "file_path": "documentation/RealityKit/scene/anchorcollection/index(after).md",
-      "hash": "9aaa6bca4722394435faaf3cb22afc023f64d12c5960888e291f42f0692081d7"
+      "hash": "d6c28d4f3777d2cbbc2a285b8720b442a942585ec1e89db6b9e0ddc1d85e1667"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/scene/anchorcollection/index.json": {
       "file_path": "documentation/RealityKit/scene/anchorcollection/index.md",
-      "hash": "bb0b1bf7a11596426dc49caa395e8e812b7b90fa586f1eb649fd398fd47a4cd2"
+      "hash": "db6eada59c247185c96f561e95c83b7959b2b917e384c857772ac8b6a82ed31f"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/scene/anchorcollection/indices.json": {
       "file_path": "documentation/RealityKit/scene/anchorcollection/indices.md",
-      "hash": "703d9d027ab7370ccccb8dad7576f3f5052a79c39985a8e8e759766df5e1cf8a"
+      "hash": "7bc7bb6a802777d08ab4d226d87fd713d1cf4fe99ffa261bd0381401eff47386"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/scene/anchorcollection/iterator.json": {
       "file_path": "documentation/RealityKit/scene/anchorcollection/iterator.md",
@@ -46902,7 +46902,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/scene/anchorcollection/startindex.json": {
       "file_path": "documentation/RealityKit/scene/anchorcollection/startindex.md",
-      "hash": "41e9e4a44350b6e726a34df625ebdf95a745a84a57ae728368f8459075016f3f"
+      "hash": "28616dc412b92f94b8fc6a0c008c76834cbce6ca4acf0d398a82e4acb7d73e15"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/scene/anchorcollection/subscript(_:).json": {
       "file_path": "documentation/RealityKit/scene/anchorcollection/subscript(_).md",
@@ -46914,7 +46914,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/scene/anchors.json": {
       "file_path": "documentation/RealityKit/scene/anchors.md",
-      "hash": "4fd9206431fb3bfe3412d97948c23a2c2543b5694e4fddff7276bb191847678a"
+      "hash": "eef55e14dc867dd76db8172ce84e98aaefebdbf5e5f643c46a8ad7c35b283056"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/scene/commandqueue.json": {
       "file_path": "documentation/RealityKit/scene/commandqueue.md",
@@ -46962,11 +46962,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/scene/publisher(for:on:).json": {
       "file_path": "documentation/RealityKit/scene/publisher(for,on).md",
-      "hash": "573be5dd0cc807633a90ab4eb138e9db7e824a577f6487a5a2bfeea619aa8e62"
+      "hash": "27de6a6000d9e31fe3f9f2ad3bed6a2811f3fe0802350658aa459a3b17b33f6e"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/scene/publisher(for:on:componenttype:).json": {
       "file_path": "documentation/RealityKit/scene/publisher(for,on,componenttype).md",
-      "hash": "db7000a4932ade842846cad5f0ca66785c34de91bda6066732c33908fd422035"
+      "hash": "d96121cc6d0a1f5d96f34d12b1ac0f131cbe43ed0c178dba3fa5ce20bcde28ea"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/scene/publisher.json": {
       "file_path": "documentation/RealityKit/scene/publisher.md",
@@ -46982,15 +46982,15 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/scene/removeanchor(_:).json": {
       "file_path": "documentation/RealityKit/scene/removeanchor(_).md",
-      "hash": "69a24f6f3754af349cee439323c09ce9df9bf966ba2f925a4ca7764f07cfad92"
+      "hash": "279949907673de2610dc46108d0536eead1aa5f5fbfd1e59d74b54b86c161b78"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/scene/subscribe(to:on:_:).json": {
       "file_path": "documentation/RealityKit/scene/subscribe(to,on,_).md",
-      "hash": "87d0ab2e28de0bc3b4c135dee25108ee3022608688089f7f3ec666914b94e570"
+      "hash": "380fe273a40744056081aab1ebe22b6a8c363a8414d8d50fe5e43cd34e810729"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/scene/subscribe(to:on:componenttype:_:).json": {
       "file_path": "documentation/RealityKit/scene/subscribe(to,on,componenttype,_).md",
-      "hash": "1766e5cd5c622a5ded51720fe759ffdced97f46b9d97f1901374c6f5d6bf34c5"
+      "hash": "74b4a1128dc4f04280884fc0bba7613192da36c3f2a5d700f461f203ec0d6282"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/scene/synchronizationservice.json": {
       "file_path": "documentation/RealityKit/scene/synchronizationservice.md",
@@ -47002,11 +47002,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/sceneevents.json": {
       "file_path": "documentation/RealityKit/sceneevents.md",
-      "hash": "8265bf36a88fab0abdd02ec42f64b9d18eb00f923f0297efe8c3a734cad6546f"
+      "hash": "41ee1b52780c4453f03e16457653ace8ca60b07e218bf39be6e38f0ef409fc7d"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/sceneevents/anchoredstatechanged.json": {
       "file_path": "documentation/RealityKit/sceneevents/anchoredstatechanged.md",
-      "hash": "a87b46dad22a7aa75521c8e0ba1a290fa3578f37e511c8085fb215dab8748c15"
+      "hash": "0ffc4497817dba5e87b71d2a6712e6f43f2b965d407625819914546dcd5e3067"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/sceneevents/anchoredstatechanged/anchor.json": {
       "file_path": "documentation/RealityKit/sceneevents/anchoredstatechanged/anchor.md",
@@ -47046,7 +47046,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/sceneevents/trackingstateupdate.json": {
       "file_path": "documentation/RealityKit/sceneevents/trackingstateupdate.md",
-      "hash": "180eda9afd50003f33586a43bc13d140970121b5082156b036e3dcf18e673957"
+      "hash": "34d9d180835d40a2236942d582171f21751dab8ada456f355894972f94b094b9"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/sceneevents/trackingstateupdate/current.json": {
       "file_path": "documentation/RealityKit/sceneevents/trackingstateupdate/current.md",
@@ -47074,7 +47074,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/sceneevents/update.json": {
       "file_path": "documentation/RealityKit/sceneevents/update.md",
-      "hash": "950348e98010718b3cf0dd4350b46a5c161669f707768465376df824ffb11b0f"
+      "hash": "edf6553bb01b9c893b8c2fdb2c7ed1445eb212c4e4a262e5a094b7aa8800b794"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/sceneevents/update/deltatime.json": {
       "file_path": "documentation/RealityKit/sceneevents/update/deltatime.md",
@@ -47110,11 +47110,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/sceneunderstandingcomponent.json": {
       "file_path": "documentation/RealityKit/sceneunderstandingcomponent.md",
-      "hash": "fa1f9256d7c1186cda5eca11e627520a154c9fb2d1e98f2b9753c56974af4127"
+      "hash": "207d1bd709c89d0b0aa3c8450663680365c57647f83f13cefa9bbb1ddbdc9308"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/sceneunderstandingcomponent/entitytype-swift.enum.json": {
       "file_path": "documentation/RealityKit/sceneunderstandingcomponent/entitytype-swift.enum.md",
-      "hash": "c7c46e9508b6687e6fe9718e9a96a23bfa504c8e36acb976debc139d350a2162"
+      "hash": "0e9d6f3396faed9776b8171beb437b7cf9a82fd44d4b017f8dad8389c2820fa0"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/sceneunderstandingcomponent/entitytype-swift.enum/face.json": {
       "file_path": "documentation/RealityKit/sceneunderstandingcomponent/entitytype-swift.enum/face.md",
@@ -47126,7 +47126,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/sceneunderstandingcomponent/entitytype-swift.property.json": {
       "file_path": "documentation/RealityKit/sceneunderstandingcomponent/entitytype-swift.property.md",
-      "hash": "b6004287fdb4ae35028f40b9c82184f5898e30c24930efab4a8a5787c74f68a5"
+      "hash": "cb97f2700c6edaf07b68c8c6de730f490bbeec21f37ee2914462ae72a8016c42"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/sceneunderstandingcomponent/init().json": {
       "file_path": "documentation/RealityKit/sceneunderstandingcomponent/init().md",
@@ -47138,7 +47138,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/sceneunderstandingcomponent/origin-swift.enum.json": {
       "file_path": "documentation/RealityKit/sceneunderstandingcomponent/origin-swift.enum.md",
-      "hash": "1d74a276fc1f5ff0e2e2e5896c0b42e87d0796b52d35aa32425d7d2ac3573dc6"
+      "hash": "4358bb42b1037312c86a25db5691ae98e7731ac61014d4c28bddda37f670051d"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/sceneunderstandingcomponent/origin-swift.enum/system.json": {
       "file_path": "documentation/RealityKit/sceneunderstandingcomponent/origin-swift.enum/system.md",
@@ -47150,11 +47150,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/sceneunderstandingcomponent/origin-swift.property.json": {
       "file_path": "documentation/RealityKit/sceneunderstandingcomponent/origin-swift.property.md",
-      "hash": "a7efcde347c5b79374d9765dce462b2069ee5afa97b905213aab9fc28d232cc5"
+      "hash": "6223cd20b31a4984ee3a954f1b2643e218566258868b8da197522bb22363c466"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/sceneupdatecontext.json": {
       "file_path": "documentation/RealityKit/sceneupdatecontext.md",
-      "hash": "c554a853906f0e17582114a2d5b2c8e752fbb97bbeb1dd6466c06a80739dba14"
+      "hash": "422d28fbee9630e8b82c4522a36ded090c5fa9b8d1aabb709cadd4182ed08c3d"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/sceneupdatecontext/deltatime.json": {
       "file_path": "documentation/RealityKit/sceneupdatecontext/deltatime.md",
@@ -49774,7 +49774,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/transforming-entities-between-realitykit-coordinate-spaces.json": {
       "file_path": "documentation/RealityKit/transforming-entities-between-realitykit-coordinate-spaces.md",
-      "hash": "177817aabda69697422acf50999b7d2ded47138af20082700bb49e8f7ab13b51"
+      "hash": "50497b267bb421e22202eb82f6a0fb284e6f3b0b0521d82d95cc373f30163d7c"
     },
     "https://developer.apple.com/tutorials/data/documentation/realitykit/transforming-realitykit-entities-with-gestures.json": {
       "file_path": "documentation/RealityKit/transforming-realitykit-entities-with-gestures.md",

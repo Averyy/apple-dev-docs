@@ -40,6 +40,8 @@ struct AnchoredStateChanged
 ### Detecting scene-level updates
 - [SceneEvents.Update](./update.md)
   An event invoked once per frame interval that you can use to execute custom logic for each frame.
+- [SceneEvents.TrackingStateUpdate](./trackingstateupdate.md)
+  An event type that signals a change of device tracking state.
 
 
 ---

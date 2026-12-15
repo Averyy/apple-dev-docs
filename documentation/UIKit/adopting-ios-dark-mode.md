@@ -2,15 +2,15 @@
 
 **Framework**: UIKit  
 **Role**: Sample Code  
-**Download**: [AdoptingIOSDarkMode.zip](https://docs-assets.developer.apple.com/published/01d83ac2d393/AdoptingIOSDarkMode.zip)
+**Download**: [AdoptingIOSDarkMode.zip](https://docs-assets.developer.apple.com/published/059b2bc0e386/AdoptingIOSDarkMode.zip)
 
 Adopt Dark Mode in your iOS app by using dynamic colors and visual effects.
 
 **Availability**:
-- iOS 13.0+
-- iPadOS 13.0+
-- Mac Catalyst 13.0+
-- Xcode 11.0+
+- iOS 17.0+
+- iPadOS 17.0+
+- Mac Catalyst 17.0+
+- Xcode 27.0+
 
 ## Overview
 

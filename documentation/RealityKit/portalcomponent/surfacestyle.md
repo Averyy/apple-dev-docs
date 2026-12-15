@@ -45,6 +45,18 @@ The portal mesh size is independent of the clipping or crossing boundary, which 
 - [Sendable](../../Swift/sendable.md)
 - [SendableMetatype](../../Swift/sendablemetatype.md)
 
+## See Also
+
+### Defining the portal plane
+- [PortalComponent.Plane](./plane.md)
+  A representation of a portal as an infinite plane.
+- [PortalComponent.ClippingPlane](./clippingplane-swift.struct.md)
+  A representation of a portal as an infinite plane.
+- [var clippingPlane: PortalComponent.ClippingPlane?](./clippingplane-swift.property.md)
+  The clipping plane of the portal, in the entity’s local coordinates.
+- [PortalComponent.Options](./options.md)
+  Options to toggle the portal features on and off.
+
 
 ---
 

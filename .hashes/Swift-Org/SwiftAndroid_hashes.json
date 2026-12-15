@@ -2,49 +2,57 @@
   "hashes": {
     "https://docs.swift.org/latest/data/documentation/swiftandroid.json": {
       "file_path": "documentation/Swift-Org/SwiftAndroid/SwiftAndroid.md",
-      "hash": "9e1e2bb0a0693d1c17da1b8dfe27ef1965027ffb293e30c962baa5f295811fbc"
+      "hash": "373da117e621afd999763489810526cfa41ed885824e75b57e18b49493df142a"
     },
     "https://docs.swift.org/latest/data/documentation/swiftandroid/buildingforandroid.json": {
       "file_path": "documentation/Swift-Org/SwiftAndroid/buildingforandroid.md",
-      "hash": "2f5de719394d6048863f305841eff3ecf0c092c09522a4a8bd29e210d29d87d4"
+      "hash": "bdf7b1d6166bf9f61db0fdd07103f12fca5e8e000cdc47e04ca8498d2744653b"
     },
     "https://docs.swift.org/latest/data/documentation/swiftandroid/gettingstarted.json": {
       "file_path": "documentation/Swift-Org/SwiftAndroid/gettingstarted.md",
-      "hash": "c40341cca22ff78afa5347017d4c4370e13699450046ba5d95fadc1803c1d882"
+      "hash": "a3608369d12a849bd15f92a3e42236af12f5e434e549e091512ca74e6b73df08"
     },
     "https://docs.swift.org/latest/data/documentation/swiftandroid/integration.json": {
       "file_path": "documentation/Swift-Org/SwiftAndroid/integration.md",
-      "hash": "73d5dde386574bb659256f6d22af4d4d2e92dc4ec16aace67f080b3012d18a5d"
+      "hash": "99c271989cb40effe32855411d329ad0d6b1b7e7bc864be5887b05d207357ac6"
     },
     "https://docs.swift.org/latest/data/documentation/swiftandroid/portingpackages.json": {
       "file_path": "documentation/Swift-Org/SwiftAndroid/portingpackages.md",
-      "hash": "7a8237061d2b13363730c31a286d14562b1f1d2cf21685a306200327ec972983"
+      "hash": "13cdaa3c89e33d56a7a66a6335efc45933b15eccda076b855cbac345d508351a"
+    },
+    "https://docs.swift.org/latest/data/documentation/swiftandroid/testing.json": {
+      "file_path": "documentation/Swift-Org/SwiftAndroid/testing.md",
+      "hash": "c7c206c714990eb3c3abc44ff009252fbb0f397ecefce0cc8e3f3d84ba3065aa"
     },
     "https://docs.swift.org/latest/documentation/swiftandroid": {
       "file_path": "documentation/Swift-Org/SwiftAndroid/SwiftAndroid.md",
-      "hash": "9e1e2bb0a0693d1c17da1b8dfe27ef1965027ffb293e30c962baa5f295811fbc"
+      "hash": "373da117e621afd999763489810526cfa41ed885824e75b57e18b49493df142a"
     },
     "https://docs.swift.org/latest/documentation/swiftandroid/buildingforandroid": {
       "file_path": "documentation/Swift-Org/SwiftAndroid/buildingforandroid.md",
-      "hash": "2f5de719394d6048863f305841eff3ecf0c092c09522a4a8bd29e210d29d87d4"
+      "hash": "bdf7b1d6166bf9f61db0fdd07103f12fca5e8e000cdc47e04ca8498d2744653b"
     },
     "https://docs.swift.org/latest/documentation/swiftandroid/gettingstarted": {
       "file_path": "documentation/Swift-Org/SwiftAndroid/gettingstarted.md",
-      "hash": "c40341cca22ff78afa5347017d4c4370e13699450046ba5d95fadc1803c1d882"
+      "hash": "a3608369d12a849bd15f92a3e42236af12f5e434e549e091512ca74e6b73df08"
     },
     "https://docs.swift.org/latest/documentation/swiftandroid/integration": {
       "file_path": "documentation/Swift-Org/SwiftAndroid/integration.md",
-      "hash": "73d5dde386574bb659256f6d22af4d4d2e92dc4ec16aace67f080b3012d18a5d"
+      "hash": "99c271989cb40effe32855411d329ad0d6b1b7e7bc864be5887b05d207357ac6"
     },
     "https://docs.swift.org/latest/documentation/swiftandroid/portingpackages": {
       "file_path": "documentation/Swift-Org/SwiftAndroid/portingpackages.md",
-      "hash": "7a8237061d2b13363730c31a286d14562b1f1d2cf21685a306200327ec972983"
+      "hash": "13cdaa3c89e33d56a7a66a6335efc45933b15eccda076b855cbac345d508351a"
+    },
+    "https://docs.swift.org/latest/documentation/swiftandroid/testing": {
+      "file_path": "documentation/Swift-Org/SwiftAndroid/testing.md",
+      "hash": "c7c206c714990eb3c3abc44ff009252fbb0f397ecefce0cc8e3f3d84ba3065aa"
     }
   },
   "metadata": {
     "render": {
       "version": 4
     },
-    "total_pages": 10
+    "total_pages": 12
   }
 }

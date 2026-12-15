@@ -2,15 +2,15 @@
 
 **Framework**: UIKit  
 **Role**: Sample Code  
-**Download**: [CreatingSelfSizingTableViewCells.zip](https://docs-assets.developer.apple.com/published/097e9c9dad75/CreatingSelfSizingTableViewCells.zip)
+**Download**: [CreatingSelfSizingTableViewCells.zip](https://docs-assets.developer.apple.com/published/f9d5bed7050e/CreatingSelfSizingTableViewCells.zip)
 
 Create table view cells that support Dynamic Type and use system spacing constraints to adjust the spacing surrounding text labels.
 
 **Availability**:
-- iOS 11.0+
-- iPadOS 11.0+
-- Mac Catalyst 11.0+
-- Xcode 11.3+
+- iOS 17.0+
+- iPadOS 17.0+
+- Mac Catalyst 17.0+
+- Xcode 27.0+
 
 ## Overview
 

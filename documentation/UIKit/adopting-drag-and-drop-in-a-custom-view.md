@@ -2,15 +2,15 @@
 
 **Framework**: UIKit  
 **Role**: Sample Code  
-**Download**: [AdoptingDragAndDropInACustomView.zip](https://docs-assets.developer.apple.com/published/64088647bd17/AdoptingDragAndDropInACustomView.zip)
+**Download**: [AdoptingDragAndDropInACustomView.zip](https://docs-assets.developer.apple.com/published/f36a32d07a86/AdoptingDragAndDropInACustomView.zip)
 
 Demonstrates how to enable drag and drop for a `UIImageView` instance.
 
 **Availability**:
-- iOS 11.0+
-- iPadOS 11.0+
-- Mac Catalyst 11.0+
-- Xcode 11.3+
+- iOS 17.0+
+- iPadOS 17.0+
+- Mac Catalyst 17.0+
+- Xcode 27.0+
 
 ## Overview
 

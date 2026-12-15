@@ -2,15 +2,15 @@
 
 **Framework**: UIKit  
 **Role**: Sample Code  
-**Download**: [PrefetchingCollectionViewData.zip](https://docs-assets.developer.apple.com/published/c211f0af552e/PrefetchingCollectionViewData.zip)
+**Download**: [PrefetchingCollectionViewData.zip](https://docs-assets.developer.apple.com/published/0f0e3b024c22/PrefetchingCollectionViewData.zip)
 
 Load data for collection view cells before they display.
 
 **Availability**:
-- iOS 10.0+
-- iPadOS 10.0+
-- Mac Catalyst 10.0+
-- Xcode 14.2+
+- iOS 17.0+
+- iPadOS 17.0+
+- Mac Catalyst 17.0+
+- Xcode 27.0+
 
 ## Overview
 

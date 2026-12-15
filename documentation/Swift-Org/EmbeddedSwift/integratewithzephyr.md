@@ -433,18 +433,6 @@ When this is built, depending on the target architecture, warnings may then be p
 
 To suppress these, simply add `-Wl,--no-enum-size-warning` to the `target_link_libraries` invocations.
 
-## See Also
-
-### SDK support
-- [Integrating with embedded platforms](./integratingwithplatforms.md)
-  Learn the common patterns and approaches for integrating Swift with existing embedded systems.
-- [Bringing Embedded Swift to a new platform](./portingtonewplatforms.md)
-  Implement the small set of runtime entry points that Embedded Swift expects from any platform, hosted or baremetal.
-- [Using Embedded Swift in baremetal mode](./baremetal.md)
-  Program without an SDK for maximum control and minimal size.
-- [Integrating with the Raspberry Pi Pico SDK](./integratewithpico.md)
-  Set up a project that can seamlessly use C APIs from the Pico SDK.
-
 
 ---
 

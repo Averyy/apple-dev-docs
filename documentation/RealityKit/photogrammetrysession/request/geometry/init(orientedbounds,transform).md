@@ -18,6 +18,12 @@ Creates an instance from an oriented bounding box and transform.
 init(orientedBounds: OrientedBoundingBox, transform: Transform = Transform.identity)
 ```
 
+## See Also
+
+### Creating a geometry instance
+- [init(bounds: BoundingBox, transform: Transform)](./init%28bounds,transform%29.md)
+  Creates an instance with an optional bounding box and transform.
+
 
 ---
 

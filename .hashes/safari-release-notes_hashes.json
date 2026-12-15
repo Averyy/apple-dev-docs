@@ -2,7 +2,7 @@
   "hashes": {
     "https://developer.apple.com/documentation/safari-release-notes": {
       "file_path": "documentation/safari-release-notes/safari-release-notes.md",
-      "hash": "3f8dad79f4c9ff8a9cf000bbc0a00144284741c2a1e1cbbf2f7c4f4b30892ce4"
+      "hash": "c0bb4ebcb5e0bf461a495215bf1661eedbb85c428bd7bc9641144495b096a7bc"
     },
     "https://developer.apple.com/documentation/safari-release-notes/safari-12-release-notes": {
       "file_path": "documentation/safari-release-notes/safari-12-release-notes.md",
@@ -166,23 +166,23 @@
     },
     "https://developer.apple.com/documentation/safari-release-notes/safari-27-release-notes": {
       "file_path": "documentation/safari-release-notes/safari-27-release-notes.md",
-      "hash": "4c8e88204d186397713df20d7d048aa2882f065b3879710fbb1c72ea3f200f04"
+      "hash": "47dfae38484ba6e8fdb5afb17622e6e37b3927bf0f70a08163687ebbb612563c"
     },
     "https://developer.apple.com/documentation/safari-release-notes/safari-27_1-release-notes": {
       "file_path": "documentation/safari-release-notes/safari-27_1-release-notes.md",
-      "hash": "ed5aea5bed1368ec2765ad63d5e2ffa4deda680a683d4f3c2e9aea1122022833"
+      "hash": "442ceed40813a4a7fb4e077aaf1430cdcaf43e2cc55605607cbd5927b627a730"
     },
     "https://developer.apple.com/documentation/safari-release-notes/safari-27_2-release-notes": {
       "file_path": "documentation/safari-release-notes/safari-27_2-release-notes.md",
-      "hash": "20013fb4ff9eed721b26f9106765a67069fc5c53e16b2073c905c8cf1bd6aca5"
+      "hash": "5211ae22ae7a45b3637bfa119302a7c431ead8ea7378bb42dde7521092abbda0"
     },
     "https://developer.apple.com/documentation/safari-release-notes/safari-27_3-release-notes": {
       "file_path": "documentation/safari-release-notes/safari-27_3-release-notes.md",
-      "hash": "0ddf127858f7bf238e82ec3569f646a19ce97d8cfbbfb73c5fc7dac0efa74212"
+      "hash": "a629e4b0c22ce0117c6d8170a1d567a2f00fd0b35f4fa89b2f01dc8dcd9f7aad"
     },
     "https://developer.apple.com/tutorials/data/documentation/safari-release-notes.json": {
       "file_path": "documentation/safari-release-notes/safari-release-notes.md",
-      "hash": "3f8dad79f4c9ff8a9cf000bbc0a00144284741c2a1e1cbbf2f7c4f4b30892ce4"
+      "hash": "c0bb4ebcb5e0bf461a495215bf1661eedbb85c428bd7bc9641144495b096a7bc"
     },
     "https://developer.apple.com/tutorials/data/documentation/safari-release-notes/safari-12-release-notes.json": {
       "file_path": "documentation/safari-release-notes/safari-12-release-notes.md",
@@ -346,19 +346,19 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/safari-release-notes/safari-27-release-notes.json": {
       "file_path": "documentation/safari-release-notes/safari-27-release-notes.md",
-      "hash": "4c8e88204d186397713df20d7d048aa2882f065b3879710fbb1c72ea3f200f04"
+      "hash": "47dfae38484ba6e8fdb5afb17622e6e37b3927bf0f70a08163687ebbb612563c"
     },
     "https://developer.apple.com/tutorials/data/documentation/safari-release-notes/safari-27_1-release-notes.json": {
       "file_path": "documentation/safari-release-notes/safari-27_1-release-notes.md",
-      "hash": "ed5aea5bed1368ec2765ad63d5e2ffa4deda680a683d4f3c2e9aea1122022833"
+      "hash": "442ceed40813a4a7fb4e077aaf1430cdcaf43e2cc55605607cbd5927b627a730"
     },
     "https://developer.apple.com/tutorials/data/documentation/safari-release-notes/safari-27_2-release-notes.json": {
       "file_path": "documentation/safari-release-notes/safari-27_2-release-notes.md",
-      "hash": "20013fb4ff9eed721b26f9106765a67069fc5c53e16b2073c905c8cf1bd6aca5"
+      "hash": "5211ae22ae7a45b3637bfa119302a7c431ead8ea7378bb42dde7521092abbda0"
     },
     "https://developer.apple.com/tutorials/data/documentation/safari-release-notes/safari-27_3-release-notes.json": {
       "file_path": "documentation/safari-release-notes/safari-27_3-release-notes.md",
-      "hash": "0ddf127858f7bf238e82ec3569f646a19ce97d8cfbbfb73c5fc7dac0efa74212"
+      "hash": "a629e4b0c22ce0117c6d8170a1d567a2f00fd0b35f4fa89b2f01dc8dcd9f7aad"
     }
   },
   "metadata": {

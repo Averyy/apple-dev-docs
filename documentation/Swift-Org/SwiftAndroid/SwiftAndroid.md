@@ -20,6 +20,8 @@ Build native libraries and apps for Android with Swift, from toolchain setup to 
 ### Guides
 - [Porting Swift Packages to Android](./portingpackages.md)
   Adapt existing Swift packages to build and run on Android
+- [Testing on Android](./testing.md)
+  Build a package’s tests for Android and run them on a device or emulator
 - [Integration](./integration.md)
   Integrate Swift builds with Android tooling and frameworks
 

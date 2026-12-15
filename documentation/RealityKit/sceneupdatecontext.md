@@ -35,7 +35,7 @@ RealityKit uses a [`SceneUpdateContext`](./sceneupdatecontext.md) to pass inform
   The updating scene.
 - [var deltaTime: TimeInterval](./sceneupdatecontext/deltatime.md)
   The number of seconds elapsed since the last update.
-### Instance Methods
+### Finding entities to update
 - [func entities(matching: EntityQuery, updatingSystemWhen: SystemUpdateCondition) -> QueryResult<Entity>](./sceneupdatecontext/entities%28matching,updatingsystemwhen%29.md)
   Returns all entities which pass the query predicate of the query.
 
