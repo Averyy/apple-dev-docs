@@ -1,6 +1,6 @@
 # MobileDocumentDataResponse
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Kind**: protocol  
 **Role**: Protocol
 
@@ -28,6 +28,12 @@ protocol MobileDocumentDataResponse : Hashable, Sendable
 - [MobileDriversLicenseDataRequest.Response](./mobiledriverslicensedatarequest/response.md)
 - [MobileNationalIDCardDataRequest.Response](./mobilenationalidcarddatarequest/response.md)
 - [MobilePhotoIDDataRequest.Response](./mobilephotoiddatarequest/response.md)
+
+## See Also
+
+### Reading the response
+- [struct MobileDocumentHolderName](./mobiledocumentholdername.md)
+  A type that represents the mobile identity document holder’s name.
 
 
 ---

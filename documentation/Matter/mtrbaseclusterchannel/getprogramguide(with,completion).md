@@ -4,7 +4,7 @@
 **Kind**: method  
 **Role**: Instance Method
 
-Command GetProgramGuide
+Retrieves the program guide, using the parameters you provide as filters.
 
 **Availability**:
 - iOS 18.4+
@@ -31,7 +31,12 @@ func programGuide(with params: MTRChannelClusterGetProgramGuideParams?) async th
 
 ## Discussion
 
-This command retrieves the program guide. It accepts several filter parameters to return specific schedule and program information from a content app. The command shall receive in response a ProgramGuideResponse.
+The command accepts several filter parameters to return specific schedule and program information from a content app. The completion handler receives an [`MTRChannelClusterProgramGuideResponseParams`](../mtrchannelclusterprogramguideresponseparams.md) object.
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTRChannelClusterGetProgramGuideParams`](../mtrchannelclustergetprogramguideparams.md) object. Pass `nil` if the command doesn’t require any properties from the parameter type.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the handler receives a response, an [`MTRChannelClusterProgramGuideResponseParams`](../mtrchannelclusterprogramguideresponseparams.md) parameter.
 
 
 ---

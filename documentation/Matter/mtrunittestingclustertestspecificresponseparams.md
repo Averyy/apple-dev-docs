@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The response that the Test Specific command in the Unit Testing cluster returns, which carries a single integer value.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -27,6 +29,7 @@ class MTRUnitTestingClusterTestSpecificResponseParams
 
 ### Initializers
 - [init(responseValue: [String : Any]) throws](./mtrunittestingclustertestspecificresponseparams/init%28responsevalue%29.md)
+  Creates an instance from a response-value dictionary.
 ### Instance Properties
 - [var returnValue: NSNumber](./mtrunittestingclustertestspecificresponseparams/returnvalue.md)
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrunittestingclustertestspecificresponseparams/timedinvoketimeoutms.md)

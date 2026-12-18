@@ -1,6 +1,6 @@
 # ProximityReaderVersionString
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Kind**: var  
 **Role**: Global Variable
 

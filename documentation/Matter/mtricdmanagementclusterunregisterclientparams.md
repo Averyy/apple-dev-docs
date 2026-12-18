@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Unregister Client command in the ICD Management cluster, which unregisters a client from the device.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+

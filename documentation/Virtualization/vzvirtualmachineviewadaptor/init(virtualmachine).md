@@ -4,7 +4,7 @@
 **Kind**: init  
 **Role**: Initializer
 
-Initialize an adaptor for a virtual machine.
+Initializes a new virtual machine view adaptor with the specified virtual machine object.
 
 **Availability**:
 - macOS 27.0+
@@ -17,11 +17,7 @@ init(virtualMachine: VZVirtualMachine)
 
 ## Discussion
 
-If the virtual machine has graphics devices, the first display of the first graphics device is used. If the virtual machine has no graphics devices, the adaptor is created successfully but the view will have no display.
-
-## Parameters
-
-- `virtualMachine`: The virtual machine to adapt.
+If the virtual machine (VM) has graphics devices, the framework uses the first display device. If the VM has no graphics devices, the framework creates the adaptor but the view won’t have a display.
 
 
 ---

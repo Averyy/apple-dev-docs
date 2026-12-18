@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Close command in the Valve Configuration and Control cluster, which sets the valve to its closed position.
+
 **Availability**:
 - iOS 17.6+
 - iPadOS 17.6+

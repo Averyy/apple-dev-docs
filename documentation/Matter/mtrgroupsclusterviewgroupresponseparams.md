@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The response that the View Group command in the Groups cluster returns, which carries a status, the group ID, and the group name.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -27,6 +29,7 @@ class MTRGroupsClusterViewGroupResponseParams
 
 ### Initializers
 - [init(responseValue: [String : Any]) throws](./mtrgroupsclusterviewgroupresponseparams/init%28responsevalue%29.md)
+  Creates an instance from a response-value dictionary.
 ### Instance Properties
 - [var groupID: NSNumber](./mtrgroupsclusterviewgroupresponseparams/groupid-7jt17.md)
 - [var groupId: NSNumber](./mtrgroupsclusterviewgroupresponseparams/groupid-7jt0b.md)

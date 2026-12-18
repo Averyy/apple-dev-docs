@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+An interface to the attributes that describe the instantaneous electrical properties of a device.
+
 **Availability**:
 - iOS 16.1+ - Deprecated in 18.2
 - iPadOS 16.1+ - Deprecated in 18.2
@@ -25,6 +27,12 @@ class MTRBaseClusterElectricalMeasurement
 @interface MTRBaseClusterElectricalMeasurement : MTRGenericBaseCluster
 ```
 
+## Overview
+
+This cluster provides attributes related to the electrical properties of a device. Power outlets and other devices that need to provide instantaneous data, as opposed to metrology data, use this cluster.
+
+Use this class to read and write the attributes of this cluster and send its commands to one endpoint of a node. Create an instance with [`init(device:endpointID:queue:)`](./mtrbaseclusterelectricalmeasurement/init%28device,endpointid,queue%29.md), passing the [`MTRBaseDevice`](./mtrbasedevice.md) that represents the node, the ID of the endpoint, and the queue on which the framework calls your completion handlers.
+
 ## Topics
 
 ### Initializers
@@ -33,10 +41,12 @@ class MTRBaseClusterElectricalMeasurement
   For all instance methods (reads, writes, commands) that take a completion, the completion will be called on the provided queue.
 ### Instance Methods
 - [func getProfileCommand(with: MTRElectricalMeasurementClusterGetMeasurementProfileCommandParams, completion: ((any Error)?) -> Void)](./mtrbaseclusterelectricalmeasurement/getprofilecommand%28with,completion%29.md)
+  Asks the electrical measurement server to send a measurement profile for a specific attribute ID.
 - [func getProfileCommand(with: MTRElectricalMeasurementClusterGetMeasurementProfileCommandParams, completionHandler: ((any Error)?) -> Void)](./mtrbaseclusterelectricalmeasurement/getprofilecommand%28with,completionhandler%29.md)
 - [func getProfileInfoCommand(completion: ((any Error)?) -> Void)](./mtrbaseclusterelectricalmeasurement/getprofileinfocommand%28completion%29.md)
 - [func getProfileInfoCommand(completionHandler: ((any Error)?) -> Void)](./mtrbaseclusterelectricalmeasurement/getprofileinfocommand%28completionhandler%29.md)
 - [func getProfileInfoCommand(with: MTRElectricalMeasurementClusterGetProfileInfoCommandParams?, completion: ((any Error)?) -> Void)](./mtrbaseclusterelectricalmeasurement/getprofileinfocommand%28with,completion%29.md)
+  Asks the electrical measurement server to send its power profiling information.
 - [func getProfileInfoCommand(with: MTRElectricalMeasurementClusterGetProfileInfoCommandParams?, completionHandler: ((any Error)?) -> Void)](./mtrbaseclusterelectricalmeasurement/getprofileinfocommand%28with,completionhandler%29.md)
 - [func readAttributeAcActivePowerOverload(completion: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusterelectricalmeasurement/readattributeacactivepoweroverload%28completion%29.md)
 - [func readAttributeAcActivePowerOverload(completionHandler: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusterelectricalmeasurement/readattributeacactivepoweroverload%28completionhandler%29.md)

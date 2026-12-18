@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+An interface for managing global aspects of the commissioning flow.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -23,6 +25,10 @@ class MTRBaseClusterGeneralCommissioning
 @interface MTRBaseClusterGeneralCommissioning : MTRGenericBaseCluster
 ```
 
+## Overview
+
+Use this class to read and write the attributes of this cluster and send its commands to one endpoint of a node. Create an instance with [`init(device:endpointID:queue:)`](./mtrbaseclustergeneralcommissioning/init%28device,endpointid,queue%29.md), passing the [`MTRBaseDevice`](./mtrbasedevice.md) that represents the node, the ID of the endpoint, and the queue on which the framework calls your completion handlers.
+
 ## Topics
 
 ### Initializers
@@ -31,10 +37,12 @@ class MTRBaseClusterGeneralCommissioning
   For all instance methods (reads, writes, commands) that take a completion, the completion will be called on the provided queue.
 ### Instance Methods
 - [func armFailSafe(with: MTRGeneralCommissioningClusterArmFailSafeParams, completion: (MTRGeneralCommissioningClusterArmFailSafeResponseParams?, (any Error)?) -> Void)](./mtrbaseclustergeneralcommissioning/armfailsafe%28with,completion%29.md)
+  Starts, extends, or cancels the fail-safe timer.
 - [func armFailSafe(with: MTRGeneralCommissioningClusterArmFailSafeParams, completionHandler: (MTRGeneralCommissioningClusterArmFailSafeResponseParams?, (any Error)?) -> Void)](./mtrbaseclustergeneralcommissioning/armfailsafe%28with,completionhandler%29.md)
 - [func commissioningComplete(completion: (MTRGeneralCommissioningClusterCommissioningCompleteResponseParams?, (any Error)?) -> Void)](./mtrbaseclustergeneralcommissioning/commissioningcomplete%28completion%29.md)
 - [func commissioningComplete(completionHandler: (MTRGeneralCommissioningClusterCommissioningCompleteResponseParams?, (any Error)?) -> Void)](./mtrbaseclustergeneralcommissioning/commissioningcomplete%28completionhandler%29.md)
 - [func commissioningComplete(with: MTRGeneralCommissioningClusterCommissioningCompleteParams?, completion: (MTRGeneralCommissioningClusterCommissioningCompleteResponseParams?, (any Error)?) -> Void)](./mtrbaseclustergeneralcommissioning/commissioningcomplete%28with,completion%29.md)
+  Indicates that the commissioning process is complete.
 - [func commissioningComplete(with: MTRGeneralCommissioningClusterCommissioningCompleteParams?, completionHandler: (MTRGeneralCommissioningClusterCommissioningCompleteResponseParams?, (any Error)?) -> Void)](./mtrbaseclustergeneralcommissioning/commissioningcomplete%28with,completionhandler%29.md)
 - [func readAttributeAcceptedCommandList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclustergeneralcommissioning/readattributeacceptedcommandlist%28completion%29.md)
 - [func readAttributeAcceptedCommandList(completionHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclustergeneralcommissioning/readattributeacceptedcommandlist%28completionhandler%29.md)
@@ -57,6 +65,7 @@ class MTRBaseClusterGeneralCommissioning
 - [func readAttributeSupportsConcurrentConnection(completion: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclustergeneralcommissioning/readattributesupportsconcurrentconnection%28completion%29.md)
 - [func readAttributeSupportsConcurrentConnection(completionHandler: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclustergeneralcommissioning/readattributesupportsconcurrentconnection%28completionhandler%29.md)
 - [func setRegulatoryConfigWith(MTRGeneralCommissioningClusterSetRegulatoryConfigParams, completion: (MTRGeneralCommissioningClusterSetRegulatoryConfigResponseParams?, (any Error)?) -> Void)](./mtrbaseclustergeneralcommissioning/setregulatoryconfigwith%28_,completion%29.md)
+  Sets the regulatory configuration for the device.
 - [func setRegulatoryConfigWith(MTRGeneralCommissioningClusterSetRegulatoryConfigParams, completionHandler: (MTRGeneralCommissioningClusterSetRegulatoryConfigResponseParams?, (any Error)?) -> Void)](./mtrbaseclustergeneralcommissioning/setregulatoryconfigwith%28_,completionhandler%29.md)
 - [func subscribeAttributeAcceptedCommandList(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclustergeneralcommissioning/subscribeattributeacceptedcommandlist%28with,subscriptionestablished,reporthandler%29.md)
 - [func subscribeAttributeAcceptedCommandList(withMinInterval: NSNumber, maxInterval: NSNumber, params: MTRSubscribeParams?, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclustergeneralcommissioning/subscribeattributeacceptedcommandlist%28withmininterval,maxinterval,params,subscriptionestablished,reporthandler%29.md)

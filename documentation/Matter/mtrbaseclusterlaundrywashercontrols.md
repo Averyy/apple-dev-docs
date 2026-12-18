@@ -4,7 +4,7 @@
 **Kind**: class  
 **Role**: Class
 
-Cluster Laundry Washer Controls
+An interface for remotely monitoring and controlling the functionality of a washing device, such as a washing machine.
 
 **Availability**:
 - iOS 18.4+
@@ -24,10 +24,6 @@ class MTRBaseClusterLaundryWasherControls
 ```objc
 @interface MTRBaseClusterLaundryWasherControls : MTRGenericBaseCluster
 ```
-
-## Overview
-
-This cluster supports remotely monitoring and controlling the different types of functionality available to a washing device, such as a washing machine.
 
 ## Topics
 

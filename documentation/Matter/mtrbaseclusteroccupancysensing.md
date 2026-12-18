@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+An interface to occupancy sensing, including configuration and notifications of occupancy status.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -22,6 +24,12 @@ class MTRBaseClusterOccupancySensing
 ```objc
 @interface MTRBaseClusterOccupancySensing : MTRGenericBaseCluster
 ```
+
+## Overview
+
+The server cluster supports occupancy sensing based on one or more sensing modalities.
+
+Use this class to read and write the attributes of this cluster on one endpoint of a node. Create an instance with [`init(device:endpointID:queue:)`](./mtrbaseclusteroccupancysensing/init%28device,endpointid,queue%29.md), passing the [`MTRBaseDevice`](./mtrbasedevice.md) that represents the node, the ID of the endpoint, and the queue on which the framework calls your completion handlers.
 
 ## Topics
 

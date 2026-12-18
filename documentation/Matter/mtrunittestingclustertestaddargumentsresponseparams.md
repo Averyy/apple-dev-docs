@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The response that the Test Add Arguments command in the Unit Testing cluster returns, which carries the sum of the two arguments.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -27,6 +29,7 @@ class MTRUnitTestingClusterTestAddArgumentsResponseParams
 
 ### Initializers
 - [init(responseValue: [String : Any]) throws](./mtrunittestingclustertestaddargumentsresponseparams/init%28responsevalue%29.md)
+  Creates an instance from a response-value dictionary.
 ### Instance Properties
 - [var returnValue: NSNumber](./mtrunittestingclustertestaddargumentsresponseparams/returnvalue.md)
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrunittestingclustertestaddargumentsresponseparams/timedinvoketimeoutms.md)

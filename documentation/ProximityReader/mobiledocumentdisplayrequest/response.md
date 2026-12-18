@@ -1,6 +1,6 @@
 # MobileDocumentDisplayRequest.Response
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Kind**: struct  
 **Role**: Structure
 

@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Mfg Specific Ping command, a manufacturer-specific extension to the Basic Information cluster that Matter no longer includes.
+
 **Availability**:
 - iOS 16.1+ - Deprecated in 16.4
 - iPadOS 16.1+ - Deprecated in 16.4

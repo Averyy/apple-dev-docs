@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The response that the Content App Message command in the Content App Observer cluster returns, with a status and optional data.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+
@@ -27,7 +29,7 @@ class MTRContentAppObserverClusterContentAppMessageResponseParams
 
 ### Initializers
 - [init(responseValue: [String : Any]) throws](./mtrcontentappobserverclustercontentappmessageresponseparams/init%28responsevalue%29.md)
-  Initialize an MTRContentAppObserverClusterContentAppMessageResponseParams with a response-value dictionary of the sort that MTRDeviceResponseHandler would receive.
+  Creates an instance from a response-value dictionary.
 ### Instance Properties
 - [var data: String?](./mtrcontentappobserverclustercontentappmessageresponseparams/data.md)
 - [var encodingHint: String?](./mtrcontentappobserverclustercontentappmessageresponseparams/encodinghint.md)

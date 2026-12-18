@@ -4,7 +4,7 @@
 **Kind**: method  
 **Role**: Instance Method
 
-Command AddNetwork
+Adds a Thread network to the directory, using the operational dataset you supply.
 
 **Availability**:
 - iOS 18.4+
@@ -31,7 +31,12 @@ func addNetwork(with params: MTRThreadNetworkDirectoryClusterAddNetworkParams) a
 
 ## Discussion
 
-Adds an entry to the ThreadNetworks attribute with the specified Thread Operational Dataset.
+Adds an entry to the `ThreadNetworks` attribute with the specified Thread operational dataset.
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTRThreadNetworkDirectoryClusterAddNetworkParams`](../mtrthreadnetworkdirectoryclusteraddnetworkparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

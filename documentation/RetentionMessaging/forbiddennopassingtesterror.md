@@ -35,6 +35,8 @@ Your server needs to pass a performance test before you can call the [`Configure
   An error that indicates a default message isn’t configured.
 - [object ExistingPerformanceTestRunError](./existingperformancetestrunerror.md)
   An error that indicates an error with an existing test.
+- [object ForbiddenAppNotBundlePrincipalAppError](./forbiddenappnotbundleprincipalapperror.md)
+  An error that indicates the requesting app isn’t the principal app of the subscription bundle or suite.
 - [object HeaderTooLongError](./headertoolongerror.md)
   An error that indicates the header text is too long.
 - [object ImageAlreadyExistsError](./imagealreadyexistserror.md)
@@ -55,8 +57,6 @@ Your server needs to pass a performance test before you can call the [`Configure
   An error that indicates the product ID is invalid.
 - [object InvalidRequestIdError](./invalidrequestiderror.md)
   An error that indicates the request ID is invalid.
-- [object MaximumNumberOfImagesReachedError](./maximumnumberofimagesreachederror.md)
-  An error that indicates when you reach the maximum number of uploaded images.
 
 
 ---

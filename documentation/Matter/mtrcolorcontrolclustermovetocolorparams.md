@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Move To Color command in the Color Control cluster, which changes the color of a device to a target value over a transition time.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -22,6 +24,10 @@ class MTRColorControlClusterMoveToColorParams
 ```objc
 @interface MTRColorControlClusterMoveToColorParams : NSObject
 ```
+
+## Overview
+
+Pass an instance of this type to the [`moveToColor(with:completion:)`](./mtrbaseclustercolorcontrol/movetocolor%28with,completion%29.md) method.
 
 ## Topics
 

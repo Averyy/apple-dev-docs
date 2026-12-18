@@ -21,6 +21,10 @@ The latest transaction for the subscription group.
 let transaction: VerificationResult<Transaction>
 ```
 
+## Mentions
+
+- [Merchandising subscription bundles in your app](../../../merchandising-bundles.md)
+
 ## See Also
 
 ### Getting subscription status information

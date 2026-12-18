@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Color Loop Set command in the Color Control cluster, which activates a color loop that cycles a light through its hues.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

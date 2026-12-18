@@ -36,7 +36,7 @@ Accessories may include locations such as buttons, and thumb sticks, and grips.
 
 ## See Also
 
-### Anchoring to accessories
+### Anchoring accessories
 - [AnchoringComponent.AccessoryAnchoringSource](./accessoryanchoringsource.md)
   Defines the source of accessory anchoring target based on how it is created.
 

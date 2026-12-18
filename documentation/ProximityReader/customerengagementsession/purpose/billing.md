@@ -1,6 +1,6 @@
 # CustomerEngagementSession.Purpose.billing
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Kind**: case  
 **Role**: Case
 

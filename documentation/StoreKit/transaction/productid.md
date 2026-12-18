@@ -21,6 +21,13 @@ The product identifier of the Apple In-App Purchase.
 let productID: String
 ```
 
+## Mentions
+
+- [Merchandising subscription bundles in your app](../merchandising-bundles.md)
+- [Merchandising subscription suites in your app](../merchandising-suites.md)
+- [Testing a subscription bundle or suite in Xcode](../testing-a-subscription-bundle-or-suite-in-xcode.md)
+- [Testing an interrupted purchase in Xcode](../testing-an-interrupted-purchase-in-xcode.md)
+
 ## Discussion
 
 You create product identifiers for Apple In-App Purchases in App Store Connect.

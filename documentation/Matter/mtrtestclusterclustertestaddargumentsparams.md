@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Test Add Arguments command in the Unit Testing cluster, which returns the sum of two arguments.
+
 **Availability**:
 - iOS 16.1+ - Deprecated in 16.4
 - iPadOS 16.1+ - Deprecated in 16.4

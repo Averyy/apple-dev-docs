@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Up Or Open command in the Window Covering cluster, which moves the covering to its installed open limits.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -22,6 +24,10 @@ class MTRWindowCoveringClusterUpOrOpenParams
 ```objc
 @interface MTRWindowCoveringClusterUpOrOpenParams : NSObject
 ```
+
+## Overview
+
+Pass an instance of this type to the [`upOrOpen(with:completion:)`](./mtrbaseclusterwindowcovering/uporopen%28with,completion%29.md) method.
 
 ## Topics
 

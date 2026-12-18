@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Get Credential Status command in the Door Lock cluster, which retrieves the status of a credential by index.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

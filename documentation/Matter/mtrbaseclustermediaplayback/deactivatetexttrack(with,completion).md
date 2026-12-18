@@ -4,7 +4,7 @@
 **Kind**: method  
 **Role**: Instance Method
 
-Command DeactivateTextTrack
+Deactivates the active text track for the media that is playing.
 
 **Availability**:
 - iOS 18.4+
@@ -29,9 +29,10 @@ func deactivateTextTrack(with params: MTRMediaPlaybackClusterDeactivateTextTrack
 - (void) deactivateTextTrackWithParams:(MTRMediaPlaybackClusterDeactivateTextTrackParams *) params completion:(MTRStatusCompletion) completion;
 ```
 
-## Discussion
+## Parameters
 
-This command is used to deactivate a specific Text Track for the media being played.
+- `params`: The parameters of the command, as an [`MTRMediaPlaybackClusterDeactivateTextTrackParams`](../mtrmediaplaybackclusterdeactivatetexttrackparams.md) object. Pass `nil` if the command doesn’t require any properties from the parameter type.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

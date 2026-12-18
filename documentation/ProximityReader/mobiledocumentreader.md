@@ -1,6 +1,6 @@
 # MobileDocumentReader
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Kind**: class  
 **Role**: Class
 
@@ -23,9 +23,7 @@ final class MobileDocumentReader
 
 ## Overview
 
-After creating the `MobileDocumentReader` object, call [`prepare(using:)`](./mobiledocumentreader/prepare%28using%29.md) to prepare the device for mobile document reading. Use the returned [`MobileDocumentReaderSession`](./mobiledocumentreadersession.md) object to read mobile documents.
-
-You can optionally display your brand’s name and logo during a mobile document read. To do this, your server needs to generate a reader token, then pass the token as an argument to the [`prepare(using:)`](./mobiledocumentreader/prepare%28using%29.md) method.
+After creating the `MobileDocumentReader` object, call [`prepare(using:)`](./mobiledocumentreader/prepare%28using%29.md) to prepare the device for mobile document reading. Use the returned [`MobileDocumentReaderSession`](./mobiledocumentreadersession.md) object to read mobile documents. You can optionally display your brand’s name and logo during a mobile document read. To do this, your server needs to generate a reader token, then pass the token as an argument to [`prepare(using:)`](./mobiledocumentreader/prepare%28using%29.md).
 
 ## Topics
 
@@ -54,13 +52,9 @@ You can optionally display your brand’s name and logo during a mobile document
 
 ## See Also
 
-### Mobile document reader
-- [Adopting the Verifier API in your iPhone app](./adopting-the-verifier-api-in-your-iphone-app.md)
-  Configure and test ID Verifier support in your app for reading mobile documents.
-- [Generating reader tokens for the Verifier API](./generating-reader-tokens-for-the-verifier-api.md)
-  Configure your server to generate reader tokens to prepare a device for mobile document reading.
-- [Checking IDs with the Verifier API](./checking-ids-with-the-verifier-api.md)
-  Read and verify mobile driver’s license, photo ID, and National ID information without any additional hardware.
+### Mobile documents
+- [Mobile documents](./mobile-documents.md)
+  Read and verify mobile driver’s licenses and other identity documents with the Verifier API.
 - [class MobileDocumentReaderSession](./mobiledocumentreadersession.md)
   The object you use to start reading a mobile document.
 

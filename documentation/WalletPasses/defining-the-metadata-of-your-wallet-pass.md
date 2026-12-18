@@ -33,13 +33,13 @@ Airline boarding passes in iOS 26 and later use semantic tags to display the mos
 
 ![An illustration of a boarding pass with the various field highlighted.](https://developer.apple.com/tutorials/images/com.apple.walletpasses/pass-fields-layout-airline-boarding-pass-semantic@2x.png)
 
-For a more detailed guide on boarding passes, see [Creating an airline boarding pass using semantic tags](./creating-an-airline-boarding-pass-using-semantic-tags.md).
+For a more detailed guide on boarding passes, see [Creating dynamic airline boarding passes by using semantic tags](./creating-dynamic-airline-boarding-passes-by-using-semantic-tags.md).
 
 ### Event tickets
 
 Poster event tickets utilize semantic tags to automatically lay out relevant event information in your pass design. Semantic tags are only available for sports and live performance event tickets; all other events utilize nonposter event tickets with pass fields.
 
-> **Note**: Certain semantic tags are required to display poster event tickets, and if you don’t include them, the system displays a nonposter event ticket instead. For more information, see [Add the required semantic tags](./creating-an-airline-boarding-pass-using-semantic-tags.md#Add-the-required-semantic-tags).
+> **Note**: Certain semantic tags are required to display poster event tickets, and if you don’t include them, the system displays a nonposter event ticket instead. For more information, see [Add the required semantic tags](./creating-dynamic-airline-boarding-passes-by-using-semantic-tags.md#Add-the-required-semantic-tags).
 
 For sports event tickets, there are three categories of semantic tags:
 
@@ -79,7 +79,7 @@ The primary fields display airport codes. The auxiliary and secondary fields dis
 
 ![An illustration of an airline boarding pass  with the various fields highlighted.](https://developer.apple.com/tutorials/images/com.apple.walletpasses/pass-fields-layout-airline-boarding-pass@2x.png)
 
-For a more details on boarding passes, see [Creating an airline boarding pass using semantic tags](./creating-an-airline-boarding-pass-using-semantic-tags.md).
+For a more details on boarding passes, see [Creating dynamic airline boarding passes by using semantic tags](./creating-dynamic-airline-boarding-passes-by-using-semantic-tags.md).
 
 ### Coupons
 

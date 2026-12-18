@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters that configure the storage, certificates, and server behavior of a controller factory when it starts.
+
 **Availability**:
 - iOS 16.1+ - Deprecated in 16.4
 - iPadOS 16.1+ - Deprecated in 16.4

@@ -23,6 +23,10 @@ func withUnsafePointer<R, E>(_ body: (UnsafePointer<Element>, Span<Int>, Span<In
 
 Available when `Element` conforms to `BitwiseCopyable`.
 
+## Mentions
+
+- [Accessing multidimensional array data](../../accessing-multidimensional-array-data.md)
+
 ## Return Value
 
 The value returned by the closure.

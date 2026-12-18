@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+Language and unit configuration for a node.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -22,6 +24,12 @@ class MTRBaseClusterLocalizationConfiguration
 ```objc
 @interface MTRBaseClusterLocalizationConfiguration : MTRGenericBaseCluster
 ```
+
+## Overview
+
+Nodes can operate in any region of the world. These regions can have differing common languages, units of measurement, and numerical formatting standards. As such, nodes that visually or audibly convey information need a mechanism that lets the user configure them to use their preferred language and units.
+
+Use this class to read and write the attributes of this cluster on one endpoint of a node. Create an instance with [`init(device:endpointID:queue:)`](./mtrbaseclusterlocalizationconfiguration/init%28device,endpointid,queue%29.md), passing the [`MTRBaseDevice`](./mtrbasedevice.md) that represents the node, the ID of the endpoint, and the queue on which the framework calls your completion handlers.
 
 ## Topics
 

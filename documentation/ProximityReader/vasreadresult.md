@@ -1,6 +1,6 @@
 # VASReadResult
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Kind**: struct  
 **Role**: Structure
 
@@ -48,7 +48,7 @@ A `VASReadResult` object contains the encrypted loyalty card information from th
 
 ## See Also
 
-### Loyalty card requests
+### Reading loyalty passes
 - [Accepting loyalty passes from Wallet](./accepting-loyalty-passes-from-wallet.md)
   Set up the necessary components so your app can begin using Tap to Pay on iPhone to read and issue loyalty passes.
 - [class VASRequest](./vasrequest.md)

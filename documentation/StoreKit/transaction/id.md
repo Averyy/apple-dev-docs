@@ -21,6 +21,11 @@ The unique identifier for the transaction.
 let id: UInt64
 ```
 
+## Mentions
+
+- [Merchandising subscription bundles in your app](../merchandising-bundles.md)
+- [Merchandising subscription suites in your app](../merchandising-suites.md)
+
 ## Discussion
 
 Every transaction such as an Apple In-App Purchase, restore, or subscription renewal has a unique transaction identifier.

@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+An interface for launching content on a media player device such as a TV or speaker.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -23,6 +25,10 @@ class MTRBaseClusterContentLauncher
 @interface MTRBaseClusterContentLauncher : MTRGenericBaseCluster
 ```
 
+## Overview
+
+Use this class to read and write the attributes of this cluster and send its commands to one endpoint of a node. Create an instance with [`init(device:endpointID:queue:)`](./mtrbaseclustercontentlauncher/init%28device,endpointid,queue%29.md), passing the [`MTRBaseDevice`](./mtrbasedevice.md) that represents the node, the ID of the endpoint, and the queue on which the framework calls your completion handlers.
+
 ## Topics
 
 ### Initializers
@@ -31,8 +37,10 @@ class MTRBaseClusterContentLauncher
   For all instance methods (reads, writes, commands) that take a completion, the completion will be called on the provided queue.
 ### Instance Methods
 - [func launchContent(with: MTRContentLauncherClusterLaunchContentParams, completion: (MTRContentLauncherClusterLauncherResponseParams?, (any Error)?) -> Void)](./mtrbaseclustercontentlauncher/launchcontent%28with,completion%29.md)
+  Launches the specified content, optionally with search criteria.
 - [func launchContent(with: MTRContentLauncherClusterLaunchContentParams, completionHandler: (MTRContentLauncherClusterLaunchResponseParams?, (any Error)?) -> Void)](./mtrbaseclustercontentlauncher/launchcontent%28with,completionhandler%29.md)
 - [func launchURL(with: MTRContentLauncherClusterLaunchURLParams, completion: (MTRContentLauncherClusterLauncherResponseParams?, (any Error)?) -> Void)](./mtrbaseclustercontentlauncher/launchurl%28with,completion%29.md)
+  Launches content from a specified URL.
 - [func launchURL(with: MTRContentLauncherClusterLaunchURLParams, completionHandler: (MTRContentLauncherClusterLaunchResponseParams?, (any Error)?) -> Void)](./mtrbaseclustercontentlauncher/launchurl%28with,completionhandler%29.md)
 - [func readAttributeAcceptHeader(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclustercontentlauncher/readattributeacceptheader%28completion%29.md)
 - [func readAttributeAcceptHeader(completionHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclustercontentlauncher/readattributeacceptheader%28completionhandler%29.md)

@@ -4,7 +4,7 @@
 **Kind**: method  
 **Role**: Instance Method
 
-Command SetActiveDatasetRequest
+Sets the active dataset of the border router’s Thread network.
 
 **Availability**:
 - iOS 18.4+
@@ -31,7 +31,12 @@ func setActiveDatasetRequestWith(_ params: MTRThreadBorderRouterManagementCluste
 
 ## Discussion
 
-This command SHALL be used to set the active Dataset of the Thread network to which the Border Router is connected, when there is no active dataset already.
+The command works only when the border router’s `ActiveDatasetTimestamp` attribute is `null`; otherwise, the command fails with an invalid-in-state status. Start the fail-safe timer before you invoke this command.
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTRThreadBorderRouterManagementClusterSetActiveDatasetRequestParams`](../mtrthreadborderroutermanagementclustersetactivedatasetrequestparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

@@ -4,7 +4,7 @@
 **Kind**: class  
 **Role**: Class
 
-Cluster Energy EVSE Mode
+An interface for selecting an electric vehicle supply equipment (EVSE) mode from a list of supported options.
 
 **Availability**:
 - iOS 18.4+
@@ -25,10 +25,6 @@ class MTRBaseClusterEnergyEVSEMode
 @interface MTRBaseClusterEnergyEVSEMode : MTRGenericBaseCluster
 ```
 
-## Overview
-
-Attributes and commands for selecting a mode from a list of supported options.
-
 ## Topics
 
 ### Initializers
@@ -36,7 +32,7 @@ Attributes and commands for selecting a mode from a list of supported options.
   For all instance methods (reads, writes, commands) that take a completion, the completion will be called on the provided queue.
 ### Instance Methods
 - [func changeToMode(with: MTREnergyEVSEModeClusterChangeToModeParams, completion: (MTREnergyEVSEModeClusterChangeToModeResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterenergyevsemode/changetomode%28with,completion%29.md)
-  Command ChangeToMode
+  Changes the electric vehicle supply equipment (EVSE) to a different mode.
 - [func readAttributeAcceptedCommandList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterenergyevsemode/readattributeacceptedcommandlist%28completion%29.md)
 - [func readAttributeAttributeList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterenergyevsemode/readattributeattributelist%28completion%29.md)
 - [func readAttributeClusterRevision(completion: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusterenergyevsemode/readattributeclusterrevision%28completion%29.md)

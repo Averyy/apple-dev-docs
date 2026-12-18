@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Review Fabric Restrictions command in the Access Control cluster, which requests a review of the fabric’s access restrictions.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+

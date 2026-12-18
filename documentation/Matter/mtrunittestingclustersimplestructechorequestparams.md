@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Simple Struct Echo Request command in the Unit Testing cluster, which sends a structure for the server to echo.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+

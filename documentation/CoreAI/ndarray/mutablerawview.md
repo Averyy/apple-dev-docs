@@ -21,6 +21,10 @@ A type-erased mutable view over the memory owned by a tensor.
 struct MutableRawView
 ```
 
+## Mentions
+
+- [Accessing multidimensional array data](../accessing-multidimensional-array-data.md)
+
 ## Topics
 
 ### Creating a mutable raw view

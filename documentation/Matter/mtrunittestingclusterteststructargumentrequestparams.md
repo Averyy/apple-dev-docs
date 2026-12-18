@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Test Struct Argument Request command in the Unit Testing cluster, which sends a simple structure.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+

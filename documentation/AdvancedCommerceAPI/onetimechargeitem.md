@@ -31,8 +31,8 @@ object OneTimeChargeItem
 - `SKU` (SKU) *(required)*: The product identifier.
 
   **Maximum Length**: `128`
+- `taxCode` (taxCode): The tax code for the item. Provide it here or in the request’s `taxCode`; the item’s value takes precedence.
 - `partners` ([Partner])
-- `taxCode` (taxCode)
 
 ## See Also
 

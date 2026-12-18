@@ -41,7 +41,7 @@ struct AccessoryAnchoringSource
 
 ## See Also
 
-### Anchoring to accessories
+### Anchoring accessories
 - [AnchoringComponent.AccessoryLocation](./accessorylocation.md)
   A reference to points of interest on a tracked accessory.
 

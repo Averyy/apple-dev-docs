@@ -2,1075 +2,1075 @@
   "hashes": {
     "https://docs.swift.org/latest/data/documentation/cxx.json": {
       "file_path": "documentation/Swift-Org/Cxx/Cxx.md",
-      "hash": "998714b66eee7e7681c8866d15519449b004aa1533651c0960bf2bf661ff80bd"
+      "hash": "8a68ea275f9f8f4236a416a52a8572def93b7bd5108a51fa92a57e6d2c04273c"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxborrowingiterator.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxborrowingiterator.md",
-      "hash": "64cd314af1aabc80d71bdbf95d5b2c7faa3334bfcbc05b1e6e0ab696cd8b4860"
+      "hash": "0a70002cfe50e938a70bef8cb1bcdbb97f353729d3aec56b1f9045b2ba948107"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxborrowingiterator/borrowingiteratorprotocol-implementations.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxborrowingiterator/borrowingiteratorprotocol-implementations.md",
-      "hash": "65e25bb18a6de1116e359427876bdbf02a4e9b7def81b41f8590a60a0b851c52"
+      "hash": "7bbc21d1b9cbe7ee4316658f52bf8b0b307eff9a0c8753dd828a4b044a86914e"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxborrowingiterator/count.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxborrowingiterator/count.md",
-      "hash": "e9cd8d4fd15a75801a7dfa5466b28b5a01ad2c35b5b8a293e8844edae7c6587c"
+      "hash": "f65b663eeba166da73751c1d3569995db116b365f1a96769a794d52cd07cb52f"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxborrowingiterator/init(begin:end:sequence:).json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxborrowingiterator/init(begin,end,sequence).md",
-      "hash": "234b31519d5afd964bf9f70a90442a20b6c2be4f0a125be2189e55df35bab61f"
+      "hash": "a9d368c0b0c1ecba2bef09545f72127772f5d100c3e2661734ce746c240dadc3"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxborrowingiterator/nextspan()-7x8ui.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxborrowingiterator/nextspan()-7x8ui.md",
-      "hash": "7a8b1fe3c16dc07caae50a492e1c4582b24224a1957bef7a1aa5cfd78ad3c669"
+      "hash": "1ad32d4daf0b08b046d26aafd9a8689c0289fe4638fcf99f32100b0e6d4ba9e0"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxborrowingiterator/nextspan().json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxborrowingiterator/nextspan().md",
-      "hash": "ad1dcb54e01562db1ef1f99e1e1d79fb91eba3132e66e03d9e914a21f0f60ac3"
+      "hash": "3ef10c3eba28b3d6063f74206bce6b10c7a2ac91db02f20ef19cfe94310c34d9"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxborrowingiterator/nextspan(maxcount:)-5n5j9.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxborrowingiterator/nextspan(maxcount)-5n5j9.md",
-      "hash": "99fdb752c1404387599ef7e189e61d5dba6d18a36a2299039cbddd48197e4a68"
+      "hash": "ebe34ade51790bba80997c2c25cd46394e802b63a6881f8b73ea5917fc340f09"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxborrowingiterator/nextspan(maxcount:)-9yg0c.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxborrowingiterator/nextspan(maxcount)-9yg0c.md",
-      "hash": "af1b1ae45cc7cbcbe8df0b9fd901a2877a3beb84effbce460c5470049e9ae15b"
+      "hash": "461f4730656f8522c9191c1bdb28fc14535939589e02fa4e788837e4fa0964f2"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxborrowingiterator/skip(by:).json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxborrowingiterator/skip(by).md",
-      "hash": "a0201c795728c4dfa5722cef9e22ddace4670c15b9a88056fa979b48a0a06306"
+      "hash": "4512142927d148cd93e28b8ebad8029b0ec43f343cf65989302bef909c852e71"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxconvertibletobool.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxconvertibletobool.md",
-      "hash": "0de6830e6af0615409c22aba1e4660f8b7379a7f8201c99ddc0212a2712e91e1"
+      "hash": "1ac4ce95920ccbf219c72c84cce074a9abae2943348b78abd996a999b6704250"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxconvertibletocollection.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxconvertibletocollection.md",
-      "hash": "6b82d9dc4371887d7d11223a7ee91b6fcace2453c09da735394cc8aaa9a7fd92"
+      "hash": "75e452b07ffd183835c3b573032764701450de74d3c6769954d5635aecba3687"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxconvertibletocollection/element.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxconvertibletocollection/element.md",
-      "hash": "00fcefbf1ee8101d3aa92e39f01cafea7813ee82158f6c3db713ef6fbef28e77"
+      "hash": "6104a5d042246c7909ffb8178bd4445b8723cb4a792180aad24abafca0f0edf8"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxconvertibletocollection/foreach(_:)-5ds8r.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxconvertibletocollection/foreach(_)-5ds8r.md",
-      "hash": "ad8fb54e8b03befb51d5858c9a8256383f7c9a2653f3ad3894b97c6194cf934a"
+      "hash": "7b4282df29117ecccf4ada202f8b4985311d05e106d2c9f2d55bcddf51b28556"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxconvertibletocollection/foreach(_:)-7bkbm.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxconvertibletocollection/foreach(_)-7bkbm.md",
-      "hash": "c97eb1db6635d510fbd13add2808ca0bab80301b499fd28ddad97e1edfddfff5"
+      "hash": "5c196463cb7eb5f395bea4786ed8d893547866857e5c49b4477aa98f915e6b01"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxconvertibletocollection/rawiterator.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxconvertibletocollection/rawiterator.md",
-      "hash": "00a0aa5168dc8f7a1d18d29a2445f68334c0fdb8ca41d65e374088d23afee929"
+      "hash": "bcfb52ea01110c38eb9ae3ceed63a316d34305efd4a10913d7c38f2c2c8efd00"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxdictionary.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxdictionary.md",
-      "hash": "75d94b3bc99b27eaa22b7675afe49953ae06964627e4e8385f2915abf9a4bec8"
+      "hash": "5ecab7fb66a2737ac0e21eeb9604733c8d91743793f06fe447c38bd3042bb776"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxdictionary/compactmapvalues(_:)-218g4.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxdictionary/compactmapvalues(_)-218g4.md",
-      "hash": "7414b2648313133e0d13228be96c3304fbec7b9f31faff3662d9920001c7b5cb"
+      "hash": "9572d541307dde025675d6112840b06d117ad7e36c2bba84686acfd368ea19fe"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxdictionary/compactmapvalues(_:)-9wz36.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxdictionary/compactmapvalues(_)-9wz36.md",
-      "hash": "428a0219572bd9b29d43c708fff692e7149339f8fa4048febafaad8085207e0f"
+      "hash": "790f0a6451b5c42a7e0fd663e1bdfafb8ba0a33ed220f3e8e1137152e478b18d"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxdictionary/element.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxdictionary/element.md",
-      "hash": "443a53242bc9d8632e5ee0a48351bf41f7d219cdb67ff473d4bd409406f79346"
+      "hash": "b28a8a660ac22ef329e19431f2b63a30290d91795f9f210c3422f936e74c8a21"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxdictionary/erase(_:).json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxdictionary/erase(_).md",
-      "hash": "baa6a90845e92fe9afe3a63cf94ade3dc685937c49c20ebe2d9fba8d5aa5ebce"
+      "hash": "8c2190409ac277b576fa950f8d380ec58d9e4e5d6145e846d76f060cdcc17938"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxdictionary/expressiblebydictionaryliteral-implementations.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxdictionary/expressiblebydictionaryliteral-implementations.md",
-      "hash": "50c34a3dcb19cfc567103172ac3e7481a0b807e94eaa8b99ba2e8c628c2854ab"
+      "hash": "ce6be953b99330bf970e9c10ea18f49abae951de39a0f50d137028c1cb8850c6"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxdictionary/filter(_:).json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxdictionary/filter(_).md",
-      "hash": "3d01073328fba2a17cceacce754450fdc58543032d8d515d4a89eb35bf0beefb"
+      "hash": "2255d3f2e2d9189a0a474ea053462f29bef698e059dfa991b7314ee7c591f95d"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxdictionary/init().json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxdictionary/init().md",
-      "hash": "2fd5c3ecfed093d16dfa8d88810c679e01492a5ef2d89ce4e0a260490e1b9c88"
+      "hash": "1feafc4cbb24be8b862d424b21e81c90f41d4aae4986e2f3b5c329f97462d3ca"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxdictionary/init(_:).json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxdictionary/init(_).md",
-      "hash": "2ca470e36f8f0b506dce27cd7e312d6ce6ab7b3da011bd88b3f9b90ecac2d72b"
+      "hash": "7b7a0dddaa1857a9f3eb13c9fc88c01ba4b5cf8c1fde41a3670da469b3ffda7f"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxdictionary/init(dictionaryliteral:).json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxdictionary/init(dictionaryliteral).md",
-      "hash": "8cc113f6648c6ac9a41c8cf30144cbd4e043c864f1ab49e5ecdfc3ed02d45213"
+      "hash": "f4bb33e9a78a9ee642f63d68c7c0a8f65fcc6fa6b839d9843afb392a13779123"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxdictionary/init(grouping:by:).json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxdictionary/init(grouping,by).md",
-      "hash": "1905333b53ab23f3c69d68e9b08ea2e6d01b63bd175c2b5a974f8b02ddd98ef5"
+      "hash": "e89eb2b123cf5552291bf4fb6e84185efe7a4888b31e4f4ee8e262758b473f8c"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxdictionary/insertionresult.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxdictionary/insertionresult.md",
-      "hash": "d3367aedef295923627c791d69425ded153b476f8cabe684f2e84a3841b31fea"
+      "hash": "4df3dfc3e739b6647541db8c6ac6bc9629354894d270337f83d71e9883d29925"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxdictionary/key.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxdictionary/key.md",
-      "hash": "808600a564d653f7971262a174f2499ccfe240cca83f9663f4f3e856b9073a6f"
+      "hash": "852dec9c61893983910f203bb74da6f9bea743674b8221c51a1d4887c942b4e0"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxdictionary/mapvalues(_:)-46s22.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxdictionary/mapvalues(_)-46s22.md",
-      "hash": "713c05c477bb7c237f79d1e44775f384157166adee51011c66cc58deca2418fd"
+      "hash": "a32c44da706da6be5209a7efedb3f12a624cbdf34366436f43056d1fda6888d2"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxdictionary/mapvalues(_:)-9bek8.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxdictionary/mapvalues(_)-9bek8.md",
-      "hash": "df200c1732448ef9b12c9d0d6affb8a00b2a6d29f8a3d4ea06cc9b49aa804bac"
+      "hash": "8978fe34793a6aea5ad434ea6b9137ae1b859369bc9dc8e7e105bc71d63d8bed"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxdictionary/merge(_:uniquingkeyswith:)-5agb4.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxdictionary/merge(_,uniquingkeyswith)-5agb4.md",
-      "hash": "b65035b2db67697a8259b86cad895f6e9d411860a5f323a28d6c7b4a072846ed"
+      "hash": "a50e8930ee8d6242c7d681a958317a820aa91c1490b6a10893a05ee1c7ec9c42"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxdictionary/merge(_:uniquingkeyswith:)-7h62.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxdictionary/merge(_,uniquingkeyswith)-7h62.md",
-      "hash": "7c349897e2bd0a3ca75ea2ad8e7b2f7664b4de63a4ca56ec9595ba81e1c9b986"
+      "hash": "40dd9c84cfc75eeb60e6f863c24ebfcd5e8540c5e9240912207c7f6efb358b63"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxdictionary/merge(_:uniquingkeyswith:)-885ha.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxdictionary/merge(_,uniquingkeyswith)-885ha.md",
-      "hash": "2218748453795b1eb571904d831d87579a65d2947e13adfcc337426370206137"
+      "hash": "03519563497c1552a3d51294459acde74d446c8d43fe69ab7e0565bcb923faad"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxdictionary/merging(_:uniquingkeyswith:)-2gsmu.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxdictionary/merging(_,uniquingkeyswith)-2gsmu.md",
-      "hash": "d87ddd60b0f026b4bd4b4e9a0cb7a9bc8184eadaf6465ae8621625e49384c41e"
+      "hash": "05618ece31e5f06910be600e314373837311be1519a1833de8852125dd9cf02d"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxdictionary/merging(_:uniquingkeyswith:)-5ehky.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxdictionary/merging(_,uniquingkeyswith)-5ehky.md",
-      "hash": "78cfc2ba7dbd19fb32968c818bf143dc3513a99d1de24d7827a4de12fb27148f"
+      "hash": "8b71f0ac7ad7ec8350050ed00e91659114a2f0b3ec651627b154f1c5cac574d4"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxdictionary/merging(_:uniquingkeyswith:)-6epld.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxdictionary/merging(_,uniquingkeyswith)-6epld.md",
-      "hash": "d644b6c5475dbccd70b31cd9b46579bb6daa9f5b996027fe6df159a890e1f658"
+      "hash": "7a4491c1b36ec67fad17b3dd2c5591fbc7e678e0f78c1a2621e4823d4d5d1c8a"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxdictionary/rawiterator.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxdictionary/rawiterator.md",
-      "hash": "26cc84e871c97cc747381a15ed95836529ae0f477a8ecd786dff885a95ea4f06"
+      "hash": "c309fdd9a503430a2e90f030d1644f49e6eb8273a5c5d739d7aafe28ae2d9bf1"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxdictionary/rawmutableiterator.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxdictionary/rawmutableiterator.md",
-      "hash": "5d0015db4b42df927d67d8d95f3eaffe332d7fdd3df6745870a38864ed444632"
+      "hash": "398a12d9d71ad3d122ee3f38c51f6a796297ecfe24c372b9f25469cbf402a195"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxdictionary/removevalue(forkey:).json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxdictionary/removevalue(forkey).md",
-      "hash": "006e263978bf14b412e5e85ab2232b310b0b097dd5f608d34352f0cce4f17c70"
+      "hash": "71d84ef901cf5d097457b4a25ac7e63eb41cc8aa0bdba1e5d58f9d5acbe95465"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxdictionary/size.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxdictionary/size.md",
-      "hash": "55ad8b498ef5e2a76d498aca26e57fe6a1ccf0da9de8d04399dceff72e497f33"
+      "hash": "ac2b77d4bd71b857d5bc4770b25ac0f2f2e6f05e3155454ba1163fe0b598f701"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxdictionary/subscript(_:).json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxdictionary/subscript(_).md",
-      "hash": "74d881f7da375aefc2f9a8456bc57f3d3910e0d379ca8144e562c3a403fdc05a"
+      "hash": "4f9bdb1b7b339598ab31bebb5a52317df4fa97baf0f48dc114e48424d7b5276d"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxdictionary/subscript(_:default:).json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxdictionary/subscript(_,default).md",
-      "hash": "329ac3a7650d7a2e5083357d11ed5326ee7e2cef70ed3495137dfe9987081919"
+      "hash": "aabb72bf18ef174e48904ee1329e768c5ea422168a05f570fc062926d7fd72d1"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxdictionary/value.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxdictionary/value.md",
-      "hash": "38117a925449b1c761751a805646a8f8c617b94536eec53c7dc2bb817cc56789"
+      "hash": "30cc93c97c1bbb04b59c4aa03911adf6cedafb8312e3f205abc19974f25d487a"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxiterable.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxiterable.md",
-      "hash": "f66a5e73c7e99d34d4996ef8ca58e7f88db6a80a1308a1cfbe50b40f4661d9e6"
+      "hash": "36c4955f11cff5d9eb88f5de50498c6d81b431c3ef37da9a0ead0ca133dfbf33"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxiterable/borrowingiterator.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxiterable/borrowingiterator.md",
-      "hash": "e1cb0d2d86f34da3e95c07afff79f17bc2e85cba802d98287449ff61121ee62b"
+      "hash": "81ee95fa796847f464d26ff206df6899d58ff19e3c3b98aaaf0950dfbbb061df"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxiterable/element.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxiterable/element.md",
-      "hash": "28c9527294915d00e9cde9949218787633e2c1d9c341a020e304b40e1205386a"
+      "hash": "0d8e10a5555c93ace2f2ca62b4a5e8dc0ca321d296fdb57f5b77328492f1675b"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxiterable/rawiterator.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxiterable/rawiterator.md",
-      "hash": "22f90e69ab212d54a845ca8a7606dd9f5303cfd504d5a218e50def4fac98b1e9"
+      "hash": "2799777c6edc7ed3de0d258ce993b5482ea3deb87f9c3cac1c8419f3d851c9fb"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxiterator.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxiterator.md",
-      "hash": "6618abfe4c2d1b508c2d9a5ca84fe88db631305465af8295f6e174828dea7933"
+      "hash": "1cd1017ccffe9a0881e5596c83fa59f80e5703e7deae729f2fa4a8b27393d5a9"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxiterator/element.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxiterator/element.md",
-      "hash": "77cde1443672b10d90ea53cb5b70af87cfc5e952ca17538bcf99ce193293e7c1"
+      "hash": "99aad3665f5967b64b244f5a62982f486452ac2e3aeb700291350cbf2629fe1c"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxiterator/init(sequence:).json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxiterator/init(sequence).md",
-      "hash": "4b727d7009f101ef5b3809a20e2477d3c40312a2aa14c5cb89a8a4587678dff8"
+      "hash": "88d05e9b5c37a6a7a3ceec12c304abb93587f3139e91bf97bbe7a24056379eac"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxiterator/next().json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxiterator/next().md",
-      "hash": "2e5e7281106e3c6f14bfb0ede1c7344c541162cb33fca68c7e2b1a8d49df177a"
+      "hash": "6fe9d1c8367dd56b8e21e60b8463cc33b2277e136b920a3e8ea9307c95037800"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxmutablerandomaccesscollection.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxmutablerandomaccesscollection.md",
-      "hash": "74b67ec3bbe2f3ee96e4aa59dc36b86c2928a1a046c3d621b50e1d1566567915"
+      "hash": "d38ba3fa259bcb3cb538d2fe1af5fb62aa3ada70da5ce710e5d150d88493f3ff"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxmutablerandomaccesscollection/rawmutableiterator.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxmutablerandomaccesscollection/rawmutableiterator.md",
-      "hash": "efd9b11c18a9ec1d098c769052cebf588f9d4b5d82fc95a3b029bf50d5c249f7"
+      "hash": "e8393c6ad8eed88078dc512ba9421e3d30336cb867bd259fc057a7e27155ba6d"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxmutablespan.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxmutablespan.md",
-      "hash": "03907ef064846c293af63d318a243a8a8d36988c13756958eee3d76010b40976"
+      "hash": "ecccc3b624171518f6ec4de19180d88c7d4851020f3fa5b99967468148dbddd7"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxmutablespan/element.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxmutablespan/element.md",
-      "hash": "ee764c3d3ae789648c623e8a207277d5dcae894ac63515c3f930279cbb1f9e12"
+      "hash": "54e58019bb14280cf7afe43f44b6fea767fe8f454a4e716172591f40b5466531"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxmutablespan/init().json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxmutablespan/init().md",
-      "hash": "6dbc3f6a52979d048bde14e2ff7e06559324654d43e983a137ed12df0bbd857b"
+      "hash": "e8ece5dd7daf7392775c19a503f4efb705ce42122f8ac95c96c22ebfd1bf5d71"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxmutablespan/init(_:)-2yxw9.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxmutablespan/init(_)-2yxw9.md",
-      "hash": "8515177d58a79bbd47b3d1b851ce53c6498dae8a0bd3de2bb438ebab7149431b"
+      "hash": "3f6c32a38a2c92efb1a8e250aed598cd05ff36366389a29b11c1398f48cb926f"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxmutablespan/init(_:)-6j9kz.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxmutablespan/init(_)-6j9kz.md",
-      "hash": "7126c9affc2617e2c4f9cfdfea1d243832d4de8bfe5cf8fa86b44f634d619fff"
+      "hash": "2b995d2700d98d383fc48fb79f94482cc79c87b4c0acd0703d19dfc94c958dd6"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxmutablespan/init(_:_:).json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxmutablespan/init(_,_).md",
-      "hash": "a0c20c8aa6f65d2db1d9215e01f89e02b886bf7dce0f30476976c1d5fc1f6ac1"
+      "hash": "48c8c33d43ea7165fe697a8621cc233a65be4c3f90740bd1f24b64ed7df65812"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxmutablespan/size().json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxmutablespan/size().md",
-      "hash": "01418860df2eff2cdb9956d9277968099fa0a76ebcb5022dc6a0f6d4fae76407"
+      "hash": "feb98777046eb5d2a425d5c2f94763828b6c42a49f2a7948373172a52d960647"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxmutablespan/size.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxmutablespan/size.md",
-      "hash": "d870ef1bd2e2868b3ee5f8795b8c8b96961b876b67634a95fd1b966e73b1c17e"
+      "hash": "d24c1cb23b13b1a8a6eb12077c1d646ddbf35d94fa0a0f35107d052b0634065a"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxoptional.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxoptional.md",
-      "hash": "c697a6024833317d37c113b369ed559a0ba1976928ac4fdb40fdf8406094a7ef"
+      "hash": "38e730b44182954fe08a56e259a41d90c81c9345ccab9e727dfc11856f8bcc7e"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxoptional/expressiblebynilliteral-implementations.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxoptional/expressiblebynilliteral-implementations.md",
-      "hash": "3763c3e06f8a4aedda00f2ab8fd08e87b48b9f607049f52664ba624160e15ee5"
+      "hash": "4e292d4527d6c91365cb708b6d19ece01c0858a6f6c67e154459dc7a2a86666a"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxoptional/hasvalue.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxoptional/hasvalue.md",
-      "hash": "dca14bc3bba35e71c0f35c54f436b6926e5aab762df49acd6bcf37fd764f31ef"
+      "hash": "927352038388d2cf1a77595935b53d6427446533660d37fedb7fb783d88f06f7"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxoptional/init().json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxoptional/init().md",
-      "hash": "14e5d6d0dd6986201d7d3841048875dc80438ef35e9dec16009cd0231d58cb18"
+      "hash": "9aa52fd0d0509298bf8261f0054ec74c2ac31e228bb8570e538fd2d703236fb0"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxoptional/init(_:).json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxoptional/init(_).md",
-      "hash": "76e1960c1c7c640e5b39470c7047aa8c8fcafe78530e38db817dbb633d99bc8c"
+      "hash": "74c50c7366349207ac480fdad3dacb289fca15e06044a0092ecbdecfdeecda02"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxoptional/init(nilliteral:).json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxoptional/init(nilliteral).md",
-      "hash": "09c3f015af12f6ebe297435433f0ae6f28220ffb04dadad6b5941b52ab673a2c"
+      "hash": "bafc7ce290ec96b823572b21fb120357aef3490ebce8170399773c75a4a01415"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxoptional/pointee.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxoptional/pointee.md",
-      "hash": "e6c7d9c6268f5342559d4a5c766aa7ccc00c891142a50c48391afb996935e791"
+      "hash": "47e6830ba8dc30ff8e902c01901388f82df760c587a507e494aa455925d46701"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxoptional/value.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxoptional/value.md",
-      "hash": "16c841b7bf2ed136d51171e65ea80604b7a30c03eb42a4cfe2074c9c37d4323c"
+      "hash": "a09fd6f8b841105293da836fc08f67f45f8d2a38859a1d169485cc0a900a610a"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxoptional/wrapped.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxoptional/wrapped.md",
-      "hash": "3b42cd8e76d7373b97d1e8f18eea4de62a76d462e6ab9d4f45458151943d2135"
+      "hash": "9e7b3138240e23b1a56c8d96f84a3cd319190dca564ff9d38f1005e2560e411e"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxpair.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxpair.md",
-      "hash": "c99cc979df4017e71f8023a8368c2f62de1d468eceaf7da1d95b08788735e3f8"
+      "hash": "b7a132eca2ff928ea68165bfe34ce6cbde9d510a8c479d34f04d34699817bbcc"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxpair/first-swift.associatedtype.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxpair/first-swift.associatedtype.md",
-      "hash": "f0ab46622d54a439d89f18944d4baebd241abf6dba9e6cfd396260a3d383a448"
+      "hash": "31582f97ce4a17f7645dee010a23e61df1eebf8928ace45e3ed01242ed173c81"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxpair/first-swift.property.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxpair/first-swift.property.md",
-      "hash": "792b863fc363b29cbe42e7607ffeb32cf34a14ec10f83dff9dde35a39622423c"
+      "hash": "382f0c425047bece55cf990046a7d6f641cdd86a4f523fd19c12bc20a5e52f92"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxpair/init(first:second:).json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxpair/init(first,second).md",
-      "hash": "5c0ea2df038b88f70a1e2344869db7695003004ef4ecab59fdafa63c7a089593"
+      "hash": "98ff3ca6f745c1718bf6e19688a5ee37f6ce3405caa2fc21177636f0b8243b99"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxpair/second-swift.associatedtype.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxpair/second-swift.associatedtype.md",
-      "hash": "677b288379883b81eb55215cba87d7c0fa0415fb9bfd260de8b7a4b6c2dc6d49"
+      "hash": "0fc209a8e920b79ad60af10211719418efd649fb21449d0e8c11ef9ac3a59525"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxpair/second-swift.property.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxpair/second-swift.property.md",
-      "hash": "c1f2790b50c86e85de86fc07b92bca4210c0c835931b31209d3cc22030f58f0e"
+      "hash": "516f6037c5f69a2e5d6ea7dffa633dd47665898282af0723dfd47691c6c4b912"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxrandomaccesscollection.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxrandomaccesscollection.md",
-      "hash": "75d4799204d3093c57803899155400b8bc54f5405c3f47dd7c57e0f3033006b0"
+      "hash": "0999d8075acd929f0010f9b8c21d4764e639e72ac3ea64993267deba8ee3d5ce"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxrandomaccesscollection/element.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxrandomaccesscollection/element.md",
-      "hash": "1d60a2f311b2a4a01f066ea33b4e7ccaf5abf3ab6e7e1e9816410c6e4aef7eaf"
+      "hash": "d48694df608ba1302030b562ba73c2a8a6721be398bc6b71534fdf46cc7d4b2a"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxrandomaccesscollection/index.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxrandomaccesscollection/index.md",
-      "hash": "fa45df59e1209672b16641ad5f4c553b3ca923aa515e8d98b80dc5607804837b"
+      "hash": "adf3bb27c4784fb3f2e9db32e82d443e78df7708cc31f3a0b4df56ca475a3b5f"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxrandomaccesscollection/indices.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxrandomaccesscollection/indices.md",
-      "hash": "17ee7556ba2ce079828f107ad3f64eadb7f37979df0e285f1e3be985cf04b39c"
+      "hash": "2d2a4f9a07d8822381e1453c6fc745f5c15161d446b818f81decad312304b846"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxrandomaccesscollection/iterator.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxrandomaccesscollection/iterator.md",
-      "hash": "4fb6331b19b2778a5c656276efd34e22bb6c6fe1abc834ec9fa621ab823776cb"
+      "hash": "bd2311597af8278d4e5e6a63c391a76ed7c271eec9fd8168c558d44f5aa286c1"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxrandomaccesscollection/rawiterator.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxrandomaccesscollection/rawiterator.md",
-      "hash": "70698f0d09e4a24213b60cf5478e9fc0c561cfee49848f3c127ff05912841ccd"
+      "hash": "cabb4fba34d1712764daf89f85aa9722793c66e31d1a7242a67d9616826635c9"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxrandomaccesscollection/subsequence.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxrandomaccesscollection/subsequence.md",
-      "hash": "2fdb554e55492ea0d71f36c0aa91081c342bed8181d2e24b67ff3cd1f971305c"
+      "hash": "dbe77785c76f80269def87ef5ff9a2fc4c0b780eb8cb3b2981ab74e8904c55cf"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxsequence.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxsequence.md",
-      "hash": "9df055c2f7783315b7bf83e08bb78652cd9ef8f4828eaea85a5c8d2f82acd5ae"
+      "hash": "4d244f72c373d020e4b4c89d8f320d176343a461f491550221d78598d9fdb964"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxsequence/element.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxsequence/element.md",
-      "hash": "b64ccde51f02c46da58529192a528c088f85b0210bd247827ef6120191909b07"
+      "hash": "7267c9af25032b649842fbd147c44b491e17aa2fea3ccff7498dcc0858734530"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxsequence/iterator.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxsequence/iterator.md",
-      "hash": "88afd6e8e1b88a210e1b63b147165f6aaec8abfda74b9fffd2f3392f2a27cde4"
+      "hash": "af2ee8e40ebb5f3e629481389e7af0868d1b679868725c0cd2cbd7bb9d50cad0"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxsequence/rawiterator.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxsequence/rawiterator.md",
-      "hash": "c0f9c46937c6b2437117ce073950e4a1af650237e91c5a54eacb55383f34a38a"
+      "hash": "19178e1e212792cc37339c14fa9beccde8cf1a8f16f12e6f89e1184d164a2064"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxset.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxset.md",
-      "hash": "736da7b348b6d51762468e3e2cf217dd6a1e0af12a780ec69bb222bc8987853b"
+      "hash": "cfb640bab10c0b34a373636e4713319db430651ca30f61db100bd5d641a4677d"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxset/contains(_:).json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxset/contains(_).md",
-      "hash": "948cc80af816f649ef4c235c07f6d669e2ebc2ea55cbc0d54ea76083a561c30a"
+      "hash": "f361d868d35bf4bac914d53a7d92cbd9b285755af9ec9eab64e55e5c95a18cdd"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxset/count(_:).json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxset/count(_).md",
-      "hash": "be2b04cedb58cef59ac06aae894e94db57b82c90b19dcc198dd12f71d9c9b314"
+      "hash": "1dac3379a1892b4f57630416855195ebee3c17f2b1d358faaaa9e0f14d1ca8b9"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxset/element.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxset/element.md",
-      "hash": "29c63a402cf2f458f977499061391cdfac56eab91a0c12fbb3e00fd49433e1bd"
+      "hash": "b2455312557629253b6605563f3d5b9297148f9f7b4e3028671d868cf2b97b9a"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxset/init().json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxset/init().md",
-      "hash": "d58e19e8404d2bc9fc9163c9d6738288eec20f9bd03f880dac032ca7768e197f"
+      "hash": "c85078c3974c094788188cc49d5e5e18499cbb3a7f588a3978a63d14d2b4c09b"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxset/init(_:).json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxset/init(_).md",
-      "hash": "8687f9833841122f4a47a237b0bf2db4495eca32fffa52a6379fe4207140e7c6"
+      "hash": "9a075c158c94255b80851a16814e7b16b11dd1d2670ba06e280bff02b0a76d6d"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxset/insertionresult.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxset/insertionresult.md",
-      "hash": "e9c94b58f93923cbfd50aac743b5bf14b18eb4868dbbf2264f8d1de06790ac81"
+      "hash": "5ad8dc0f1500d244083fd7eeead1233a8a2b50d9ee3a6849fc5d94f12e0d1871"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxset/rawiterator.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxset/rawiterator.md",
-      "hash": "365e7655fe45cba03d9fdf7d9c65130b359c6b854f9202730bf805ec7ffcdd00"
+      "hash": "d583ea5c34a85f966df17e8c59feb02edd2dbebd2ce0e101affd2c6e1d678917"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxset/rawmutableiterator.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxset/rawmutableiterator.md",
-      "hash": "b9472d18f3e952be470f1391112014f952bc6740a0203dcb659c32bcf9a96523"
+      "hash": "f33d0aa5556378b630a97acbc7ff1e1b0daf88c099f1b8242f154829b612ec77"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxset/size.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxset/size.md",
-      "hash": "5db8428ecf1d563403b34988da8d24afb6fe7c7365e098a1aa3721aa20059998"
+      "hash": "21737c3384ac29b81ded84de9ab9b278a2bef67a2c467e035286bd9700b31143"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxspan.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxspan.md",
-      "hash": "2c7d2384b42eb34be895d54d187eb4b721d2871902b4a4939ffa7b9971f5f4d4"
+      "hash": "2cd1a6bf1ed491ade2f50065bf2bcfce02a4325a1ba57d1fe37a34c4b2f3df5d"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxspan/element.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxspan/element.md",
-      "hash": "e3936dfe218dbf59b8cebb7faa9edb8ab23dc11630c56060bd5cfbe979a1e29b"
+      "hash": "0884626f777fa4c2118773c1e03341683354f496b55f886c23499d81d803ee9b"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxspan/init().json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxspan/init().md",
-      "hash": "1b849b33bae51d43d3b7b81a0e25344f26ac35ce75325a635841f25ee51fa461"
+      "hash": "47af9eccd4908927efb1eeb134a3f4938ec1ea81276d53b80533515a18651723"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxspan/init(_:)-1orx7.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxspan/init(_)-1orx7.md",
-      "hash": "1c80a23875806e2da93ef6d2359bc395554bf638afefe6b0cf21fa78a5a3f0fb"
+      "hash": "e7983940c3d8319414521db270a52892f94bb2686d33f6f12eb229595117ddae"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxspan/init(_:)-73hp6.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxspan/init(_)-73hp6.md",
-      "hash": "530f315d8df65049c66274b2e2667546fdd718e94674aaf0b57bb0440cab6ac8"
+      "hash": "9ff19f72fc9bd052ba7e803d98b0333d7f8783feb796d2de5e500721b18ee5da"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxspan/init(_:)-749nt.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxspan/init(_)-749nt.md",
-      "hash": "1b010505a00a0df75524b38be8374bc75d306bea23ec30abd4cfb4be299c5729"
+      "hash": "e07b761015d6e3b29e17ff566e61b8b21fed1e552d81c6865c759e3c26570183"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxspan/init(_:_:).json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxspan/init(_,_).md",
-      "hash": "250649c098037d58547e87f3d5b915612baa34cb11bbb080c937eb0785b4fb94"
+      "hash": "b0ada3320fe682ca7bcc3aab2dde1c2b9bef255f2219e5778326a17a35e391a2"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxspan/size().json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxspan/size().md",
-      "hash": "458d1b9a050932db5ebda92152feb31a462d8155c1210f6baba505c0370ff6c0"
+      "hash": "7a1932d8ca1cf1223b1977791c7b4444eddb941b2293445734d9d4a421f52126"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxspan/size.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxspan/size.md",
-      "hash": "17e61c5f409654466467aef0a7b5b82a710d3c00b0b9cd810994edcaf9870744"
+      "hash": "a2f47bd736697fdce8aece79292db91504a949ff99d76280990ddadb96704f07"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxuniqueset.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxuniqueset.md",
-      "hash": "f473bc91b05d32c6a049194b2873ab90accd19c4c0b5369c6557b695aa99d2bc"
+      "hash": "d9fdf62e22aba259199028ed96d25b4867b3c6a2c3a5e5e34b11878dd112257e"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxuniqueset/insert(_:).json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxuniqueset/insert(_).md",
-      "hash": "09cb1d951f2b650e1b9a060e166063b7b8fc2626259bfb499d95154c60829ddc"
+      "hash": "91814c4088280a72c282155f8ba8e4aa0fe2e8236b02aef4038307a06677a77d"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxuniqueset/insertionresult.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxuniqueset/insertionresult.md",
-      "hash": "16a5403aa99b0d021045f055c570c612b8c55d0c76ee349567459f67b6453bd9"
+      "hash": "7198c3a5261c9eba9ab8db1470c8cf3f2c959e02145bc272fbc4f83d62acce80"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxuniqueset/remove(_:).json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxuniqueset/remove(_).md",
-      "hash": "9262a2da2ff954a02e5be9ee1a5f1428b3e509a61bbe4f05416ccbd0a4ce6eb9"
+      "hash": "9ed6696de7f976b264ca0716d0c784fb46e76e02279868278a7db9328ec4fad3"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxvector.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxvector.md",
-      "hash": "eb0f866c9b0bf62c22c9cde60023e090ca9929d44e8e3b356d409eba0269b3bb"
+      "hash": "0a88477c5d6447456f2436d21e73bb53d87aba4b5cc171013f2b40c971365e2c"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxvector/element.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxvector/element.md",
-      "hash": "778e3451e65bbd1525fe53bde844106ad484b7f429a75171631d33ac0a403391"
+      "hash": "113ebd35f304e92b567eacbb8961d53e8e4f222e0804198586601cc3d8b9e974"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxvector/init().json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxvector/init().md",
-      "hash": "c3dcf96df3a1bd202b60a6d3ec2301deb5dfe8858eedb24746deaeaf165a6927"
+      "hash": "97eca1b15162977c6684deea41ef54348dcefd78a97813ae03ccf41cb36ec8e7"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxvector/init(_:).json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxvector/init(_).md",
-      "hash": "27a2c2cb3405732fb2ad36e308ad702eba0ba60bdb147cd68605148c416b0f7a"
+      "hash": "9741b55affea1853b376ca31f2a2f810d0f1e0396ff22442bd667b89f989d1dc"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxvector/push_back(_:).json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxvector/push_back(_).md",
-      "hash": "296b861fcb9a36cae909b851fa808fb0c5fe8616a88a2ce386c77b0f954eb9c7"
+      "hash": "2fabfbdba00c9acbb1396dcf39b5c6bd538e19e08c8b2847493c00237b9cb640"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxvector/rawiterator.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxvector/rawiterator.md",
-      "hash": "81d0a1fd9b76a8eb32c31224f594685e1c607a6607f036e01a9b2f3e0caca747"
+      "hash": "4b6318af7c678d978c36000c98cfb507b1fbf3667d55658da38eb237ff301eef"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxvector/size().json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxvector/size().md",
-      "hash": "f88881bd126fed2e55b7d24fe627372aec5c7b2833b0d06f051fe96545cbf94b"
+      "hash": "4f3d0cb5d355e9cfdd06d260a568514778166e6392487d055fe0bc54d4d39e24"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxvector/size.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxvector/size.md",
-      "hash": "6d8e04a8b7326b65a7f4dcc4ec89ebe4732263bf83fa8530cc5a7b9ce10e153b"
+      "hash": "1625f3090698812fb07ea7b9ae030ac004a0085cfbc5af75d41fa2a394d7b9b0"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/cxxvector/span.json": {
       "file_path": "documentation/Swift-Org/Cxx/cxxvector/span.md",
-      "hash": "76b3d5392ad4ab39308d4eac48b68223d2d1ab525a87755c5742dfc2d5d1899b"
+      "hash": "a98c4ce38b7d3db4443f3e555cdf1591ad5fed31595e2b9ceafa3b7f5de50d67"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/unsafecxxcontiguousiterator.json": {
       "file_path": "documentation/Swift-Org/Cxx/unsafecxxcontiguousiterator.md",
-      "hash": "a74842f6d50706f5a051cc96289e303a0ea35fb5471969c88b5ece358fde3754"
+      "hash": "3eef7aa8967694028c9823b728e68d6c7d2d5944902f023db24fee450972d6f7"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/unsafecxxinputiterator.json": {
       "file_path": "documentation/Swift-Org/Cxx/unsafecxxinputiterator.md",
-      "hash": "4a94c78177497700b51cb44cbebafa56da36d71a0ae514e244edb0cc95134b85"
+      "hash": "65ed8d10833a012491ea711f29b7dba6b640d89ff706b3f6311778b60b54f680"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/unsafecxxinputiterator/dereferenceresult.json": {
       "file_path": "documentation/Swift-Org/Cxx/unsafecxxinputiterator/dereferenceresult.md",
-      "hash": "b82e4b96bcc57b85b842a8c1c0ce0b90443e4375ac94cd54c3aad0bff8e4e4bc"
+      "hash": "4c469b39c513dc12ae1714c5e3236f2f7d7716c41bf95824f34f70e345178475"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/unsafecxxinputiterator/pointee-swift.associatedtype.json": {
       "file_path": "documentation/Swift-Org/Cxx/unsafecxxinputiterator/pointee-swift.associatedtype.md",
-      "hash": "bf719f84fb0037e37af20f81cdc123f3335da863a2e5d403b2c0eb4cc1e2af96"
+      "hash": "30919af7d37cc6b5a5cf46c5b47f5571775876f4ca705aed14c3eb3197b728bf"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/unsafecxxinputiterator/pointee-swift.property.json": {
       "file_path": "documentation/Swift-Org/Cxx/unsafecxxinputiterator/pointee-swift.property.md",
-      "hash": "dc5771c2374257272c09dad97ad2647117311ded0cf0b9ea8755e422e84b940f"
+      "hash": "cbda319bd537da996d203cca86e25c9e0995f8ceef2e59a0d4d8ddf87fc60b2f"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/unsafecxxinputiterator/successor().json": {
       "file_path": "documentation/Swift-Org/Cxx/unsafecxxinputiterator/successor().md",
-      "hash": "0a293dc3667d607280e1af96edee50e4f104e8a523523950ab35b98c72396a87"
+      "hash": "1bc72b9eb05d55faf5a93e15443ba5dd09dbc462866c39514e89e7d3797c0cf3"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/unsafecxxmutablecontiguousiterator.json": {
       "file_path": "documentation/Swift-Org/Cxx/unsafecxxmutablecontiguousiterator.md",
-      "hash": "9a2e3c4cc08620cc7c55b6dcf85ba98c8d606ac7230bf887c3a81db23e3f3b54"
+      "hash": "6bf48fd0b416c27b5e2d79e4e3d4e938949d05fdae9dbc93c457bfdc8e7e35e5"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/unsafecxxmutableinputiterator.json": {
       "file_path": "documentation/Swift-Org/Cxx/unsafecxxmutableinputiterator.md",
-      "hash": "33dbcbdd9c6c3147af3acd222d05d16aeabf3f92aeabaf27b97b93dd46019475"
+      "hash": "a86a99cb20b06b90a36423ac07fc58dea76859bb50df9fb5aae5d05d29d692f7"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/unsafecxxmutableinputiterator/pointee.json": {
       "file_path": "documentation/Swift-Org/Cxx/unsafecxxmutableinputiterator/pointee.md",
-      "hash": "83a84e006374ffa8649a68c663f6d6a31776716eab2e43aba2b53a98ff6ef8ae"
+      "hash": "d17185273d48676451c901417f055e2edf81ea965220379927532dd3820e0624"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/unsafecxxmutablerandomaccessiterator.json": {
       "file_path": "documentation/Swift-Org/Cxx/unsafecxxmutablerandomaccessiterator.md",
-      "hash": "e7787ac886c5964d73705a40f9c6a4c89e64743ab44405ad0f686d3acb09c8da"
+      "hash": "92a5f4d5f55eea8a9fae322ead9858141dc55339e409172a74b88d084cdfaed6"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/unsafecxxrandomaccessiterator.json": {
       "file_path": "documentation/Swift-Org/Cxx/unsafecxxrandomaccessiterator.md",
-      "hash": "ddb85a5854d8a747fd9d2bde9ab54a6c1e287070c8c80adeb3a8ad6b38a79df3"
+      "hash": "02e75016459a2d1a20a0e38cd48eadd733c96d01d24343288ed2eb1e9754eddc"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/unsafecxxrandomaccessiterator/+=(_:_:).json": {
       "file_path": "documentation/Swift-Org/Cxx/unsafecxxrandomaccessiterator/pluseq(_,_).md",
-      "hash": "738951d06009731497018c8e78a2ef8e6d86705b1731ca9dc864ab5e4846a6c7"
+      "hash": "d322b251a1f80dc06f235648a37b6e979dc68cc999509e232d93ab8c8ff1cde1"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/unsafecxxrandomaccessiterator/-(_:_:).json": {
       "file_path": "documentation/Swift-Org/Cxx/unsafecxxrandomaccessiterator/minus(_,_).md",
-      "hash": "7a73862904adcbdc230cb54fecf42592f0b668417c578fd62a8ccc6349a2d1d2"
+      "hash": "1d4ef88bd44a2824646b7b969c70cc1811c3be1004e0b3a27cbc651bd0cd7541"
     },
     "https://docs.swift.org/latest/data/documentation/cxx/unsafecxxrandomaccessiterator/distance.json": {
       "file_path": "documentation/Swift-Org/Cxx/unsafecxxrandomaccessiterator/distance.md",
-      "hash": "bd713a5416b2566e49920e37ca8a061d0b1a444beb0cf870311efcb33d6b49c4"
+      "hash": "fd4fb33502aa09c77dea13757c61002aebf5d8db86456512cb63ed02d26d61de"
     },
     "https://docs.swift.org/latest/documentation/cxx": {
       "file_path": "documentation/Swift-Org/Cxx/Cxx.md",
-      "hash": "998714b66eee7e7681c8866d15519449b004aa1533651c0960bf2bf661ff80bd"
+      "hash": "8a68ea275f9f8f4236a416a52a8572def93b7bd5108a51fa92a57e6d2c04273c"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxborrowingiterator": {
       "file_path": "documentation/Swift-Org/Cxx/cxxborrowingiterator.md",
-      "hash": "64cd314af1aabc80d71bdbf95d5b2c7faa3334bfcbc05b1e6e0ab696cd8b4860"
+      "hash": "0a70002cfe50e938a70bef8cb1bcdbb97f353729d3aec56b1f9045b2ba948107"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxborrowingiterator/borrowingiteratorprotocol-implementations": {
       "file_path": "documentation/Swift-Org/Cxx/cxxborrowingiterator/borrowingiteratorprotocol-implementations.md",
-      "hash": "65e25bb18a6de1116e359427876bdbf02a4e9b7def81b41f8590a60a0b851c52"
+      "hash": "7bbc21d1b9cbe7ee4316658f52bf8b0b307eff9a0c8753dd828a4b044a86914e"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxborrowingiterator/count": {
       "file_path": "documentation/Swift-Org/Cxx/cxxborrowingiterator/count.md",
-      "hash": "e9cd8d4fd15a75801a7dfa5466b28b5a01ad2c35b5b8a293e8844edae7c6587c"
+      "hash": "f65b663eeba166da73751c1d3569995db116b365f1a96769a794d52cd07cb52f"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxborrowingiterator/init(begin:end:sequence:)": {
       "file_path": "documentation/Swift-Org/Cxx/cxxborrowingiterator/init(begin,end,sequence).md",
-      "hash": "234b31519d5afd964bf9f70a90442a20b6c2be4f0a125be2189e55df35bab61f"
+      "hash": "a9d368c0b0c1ecba2bef09545f72127772f5d100c3e2661734ce746c240dadc3"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxborrowingiterator/nextspan()": {
       "file_path": "documentation/Swift-Org/Cxx/cxxborrowingiterator/nextspan().md",
-      "hash": "ad1dcb54e01562db1ef1f99e1e1d79fb91eba3132e66e03d9e914a21f0f60ac3"
+      "hash": "3ef10c3eba28b3d6063f74206bce6b10c7a2ac91db02f20ef19cfe94310c34d9"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxborrowingiterator/nextspan()-7x8ui": {
       "file_path": "documentation/Swift-Org/Cxx/cxxborrowingiterator/nextspan()-7x8ui.md",
-      "hash": "7a8b1fe3c16dc07caae50a492e1c4582b24224a1957bef7a1aa5cfd78ad3c669"
+      "hash": "1ad32d4daf0b08b046d26aafd9a8689c0289fe4638fcf99f32100b0e6d4ba9e0"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxborrowingiterator/nextspan(maxcount:)-5n5j9": {
       "file_path": "documentation/Swift-Org/Cxx/cxxborrowingiterator/nextspan(maxcount)-5n5j9.md",
-      "hash": "99fdb752c1404387599ef7e189e61d5dba6d18a36a2299039cbddd48197e4a68"
+      "hash": "ebe34ade51790bba80997c2c25cd46394e802b63a6881f8b73ea5917fc340f09"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxborrowingiterator/nextspan(maxcount:)-9yg0c": {
       "file_path": "documentation/Swift-Org/Cxx/cxxborrowingiterator/nextspan(maxcount)-9yg0c.md",
-      "hash": "af1b1ae45cc7cbcbe8df0b9fd901a2877a3beb84effbce460c5470049e9ae15b"
+      "hash": "461f4730656f8522c9191c1bdb28fc14535939589e02fa4e788837e4fa0964f2"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxborrowingiterator/skip(by:)": {
       "file_path": "documentation/Swift-Org/Cxx/cxxborrowingiterator/skip(by).md",
-      "hash": "a0201c795728c4dfa5722cef9e22ddace4670c15b9a88056fa979b48a0a06306"
+      "hash": "4512142927d148cd93e28b8ebad8029b0ec43f343cf65989302bef909c852e71"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxconvertibletobool": {
       "file_path": "documentation/Swift-Org/Cxx/cxxconvertibletobool.md",
-      "hash": "0de6830e6af0615409c22aba1e4660f8b7379a7f8201c99ddc0212a2712e91e1"
+      "hash": "1ac4ce95920ccbf219c72c84cce074a9abae2943348b78abd996a999b6704250"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxconvertibletocollection": {
       "file_path": "documentation/Swift-Org/Cxx/cxxconvertibletocollection.md",
-      "hash": "6b82d9dc4371887d7d11223a7ee91b6fcace2453c09da735394cc8aaa9a7fd92"
+      "hash": "75e452b07ffd183835c3b573032764701450de74d3c6769954d5635aecba3687"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxconvertibletocollection/element": {
       "file_path": "documentation/Swift-Org/Cxx/cxxconvertibletocollection/element.md",
-      "hash": "00fcefbf1ee8101d3aa92e39f01cafea7813ee82158f6c3db713ef6fbef28e77"
+      "hash": "6104a5d042246c7909ffb8178bd4445b8723cb4a792180aad24abafca0f0edf8"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxconvertibletocollection/foreach(_:)-5ds8r": {
       "file_path": "documentation/Swift-Org/Cxx/cxxconvertibletocollection/foreach(_)-5ds8r.md",
-      "hash": "ad8fb54e8b03befb51d5858c9a8256383f7c9a2653f3ad3894b97c6194cf934a"
+      "hash": "7b4282df29117ecccf4ada202f8b4985311d05e106d2c9f2d55bcddf51b28556"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxconvertibletocollection/foreach(_:)-7bkbm": {
       "file_path": "documentation/Swift-Org/Cxx/cxxconvertibletocollection/foreach(_)-7bkbm.md",
-      "hash": "c97eb1db6635d510fbd13add2808ca0bab80301b499fd28ddad97e1edfddfff5"
+      "hash": "5c196463cb7eb5f395bea4786ed8d893547866857e5c49b4477aa98f915e6b01"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxconvertibletocollection/rawiterator": {
       "file_path": "documentation/Swift-Org/Cxx/cxxconvertibletocollection/rawiterator.md",
-      "hash": "00a0aa5168dc8f7a1d18d29a2445f68334c0fdb8ca41d65e374088d23afee929"
+      "hash": "bcfb52ea01110c38eb9ae3ceed63a316d34305efd4a10913d7c38f2c2c8efd00"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxdictionary": {
       "file_path": "documentation/Swift-Org/Cxx/cxxdictionary.md",
-      "hash": "75d94b3bc99b27eaa22b7675afe49953ae06964627e4e8385f2915abf9a4bec8"
+      "hash": "5ecab7fb66a2737ac0e21eeb9604733c8d91743793f06fe447c38bd3042bb776"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxdictionary/compactmapvalues(_:)-218g4": {
       "file_path": "documentation/Swift-Org/Cxx/cxxdictionary/compactmapvalues(_)-218g4.md",
-      "hash": "7414b2648313133e0d13228be96c3304fbec7b9f31faff3662d9920001c7b5cb"
+      "hash": "9572d541307dde025675d6112840b06d117ad7e36c2bba84686acfd368ea19fe"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxdictionary/compactmapvalues(_:)-9wz36": {
       "file_path": "documentation/Swift-Org/Cxx/cxxdictionary/compactmapvalues(_)-9wz36.md",
-      "hash": "428a0219572bd9b29d43c708fff692e7149339f8fa4048febafaad8085207e0f"
+      "hash": "790f0a6451b5c42a7e0fd663e1bdfafb8ba0a33ed220f3e8e1137152e478b18d"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxdictionary/element": {
       "file_path": "documentation/Swift-Org/Cxx/cxxdictionary/element.md",
-      "hash": "443a53242bc9d8632e5ee0a48351bf41f7d219cdb67ff473d4bd409406f79346"
+      "hash": "b28a8a660ac22ef329e19431f2b63a30290d91795f9f210c3422f936e74c8a21"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxdictionary/erase(_:)": {
       "file_path": "documentation/Swift-Org/Cxx/cxxdictionary/erase(_).md",
-      "hash": "baa6a90845e92fe9afe3a63cf94ade3dc685937c49c20ebe2d9fba8d5aa5ebce"
+      "hash": "8c2190409ac277b576fa950f8d380ec58d9e4e5d6145e846d76f060cdcc17938"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxdictionary/expressiblebydictionaryliteral-implementations": {
       "file_path": "documentation/Swift-Org/Cxx/cxxdictionary/expressiblebydictionaryliteral-implementations.md",
-      "hash": "50c34a3dcb19cfc567103172ac3e7481a0b807e94eaa8b99ba2e8c628c2854ab"
+      "hash": "ce6be953b99330bf970e9c10ea18f49abae951de39a0f50d137028c1cb8850c6"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxdictionary/filter(_:)": {
       "file_path": "documentation/Swift-Org/Cxx/cxxdictionary/filter(_).md",
-      "hash": "3d01073328fba2a17cceacce754450fdc58543032d8d515d4a89eb35bf0beefb"
+      "hash": "2255d3f2e2d9189a0a474ea053462f29bef698e059dfa991b7314ee7c591f95d"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxdictionary/init()": {
       "file_path": "documentation/Swift-Org/Cxx/cxxdictionary/init().md",
-      "hash": "2fd5c3ecfed093d16dfa8d88810c679e01492a5ef2d89ce4e0a260490e1b9c88"
+      "hash": "1feafc4cbb24be8b862d424b21e81c90f41d4aae4986e2f3b5c329f97462d3ca"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxdictionary/init(_:)": {
       "file_path": "documentation/Swift-Org/Cxx/cxxdictionary/init(_).md",
-      "hash": "2ca470e36f8f0b506dce27cd7e312d6ce6ab7b3da011bd88b3f9b90ecac2d72b"
+      "hash": "7b7a0dddaa1857a9f3eb13c9fc88c01ba4b5cf8c1fde41a3670da469b3ffda7f"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxdictionary/init(dictionaryliteral:)": {
       "file_path": "documentation/Swift-Org/Cxx/cxxdictionary/init(dictionaryliteral).md",
-      "hash": "8cc113f6648c6ac9a41c8cf30144cbd4e043c864f1ab49e5ecdfc3ed02d45213"
+      "hash": "f4bb33e9a78a9ee642f63d68c7c0a8f65fcc6fa6b839d9843afb392a13779123"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxdictionary/init(grouping:by:)": {
       "file_path": "documentation/Swift-Org/Cxx/cxxdictionary/init(grouping,by).md",
-      "hash": "1905333b53ab23f3c69d68e9b08ea2e6d01b63bd175c2b5a974f8b02ddd98ef5"
+      "hash": "e89eb2b123cf5552291bf4fb6e84185efe7a4888b31e4f4ee8e262758b473f8c"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxdictionary/insertionresult": {
       "file_path": "documentation/Swift-Org/Cxx/cxxdictionary/insertionresult.md",
-      "hash": "d3367aedef295923627c791d69425ded153b476f8cabe684f2e84a3841b31fea"
+      "hash": "4df3dfc3e739b6647541db8c6ac6bc9629354894d270337f83d71e9883d29925"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxdictionary/key": {
       "file_path": "documentation/Swift-Org/Cxx/cxxdictionary/key.md",
-      "hash": "808600a564d653f7971262a174f2499ccfe240cca83f9663f4f3e856b9073a6f"
+      "hash": "852dec9c61893983910f203bb74da6f9bea743674b8221c51a1d4887c942b4e0"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxdictionary/mapvalues(_:)-46s22": {
       "file_path": "documentation/Swift-Org/Cxx/cxxdictionary/mapvalues(_)-46s22.md",
-      "hash": "713c05c477bb7c237f79d1e44775f384157166adee51011c66cc58deca2418fd"
+      "hash": "a32c44da706da6be5209a7efedb3f12a624cbdf34366436f43056d1fda6888d2"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxdictionary/mapvalues(_:)-9bek8": {
       "file_path": "documentation/Swift-Org/Cxx/cxxdictionary/mapvalues(_)-9bek8.md",
-      "hash": "df200c1732448ef9b12c9d0d6affb8a00b2a6d29f8a3d4ea06cc9b49aa804bac"
+      "hash": "8978fe34793a6aea5ad434ea6b9137ae1b859369bc9dc8e7e105bc71d63d8bed"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxdictionary/merge(_:uniquingkeyswith:)-5agb4": {
       "file_path": "documentation/Swift-Org/Cxx/cxxdictionary/merge(_,uniquingkeyswith)-5agb4.md",
-      "hash": "b65035b2db67697a8259b86cad895f6e9d411860a5f323a28d6c7b4a072846ed"
+      "hash": "a50e8930ee8d6242c7d681a958317a820aa91c1490b6a10893a05ee1c7ec9c42"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxdictionary/merge(_:uniquingkeyswith:)-7h62": {
       "file_path": "documentation/Swift-Org/Cxx/cxxdictionary/merge(_,uniquingkeyswith)-7h62.md",
-      "hash": "7c349897e2bd0a3ca75ea2ad8e7b2f7664b4de63a4ca56ec9595ba81e1c9b986"
+      "hash": "40dd9c84cfc75eeb60e6f863c24ebfcd5e8540c5e9240912207c7f6efb358b63"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxdictionary/merge(_:uniquingkeyswith:)-885ha": {
       "file_path": "documentation/Swift-Org/Cxx/cxxdictionary/merge(_,uniquingkeyswith)-885ha.md",
-      "hash": "2218748453795b1eb571904d831d87579a65d2947e13adfcc337426370206137"
+      "hash": "03519563497c1552a3d51294459acde74d446c8d43fe69ab7e0565bcb923faad"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxdictionary/merging(_:uniquingkeyswith:)-2gsmu": {
       "file_path": "documentation/Swift-Org/Cxx/cxxdictionary/merging(_,uniquingkeyswith)-2gsmu.md",
-      "hash": "d87ddd60b0f026b4bd4b4e9a0cb7a9bc8184eadaf6465ae8621625e49384c41e"
+      "hash": "05618ece31e5f06910be600e314373837311be1519a1833de8852125dd9cf02d"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxdictionary/merging(_:uniquingkeyswith:)-5ehky": {
       "file_path": "documentation/Swift-Org/Cxx/cxxdictionary/merging(_,uniquingkeyswith)-5ehky.md",
-      "hash": "78cfc2ba7dbd19fb32968c818bf143dc3513a99d1de24d7827a4de12fb27148f"
+      "hash": "8b71f0ac7ad7ec8350050ed00e91659114a2f0b3ec651627b154f1c5cac574d4"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxdictionary/merging(_:uniquingkeyswith:)-6epld": {
       "file_path": "documentation/Swift-Org/Cxx/cxxdictionary/merging(_,uniquingkeyswith)-6epld.md",
-      "hash": "d644b6c5475dbccd70b31cd9b46579bb6daa9f5b996027fe6df159a890e1f658"
+      "hash": "7a4491c1b36ec67fad17b3dd2c5591fbc7e678e0f78c1a2621e4823d4d5d1c8a"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxdictionary/rawiterator": {
       "file_path": "documentation/Swift-Org/Cxx/cxxdictionary/rawiterator.md",
-      "hash": "26cc84e871c97cc747381a15ed95836529ae0f477a8ecd786dff885a95ea4f06"
+      "hash": "c309fdd9a503430a2e90f030d1644f49e6eb8273a5c5d739d7aafe28ae2d9bf1"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxdictionary/rawmutableiterator": {
       "file_path": "documentation/Swift-Org/Cxx/cxxdictionary/rawmutableiterator.md",
-      "hash": "5d0015db4b42df927d67d8d95f3eaffe332d7fdd3df6745870a38864ed444632"
+      "hash": "398a12d9d71ad3d122ee3f38c51f6a796297ecfe24c372b9f25469cbf402a195"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxdictionary/removevalue(forkey:)": {
       "file_path": "documentation/Swift-Org/Cxx/cxxdictionary/removevalue(forkey).md",
-      "hash": "006e263978bf14b412e5e85ab2232b310b0b097dd5f608d34352f0cce4f17c70"
+      "hash": "71d84ef901cf5d097457b4a25ac7e63eb41cc8aa0bdba1e5d58f9d5acbe95465"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxdictionary/size": {
       "file_path": "documentation/Swift-Org/Cxx/cxxdictionary/size.md",
-      "hash": "55ad8b498ef5e2a76d498aca26e57fe6a1ccf0da9de8d04399dceff72e497f33"
+      "hash": "ac2b77d4bd71b857d5bc4770b25ac0f2f2e6f05e3155454ba1163fe0b598f701"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxdictionary/subscript(_:)": {
       "file_path": "documentation/Swift-Org/Cxx/cxxdictionary/subscript(_).md",
-      "hash": "74d881f7da375aefc2f9a8456bc57f3d3910e0d379ca8144e562c3a403fdc05a"
+      "hash": "4f9bdb1b7b339598ab31bebb5a52317df4fa97baf0f48dc114e48424d7b5276d"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxdictionary/subscript(_:default:)": {
       "file_path": "documentation/Swift-Org/Cxx/cxxdictionary/subscript(_,default).md",
-      "hash": "329ac3a7650d7a2e5083357d11ed5326ee7e2cef70ed3495137dfe9987081919"
+      "hash": "aabb72bf18ef174e48904ee1329e768c5ea422168a05f570fc062926d7fd72d1"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxdictionary/value": {
       "file_path": "documentation/Swift-Org/Cxx/cxxdictionary/value.md",
-      "hash": "38117a925449b1c761751a805646a8f8c617b94536eec53c7dc2bb817cc56789"
+      "hash": "30cc93c97c1bbb04b59c4aa03911adf6cedafb8312e3f205abc19974f25d487a"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxiterable": {
       "file_path": "documentation/Swift-Org/Cxx/cxxiterable.md",
-      "hash": "f66a5e73c7e99d34d4996ef8ca58e7f88db6a80a1308a1cfbe50b40f4661d9e6"
+      "hash": "36c4955f11cff5d9eb88f5de50498c6d81b431c3ef37da9a0ead0ca133dfbf33"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxiterable/borrowingiterator": {
       "file_path": "documentation/Swift-Org/Cxx/cxxiterable/borrowingiterator.md",
-      "hash": "e1cb0d2d86f34da3e95c07afff79f17bc2e85cba802d98287449ff61121ee62b"
+      "hash": "81ee95fa796847f464d26ff206df6899d58ff19e3c3b98aaaf0950dfbbb061df"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxiterable/element": {
       "file_path": "documentation/Swift-Org/Cxx/cxxiterable/element.md",
-      "hash": "28c9527294915d00e9cde9949218787633e2c1d9c341a020e304b40e1205386a"
+      "hash": "0d8e10a5555c93ace2f2ca62b4a5e8dc0ca321d296fdb57f5b77328492f1675b"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxiterable/rawiterator": {
       "file_path": "documentation/Swift-Org/Cxx/cxxiterable/rawiterator.md",
-      "hash": "22f90e69ab212d54a845ca8a7606dd9f5303cfd504d5a218e50def4fac98b1e9"
+      "hash": "2799777c6edc7ed3de0d258ce993b5482ea3deb87f9c3cac1c8419f3d851c9fb"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxiterator": {
       "file_path": "documentation/Swift-Org/Cxx/cxxiterator.md",
-      "hash": "6618abfe4c2d1b508c2d9a5ca84fe88db631305465af8295f6e174828dea7933"
+      "hash": "1cd1017ccffe9a0881e5596c83fa59f80e5703e7deae729f2fa4a8b27393d5a9"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxiterator/element": {
       "file_path": "documentation/Swift-Org/Cxx/cxxiterator/element.md",
-      "hash": "77cde1443672b10d90ea53cb5b70af87cfc5e952ca17538bcf99ce193293e7c1"
+      "hash": "99aad3665f5967b64b244f5a62982f486452ac2e3aeb700291350cbf2629fe1c"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxiterator/init(sequence:)": {
       "file_path": "documentation/Swift-Org/Cxx/cxxiterator/init(sequence).md",
-      "hash": "4b727d7009f101ef5b3809a20e2477d3c40312a2aa14c5cb89a8a4587678dff8"
+      "hash": "88d05e9b5c37a6a7a3ceec12c304abb93587f3139e91bf97bbe7a24056379eac"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxiterator/next()": {
       "file_path": "documentation/Swift-Org/Cxx/cxxiterator/next().md",
-      "hash": "2e5e7281106e3c6f14bfb0ede1c7344c541162cb33fca68c7e2b1a8d49df177a"
+      "hash": "6fe9d1c8367dd56b8e21e60b8463cc33b2277e136b920a3e8ea9307c95037800"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxmutablerandomaccesscollection": {
       "file_path": "documentation/Swift-Org/Cxx/cxxmutablerandomaccesscollection.md",
-      "hash": "74b67ec3bbe2f3ee96e4aa59dc36b86c2928a1a046c3d621b50e1d1566567915"
+      "hash": "d38ba3fa259bcb3cb538d2fe1af5fb62aa3ada70da5ce710e5d150d88493f3ff"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxmutablerandomaccesscollection/rawmutableiterator": {
       "file_path": "documentation/Swift-Org/Cxx/cxxmutablerandomaccesscollection/rawmutableiterator.md",
-      "hash": "efd9b11c18a9ec1d098c769052cebf588f9d4b5d82fc95a3b029bf50d5c249f7"
+      "hash": "e8393c6ad8eed88078dc512ba9421e3d30336cb867bd259fc057a7e27155ba6d"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxmutablespan": {
       "file_path": "documentation/Swift-Org/Cxx/cxxmutablespan.md",
-      "hash": "03907ef064846c293af63d318a243a8a8d36988c13756958eee3d76010b40976"
+      "hash": "ecccc3b624171518f6ec4de19180d88c7d4851020f3fa5b99967468148dbddd7"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxmutablespan/element": {
       "file_path": "documentation/Swift-Org/Cxx/cxxmutablespan/element.md",
-      "hash": "ee764c3d3ae789648c623e8a207277d5dcae894ac63515c3f930279cbb1f9e12"
+      "hash": "54e58019bb14280cf7afe43f44b6fea767fe8f454a4e716172591f40b5466531"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxmutablespan/init()": {
       "file_path": "documentation/Swift-Org/Cxx/cxxmutablespan/init().md",
-      "hash": "6dbc3f6a52979d048bde14e2ff7e06559324654d43e983a137ed12df0bbd857b"
+      "hash": "e8ece5dd7daf7392775c19a503f4efb705ce42122f8ac95c96c22ebfd1bf5d71"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxmutablespan/init(_:)-2yxw9": {
       "file_path": "documentation/Swift-Org/Cxx/cxxmutablespan/init(_)-2yxw9.md",
-      "hash": "8515177d58a79bbd47b3d1b851ce53c6498dae8a0bd3de2bb438ebab7149431b"
+      "hash": "3f6c32a38a2c92efb1a8e250aed598cd05ff36366389a29b11c1398f48cb926f"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxmutablespan/init(_:)-6j9kz": {
       "file_path": "documentation/Swift-Org/Cxx/cxxmutablespan/init(_)-6j9kz.md",
-      "hash": "7126c9affc2617e2c4f9cfdfea1d243832d4de8bfe5cf8fa86b44f634d619fff"
+      "hash": "2b995d2700d98d383fc48fb79f94482cc79c87b4c0acd0703d19dfc94c958dd6"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxmutablespan/init(_:_:)": {
       "file_path": "documentation/Swift-Org/Cxx/cxxmutablespan/init(_,_).md",
-      "hash": "a0c20c8aa6f65d2db1d9215e01f89e02b886bf7dce0f30476976c1d5fc1f6ac1"
+      "hash": "48c8c33d43ea7165fe697a8621cc233a65be4c3f90740bd1f24b64ed7df65812"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxmutablespan/size": {
       "file_path": "documentation/Swift-Org/Cxx/cxxmutablespan/size.md",
-      "hash": "d870ef1bd2e2868b3ee5f8795b8c8b96961b876b67634a95fd1b966e73b1c17e"
+      "hash": "d24c1cb23b13b1a8a6eb12077c1d646ddbf35d94fa0a0f35107d052b0634065a"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxmutablespan/size()": {
       "file_path": "documentation/Swift-Org/Cxx/cxxmutablespan/size().md",
-      "hash": "01418860df2eff2cdb9956d9277968099fa0a76ebcb5022dc6a0f6d4fae76407"
+      "hash": "feb98777046eb5d2a425d5c2f94763828b6c42a49f2a7948373172a52d960647"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxoptional": {
       "file_path": "documentation/Swift-Org/Cxx/cxxoptional.md",
-      "hash": "c697a6024833317d37c113b369ed559a0ba1976928ac4fdb40fdf8406094a7ef"
+      "hash": "38e730b44182954fe08a56e259a41d90c81c9345ccab9e727dfc11856f8bcc7e"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxoptional/expressiblebynilliteral-implementations": {
       "file_path": "documentation/Swift-Org/Cxx/cxxoptional/expressiblebynilliteral-implementations.md",
-      "hash": "3763c3e06f8a4aedda00f2ab8fd08e87b48b9f607049f52664ba624160e15ee5"
+      "hash": "4e292d4527d6c91365cb708b6d19ece01c0858a6f6c67e154459dc7a2a86666a"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxoptional/hasvalue": {
       "file_path": "documentation/Swift-Org/Cxx/cxxoptional/hasvalue.md",
-      "hash": "dca14bc3bba35e71c0f35c54f436b6926e5aab762df49acd6bcf37fd764f31ef"
+      "hash": "927352038388d2cf1a77595935b53d6427446533660d37fedb7fb783d88f06f7"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxoptional/init()": {
       "file_path": "documentation/Swift-Org/Cxx/cxxoptional/init().md",
-      "hash": "14e5d6d0dd6986201d7d3841048875dc80438ef35e9dec16009cd0231d58cb18"
+      "hash": "9aa52fd0d0509298bf8261f0054ec74c2ac31e228bb8570e538fd2d703236fb0"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxoptional/init(_:)": {
       "file_path": "documentation/Swift-Org/Cxx/cxxoptional/init(_).md",
-      "hash": "76e1960c1c7c640e5b39470c7047aa8c8fcafe78530e38db817dbb633d99bc8c"
+      "hash": "74c50c7366349207ac480fdad3dacb289fca15e06044a0092ecbdecfdeecda02"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxoptional/init(nilliteral:)": {
       "file_path": "documentation/Swift-Org/Cxx/cxxoptional/init(nilliteral).md",
-      "hash": "09c3f015af12f6ebe297435433f0ae6f28220ffb04dadad6b5941b52ab673a2c"
+      "hash": "bafc7ce290ec96b823572b21fb120357aef3490ebce8170399773c75a4a01415"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxoptional/pointee": {
       "file_path": "documentation/Swift-Org/Cxx/cxxoptional/pointee.md",
-      "hash": "e6c7d9c6268f5342559d4a5c766aa7ccc00c891142a50c48391afb996935e791"
+      "hash": "47e6830ba8dc30ff8e902c01901388f82df760c587a507e494aa455925d46701"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxoptional/value": {
       "file_path": "documentation/Swift-Org/Cxx/cxxoptional/value.md",
-      "hash": "16c841b7bf2ed136d51171e65ea80604b7a30c03eb42a4cfe2074c9c37d4323c"
+      "hash": "a09fd6f8b841105293da836fc08f67f45f8d2a38859a1d169485cc0a900a610a"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxoptional/wrapped": {
       "file_path": "documentation/Swift-Org/Cxx/cxxoptional/wrapped.md",
-      "hash": "3b42cd8e76d7373b97d1e8f18eea4de62a76d462e6ab9d4f45458151943d2135"
+      "hash": "9e7b3138240e23b1a56c8d96f84a3cd319190dca564ff9d38f1005e2560e411e"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxpair": {
       "file_path": "documentation/Swift-Org/Cxx/cxxpair.md",
-      "hash": "c99cc979df4017e71f8023a8368c2f62de1d468eceaf7da1d95b08788735e3f8"
+      "hash": "b7a132eca2ff928ea68165bfe34ce6cbde9d510a8c479d34f04d34699817bbcc"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxpair/first-swift.associatedtype": {
       "file_path": "documentation/Swift-Org/Cxx/cxxpair/first-swift.associatedtype.md",
-      "hash": "f0ab46622d54a439d89f18944d4baebd241abf6dba9e6cfd396260a3d383a448"
+      "hash": "31582f97ce4a17f7645dee010a23e61df1eebf8928ace45e3ed01242ed173c81"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxpair/first-swift.property": {
       "file_path": "documentation/Swift-Org/Cxx/cxxpair/first-swift.property.md",
-      "hash": "792b863fc363b29cbe42e7607ffeb32cf34a14ec10f83dff9dde35a39622423c"
+      "hash": "382f0c425047bece55cf990046a7d6f641cdd86a4f523fd19c12bc20a5e52f92"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxpair/init(first:second:)": {
       "file_path": "documentation/Swift-Org/Cxx/cxxpair/init(first,second).md",
-      "hash": "5c0ea2df038b88f70a1e2344869db7695003004ef4ecab59fdafa63c7a089593"
+      "hash": "98ff3ca6f745c1718bf6e19688a5ee37f6ce3405caa2fc21177636f0b8243b99"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxpair/second-swift.associatedtype": {
       "file_path": "documentation/Swift-Org/Cxx/cxxpair/second-swift.associatedtype.md",
-      "hash": "677b288379883b81eb55215cba87d7c0fa0415fb9bfd260de8b7a4b6c2dc6d49"
+      "hash": "0fc209a8e920b79ad60af10211719418efd649fb21449d0e8c11ef9ac3a59525"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxpair/second-swift.property": {
       "file_path": "documentation/Swift-Org/Cxx/cxxpair/second-swift.property.md",
-      "hash": "c1f2790b50c86e85de86fc07b92bca4210c0c835931b31209d3cc22030f58f0e"
+      "hash": "516f6037c5f69a2e5d6ea7dffa633dd47665898282af0723dfd47691c6c4b912"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxrandomaccesscollection": {
       "file_path": "documentation/Swift-Org/Cxx/cxxrandomaccesscollection.md",
-      "hash": "75d4799204d3093c57803899155400b8bc54f5405c3f47dd7c57e0f3033006b0"
+      "hash": "0999d8075acd929f0010f9b8c21d4764e639e72ac3ea64993267deba8ee3d5ce"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxrandomaccesscollection/element": {
       "file_path": "documentation/Swift-Org/Cxx/cxxrandomaccesscollection/element.md",
-      "hash": "1d60a2f311b2a4a01f066ea33b4e7ccaf5abf3ab6e7e1e9816410c6e4aef7eaf"
+      "hash": "d48694df608ba1302030b562ba73c2a8a6721be398bc6b71534fdf46cc7d4b2a"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxrandomaccesscollection/index": {
       "file_path": "documentation/Swift-Org/Cxx/cxxrandomaccesscollection/index.md",
-      "hash": "fa45df59e1209672b16641ad5f4c553b3ca923aa515e8d98b80dc5607804837b"
+      "hash": "adf3bb27c4784fb3f2e9db32e82d443e78df7708cc31f3a0b4df56ca475a3b5f"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxrandomaccesscollection/indices": {
       "file_path": "documentation/Swift-Org/Cxx/cxxrandomaccesscollection/indices.md",
-      "hash": "17ee7556ba2ce079828f107ad3f64eadb7f37979df0e285f1e3be985cf04b39c"
+      "hash": "2d2a4f9a07d8822381e1453c6fc745f5c15161d446b818f81decad312304b846"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxrandomaccesscollection/iterator": {
       "file_path": "documentation/Swift-Org/Cxx/cxxrandomaccesscollection/iterator.md",
-      "hash": "4fb6331b19b2778a5c656276efd34e22bb6c6fe1abc834ec9fa621ab823776cb"
+      "hash": "bd2311597af8278d4e5e6a63c391a76ed7c271eec9fd8168c558d44f5aa286c1"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxrandomaccesscollection/rawiterator": {
       "file_path": "documentation/Swift-Org/Cxx/cxxrandomaccesscollection/rawiterator.md",
-      "hash": "70698f0d09e4a24213b60cf5478e9fc0c561cfee49848f3c127ff05912841ccd"
+      "hash": "cabb4fba34d1712764daf89f85aa9722793c66e31d1a7242a67d9616826635c9"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxrandomaccesscollection/subsequence": {
       "file_path": "documentation/Swift-Org/Cxx/cxxrandomaccesscollection/subsequence.md",
-      "hash": "2fdb554e55492ea0d71f36c0aa91081c342bed8181d2e24b67ff3cd1f971305c"
+      "hash": "dbe77785c76f80269def87ef5ff9a2fc4c0b780eb8cb3b2981ab74e8904c55cf"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxsequence": {
       "file_path": "documentation/Swift-Org/Cxx/cxxsequence.md",
-      "hash": "9df055c2f7783315b7bf83e08bb78652cd9ef8f4828eaea85a5c8d2f82acd5ae"
+      "hash": "4d244f72c373d020e4b4c89d8f320d176343a461f491550221d78598d9fdb964"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxsequence/element": {
       "file_path": "documentation/Swift-Org/Cxx/cxxsequence/element.md",
-      "hash": "b64ccde51f02c46da58529192a528c088f85b0210bd247827ef6120191909b07"
+      "hash": "7267c9af25032b649842fbd147c44b491e17aa2fea3ccff7498dcc0858734530"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxsequence/iterator": {
       "file_path": "documentation/Swift-Org/Cxx/cxxsequence/iterator.md",
-      "hash": "88afd6e8e1b88a210e1b63b147165f6aaec8abfda74b9fffd2f3392f2a27cde4"
+      "hash": "af2ee8e40ebb5f3e629481389e7af0868d1b679868725c0cd2cbd7bb9d50cad0"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxsequence/rawiterator": {
       "file_path": "documentation/Swift-Org/Cxx/cxxsequence/rawiterator.md",
-      "hash": "c0f9c46937c6b2437117ce073950e4a1af650237e91c5a54eacb55383f34a38a"
+      "hash": "19178e1e212792cc37339c14fa9beccde8cf1a8f16f12e6f89e1184d164a2064"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxset": {
       "file_path": "documentation/Swift-Org/Cxx/cxxset.md",
-      "hash": "736da7b348b6d51762468e3e2cf217dd6a1e0af12a780ec69bb222bc8987853b"
+      "hash": "cfb640bab10c0b34a373636e4713319db430651ca30f61db100bd5d641a4677d"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxset/contains(_:)": {
       "file_path": "documentation/Swift-Org/Cxx/cxxset/contains(_).md",
-      "hash": "948cc80af816f649ef4c235c07f6d669e2ebc2ea55cbc0d54ea76083a561c30a"
+      "hash": "f361d868d35bf4bac914d53a7d92cbd9b285755af9ec9eab64e55e5c95a18cdd"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxset/count(_:)": {
       "file_path": "documentation/Swift-Org/Cxx/cxxset/count(_).md",
-      "hash": "be2b04cedb58cef59ac06aae894e94db57b82c90b19dcc198dd12f71d9c9b314"
+      "hash": "1dac3379a1892b4f57630416855195ebee3c17f2b1d358faaaa9e0f14d1ca8b9"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxset/element": {
       "file_path": "documentation/Swift-Org/Cxx/cxxset/element.md",
-      "hash": "29c63a402cf2f458f977499061391cdfac56eab91a0c12fbb3e00fd49433e1bd"
+      "hash": "b2455312557629253b6605563f3d5b9297148f9f7b4e3028671d868cf2b97b9a"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxset/init()": {
       "file_path": "documentation/Swift-Org/Cxx/cxxset/init().md",
-      "hash": "d58e19e8404d2bc9fc9163c9d6738288eec20f9bd03f880dac032ca7768e197f"
+      "hash": "c85078c3974c094788188cc49d5e5e18499cbb3a7f588a3978a63d14d2b4c09b"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxset/init(_:)": {
       "file_path": "documentation/Swift-Org/Cxx/cxxset/init(_).md",
-      "hash": "8687f9833841122f4a47a237b0bf2db4495eca32fffa52a6379fe4207140e7c6"
+      "hash": "9a075c158c94255b80851a16814e7b16b11dd1d2670ba06e280bff02b0a76d6d"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxset/insertionresult": {
       "file_path": "documentation/Swift-Org/Cxx/cxxset/insertionresult.md",
-      "hash": "e9c94b58f93923cbfd50aac743b5bf14b18eb4868dbbf2264f8d1de06790ac81"
+      "hash": "5ad8dc0f1500d244083fd7eeead1233a8a2b50d9ee3a6849fc5d94f12e0d1871"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxset/rawiterator": {
       "file_path": "documentation/Swift-Org/Cxx/cxxset/rawiterator.md",
-      "hash": "365e7655fe45cba03d9fdf7d9c65130b359c6b854f9202730bf805ec7ffcdd00"
+      "hash": "d583ea5c34a85f966df17e8c59feb02edd2dbebd2ce0e101affd2c6e1d678917"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxset/rawmutableiterator": {
       "file_path": "documentation/Swift-Org/Cxx/cxxset/rawmutableiterator.md",
-      "hash": "b9472d18f3e952be470f1391112014f952bc6740a0203dcb659c32bcf9a96523"
+      "hash": "f33d0aa5556378b630a97acbc7ff1e1b0daf88c099f1b8242f154829b612ec77"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxset/size": {
       "file_path": "documentation/Swift-Org/Cxx/cxxset/size.md",
-      "hash": "5db8428ecf1d563403b34988da8d24afb6fe7c7365e098a1aa3721aa20059998"
+      "hash": "21737c3384ac29b81ded84de9ab9b278a2bef67a2c467e035286bd9700b31143"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxspan": {
       "file_path": "documentation/Swift-Org/Cxx/cxxspan.md",
-      "hash": "2c7d2384b42eb34be895d54d187eb4b721d2871902b4a4939ffa7b9971f5f4d4"
+      "hash": "2cd1a6bf1ed491ade2f50065bf2bcfce02a4325a1ba57d1fe37a34c4b2f3df5d"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxspan/element": {
       "file_path": "documentation/Swift-Org/Cxx/cxxspan/element.md",
-      "hash": "e3936dfe218dbf59b8cebb7faa9edb8ab23dc11630c56060bd5cfbe979a1e29b"
+      "hash": "0884626f777fa4c2118773c1e03341683354f496b55f886c23499d81d803ee9b"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxspan/init()": {
       "file_path": "documentation/Swift-Org/Cxx/cxxspan/init().md",
-      "hash": "1b849b33bae51d43d3b7b81a0e25344f26ac35ce75325a635841f25ee51fa461"
+      "hash": "47af9eccd4908927efb1eeb134a3f4938ec1ea81276d53b80533515a18651723"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxspan/init(_:)-1orx7": {
       "file_path": "documentation/Swift-Org/Cxx/cxxspan/init(_)-1orx7.md",
-      "hash": "1c80a23875806e2da93ef6d2359bc395554bf638afefe6b0cf21fa78a5a3f0fb"
+      "hash": "e7983940c3d8319414521db270a52892f94bb2686d33f6f12eb229595117ddae"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxspan/init(_:)-73hp6": {
       "file_path": "documentation/Swift-Org/Cxx/cxxspan/init(_)-73hp6.md",
-      "hash": "530f315d8df65049c66274b2e2667546fdd718e94674aaf0b57bb0440cab6ac8"
+      "hash": "9ff19f72fc9bd052ba7e803d98b0333d7f8783feb796d2de5e500721b18ee5da"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxspan/init(_:)-749nt": {
       "file_path": "documentation/Swift-Org/Cxx/cxxspan/init(_)-749nt.md",
-      "hash": "1b010505a00a0df75524b38be8374bc75d306bea23ec30abd4cfb4be299c5729"
+      "hash": "e07b761015d6e3b29e17ff566e61b8b21fed1e552d81c6865c759e3c26570183"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxspan/init(_:_:)": {
       "file_path": "documentation/Swift-Org/Cxx/cxxspan/init(_,_).md",
-      "hash": "250649c098037d58547e87f3d5b915612baa34cb11bbb080c937eb0785b4fb94"
+      "hash": "b0ada3320fe682ca7bcc3aab2dde1c2b9bef255f2219e5778326a17a35e391a2"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxspan/size": {
       "file_path": "documentation/Swift-Org/Cxx/cxxspan/size.md",
-      "hash": "17e61c5f409654466467aef0a7b5b82a710d3c00b0b9cd810994edcaf9870744"
+      "hash": "a2f47bd736697fdce8aece79292db91504a949ff99d76280990ddadb96704f07"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxspan/size()": {
       "file_path": "documentation/Swift-Org/Cxx/cxxspan/size().md",
-      "hash": "458d1b9a050932db5ebda92152feb31a462d8155c1210f6baba505c0370ff6c0"
+      "hash": "7a1932d8ca1cf1223b1977791c7b4444eddb941b2293445734d9d4a421f52126"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxuniqueset": {
       "file_path": "documentation/Swift-Org/Cxx/cxxuniqueset.md",
-      "hash": "f473bc91b05d32c6a049194b2873ab90accd19c4c0b5369c6557b695aa99d2bc"
+      "hash": "d9fdf62e22aba259199028ed96d25b4867b3c6a2c3a5e5e34b11878dd112257e"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxuniqueset/insert(_:)": {
       "file_path": "documentation/Swift-Org/Cxx/cxxuniqueset/insert(_).md",
-      "hash": "09cb1d951f2b650e1b9a060e166063b7b8fc2626259bfb499d95154c60829ddc"
+      "hash": "91814c4088280a72c282155f8ba8e4aa0fe2e8236b02aef4038307a06677a77d"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxuniqueset/insertionresult": {
       "file_path": "documentation/Swift-Org/Cxx/cxxuniqueset/insertionresult.md",
-      "hash": "16a5403aa99b0d021045f055c570c612b8c55d0c76ee349567459f67b6453bd9"
+      "hash": "7198c3a5261c9eba9ab8db1470c8cf3f2c959e02145bc272fbc4f83d62acce80"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxuniqueset/remove(_:)": {
       "file_path": "documentation/Swift-Org/Cxx/cxxuniqueset/remove(_).md",
-      "hash": "9262a2da2ff954a02e5be9ee1a5f1428b3e509a61bbe4f05416ccbd0a4ce6eb9"
+      "hash": "9ed6696de7f976b264ca0716d0c784fb46e76e02279868278a7db9328ec4fad3"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxvector": {
       "file_path": "documentation/Swift-Org/Cxx/cxxvector.md",
-      "hash": "eb0f866c9b0bf62c22c9cde60023e090ca9929d44e8e3b356d409eba0269b3bb"
+      "hash": "0a88477c5d6447456f2436d21e73bb53d87aba4b5cc171013f2b40c971365e2c"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxvector/element": {
       "file_path": "documentation/Swift-Org/Cxx/cxxvector/element.md",
-      "hash": "778e3451e65bbd1525fe53bde844106ad484b7f429a75171631d33ac0a403391"
+      "hash": "113ebd35f304e92b567eacbb8961d53e8e4f222e0804198586601cc3d8b9e974"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxvector/init()": {
       "file_path": "documentation/Swift-Org/Cxx/cxxvector/init().md",
-      "hash": "c3dcf96df3a1bd202b60a6d3ec2301deb5dfe8858eedb24746deaeaf165a6927"
+      "hash": "97eca1b15162977c6684deea41ef54348dcefd78a97813ae03ccf41cb36ec8e7"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxvector/init(_:)": {
       "file_path": "documentation/Swift-Org/Cxx/cxxvector/init(_).md",
-      "hash": "27a2c2cb3405732fb2ad36e308ad702eba0ba60bdb147cd68605148c416b0f7a"
+      "hash": "9741b55affea1853b376ca31f2a2f810d0f1e0396ff22442bd667b89f989d1dc"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxvector/push_back(_:)": {
       "file_path": "documentation/Swift-Org/Cxx/cxxvector/push_back(_).md",
-      "hash": "296b861fcb9a36cae909b851fa808fb0c5fe8616a88a2ce386c77b0f954eb9c7"
+      "hash": "2fabfbdba00c9acbb1396dcf39b5c6bd538e19e08c8b2847493c00237b9cb640"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxvector/rawiterator": {
       "file_path": "documentation/Swift-Org/Cxx/cxxvector/rawiterator.md",
-      "hash": "81d0a1fd9b76a8eb32c31224f594685e1c607a6607f036e01a9b2f3e0caca747"
+      "hash": "4b6318af7c678d978c36000c98cfb507b1fbf3667d55658da38eb237ff301eef"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxvector/size": {
       "file_path": "documentation/Swift-Org/Cxx/cxxvector/size.md",
-      "hash": "6d8e04a8b7326b65a7f4dcc4ec89ebe4732263bf83fa8530cc5a7b9ce10e153b"
+      "hash": "1625f3090698812fb07ea7b9ae030ac004a0085cfbc5af75d41fa2a394d7b9b0"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxvector/size()": {
       "file_path": "documentation/Swift-Org/Cxx/cxxvector/size().md",
-      "hash": "f88881bd126fed2e55b7d24fe627372aec5c7b2833b0d06f051fe96545cbf94b"
+      "hash": "4f3d0cb5d355e9cfdd06d260a568514778166e6392487d055fe0bc54d4d39e24"
     },
     "https://docs.swift.org/latest/documentation/cxx/cxxvector/span": {
       "file_path": "documentation/Swift-Org/Cxx/cxxvector/span.md",
-      "hash": "76b3d5392ad4ab39308d4eac48b68223d2d1ab525a87755c5742dfc2d5d1899b"
+      "hash": "a98c4ce38b7d3db4443f3e555cdf1591ad5fed31595e2b9ceafa3b7f5de50d67"
     },
     "https://docs.swift.org/latest/documentation/cxx/unsafecxxcontiguousiterator": {
       "file_path": "documentation/Swift-Org/Cxx/unsafecxxcontiguousiterator.md",
-      "hash": "a74842f6d50706f5a051cc96289e303a0ea35fb5471969c88b5ece358fde3754"
+      "hash": "3eef7aa8967694028c9823b728e68d6c7d2d5944902f023db24fee450972d6f7"
     },
     "https://docs.swift.org/latest/documentation/cxx/unsafecxxinputiterator": {
       "file_path": "documentation/Swift-Org/Cxx/unsafecxxinputiterator.md",
-      "hash": "4a94c78177497700b51cb44cbebafa56da36d71a0ae514e244edb0cc95134b85"
+      "hash": "65ed8d10833a012491ea711f29b7dba6b640d89ff706b3f6311778b60b54f680"
     },
     "https://docs.swift.org/latest/documentation/cxx/unsafecxxinputiterator/dereferenceresult": {
       "file_path": "documentation/Swift-Org/Cxx/unsafecxxinputiterator/dereferenceresult.md",
-      "hash": "b82e4b96bcc57b85b842a8c1c0ce0b90443e4375ac94cd54c3aad0bff8e4e4bc"
+      "hash": "4c469b39c513dc12ae1714c5e3236f2f7d7716c41bf95824f34f70e345178475"
     },
     "https://docs.swift.org/latest/documentation/cxx/unsafecxxinputiterator/pointee-swift.associatedtype": {
       "file_path": "documentation/Swift-Org/Cxx/unsafecxxinputiterator/pointee-swift.associatedtype.md",
-      "hash": "bf719f84fb0037e37af20f81cdc123f3335da863a2e5d403b2c0eb4cc1e2af96"
+      "hash": "30919af7d37cc6b5a5cf46c5b47f5571775876f4ca705aed14c3eb3197b728bf"
     },
     "https://docs.swift.org/latest/documentation/cxx/unsafecxxinputiterator/pointee-swift.property": {
       "file_path": "documentation/Swift-Org/Cxx/unsafecxxinputiterator/pointee-swift.property.md",
-      "hash": "dc5771c2374257272c09dad97ad2647117311ded0cf0b9ea8755e422e84b940f"
+      "hash": "cbda319bd537da996d203cca86e25c9e0995f8ceef2e59a0d4d8ddf87fc60b2f"
     },
     "https://docs.swift.org/latest/documentation/cxx/unsafecxxinputiterator/successor()": {
       "file_path": "documentation/Swift-Org/Cxx/unsafecxxinputiterator/successor().md",
-      "hash": "0a293dc3667d607280e1af96edee50e4f104e8a523523950ab35b98c72396a87"
+      "hash": "1bc72b9eb05d55faf5a93e15443ba5dd09dbc462866c39514e89e7d3797c0cf3"
     },
     "https://docs.swift.org/latest/documentation/cxx/unsafecxxmutablecontiguousiterator": {
       "file_path": "documentation/Swift-Org/Cxx/unsafecxxmutablecontiguousiterator.md",
-      "hash": "9a2e3c4cc08620cc7c55b6dcf85ba98c8d606ac7230bf887c3a81db23e3f3b54"
+      "hash": "6bf48fd0b416c27b5e2d79e4e3d4e938949d05fdae9dbc93c457bfdc8e7e35e5"
     },
     "https://docs.swift.org/latest/documentation/cxx/unsafecxxmutableinputiterator": {
       "file_path": "documentation/Swift-Org/Cxx/unsafecxxmutableinputiterator.md",
-      "hash": "33dbcbdd9c6c3147af3acd222d05d16aeabf3f92aeabaf27b97b93dd46019475"
+      "hash": "a86a99cb20b06b90a36423ac07fc58dea76859bb50df9fb5aae5d05d29d692f7"
     },
     "https://docs.swift.org/latest/documentation/cxx/unsafecxxmutableinputiterator/pointee": {
       "file_path": "documentation/Swift-Org/Cxx/unsafecxxmutableinputiterator/pointee.md",
-      "hash": "83a84e006374ffa8649a68c663f6d6a31776716eab2e43aba2b53a98ff6ef8ae"
+      "hash": "d17185273d48676451c901417f055e2edf81ea965220379927532dd3820e0624"
     },
     "https://docs.swift.org/latest/documentation/cxx/unsafecxxmutablerandomaccessiterator": {
       "file_path": "documentation/Swift-Org/Cxx/unsafecxxmutablerandomaccessiterator.md",
-      "hash": "e7787ac886c5964d73705a40f9c6a4c89e64743ab44405ad0f686d3acb09c8da"
+      "hash": "92a5f4d5f55eea8a9fae322ead9858141dc55339e409172a74b88d084cdfaed6"
     },
     "https://docs.swift.org/latest/documentation/cxx/unsafecxxrandomaccessiterator": {
       "file_path": "documentation/Swift-Org/Cxx/unsafecxxrandomaccessiterator.md",
-      "hash": "ddb85a5854d8a747fd9d2bde9ab54a6c1e287070c8c80adeb3a8ad6b38a79df3"
+      "hash": "02e75016459a2d1a20a0e38cd48eadd733c96d01d24343288ed2eb1e9754eddc"
     },
     "https://docs.swift.org/latest/documentation/cxx/unsafecxxrandomaccessiterator/+=(_:_:)": {
       "file_path": "documentation/Swift-Org/Cxx/unsafecxxrandomaccessiterator/pluseq(_,_).md",
-      "hash": "738951d06009731497018c8e78a2ef8e6d86705b1731ca9dc864ab5e4846a6c7"
+      "hash": "d322b251a1f80dc06f235648a37b6e979dc68cc999509e232d93ab8c8ff1cde1"
     },
     "https://docs.swift.org/latest/documentation/cxx/unsafecxxrandomaccessiterator/-(_:_:)": {
       "file_path": "documentation/Swift-Org/Cxx/unsafecxxrandomaccessiterator/minus(_,_).md",
-      "hash": "7a73862904adcbdc230cb54fecf42592f0b668417c578fd62a8ccc6349a2d1d2"
+      "hash": "1d4ef88bd44a2824646b7b969c70cc1811c3be1004e0b3a27cbc651bd0cd7541"
     },
     "https://docs.swift.org/latest/documentation/cxx/unsafecxxrandomaccessiterator/distance": {
       "file_path": "documentation/Swift-Org/Cxx/unsafecxxrandomaccessiterator/distance.md",
-      "hash": "bd713a5416b2566e49920e37ca8a061d0b1a444beb0cf870311efcb33d6b49c4"
+      "hash": "fd4fb33502aa09c77dea13757c61002aebf5d8db86456512cb63ed02d26d61de"
     }
   },
   "metadata": {

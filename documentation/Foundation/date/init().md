@@ -21,6 +21,10 @@ Creates a date value initialized to the current date and time.
 init()
 ```
 
+## Mentions
+
+- [Comparing points in time and time spans](../comparing-points-in-time-and-time-spans.md)
+
 ## See Also
 
 ### Creating a Date

@@ -21,6 +21,12 @@ The subscription is in a billing grace period state.
 static let inGracePeriod: Product.SubscriptionInfo.RenewalState
 ```
 
+## Mentions
+
+- [Merchandising subscription bundles in your app](../../../merchandising-bundles.md)
+- [Testing billing retry and the billing grace period in Xcode](../../../testing-billing-retry-and-grace-periods-in-xcode.md)
+- [Merchandising subscription suites in your app](../../../merchandising-suites.md)
+
 ## Discussion
 
 An auto-renewable subscription in this state is entitled to service.

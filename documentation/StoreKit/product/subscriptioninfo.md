@@ -49,6 +49,11 @@ struct SubscriptionInfo
   The duration of time between subscription renewals.
 - [Product.SubscriptionPeriod](./subscriptionperiod.md)
   Values that represent the duration of time between subscription renewals.
+### Getting the subscriptions in a bundle
+- [let bundledSubscriptions: [Product.SubscriptionInfo.BundledSubscription]](./subscriptioninfo/bundledsubscriptions.md)
+  The auto-renewable subscriptions that a subscription bundle contains.
+- [Product.SubscriptionInfo.BundledSubscription](./subscriptioninfo/bundledsubscription.md)
+  Information about an individual auto-renewable subscription that a subscription bundle contains.
 ### Getting pricing terms
 - [let pricingTerms: [Product.SubscriptionInfo.PricingTerms]](./subscriptioninfo/pricingterms-swift.property.md)
   The pricing terms available for the subscription, including its billing plan types and pricing models.
@@ -82,12 +87,6 @@ struct SubscriptionInfo
 ### Checking data sharing consent eligibility
 - [Product.SubscriptionInfo.MultiSeatDataSharingConsentEligibility](./subscriptioninfo/multiseatdatasharingconsenteligibility.md)
   Values that indicate whether you can request consent to share group information for a subscription group.
-### Structures
-- [Product.SubscriptionInfo.BundledSubscription](./subscriptioninfo/bundledsubscription.md)
-  Properties and functionality specific to auto-renewable subscriptions included in a subscription bundle.
-### Instance Properties
-- [let bundledSubscriptions: [Product.SubscriptionInfo.BundledSubscription]](./subscriptioninfo/bundledsubscriptions.md)
-  Properties and functionality specific to auto-renewable subscriptions included in a subscription bundle.
 ### Type Methods
 - [static func multiSeatDataSharingConsentEligibility(originalTransactionID: UInt64) async throws -> Product.SubscriptionInfo.MultiSeatDataSharingConsentEligibility](./subscriptioninfo/multiseatdatasharingconsenteligibility%28originaltransactionid%29.md)
   The user’s eligibility to receive the data sharing consent sheet for the specified original transaction’s multi-seat subscription.

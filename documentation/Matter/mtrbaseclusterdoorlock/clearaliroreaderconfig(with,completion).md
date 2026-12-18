@@ -4,7 +4,7 @@
 **Kind**: method  
 **Role**: Instance Method
 
-Command ClearAliroReaderConfig
+Clears an existing Aliro reader configuration from the lock.
 
 **Availability**:
 - iOS 18.4+
@@ -29,9 +29,10 @@ func clearAliroReaderConfig(with params: MTRDoorLockClusterClearAliroReaderConfi
 - (void) clearAliroReaderConfigWithParams:(MTRDoorLockClusterClearAliroReaderConfigParams *) params completion:(MTRStatusCompletion) completion;
 ```
 
-## Discussion
+## Parameters
 
-This command allows clearing an existing Aliro Reader configuration for the lock.
+- `params`: The parameters of the command, as an [`MTRDoorLockClusterClearAliroReaderConfigParams`](../mtrdoorlockclusterclearaliroreaderconfigparams.md) object. Pass `nil` if the command doesn’t require any properties from the parameter type.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

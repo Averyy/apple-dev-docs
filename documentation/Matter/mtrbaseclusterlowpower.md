@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+An interface for managing low-power mode on a device.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -22,6 +24,10 @@ class MTRBaseClusterLowPower
 ```objc
 @interface MTRBaseClusterLowPower : MTRGenericBaseCluster
 ```
+
+## Overview
+
+Use this class to read the attributes of this cluster and send its commands to one endpoint of a node. Create an instance with [`init(device:endpointID:queue:)`](./mtrbaseclusterlowpower/init%28device,endpointid,queue%29.md), passing the [`MTRBaseDevice`](./mtrbasedevice.md) that represents the node, the ID of the endpoint, and the queue on which the framework calls your completion handlers.
 
 ## Topics
 
@@ -43,6 +49,7 @@ class MTRBaseClusterLowPower
 - [func sleep(completion: ((any Error)?) -> Void)](./mtrbaseclusterlowpower/sleep%28completion%29.md)
 - [func sleep(completionHandler: ((any Error)?) -> Void)](./mtrbaseclusterlowpower/sleep%28completionhandler%29.md)
 - [func sleep(with: MTRLowPowerClusterSleepParams?, completion: ((any Error)?) -> Void)](./mtrbaseclusterlowpower/sleep%28with,completion%29.md)
+  Puts the device into low-power mode.
 - [func sleep(with: MTRLowPowerClusterSleepParams?, completionHandler: ((any Error)?) -> Void)](./mtrbaseclusterlowpower/sleep%28with,completionhandler%29.md)
 - [func subscribeAttributeAcceptedCommandList(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterlowpower/subscribeattributeacceptedcommandlist%28with,subscriptionestablished,reporthandler%29.md)
 - [func subscribeAttributeAcceptedCommandList(withMinInterval: NSNumber, maxInterval: NSNumber, params: MTRSubscribeParams?, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterlowpower/subscribeattributeacceptedcommandlist%28withmininterval,maxinterval,params,subscriptionestablished,reporthandler%29.md)

@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Keep Active command in the Bridged Device Basic Information cluster, which keeps a bridged device active for a duration.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+

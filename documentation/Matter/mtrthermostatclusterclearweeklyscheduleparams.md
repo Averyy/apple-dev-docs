@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Clear Weekly Schedule command in the Thermostat cluster, which clears the weekly schedule.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -22,6 +24,10 @@ class MTRThermostatClusterClearWeeklyScheduleParams
 ```objc
 @interface MTRThermostatClusterClearWeeklyScheduleParams : NSObject
 ```
+
+## Overview
+
+Pass an instance of this type to the [`clearWeeklySchedule(with:completion:)`](./mtrbaseclusterthermostat/clearweeklyschedule%28with,completion%29.md) method.
 
 ## Topics
 

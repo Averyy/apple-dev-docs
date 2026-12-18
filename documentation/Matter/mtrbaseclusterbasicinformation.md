@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+An interface to basic information about a node, such as its vendor ID, product ID, and serial number.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -22,6 +24,12 @@ class MTRBaseClusterBasicInformation
 ```objc
 @interface MTRBaseClusterBasicInformation : MTRGenericBaseCluster
 ```
+
+## Overview
+
+This cluster provides attributes and events for determining basic information about nodes, which supports both commissioning and operational determination of node characteristics, such as vendor ID, product ID, and serial number, which apply to the whole node. It also lets you set user device information, such as location.
+
+Use this class to read and write the attributes of this cluster on one endpoint of a node. Create an instance with [`init(device:endpointID:queue:)`](./mtrbaseclusterbasicinformation/init%28device,endpointid,queue%29.md), passing the [`MTRBaseDevice`](./mtrbasedevice.md) that represents the node, the ID of the endpoint, and the queue on which the framework calls your completion handlers.
 
 ## Topics
 

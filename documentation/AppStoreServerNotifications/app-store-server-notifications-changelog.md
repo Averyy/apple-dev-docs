@@ -11,6 +11,18 @@ App Store Server Notifications has two versions of notifications. Version 1 noti
 
 To set up your server to receive notifications, see [Enabling App Store Server Notifications](./enabling-app-store-server-notifications.md). Use this changelog to learn about feature updates, version information, deprecations, and removals for App Store Server Notifications.
 
+### December 16, 2026
+
+**New features**
+
+- Added the [`bundleTransactionId`](./bundletransactionid.md), [`bundleOriginalTransactionId`](./bundleoriginaltransactionid.md), [`bundleProductId`](./bundleproductid.md), and [`bundleSubscriptionGroupIdentifier`](./bundlesubscriptiongroupidentifier.md) fields to the [`JWSTransactionDecodedPayload`](./jwstransactiondecodedpayload.md) and the [`JWSRenewalInfoDecodedPayload`](./jwsrenewalinfodecodedpayload.md), to support subscription bundles and suites.
+- Added the [`willUnbundle`](./willunbundle.md) field to the [`JWSRenewalInfoDecodedPayload`](./jwsrenewalinfodecodedpayload.md), which indicates whether the subscription leaves the bundle at the next renewal and renews as a standalone subscription. This field doesn’t apply to subscription suites.
+- Updated [`previousOriginalTransactionId`](./previousoriginaltransactionid.md) to also identify the subscription that a customer replaces when they upgrade a standalone subscription into a subscription bundle, and when they leave a bundle and return to a standalone subscription.
+- Added the value `2` to [`revocationReason`](./revocationreason.md), for a transaction the App Store revokes because the customer upgraded to a subscription bundle, and the value `6` to [`expirationIntent`](./expirationintent.md), for a subscription that expires because the customer left a bundle. Neither value applies to subscription suites.
+- Added the `BUNDLE_PLAN_CHANGE` value to [`subtype`](./subtype.md), which can appear in notifications with the `SUBSCRIBED`, `REFUND`, `DID_CHANGE_RENEWAL_STATUS`, and `EXPIRED` [`notificationType`](./notificationtype.md) values, for a subscription that moves into or out of a subscription bundle. This subtype doesn’t apply to subscription suites.
+- The `DID_CHANGE_RENEWAL_PREF` [`notificationType`](./notificationtype.md), with an `UPGRADE` or `DOWNGRADE` [`subtype`](./subtype.md), now also reports a customer’s change of plan between two subscription bundles, or between two subscription suites, that share a [`bundleSubscriptionGroupIdentifier`](./bundlesubscriptiongroupidentifier.md). The [`bundleProductId`](./bundleproductid.md) in the [`JWSRenewalInfoDecodedPayload`](./jwsrenewalinfodecodedpayload.md) identifies the bundle or suite that the subscription renews into.
+- The `SUBSCRIBED` [`notificationType`](./notificationtype.md), with an `INITIAL_BUY` or `RESUBSCRIBE` [`subtype`](./subtype.md), now also reports a subscription bundle or subscription suite purchase. The App Store sends this notification for each subscription the bundle or suite includes, each reporting that subscription’s own [`productId`](./productid.md).
+
 ### November 17, 2026
 
 **New features**

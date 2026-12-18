@@ -4,7 +4,7 @@
 **Kind**: method  
 **Role**: Instance Method
 
-Command SetDSTOffset
+Sets the daylight saving time offsets for the node.
 
 **Availability**:
 - iOS 18.4+
@@ -29,9 +29,10 @@ func setDSTOffsetWith(_ params: MTRTimeSynchronizationClusterSetDSTOffsetParams)
 - (void) setDSTOffsetWithParams:(MTRTimeSynchronizationClusterSetDSTOffsetParams *) params completion:(MTRStatusCompletion) completion;
 ```
 
-## Discussion
+## Parameters
 
-This command is used to set the DST offsets for a node.
+- `params`: The parameters of the command, as an [`MTRTimeSynchronizationClusterSetDSTOffsetParams`](../mtrtimesynchronizationclustersetdstoffsetparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

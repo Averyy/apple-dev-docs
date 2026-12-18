@@ -24,6 +24,7 @@ protocol ReturnsValue<Value> : IntentResult
 ## Mentions
 
 - [Creating your first app intent](./creating-your-first-app-intent.md)
+- [Returning results and dialogues from an app intent](./returning-results-and-dialogues-from-an-app-intent.md)
 
 ## Relationships
 
@@ -37,6 +38,8 @@ protocol ReturnsValue<Value> : IntentResult
 ## See Also
 
 ### Results
+- [Returning results and dialogues from an app intent](./returning-results-and-dialogues-from-an-app-intent.md)
+  Provide a result that tells people what your app intent did and shares its output with other actions.
 - [protocol IntentResult](./intentresult.md)
   A type that contains the result of performing an action, and includes optional information to deliver back to the initiator.
 - [struct IntentDialog](./intentdialog.md)

@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Test Nested Struct Argument Request command in the Unit Testing cluster, which takes a nested structure.
+
 **Availability**:
 - iOS 16.1+ - Deprecated in 16.4
 - iPadOS 16.1+ - Deprecated in 16.4

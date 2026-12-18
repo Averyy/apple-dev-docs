@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Enhanced Move To Hue And Saturation command in the Color Control cluster, which moves a light to a hue and saturation.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

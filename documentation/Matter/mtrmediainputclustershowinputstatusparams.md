@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Show Input Status command in the Media Input cluster, which displays the status of the input list on screen.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

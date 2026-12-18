@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Unbolt Door command in the Door Lock cluster, which unlocks the door without pulling the latch.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+

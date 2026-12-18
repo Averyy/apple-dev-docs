@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Stop Motion command in the Window Covering cluster, which stops any movement of the covering.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -22,6 +24,10 @@ class MTRWindowCoveringClusterStopMotionParams
 ```objc
 @interface MTRWindowCoveringClusterStopMotionParams : NSObject
 ```
+
+## Overview
+
+Pass an instance of this type to the [`stopMotion(with:completion:)`](./mtrbaseclusterwindowcovering/stopmotion%28with,completion%29.md) method.
 
 ## Topics
 

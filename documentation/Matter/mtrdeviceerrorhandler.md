@@ -4,6 +4,8 @@
 **Kind**: typealias  
 **Role**: Type Alias
 
+A handler that receives the error that terminates a subscription to a device.
+
 **Availability**:
 - iOS 16.0+
 - iPadOS 16.0+

@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Step Color Temperature command in the Color Control cluster, which steps a light’s color temperature by a step size.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

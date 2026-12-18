@@ -4,7 +4,7 @@
 **Kind**: method  
 **Role**: Instance Method
 
-Command SelectAreas
+Selects the set of areas where the device operates.
 
 **Availability**:
 - iOS 18.4+
@@ -29,9 +29,10 @@ func selectAreas(with params: MTRServiceAreaClusterSelectAreasParams) async thro
 - (void) selectAreasWithParams:(MTRServiceAreaClusterSelectAreasParams *) params completion:(void (^)(MTRServiceAreaClusterSelectAreasResponseParams *data, NSError *error)) completion;
 ```
 
-## Discussion
+## Parameters
 
-This command is used to select a set of device areas, where the device is to operate.
+- `params`: The parameters of the command, as an [`MTRServiceAreaClusterSelectAreasParams`](../mtrserviceareaclusterselectareasparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the handler receives a response, an [`MTRServiceAreaClusterSelectAreasResponseParams`](../mtrserviceareaclusterselectareasresponseparams.md) parameter.
 
 
 ---

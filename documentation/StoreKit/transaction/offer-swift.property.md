@@ -25,6 +25,9 @@ let offer: Transaction.Offer?
 
 - [Supporting offer codes in your app](../supporting-offer-codes-in-your-app.md)
 - [Supporting win-back offers in your app](../supporting-win-back-offers-in-your-app.md)
+- [Testing a promotional offer in Xcode](../testing-a-promotional-offer-in-xcode.md)
+- [Testing an introductory offer in Xcode](../testing-an-introductory-offer-in-xcode.md)
+- [Testing an offer code in Xcode](../testing-an-offer-code-in-xcode.md)
 
 ## Discussion
 

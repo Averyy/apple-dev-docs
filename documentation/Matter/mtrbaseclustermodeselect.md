@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+An interface for selecting a mode from a list of supported options.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -23,6 +25,10 @@ class MTRBaseClusterModeSelect
 @interface MTRBaseClusterModeSelect : MTRGenericBaseCluster
 ```
 
+## Overview
+
+Use this class to read and write the attributes of this cluster and send its commands to one endpoint of a node. Create an instance with [`init(device:endpointID:queue:)`](./mtrbaseclustermodeselect/init%28device,endpointid,queue%29.md), passing the [`MTRBaseDevice`](./mtrbasedevice.md) that represents the node, the ID of the endpoint, and the queue on which the framework calls your completion handlers.
+
 ## Topics
 
 ### Initializers
@@ -31,6 +37,7 @@ class MTRBaseClusterModeSelect
   For all instance methods (reads, writes, commands) that take a completion, the completion will be called on the provided queue.
 ### Instance Methods
 - [func changeToMode(with: MTRModeSelectClusterChangeToModeParams, completion: ((any Error)?) -> Void)](./mtrbaseclustermodeselect/changetomode%28with,completion%29.md)
+  Changes the current mode, or responds with an error if the node does not support the requested mode.
 - [func changeToMode(with: MTRModeSelectClusterChangeToModeParams, completionHandler: ((any Error)?) -> Void)](./mtrbaseclustermodeselect/changetomode%28with,completionhandler%29.md)
 - [func readAttributeAcceptedCommandList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclustermodeselect/readattributeacceptedcommandlist%28completion%29.md)
 - [func readAttributeAcceptedCommandList(completionHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclustermodeselect/readattributeacceptedcommandlist%28completionhandler%29.md)

@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The response that the Get Credential Status command in the Door Lock cluster returns, which reports whether a credential exists and its user.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -27,6 +29,7 @@ class MTRDoorLockClusterGetCredentialStatusResponseParams
 
 ### Initializers
 - [init(responseValue: [String : Any]) throws](./mtrdoorlockclustergetcredentialstatusresponseparams/init%28responsevalue%29.md)
+  Creates an instance from a response-value dictionary.
 ### Instance Properties
 - [var creatorFabricIndex: NSNumber?](./mtrdoorlockclustergetcredentialstatusresponseparams/creatorfabricindex.md)
 - [var credentialExists: NSNumber](./mtrdoorlockclustergetcredentialstatusresponseparams/credentialexists.md)

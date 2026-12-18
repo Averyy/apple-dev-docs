@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Turns the device on and restores the settings from when it last turned off.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -26,6 +28,11 @@ func onWithRecallGlobalScene(with params: MTROnOffClusterOnWithRecallGlobalScene
 ```objc
 - (void) onWithRecallGlobalSceneWithParams:(MTROnOffClusterOnWithRecallGlobalSceneParams *) params completion:(MTRStatusCompletion) completion;
 ```
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTROnOffClusterOnWithRecallGlobalSceneParams`](../mtronoffclusteronwithrecallglobalsceneparams.md) object. Pass `nil` if the command doesn’t require any properties from the parameter type.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

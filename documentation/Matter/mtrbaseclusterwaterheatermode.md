@@ -4,7 +4,7 @@
 **Kind**: class  
 **Role**: Class
 
-Cluster Water Heater Mode
+An interface for selecting a water heater mode from a list of supported options.
 
 **Availability**:
 - iOS 18.4+
@@ -25,10 +25,6 @@ class MTRBaseClusterWaterHeaterMode
 @interface MTRBaseClusterWaterHeaterMode : MTRGenericBaseCluster
 ```
 
-## Overview
-
-Attributes and commands for selecting a mode from a list of supported options.
-
 ## Topics
 
 ### Initializers
@@ -36,7 +32,7 @@ Attributes and commands for selecting a mode from a list of supported options.
   For all instance methods (reads, writes, commands) that take a completion, the completion will be called on the provided queue.
 ### Instance Methods
 - [func changeToMode(with: MTRWaterHeaterModeClusterChangeToModeParams, completion: (MTRWaterHeaterModeClusterChangeToModeResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterwaterheatermode/changetomode%28with,completion%29.md)
-  Command ChangeToMode
+  Changes the water heater to a different mode.
 - [func readAttributeAcceptedCommandList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterwaterheatermode/readattributeacceptedcommandlist%28completion%29.md)
 - [func readAttributeAttributeList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterwaterheatermode/readattributeattributelist%28completion%29.md)
 - [func readAttributeClusterRevision(completion: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusterwaterheatermode/readattributeclusterrevision%28completion%29.md)

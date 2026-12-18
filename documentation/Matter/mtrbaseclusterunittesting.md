@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+An interface to a test cluster that validates the generated cluster code.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -22,6 +24,10 @@ class MTRBaseClusterUnitTesting
 ```objc
 @interface MTRBaseClusterUnitTesting : MTRGenericBaseCluster
 ```
+
+## Overview
+
+Use this class to read and write the attributes of this cluster and send its commands to one endpoint of a node. Create an instance with [`init(device:endpointID:queue:)`](./mtrbaseclusterunittesting/init%28device,endpointid,queue%29.md), passing the [`MTRBaseDevice`](./mtrbasedevice.md) that represents the node, the ID of the endpoint, and the queue on which the framework calls your completion handlers.
 
 ## Topics
 
@@ -117,6 +123,7 @@ class MTRBaseClusterUnitTesting
 - [func readAttributeVendorId(completion: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusterunittesting/readattributevendorid%28completion%29.md)
 - [func readAttributeWriteOnlyInt8u(completion: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusterunittesting/readattributewriteonlyint8u%28completion%29.md)
 - [func simpleStructEchoRequest(with: MTRUnitTestingClusterSimpleStructEchoRequestParams, completion: (MTRUnitTestingClusterSimpleStructResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterunittesting/simplestructechorequest%28with,completion%29.md)
+  Sends a structure and receives the same structure back in the response.
 - [func subscribeAttributeAcceptedCommandList(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterunittesting/subscribeattributeacceptedcommandlist%28with,subscriptionestablished,reporthandler%29.md)
 - [func subscribeAttributeAttributeList(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterunittesting/subscribeattributeattributelist%28with,subscriptionestablished,reporthandler%29.md)
 - [func subscribeAttributeBitmap16(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusterunittesting/subscribeattributebitmap16%28with,subscriptionestablished,reporthandler%29.md)
@@ -206,32 +213,53 @@ class MTRBaseClusterUnitTesting
 - [func subscribeAttributeWriteOnlyInt8u(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusterunittesting/subscribeattributewriteonlyint8u%28with,subscriptionestablished,reporthandler%29.md)
 - [func test(completion: ((any Error)?) -> Void)](./mtrbaseclusterunittesting/test%28completion%29.md)
 - [func test(with: MTRUnitTestingClusterTestParams?, completion: ((any Error)?) -> Void)](./mtrbaseclusterunittesting/test%28with,completion%29.md)
+  Reinitializes attribute storage to its default values.
 - [func testAddArguments(with: MTRUnitTestingClusterTestAddArgumentsParams, completion: (MTRUnitTestingClusterTestAddArgumentsResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterunittesting/testaddarguments%28with,completion%29.md)
+  Sends two arguments and receives their sum in the response.
 - [func testComplexNullableOptionalRequest(with: MTRUnitTestingClusterTestComplexNullableOptionalRequestParams, completion: (MTRUnitTestingClusterTestComplexNullableOptionalResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterunittesting/testcomplexnullableoptionalrequest%28with,completion%29.md)
+  Tests how the server handles nullable and optional command arguments.
 - [func testEmitTestEventRequest(with: MTRUnitTestingClusterTestEmitTestEventRequestParams, completion: (MTRUnitTestingClusterTestEmitTestEventResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterunittesting/testemittesteventrequest%28with,completion%29.md)
+  Logs a test event to the buffer and returns its event ID.
 - [func testEmitTestFabricScopedEventRequest(with: MTRUnitTestingClusterTestEmitTestFabricScopedEventRequestParams, completion: (MTRUnitTestingClusterTestEmitTestFabricScopedEventResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterunittesting/testemittestfabricscopedeventrequest%28with,completion%29.md)
+  Logs a fabric-scoped test event to the buffer and returns its event ID.
 - [func testEnumsRequest(with: MTRUnitTestingClusterTestEnumsRequestParams, completion: (MTRUnitTestingClusterTestEnumsResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterunittesting/testenumsrequest%28with,completion%29.md)
+  Sends a vendor ID and an enumeration value that the server echoes back.
 - [func testListInt8UArgumentRequest(with: MTRUnitTestingClusterTestListInt8UArgumentRequestParams, completion: (MTRUnitTestingClusterBooleanResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterunittesting/testlistint8uargumentrequest%28with,completion%29.md)
+  Tests a list of unsigned 8-bit integers and reports whether it is free of zeros.
 - [func testListInt8UReverseRequest(with: MTRUnitTestingClusterTestListInt8UReverseRequestParams, completion: (MTRUnitTestingClusterTestListInt8UReverseResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterunittesting/testlistint8ureverserequest%28with,completion%29.md)
+  Sends a list of unsigned 8-bit integers and receives the list in reverse order.
 - [func testListNestedStructListArgumentRequest(with: MTRUnitTestingClusterTestListNestedStructListArgumentRequestParams, completion: (MTRUnitTestingClusterBooleanResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterunittesting/testlistnestedstructlistargumentrequest%28with,completion%29.md)
+  Tests a list of nested structure lists and reports whether every nested structure’s b property is true.
 - [func testListStructArgumentRequest(with: MTRUnitTestingClusterTestListStructArgumentRequestParams, completion: (MTRUnitTestingClusterBooleanResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterunittesting/testliststructargumentrequest%28with,completion%29.md)
+  Tests a list of structures and reports whether every entry’s b property is true.
 - [func testNestedStructArgumentRequest(with: MTRUnitTestingClusterTestNestedStructArgumentRequestParams, completion: (MTRUnitTestingClusterBooleanResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterunittesting/testnestedstructargumentrequest%28with,completion%29.md)
+  Sends a command with a nested-structure argument and receives a response that echoes the nested structure’s b property.
 - [func testNestedStructListArgumentRequest(with: MTRUnitTestingClusterTestNestedStructListArgumentRequestParams, completion: (MTRUnitTestingClusterBooleanResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterunittesting/testnestedstructlistargumentrequest%28with,completion%29.md)
+  Tests a nested structure list and reports whether every nested structure’s b property is true.
 - [func testNotHandled(completion: ((any Error)?) -> Void)](./mtrbaseclusterunittesting/testnothandled%28completion%29.md)
 - [func testNotHandled(with: MTRUnitTestingClusterTestNotHandledParams?, completion: ((any Error)?) -> Void)](./mtrbaseclusterunittesting/testnothandled%28with,completion%29.md)
+  Sends a command that has no arguments and no specific response, and that the server does not handle.
 - [func testNullableOptionalRequest(completion: (MTRUnitTestingClusterTestNullableOptionalResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterunittesting/testnullableoptionalrequest%28completion%29.md)
 - [func testNullableOptionalRequest(with: MTRUnitTestingClusterTestNullableOptionalRequestParams?, completion: (MTRUnitTestingClusterTestNullableOptionalResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterunittesting/testnullableoptionalrequest%28with,completion%29.md)
+  Tests a nullable, optional argument and reports whether it is present and whether it is null.
 - [func testSimpleArgumentRequest(with: MTRUnitTestingClusterTestSimpleArgumentRequestParams, completion: (MTRUnitTestingClusterTestSimpleArgumentResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterunittesting/testsimpleargumentrequest%28with,completion%29.md)
+  Sends a command that takes a Boolean argument.
 - [func testSimpleOptionalArgumentRequest(completion: ((any Error)?) -> Void)](./mtrbaseclusterunittesting/testsimpleoptionalargumentrequest%28completion%29.md)
 - [func testSimpleOptionalArgumentRequest(with: MTRUnitTestingClusterTestSimpleOptionalArgumentRequestParams?, completion: ((any Error)?) -> Void)](./mtrbaseclusterunittesting/testsimpleoptionalargumentrequest%28with,completion%29.md)
+  Sends a command with an optional Boolean argument and succeeds if the argument has any value.
 - [func testSpecific(completion: (MTRUnitTestingClusterTestSpecificResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterunittesting/testspecific%28completion%29.md)
 - [func testSpecific(with: MTRUnitTestingClusterTestSpecificParams?, completion: (MTRUnitTestingClusterTestSpecificResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterunittesting/testspecific%28with,completion%29.md)
+  Sends a command that has no arguments and receives a specific response.
 - [func testStructArgumentRequest(with: MTRUnitTestingClusterTestStructArgumentRequestParams, completion: (MTRUnitTestingClusterBooleanResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterunittesting/teststructargumentrequest%28with,completion%29.md)
+  Sends a command with a structure argument and receives a response that echoes the argument’s b property.
 - [func testStructArrayArgumentRequest(with: MTRUnitTestingClusterTestStructArrayArgumentRequestParams, completion: (MTRUnitTestingClusterTestStructArrayArgumentResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterunittesting/teststructarrayargumentrequest%28with,completion%29.md)
+  Sends a command with several array arguments, including an array of structures that each have a list member.
 - [func testUnknownCommand(completion: ((any Error)?) -> Void)](./mtrbaseclusterunittesting/testunknowncommand%28completion%29.md)
 - [func testUnknownCommand(with: MTRUnitTestingClusterTestUnknownCommandParams?, completion: ((any Error)?) -> Void)](./mtrbaseclusterunittesting/testunknowncommand%28with,completion%29.md)
+  Sends a test command that the server does not implement.
 - [func timedInvokeRequest(completion: ((any Error)?) -> Void)](./mtrbaseclusterunittesting/timedinvokerequest%28completion%29.md)
 - [func timedInvokeRequest(with: MTRUnitTestingClusterTimedInvokeRequestParams?, completion: ((any Error)?) -> Void)](./mtrbaseclusterunittesting/timedinvokerequest%28with,completion%29.md)
+  Sends a command that responds with a success status when the invocation meets the timed-invoke requirements.
 - [func writeAttributeBitmap16(withValue: NSNumber, completion: ((any Error)?) -> Void)](./mtrbaseclusterunittesting/writeattributebitmap16%28withvalue,completion%29.md)
 - [func writeAttributeBitmap16(withValue: NSNumber, params: MTRWriteParams?, completion: ((any Error)?) -> Void)](./mtrbaseclusterunittesting/writeattributebitmap16%28withvalue,params,completion%29.md)
 - [func writeAttributeBitmap32(withValue: NSNumber, completion: ((any Error)?) -> Void)](./mtrbaseclusterunittesting/writeattributebitmap32%28withvalue,completion%29.md)

@@ -4,7 +4,7 @@
 **Kind**: class  
 **Role**: Class
 
-Cluster Thread Network Directory
+An interface for managing the names and credentials of Thread networks visible to the user.
 
 **Availability**:
 - iOS 18.4+
@@ -25,10 +25,6 @@ class MTRBaseClusterThreadNetworkDirectory
 @interface MTRBaseClusterThreadNetworkDirectory : MTRGenericBaseCluster
 ```
 
-## Overview
-
-Manages the names and credentials of Thread networks visible to the user.
-
 ## Topics
 
 ### Initializers
@@ -36,9 +32,9 @@ Manages the names and credentials of Thread networks visible to the user.
   For all instance methods (reads, writes, commands) that take a completion, the completion will be called on the provided queue.
 ### Instance Methods
 - [func addNetwork(with: MTRThreadNetworkDirectoryClusterAddNetworkParams, completion: ((any Error)?) -> Void)](./mtrbaseclusterthreadnetworkdirectory/addnetwork%28with,completion%29.md)
-  Command AddNetwork
+  Adds a Thread network to the directory, using the operational dataset you supply.
 - [func getOperationalDataset(with: MTRThreadNetworkDirectoryClusterGetOperationalDatasetParams, completion: (MTRThreadNetworkDirectoryClusterOperationalDatasetResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterthreadnetworkdirectory/getoperationaldataset%28with,completion%29.md)
-  Command GetOperationalDataset
+  Retrieves the Thread operational dataset with a given extended personal area network (PAN) ID.
 - [func readAttributeAcceptedCommandList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterthreadnetworkdirectory/readattributeacceptedcommandlist%28completion%29.md)
 - [func readAttributeAttributeList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterthreadnetworkdirectory/readattributeattributelist%28completion%29.md)
 - [func readAttributeClusterRevision(completion: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusterthreadnetworkdirectory/readattributeclusterrevision%28completion%29.md)
@@ -48,7 +44,7 @@ Manages the names and credentials of Thread networks visible to the user.
 - [func readAttributeThreadNetworkTableSize(completion: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusterthreadnetworkdirectory/readattributethreadnetworktablesize%28completion%29.md)
 - [func readAttributeThreadNetworks(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterthreadnetworkdirectory/readattributethreadnetworks%28completion%29.md)
 - [func removeNetwork(with: MTRThreadNetworkDirectoryClusterRemoveNetworkParams, completion: ((any Error)?) -> Void)](./mtrbaseclusterthreadnetworkdirectory/removenetwork%28with,completion%29.md)
-  Command RemoveNetwork
+  Removes the Thread network with a given extended personal area network (PAN) ID from the directory.
 - [func subscribeAttributeAcceptedCommandList(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterthreadnetworkdirectory/subscribeattributeacceptedcommandlist%28with,subscriptionestablished,reporthandler%29.md)
 - [func subscribeAttributeAttributeList(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterthreadnetworkdirectory/subscribeattributeattributelist%28with,subscriptionestablished,reporthandler%29.md)
 - [func subscribeAttributeClusterRevision(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusterthreadnetworkdirectory/subscribeattributeclusterrevision%28with,subscriptionestablished,reporthandler%29.md)

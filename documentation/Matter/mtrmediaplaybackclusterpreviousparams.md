@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Previous command in the Media Playback cluster, which typically moves to the previous media item.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -22,6 +24,10 @@ class MTRMediaPlaybackClusterPreviousParams
 ```objc
 @interface MTRMediaPlaybackClusterPreviousParams : NSObject
 ```
+
+## Overview
+
+Pass an instance of this type to the [`previous(with:completion:)`](./mtrbaseclustermediaplayback/previous%28with,completion%29.md) method.
 
 ## Topics
 

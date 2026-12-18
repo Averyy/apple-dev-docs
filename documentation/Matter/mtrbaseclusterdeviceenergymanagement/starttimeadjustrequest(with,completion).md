@@ -4,7 +4,7 @@
 **Kind**: method  
 **Role**: Instance Method
 
-Command StartTimeAdjustRequest
+Adjusts the start time of a forecast sequence that is not yet running.
 
 **Availability**:
 - iOS 18.4+
@@ -31,7 +31,12 @@ func startTimeAdjustRequest(with params: MTRDeviceEnergyManagementClusterStartTi
 
 ## Discussion
 
-Allows a client to adjust the start time of a Forecast sequence that has not yet started operation (i.e. where the current Forecast StartTime is in the future).
+The command applies to a forecast sequence whose start time is still in the future.
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTRDeviceEnergyManagementClusterStartTimeAdjustRequestParams`](../mtrdeviceenergymanagementclusterstarttimeadjustrequestparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

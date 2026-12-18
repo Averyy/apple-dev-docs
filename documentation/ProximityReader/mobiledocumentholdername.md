@@ -1,6 +1,6 @@
 # MobileDocumentHolderName
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Kind**: struct  
 **Role**: Structure
 
@@ -32,6 +32,12 @@ struct MobileDocumentHolderName
 - [Hashable](../Swift/hashable.md)
 - [Sendable](../Swift/sendable.md)
 - [SendableMetatype](../Swift/sendablemetatype.md)
+
+## See Also
+
+### Reading the response
+- [protocol MobileDocumentDataResponse](./mobiledocumentdataresponse.md)
+  A type that represents a mobile document data response.
 
 
 ---

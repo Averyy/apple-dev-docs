@@ -23,6 +23,8 @@ struct Product
 
 ## Mentions
 
+- [Merchandising subscription bundles in your app](./merchandising-bundles.md)
+- [Merchandising subscription suites in your app](./merchandising-suites.md)
 - [Supporting monthly subscriptions with a 12-month commitment](./supporting-monthly-subscriptions-with-a-12-month-commitment.md)
 - [Supporting Family Sharing in your app](./supporting-family-sharing-in-your-app.md)
 - [Supporting multiseat purchases in your app](./supporting-multiseat-purchases-in-your-app.md)
@@ -37,6 +39,10 @@ To get a `Product` instance, call [`products(for:)`](./product/products%28for%29
 - Show the localized name, description, and pricing information using [`displayName`](./product/displayname.md), [`description`](./product/description.md), and [`displayPrice`](./product/displayprice.md), respectively.
 - Determine whether a user is eligible for an introductory offer for the product using [`isEligibleForIntroOffer`](./product/subscriptioninfo/iseligibleforintrooffer.md).
 - Display your subscription offers using the subscription information in [`subscription`](./product/subscription.md).
+
+`Product` represents every kind of in-app purchase, including a subscription bundle and a subscription suite. Read [`type`](./product/type.md) to determine which kind a product is; see [`Product.ProductType`](./product/producttype.md) for the full list. A bundle or suite product identifier behaves like any other product identifier throughout this API — you pass it to [`products(for:)`](./product/products%28for%29.md), and you read the resulting product’s name, price, and subscription information from the same properties. Apple configures bundles and suites rather than you configuring them in App Store Connect, but that difference doesn’t change how you request or merchandise them.
+
+> **Note**:  [`bundleProductID`](./transaction/bundleproductid.md) holds the product identifier of the bundle or suite to which a transaction belongs, and you can pass that value straight to [`products(for:)`](./product/products%28for%29.md) to request the bundle or suite as a `Product`. For more information about bundles and suites, see [Merchandising subscription bundles in your app](./merchandising-bundles.md) and [Merchandising subscription suites in your app](./merchandising-suites.md).
 
 When users initiate a purchase, call [`purchase(options:)`](./product/purchase%28options%29.md) or [`purchase(confirmIn:options:)`](./product/purchase%28confirmin,options%29-3bivf.md) on the product instance. If your app uses SwiftUI, you can also use [`PurchaseAction`](./purchaseaction.md). Set purchase options ([`Product.PurchaseOption`](./product/purchaseoption.md)) to define an optional app account token, apply a promotional offer, or set a product quantity. Purchase options can also simulate an Ask to Buy scenario when you’re testing your app in the sandbox environment.
 

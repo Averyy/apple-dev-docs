@@ -24,6 +24,8 @@ let id: String
 ## Mentions
 
 - [Generating JWS to sign App Store requests](../generating-jws-to-sign-app-store-requests.md)
+- [Merchandising subscription bundles in your app](../merchandising-bundles.md)
+- [Merchandising subscription suites in your app](../merchandising-suites.md)
 
 ## Discussion
 

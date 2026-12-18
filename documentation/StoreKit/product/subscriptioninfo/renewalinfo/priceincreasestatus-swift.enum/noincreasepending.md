@@ -24,6 +24,7 @@ case noIncreasePending
 ## Mentions
 
 - [Managing Price Increases for Auto-Renewable Subscriptions](../../../../managing-price-increases-for-auto-renewable-subscriptions.md)
+- [Testing price increase consent in Xcode](../../../../testing-price-increase-consent-in-xcode.md)
 
 ## Discussion
 

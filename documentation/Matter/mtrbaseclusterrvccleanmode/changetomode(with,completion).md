@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Changes device modes.
+
 **Availability**:
 - iOS 17.4+
 - iPadOS 17.4+
@@ -26,6 +28,11 @@ func changeToMode(with params: MTRRVCCleanModeClusterChangeToModeParams) async t
 ```objc
 - (void) changeToModeWithParams:(MTRRVCCleanModeClusterChangeToModeParams *) params completion:(void (^)(MTRRVCCleanModeClusterChangeToModeResponseParams *data, NSError *error)) completion;
 ```
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTRRVCCleanModeClusterChangeToModeParams`](../mtrrvccleanmodeclusterchangetomodeparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the handler receives a response, an [`MTRRVCCleanModeClusterChangeToModeResponseParams`](../mtrrvccleanmodeclusterchangetomoderesponseparams.md) parameter.
 
 
 ---

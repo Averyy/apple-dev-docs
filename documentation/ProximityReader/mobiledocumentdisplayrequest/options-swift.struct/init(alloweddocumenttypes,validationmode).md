@@ -1,6 +1,6 @@
 # init(allowedDocumentTypes:validationMode:)
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Kind**: init  
 **Role**: Initializer
 

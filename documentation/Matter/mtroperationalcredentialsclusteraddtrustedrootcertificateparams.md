@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Add Trusted Root Certificate command in the Operational Credentials cluster, which adds a trusted root certificate.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

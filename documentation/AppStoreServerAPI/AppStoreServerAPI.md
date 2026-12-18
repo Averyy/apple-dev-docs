@@ -223,9 +223,6 @@ If you don’t have environment information, follow these steps:
   A response that contains an array of signed JSON Web Signature (JWS) transactions.
 ### Dictionaries
 - [object advancedCommerceBundleItem](./advancedcommercebundleitem.md)
-### Type Aliases
-- [type previousOriginalTransactionId](./previousoriginaltransactionid.md)
-  The original transaction identifier of a subscription before migration.
 
 
 ---

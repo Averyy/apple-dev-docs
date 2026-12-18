@@ -26,6 +26,7 @@ static func introductoryOfferEligibility(compactJWS: String) -> Product.Purchase
 
 - [Generating JWS to sign App Store requests](../../generating-jws-to-sign-app-store-requests.md)
 - [Supporting multiseat purchases in your app](../../supporting-multiseat-purchases-in-your-app.md)
+- [Testing an introductory offer in Xcode](../../testing-an-introductory-offer-in-xcode.md)
 
 ## Discussion
 

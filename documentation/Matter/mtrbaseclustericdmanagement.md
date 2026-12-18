@@ -4,7 +4,7 @@
 **Kind**: class  
 **Role**: Class
 
-Cluster ICD Management
+An interface that ensures listed clients receive a notification when an intermittently connected device (ICD) is available for communication.
 
 **Availability**:
 - iOS 18.4+
@@ -24,10 +24,6 @@ class MTRBaseClusterICDManagement
 ```objc
 @interface MTRBaseClusterICDManagement : MTRGenericBaseCluster
 ```
-
-## Overview
-
-Allows servers to ensure that listed clients are notified when a server is available for communication.
 
 ## Topics
 
@@ -51,9 +47,9 @@ Allows servers to ensure that listed clients are notified when a server is avail
 - [func readAttributeUserActiveModeTriggerHint(completion: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclustericdmanagement/readattributeuseractivemodetriggerhint%28completion%29.md)
 - [func readAttributeUserActiveModeTriggerInstruction(completion: (String?, (any Error)?) -> Void)](./mtrbaseclustericdmanagement/readattributeuseractivemodetriggerinstruction%28completion%29.md)
 - [func registerClient(with: MTRICDManagementClusterRegisterClientParams, completion: (MTRICDManagementClusterRegisterClientResponseParams?, (any Error)?) -> Void)](./mtrbaseclustericdmanagement/registerclient%28with,completion%29.md)
-  Command RegisterClient
+  Registers a client that the device notifies when it is available for communication.
 - [func stayActiveRequest(with: MTRICDManagementClusterStayActiveRequestParams, completion: (MTRICDManagementClusterStayActiveResponseParams?, (any Error)?) -> Void)](./mtrbaseclustericdmanagement/stayactiverequest%28with,completion%29.md)
-  Command StayActiveRequest
+  Requests that the server stay in active mode for at least a given duration.
 - [func subscribeAttributeAcceptedCommandList(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclustericdmanagement/subscribeattributeacceptedcommandlist%28with,subscriptionestablished,reporthandler%29.md)
 - [func subscribeAttributeActiveModeDuration(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclustericdmanagement/subscribeattributeactivemodeduration%28with,subscriptionestablished,reporthandler%29.md)
 - [func subscribeAttributeActiveModeThreshold(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclustericdmanagement/subscribeattributeactivemodethreshold%28with,subscriptionestablished,reporthandler%29.md)
@@ -70,7 +66,7 @@ Allows servers to ensure that listed clients are notified when a server is avail
 - [func subscribeAttributeUserActiveModeTriggerHint(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclustericdmanagement/subscribeattributeuseractivemodetriggerhint%28with,subscriptionestablished,reporthandler%29.md)
 - [func subscribeAttributeUserActiveModeTriggerInstruction(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: (String?, (any Error)?) -> Void)](./mtrbaseclustericdmanagement/subscribeattributeuseractivemodetriggerinstruction%28with,subscriptionestablished,reporthandler%29.md)
 - [func unregisterClient(with: MTRICDManagementClusterUnregisterClientParams, completion: ((any Error)?) -> Void)](./mtrbaseclustericdmanagement/unregisterclient%28with,completion%29.md)
-  Command UnregisterClient
+  Unregisters a client from the device.
 ### Type Methods
 - [class func readAttributeAcceptedCommandList(withClusterStateCache: MTRClusterStateCacheContainer, endpoint: NSNumber, queue: dispatch_queue_t, completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclustericdmanagement/readattributeacceptedcommandlist%28withclusterstatecache,endpoint,queue,completion%29.md)
 - [class func readAttributeActiveModeDuration(withClusterStateCache: MTRClusterStateCacheContainer, endpoint: NSNumber, queue: dispatch_queue_t, completion: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclustericdmanagement/readattributeactivemodeduration%28withclusterstatecache,endpoint,queue,completion%29.md)

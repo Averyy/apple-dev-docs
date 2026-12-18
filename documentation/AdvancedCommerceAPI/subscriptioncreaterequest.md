@@ -48,8 +48,6 @@ object SubscriptionCreateRequest
 
 ### Example: Create a group subscription with per-seat pricing
 
-> ❗ **Important**: Multiseat purchases are only available in the sandbox environment.
-
 In the following request:
 
 - The group purchaser buys 3 seats of a group subscription with per-seat pricing, where every seat has the same price.
@@ -232,11 +230,11 @@ In the following request:
 - `displayName` (displayName): **Maximum Length**: `30`
 - `items` ([SubscriptionCreateItem]) *(required)*
 - `operation` (string) *(required)*: **Allowed Values**: `CREATE_SUBSCRIPTION`
-- `period` (period)
+- `period` (period): The renewal period of the subscription. Provide it here or in the item’s `period`.
 - `principalAppAppleId` (int64)
 - `requestInfo` (RequestInfo) *(required)*
 - `storefront` (storefront)
-- `taxCode` (taxCode)
+- `taxCode` (taxCode): The tax code for the subscription. Provide it here or in the item’s `taxCode`.
 - `version` (version) *(required)*
 
 ## See Also

@@ -281,6 +281,9 @@ A sequence should provide its iterator in O(1). The `Sequence` protocol makes no
 ### Inherited By
 - [BidirectionalCollection](./bidirectionalcollection.md)
 - [Collection](./collection.md)
+- [CxxMutableRandomAccessCollection](../Cxx/cxxmutablerandomaccesscollection.md)
+- [CxxRandomAccessCollection](../Cxx/cxxrandomaccesscollection.md)
+- [CxxSequence](../Cxx/cxxsequence.md)
 - [LazyCollectionProtocol](./lazycollectionprotocol.md)
 - [LazySequenceProtocol](./lazysequenceprotocol.md)
 - [MutableCollection](./mutablecollection.md)

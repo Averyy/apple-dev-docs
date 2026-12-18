@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Requests diagnostic logs from a node.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -26,6 +28,11 @@ func retrieveLogsRequest(with params: MTRDiagnosticLogsClusterRetrieveLogsReques
 ```objc
 - (void) retrieveLogsRequestWithParams:(MTRDiagnosticLogsClusterRetrieveLogsRequestParams *) params completion:(void (^)(MTRDiagnosticLogsClusterRetrieveLogsResponseParams *data, NSError *error)) completion;
 ```
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTRDiagnosticLogsClusterRetrieveLogsRequestParams`](../mtrdiagnosticlogsclusterretrievelogsrequestparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the handler receives a response, an [`MTRDiagnosticLogsClusterRetrieveLogsResponseParams`](../mtrdiagnosticlogsclusterretrievelogsresponseparams.md) parameter.
 
 
 ---

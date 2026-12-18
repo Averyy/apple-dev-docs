@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-15T08:05:38.177199",
+    "last_updated": "2026-12-18T08:07:50.865321",
     "total_files": 173,
     "source": "scrape_hig_docs.py",
     "render": {
@@ -539,9 +539,9 @@
       "last_updated": "2026-10-20T17:45:02.016780"
     },
     "https://developer.apple.com/tutorials/data/design/human-interface-guidelines/tap-to-pay-on-iphone.json": {
-      "hash": "9c743d3aeb3f9d6d2ba167d1cee3f14846f8c321ec4ff1ff3b5e056c8e8c1944",
+      "hash": "a394d847256b1dc3afc40c95d51365f60d7504c2d17d9a00ab82009108ca5d20",
       "file_path": "/home/runner/work/apple-dev-docs/apple-dev-docs/documentation/HIG/tap-to-pay-on-iphone.md",
-      "last_updated": "2026-10-20T17:45:21.955650"
+      "last_updated": "2026-12-18T08:07:38.676671"
     },
     "https://developer.apple.com/tutorials/data/design/human-interface-guidelines/voiceover.json": {
       "hash": "1b359d1a41bd043cc639ef30d0d5f259fcd26453f27b898ac1a45ba4f9e14c5b",
@@ -549,9 +549,9 @@
       "last_updated": "2026-10-20T17:45:22.150283"
     },
     "https://developer.apple.com/tutorials/data/design/human-interface-guidelines/wallet.json": {
-      "hash": "c967b20110986be299fbae99b9c3130222ff8cbfb02720ae2732590e0ddc2d89",
+      "hash": "0785cfb9f7092aeaf0d3430105b9c2bf8f8e5d87c7e0afdba8c0cb2b88026a69",
       "file_path": "/home/runner/work/apple-dev-docs/apple-dev-docs/documentation/HIG/wallet.md",
-      "last_updated": "2026-10-20T17:45:22.358306"
+      "last_updated": "2026-12-18T08:07:39.043279"
     },
     "https://developer.apple.com/tutorials/data/design/human-interface-guidelines/charts.json": {
       "hash": "9dd4fecb6bc07603efa5976c0685cb6e55015a52a3904e7e551ce2f9971ddd4a",

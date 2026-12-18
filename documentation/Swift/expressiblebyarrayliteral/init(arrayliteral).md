@@ -24,6 +24,10 @@ init(arrayLiteral elements: Self.ArrayLiteralElement...)
 
 ## Default Implementations
 
+### CxxSet Implementations
+- [init(arrayLiteral: Self.Element...)](../../Cxx/cxxset/init%28arrayliteral%29.md)
+### CxxVector Implementations
+- [init(arrayLiteral: Self.Element...)](../../Cxx/cxxvector/init%28arrayliteral%29.md)
 ### ExpressibleByArrayLiteral Implementations
 - [init(arrayLiteral: Self.Scalar...)](./init%28arrayliteral%29-9x660.md)
   Creates a vector from the specified elements.

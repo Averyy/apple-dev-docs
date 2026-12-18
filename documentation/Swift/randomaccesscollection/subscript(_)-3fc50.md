@@ -45,6 +45,15 @@ print(streets[index!])
 
 - `bounds`: A range of the collection’s indices. The bounds of the range must be valid indices of the collection.
 
+## Default Implementations
+
+### CxxMutableRandomAccessCollection Implementations
+- [subscript(Int) -> Self.Element](../../Cxx/cxxmutablerandomaccesscollection/subscript%28_%29.md)
+  A C++ implementation of the subscript might be more performant. This overload should only be used if the C++ type does not define `operator[]`.
+### CxxRandomAccessCollection Implementations
+- [subscript(Int) -> Self.Element](../../Cxx/cxxrandomaccesscollection/subscript%28_%29.md)
+  A C++ implementation of the subscript might be more performant. This overload should only be used if the C++ type does not define `operator[]`.
+
 
 ---
 

@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Go To Tilt Value command in the Window Covering cluster, which moves the covering to an absolute tilt position.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -22,6 +24,10 @@ class MTRWindowCoveringClusterGoToTiltValueParams
 ```objc
 @interface MTRWindowCoveringClusterGoToTiltValueParams : NSObject
 ```
+
+## Overview
+
+Pass an instance of this type to the [`goToTiltValue(with:completion:)`](./mtrbaseclusterwindowcovering/gototiltvalue%28with,completion%29.md) method.
 
 ## Topics
 

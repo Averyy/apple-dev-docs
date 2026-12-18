@@ -25,8 +25,6 @@ int32 advancedCommerceMaximumSeatQuantity
 
 ## Discussion
 
-> ❗ **Important**:  Multiseat purchases with the Advanced Commerce API are only available in the sandbox environment.
-
 This value is the number of seats in the tier, not the position of the tier’s last seat. For example, two tiers that each have a `maximumSeatQuantity` of `5` cover seats 1 through 5 and seats 6 through 10.
 
 The last tier in an [`advancedCommerceSeatPriceTiers`](./advancedcommerceseatpricetiers.md) array doesn’t contain this value, because it has no upper limit.

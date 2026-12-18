@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The response that the Change To Mode command in the Water Heater Mode cluster returns, which carries a status and optional status text.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+
@@ -27,7 +29,7 @@ class MTRWaterHeaterModeClusterChangeToModeResponseParams
 
 ### Initializers
 - [init(responseValue: [String : Any]) throws](./mtrwaterheatermodeclusterchangetomoderesponseparams/init%28responsevalue%29.md)
-  Initialize an MTRWaterHeaterModeClusterChangeToModeResponseParams with a response-value dictionary of the sort that MTRDeviceResponseHandler would receive.
+  Creates an instance from a response-value dictionary.
 ### Instance Properties
 - [var status: NSNumber](./mtrwaterheatermodeclusterchangetomoderesponseparams/status.md)
 - [var statusText: String?](./mtrwaterheatermodeclusterchangetomoderesponseparams/statustext.md)

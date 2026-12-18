@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+An interface for controlling a device like a TV using action commands such as UP, DOWN, and SELECT.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -23,6 +25,10 @@ class MTRBaseClusterKeypadInput
 @interface MTRBaseClusterKeypadInput : MTRGenericBaseCluster
 ```
 
+## Overview
+
+Use this class to read the attributes of this cluster and send its commands to one endpoint of a node. Create an instance with [`init(device:endpointID:queue:)`](./mtrbaseclusterkeypadinput/init%28device,endpointid,queue%29.md), passing the [`MTRBaseDevice`](./mtrbasedevice.md) that represents the node, the ID of the endpoint, and the queue on which the framework calls your completion handlers.
+
 ## Topics
 
 ### Initializers
@@ -41,6 +47,7 @@ class MTRBaseClusterKeypadInput
 - [func readAttributeGeneratedCommandList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterkeypadinput/readattributegeneratedcommandlist%28completion%29.md)
 - [func readAttributeGeneratedCommandList(completionHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterkeypadinput/readattributegeneratedcommandlist%28completionhandler%29.md)
 - [func sendKey(with: MTRKeypadInputClusterSendKeyParams, completion: (MTRKeypadInputClusterSendKeyResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterkeypadinput/sendkey%28with,completion%29.md)
+  Processes a keycode as input to the media endpoint.
 - [func sendKey(with: MTRKeypadInputClusterSendKeyParams, completionHandler: (MTRKeypadInputClusterSendKeyResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterkeypadinput/sendkey%28with,completionhandler%29.md)
 - [func subscribeAttributeAcceptedCommandList(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterkeypadinput/subscribeattributeacceptedcommandlist%28with,subscriptionestablished,reporthandler%29.md)
 - [func subscribeAttributeAcceptedCommandList(withMinInterval: NSNumber, maxInterval: NSNumber, params: MTRSubscribeParams?, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterkeypadinput/subscribeattributeacceptedcommandlist%28withmininterval,maxinterval,params,subscriptionestablished,reporthandler%29.md)

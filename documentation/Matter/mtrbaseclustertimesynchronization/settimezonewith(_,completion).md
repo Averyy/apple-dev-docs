@@ -4,7 +4,7 @@
 **Kind**: method  
 **Role**: Instance Method
 
-Command SetTimeZone
+Sets the time zone of the node.
 
 **Availability**:
 - iOS 18.4+
@@ -29,9 +29,10 @@ func setTimeZoneWith(_ params: MTRTimeSynchronizationClusterSetTimeZoneParams) a
 - (void) setTimeZoneWithParams:(MTRTimeSynchronizationClusterSetTimeZoneParams *) params completion:(void (^)(MTRTimeSynchronizationClusterSetTimeZoneResponseParams *data, NSError *error)) completion;
 ```
 
-## Discussion
+## Parameters
 
-This command is used to set the time zone of the node.
+- `params`: The parameters of the command, as an [`MTRTimeSynchronizationClusterSetTimeZoneParams`](../mtrtimesynchronizationclustersettimezoneparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the handler receives a response, an [`MTRTimeSynchronizationClusterSetTimeZoneResponseParams`](../mtrtimesynchronizationclustersettimezoneresponseparams.md) parameter.
 
 
 ---

@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Rewind command in the Media Playback cluster, which rewinds through media.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -22,6 +24,10 @@ class MTRMediaPlaybackClusterRewindParams
 ```objc
 @interface MTRMediaPlaybackClusterRewindParams : NSObject
 ```
+
+## Overview
+
+Pass an instance of this type to the [`rewind(with:completion:)`](./mtrbaseclustermediaplayback/rewind%28with,completion%29.md) method.
 
 ## Topics
 

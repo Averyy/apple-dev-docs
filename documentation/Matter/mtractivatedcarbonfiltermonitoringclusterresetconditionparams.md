@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Reset Condition command in the Activated Carbon Filter Monitoring cluster, which resets the filter’s condition.
+
 **Availability**:
 - iOS 17.6+
 - iPadOS 17.6+

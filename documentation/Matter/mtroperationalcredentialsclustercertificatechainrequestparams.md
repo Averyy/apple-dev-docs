@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Certificate Chain Request command in the Operational Credentials cluster, which requests an attestation certificate.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

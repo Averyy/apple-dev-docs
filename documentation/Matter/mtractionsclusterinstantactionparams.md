@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Instant Action command in the Actions cluster, which triggers an instantaneous action.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

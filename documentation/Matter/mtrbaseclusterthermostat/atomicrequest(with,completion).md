@@ -4,7 +4,7 @@
 **Kind**: method  
 **Role**: Instance Method
 
-Command AtomicRequest
+Begins, commits, or cancels an atomic write.
 
 **Availability**:
 - iOS 18.4+
@@ -29,9 +29,10 @@ func atomicRequest(with params: MTRThermostatClusterAtomicRequestParams) async t
 - (void) atomicRequestWithParams:(MTRThermostatClusterAtomicRequestParams *) params completion:(void (^)(MTRThermostatClusterAtomicResponseParams *data, NSError *error)) completion;
 ```
 
-## Discussion
+## Parameters
 
-Begins, Commits or Cancels an atomic write
+- `params`: The parameters of the command, as an [`MTRThermostatClusterAtomicRequestParams`](../mtrthermostatclusteratomicrequestparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the handler receives a response, an [`MTRThermostatClusterAtomicResponseParams`](../mtrthermostatclusteratomicresponseparams.md) parameter.
 
 
 ---

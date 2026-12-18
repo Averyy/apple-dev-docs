@@ -21,6 +21,10 @@ A string containing the localized description of the renewal state.
 var localizedDescription: String { get }
 ```
 
+## Mentions
+
+- [Testing billing retry and the billing grace period in Xcode](../../../testing-billing-retry-and-grace-periods-in-xcode.md)
+
 
 ---
 

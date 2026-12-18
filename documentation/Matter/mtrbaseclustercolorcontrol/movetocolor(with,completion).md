@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Sets the color of the device.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -26,6 +28,15 @@ func moveToColor(with params: MTRColorControlClusterMoveToColorParams) async thr
 ```objc
 - (void) moveToColorWithParams:(MTRColorControlClusterMoveToColorParams *) params completion:(MTRStatusCompletion) completion;
 ```
+
+## Discussion
+
+The command moves the color to a target value over a transition time.
+
+## Parameters
+
+- `params`: An [`MTRColorControlClusterMoveToColorParams`](../mtrcolorcontrolclustermovetocolorparams.md) object that contains the command’s parameters, including the target color coordinates and the transition time.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

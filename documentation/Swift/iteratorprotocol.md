@@ -168,6 +168,7 @@ for count in threeTwoOne {
 ### Conforming Types
 - [AnyIterator](./anyiterator.md)
 - [CollectionOfOne.Iterator](./collectionofone/iterator.md)
+- [CxxIterator](../Cxx/cxxiterator.md)
 - [Dictionary.Iterator](./dictionary/iterator.md)
 - [Dictionary.Keys.Iterator](./dictionary/keys-swift.struct/iterator.md)
 - [Dictionary.Values.Iterator](./dictionary/values-swift.struct/iterator.md)

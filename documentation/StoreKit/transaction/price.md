@@ -24,7 +24,10 @@ var price: Decimal? { get }
 
 ## Mentions
 
+- [Merchandising subscription bundles in your app](../merchandising-bundles.md)
+- [Testing a subscription bundle or suite in Xcode](../testing-a-subscription-bundle-or-suite-in-xcode.md)
 - [Managing the life cycle of multiseat subscriptions](../managing-the-life-cycle-of-multiseat-subscriptions.md)
+- [Merchandising subscription suites in your app](../merchandising-suites.md)
 
 ## Discussion
 

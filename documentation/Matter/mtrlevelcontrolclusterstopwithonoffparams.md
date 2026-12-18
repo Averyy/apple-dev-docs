@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Stop With On Off command in the Level Control cluster, which stops a level change that’s in progress.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

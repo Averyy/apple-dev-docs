@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+An interface for putting a device into identification mode, such as by flashing a light.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -23,6 +25,10 @@ class MTRBaseClusterIdentify
 @interface MTRBaseClusterIdentify : MTRGenericBaseCluster
 ```
 
+## Overview
+
+Use this class to read and write the attributes of this cluster and send its commands to one endpoint of a node. Create an instance with [`init(device:endpointID:queue:)`](./mtrbaseclusteridentify/init%28device,endpointid,queue%29.md), passing the [`MTRBaseDevice`](./mtrbasedevice.md) that represents the node, the ID of the endpoint, and the queue on which the framework calls your completion handlers.
+
 ## Topics
 
 ### Initializers
@@ -31,6 +37,7 @@ class MTRBaseClusterIdentify
   For all instance methods (reads, writes, commands) that take a completion, the completion will be called on the provided queue.
 ### Instance Methods
 - [func identify(with: MTRIdentifyClusterIdentifyParams, completion: ((any Error)?) -> Void)](./mtrbaseclusteridentify/identify%28with,completion%29.md)
+  Starts or stops the device identifying itself.
 - [func identify(with: MTRIdentifyClusterIdentifyParams, completionHandler: ((any Error)?) -> Void)](./mtrbaseclusteridentify/identify%28with,completionhandler%29.md)
 - [func readAttributeAcceptedCommandList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusteridentify/readattributeacceptedcommandlist%28completion%29.md)
 - [func readAttributeAcceptedCommandList(completionHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusteridentify/readattributeacceptedcommandlist%28completionhandler%29.md)
@@ -61,6 +68,7 @@ class MTRBaseClusterIdentify
 - [func subscribeAttributeIdentifyType(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusteridentify/subscribeattributeidentifytype%28with,subscriptionestablished,reporthandler%29.md)
 - [func subscribeAttributeIdentifyType(withMinInterval: NSNumber, maxInterval: NSNumber, params: MTRSubscribeParams?, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusteridentify/subscribeattributeidentifytype%28withmininterval,maxinterval,params,subscriptionestablished,reporthandler%29.md)
 - [func triggerEffect(with: MTRIdentifyClusterTriggerEffectParams, completion: ((any Error)?) -> Void)](./mtrbaseclusteridentify/triggereffect%28with,completion%29.md)
+  Triggers a visual effect, such as a blink, to help a person find the device.
 - [func triggerEffect(with: MTRIdentifyClusterTriggerEffectParams, completionHandler: ((any Error)?) -> Void)](./mtrbaseclusteridentify/triggereffect%28with,completionhandler%29.md)
 - [func writeAttributeIdentifyTime(withValue: NSNumber, completion: ((any Error)?) -> Void)](./mtrbaseclusteridentify/writeattributeidentifytime%28withvalue,completion%29.md)
 - [func writeAttributeIdentifyTime(withValue: NSNumber, completionHandler: ((any Error)?) -> Void)](./mtrbaseclusteridentify/writeattributeidentifytime%28withvalue,completionhandler%29.md)

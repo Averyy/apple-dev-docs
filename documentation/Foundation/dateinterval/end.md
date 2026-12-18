@@ -21,6 +21,10 @@ The end date.
 var end: Date { get set }
 ```
 
+## Mentions
+
+- [Representing spans of time with date intervals](../representing-spans-of-time-with-date-intervals.md)
+
 ## Discussion
 
 Precondition: `end >= start`

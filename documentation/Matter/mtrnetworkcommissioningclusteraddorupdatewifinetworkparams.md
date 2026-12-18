@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Add Or Update Wi-Fi Network command in the Network Commissioning cluster, which sets credentials for a Wi-Fi network.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

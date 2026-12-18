@@ -9,6 +9,19 @@ Learn about new features and updates in the App Store Server API.
 
 Use this changelog to learn about feature updates, deprecations, and removals for the App Store Server API.
 
+### 1.26 - 2026/12/16
+
+**New features**
+
+- Added the [`bundleTransactionId`](./bundletransactionid.md), [`bundleOriginalTransactionId`](./bundleoriginaltransactionid.md), [`bundleProductId`](./bundleproductid.md), and [`bundleSubscriptionGroupIdentifier`](./bundlesubscriptiongroupidentifier.md) fields to the [`JWSTransactionDecodedPayload`](./jwstransactiondecodedpayload.md) and the [`JWSRenewalInfoDecodedPayload`](./jwsrenewalinfodecodedpayload.md), to support subscription bundles and suites.
+- Updated [`previousOriginalTransactionId`](./previousoriginaltransactionid.md) to also identify the subscription that a customer replaces when they upgrade a standalone subscription into a subscription bundle, and when they leave a bundle and return to a standalone subscription.
+- Added the [`willUnbundle`](./willunbundle.md) field to the [`JWSRenewalInfoDecodedPayload`](./jwsrenewalinfodecodedpayload.md), which indicates that the leaf product leaves its bundle at the next renewal and renews as a standalone subscription.
+- Added the value `2` to [`revocationReason`](./revocationreason.md), for a transaction the App Store revokes because the customer upgraded to a subscription bundle, and the value `6` to [`expirationIntent`](./expirationintent.md), for a subscription that expires because the customer unbundled.
+
+### Server update — 2026/12/14
+
+The [`Get Seat Info`](./get-seat-info.md), [`Claim Seat`](./claim-seat.md), [`Unclaim Seat`](./unclaim-seat.md), and [`Associate Seat`](./associate-seat.md) endpoints are now available in the production environment. In the production environment, the [`Get Customer Groups`](./get-customer-groups.md) and [`Get Group Members`](./get-group-members.md) endpoints now also return groups with a [`groupType`](./grouptype.md) of `CONSUMER`.
+
 ### 1.25 - 2026/11/17
 
 **New features**

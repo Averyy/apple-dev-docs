@@ -155,8 +155,8 @@ LazyVStack {
 
 ### Apple Pay, Passes, and Commerce
 
-- Read the article [Adding support for Tap to Share to your app](../ProximityReader/adding-support-for-tap-to-share-to-your-app.md) to see how to use the [ProximityReader](../ProximityReader/ProximityReader.md) framework to use nearby iPhones to conduct in-person transactions.
-- See the new customization features in [Creating an airline boarding pass using semantic tags](../WalletPasses/creating-an-airline-boarding-pass-using-semantic-tags.md) to make your app’s passes even more useful in the moment. [Creating a pass with Pass Designer](../WalletPasses/creating-a-pass-with-pass-designer.md) explains how the Pass Designer tool can help you visualize and design your passes. [Defining the metadata of your Wallet Pass](../WalletPasses/defining-the-metadata-of-your-wallet-pass.md) explains how to include additional information with your pass.
+- Read the article [Adding support for Tap to Share to your app](../ProximityReader/adding-support-for-tap-to-share-to-your-app.md) to see how to use the [Proximity Reader](../ProximityReader/ProximityReader.md) framework to use nearby iPhones to conduct in-person transactions.
+- See the new customization features in [Creating dynamic airline boarding passes by using semantic tags](../WalletPasses/creating-dynamic-airline-boarding-passes-by-using-semantic-tags.md) to make your app’s passes even more useful in the moment. [Creating a pass with Pass Designer](../WalletPasses/creating-a-pass-with-pass-designer.md) explains how the Pass Designer tool can help you visualize and design your passes. [Defining the metadata of your Wallet Pass](../WalletPasses/defining-the-metadata-of-your-wallet-pass.md) explains how to include additional information with your pass.
 
 ---
 

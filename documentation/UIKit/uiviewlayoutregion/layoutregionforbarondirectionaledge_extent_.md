@@ -23,6 +23,14 @@ Returns a bar layout region of a given extent on a given directional edge.
 
 > **Note**: Only a single edge is allowed per region.
 
+## See Also
+
+### Accessing insets and layout guides
+- [UIViewLayoutRegion](../uiviewlayoutregion.md)
+- [+ layoutRegionForBarOnEdge:extent:](./layoutregionforbaronedge_extent_.md)
+  Returns a bar layout region of a given extent on a given edge.
+- [UIViewLayoutRegionAdaptivityAxis](../uiviewlayoutregionadaptivityaxis.md)
+
 
 ---
 

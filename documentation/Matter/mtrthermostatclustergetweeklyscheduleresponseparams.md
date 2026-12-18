@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The response that the Get Weekly Schedule command in the Thermostat cluster returns, which carries the requested schedule transitions.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -27,6 +29,7 @@ class MTRThermostatClusterGetWeeklyScheduleResponseParams
 
 ### Initializers
 - [init(responseValue: [String : Any]) throws](./mtrthermostatclustergetweeklyscheduleresponseparams/init%28responsevalue%29.md)
+  Creates an instance from a response-value dictionary.
 ### Instance Properties
 - [var dayOfWeekForSequence: NSNumber](./mtrthermostatclustergetweeklyscheduleresponseparams/dayofweekforsequence.md)
 - [var modeForSequence: NSNumber](./mtrthermostatclustergetweeklyscheduleresponseparams/modeforsequence.md)

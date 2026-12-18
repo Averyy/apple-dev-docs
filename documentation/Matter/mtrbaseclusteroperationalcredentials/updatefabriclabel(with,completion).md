@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Sets the user-visible fabric label for a given fabric.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -26,6 +28,11 @@ func updateFabricLabel(with params: MTROperationalCredentialsClusterUpdateFabric
 ```objc
 - (void) updateFabricLabelWithParams:(MTROperationalCredentialsClusterUpdateFabricLabelParams *) params completion:(void (^)(MTROperationalCredentialsClusterNOCResponseParams *data, NSError *error)) completion;
 ```
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTROperationalCredentialsClusterUpdateFabricLabelParams`](../mtroperationalcredentialsclusterupdatefabriclabelparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the handler receives a response, an [`MTROperationalCredentialsClusterNOCResponseParams`](../mtroperationalcredentialsclusternocresponseparams.md) parameter.
 
 
 ---

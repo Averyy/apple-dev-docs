@@ -21,6 +21,10 @@ Error information for product purchase errors.
 enum PurchaseError
 ```
 
+## Mentions
+
+- [Testing an interrupted purchase in Xcode](../testing-an-interrupted-purchase-in-xcode.md)
+
 ## Overview
 
 The [`purchase(options:)`](./purchase%28options%29.md) function may throw a purchase error.

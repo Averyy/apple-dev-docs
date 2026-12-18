@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+An interface for controlling devices with a settable level between fully on and fully off.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -23,6 +25,10 @@ class MTRBaseClusterLevelControl
 @interface MTRBaseClusterLevelControl : MTRGenericBaseCluster
 ```
 
+## Overview
+
+Use this class to read and write the attributes of this cluster and send its commands to one endpoint of a node. Create an instance with [`init(device:endpointID:queue:)`](./mtrbaseclusterlevelcontrol/init%28device,endpointid,queue%29.md), passing the [`MTRBaseDevice`](./mtrbasedevice.md) that represents the node, the ID of the endpoint, and the queue on which the framework calls your completion handlers.
+
 ## Topics
 
 ### Initializers
@@ -31,14 +37,19 @@ class MTRBaseClusterLevelControl
   For all instance methods (reads, writes, commands) that take a completion, the completion will be called on the provided queue.
 ### Instance Methods
 - [func move(with: MTRLevelControlClusterMoveParams, completion: ((any Error)?) -> Void)](./mtrbaseclusterlevelcontrol/move%28with,completion%29.md)
+  Changes the level of the device continuously.
 - [func move(with: MTRLevelControlClusterMoveParams, completionHandler: ((any Error)?) -> Void)](./mtrbaseclusterlevelcontrol/move%28with,completionhandler%29.md)
 - [func moveToClosestFrequency(with: MTRLevelControlClusterMoveToClosestFrequencyParams, completion: ((any Error)?) -> Void)](./mtrbaseclusterlevelcontrol/movetoclosestfrequency%28with,completion%29.md)
+  Sets the frequency of the device.
 - [func moveToClosestFrequency(with: MTRLevelControlClusterMoveToClosestFrequencyParams, completionHandler: ((any Error)?) -> Void)](./mtrbaseclusterlevelcontrol/movetoclosestfrequency%28with,completionhandler%29.md)
 - [func moveToLevel(with: MTRLevelControlClusterMoveToLevelParams, completion: ((any Error)?) -> Void)](./mtrbaseclusterlevelcontrol/movetolevel%28with,completion%29.md)
+  Sets the level of the device.
 - [func moveToLevel(with: MTRLevelControlClusterMoveToLevelParams, completionHandler: ((any Error)?) -> Void)](./mtrbaseclusterlevelcontrol/movetolevel%28with,completionhandler%29.md)
 - [func moveToLevelWithOnOff(with: MTRLevelControlClusterMoveToLevelWithOnOffParams, completion: ((any Error)?) -> Void)](./mtrbaseclusterlevelcontrol/movetolevelwithonoff%28with,completion%29.md)
+  Sets the level of the device, and may turn it on or off.
 - [func moveToLevelWithOnOff(with: MTRLevelControlClusterMoveToLevelWithOnOffParams, completionHandler: ((any Error)?) -> Void)](./mtrbaseclusterlevelcontrol/movetolevelwithonoff%28with,completionhandler%29.md)
 - [func moveWithOnOff(with: MTRLevelControlClusterMoveWithOnOffParams, completion: ((any Error)?) -> Void)](./mtrbaseclusterlevelcontrol/movewithonoff%28with,completion%29.md)
+  Changes the level of the device continuously, and may turn it on or off.
 - [func moveWithOnOff(with: MTRLevelControlClusterMoveWithOnOffParams, completionHandler: ((any Error)?) -> Void)](./mtrbaseclusterlevelcontrol/movewithonoff%28with,completionhandler%29.md)
 - [func readAttributeAcceptedCommandList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterlevelcontrol/readattributeacceptedcommandlist%28completion%29.md)
 - [func readAttributeAcceptedCommandList(completionHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterlevelcontrol/readattributeacceptedcommandlist%28completionhandler%29.md)
@@ -79,12 +90,16 @@ class MTRBaseClusterLevelControl
 - [func readAttributeStartUpCurrentLevel(completion: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusterlevelcontrol/readattributestartupcurrentlevel%28completion%29.md)
 - [func readAttributeStartUpCurrentLevel(completionHandler: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusterlevelcontrol/readattributestartupcurrentlevel%28completionhandler%29.md)
 - [func step(with: MTRLevelControlClusterStepParams, completion: ((any Error)?) -> Void)](./mtrbaseclusterlevelcontrol/step%28with,completion%29.md)
+  Adjusts the level of the device.
 - [func step(with: MTRLevelControlClusterStepParams, completionHandler: ((any Error)?) -> Void)](./mtrbaseclusterlevelcontrol/step%28with,completionhandler%29.md)
 - [func stepWithOnOff(with: MTRLevelControlClusterStepWithOnOffParams, completion: ((any Error)?) -> Void)](./mtrbaseclusterlevelcontrol/stepwithonoff%28with,completion%29.md)
+  Adjusts the level of the device, and may turn it on or off.
 - [func stepWithOnOff(with: MTRLevelControlClusterStepWithOnOffParams, completionHandler: ((any Error)?) -> Void)](./mtrbaseclusterlevelcontrol/stepwithonoff%28with,completionhandler%29.md)
 - [func stop(with: MTRLevelControlClusterStopParams, completion: ((any Error)?) -> Void)](./mtrbaseclusterlevelcontrol/stop%28with,completion%29.md)
+  Stops an ongoing level change.
 - [func stop(with: MTRLevelControlClusterStopParams, completionHandler: ((any Error)?) -> Void)](./mtrbaseclusterlevelcontrol/stop%28with,completionhandler%29.md)
 - [func stopWithOnOff(with: MTRLevelControlClusterStopWithOnOffParams, completion: ((any Error)?) -> Void)](./mtrbaseclusterlevelcontrol/stopwithonoff%28with,completion%29.md)
+  Stops an ongoing level change on a device that also turns on and off.
 - [func stopWithOnOff(with: MTRLevelControlClusterStopWithOnOffParams, completionHandler: ((any Error)?) -> Void)](./mtrbaseclusterlevelcontrol/stopwithonoff%28with,completionhandler%29.md)
 - [func subscribeAttributeAcceptedCommandList(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterlevelcontrol/subscribeattributeacceptedcommandlist%28with,subscriptionestablished,reporthandler%29.md)
 - [func subscribeAttributeAcceptedCommandList(withMinInterval: NSNumber, maxInterval: NSNumber, params: MTRSubscribeParams?, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterlevelcontrol/subscribeattributeacceptedcommandlist%28withmininterval,maxinterval,params,subscriptionestablished,reporthandler%29.md)

@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Set Cooking Parameters command in the Microwave Oven Control cluster, which sets values such as the cook time and power.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+

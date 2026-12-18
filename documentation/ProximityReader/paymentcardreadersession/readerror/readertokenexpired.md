@@ -1,6 +1,6 @@
 # PaymentCardReaderSession.ReadError.readerTokenExpired
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Kind**: case  
 **Role**: Case
 

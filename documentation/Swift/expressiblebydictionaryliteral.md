@@ -86,6 +86,8 @@ extension CountedSet: ExpressibleByDictionaryLiteral {
 
 ## Relationships
 
+### Inherited By
+- [CxxDictionary](../Cxx/cxxdictionary.md)
 ### Conforming Types
 - [Dictionary](./dictionary.md)
 - [KeyValuePairs](./keyvaluepairs.md)

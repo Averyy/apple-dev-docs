@@ -23,6 +23,10 @@ var contiguousElements: Span<Element>? { get }
 
 Available when `Element` conforms to `BitwiseCopyable`.
 
+## Mentions
+
+- [Accessing multidimensional array data](../../accessing-multidimensional-array-data.md)
+
 ## Discussion
 
 > **Note**: `contiguous` here refers to elements in row-major order with zero padding.

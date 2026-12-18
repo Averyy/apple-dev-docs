@@ -1,6 +1,6 @@
 # init(items:summary:)
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Kind**: init  
 **Role**: Initializer
 

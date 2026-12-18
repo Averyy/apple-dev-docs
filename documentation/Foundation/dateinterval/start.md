@@ -21,6 +21,10 @@ The start date.
 var start: Date
 ```
 
+## Mentions
+
+- [Representing spans of time with date intervals](../representing-spans-of-time-with-date-intervals.md)
+
 ## See Also
 
 ### Accessing Start Date, End Date, and Duration

@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Content App Message command in the Content App Observer cluster, which sends a message from a content app to an observer.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+

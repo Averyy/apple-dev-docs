@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Set Time Zone command in the Time Synchronization cluster, which sets the node’s time zone list.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+

@@ -21,6 +21,11 @@ The span of time between a specific start date and end date.
 struct DateInterval
 ```
 
+## Mentions
+
+- [Representing spans of time with date intervals](./representing-spans-of-time-with-date-intervals.md)
+- [Comparing points in time and time spans](./comparing-points-in-time-and-time-spans.md)
+
 ## Overview
 
 DateInterval represents a closed date interval in the form of [startDate, endDate].  It is possible for the start and end dates to be the same with a duration of 0.  DateInterval does not support reverse intervals i.e. intervals where the duration is less than 0 and the end date occurs earlier in time than the start date.

@@ -34,6 +34,8 @@ static let autoRenewDisabled: Product.SubscriptionInfo.RenewalInfo.ExpirationRea
   The subscription expired because the customer didn’t consent to a price increase that requires customer consent.
 - [static let productUnavailable: Product.SubscriptionInfo.RenewalInfo.ExpirationReason](./productunavailable.md)
   The auto-renewable subscription expired because the product was unavailable for purchase at the time of the renewal.
+- [static var unbundled: Product.SubscriptionInfo.RenewalInfo.ExpirationReason](./unbundled.md)
+  The subscription expired because the customer left the subscription bundle.
 - [static let unknown: Product.SubscriptionInfo.RenewalInfo.ExpirationReason](./unknown.md)
   The auto-renewable subscription expired for an unknown reason.
 

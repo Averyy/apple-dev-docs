@@ -28,7 +28,7 @@ It’s best to maintain a single BloomOptionsComponent in your scene. If more th
 
 ## Topics
 
-### Creating a bloom options component
+### Creating bloom options
 - [init()](./bloomoptionscomponent/init%28%29.md)
   Creates a Bloom Options Component with default settings.
 ### Configuring the bloom effect

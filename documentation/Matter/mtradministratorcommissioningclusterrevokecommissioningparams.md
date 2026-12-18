@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Revoke Commissioning command in the Administrator Commissioning cluster, which revokes an open commissioning window.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

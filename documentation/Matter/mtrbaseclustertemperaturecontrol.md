@@ -4,7 +4,7 @@
 **Kind**: class  
 **Role**: Class
 
-Cluster Temperature Control
+An interface for configuring temperature control and reading temperature.
 
 **Availability**:
 - iOS 18.4+
@@ -25,10 +25,6 @@ class MTRBaseClusterTemperatureControl
 @interface MTRBaseClusterTemperatureControl : MTRGenericBaseCluster
 ```
 
-## Overview
-
-Attributes and commands for configuring the temperature control, and reporting temperature.
-
 ## Topics
 
 ### Initializers
@@ -47,7 +43,7 @@ Attributes and commands for configuring the temperature control, and reporting t
 - [func readAttributeSupportedTemperatureLevels(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclustertemperaturecontrol/readattributesupportedtemperaturelevels%28completion%29.md)
 - [func readAttributeTemperatureSetpoint(completion: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclustertemperaturecontrol/readattributetemperaturesetpoint%28completion%29.md)
 - [func setTemperatureWith(MTRTemperatureControlClusterSetTemperatureParams?, completion: ((any Error)?) -> Void)](./mtrbaseclustertemperaturecontrol/settemperaturewith%28_,completion%29.md)
-  Command SetTemperature
+  Sets the target temperature or temperature level.
 - [func setTemperatureWithCompletion(((any Error)?) -> Void)](./mtrbaseclustertemperaturecontrol/settemperaturewithcompletion%28_%29.md)
 - [func subscribeAttributeAcceptedCommandList(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclustertemperaturecontrol/subscribeattributeacceptedcommandlist%28with,subscriptionestablished,reporthandler%29.md)
 - [func subscribeAttributeAttributeList(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclustertemperaturecontrol/subscribeattributeattributelist%28with,subscriptionestablished,reporthandler%29.md)

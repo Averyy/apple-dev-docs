@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Asks the over-the-air (OTA) provider what to do next with a downloaded software image.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -26,6 +28,11 @@ func applyUpdateRequest(with params: MTROTASoftwareUpdateProviderClusterApplyUpd
 ```objc
 - (void) applyUpdateRequestWithParams:(MTROTASoftwareUpdateProviderClusterApplyUpdateRequestParams *) params completion:(void (^)(MTROTASoftwareUpdateProviderClusterApplyUpdateResponseParams *data, NSError *error)) completion;
 ```
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTROTASoftwareUpdateProviderClusterApplyUpdateRequestParams`](../mtrotasoftwareupdateproviderclusterapplyupdaterequestparams-1mlcr.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the handler receives a response, an [`MTROTASoftwareUpdateProviderClusterApplyUpdateResponseParams`](../mtrotasoftwareupdateproviderclusterapplyupdateresponseparams-36zc9.md) parameter.
 
 
 ---

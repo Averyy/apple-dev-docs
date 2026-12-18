@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Change To Mode command in the Energy EVSE Mode cluster, which changes the mode of electric vehicle supply equipment.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+

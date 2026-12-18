@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Enable Disable Alarm command in the Boolean State Configuration cluster, which enables or disables alarm modes.
+
 **Availability**:
 - iOS 17.6+
 - iPadOS 17.6+

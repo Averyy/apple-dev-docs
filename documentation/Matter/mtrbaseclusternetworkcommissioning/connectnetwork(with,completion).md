@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Connects to a network on the network interface associated with the cluster instance.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -26,6 +28,11 @@ func connectNetwork(with params: MTRNetworkCommissioningClusterConnectNetworkPar
 ```objc
 - (void) connectNetworkWithParams:(MTRNetworkCommissioningClusterConnectNetworkParams *) params completion:(void (^)(MTRNetworkCommissioningClusterConnectNetworkResponseParams *data, NSError *error)) completion;
 ```
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTRNetworkCommissioningClusterConnectNetworkParams`](../mtrnetworkcommissioningclusterconnectnetworkparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the handler receives a response, an [`MTRNetworkCommissioningClusterConnectNetworkResponseParams`](../mtrnetworkcommissioningclusterconnectnetworkresponseparams.md) parameter.
 
 
 ---

@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Set Aliro Reader Config command in the Door Lock cluster, which sends an Aliro reader configuration to the lock.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+

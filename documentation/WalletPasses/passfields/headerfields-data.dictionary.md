@@ -19,6 +19,7 @@ object PassFields.HeaderFields
 
 ## Mentions
 
+- [Creating dynamic airline boarding passes by using semantic tags](../creating-dynamic-airline-boarding-passes-by-using-semantic-tags.md)
 - [Supporting semantic tags in Wallet passes](../supporting-semantic-tags-in-wallet-passes.md)
 
 ## Discussion

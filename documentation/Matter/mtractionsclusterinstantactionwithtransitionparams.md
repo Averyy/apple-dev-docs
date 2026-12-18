@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Instant Action With Transition command in the Actions cluster, which triggers an action with a transition time.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

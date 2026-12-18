@@ -18,6 +18,14 @@ Notifies the App Store server that your system has finished processing the custo
 
 If you manage entitlement logic on your server, your server can call `Finish Transaction` after it finishes providing the customer with the new content. If you call [`finish()`](../StoreKit/transaction/finish%28%29.md) in your app, there’s no need to call the `Finish Transaction` endpoint from your server.
 
+### Finish transactions for bundles and suites
+
+A subscription bundle purchase creates a transaction for each product the bundle includes, and each of those transactions remains unfinished until the app or server that owns it finishes it. While a transaction is unfinished, the App Store can remind the customer in Settings that part of their bundle is still waiting for them to set up.
+
+Finish a bundle transaction only after the customer can actually use the product it entitles them to. Finishing it before you link the service to the customer suppresses that reminder while they still have no access, and leaving it unfinished after they have access reminds them about something they already set up.
+
+To recognize a transaction that comes from a bundle, read [`bundleProductId`](./bundleproductid.md) in the [`JWSTransactionDecodedPayload`](./jwstransactiondecodedpayload.md).
+
 ## Endpoint
 
 `POST https://api.storekit-sandbox.apple.com/inApps/v1/transactions/{transactionId}/finish`

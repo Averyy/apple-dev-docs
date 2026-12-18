@@ -2,291 +2,291 @@
   "hashes": {
     "https://developer.apple.com/documentation/visionentitlementservices": {
       "file_path": "documentation/visionentitlementservices/visionentitlementservices.md",
-      "hash": "85ea8c66a3b187f6a2f943da89d5230f2bca39bc8795414c06c1a8493c7fcdf4"
+      "hash": "1cd1965e8dfcec2e3656a7731ae5a697d27419aa532951fa31924dbeba712244"
     },
     "https://developer.apple.com/documentation/visionentitlementservices/appcomputecategory": {
       "file_path": "documentation/visionentitlementservices/appcomputecategory.md",
-      "hash": "91b539147a6d9273d543eb97e07af0cb95e64d4898fc69380b7bdbcf81c89c78"
+      "hash": "b4d223aed2c655e5abbfea49e3af3f81013ae97be4e7562ea9bb6303c14e2978"
     },
     "https://developer.apple.com/documentation/visionentitlementservices/appcomputecategory/shared": {
       "file_path": "documentation/visionentitlementservices/appcomputecategory/shared.md",
-      "hash": "339e82c3b52f49de603e122d82c559933f6b51c9f20ffc7de02b403b2d436009"
+      "hash": "7699ba83a42489d7ceba44a9838bec7e05fe910ac308bdb0b8817dee1faecda5"
     },
     "https://developer.apple.com/documentation/visionentitlementservices/appcomputecategory/status-swift.enum": {
       "file_path": "documentation/visionentitlementservices/appcomputecategory/status-swift.enum.md",
-      "hash": "f1f99993b595066100bfe43bfaa9907203f37208d769c64336adb7c835738eaf"
+      "hash": "13a1c5e21ed84152e59ae47f1decb040f736b433278c9d266a30f15cd7858968"
     },
     "https://developer.apple.com/documentation/visionentitlementservices/appcomputecategory/status-swift.enum/high": {
       "file_path": "documentation/visionentitlementservices/appcomputecategory/status-swift.enum/high.md",
-      "hash": "1c8658b112420cf9d5a29a14cf7e591802c620d9bc7d7195e1ba9c50f12340b9"
+      "hash": "e0145fb1d3afcd9cd28754f3a4a7f22345e392b01bb6a4513f7fd62b247f19d9"
     },
     "https://developer.apple.com/documentation/visionentitlementservices/appcomputecategory/status-swift.enum/normal": {
       "file_path": "documentation/visionentitlementservices/appcomputecategory/status-swift.enum/normal.md",
-      "hash": "480f4d1f10a29db8b543c3d83669740719d7ea1440c1978b45f13ebe317db5f8"
+      "hash": "d71f5589bdf58a29b320c98d26e4f5189f02401a10a166bb1f1a858755b96d23"
     },
     "https://developer.apple.com/documentation/visionentitlementservices/appcomputecategory/status-swift.enum/notauthorized": {
       "file_path": "documentation/visionentitlementservices/appcomputecategory/status-swift.enum/notauthorized.md",
-      "hash": "1b39eacace1d75c21735b26a0f6610885f8c27e4154a1042d890f94a277683fd"
+      "hash": "c8d3ae02c742ba3bb205a16ea0133079412273f6c05aa34d9216543e5c07d220"
     },
     "https://developer.apple.com/documentation/visionentitlementservices/appcomputecategory/status-swift.property": {
       "file_path": "documentation/visionentitlementservices/appcomputecategory/status-swift.property.md",
-      "hash": "7494f319c21c9ab0c46ca4fe8c3a9ad04dae160f6561eb8838c3149938c843fa"
+      "hash": "ff4853c3d7c19963dd906a0b938151238a70a1f30baead93314b4852be11d614"
     },
     "https://developer.apple.com/documentation/visionentitlementservices/enterpriselicensedetails": {
       "file_path": "documentation/visionentitlementservices/enterpriselicensedetails.md",
-      "hash": "408878047eb857fdf1dfb869349f9099b4755245d25dc64f7e27dcae2139ce67"
+      "hash": "a05025091be494b40237b66c0694595c66df3acd3df7a71aabd6d0bb722dc3fb"
     },
     "https://developer.apple.com/documentation/visionentitlementservices/enterpriselicensedetails/approvedentitlements": {
       "file_path": "documentation/visionentitlementservices/enterpriselicensedetails/approvedentitlements.md",
-      "hash": "961d274dd1a216793ce60da20253ae6dd89b1cd235cd550cdd74a8ccf3412d37"
+      "hash": "60a21543e55f7ea5276a37051f9fcc81743dc612bbf273bef314505adc45e49e"
     },
     "https://developer.apple.com/documentation/visionentitlementservices/enterpriselicensedetails/enterpriseentitlement": {
       "file_path": "documentation/visionentitlementservices/enterpriselicensedetails/enterpriseentitlement.md",
-      "hash": "9447abd9ad60fdc1bb5c06c14d85247c03673756e8b8b5c550b7d4a59cb972e7"
+      "hash": "ccff2d8b75e1a48b68bf4076236a715dc947fc5138f0aad34347c9b7587069a6"
     },
     "https://developer.apple.com/documentation/visionentitlementservices/enterpriselicensedetails/enterpriseentitlement/allcases": {
       "file_path": "documentation/visionentitlementservices/enterpriselicensedetails/enterpriseentitlement/allcases.md",
-      "hash": "e9706fd0347c8110bb7df6cfad511eda353aed02e6cd41373e67bd443694d933"
+      "hash": "e5a5556863dfe1b8203aacd9d929b81f344f1ca363ffb25c3c9b928dfe40ba9b"
     },
     "https://developer.apple.com/documentation/visionentitlementservices/enterpriselicensedetails/enterpriseentitlement/appcomputecategory": {
       "file_path": "documentation/visionentitlementservices/enterpriselicensedetails/enterpriseentitlement/appcomputecategory.md",
-      "hash": "f039e83482daa35e06eda454d60724411923c66238b7a69b5f177ff4d965f052"
+      "hash": "0a24195be26f9b857ef313dd0390da006283c6df0aee25e00af5e0db4206c4ef"
     },
     "https://developer.apple.com/documentation/visionentitlementservices/enterpriselicensedetails/enterpriseentitlement/appprotectedcontent": {
       "file_path": "documentation/visionentitlementservices/enterpriselicensedetails/enterpriseentitlement/appprotectedcontent.md",
-      "hash": "a757476bea27b486c29444e1f312541352066d0ed04a2cf628c416769fca2716"
+      "hash": "4b2c1094bbb949aee931fef087f40275309e6062b9b6f9d5716e191ba8ad4a1f"
     },
     "https://developer.apple.com/documentation/visionentitlementservices/enterpriselicensedetails/enterpriseentitlement/barcodedetection": {
       "file_path": "documentation/visionentitlementservices/enterpriselicensedetails/enterpriseentitlement/barcodedetection.md",
-      "hash": "5feb4bbb6101dd3bc90202c6459e25c4b2bff7ca5b659f72dd96f7c3bd2b5cda"
+      "hash": "8781c30573c0f2e13155f62569c201b989e5cf0b71b734cedd1ce50061561558"
     },
     "https://developer.apple.com/documentation/visionentitlementservices/enterpriselicensedetails/enterpriseentitlement/cameraregion": {
       "file_path": "documentation/visionentitlementservices/enterpriselicensedetails/enterpriseentitlement/cameraregion.md",
-      "hash": "200e6a02da0748047972f898e3a01af56b8533148c81b31aa3641c95d7a38dfc"
+      "hash": "7fdc6d242b5365c6abbf1db0061e8a840f5f4537241c8e4e3e684aa160c0f808"
     },
     "https://developer.apple.com/documentation/visionentitlementservices/enterpriselicensedetails/enterpriseentitlement/maincameraaccess": {
       "file_path": "documentation/visionentitlementservices/enterpriselicensedetails/enterpriseentitlement/maincameraaccess.md",
-      "hash": "1abf019a6880e11cf76ca13295e6f8bb91d7c482d93b50870c8de4aa7470f1c4"
+      "hash": "9dc6d407dc679c8d80ebb61b674a57e4b2fa4301941b6fc31af701bb9c2583d6"
     },
     "https://developer.apple.com/documentation/visionentitlementservices/enterpriselicensedetails/enterpriseentitlement/neuralengineaccess": {
       "file_path": "documentation/visionentitlementservices/enterpriselicensedetails/enterpriseentitlement/neuralengineaccess.md",
-      "hash": "862c8d78980893659f9219595b7eebd082ffe7dfdfcf78d95f092c0cdbbbbd8a"
+      "hash": "c09256e86fbfbca03cf4190defa12fa82fde97817a6ee3d59fabc601780926ec"
     },
     "https://developer.apple.com/documentation/visionentitlementservices/enterpriselicensedetails/enterpriseentitlement/objecttrackingadjustment": {
       "file_path": "documentation/visionentitlementservices/enterpriselicensedetails/enterpriseentitlement/objecttrackingadjustment.md",
-      "hash": "7cb96c5eb873b67d4311573a8e3e280ac311be8b063d300566818a4be6359da1"
+      "hash": "57e7d95fa3da4f6e07576e5f96efb0dabb5a2efd91701a7455d62bcbaacc564e"
     },
     "https://developer.apple.com/documentation/visionentitlementservices/enterpriselicensedetails/enterpriseentitlement/screencapturepassthrough": {
       "file_path": "documentation/visionentitlementservices/enterpriselicensedetails/enterpriseentitlement/screencapturepassthrough.md",
-      "hash": "6709059dd75e41a8ad188e43c99678e0c3339473fa3341d1dddcf35ba21389cb"
+      "hash": "48e599ebfd0fd7b8e2eb2bfe867d918fc9fcce42e3e6dcea017b024d800a809c"
     },
     "https://developer.apple.com/documentation/visionentitlementservices/enterpriselicensedetails/enterpriseentitlement/sharedcoordinatespace": {
       "file_path": "documentation/visionentitlementservices/enterpriselicensedetails/enterpriseentitlement/sharedcoordinatespace.md",
-      "hash": "aedec881159418b5d12739fb490dd06c3d7bcbb6320c3e2df141cab599ee3afb"
+      "hash": "d107aa23a9e64472854998405e1653a3d3259e12bf2c94790d4581e0970d4fcf"
     },
     "https://developer.apple.com/documentation/visionentitlementservices/enterpriselicensedetails/enterpriseentitlement/uvcdeviceaccess": {
       "file_path": "documentation/visionentitlementservices/enterpriselicensedetails/enterpriseentitlement/uvcdeviceaccess.md",
-      "hash": "88a295878f293f91a030a2103927388ad62375262a50799a266b806ad95564a0"
+      "hash": "40b9b8936fdbdfa4f169b876a8c9a947c3ea992122da3fdfbb00aeec7f35eaa9"
     },
     "https://developer.apple.com/documentation/visionentitlementservices/enterpriselicensedetails/enterpriseentitlement/visualfidelity": {
       "file_path": "documentation/visionentitlementservices/enterpriselicensedetails/enterpriseentitlement/visualfidelity.md",
-      "hash": "e523822c39e791bf32f51aa712fb4b127e05083bb5d2b65582636ee9314f9210"
+      "hash": "0595bb2d127760d6645a5c27ce04afc5eca0b5b6d97d7cd46078ffb9975b4a7c"
     },
     "https://developer.apple.com/documentation/visionentitlementservices/enterpriselicensedetails/enterpriseentitlement/windowbodyfollow": {
       "file_path": "documentation/visionentitlementservices/enterpriselicensedetails/enterpriseentitlement/windowbodyfollow.md",
-      "hash": "a7a81f2029b72bafc7e136c9a267767389cecd926be3f856bb6a3d2b98a2c9b9"
+      "hash": "eeb86b9975b6013e36b3178e916150502d4c83639d33548693c2694e7cfabd7f"
     },
     "https://developer.apple.com/documentation/visionentitlementservices/enterpriselicensedetails/expirationtimestamp": {
       "file_path": "documentation/visionentitlementservices/enterpriselicensedetails/expirationtimestamp.md",
-      "hash": "294de20cf260c3e39888c9aa049b5d1cfc594e60da1924d317baa3bbf0bf1d39"
+      "hash": "157fef3e3506763e20bdb2184368d0db4266a85cf40a530093e12318e96f90e9"
     },
     "https://developer.apple.com/documentation/visionentitlementservices/enterpriselicensedetails/isapproved(for:)": {
       "file_path": "documentation/visionentitlementservices/enterpriselicensedetails/isapproved(for).md",
-      "hash": "33e72d6423923c57165aef9baaa7bff8d5ffd6f7364418c48231d61a3a7748d5"
+      "hash": "4e7855358880f88241b15afef0d6d7488ec41c01202f8aa05adc241ca72b42d2"
     },
     "https://developer.apple.com/documentation/visionentitlementservices/enterpriselicensedetails/licensestatus": {
       "file_path": "documentation/visionentitlementservices/enterpriselicensedetails/licensestatus.md",
-      "hash": "5a32eaf358b9f462bb7b0352f99f61f9a5a76bedfb20a51572b36d45b3be86d1"
+      "hash": "3e219d348febe9c9393a793ce3dd6ec6d792a02eb438fef4836485ac2e85e0ac"
     },
     "https://developer.apple.com/documentation/visionentitlementservices/enterpriselicensedetails/shared": {
       "file_path": "documentation/visionentitlementservices/enterpriselicensedetails/shared.md",
-      "hash": "abd9ed4217c7f3d42b76cb8e64cf309660a91c4ae83d87cee657ada15a91fb1a"
+      "hash": "71c3c726b6fd0ff799cc2a728d95c35d56327b1cf8dfe9db272b91ff00fbca37"
     },
     "https://developer.apple.com/documentation/visionentitlementservices/enterpriselicensedetails/status": {
       "file_path": "documentation/visionentitlementservices/enterpriselicensedetails/status.md",
-      "hash": "483276795b0c354d5cd9589d9bfc19d011e7b2d7606c6b8ea29e0f4f6b92903d"
+      "hash": "1db4f658be6170d073867dc99e74e59596af28e015c0797d52c3324b9c15be38"
     },
     "https://developer.apple.com/documentation/visionentitlementservices/enterpriselicensedetails/status/expired": {
       "file_path": "documentation/visionentitlementservices/enterpriselicensedetails/status/expired.md",
-      "hash": "926d1e4dc4d89695dc3568920330b0789e6f31afc5fdd7e78238877d0d7a337f"
+      "hash": "e0ae3f12f9db9e085fb63b80c1ab90d6db1aba7f0b049cc6cb713c48a34e3058"
     },
     "https://developer.apple.com/documentation/visionentitlementservices/enterpriselicensedetails/status/invalidformat": {
       "file_path": "documentation/visionentitlementservices/enterpriselicensedetails/status/invalidformat.md",
-      "hash": "99faf28ea386424748311eee666caad2cfd08dc0130aeba87b0477f84a9e6946"
+      "hash": "cee17bb127cdff6072f1ea0bf6bb634b74b3e6ebcefc04c54acebd40a1096b47"
     },
     "https://developer.apple.com/documentation/visionentitlementservices/enterpriselicensedetails/status/notauthorized": {
       "file_path": "documentation/visionentitlementservices/enterpriselicensedetails/status/notauthorized.md",
-      "hash": "62936d32a3b7af1f92aaa1f0e66453219c8ca9aed43347fac88f40135aad7d25"
+      "hash": "c85720c979641f75b5dbef0f66716b16ebb47ecd239ff90428cd04e221077e0f"
     },
     "https://developer.apple.com/documentation/visionentitlementservices/enterpriselicensedetails/status/notfound": {
       "file_path": "documentation/visionentitlementservices/enterpriselicensedetails/status/notfound.md",
-      "hash": "f9a57c70b44d080f40a89a034dbf05756134bd96ba69fb89672765089131dff5"
+      "hash": "3bb034c7a589cb67649fc4f6bed5e988aeb87d7b776ccb683a986cf0d0b74509"
     },
     "https://developer.apple.com/documentation/visionentitlementservices/enterpriselicensedetails/status/valid": {
       "file_path": "documentation/visionentitlementservices/enterpriselicensedetails/status/valid.md",
-      "hash": "9c481513ab4f448a16dea0a58410d635a78f785819f2d9fe6ba6b7543f111398"
+      "hash": "541d78f2f55b5e2f0cf78c7e4c95fb8be02f67e53bcbc82a97560fd5cd8669bb"
     },
     "https://developer.apple.com/documentation/visionentitlementservices/visionentitlementservicesversionnumber": {
       "file_path": "documentation/visionentitlementservices/visionentitlementservicesversionnumber.md",
-      "hash": "a96dc62bd07a42b839884d9cadaf6cbf2ce47bff9e47847a76fba20d0b31b679"
+      "hash": "c59c16d0d5eb775cb8cfa0637ba3428c6bcfbd981ac07ed489cfe6df5be2eb5d"
     },
     "https://developer.apple.com/documentation/visionentitlementservices/visionentitlementservicesversionstring": {
       "file_path": "documentation/visionentitlementservices/visionentitlementservicesversionstring.md",
-      "hash": "7f5dcd208f2d4552d4c6d8dbefc63909b9005ac7a22b7ca92ceff19b8cc57e7f"
+      "hash": "053a98155e96bdf96c765f6cf0c3ac0ab3af69a4f2bdcbdc63d7090f5a3ae2eb"
     },
     "https://developer.apple.com/tutorials/data/documentation/visionentitlementservices.json": {
       "file_path": "documentation/visionentitlementservices/visionentitlementservices.md",
-      "hash": "85ea8c66a3b187f6a2f943da89d5230f2bca39bc8795414c06c1a8493c7fcdf4"
+      "hash": "1cd1965e8dfcec2e3656a7731ae5a697d27419aa532951fa31924dbeba712244"
     },
     "https://developer.apple.com/tutorials/data/documentation/visionentitlementservices/appcomputecategory.json": {
       "file_path": "documentation/visionentitlementservices/appcomputecategory.md",
-      "hash": "91b539147a6d9273d543eb97e07af0cb95e64d4898fc69380b7bdbcf81c89c78"
+      "hash": "b4d223aed2c655e5abbfea49e3af3f81013ae97be4e7562ea9bb6303c14e2978"
     },
     "https://developer.apple.com/tutorials/data/documentation/visionentitlementservices/appcomputecategory/shared.json": {
       "file_path": "documentation/visionentitlementservices/appcomputecategory/shared.md",
-      "hash": "339e82c3b52f49de603e122d82c559933f6b51c9f20ffc7de02b403b2d436009"
+      "hash": "7699ba83a42489d7ceba44a9838bec7e05fe910ac308bdb0b8817dee1faecda5"
     },
     "https://developer.apple.com/tutorials/data/documentation/visionentitlementservices/appcomputecategory/status-swift.enum.json": {
       "file_path": "documentation/visionentitlementservices/appcomputecategory/status-swift.enum.md",
-      "hash": "f1f99993b595066100bfe43bfaa9907203f37208d769c64336adb7c835738eaf"
+      "hash": "13a1c5e21ed84152e59ae47f1decb040f736b433278c9d266a30f15cd7858968"
     },
     "https://developer.apple.com/tutorials/data/documentation/visionentitlementservices/appcomputecategory/status-swift.enum/high.json": {
       "file_path": "documentation/visionentitlementservices/appcomputecategory/status-swift.enum/high.md",
-      "hash": "1c8658b112420cf9d5a29a14cf7e591802c620d9bc7d7195e1ba9c50f12340b9"
+      "hash": "e0145fb1d3afcd9cd28754f3a4a7f22345e392b01bb6a4513f7fd62b247f19d9"
     },
     "https://developer.apple.com/tutorials/data/documentation/visionentitlementservices/appcomputecategory/status-swift.enum/normal.json": {
       "file_path": "documentation/visionentitlementservices/appcomputecategory/status-swift.enum/normal.md",
-      "hash": "480f4d1f10a29db8b543c3d83669740719d7ea1440c1978b45f13ebe317db5f8"
+      "hash": "d71f5589bdf58a29b320c98d26e4f5189f02401a10a166bb1f1a858755b96d23"
     },
     "https://developer.apple.com/tutorials/data/documentation/visionentitlementservices/appcomputecategory/status-swift.enum/notauthorized.json": {
       "file_path": "documentation/visionentitlementservices/appcomputecategory/status-swift.enum/notauthorized.md",
-      "hash": "1b39eacace1d75c21735b26a0f6610885f8c27e4154a1042d890f94a277683fd"
+      "hash": "c8d3ae02c742ba3bb205a16ea0133079412273f6c05aa34d9216543e5c07d220"
     },
     "https://developer.apple.com/tutorials/data/documentation/visionentitlementservices/appcomputecategory/status-swift.property.json": {
       "file_path": "documentation/visionentitlementservices/appcomputecategory/status-swift.property.md",
-      "hash": "7494f319c21c9ab0c46ca4fe8c3a9ad04dae160f6561eb8838c3149938c843fa"
+      "hash": "ff4853c3d7c19963dd906a0b938151238a70a1f30baead93314b4852be11d614"
     },
     "https://developer.apple.com/tutorials/data/documentation/visionentitlementservices/enterpriselicensedetails.json": {
       "file_path": "documentation/visionentitlementservices/enterpriselicensedetails.md",
-      "hash": "408878047eb857fdf1dfb869349f9099b4755245d25dc64f7e27dcae2139ce67"
+      "hash": "a05025091be494b40237b66c0694595c66df3acd3df7a71aabd6d0bb722dc3fb"
     },
     "https://developer.apple.com/tutorials/data/documentation/visionentitlementservices/enterpriselicensedetails/approvedentitlements.json": {
       "file_path": "documentation/visionentitlementservices/enterpriselicensedetails/approvedentitlements.md",
-      "hash": "961d274dd1a216793ce60da20253ae6dd89b1cd235cd550cdd74a8ccf3412d37"
+      "hash": "60a21543e55f7ea5276a37051f9fcc81743dc612bbf273bef314505adc45e49e"
     },
     "https://developer.apple.com/tutorials/data/documentation/visionentitlementservices/enterpriselicensedetails/enterpriseentitlement.json": {
       "file_path": "documentation/visionentitlementservices/enterpriselicensedetails/enterpriseentitlement.md",
-      "hash": "9447abd9ad60fdc1bb5c06c14d85247c03673756e8b8b5c550b7d4a59cb972e7"
+      "hash": "ccff2d8b75e1a48b68bf4076236a715dc947fc5138f0aad34347c9b7587069a6"
     },
     "https://developer.apple.com/tutorials/data/documentation/visionentitlementservices/enterpriselicensedetails/enterpriseentitlement/allcases.json": {
       "file_path": "documentation/visionentitlementservices/enterpriselicensedetails/enterpriseentitlement/allcases.md",
-      "hash": "e9706fd0347c8110bb7df6cfad511eda353aed02e6cd41373e67bd443694d933"
+      "hash": "e5a5556863dfe1b8203aacd9d929b81f344f1ca363ffb25c3c9b928dfe40ba9b"
     },
     "https://developer.apple.com/tutorials/data/documentation/visionentitlementservices/enterpriselicensedetails/enterpriseentitlement/appcomputecategory.json": {
       "file_path": "documentation/visionentitlementservices/enterpriselicensedetails/enterpriseentitlement/appcomputecategory.md",
-      "hash": "f039e83482daa35e06eda454d60724411923c66238b7a69b5f177ff4d965f052"
+      "hash": "0a24195be26f9b857ef313dd0390da006283c6df0aee25e00af5e0db4206c4ef"
     },
     "https://developer.apple.com/tutorials/data/documentation/visionentitlementservices/enterpriselicensedetails/enterpriseentitlement/appprotectedcontent.json": {
       "file_path": "documentation/visionentitlementservices/enterpriselicensedetails/enterpriseentitlement/appprotectedcontent.md",
-      "hash": "a757476bea27b486c29444e1f312541352066d0ed04a2cf628c416769fca2716"
+      "hash": "4b2c1094bbb949aee931fef087f40275309e6062b9b6f9d5716e191ba8ad4a1f"
     },
     "https://developer.apple.com/tutorials/data/documentation/visionentitlementservices/enterpriselicensedetails/enterpriseentitlement/barcodedetection.json": {
       "file_path": "documentation/visionentitlementservices/enterpriselicensedetails/enterpriseentitlement/barcodedetection.md",
-      "hash": "5feb4bbb6101dd3bc90202c6459e25c4b2bff7ca5b659f72dd96f7c3bd2b5cda"
+      "hash": "8781c30573c0f2e13155f62569c201b989e5cf0b71b734cedd1ce50061561558"
     },
     "https://developer.apple.com/tutorials/data/documentation/visionentitlementservices/enterpriselicensedetails/enterpriseentitlement/cameraregion.json": {
       "file_path": "documentation/visionentitlementservices/enterpriselicensedetails/enterpriseentitlement/cameraregion.md",
-      "hash": "200e6a02da0748047972f898e3a01af56b8533148c81b31aa3641c95d7a38dfc"
+      "hash": "7fdc6d242b5365c6abbf1db0061e8a840f5f4537241c8e4e3e684aa160c0f808"
     },
     "https://developer.apple.com/tutorials/data/documentation/visionentitlementservices/enterpriselicensedetails/enterpriseentitlement/maincameraaccess.json": {
       "file_path": "documentation/visionentitlementservices/enterpriselicensedetails/enterpriseentitlement/maincameraaccess.md",
-      "hash": "1abf019a6880e11cf76ca13295e6f8bb91d7c482d93b50870c8de4aa7470f1c4"
+      "hash": "9dc6d407dc679c8d80ebb61b674a57e4b2fa4301941b6fc31af701bb9c2583d6"
     },
     "https://developer.apple.com/tutorials/data/documentation/visionentitlementservices/enterpriselicensedetails/enterpriseentitlement/neuralengineaccess.json": {
       "file_path": "documentation/visionentitlementservices/enterpriselicensedetails/enterpriseentitlement/neuralengineaccess.md",
-      "hash": "862c8d78980893659f9219595b7eebd082ffe7dfdfcf78d95f092c0cdbbbbd8a"
+      "hash": "c09256e86fbfbca03cf4190defa12fa82fde97817a6ee3d59fabc601780926ec"
     },
     "https://developer.apple.com/tutorials/data/documentation/visionentitlementservices/enterpriselicensedetails/enterpriseentitlement/objecttrackingadjustment.json": {
       "file_path": "documentation/visionentitlementservices/enterpriselicensedetails/enterpriseentitlement/objecttrackingadjustment.md",
-      "hash": "7cb96c5eb873b67d4311573a8e3e280ac311be8b063d300566818a4be6359da1"
+      "hash": "57e7d95fa3da4f6e07576e5f96efb0dabb5a2efd91701a7455d62bcbaacc564e"
     },
     "https://developer.apple.com/tutorials/data/documentation/visionentitlementservices/enterpriselicensedetails/enterpriseentitlement/screencapturepassthrough.json": {
       "file_path": "documentation/visionentitlementservices/enterpriselicensedetails/enterpriseentitlement/screencapturepassthrough.md",
-      "hash": "6709059dd75e41a8ad188e43c99678e0c3339473fa3341d1dddcf35ba21389cb"
+      "hash": "48e599ebfd0fd7b8e2eb2bfe867d918fc9fcce42e3e6dcea017b024d800a809c"
     },
     "https://developer.apple.com/tutorials/data/documentation/visionentitlementservices/enterpriselicensedetails/enterpriseentitlement/sharedcoordinatespace.json": {
       "file_path": "documentation/visionentitlementservices/enterpriselicensedetails/enterpriseentitlement/sharedcoordinatespace.md",
-      "hash": "aedec881159418b5d12739fb490dd06c3d7bcbb6320c3e2df141cab599ee3afb"
+      "hash": "d107aa23a9e64472854998405e1653a3d3259e12bf2c94790d4581e0970d4fcf"
     },
     "https://developer.apple.com/tutorials/data/documentation/visionentitlementservices/enterpriselicensedetails/enterpriseentitlement/uvcdeviceaccess.json": {
       "file_path": "documentation/visionentitlementservices/enterpriselicensedetails/enterpriseentitlement/uvcdeviceaccess.md",
-      "hash": "88a295878f293f91a030a2103927388ad62375262a50799a266b806ad95564a0"
+      "hash": "40b9b8936fdbdfa4f169b876a8c9a947c3ea992122da3fdfbb00aeec7f35eaa9"
     },
     "https://developer.apple.com/tutorials/data/documentation/visionentitlementservices/enterpriselicensedetails/enterpriseentitlement/visualfidelity.json": {
       "file_path": "documentation/visionentitlementservices/enterpriselicensedetails/enterpriseentitlement/visualfidelity.md",
-      "hash": "e523822c39e791bf32f51aa712fb4b127e05083bb5d2b65582636ee9314f9210"
+      "hash": "0595bb2d127760d6645a5c27ce04afc5eca0b5b6d97d7cd46078ffb9975b4a7c"
     },
     "https://developer.apple.com/tutorials/data/documentation/visionentitlementservices/enterpriselicensedetails/enterpriseentitlement/windowbodyfollow.json": {
       "file_path": "documentation/visionentitlementservices/enterpriselicensedetails/enterpriseentitlement/windowbodyfollow.md",
-      "hash": "a7a81f2029b72bafc7e136c9a267767389cecd926be3f856bb6a3d2b98a2c9b9"
+      "hash": "eeb86b9975b6013e36b3178e916150502d4c83639d33548693c2694e7cfabd7f"
     },
     "https://developer.apple.com/tutorials/data/documentation/visionentitlementservices/enterpriselicensedetails/expirationtimestamp.json": {
       "file_path": "documentation/visionentitlementservices/enterpriselicensedetails/expirationtimestamp.md",
-      "hash": "294de20cf260c3e39888c9aa049b5d1cfc594e60da1924d317baa3bbf0bf1d39"
+      "hash": "157fef3e3506763e20bdb2184368d0db4266a85cf40a530093e12318e96f90e9"
     },
     "https://developer.apple.com/tutorials/data/documentation/visionentitlementservices/enterpriselicensedetails/isapproved(for:).json": {
       "file_path": "documentation/visionentitlementservices/enterpriselicensedetails/isapproved(for).md",
-      "hash": "33e72d6423923c57165aef9baaa7bff8d5ffd6f7364418c48231d61a3a7748d5"
+      "hash": "4e7855358880f88241b15afef0d6d7488ec41c01202f8aa05adc241ca72b42d2"
     },
     "https://developer.apple.com/tutorials/data/documentation/visionentitlementservices/enterpriselicensedetails/licensestatus.json": {
       "file_path": "documentation/visionentitlementservices/enterpriselicensedetails/licensestatus.md",
-      "hash": "5a32eaf358b9f462bb7b0352f99f61f9a5a76bedfb20a51572b36d45b3be86d1"
+      "hash": "3e219d348febe9c9393a793ce3dd6ec6d792a02eb438fef4836485ac2e85e0ac"
     },
     "https://developer.apple.com/tutorials/data/documentation/visionentitlementservices/enterpriselicensedetails/shared.json": {
       "file_path": "documentation/visionentitlementservices/enterpriselicensedetails/shared.md",
-      "hash": "abd9ed4217c7f3d42b76cb8e64cf309660a91c4ae83d87cee657ada15a91fb1a"
+      "hash": "71c3c726b6fd0ff799cc2a728d95c35d56327b1cf8dfe9db272b91ff00fbca37"
     },
     "https://developer.apple.com/tutorials/data/documentation/visionentitlementservices/enterpriselicensedetails/status.json": {
       "file_path": "documentation/visionentitlementservices/enterpriselicensedetails/status.md",
-      "hash": "483276795b0c354d5cd9589d9bfc19d011e7b2d7606c6b8ea29e0f4f6b92903d"
+      "hash": "1db4f658be6170d073867dc99e74e59596af28e015c0797d52c3324b9c15be38"
     },
     "https://developer.apple.com/tutorials/data/documentation/visionentitlementservices/enterpriselicensedetails/status/expired.json": {
       "file_path": "documentation/visionentitlementservices/enterpriselicensedetails/status/expired.md",
-      "hash": "926d1e4dc4d89695dc3568920330b0789e6f31afc5fdd7e78238877d0d7a337f"
+      "hash": "e0ae3f12f9db9e085fb63b80c1ab90d6db1aba7f0b049cc6cb713c48a34e3058"
     },
     "https://developer.apple.com/tutorials/data/documentation/visionentitlementservices/enterpriselicensedetails/status/invalidformat.json": {
       "file_path": "documentation/visionentitlementservices/enterpriselicensedetails/status/invalidformat.md",
-      "hash": "99faf28ea386424748311eee666caad2cfd08dc0130aeba87b0477f84a9e6946"
+      "hash": "cee17bb127cdff6072f1ea0bf6bb634b74b3e6ebcefc04c54acebd40a1096b47"
     },
     "https://developer.apple.com/tutorials/data/documentation/visionentitlementservices/enterpriselicensedetails/status/notauthorized.json": {
       "file_path": "documentation/visionentitlementservices/enterpriselicensedetails/status/notauthorized.md",
-      "hash": "62936d32a3b7af1f92aaa1f0e66453219c8ca9aed43347fac88f40135aad7d25"
+      "hash": "c85720c979641f75b5dbef0f66716b16ebb47ecd239ff90428cd04e221077e0f"
     },
     "https://developer.apple.com/tutorials/data/documentation/visionentitlementservices/enterpriselicensedetails/status/notfound.json": {
       "file_path": "documentation/visionentitlementservices/enterpriselicensedetails/status/notfound.md",
-      "hash": "f9a57c70b44d080f40a89a034dbf05756134bd96ba69fb89672765089131dff5"
+      "hash": "3bb034c7a589cb67649fc4f6bed5e988aeb87d7b776ccb683a986cf0d0b74509"
     },
     "https://developer.apple.com/tutorials/data/documentation/visionentitlementservices/enterpriselicensedetails/status/valid.json": {
       "file_path": "documentation/visionentitlementservices/enterpriselicensedetails/status/valid.md",
-      "hash": "9c481513ab4f448a16dea0a58410d635a78f785819f2d9fe6ba6b7543f111398"
+      "hash": "541d78f2f55b5e2f0cf78c7e4c95fb8be02f67e53bcbc82a97560fd5cd8669bb"
     },
     "https://developer.apple.com/tutorials/data/documentation/visionentitlementservices/visionentitlementservicesversionnumber.json": {
       "file_path": "documentation/visionentitlementservices/visionentitlementservicesversionnumber.md",
-      "hash": "a96dc62bd07a42b839884d9cadaf6cbf2ce47bff9e47847a76fba20d0b31b679"
+      "hash": "c59c16d0d5eb775cb8cfa0637ba3428c6bcfbd981ac07ed489cfe6df5be2eb5d"
     },
     "https://developer.apple.com/tutorials/data/documentation/visionentitlementservices/visionentitlementservicesversionstring.json": {
       "file_path": "documentation/visionentitlementservices/visionentitlementservicesversionstring.md",
-      "hash": "7f5dcd208f2d4552d4c6d8dbefc63909b9005ac7a22b7ca92ceff19b8cc57e7f"
+      "hash": "053a98155e96bdf96c765f6cf0c3ac0ab3af69a4f2bdcbdc63d7090f5a3ae2eb"
     }
   },
   "metadata": {

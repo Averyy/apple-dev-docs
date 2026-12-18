@@ -4,7 +4,7 @@
 **Kind**: method  
 **Role**: Instance Method
 
-Command UnboltDoor
+Unlocks the door without pulling the latch.
 
 **Availability**:
 - iOS 18.4+
@@ -29,9 +29,10 @@ func unboltDoor(with params: MTRDoorLockClusterUnboltDoorParams?) async throws
 - (void) unboltDoorWithParams:(MTRDoorLockClusterUnboltDoorParams *) params completion:(MTRStatusCompletion) completion;
 ```
 
-## Discussion
+## Parameters
 
-This command causes the lock device to unlock the door without pulling the latch.
+- `params`: The parameters of the command, as an [`MTRDoorLockClusterUnboltDoorParams`](../mtrdoorlockclusterunboltdoorparams.md) object. Pass `nil` if the command doesn’t require any properties from the parameter type.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

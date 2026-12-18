@@ -4,7 +4,7 @@
 **Kind**: method  
 **Role**: Instance Method
 
-Command ChangeToMode
+Changes the laundry washer to a different mode.
 
 **Availability**:
 - iOS 18.4+
@@ -29,9 +29,10 @@ func changeToMode(with params: MTRLaundryWasherModeClusterChangeToModeParams) as
 - (void) changeToModeWithParams:(MTRLaundryWasherModeClusterChangeToModeParams *) params completion:(void (^)(MTRLaundryWasherModeClusterChangeToModeResponseParams *data, NSError *error)) completion;
 ```
 
-## Discussion
+## Parameters
 
-This command is used to change device modes.
+- `params`: The parameters of the command, as an [`MTRLaundryWasherModeClusterChangeToModeParams`](../mtrlaundrywashermodeclusterchangetomodeparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the handler receives a response, an [`MTRLaundryWasherModeClusterChangeToModeResponseParams`](../mtrlaundrywashermodeclusterchangetomoderesponseparams.md) parameter.
 
 
 ---

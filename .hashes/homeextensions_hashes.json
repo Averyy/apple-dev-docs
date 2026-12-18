@@ -2,1011 +2,1011 @@
   "hashes": {
     "https://developer.apple.com/documentation/homeextensions": {
       "file_path": "documentation/homeextensions/homeextensions.md",
-      "hash": "cd9ca101042ed9d623417e05923864a1f7bc6a2a4e9a853f912f383cdbc66ffe"
+      "hash": "846923635605f956303fef435190b346f7c8cd519b715fe36f9f48d61b1537a2"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessoryconfiguration": {
       "file_path": "documentation/homeextensions/homeaccessoryconfiguration.md",
-      "hash": "17c0f2b75ce2378e771175b43f9da5ec41ff2d8840c50b3058cee3d2c606ad69"
+      "hash": "3bf8d2fc7f851127a3e746eebba7ae4f9035dac5d004d65141425a77490aa6f5"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessoryconfiguration/hidesnavigationtitleinlandscape(_:)": {
       "file_path": "documentation/homeextensions/homeaccessoryconfiguration/hidesnavigationtitleinlandscape(_).md",
-      "hash": "775c63a4793a11af8929285060bf09f97536b0272132fb7e78a7130629843c5d"
+      "hash": "65e30e9da45a1382fb40905c240012c049425940ffa01116b27850e8c9656dab"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessoryconfiguration/init(id:content:filter:)": {
       "file_path": "documentation/homeextensions/homeaccessoryconfiguration/init(id,content,filter).md",
-      "hash": "b17b4cd4238c9de344460061a4d78a2a94d5c37f6efe33100e92198f39a0a365"
+      "hash": "8b6573786d8d51842f961fdfa7df5e4e4aafb50d4adc2d6bc53cb5bbd37abc20"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessoryconfiguration/supportsaccessory": {
       "file_path": "documentation/homeextensions/homeaccessoryconfiguration/supportsaccessory.md",
-      "hash": "f3f23b5570e01ff91def58afe6465499909f674278192be9e333bb60b3be0cb1"
+      "hash": "ae102c23150f9d13b3c301d6053f24c341dbfd46350c8bb35518fac3ac39946f"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessoryenumsetting": {
       "file_path": "documentation/homeextensions/homeaccessoryenumsetting.md",
-      "hash": "11c710a1884277430b7dc7af8a0a31424348127e8c77380d700620249a90e1bc"
+      "hash": "2373ea5eb2e3ccecea8ff2986f8b4d0e99cac85c830b33e142403e44555a0e03"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessoryenumsetting/id": {
       "file_path": "documentation/homeextensions/homeaccessoryenumsetting/id.md",
-      "hash": "6f818f412226a8da6e8092c69e4236658d93822459d171bce0a8e99becc65847"
+      "hash": "1cd152a0d8a68167b748389767f70cd9273838e423148e419f3ab062083f919d"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessoryenumsetting/init(id:label:isenabled:defaultvalue:currentvalue:style:)": {
       "file_path": "documentation/homeextensions/homeaccessoryenumsetting/init(id,label,isenabled,defaultvalue,currentvalue,style).md",
-      "hash": "9d6ad614d3f0b596ad17b699d7ba35d7346eb8aa0564571c7c82de0fd6e5c147"
+      "hash": "d86420f3f6775f818f8f5e25c8c039e1ec6a4505fe1b959373b202b02598b92b"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessoryenumsetting/isenabled": {
       "file_path": "documentation/homeextensions/homeaccessoryenumsetting/isenabled.md",
-      "hash": "dd77b3e945d1a1bcc02f84a6722074c7c0792ffd4c8742fdf0dafdf380b8c0f7"
+      "hash": "9367cc26df1b760384239ab6a57f02d220313d74d39c7091a0ebe28d5bc1552e"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessoryenumsetting/ishidden": {
       "file_path": "documentation/homeextensions/homeaccessoryenumsetting/ishidden.md",
-      "hash": "d3b2f23849a3577cba751671e48fd1437260ef0e2c8041bd1a7c3514ea0281ef"
+      "hash": "45feafa242ee597d8fe94d3f35c0c263aa885c2703df76462d4ea41941b5455a"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessoryenumsetting/label": {
       "file_path": "documentation/homeextensions/homeaccessoryenumsetting/label.md",
-      "hash": "90b42938881b25050d6bef30416a508426e28e859e859304f2be2b30765df5a7"
+      "hash": "b121ba1b1bf91084e97c3597ef5c8b305b7c1460d2cb2c53d92ce9627300eca5"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessoryenumsetting/projectedvalue": {
       "file_path": "documentation/homeextensions/homeaccessoryenumsetting/projectedvalue.md",
-      "hash": "e7c98629433675b769cec14e159389fba55a18ba38b8dbd50ca674597acefc93"
+      "hash": "4bf2a7728a79055f99d18a2c6e2fd6a12d662850e7fe9f133f6b217cc6fd3aa7"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessoryenumsetting/selectedvalues": {
       "file_path": "documentation/homeextensions/homeaccessoryenumsetting/selectedvalues.md",
-      "hash": "246e73ed5dab5dcb7298bf2e19d5c4d728d865afb93d00cc633109d44c8eef49"
+      "hash": "9b224b7d88ad8a9dcc290085be6473a19f1ca962803da6dcceb4d845fc72be84"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessoryenumsetting/selectionstyle": {
       "file_path": "documentation/homeextensions/homeaccessoryenumsetting/selectionstyle.md",
-      "hash": "2b68a7afa386f276e2ae0d14cd3062d4f9fe96774c6f950491e37daea4cddc0d"
+      "hash": "3fa864a4b9cd83f0c943e7bbde5e8c0c2aabd7ee051c3c71cc9e998c16ac35a4"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessoryenumsetting/selectionstyle/description": {
       "file_path": "documentation/homeextensions/homeaccessoryenumsetting/selectionstyle/description.md",
-      "hash": "8655d8cfb3883002385fbe4b454d7b33371945080517f653e90881ebf2c04a0c"
+      "hash": "caeb4cf3ce235e31a450a42db5a2112b3cd4b638ba84d436f35b6c789dca652b"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessoryenumsetting/selectionstyle/expanded": {
       "file_path": "documentation/homeextensions/homeaccessoryenumsetting/selectionstyle/expanded.md",
-      "hash": "aa2257e292519501875b02620fb00dd3490f6e59436078d017fc12c6f66def7b"
+      "hash": "4584b1a2ef15e97da8bfaaa2dfe4d498b9df99b53e4103f12820ef8bdba941cd"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessoryenumsetting/selectionstyle/inline": {
       "file_path": "documentation/homeextensions/homeaccessoryenumsetting/selectionstyle/inline.md",
-      "hash": "06e0744851241a932fb1c0f83258d44f534b838f196a53c7eb9af4f08ea41f2a"
+      "hash": "0ba0453dd1977e824a7ecdc2dfe05f19a440158e3bb770f213b9168eed7da5de"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessoryenumsetting/selectionstyle/navigation": {
       "file_path": "documentation/homeextensions/homeaccessoryenumsetting/selectionstyle/navigation.md",
-      "hash": "cd02ebc55845bf7d0e6eee423539fa451e3294b594c9f94f855484222f57c438"
+      "hash": "cb4f1b3803e9cf12dfab9cb0d8d25c103de27c91c5562ab072d452bf68507680"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessoryenumsetting/wrappedvalue": {
       "file_path": "documentation/homeextensions/homeaccessoryenumsetting/wrappedvalue.md",
-      "hash": "032c3de787e6493ef8de46bea0222db35614ddd765bfd99c651d1e6064884c70"
+      "hash": "17465c4df6d323e41e3644eedeb1892f42e8562b540ba2cfb8c67db78cbc4f1d"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessoryenumsettingconstant": {
       "file_path": "documentation/homeextensions/homeaccessoryenumsettingconstant.md",
-      "hash": "d7773d613ab3d2d2b41b3355788fb6e3c482e70b470959bbfb935639398865a0"
+      "hash": "2e592e95ae720d504221d35cafb996152006580c663b1886e547ec9e7eb9cbaf"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessoryenumsettingconstant/value": {
       "file_path": "documentation/homeextensions/homeaccessoryenumsettingconstant/value.md",
-      "hash": "41fb4bd652607a78fc82d775855d55c265ac2ca61ab67ed3bd73d495d48b09cb"
+      "hash": "8616ba10b7467c6a61c7d37953edc482195333dd8dbc4352879cbcb55a76c612"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessoryhelpguide": {
       "file_path": "documentation/homeextensions/homeaccessoryhelpguide.md",
-      "hash": "3c12f108ddf8d2a0b4b953906848aed9a18b668e6c96ab152ca49b221218d53a"
+      "hash": "f5600f99d442282e1a5f3bab18c739531bb64aaa3bcfd0ab4bfede05a91be572"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessoryhelpguide/contactaccessorymanufacturerlink()": {
       "file_path": "documentation/homeextensions/homeaccessoryhelpguide/contactaccessorymanufacturerlink().md",
-      "hash": "e61f2d47837f302ac0109bb574fcfb2a57317e4e3973bb6760e5988a72edf177"
+      "hash": "773bf006bc97070902f6864d7a4685ccad43c3219344a3a8e116edb91ea2a06f"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessoryhelpguide/init(id:content:filter:)": {
       "file_path": "documentation/homeextensions/homeaccessoryhelpguide/init(id,content,filter).md",
-      "hash": "5761c9ab093914e27c2ef72f690e41f03f43fb901c2d92291af9fa35c59c457f"
+      "hash": "0837d29ab9d8bb5ddec0cc589804401a87b0999db150b663104ac3576eac4c36"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessoryhelpguide/supportsaccessory": {
       "file_path": "documentation/homeextensions/homeaccessoryhelpguide/supportsaccessory.md",
-      "hash": "6386192b5b264540935e81214c1a2ef7be7540e436ebb0325bafa545cf2a8ebf"
+      "hash": "de12e706c582070ca19e5490e697440c7becd97cdb79b7fddaed897e8e4a77c1"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessoryinformationsetting": {
       "file_path": "documentation/homeextensions/homeaccessoryinformationsetting.md",
-      "hash": "a99958dbcf831cf33b6b5718b178d327355d5d43e61f6a395e8062cf3a05774e"
+      "hash": "2058d43f50865e21fd55b00ac3ebbafe8aef9e266f01136b517cbd0bb43aefba"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessoryinformationsetting/id": {
       "file_path": "documentation/homeextensions/homeaccessoryinformationsetting/id.md",
-      "hash": "bcb0d59c2f52014c7d0c50effcdcdeb9d1a58fe901a1b4443912fcac988cf71b"
+      "hash": "b7f21927f07d351047fd9f3987c2710c920c050bdbe60ed3a0476c1321015527"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessoryinformationsetting/init(id:label:value:)": {
       "file_path": "documentation/homeextensions/homeaccessoryinformationsetting/init(id,label,value).md",
-      "hash": "2b4825c046f5f069187e3b37aa4bebf8ee986f5b27c8d6c512c5a272988c9001"
+      "hash": "86d982d1e6cf3e648926aca698b8a1a19714f641362134de7433de232d855255"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessoryinformationsetting/ishidden": {
       "file_path": "documentation/homeextensions/homeaccessoryinformationsetting/ishidden.md",
-      "hash": "1397cfe47b7228980bf9170faac274e7edb3537d7f704110a875d7a15973c910"
+      "hash": "6d53c8a4b1c70c84bcc0748d335944afb7cd2ccd0db079759d6b3ce583b9cd2d"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessoryinformationsetting/label": {
       "file_path": "documentation/homeextensions/homeaccessoryinformationsetting/label.md",
-      "hash": "bc5249caa139148b37b0354efbca9fb162657429f8da2dd7186423850ff2611e"
+      "hash": "35b0e788c7bd331496eca488c9b21ead93c2a5d04c552d8fdcbf39889d387c74"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessoryinformationsetting/projectedvalue": {
       "file_path": "documentation/homeextensions/homeaccessoryinformationsetting/projectedvalue.md",
-      "hash": "10f46183aa8b087a457b0fd85f69cd3693f17da18bd185495885b5a3b69024b7"
+      "hash": "b3971f733772c721c8cdcbf9fe6448e6d41a98f35f0b85174f010a31bfe82a9e"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessoryinformationsetting/wrappedvalue": {
       "file_path": "documentation/homeextensions/homeaccessoryinformationsetting/wrappedvalue.md",
-      "hash": "ed1ee2984e946d144f435792ed902588fa0d6c2b8781f02e9af6de1ebdc1383e"
+      "hash": "3fd46568481ce2f8eb4c14697b5087302835014ea38e3377d7983f158492b4e8"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessoryrangesetting": {
       "file_path": "documentation/homeextensions/homeaccessoryrangesetting.md",
-      "hash": "4eef334e522f54ca7e3f0925ab5fe13c6533f8834e0930327c2602f189555351"
+      "hash": "6802c530d8e19905a8ddb52e3f659bbc5e46ae1d8874898467bf162178722946"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessoryrangesetting/id": {
       "file_path": "documentation/homeextensions/homeaccessoryrangesetting/id.md",
-      "hash": "da84e38791fce65b19f93c1c89b2b332b7a2a03ddae19286cc7ffc458ab3716e"
+      "hash": "e7e571af4801487a1bb2167b5134c0386bf0fa937aaaee7b7c1a4470834dfbfb"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessoryrangesetting/init(id:label:isenabled:defaultvalue:currentvalue:lowerbound:upperbound:step:unit:valueformat:minimumvaluelabel:maximumvaluelabel:valuesuffix:decimalprecision:sliderstyle:)": {
       "file_path": "documentation/homeextensions/homeaccessoryrangesetting/init(id,label,isenabled,defaultvalue,currentvalue,lowerbound,upperbound,step,unit,valueformat,minimumvaluelabel,maximumvaluelabel,valuesuffix,decimalprecision,sliderstyle).md",
-      "hash": "d8c79b2d10a9b2c13282a348162632a39f553145e46e40ed2dd4bf15ff825d26"
+      "hash": "7fcb53ee239b0f339f9ce0888063e203ba279f9680485e9a810de25b22ab476b"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessoryrangesetting/init(id:label:range:isenabled:defaultvalue:currentvalue:step:unit:valueformat:minimumvaluelabel:maximumvaluelabel:minimumvaluesystemimage:maximumvaluesystemimage:valuesuffix:decimalprecision:sliderstyle:)": {
       "file_path": "documentation/homeextensions/homeaccessoryrangesetting/init(id,label,range,isenabled,defaultvalue,currentvalue,step,unit,valueformat,minimumvaluelabel,maximumvaluelabel,minimumvaluesystemimage,maximumvaluesystemimage,valuesuffix,decimalprecision,sliderstyle).md",
-      "hash": "95526022e7cab8beb8246a0f9dbbfd89d6b76e4d97729dd4f5bcad49624fa051"
+      "hash": "d72f252bc3a0932872b67416b5ba44e8d42637118714d9404f56287a726dc4e2"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessoryrangesetting/init(id:label:range:isenabled:defaultvalue:currentvalue:step:unit:valueformat:minimumvaluelabel:maximumvaluelabel:minimumvaluesystemimage:maximumvaluesystemimage:valuesuffix:decimalprecision:sliderstyle:ticklabelstyle:)": {
       "file_path": "documentation/homeextensions/homeaccessoryrangesetting/init(id,label,range,isenabled,defaultvalue,currentvalue,step,unit,valueformat,minimumvaluelabel,maximumvaluelabel,minimumvaluesystemimage,maximumvaluesystemimage,valuesuffix,decimalprecision,sliderstyle,ticklabelstyle).md",
-      "hash": "188dab862d5c7e5c87428bf0727fed4fa8d909edbe4b126c6225035e72b22f4d"
+      "hash": "8938a61f05180d93cceeb5893f600bc3c1431da660fe1e4aa2110b66af9b704a"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessoryrangesetting/init(id:label:range:isenabled:defaultvalue:currentvalue:step:unit:valueformat:minimumvaluelabel:maximumvaluelabel:valuesuffix:decimalprecision:sliderstyle:)": {
       "file_path": "documentation/homeextensions/homeaccessoryrangesetting/init(id,label,range,isenabled,defaultvalue,currentvalue,step,unit,valueformat,minimumvaluelabel,maximumvaluelabel,valuesuffix,decimalprecision,sliderstyle).md",
-      "hash": "58f8c31f616d7e21e5502ecf1ffdea26d141c61a079bc1e257b74797eb427229"
+      "hash": "3f93aa5191df9db27b936be95070ec2a9443bd281d6f5dbb6e3cc2f5e10e0ce9"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessoryrangesetting/isenabled": {
       "file_path": "documentation/homeextensions/homeaccessoryrangesetting/isenabled.md",
-      "hash": "3429bdcfb539935a096d15958e1bced005a7c364bcd1bc347ddc2878da60f942"
+      "hash": "edb6022b9b9799f9ec1788c09fa4445c83d5f3239b26a3682c734876eaeade87"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessoryrangesetting/ishidden": {
       "file_path": "documentation/homeextensions/homeaccessoryrangesetting/ishidden.md",
-      "hash": "976de566cc054d435f9270f82f19cdc7b87d2d34d7bff6af8cbe3f04bc42e75d"
+      "hash": "fc6944a14a0cb82915a6f45e02fac1b8307630a431179253534fda2ebc5c1e1c"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessoryrangesetting/label": {
       "file_path": "documentation/homeextensions/homeaccessoryrangesetting/label.md",
-      "hash": "8768a20386d5433fd62a33d05f7c8f6b6cececd5edd673f8617dd9218b699b6c"
+      "hash": "5ad223c1ca57bdda2c08f2966e1c8f883ef9f0908f5df7d0f3663157878b9dba"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessoryrangesetting/projectedvalue": {
       "file_path": "documentation/homeextensions/homeaccessoryrangesetting/projectedvalue.md",
-      "hash": "d485ee8fa4fc4ef49fb631840e1ca42efc7bc897b80f2f91d1a9e0be51b3dcac"
+      "hash": "c930d626491725b0ba07b9bae8517bf9672fa517331c5e1a4e9c5e170a9a00b1"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessoryrangesetting/sliderstyle": {
       "file_path": "documentation/homeextensions/homeaccessoryrangesetting/sliderstyle.md",
-      "hash": "627d7f214a9784b683a531f192424e11e5eea929cb0efccd5287718fba63937f"
+      "hash": "1ad06121a93b7a93ca3063cdc8e435d28347383516a690e79289b1ec2db3fde8"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessoryrangesetting/sliderstyle/continuous": {
       "file_path": "documentation/homeextensions/homeaccessoryrangesetting/sliderstyle/continuous.md",
-      "hash": "b92f1826050056f58fd4738d4a5ef8848f73e7e6446d56055cf44cf0138959b8"
+      "hash": "f1ccdc092d1c602472bacb598063e874a72c62ca839187c14de0e8015b75f273"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessoryrangesetting/sliderstyle/description": {
       "file_path": "documentation/homeextensions/homeaccessoryrangesetting/sliderstyle/description.md",
-      "hash": "51aa621d02d970abc1072027f89d6ab20a864b1e169fbf20b73e72658d95c4a3"
+      "hash": "b3b56a6f4d89b3a4868caed702603b41e224f20183b7a6000eefbfabe4d5b129"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessoryrangesetting/sliderstyle/stepped": {
       "file_path": "documentation/homeextensions/homeaccessoryrangesetting/sliderstyle/stepped.md",
-      "hash": "a19e4b28b70b6cac2666d572b0604b2f80f6abafa2f226b1debc0c6e577fea4e"
+      "hash": "4b74012c0283018752eea85a0373c8199e046afa368fea6c20d3f5fcf74dca2c"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessoryrangesetting/ticklabelstyle": {
       "file_path": "documentation/homeextensions/homeaccessoryrangesetting/ticklabelstyle.md",
-      "hash": "9bf4daab03eaa12c9564934b32e5b7e94f6045f14788b7f65c33e313459bf4f7"
+      "hash": "2f30a528827a46eceb732f2d12f5fd2c95799dd5eb58dd38a1724aabdb7b6060"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessoryrangesetting/ticklabelstyle/automatic": {
       "file_path": "documentation/homeextensions/homeaccessoryrangesetting/ticklabelstyle/automatic.md",
-      "hash": "b72a73cb406bb9a1ae4a7f955e7b03812cbbfd7f4d0fee4d42fa179428495c80"
+      "hash": "2b1a6cf09606b0c5881b08536aebd294ad4bca8cd17593f1a0dd60e271719dfb"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessoryrangesetting/ticklabelstyle/custom(_:)": {
       "file_path": "documentation/homeextensions/homeaccessoryrangesetting/ticklabelstyle/custom(_).md",
-      "hash": "e718942e24521fb3a8784d339512d52383aedc153b5447575365a4d5d96b4521"
+      "hash": "a6692eac63e05200f3175ec155900116837750f90f8fdb51c463aa42d36c3565"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessoryrangesetting/ticklabelstyle/hidden": {
       "file_path": "documentation/homeextensions/homeaccessoryrangesetting/ticklabelstyle/hidden.md",
-      "hash": "2f44ecba6dd61244c695a0514da063105bb9f658fea406ed7eabc8b6746e9a4d"
+      "hash": "1493f10c5d7b3fc385269aac025ccfcf8704720fb4ddab05a0acec6356faade6"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessoryrangesetting/valueformat": {
       "file_path": "documentation/homeextensions/homeaccessoryrangesetting/valueformat.md",
-      "hash": "30e51275f069d094922fb32890d16710f3151fa95f012eefa69dab2054b9c02c"
+      "hash": "6a9c883afb685c90c72a5fbffddc4af9fab5c80616925a06e3e246a24a099920"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessoryrangesetting/valueformat/description": {
       "file_path": "documentation/homeextensions/homeaccessoryrangesetting/valueformat/description.md",
-      "hash": "62032626d0a9abac90949979fa87d0f238a5815a6fb049026941feea66cfacfc"
+      "hash": "1a0ff42213bc095361024b990076f86e053d53b1d36f726e2a80f95116f852a7"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessoryrangesetting/valueformat/numeric": {
       "file_path": "documentation/homeextensions/homeaccessoryrangesetting/valueformat/numeric.md",
-      "hash": "8de477008a31f94e9540822f2dfb1e4f2950fcec7929bb470fc0b3f6bdb8c949"
+      "hash": "691be7ba096d0e33837ff1f54bdcb6ffaefc8b1bdf97b50990ac917f9d3f6a42"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessoryrangesetting/valueformat/percentage": {
       "file_path": "documentation/homeextensions/homeaccessoryrangesetting/valueformat/percentage.md",
-      "hash": "c53f71141b9305d06cbd83605c627495938e06fdcae8f1726dfa4630960ccdc9"
+      "hash": "3d38cd62c9b203d9403cbb2c32f052db8dd94dff262f105e3b30c9c8c53e775e"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessoryrangesetting/valueformat/temperature": {
       "file_path": "documentation/homeextensions/homeaccessoryrangesetting/valueformat/temperature.md",
-      "hash": "c3b1bd66104285f6f4281b55b52e302d8041d93c4fe56d8e2a9c7165c8cfe3c7"
+      "hash": "e73d1d1023858daccb36d78f05f92b286332c56f5183f0fb3e3561e80cc868ce"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessoryrangesetting/wrappedvalue": {
       "file_path": "documentation/homeextensions/homeaccessoryrangesetting/wrappedvalue.md",
-      "hash": "07ed45d2e365380d1b2b637b57573389afa4707c3a48f25bad0028ba9b6f7ccf"
+      "hash": "80f3ffdce94d83b2a372992bace0b53046cc66a0a6e5a714dc11ba95f0415bd1"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessoryrangesettingdescriptor": {
       "file_path": "documentation/homeextensions/homeaccessoryrangesettingdescriptor.md",
-      "hash": "16b349e940222a9747a807610fa0158a3f164800a496c09a9e318b18bb5a5bce"
+      "hash": "fa844a6ec81d7ba05c9f22365d2fcfe2e482575160db5aedefb7a282b04d695d"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessoryrangesettingdescriptor/bound": {
       "file_path": "documentation/homeextensions/homeaccessoryrangesettingdescriptor/bound.md",
-      "hash": "06aa085290062a2cf22c3010c06de0bc9dc8fb7fb0273fef2641e46507766861"
+      "hash": "01a75d00aa5a446cb69a0db4f49edfeb25d02122bc47e1ac200b630e33085792"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessoryrangesettingdescriptor/rangelowerbound": {
       "file_path": "documentation/homeextensions/homeaccessoryrangesettingdescriptor/rangelowerbound.md",
-      "hash": "f9ea423124d2db6a62e0ed14647d15600b2d27a2d7280a021b4f31a102130a4f"
+      "hash": "960c625c537f8b0ad117d0832b11b1c960f54d7a933de640cda7e56917434f5a"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessoryrangesettingdescriptor/rangeupperbound": {
       "file_path": "documentation/homeextensions/homeaccessoryrangesettingdescriptor/rangeupperbound.md",
-      "hash": "d65ebef29c4debdcaa0bc4f9e3766d4f36f3766fc49875fbfe105c077b08b7df"
+      "hash": "29bdef94b5dba31b0d5d2c4ac3c96c85355652a2139617862d1f4ad48e833cce"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessorysetting": {
       "file_path": "documentation/homeextensions/homeaccessorysetting.md",
-      "hash": "1799a9ac06e8b8a29c1d1f2bd5e4bf6046a9c14260ee1cfd419e519377fe7c8c"
+      "hash": "641261261acb02acb81c95d572bd6f2a315164d719aa5ddd8f8f5cfa50963604"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessorysetting/id": {
       "file_path": "documentation/homeextensions/homeaccessorysetting/id.md",
-      "hash": "2107b70400997f8cf2b011a1e8b84ebdfd90f9147a05c5f733865b1780a65225"
+      "hash": "cb2babe052ffc95b7b86794f3d320a13033649303b9fc1e690e3c41be5d1b761"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessorysettinglabel": {
       "file_path": "documentation/homeextensions/homeaccessorysettinglabel.md",
-      "hash": "8b06ff5995d3a55581f73f425b034279ed0ee10b2182d9da2dd03d8abaffa3e4"
+      "hash": "c17863cd7aae022dd630c12edca6bfebc67ec3ec7d922754179332a4c9ee217f"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessorysettinglabel/detailedlabel": {
       "file_path": "documentation/homeextensions/homeaccessorysettinglabel/detailedlabel.md",
-      "hash": "ff21fb2b6172a89c0b4dc7fc5c0878bb951cfa60970188055756830e73322373"
+      "hash": "112a067e4901b4aecfb46cd58ef4b86d9fba98860e0bce2f77778c77ddd75ce9"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessorysettinglabel/expressiblebystringliteral-implementations": {
       "file_path": "documentation/homeextensions/homeaccessorysettinglabel/expressiblebystringliteral-implementations.md",
-      "hash": "564add8d647a68e5e74993815038ac1648e136152027fc164eb3cafe52698f4a"
+      "hash": "147b14d6f6ae8ff7f63320639d321f5a5584b5094f5949935b2a1e527a2f5729"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessorysettinglabel/init(_:detailedlabel:systemimage:)": {
       "file_path": "documentation/homeextensions/homeaccessorysettinglabel/init(_,detailedlabel,systemimage).md",
-      "hash": "c9ebbd249183f2f9e310c6bdcc1802985fb9f9b0ed41cdc274ea74ebe6cfa1f5"
+      "hash": "cf037e374108efae65c8f00b01e38b1bb30ff8d3a2efe063ce95ba78a2dd4f08"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessorysettinglabel/init(stringliteral:)": {
       "file_path": "documentation/homeextensions/homeaccessorysettinglabel/init(stringliteral).md",
-      "hash": "346f5b3a861bf5fe5428049158a20202f83c98e28366582c0534018d246b9e59"
+      "hash": "1ab418c80b96b40cd6537646697648ea01275c14d32125052e63735bc85c83d2"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessorysettinglabel/label": {
       "file_path": "documentation/homeextensions/homeaccessorysettinglabel/label.md",
-      "hash": "361315fde01893c218bd9955b970d008cbdb1fde1a9c885afa7d43c0ec56327f"
+      "hash": "626df96d064bcd0940d584797e3caa965a8c6dda77b5bdbb3f43d1e12311c43e"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessorysettings": {
       "file_path": "documentation/homeextensions/homeaccessorysettings.md",
-      "hash": "c2ff7c74aa79ffabd32d4735ccc263fa42c60645244aefe4b5d208167f0f11c2"
+      "hash": "8b23b711eb580119cc1449ee8d3f4251b8da6789a5d9b448e0d94e580a483559"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessorysettings/init(context:provider:filter:)": {
       "file_path": "documentation/homeextensions/homeaccessorysettings/init(context,provider,filter).md",
-      "hash": "21ed73bc28b12bca6226ca8b28a2eb7e11121c60d9bfd6c625f6081382b542d3"
+      "hash": "d3bccfbb11f96c790106ec33a826baf4c65721b98d2c3e85d2c04bd1f005e1a9"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessorysettingscontainer": {
       "file_path": "documentation/homeextensions/homeaccessorysettingscontainer.md",
-      "hash": "32b6fdfb9c9c1dc46d25b00c588191b19fe99b13762682eb5cde8c42f9d62db0"
+      "hash": "25a895cfc1f50238cad9d764f71fe9a428f46d531baf7dcbbe28fab1d2562520"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessorysettingscontainer/availablesettings": {
       "file_path": "documentation/homeextensions/homeaccessorysettingscontainer/availablesettings.md",
-      "hash": "aa149009d1e7d11bde9ab06820c79a88ecc3092e3fa5da91b5eb0e81369545ad"
+      "hash": "5fc23cd071eb2a87aaebe2e3ee104f9f2d6343a3a1874b386274222eb6e8dcd8"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessorysettingscontainer/availablesettings-2rw8h": {
       "file_path": "documentation/homeextensions/homeaccessorysettingscontainer/availablesettings-2rw8h.md",
-      "hash": "cc56c4d65d154df81c7ce95b177a4bb33b6c12873a7ccf84b65271183579f116"
+      "hash": "dd5178c5527b1821e8989e386001640a2fe68f2c5f4ddc477ed58209d9b6bf76"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessorysettingscontext": {
       "file_path": "documentation/homeextensions/homeaccessorysettingscontext.md",
-      "hash": "3536b3979331e47102bf7a88df4da967c0df4cad7f5d2216ba2906184f23e5f5"
+      "hash": "8c30f901e2853612d67df0b7e2dd7bc87d070a1a422c7ef9b32a8c4b57d8a705"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessorysettingsprovider": {
       "file_path": "documentation/homeextensions/homeaccessorysettingsprovider.md",
-      "hash": "069fbf0f6750166cc3c2fbbb8821ebc42957d88de04b27c50f1ace67a0df8792"
+      "hash": "b498cb4e32fac25b18527422390c25fbfd5dec96d47f3ccc7ede425902f62f15"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessorysettingsprovider/container": {
       "file_path": "documentation/homeextensions/homeaccessorysettingsprovider/container.md",
-      "hash": "6281772053106711ae11648b06720ae04471526fe35acaaa62ef89cc70240dfa"
+      "hash": "26d0515e72b27120684f5d55bc121e08ce10fd93da039b5bb7432f9a08653f1d"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessorysettingsprovider/context": {
       "file_path": "documentation/homeextensions/homeaccessorysettingsprovider/context.md",
-      "hash": "72a22fd3511e04f2863332c522b239887f4e6aaa5487c78a8ab9df8c098db17c"
+      "hash": "dbd08d12c76b9bd360a21b45efedd09bd1ad199626ce874b046b40d152bf954f"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessorysettingsprovider/settings(context:for:)": {
       "file_path": "documentation/homeextensions/homeaccessorysettingsprovider/settings(context,for).md",
-      "hash": "e4cdc0dd036c678f11da2d6c785a942a3120eabeaa44e9248d820a778fc44447"
+      "hash": "7d6898dbbb8e5740c832415d845ba77a17800d374fa26ba77e3ee61379b2a7bb"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessorysettingsprovider/settingsdidchange(changes:context:for:)": {
       "file_path": "documentation/homeextensions/homeaccessorysettingsprovider/settingsdidchange(changes,context,for).md",
-      "hash": "55f825b7bace1e5e4ed3cd8517ca12dab4dfdddfb60668df161dc59d832bc4a3"
+      "hash": "54026c7fbbab677cb8026d06101cde5b6c96588039e72fba40a69345c32a63e2"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessorytextfieldsetting": {
       "file_path": "documentation/homeextensions/homeaccessorytextfieldsetting.md",
-      "hash": "136b84eabd7eacfd7ccf3ebbb8a3b4945d785da76db3d06d9de695be941500a9"
+      "hash": "defe887256e06feb0eff8e1ff8edfd6ba410e81c43945e4eeaac76f8b4a3ad97"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessorytextfieldsetting/id": {
       "file_path": "documentation/homeextensions/homeaccessorytextfieldsetting/id.md",
-      "hash": "a99a0a619e316b8dcbf47ab1b2a48ad0fb16498a27a5b44f416f7c077506047c"
+      "hash": "1474665dd946444488acacf3bdea7f7524242211d667ee200fa62a912bf52a6c"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessorytextfieldsetting/init(id:label:isenabled:defaultvalue:currentvalue:placeholder:)": {
       "file_path": "documentation/homeextensions/homeaccessorytextfieldsetting/init(id,label,isenabled,defaultvalue,currentvalue,placeholder).md",
-      "hash": "9f85c8bf08fdb01324c00b2fb92a1b840b90410e5fe7b94044004ccea7b09c3c"
+      "hash": "27e16d2830f2efd693e39a95b7433a7d704f90758ba1988d8613f4797a24894b"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessorytextfieldsetting/isenabled": {
       "file_path": "documentation/homeextensions/homeaccessorytextfieldsetting/isenabled.md",
-      "hash": "38f02ba88f6870831b7a66b263e23969f445ca89640d8baae643e78230ad575f"
+      "hash": "21456b300c3b55874999db6059812b7de575e7d02780797fae7d0b0d38c3d813"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessorytextfieldsetting/ishidden": {
       "file_path": "documentation/homeextensions/homeaccessorytextfieldsetting/ishidden.md",
-      "hash": "4e1e42ec336af45172385e3af2a4783998a39d8553c936fea36373e3a44bc679"
+      "hash": "70fef62c4c441917d5619d4d54c06af20b8895909e114706df75e60f40d6f47e"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessorytextfieldsetting/label": {
       "file_path": "documentation/homeextensions/homeaccessorytextfieldsetting/label.md",
-      "hash": "630e7663e3893b8755a372f0cf1fe7b0cb67d271b787a8b9bf8d2dac18a0dc3e"
+      "hash": "af3db552e124850652b7dcdf35afd67f6913091a5ffeb246792684ea518dca4c"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessorytextfieldsetting/projectedvalue": {
       "file_path": "documentation/homeextensions/homeaccessorytextfieldsetting/projectedvalue.md",
-      "hash": "6bd6531e85d3c83bd69594ba5550a89dae13771569d8285b2b293cb5abe207c7"
+      "hash": "29250781aff4abe9187844a546061102dff2a43a21cdb6b96d7c238e2c92473b"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessorytextfieldsetting/wrappedvalue": {
       "file_path": "documentation/homeextensions/homeaccessorytextfieldsetting/wrappedvalue.md",
-      "hash": "6aaf9f5a17e7d3394ec2b12ac7a8bcacc2f3b0be3385078647bb7d76c21fa64d"
+      "hash": "a89ebb2a4a5b43e7f6e7b955cd49f3d2aebb6328d495bc78cde739c45fe7cc4b"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessorytogglesetting": {
       "file_path": "documentation/homeextensions/homeaccessorytogglesetting.md",
-      "hash": "f56d859c3a623952670ed1c971ebb89ff21e52518dc07826f1e67b6caba1e825"
+      "hash": "fd7d3ff7985a489ff03a73599439f44ccb2cc17a55a1680ccd39b0c83224f325"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessorytogglesetting/id": {
       "file_path": "documentation/homeextensions/homeaccessorytogglesetting/id.md",
-      "hash": "1ea6d8b7ce6fd5434301770bb88406d0241f2861800ebe7f670b982aa7638ae2"
+      "hash": "ba85945030db9908d4fb6de1b6ff8a3cafb0352d760ee353c2d614bbdce8d2cc"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessorytogglesetting/init(id:label:isenabled:defaultvalue:currentvalue:onlabel:offlabel:)": {
       "file_path": "documentation/homeextensions/homeaccessorytogglesetting/init(id,label,isenabled,defaultvalue,currentvalue,onlabel,offlabel).md",
-      "hash": "4a349f02e47281de56d297a3825c56a3b87856baf81badeb313ac36feb35e3fe"
+      "hash": "c1f8901dde0705f7b8c277dc75e2746c3850ae9005ae4e8a0605c15d76585ff2"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessorytogglesetting/isenabled": {
       "file_path": "documentation/homeextensions/homeaccessorytogglesetting/isenabled.md",
-      "hash": "7213bc354c413485a7c91a8e7a620f861369bbbf3e4099cfa92b2a6bd934847f"
+      "hash": "9540b741839b40c69d6352170cc96cb5baeccea55e20d91749e6cf1fba5a8a48"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessorytogglesetting/ishidden": {
       "file_path": "documentation/homeextensions/homeaccessorytogglesetting/ishidden.md",
-      "hash": "79dd721a07294dcff1f37ee898382b103e9a9fbb1c5e58bdc30df8bd4e7af7b7"
+      "hash": "6273146619169b08b6e7a86beb2d462cbd6215c46e5c75f20018cc0951b23660"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessorytogglesetting/label": {
       "file_path": "documentation/homeextensions/homeaccessorytogglesetting/label.md",
-      "hash": "fbd690ff47d2046ba43b8c09449c1c11e6943434dc815d0dfa821fd7b35d8e31"
+      "hash": "0b94aca20f72b2edd751e2e2163a272574e38f8b1e30fb9b0495fc904e3f950c"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessorytogglesetting/projectedvalue": {
       "file_path": "documentation/homeextensions/homeaccessorytogglesetting/projectedvalue.md",
-      "hash": "75bccc09bb0d5dc46328e3ae45f96eff8cb9a3c8c25846e8bc0cf1d8d9e3772e"
+      "hash": "8208e98239d79cc30bb5cdd732e4ded245975b30412c52747db2f120afdb7807"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessorytogglesetting/wrappedvalue": {
       "file_path": "documentation/homeextensions/homeaccessorytogglesetting/wrappedvalue.md",
-      "hash": "630dff58918e845c82ce316bc5687da14471d5097e73f2d234cf6e93a5018520"
+      "hash": "921d91a94b66a5b7806a7ff0ca41c5482fdec34e46e7b63553f213fde676fe6c"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessorytroubleshooting": {
       "file_path": "documentation/homeextensions/homeaccessorytroubleshooting.md",
-      "hash": "d4fa8cdcab0e6456ef8a097d51d23969c31a74b293ae2eace6092cf7ad9dcd7f"
+      "hash": "3a1e85c42d91bfd69fb6bae0aca413279df5becff1186acf6be242525c5d64b6"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessorytroubleshooting/contactaccessorymanufacturerlink()": {
       "file_path": "documentation/homeextensions/homeaccessorytroubleshooting/contactaccessorymanufacturerlink().md",
-      "hash": "7f16d4960035991da142ee9ea2ad30dd33df5d39b753a6630bca560acdd6f1c1"
+      "hash": "2673efedeb1c0a7d7b7fb637b2121d36d218df5b444e96df8dab0f648f2ca6f2"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessorytroubleshooting/init(content:filter:)": {
       "file_path": "documentation/homeextensions/homeaccessorytroubleshooting/init(content,filter).md",
-      "hash": "1450289a3c619e4722c420540fbd329629fe2dc7a0143e8539f9c1b553244993"
+      "hash": "6ffdbe346d7fb62180f7e0a5248cdc8f16adbd3b55181caa42a13a83c4aa87b9"
     },
     "https://developer.apple.com/documentation/homeextensions/homeaccessorytroubleshooting/supportsaccessory": {
       "file_path": "documentation/homeextensions/homeaccessorytroubleshooting/supportsaccessory.md",
-      "hash": "0a7ec7ba9cc30fb815831b6d2ed37407855e214df2fb2f876bae34326400cbd2"
+      "hash": "748c21e1d15bf9bd0d61f7eb566d575c24bccbdbe97c04ea59d210f6e69d9f29"
     },
     "https://developer.apple.com/documentation/homeextensions/homecontent": {
       "file_path": "documentation/homeextensions/homecontent.md",
-      "hash": "d5d82ea8426bcd48cea2935079a595f6f36fb03d6c7e8b43d7700043131bf070"
+      "hash": "a4b63ff66320d5fc8382952b90efc3347f6e59e5af1cb54322e23693e5ab38f8"
     },
     "https://developer.apple.com/documentation/homeextensions/homecontentid": {
       "file_path": "documentation/homeextensions/homecontentid.md",
-      "hash": "c31288259518fb8a782f009cc5592f6ff4d349dd440fab995bfdeb45921bb64a"
+      "hash": "11445af684bd2f1d7bde4ea6ffcf603f21778355bbb27eeed20c98536e00ee09"
     },
     "https://developer.apple.com/documentation/homeextensions/homecontentid/description": {
       "file_path": "documentation/homeextensions/homecontentid/description.md",
-      "hash": "31b8407eb766e90e0679f5f58c5b6565a29576b9afceaf645b95848a73df6efe"
+      "hash": "797495a76a3b083a9a679f901681318c6a2eada9f45d06521633633b03598f51"
     },
     "https://developer.apple.com/documentation/homeextensions/homecontentid/init(_:)": {
       "file_path": "documentation/homeextensions/homecontentid/init(_).md",
-      "hash": "bf6cc040c91e57c419ee4f6a5fe9ef8a41be5dbb328f97536dbd1c98caaffdc2"
+      "hash": "ad7664ba43f1494835e351d133dc9d42bc7f72a5a8f6fa29138aac12f2d876e1"
     },
     "https://developer.apple.com/documentation/homeextensions/homecontentid/init(rawvalue:)": {
       "file_path": "documentation/homeextensions/homecontentid/init(rawvalue).md",
-      "hash": "edfdcde01d7123631e55ed039e48c136047b06735b3be3dcfc316208c3e345b5"
+      "hash": "289e40d81ba9a58d150f213be42eb3c05ed04bc1eda67342364d30a66a1130bc"
     },
     "https://developer.apple.com/documentation/homeextensions/homecontentid/init(stringliteral:)": {
       "file_path": "documentation/homeextensions/homecontentid/init(stringliteral).md",
-      "hash": "025d5a514dfd0002cf6bf136e186aa151ed3c2a1d1b45aed0b45cfe91366621b"
+      "hash": "dce79a5aaeed9e4c496a07b53add4844e5e00a18d9fcf75942f05b797b1f0acc"
     },
     "https://developer.apple.com/documentation/homeextensions/homecontentid/rawvalue": {
       "file_path": "documentation/homeextensions/homecontentid/rawvalue.md",
-      "hash": "9a5305c885665811ac22814982e0521635efd5ad91a96bbbdad63bac2b3fd2aa"
+      "hash": "092c9728f5e930fffff01d5c9e4be01290b2702b483305a8f37dc3d8edaecfef"
     },
     "https://developer.apple.com/documentation/homeextensions/homecontext": {
       "file_path": "documentation/homeextensions/homecontext.md",
-      "hash": "37f8053cd15b735d0004aa1147096f8ea9e2b97a7a0a09c9adee7a793727a996"
+      "hash": "1e4aec387edddd5f6ac1ccdc571402e98ab562c0488ab0c72d84c90efeeaa68b"
     },
     "https://developer.apple.com/documentation/homeextensions/homecontext/==(_:_:)": {
       "file_path": "documentation/homeextensions/homecontext/eqeq(_,_).md",
-      "hash": "4ed9d0b66563e10215ab9bd5796d49d6204f11a243e1bfe5d77406060e9eb5d2"
+      "hash": "e442efc6719af13e62dd1b04bfd2e830147a27d8ce6f4cde3d519e6e40b1a536"
     },
     "https://developer.apple.com/documentation/homeextensions/homecontext/accessory": {
       "file_path": "documentation/homeextensions/homecontext/accessory.md",
-      "hash": "2dfab72ef651ec12e911ddba0ffc54173956822694fb05aec95693a7d2d646c5"
+      "hash": "b482e92d3279c3a88ca95c06ddd5a39cef945ce32372061d8400b537875d2bad"
     },
     "https://developer.apple.com/documentation/homeextensions/homecontext/description": {
       "file_path": "documentation/homeextensions/homecontext/description.md",
-      "hash": "3bbf64581a497d852264ab40b40e0e125325eeae226446c8572fe42f58a1eb19"
+      "hash": "54e2fcf76bf637e562fa1597eadc837d06f4e41595a6ac956d6f01244ae60180"
     },
     "https://developer.apple.com/documentation/homeextensions/homecontext/dismiss()": {
       "file_path": "documentation/homeextensions/homecontext/dismiss().md",
-      "hash": "51bbd27c065b2d939f2d0443b63da14c797a1bb94ed2dd312cec1656d9761b84"
+      "hash": "61980c11c663e67ab438062e817d738b0433e80e6cc6115c57d63ad0f1dffd3e"
     },
     "https://developer.apple.com/documentation/homeextensions/homecontext/home": {
       "file_path": "documentation/homeextensions/homecontext/home.md",
-      "hash": "20abd98ae038052fe3db642e6dff567d8de51c1d6422993b91e57a6cad1718a9"
+      "hash": "2f80b44433d85b289fbd6d91b536b8f61fe72194543e64378affd701add0c07a"
     },
     "https://developer.apple.com/documentation/homeextensions/homecontext/metadata": {
       "file_path": "documentation/homeextensions/homecontext/metadata.md",
-      "hash": "3d4a3c42ad3295677abd270cb6a49c80ce36145539d2d0b456af47578e0feadc"
+      "hash": "2c90a5965fb32d4df1236798d9cf98d47870fdcabec2432af789928f2f1b6692"
     },
     "https://developer.apple.com/documentation/homeextensions/homecontext/metadatakey": {
       "file_path": "documentation/homeextensions/homecontext/metadatakey.md",
-      "hash": "625e5610b2d6d025090464847198707a70a2ca0a5c028ec3770823fa8664b02c"
+      "hash": "d49a9f188e32f03676e64e5454618c23eb28b5778b63263f3bc35589a8320a2c"
     },
     "https://developer.apple.com/documentation/homeextensions/homecontext/metadatakey/accessoryerrorcode": {
       "file_path": "documentation/homeextensions/homecontext/metadatakey/accessoryerrorcode.md",
-      "hash": "04eb47f4d23f06069f5b591380b4dd95437e72cb3833426fcea704f9f8c5c6b0"
+      "hash": "2cd8b12d6ee9e92cfeec1c3b19d2c45f4070ffb96cdab3976ed8afec2fe63802"
     },
     "https://developer.apple.com/documentation/homeextensions/homecontext/metadatakey/accessoryerrordetails": {
       "file_path": "documentation/homeextensions/homecontext/metadatakey/accessoryerrordetails.md",
-      "hash": "3a8fe077265b5ee6987fe4fc8cafad7b323ae5db75e4425e12d1777ff045fe78"
+      "hash": "c9a595e4d2953cc70bb660ab54d37b4859150395518d8c0a99be6d07900be367"
     },
     "https://developer.apple.com/documentation/homeextensions/homecontext/metadatakey/helpguidecontentid": {
       "file_path": "documentation/homeextensions/homecontext/metadatakey/helpguidecontentid.md",
-      "hash": "19c4b60c2d73da3c36b48a1da558a190aa6aaa0e30d8715e6a7a96dd466333f2"
+      "hash": "0c9f5e966179a8e96d60f520b4011f38a3b7ac3072c27b9e41e401163d02bdd1"
     },
     "https://developer.apple.com/documentation/homeextensions/homecontext/navigator": {
       "file_path": "documentation/homeextensions/homecontext/navigator.md",
-      "hash": "0b76b0cebab3f12bb7459c213327fce8580bd18603643ff4361adc1044585af2"
+      "hash": "7ce06292b8ee490a3210973b6cf31ca9ef66c2e7ad1ea32791f17619c0d16b3e"
     },
     "https://developer.apple.com/documentation/homeextensions/homecontext/reportconfigurationcomplete()": {
       "file_path": "documentation/homeextensions/homecontext/reportconfigurationcomplete().md",
-      "hash": "d9b0c89cf0a6a3b2790b7f87ca21bdf6e10fed443c82592e013a08af989bc22b"
+      "hash": "3fac08985b19d2698c8d83c922078bca30e058c7a44a79f8d175caf262a43f84"
     },
     "https://developer.apple.com/documentation/homeextensions/homeextension": {
       "file_path": "documentation/homeextensions/homeextension.md",
-      "hash": "43ad643f9d0be544701c84a15b10ee1d8067feb4e274ec17684b89411bbc32c2"
+      "hash": "ae286efb0e677c542eed12c7764e3bd3b3d9767de1b7b73c541fb548b5c9fa01"
     },
     "https://developer.apple.com/documentation/homeextensions/homeextension/body": {
       "file_path": "documentation/homeextensions/homeextension/body.md",
-      "hash": "873866f44268bd29ebb1fab3bb59b56cd94ff4521f3357b8b3b36d51de39f826"
+      "hash": "bc6bffaff71236d231e7256ef2aedb5d54653267ea39c2374519844ccca9fca5"
     },
     "https://developer.apple.com/documentation/homeextensions/homeextension/content": {
       "file_path": "documentation/homeextensions/homeextension/content.md",
-      "hash": "db79ca77e09fe5a5f0ae5fa2e7a5e0cf7f43021981f53fd5aab7e796eb86c07c"
+      "hash": "0ab4090fd80eeeb55d7f4177f4e038a72820a356c8ab57febf1db6928ca40b34"
     },
     "https://developer.apple.com/documentation/homeextensions/homeextension/init()": {
       "file_path": "documentation/homeextensions/homeextension/init().md",
-      "hash": "f63f73606c25b3f6f2b318b881f42283571c7e447c940c67589db72c5f2796a4"
+      "hash": "88fe69268761fe2e4d6518a0d4b7cd08582dc5aa4542cf49e968c44199feef65"
     },
     "https://developer.apple.com/documentation/homeextensions/homeextension/main()": {
       "file_path": "documentation/homeextensions/homeextension/main().md",
-      "hash": "c7fd2cf8898530c54eb60fb0374b9083a6f27c6b91caa68f580dabf0a170ac6b"
+      "hash": "012dc40cc2675b202b1a09fde5060f934f820c3a508aee2a201297251cdb97b4"
     },
     "https://developer.apple.com/documentation/homeextensions/homenavigator": {
       "file_path": "documentation/homeextensions/homenavigator.md",
-      "hash": "b17b7d999df15ab218d72c976a8645e3ff2f40b7fb34069118c1ff93a8686c88"
+      "hash": "e89ae8eb2acc80b9d44b037eb047bfda5fa675f691e710dfd1cd976f9f39e9b5"
     },
     "https://developer.apple.com/documentation/homeextensions/homenavigator/push(_:title:)": {
       "file_path": "documentation/homeextensions/homenavigator/push(_,title).md",
-      "hash": "1d93da877aaa2c590c6aaca66e8980c9510281a1f4032e2f7006c803343f46c7"
+      "hash": "b804de716b7774772b402c7c2ea1781f6c929403f3e7f94ca248a18c6c8abc09"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions.json": {
       "file_path": "documentation/homeextensions/homeextensions.md",
-      "hash": "cd9ca101042ed9d623417e05923864a1f7bc6a2a4e9a853f912f383cdbc66ffe"
+      "hash": "846923635605f956303fef435190b346f7c8cd519b715fe36f9f48d61b1537a2"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessoryconfiguration.json": {
       "file_path": "documentation/homeextensions/homeaccessoryconfiguration.md",
-      "hash": "17c0f2b75ce2378e771175b43f9da5ec41ff2d8840c50b3058cee3d2c606ad69"
+      "hash": "3bf8d2fc7f851127a3e746eebba7ae4f9035dac5d004d65141425a77490aa6f5"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessoryconfiguration/hidesnavigationtitleinlandscape(_:).json": {
       "file_path": "documentation/homeextensions/homeaccessoryconfiguration/hidesnavigationtitleinlandscape(_).md",
-      "hash": "775c63a4793a11af8929285060bf09f97536b0272132fb7e78a7130629843c5d"
+      "hash": "65e30e9da45a1382fb40905c240012c049425940ffa01116b27850e8c9656dab"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessoryconfiguration/init(id:content:filter:).json": {
       "file_path": "documentation/homeextensions/homeaccessoryconfiguration/init(id,content,filter).md",
-      "hash": "b17b4cd4238c9de344460061a4d78a2a94d5c37f6efe33100e92198f39a0a365"
+      "hash": "8b6573786d8d51842f961fdfa7df5e4e4aafb50d4adc2d6bc53cb5bbd37abc20"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessoryconfiguration/supportsaccessory.json": {
       "file_path": "documentation/homeextensions/homeaccessoryconfiguration/supportsaccessory.md",
-      "hash": "f3f23b5570e01ff91def58afe6465499909f674278192be9e333bb60b3be0cb1"
+      "hash": "ae102c23150f9d13b3c301d6053f24c341dbfd46350c8bb35518fac3ac39946f"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessoryenumsetting.json": {
       "file_path": "documentation/homeextensions/homeaccessoryenumsetting.md",
-      "hash": "11c710a1884277430b7dc7af8a0a31424348127e8c77380d700620249a90e1bc"
+      "hash": "2373ea5eb2e3ccecea8ff2986f8b4d0e99cac85c830b33e142403e44555a0e03"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessoryenumsetting/id.json": {
       "file_path": "documentation/homeextensions/homeaccessoryenumsetting/id.md",
-      "hash": "6f818f412226a8da6e8092c69e4236658d93822459d171bce0a8e99becc65847"
+      "hash": "1cd152a0d8a68167b748389767f70cd9273838e423148e419f3ab062083f919d"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessoryenumsetting/init(id:label:isenabled:defaultvalue:currentvalue:style:).json": {
       "file_path": "documentation/homeextensions/homeaccessoryenumsetting/init(id,label,isenabled,defaultvalue,currentvalue,style).md",
-      "hash": "9d6ad614d3f0b596ad17b699d7ba35d7346eb8aa0564571c7c82de0fd6e5c147"
+      "hash": "d86420f3f6775f818f8f5e25c8c039e1ec6a4505fe1b959373b202b02598b92b"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessoryenumsetting/isenabled.json": {
       "file_path": "documentation/homeextensions/homeaccessoryenumsetting/isenabled.md",
-      "hash": "dd77b3e945d1a1bcc02f84a6722074c7c0792ffd4c8742fdf0dafdf380b8c0f7"
+      "hash": "9367cc26df1b760384239ab6a57f02d220313d74d39c7091a0ebe28d5bc1552e"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessoryenumsetting/ishidden.json": {
       "file_path": "documentation/homeextensions/homeaccessoryenumsetting/ishidden.md",
-      "hash": "d3b2f23849a3577cba751671e48fd1437260ef0e2c8041bd1a7c3514ea0281ef"
+      "hash": "45feafa242ee597d8fe94d3f35c0c263aa885c2703df76462d4ea41941b5455a"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessoryenumsetting/label.json": {
       "file_path": "documentation/homeextensions/homeaccessoryenumsetting/label.md",
-      "hash": "90b42938881b25050d6bef30416a508426e28e859e859304f2be2b30765df5a7"
+      "hash": "b121ba1b1bf91084e97c3597ef5c8b305b7c1460d2cb2c53d92ce9627300eca5"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessoryenumsetting/projectedvalue.json": {
       "file_path": "documentation/homeextensions/homeaccessoryenumsetting/projectedvalue.md",
-      "hash": "e7c98629433675b769cec14e159389fba55a18ba38b8dbd50ca674597acefc93"
+      "hash": "4bf2a7728a79055f99d18a2c6e2fd6a12d662850e7fe9f133f6b217cc6fd3aa7"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessoryenumsetting/selectedvalues.json": {
       "file_path": "documentation/homeextensions/homeaccessoryenumsetting/selectedvalues.md",
-      "hash": "246e73ed5dab5dcb7298bf2e19d5c4d728d865afb93d00cc633109d44c8eef49"
+      "hash": "9b224b7d88ad8a9dcc290085be6473a19f1ca962803da6dcceb4d845fc72be84"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessoryenumsetting/selectionstyle.json": {
       "file_path": "documentation/homeextensions/homeaccessoryenumsetting/selectionstyle.md",
-      "hash": "2b68a7afa386f276e2ae0d14cd3062d4f9fe96774c6f950491e37daea4cddc0d"
+      "hash": "3fa864a4b9cd83f0c943e7bbde5e8c0c2aabd7ee051c3c71cc9e998c16ac35a4"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessoryenumsetting/selectionstyle/description.json": {
       "file_path": "documentation/homeextensions/homeaccessoryenumsetting/selectionstyle/description.md",
-      "hash": "8655d8cfb3883002385fbe4b454d7b33371945080517f653e90881ebf2c04a0c"
+      "hash": "caeb4cf3ce235e31a450a42db5a2112b3cd4b638ba84d436f35b6c789dca652b"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessoryenumsetting/selectionstyle/expanded.json": {
       "file_path": "documentation/homeextensions/homeaccessoryenumsetting/selectionstyle/expanded.md",
-      "hash": "aa2257e292519501875b02620fb00dd3490f6e59436078d017fc12c6f66def7b"
+      "hash": "4584b1a2ef15e97da8bfaaa2dfe4d498b9df99b53e4103f12820ef8bdba941cd"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessoryenumsetting/selectionstyle/inline.json": {
       "file_path": "documentation/homeextensions/homeaccessoryenumsetting/selectionstyle/inline.md",
-      "hash": "06e0744851241a932fb1c0f83258d44f534b838f196a53c7eb9af4f08ea41f2a"
+      "hash": "0ba0453dd1977e824a7ecdc2dfe05f19a440158e3bb770f213b9168eed7da5de"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessoryenumsetting/selectionstyle/navigation.json": {
       "file_path": "documentation/homeextensions/homeaccessoryenumsetting/selectionstyle/navigation.md",
-      "hash": "cd02ebc55845bf7d0e6eee423539fa451e3294b594c9f94f855484222f57c438"
+      "hash": "cb4f1b3803e9cf12dfab9cb0d8d25c103de27c91c5562ab072d452bf68507680"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessoryenumsetting/wrappedvalue.json": {
       "file_path": "documentation/homeextensions/homeaccessoryenumsetting/wrappedvalue.md",
-      "hash": "032c3de787e6493ef8de46bea0222db35614ddd765bfd99c651d1e6064884c70"
+      "hash": "17465c4df6d323e41e3644eedeb1892f42e8562b540ba2cfb8c67db78cbc4f1d"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessoryenumsettingconstant.json": {
       "file_path": "documentation/homeextensions/homeaccessoryenumsettingconstant.md",
-      "hash": "d7773d613ab3d2d2b41b3355788fb6e3c482e70b470959bbfb935639398865a0"
+      "hash": "2e592e95ae720d504221d35cafb996152006580c663b1886e547ec9e7eb9cbaf"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessoryenumsettingconstant/value.json": {
       "file_path": "documentation/homeextensions/homeaccessoryenumsettingconstant/value.md",
-      "hash": "41fb4bd652607a78fc82d775855d55c265ac2ca61ab67ed3bd73d495d48b09cb"
+      "hash": "8616ba10b7467c6a61c7d37953edc482195333dd8dbc4352879cbcb55a76c612"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessoryhelpguide.json": {
       "file_path": "documentation/homeextensions/homeaccessoryhelpguide.md",
-      "hash": "3c12f108ddf8d2a0b4b953906848aed9a18b668e6c96ab152ca49b221218d53a"
+      "hash": "f5600f99d442282e1a5f3bab18c739531bb64aaa3bcfd0ab4bfede05a91be572"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessoryhelpguide/contactaccessorymanufacturerlink().json": {
       "file_path": "documentation/homeextensions/homeaccessoryhelpguide/contactaccessorymanufacturerlink().md",
-      "hash": "e61f2d47837f302ac0109bb574fcfb2a57317e4e3973bb6760e5988a72edf177"
+      "hash": "773bf006bc97070902f6864d7a4685ccad43c3219344a3a8e116edb91ea2a06f"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessoryhelpguide/init(id:content:filter:).json": {
       "file_path": "documentation/homeextensions/homeaccessoryhelpguide/init(id,content,filter).md",
-      "hash": "5761c9ab093914e27c2ef72f690e41f03f43fb901c2d92291af9fa35c59c457f"
+      "hash": "0837d29ab9d8bb5ddec0cc589804401a87b0999db150b663104ac3576eac4c36"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessoryhelpguide/supportsaccessory.json": {
       "file_path": "documentation/homeextensions/homeaccessoryhelpguide/supportsaccessory.md",
-      "hash": "6386192b5b264540935e81214c1a2ef7be7540e436ebb0325bafa545cf2a8ebf"
+      "hash": "de12e706c582070ca19e5490e697440c7becd97cdb79b7fddaed897e8e4a77c1"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessoryinformationsetting.json": {
       "file_path": "documentation/homeextensions/homeaccessoryinformationsetting.md",
-      "hash": "a99958dbcf831cf33b6b5718b178d327355d5d43e61f6a395e8062cf3a05774e"
+      "hash": "2058d43f50865e21fd55b00ac3ebbafe8aef9e266f01136b517cbd0bb43aefba"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessoryinformationsetting/id.json": {
       "file_path": "documentation/homeextensions/homeaccessoryinformationsetting/id.md",
-      "hash": "bcb0d59c2f52014c7d0c50effcdcdeb9d1a58fe901a1b4443912fcac988cf71b"
+      "hash": "b7f21927f07d351047fd9f3987c2710c920c050bdbe60ed3a0476c1321015527"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessoryinformationsetting/init(id:label:value:).json": {
       "file_path": "documentation/homeextensions/homeaccessoryinformationsetting/init(id,label,value).md",
-      "hash": "2b4825c046f5f069187e3b37aa4bebf8ee986f5b27c8d6c512c5a272988c9001"
+      "hash": "86d982d1e6cf3e648926aca698b8a1a19714f641362134de7433de232d855255"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessoryinformationsetting/ishidden.json": {
       "file_path": "documentation/homeextensions/homeaccessoryinformationsetting/ishidden.md",
-      "hash": "1397cfe47b7228980bf9170faac274e7edb3537d7f704110a875d7a15973c910"
+      "hash": "6d53c8a4b1c70c84bcc0748d335944afb7cd2ccd0db079759d6b3ce583b9cd2d"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessoryinformationsetting/label.json": {
       "file_path": "documentation/homeextensions/homeaccessoryinformationsetting/label.md",
-      "hash": "bc5249caa139148b37b0354efbca9fb162657429f8da2dd7186423850ff2611e"
+      "hash": "35b0e788c7bd331496eca488c9b21ead93c2a5d04c552d8fdcbf39889d387c74"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessoryinformationsetting/projectedvalue.json": {
       "file_path": "documentation/homeextensions/homeaccessoryinformationsetting/projectedvalue.md",
-      "hash": "10f46183aa8b087a457b0fd85f69cd3693f17da18bd185495885b5a3b69024b7"
+      "hash": "b3971f733772c721c8cdcbf9fe6448e6d41a98f35f0b85174f010a31bfe82a9e"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessoryinformationsetting/wrappedvalue.json": {
       "file_path": "documentation/homeextensions/homeaccessoryinformationsetting/wrappedvalue.md",
-      "hash": "ed1ee2984e946d144f435792ed902588fa0d6c2b8781f02e9af6de1ebdc1383e"
+      "hash": "3fd46568481ce2f8eb4c14697b5087302835014ea38e3377d7983f158492b4e8"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessoryrangesetting.json": {
       "file_path": "documentation/homeextensions/homeaccessoryrangesetting.md",
-      "hash": "4eef334e522f54ca7e3f0925ab5fe13c6533f8834e0930327c2602f189555351"
+      "hash": "6802c530d8e19905a8ddb52e3f659bbc5e46ae1d8874898467bf162178722946"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessoryrangesetting/id.json": {
       "file_path": "documentation/homeextensions/homeaccessoryrangesetting/id.md",
-      "hash": "da84e38791fce65b19f93c1c89b2b332b7a2a03ddae19286cc7ffc458ab3716e"
+      "hash": "e7e571af4801487a1bb2167b5134c0386bf0fa937aaaee7b7c1a4470834dfbfb"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessoryrangesetting/init(id:label:isenabled:defaultvalue:currentvalue:lowerbound:upperbound:step:unit:valueformat:minimumvaluelabel:maximumvaluelabel:valuesuffix:decimalprecision:sliderstyle:).json": {
       "file_path": "documentation/homeextensions/homeaccessoryrangesetting/init(id,label,isenabled,defaultvalue,currentvalue,lowerbound,upperbound,step,unit,valueformat,minimumvaluelabel,maximumvaluelabel,valuesuffix,decimalprecision,sliderstyle).md",
-      "hash": "d8c79b2d10a9b2c13282a348162632a39f553145e46e40ed2dd4bf15ff825d26"
+      "hash": "7fcb53ee239b0f339f9ce0888063e203ba279f9680485e9a810de25b22ab476b"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessoryrangesetting/init(id:label:range:isenabled:defaultvalue:currentvalue:step:unit:valueformat:minimumvaluelabel:maximumvaluelabel:minimumvaluesystemimage:maximumvaluesystemimage:valuesuffix:decimalprecision:sliderstyle:).json": {
       "file_path": "documentation/homeextensions/homeaccessoryrangesetting/init(id,label,range,isenabled,defaultvalue,currentvalue,step,unit,valueformat,minimumvaluelabel,maximumvaluelabel,minimumvaluesystemimage,maximumvaluesystemimage,valuesuffix,decimalprecision,sliderstyle).md",
-      "hash": "95526022e7cab8beb8246a0f9dbbfd89d6b76e4d97729dd4f5bcad49624fa051"
+      "hash": "d72f252bc3a0932872b67416b5ba44e8d42637118714d9404f56287a726dc4e2"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessoryrangesetting/init(id:label:range:isenabled:defaultvalue:currentvalue:step:unit:valueformat:minimumvaluelabel:maximumvaluelabel:minimumvaluesystemimage:maximumvaluesystemimage:valuesuffix:decimalprecision:sliderstyle:ticklabelstyle:).json": {
       "file_path": "documentation/homeextensions/homeaccessoryrangesetting/init(id,label,range,isenabled,defaultvalue,currentvalue,step,unit,valueformat,minimumvaluelabel,maximumvaluelabel,minimumvaluesystemimage,maximumvaluesystemimage,valuesuffix,decimalprecision,sliderstyle,ticklabelstyle).md",
-      "hash": "188dab862d5c7e5c87428bf0727fed4fa8d909edbe4b126c6225035e72b22f4d"
+      "hash": "8938a61f05180d93cceeb5893f600bc3c1431da660fe1e4aa2110b66af9b704a"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessoryrangesetting/init(id:label:range:isenabled:defaultvalue:currentvalue:step:unit:valueformat:minimumvaluelabel:maximumvaluelabel:valuesuffix:decimalprecision:sliderstyle:).json": {
       "file_path": "documentation/homeextensions/homeaccessoryrangesetting/init(id,label,range,isenabled,defaultvalue,currentvalue,step,unit,valueformat,minimumvaluelabel,maximumvaluelabel,valuesuffix,decimalprecision,sliderstyle).md",
-      "hash": "58f8c31f616d7e21e5502ecf1ffdea26d141c61a079bc1e257b74797eb427229"
+      "hash": "3f93aa5191df9db27b936be95070ec2a9443bd281d6f5dbb6e3cc2f5e10e0ce9"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessoryrangesetting/isenabled.json": {
       "file_path": "documentation/homeextensions/homeaccessoryrangesetting/isenabled.md",
-      "hash": "3429bdcfb539935a096d15958e1bced005a7c364bcd1bc347ddc2878da60f942"
+      "hash": "edb6022b9b9799f9ec1788c09fa4445c83d5f3239b26a3682c734876eaeade87"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessoryrangesetting/ishidden.json": {
       "file_path": "documentation/homeextensions/homeaccessoryrangesetting/ishidden.md",
-      "hash": "976de566cc054d435f9270f82f19cdc7b87d2d34d7bff6af8cbe3f04bc42e75d"
+      "hash": "fc6944a14a0cb82915a6f45e02fac1b8307630a431179253534fda2ebc5c1e1c"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessoryrangesetting/label.json": {
       "file_path": "documentation/homeextensions/homeaccessoryrangesetting/label.md",
-      "hash": "8768a20386d5433fd62a33d05f7c8f6b6cececd5edd673f8617dd9218b699b6c"
+      "hash": "5ad223c1ca57bdda2c08f2966e1c8f883ef9f0908f5df7d0f3663157878b9dba"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessoryrangesetting/projectedvalue.json": {
       "file_path": "documentation/homeextensions/homeaccessoryrangesetting/projectedvalue.md",
-      "hash": "d485ee8fa4fc4ef49fb631840e1ca42efc7bc897b80f2f91d1a9e0be51b3dcac"
+      "hash": "c930d626491725b0ba07b9bae8517bf9672fa517331c5e1a4e9c5e170a9a00b1"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessoryrangesetting/sliderstyle.json": {
       "file_path": "documentation/homeextensions/homeaccessoryrangesetting/sliderstyle.md",
-      "hash": "627d7f214a9784b683a531f192424e11e5eea929cb0efccd5287718fba63937f"
+      "hash": "1ad06121a93b7a93ca3063cdc8e435d28347383516a690e79289b1ec2db3fde8"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessoryrangesetting/sliderstyle/continuous.json": {
       "file_path": "documentation/homeextensions/homeaccessoryrangesetting/sliderstyle/continuous.md",
-      "hash": "b92f1826050056f58fd4738d4a5ef8848f73e7e6446d56055cf44cf0138959b8"
+      "hash": "f1ccdc092d1c602472bacb598063e874a72c62ca839187c14de0e8015b75f273"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessoryrangesetting/sliderstyle/description.json": {
       "file_path": "documentation/homeextensions/homeaccessoryrangesetting/sliderstyle/description.md",
-      "hash": "51aa621d02d970abc1072027f89d6ab20a864b1e169fbf20b73e72658d95c4a3"
+      "hash": "b3b56a6f4d89b3a4868caed702603b41e224f20183b7a6000eefbfabe4d5b129"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessoryrangesetting/sliderstyle/stepped.json": {
       "file_path": "documentation/homeextensions/homeaccessoryrangesetting/sliderstyle/stepped.md",
-      "hash": "a19e4b28b70b6cac2666d572b0604b2f80f6abafa2f226b1debc0c6e577fea4e"
+      "hash": "4b74012c0283018752eea85a0373c8199e046afa368fea6c20d3f5fcf74dca2c"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessoryrangesetting/ticklabelstyle.json": {
       "file_path": "documentation/homeextensions/homeaccessoryrangesetting/ticklabelstyle.md",
-      "hash": "9bf4daab03eaa12c9564934b32e5b7e94f6045f14788b7f65c33e313459bf4f7"
+      "hash": "2f30a528827a46eceb732f2d12f5fd2c95799dd5eb58dd38a1724aabdb7b6060"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessoryrangesetting/ticklabelstyle/automatic.json": {
       "file_path": "documentation/homeextensions/homeaccessoryrangesetting/ticklabelstyle/automatic.md",
-      "hash": "b72a73cb406bb9a1ae4a7f955e7b03812cbbfd7f4d0fee4d42fa179428495c80"
+      "hash": "2b1a6cf09606b0c5881b08536aebd294ad4bca8cd17593f1a0dd60e271719dfb"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessoryrangesetting/ticklabelstyle/custom(_:).json": {
       "file_path": "documentation/homeextensions/homeaccessoryrangesetting/ticklabelstyle/custom(_).md",
-      "hash": "e718942e24521fb3a8784d339512d52383aedc153b5447575365a4d5d96b4521"
+      "hash": "a6692eac63e05200f3175ec155900116837750f90f8fdb51c463aa42d36c3565"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessoryrangesetting/ticklabelstyle/hidden.json": {
       "file_path": "documentation/homeextensions/homeaccessoryrangesetting/ticklabelstyle/hidden.md",
-      "hash": "2f44ecba6dd61244c695a0514da063105bb9f658fea406ed7eabc8b6746e9a4d"
+      "hash": "1493f10c5d7b3fc385269aac025ccfcf8704720fb4ddab05a0acec6356faade6"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessoryrangesetting/valueformat.json": {
       "file_path": "documentation/homeextensions/homeaccessoryrangesetting/valueformat.md",
-      "hash": "30e51275f069d094922fb32890d16710f3151fa95f012eefa69dab2054b9c02c"
+      "hash": "6a9c883afb685c90c72a5fbffddc4af9fab5c80616925a06e3e246a24a099920"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessoryrangesetting/valueformat/description.json": {
       "file_path": "documentation/homeextensions/homeaccessoryrangesetting/valueformat/description.md",
-      "hash": "62032626d0a9abac90949979fa87d0f238a5815a6fb049026941feea66cfacfc"
+      "hash": "1a0ff42213bc095361024b990076f86e053d53b1d36f726e2a80f95116f852a7"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessoryrangesetting/valueformat/numeric.json": {
       "file_path": "documentation/homeextensions/homeaccessoryrangesetting/valueformat/numeric.md",
-      "hash": "8de477008a31f94e9540822f2dfb1e4f2950fcec7929bb470fc0b3f6bdb8c949"
+      "hash": "691be7ba096d0e33837ff1f54bdcb6ffaefc8b1bdf97b50990ac917f9d3f6a42"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessoryrangesetting/valueformat/percentage.json": {
       "file_path": "documentation/homeextensions/homeaccessoryrangesetting/valueformat/percentage.md",
-      "hash": "c53f71141b9305d06cbd83605c627495938e06fdcae8f1726dfa4630960ccdc9"
+      "hash": "3d38cd62c9b203d9403cbb2c32f052db8dd94dff262f105e3b30c9c8c53e775e"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessoryrangesetting/valueformat/temperature.json": {
       "file_path": "documentation/homeextensions/homeaccessoryrangesetting/valueformat/temperature.md",
-      "hash": "c3b1bd66104285f6f4281b55b52e302d8041d93c4fe56d8e2a9c7165c8cfe3c7"
+      "hash": "e73d1d1023858daccb36d78f05f92b286332c56f5183f0fb3e3561e80cc868ce"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessoryrangesetting/wrappedvalue.json": {
       "file_path": "documentation/homeextensions/homeaccessoryrangesetting/wrappedvalue.md",
-      "hash": "07ed45d2e365380d1b2b637b57573389afa4707c3a48f25bad0028ba9b6f7ccf"
+      "hash": "80f3ffdce94d83b2a372992bace0b53046cc66a0a6e5a714dc11ba95f0415bd1"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessoryrangesettingdescriptor.json": {
       "file_path": "documentation/homeextensions/homeaccessoryrangesettingdescriptor.md",
-      "hash": "16b349e940222a9747a807610fa0158a3f164800a496c09a9e318b18bb5a5bce"
+      "hash": "fa844a6ec81d7ba05c9f22365d2fcfe2e482575160db5aedefb7a282b04d695d"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessoryrangesettingdescriptor/bound.json": {
       "file_path": "documentation/homeextensions/homeaccessoryrangesettingdescriptor/bound.md",
-      "hash": "06aa085290062a2cf22c3010c06de0bc9dc8fb7fb0273fef2641e46507766861"
+      "hash": "01a75d00aa5a446cb69a0db4f49edfeb25d02122bc47e1ac200b630e33085792"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessoryrangesettingdescriptor/rangelowerbound.json": {
       "file_path": "documentation/homeextensions/homeaccessoryrangesettingdescriptor/rangelowerbound.md",
-      "hash": "f9ea423124d2db6a62e0ed14647d15600b2d27a2d7280a021b4f31a102130a4f"
+      "hash": "960c625c537f8b0ad117d0832b11b1c960f54d7a933de640cda7e56917434f5a"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessoryrangesettingdescriptor/rangeupperbound.json": {
       "file_path": "documentation/homeextensions/homeaccessoryrangesettingdescriptor/rangeupperbound.md",
-      "hash": "d65ebef29c4debdcaa0bc4f9e3766d4f36f3766fc49875fbfe105c077b08b7df"
+      "hash": "29bdef94b5dba31b0d5d2c4ac3c96c85355652a2139617862d1f4ad48e833cce"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessorysetting.json": {
       "file_path": "documentation/homeextensions/homeaccessorysetting.md",
-      "hash": "1799a9ac06e8b8a29c1d1f2bd5e4bf6046a9c14260ee1cfd419e519377fe7c8c"
+      "hash": "641261261acb02acb81c95d572bd6f2a315164d719aa5ddd8f8f5cfa50963604"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessorysetting/id.json": {
       "file_path": "documentation/homeextensions/homeaccessorysetting/id.md",
-      "hash": "2107b70400997f8cf2b011a1e8b84ebdfd90f9147a05c5f733865b1780a65225"
+      "hash": "cb2babe052ffc95b7b86794f3d320a13033649303b9fc1e690e3c41be5d1b761"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessorysettinglabel.json": {
       "file_path": "documentation/homeextensions/homeaccessorysettinglabel.md",
-      "hash": "8b06ff5995d3a55581f73f425b034279ed0ee10b2182d9da2dd03d8abaffa3e4"
+      "hash": "c17863cd7aae022dd630c12edca6bfebc67ec3ec7d922754179332a4c9ee217f"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessorysettinglabel/detailedlabel.json": {
       "file_path": "documentation/homeextensions/homeaccessorysettinglabel/detailedlabel.md",
-      "hash": "ff21fb2b6172a89c0b4dc7fc5c0878bb951cfa60970188055756830e73322373"
+      "hash": "112a067e4901b4aecfb46cd58ef4b86d9fba98860e0bce2f77778c77ddd75ce9"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessorysettinglabel/expressiblebystringliteral-implementations.json": {
       "file_path": "documentation/homeextensions/homeaccessorysettinglabel/expressiblebystringliteral-implementations.md",
-      "hash": "564add8d647a68e5e74993815038ac1648e136152027fc164eb3cafe52698f4a"
+      "hash": "147b14d6f6ae8ff7f63320639d321f5a5584b5094f5949935b2a1e527a2f5729"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessorysettinglabel/init(_:detailedlabel:systemimage:).json": {
       "file_path": "documentation/homeextensions/homeaccessorysettinglabel/init(_,detailedlabel,systemimage).md",
-      "hash": "c9ebbd249183f2f9e310c6bdcc1802985fb9f9b0ed41cdc274ea74ebe6cfa1f5"
+      "hash": "cf037e374108efae65c8f00b01e38b1bb30ff8d3a2efe063ce95ba78a2dd4f08"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessorysettinglabel/init(stringliteral:).json": {
       "file_path": "documentation/homeextensions/homeaccessorysettinglabel/init(stringliteral).md",
-      "hash": "346f5b3a861bf5fe5428049158a20202f83c98e28366582c0534018d246b9e59"
+      "hash": "1ab418c80b96b40cd6537646697648ea01275c14d32125052e63735bc85c83d2"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessorysettinglabel/label.json": {
       "file_path": "documentation/homeextensions/homeaccessorysettinglabel/label.md",
-      "hash": "361315fde01893c218bd9955b970d008cbdb1fde1a9c885afa7d43c0ec56327f"
+      "hash": "626df96d064bcd0940d584797e3caa965a8c6dda77b5bdbb3f43d1e12311c43e"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessorysettings.json": {
       "file_path": "documentation/homeextensions/homeaccessorysettings.md",
-      "hash": "c2ff7c74aa79ffabd32d4735ccc263fa42c60645244aefe4b5d208167f0f11c2"
+      "hash": "8b23b711eb580119cc1449ee8d3f4251b8da6789a5d9b448e0d94e580a483559"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessorysettings/init(context:provider:filter:).json": {
       "file_path": "documentation/homeextensions/homeaccessorysettings/init(context,provider,filter).md",
-      "hash": "21ed73bc28b12bca6226ca8b28a2eb7e11121c60d9bfd6c625f6081382b542d3"
+      "hash": "d3bccfbb11f96c790106ec33a826baf4c65721b98d2c3e85d2c04bd1f005e1a9"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessorysettingscontainer.json": {
       "file_path": "documentation/homeextensions/homeaccessorysettingscontainer.md",
-      "hash": "32b6fdfb9c9c1dc46d25b00c588191b19fe99b13762682eb5cde8c42f9d62db0"
+      "hash": "25a895cfc1f50238cad9d764f71fe9a428f46d531baf7dcbbe28fab1d2562520"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessorysettingscontainer/availablesettings-2rw8h.json": {
       "file_path": "documentation/homeextensions/homeaccessorysettingscontainer/availablesettings-2rw8h.md",
-      "hash": "cc56c4d65d154df81c7ce95b177a4bb33b6c12873a7ccf84b65271183579f116"
+      "hash": "dd5178c5527b1821e8989e386001640a2fe68f2c5f4ddc477ed58209d9b6bf76"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessorysettingscontainer/availablesettings.json": {
       "file_path": "documentation/homeextensions/homeaccessorysettingscontainer/availablesettings.md",
-      "hash": "aa149009d1e7d11bde9ab06820c79a88ecc3092e3fa5da91b5eb0e81369545ad"
+      "hash": "5fc23cd071eb2a87aaebe2e3ee104f9f2d6343a3a1874b386274222eb6e8dcd8"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessorysettingscontext.json": {
       "file_path": "documentation/homeextensions/homeaccessorysettingscontext.md",
-      "hash": "3536b3979331e47102bf7a88df4da967c0df4cad7f5d2216ba2906184f23e5f5"
+      "hash": "8c30f901e2853612d67df0b7e2dd7bc87d070a1a422c7ef9b32a8c4b57d8a705"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessorysettingsprovider.json": {
       "file_path": "documentation/homeextensions/homeaccessorysettingsprovider.md",
-      "hash": "069fbf0f6750166cc3c2fbbb8821ebc42957d88de04b27c50f1ace67a0df8792"
+      "hash": "b498cb4e32fac25b18527422390c25fbfd5dec96d47f3ccc7ede425902f62f15"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessorysettingsprovider/container.json": {
       "file_path": "documentation/homeextensions/homeaccessorysettingsprovider/container.md",
-      "hash": "6281772053106711ae11648b06720ae04471526fe35acaaa62ef89cc70240dfa"
+      "hash": "26d0515e72b27120684f5d55bc121e08ce10fd93da039b5bb7432f9a08653f1d"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessorysettingsprovider/context.json": {
       "file_path": "documentation/homeextensions/homeaccessorysettingsprovider/context.md",
-      "hash": "72a22fd3511e04f2863332c522b239887f4e6aaa5487c78a8ab9df8c098db17c"
+      "hash": "dbd08d12c76b9bd360a21b45efedd09bd1ad199626ce874b046b40d152bf954f"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessorysettingsprovider/settings(context:for:).json": {
       "file_path": "documentation/homeextensions/homeaccessorysettingsprovider/settings(context,for).md",
-      "hash": "e4cdc0dd036c678f11da2d6c785a942a3120eabeaa44e9248d820a778fc44447"
+      "hash": "7d6898dbbb8e5740c832415d845ba77a17800d374fa26ba77e3ee61379b2a7bb"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessorysettingsprovider/settingsdidchange(changes:context:for:).json": {
       "file_path": "documentation/homeextensions/homeaccessorysettingsprovider/settingsdidchange(changes,context,for).md",
-      "hash": "55f825b7bace1e5e4ed3cd8517ca12dab4dfdddfb60668df161dc59d832bc4a3"
+      "hash": "54026c7fbbab677cb8026d06101cde5b6c96588039e72fba40a69345c32a63e2"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessorytextfieldsetting.json": {
       "file_path": "documentation/homeextensions/homeaccessorytextfieldsetting.md",
-      "hash": "136b84eabd7eacfd7ccf3ebbb8a3b4945d785da76db3d06d9de695be941500a9"
+      "hash": "defe887256e06feb0eff8e1ff8edfd6ba410e81c43945e4eeaac76f8b4a3ad97"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessorytextfieldsetting/id.json": {
       "file_path": "documentation/homeextensions/homeaccessorytextfieldsetting/id.md",
-      "hash": "a99a0a619e316b8dcbf47ab1b2a48ad0fb16498a27a5b44f416f7c077506047c"
+      "hash": "1474665dd946444488acacf3bdea7f7524242211d667ee200fa62a912bf52a6c"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessorytextfieldsetting/init(id:label:isenabled:defaultvalue:currentvalue:placeholder:).json": {
       "file_path": "documentation/homeextensions/homeaccessorytextfieldsetting/init(id,label,isenabled,defaultvalue,currentvalue,placeholder).md",
-      "hash": "9f85c8bf08fdb01324c00b2fb92a1b840b90410e5fe7b94044004ccea7b09c3c"
+      "hash": "27e16d2830f2efd693e39a95b7433a7d704f90758ba1988d8613f4797a24894b"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessorytextfieldsetting/isenabled.json": {
       "file_path": "documentation/homeextensions/homeaccessorytextfieldsetting/isenabled.md",
-      "hash": "38f02ba88f6870831b7a66b263e23969f445ca89640d8baae643e78230ad575f"
+      "hash": "21456b300c3b55874999db6059812b7de575e7d02780797fae7d0b0d38c3d813"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessorytextfieldsetting/ishidden.json": {
       "file_path": "documentation/homeextensions/homeaccessorytextfieldsetting/ishidden.md",
-      "hash": "4e1e42ec336af45172385e3af2a4783998a39d8553c936fea36373e3a44bc679"
+      "hash": "70fef62c4c441917d5619d4d54c06af20b8895909e114706df75e60f40d6f47e"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessorytextfieldsetting/label.json": {
       "file_path": "documentation/homeextensions/homeaccessorytextfieldsetting/label.md",
-      "hash": "630e7663e3893b8755a372f0cf1fe7b0cb67d271b787a8b9bf8d2dac18a0dc3e"
+      "hash": "af3db552e124850652b7dcdf35afd67f6913091a5ffeb246792684ea518dca4c"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessorytextfieldsetting/projectedvalue.json": {
       "file_path": "documentation/homeextensions/homeaccessorytextfieldsetting/projectedvalue.md",
-      "hash": "6bd6531e85d3c83bd69594ba5550a89dae13771569d8285b2b293cb5abe207c7"
+      "hash": "29250781aff4abe9187844a546061102dff2a43a21cdb6b96d7c238e2c92473b"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessorytextfieldsetting/wrappedvalue.json": {
       "file_path": "documentation/homeextensions/homeaccessorytextfieldsetting/wrappedvalue.md",
-      "hash": "6aaf9f5a17e7d3394ec2b12ac7a8bcacc2f3b0be3385078647bb7d76c21fa64d"
+      "hash": "a89ebb2a4a5b43e7f6e7b955cd49f3d2aebb6328d495bc78cde739c45fe7cc4b"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessorytogglesetting.json": {
       "file_path": "documentation/homeextensions/homeaccessorytogglesetting.md",
-      "hash": "f56d859c3a623952670ed1c971ebb89ff21e52518dc07826f1e67b6caba1e825"
+      "hash": "fd7d3ff7985a489ff03a73599439f44ccb2cc17a55a1680ccd39b0c83224f325"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessorytogglesetting/id.json": {
       "file_path": "documentation/homeextensions/homeaccessorytogglesetting/id.md",
-      "hash": "1ea6d8b7ce6fd5434301770bb88406d0241f2861800ebe7f670b982aa7638ae2"
+      "hash": "ba85945030db9908d4fb6de1b6ff8a3cafb0352d760ee353c2d614bbdce8d2cc"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessorytogglesetting/init(id:label:isenabled:defaultvalue:currentvalue:onlabel:offlabel:).json": {
       "file_path": "documentation/homeextensions/homeaccessorytogglesetting/init(id,label,isenabled,defaultvalue,currentvalue,onlabel,offlabel).md",
-      "hash": "4a349f02e47281de56d297a3825c56a3b87856baf81badeb313ac36feb35e3fe"
+      "hash": "c1f8901dde0705f7b8c277dc75e2746c3850ae9005ae4e8a0605c15d76585ff2"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessorytogglesetting/isenabled.json": {
       "file_path": "documentation/homeextensions/homeaccessorytogglesetting/isenabled.md",
-      "hash": "7213bc354c413485a7c91a8e7a620f861369bbbf3e4099cfa92b2a6bd934847f"
+      "hash": "9540b741839b40c69d6352170cc96cb5baeccea55e20d91749e6cf1fba5a8a48"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessorytogglesetting/ishidden.json": {
       "file_path": "documentation/homeextensions/homeaccessorytogglesetting/ishidden.md",
-      "hash": "79dd721a07294dcff1f37ee898382b103e9a9fbb1c5e58bdc30df8bd4e7af7b7"
+      "hash": "6273146619169b08b6e7a86beb2d462cbd6215c46e5c75f20018cc0951b23660"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessorytogglesetting/label.json": {
       "file_path": "documentation/homeextensions/homeaccessorytogglesetting/label.md",
-      "hash": "fbd690ff47d2046ba43b8c09449c1c11e6943434dc815d0dfa821fd7b35d8e31"
+      "hash": "0b94aca20f72b2edd751e2e2163a272574e38f8b1e30fb9b0495fc904e3f950c"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessorytogglesetting/projectedvalue.json": {
       "file_path": "documentation/homeextensions/homeaccessorytogglesetting/projectedvalue.md",
-      "hash": "75bccc09bb0d5dc46328e3ae45f96eff8cb9a3c8c25846e8bc0cf1d8d9e3772e"
+      "hash": "8208e98239d79cc30bb5cdd732e4ded245975b30412c52747db2f120afdb7807"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessorytogglesetting/wrappedvalue.json": {
       "file_path": "documentation/homeextensions/homeaccessorytogglesetting/wrappedvalue.md",
-      "hash": "630dff58918e845c82ce316bc5687da14471d5097e73f2d234cf6e93a5018520"
+      "hash": "921d91a94b66a5b7806a7ff0ca41c5482fdec34e46e7b63553f213fde676fe6c"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessorytroubleshooting.json": {
       "file_path": "documentation/homeextensions/homeaccessorytroubleshooting.md",
-      "hash": "d4fa8cdcab0e6456ef8a097d51d23969c31a74b293ae2eace6092cf7ad9dcd7f"
+      "hash": "3a1e85c42d91bfd69fb6bae0aca413279df5becff1186acf6be242525c5d64b6"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessorytroubleshooting/contactaccessorymanufacturerlink().json": {
       "file_path": "documentation/homeextensions/homeaccessorytroubleshooting/contactaccessorymanufacturerlink().md",
-      "hash": "7f16d4960035991da142ee9ea2ad30dd33df5d39b753a6630bca560acdd6f1c1"
+      "hash": "2673efedeb1c0a7d7b7fb637b2121d36d218df5b444e96df8dab0f648f2ca6f2"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessorytroubleshooting/init(content:filter:).json": {
       "file_path": "documentation/homeextensions/homeaccessorytroubleshooting/init(content,filter).md",
-      "hash": "1450289a3c619e4722c420540fbd329629fe2dc7a0143e8539f9c1b553244993"
+      "hash": "6ffdbe346d7fb62180f7e0a5248cdc8f16adbd3b55181caa42a13a83c4aa87b9"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeaccessorytroubleshooting/supportsaccessory.json": {
       "file_path": "documentation/homeextensions/homeaccessorytroubleshooting/supportsaccessory.md",
-      "hash": "0a7ec7ba9cc30fb815831b6d2ed37407855e214df2fb2f876bae34326400cbd2"
+      "hash": "748c21e1d15bf9bd0d61f7eb566d575c24bccbdbe97c04ea59d210f6e69d9f29"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homecontent.json": {
       "file_path": "documentation/homeextensions/homecontent.md",
-      "hash": "d5d82ea8426bcd48cea2935079a595f6f36fb03d6c7e8b43d7700043131bf070"
+      "hash": "a4b63ff66320d5fc8382952b90efc3347f6e59e5af1cb54322e23693e5ab38f8"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homecontentid.json": {
       "file_path": "documentation/homeextensions/homecontentid.md",
-      "hash": "c31288259518fb8a782f009cc5592f6ff4d349dd440fab995bfdeb45921bb64a"
+      "hash": "11445af684bd2f1d7bde4ea6ffcf603f21778355bbb27eeed20c98536e00ee09"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homecontentid/description.json": {
       "file_path": "documentation/homeextensions/homecontentid/description.md",
-      "hash": "31b8407eb766e90e0679f5f58c5b6565a29576b9afceaf645b95848a73df6efe"
+      "hash": "797495a76a3b083a9a679f901681318c6a2eada9f45d06521633633b03598f51"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homecontentid/init(_:).json": {
       "file_path": "documentation/homeextensions/homecontentid/init(_).md",
-      "hash": "bf6cc040c91e57c419ee4f6a5fe9ef8a41be5dbb328f97536dbd1c98caaffdc2"
+      "hash": "ad7664ba43f1494835e351d133dc9d42bc7f72a5a8f6fa29138aac12f2d876e1"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homecontentid/init(rawvalue:).json": {
       "file_path": "documentation/homeextensions/homecontentid/init(rawvalue).md",
-      "hash": "edfdcde01d7123631e55ed039e48c136047b06735b3be3dcfc316208c3e345b5"
+      "hash": "289e40d81ba9a58d150f213be42eb3c05ed04bc1eda67342364d30a66a1130bc"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homecontentid/init(stringliteral:).json": {
       "file_path": "documentation/homeextensions/homecontentid/init(stringliteral).md",
-      "hash": "025d5a514dfd0002cf6bf136e186aa151ed3c2a1d1b45aed0b45cfe91366621b"
+      "hash": "dce79a5aaeed9e4c496a07b53add4844e5e00a18d9fcf75942f05b797b1f0acc"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homecontentid/rawvalue.json": {
       "file_path": "documentation/homeextensions/homecontentid/rawvalue.md",
-      "hash": "9a5305c885665811ac22814982e0521635efd5ad91a96bbbdad63bac2b3fd2aa"
+      "hash": "092c9728f5e930fffff01d5c9e4be01290b2702b483305a8f37dc3d8edaecfef"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homecontext.json": {
       "file_path": "documentation/homeextensions/homecontext.md",
-      "hash": "37f8053cd15b735d0004aa1147096f8ea9e2b97a7a0a09c9adee7a793727a996"
+      "hash": "1e4aec387edddd5f6ac1ccdc571402e98ab562c0488ab0c72d84c90efeeaa68b"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homecontext/==(_:_:).json": {
       "file_path": "documentation/homeextensions/homecontext/eqeq(_,_).md",
-      "hash": "4ed9d0b66563e10215ab9bd5796d49d6204f11a243e1bfe5d77406060e9eb5d2"
+      "hash": "e442efc6719af13e62dd1b04bfd2e830147a27d8ce6f4cde3d519e6e40b1a536"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homecontext/accessory.json": {
       "file_path": "documentation/homeextensions/homecontext/accessory.md",
-      "hash": "2dfab72ef651ec12e911ddba0ffc54173956822694fb05aec95693a7d2d646c5"
+      "hash": "b482e92d3279c3a88ca95c06ddd5a39cef945ce32372061d8400b537875d2bad"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homecontext/description.json": {
       "file_path": "documentation/homeextensions/homecontext/description.md",
-      "hash": "3bbf64581a497d852264ab40b40e0e125325eeae226446c8572fe42f58a1eb19"
+      "hash": "54e2fcf76bf637e562fa1597eadc837d06f4e41595a6ac956d6f01244ae60180"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homecontext/dismiss().json": {
       "file_path": "documentation/homeextensions/homecontext/dismiss().md",
-      "hash": "51bbd27c065b2d939f2d0443b63da14c797a1bb94ed2dd312cec1656d9761b84"
+      "hash": "61980c11c663e67ab438062e817d738b0433e80e6cc6115c57d63ad0f1dffd3e"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homecontext/home.json": {
       "file_path": "documentation/homeextensions/homecontext/home.md",
-      "hash": "20abd98ae038052fe3db642e6dff567d8de51c1d6422993b91e57a6cad1718a9"
+      "hash": "2f80b44433d85b289fbd6d91b536b8f61fe72194543e64378affd701add0c07a"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homecontext/metadata.json": {
       "file_path": "documentation/homeextensions/homecontext/metadata.md",
-      "hash": "3d4a3c42ad3295677abd270cb6a49c80ce36145539d2d0b456af47578e0feadc"
+      "hash": "2c90a5965fb32d4df1236798d9cf98d47870fdcabec2432af789928f2f1b6692"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homecontext/metadatakey.json": {
       "file_path": "documentation/homeextensions/homecontext/metadatakey.md",
-      "hash": "625e5610b2d6d025090464847198707a70a2ca0a5c028ec3770823fa8664b02c"
+      "hash": "d49a9f188e32f03676e64e5454618c23eb28b5778b63263f3bc35589a8320a2c"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homecontext/metadatakey/accessoryerrorcode.json": {
       "file_path": "documentation/homeextensions/homecontext/metadatakey/accessoryerrorcode.md",
-      "hash": "04eb47f4d23f06069f5b591380b4dd95437e72cb3833426fcea704f9f8c5c6b0"
+      "hash": "2cd8b12d6ee9e92cfeec1c3b19d2c45f4070ffb96cdab3976ed8afec2fe63802"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homecontext/metadatakey/accessoryerrordetails.json": {
       "file_path": "documentation/homeextensions/homecontext/metadatakey/accessoryerrordetails.md",
-      "hash": "3a8fe077265b5ee6987fe4fc8cafad7b323ae5db75e4425e12d1777ff045fe78"
+      "hash": "c9a595e4d2953cc70bb660ab54d37b4859150395518d8c0a99be6d07900be367"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homecontext/metadatakey/helpguidecontentid.json": {
       "file_path": "documentation/homeextensions/homecontext/metadatakey/helpguidecontentid.md",
-      "hash": "19c4b60c2d73da3c36b48a1da558a190aa6aaa0e30d8715e6a7a96dd466333f2"
+      "hash": "0c9f5e966179a8e96d60f520b4011f38a3b7ac3072c27b9e41e401163d02bdd1"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homecontext/navigator.json": {
       "file_path": "documentation/homeextensions/homecontext/navigator.md",
-      "hash": "0b76b0cebab3f12bb7459c213327fce8580bd18603643ff4361adc1044585af2"
+      "hash": "7ce06292b8ee490a3210973b6cf31ca9ef66c2e7ad1ea32791f17619c0d16b3e"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homecontext/reportconfigurationcomplete().json": {
       "file_path": "documentation/homeextensions/homecontext/reportconfigurationcomplete().md",
-      "hash": "d9b0c89cf0a6a3b2790b7f87ca21bdf6e10fed443c82592e013a08af989bc22b"
+      "hash": "3fac08985b19d2698c8d83c922078bca30e058c7a44a79f8d175caf262a43f84"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeextension.json": {
       "file_path": "documentation/homeextensions/homeextension.md",
-      "hash": "43ad643f9d0be544701c84a15b10ee1d8067feb4e274ec17684b89411bbc32c2"
+      "hash": "ae286efb0e677c542eed12c7764e3bd3b3d9767de1b7b73c541fb548b5c9fa01"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeextension/body.json": {
       "file_path": "documentation/homeextensions/homeextension/body.md",
-      "hash": "873866f44268bd29ebb1fab3bb59b56cd94ff4521f3357b8b3b36d51de39f826"
+      "hash": "bc6bffaff71236d231e7256ef2aedb5d54653267ea39c2374519844ccca9fca5"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeextension/content.json": {
       "file_path": "documentation/homeextensions/homeextension/content.md",
-      "hash": "db79ca77e09fe5a5f0ae5fa2e7a5e0cf7f43021981f53fd5aab7e796eb86c07c"
+      "hash": "0ab4090fd80eeeb55d7f4177f4e038a72820a356c8ab57febf1db6928ca40b34"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeextension/init().json": {
       "file_path": "documentation/homeextensions/homeextension/init().md",
-      "hash": "f63f73606c25b3f6f2b318b881f42283571c7e447c940c67589db72c5f2796a4"
+      "hash": "88fe69268761fe2e4d6518a0d4b7cd08582dc5aa4542cf49e968c44199feef65"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homeextension/main().json": {
       "file_path": "documentation/homeextensions/homeextension/main().md",
-      "hash": "c7fd2cf8898530c54eb60fb0374b9083a6f27c6b91caa68f580dabf0a170ac6b"
+      "hash": "012dc40cc2675b202b1a09fde5060f934f820c3a508aee2a201297251cdb97b4"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homenavigator.json": {
       "file_path": "documentation/homeextensions/homenavigator.md",
-      "hash": "b17b7d999df15ab218d72c976a8645e3ff2f40b7fb34069118c1ff93a8686c88"
+      "hash": "e89ae8eb2acc80b9d44b037eb047bfda5fa675f691e710dfd1cd976f9f39e9b5"
     },
     "https://developer.apple.com/tutorials/data/documentation/homeextensions/homenavigator/push(_:title:).json": {
       "file_path": "documentation/homeextensions/homenavigator/push(_,title).md",
-      "hash": "1d93da877aaa2c590c6aaca66e8980c9510281a1f4032e2f7006c803343f46c7"
+      "hash": "b804de716b7774772b402c7c2ea1781f6c929403f3e7f94ca248a18c6c8abc09"
     }
   },
   "metadata": {

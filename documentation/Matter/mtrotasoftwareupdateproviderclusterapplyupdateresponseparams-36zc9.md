@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The response that the Apply Update Request command in the OTA Software Update Provider cluster returns, with an action and a delay time.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -27,6 +29,7 @@ class MTROTASoftwareUpdateProviderClusterApplyUpdateResponseParams
 
 ### Initializers
 - [init(responseValue: [String : Any]) throws](./mtrotasoftwareupdateproviderclusterapplyupdateresponseparams-36zc9/init%28responsevalue%29.md)
+  Creates an instance from a response-value dictionary.
 ### Instance Properties
 - [var action: NSNumber](./mtrotasoftwareupdateproviderclusterapplyupdateresponseparams-36zc9/action.md)
 - [var delayedActionTime: NSNumber](./mtrotasoftwareupdateproviderclusterapplyupdateresponseparams-36zc9/delayedactiontime.md)

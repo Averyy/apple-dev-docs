@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Change To Mode command in the Dishwasher Mode cluster, which changes the dishwasher’s mode.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+

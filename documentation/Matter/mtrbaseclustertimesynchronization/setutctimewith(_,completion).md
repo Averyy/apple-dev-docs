@@ -4,7 +4,7 @@
 **Kind**: method  
 **Role**: Instance Method
 
-Command SetUTCTime
+Sets the UTC time of the node.
 
 **Availability**:
 - iOS 18.4+
@@ -29,9 +29,10 @@ func setUTCTimeWith(_ params: MTRTimeSynchronizationClusterSetUTCTimeParams) asy
 - (void) setUTCTimeWithParams:(MTRTimeSynchronizationClusterSetUTCTimeParams *) params completion:(MTRStatusCompletion) completion;
 ```
 
-## Discussion
+## Parameters
 
-This command is used to set the UTC time of the node.
+- `params`: The parameters of the command, as an [`MTRTimeSynchronizationClusterSetUTCTimeParams`](../mtrtimesynchronizationclustersetutctimeparams-1ru2r.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

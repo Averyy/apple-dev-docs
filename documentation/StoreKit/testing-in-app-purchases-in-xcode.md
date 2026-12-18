@@ -7,6 +7,8 @@ Use locally configured product data to test and debug your Apple In-App Purchase
 
 ## Overview
 
+> ❗ **Important**:  Use StoreKit Testing in Xcode instead, see [Testing Apple In-App Purchases with StoreKit Testing in Xcode](./testing-in-app-purchases-with-storekit-testing-in-xcode.md).
+
 Testing your StoreKit implementation in Xcode ensures that your app behaves correctly when your customers perform various tasks associated with subscriptions and Apple In-App Purchase transactions. Be sure to test a variety of Apple In-App Purchase scenarios, such as receipt validation, promotional offers, interrupted purchases, introductory offers, subscription renewals, and purchase restoration.
 
 ### Perform basic setup

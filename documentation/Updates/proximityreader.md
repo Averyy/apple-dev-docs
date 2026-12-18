@@ -7,7 +7,7 @@ Learn about important changes to ProximityReader.
 
 ## Overview
 
-Browse notable changes in [ProximityReader](../ProximityReader/ProximityReader.md).
+Browse notable changes in [Proximity Reader](../ProximityReader/ProximityReader.md).
 
 ## June 2024
 

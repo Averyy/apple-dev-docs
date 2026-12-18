@@ -1,6 +1,6 @@
 # VASReadResult.ReadEntry.Status.unsupportedApplicationVersion
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Kind**: case  
 **Role**: Case
 

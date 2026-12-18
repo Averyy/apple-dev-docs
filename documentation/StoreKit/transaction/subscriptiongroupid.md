@@ -21,6 +21,12 @@ The identifier of the subscription group that the subscription belongs to.
 let subscriptionGroupID: String?
 ```
 
+## Mentions
+
+- [Merchandising subscription bundles in your app](../merchandising-bundles.md)
+- [Merchandising subscription suites in your app](../merchandising-suites.md)
+- [Testing a subscription bundle or suite in Xcode](../testing-a-subscription-bundle-or-suite-in-xcode.md)
+
 ## See Also
 
 ### Identifying the app and product

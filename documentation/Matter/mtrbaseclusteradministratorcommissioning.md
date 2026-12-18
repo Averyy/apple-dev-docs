@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+An interface for triggering a node to allow a new administrator to commission it.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -23,6 +25,10 @@ class MTRBaseClusterAdministratorCommissioning
 @interface MTRBaseClusterAdministratorCommissioning : MTRGenericBaseCluster
 ```
 
+## Overview
+
+Use this class to read the attributes of this cluster and send its commands to one endpoint of a node. Create an instance with [`init(device:endpointID:queue:)`](./mtrbaseclusteradministratorcommissioning/init%28device,endpointid,queue%29.md), passing the [`MTRBaseDevice`](./mtrbasedevice.md) that represents the node, the ID of the endpoint, and the queue on which the framework calls your completion handlers.
+
 ## Topics
 
 ### Initializers
@@ -31,8 +37,10 @@ class MTRBaseClusterAdministratorCommissioning
   For all instance methods (reads, writes, commands) that take a completion, the completion will be called on the provided queue.
 ### Instance Methods
 - [func openBasicCommissioningWindow(with: MTRAdministratorCommissioningClusterOpenBasicCommissioningWindowParams, completion: ((any Error)?) -> Void)](./mtrbaseclusteradministratorcommissioning/openbasiccommissioningwindow%28with,completion%29.md)
+  Instructs a node to enter commissioning mode using the basic commissioning method.
 - [func openBasicCommissioningWindow(with: MTRAdministratorCommissioningClusterOpenBasicCommissioningWindowParams, completionHandler: ((any Error)?) -> Void)](./mtrbaseclusteradministratorcommissioning/openbasiccommissioningwindow%28with,completionhandler%29.md)
 - [func openWindow(with: MTRAdministratorCommissioningClusterOpenCommissioningWindowParams, completion: ((any Error)?) -> Void)](./mtrbaseclusteradministratorcommissioning/openwindow%28with,completion%29.md)
+  Instructs a node to enter commissioning mode at the request of a current administrator.
 - [func openWindow(with: MTRAdministratorCommissioningClusterOpenCommissioningWindowParams, completionHandler: ((any Error)?) -> Void)](./mtrbaseclusteradministratorcommissioning/openwindow%28with,completionhandler%29.md)
 - [func readAttributeAcceptedCommandList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusteradministratorcommissioning/readattributeacceptedcommandlist%28completion%29.md)
 - [func readAttributeAcceptedCommandList(completionHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusteradministratorcommissioning/readattributeacceptedcommandlist%28completionhandler%29.md)
@@ -53,6 +61,7 @@ class MTRBaseClusterAdministratorCommissioning
 - [func revokeCommissioning(completion: ((any Error)?) -> Void)](./mtrbaseclusteradministratorcommissioning/revokecommissioning%28completion%29.md)
 - [func revokeCommissioning(completionHandler: ((any Error)?) -> Void)](./mtrbaseclusteradministratorcommissioning/revokecommissioning%28completionhandler%29.md)
 - [func revokeCommissioning(with: MTRAdministratorCommissioningClusterRevokeCommissioningParams?, completion: ((any Error)?) -> Void)](./mtrbaseclusteradministratorcommissioning/revokecommissioning%28with,completion%29.md)
+  Instructs a node to revoke any active commissioning window.
 - [func revokeCommissioning(with: MTRAdministratorCommissioningClusterRevokeCommissioningParams?, completionHandler: ((any Error)?) -> Void)](./mtrbaseclusteradministratorcommissioning/revokecommissioning%28with,completionhandler%29.md)
 - [func subscribeAttributeAcceptedCommandList(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusteradministratorcommissioning/subscribeattributeacceptedcommandlist%28with,subscriptionestablished,reporthandler%29.md)
 - [func subscribeAttributeAcceptedCommandList(withMinInterval: NSNumber, maxInterval: NSNumber, params: MTRSubscribeParams?, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusteradministratorcommissioning/subscribeattributeacceptedcommandlist%28withmininterval,maxinterval,params,subscriptionestablished,reporthandler%29.md)

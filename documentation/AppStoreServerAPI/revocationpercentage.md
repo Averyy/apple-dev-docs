@@ -44,7 +44,7 @@ The following table shows several examples of revocation percentages, and their 
 - [type revocationDate](./revocationdate.md)
   The UNIX time, in milliseconds, that the App Store refunded the transaction or revoked it from Family Sharing.
 - [type revocationReason](./revocationreason.md)
-  The reason for a refunded transaction.
+  The reason for a revoked transaction.
 - [type revocationType](./revocationtype.md)
   The type of the refund or revocation that applies to the transaction.
 

@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Test Enums Request command in the Unit Testing cluster, which sends a vendor ID and an enumeration value.
+
 **Availability**:
 - iOS 16.1+ - Deprecated in 16.4
 - iPadOS 16.1+ - Deprecated in 16.4

@@ -21,6 +21,12 @@ Gets the subscription status for a subscription group identifier.
 static func status(for groupID: String) async throws -> [Product.SubscriptionInfo.Status]
 ```
 
+## Mentions
+
+- [Merchandising subscription bundles in your app](../../merchandising-bundles.md)
+- [Merchandising subscription suites in your app](../../merchandising-suites.md)
+- [Testing a subscription bundle or suite in Xcode](../../testing-a-subscription-bundle-or-suite-in-xcode.md)
+
 ## Return Value
 
 An array of [`Product.SubscriptionInfo.Status`](./status-swift.struct.md). This array is empty if the customer has never subscribed to a product in this subscription group.

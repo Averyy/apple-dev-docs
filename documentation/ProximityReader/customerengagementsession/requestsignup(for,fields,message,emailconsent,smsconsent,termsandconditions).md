@@ -1,6 +1,6 @@
 # requestSignup(for:fields:message:emailConsent:smsConsent:termsAndConditions:)
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Kind**: method  
 **Role**: Instance Method
 
@@ -36,17 +36,7 @@ final func requestSignup(for purpose: CustomerEngagementSession.Purpose = .membe
 
 ## See Also
 
-### Requesting and getting customer information
-- [func requestCustomerInfo(for: CustomerEngagementSession.Purpose?, fields: [CustomerEngagementSession.Field], message: String?) async throws -> CustomerEngagement.CustomerInfo](./requestcustomerinfo%28for,fields,message%29.md)
-  Opens a form so that the customer can share the contact information.
-- [func requestAddress(for: CustomerEngagementSession.Purpose?, fields: [CustomerEngagementSession.Field], message: String?) async throws -> CustomerEngagement.Address](./requestaddress%28for,fields,message%29.md)
-  Opens a form so that the customer can share the postal address and additionally collect email address and phone number.
-- [func requestPayment(for: CustomerEngagement.ShoppingCartToken, using: PKPaymentRequest, delegate: any PKPaymentAuthorizationControllerDelegate) async throws -> Bool](./requestpayment%28for,using,delegate%29.md)
-  Opens a form so a customer can select a payment option.
-- [CustomerEngagementSession.Purpose](./purpose.md)
-  The purpose of a customer information request.
-- [CustomerEngagementSession.Field](./field.md)
-  The contact information field in a customer request form.
+### Requesting a sign-up
 - [CustomerEngagementSession.ConsentOption](./consentoption.md)
   An option on the sign-up form to receive promotional emails and text messages.
 

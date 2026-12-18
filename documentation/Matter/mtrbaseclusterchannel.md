@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+An interface for controlling the current channel on a device.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -23,6 +25,10 @@ class MTRBaseClusterChannel
 @interface MTRBaseClusterChannel : MTRGenericBaseCluster
 ```
 
+## Overview
+
+Use this class to read the attributes of this cluster and send its commands to one endpoint of a node. Create an instance with [`init(device:endpointID:queue:)`](./mtrbaseclusterchannel/init%28device,endpointid,queue%29.md), passing the [`MTRBaseDevice`](./mtrbasedevice.md) that represents the node, the ID of the endpoint, and the queue on which the framework calls your completion handlers.
+
 ## Topics
 
 ### Initializers
@@ -31,8 +37,10 @@ class MTRBaseClusterChannel
   For all instance methods (reads, writes, commands) that take a completion, the completion will be called on the provided queue.
 ### Instance Methods
 - [func change(with: MTRChannelClusterChangeChannelParams, completion: (MTRChannelClusterChangeChannelResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterchannel/change%28with,completion%29.md)
+  Changes the channel on the media player to the channel that exactly matches the specified value, ignoring case.
 - [func change(with: MTRChannelClusterChangeChannelParams, completionHandler: (MTRChannelClusterChangeChannelResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterchannel/change%28with,completionhandler%29.md)
 - [func changeByNumber(with: MTRChannelClusterChangeChannelByNumberParams, completion: ((any Error)?) -> Void)](./mtrbaseclusterchannel/changebynumber%28with,completion%29.md)
+  Changes the channel on the media player to the channel with the specified number in its channel list.
 - [func changeByNumber(with: MTRChannelClusterChangeChannelByNumberParams, completionHandler: ((any Error)?) -> Void)](./mtrbaseclusterchannel/changebynumber%28with,completionhandler%29.md)
 - [func readAttributeAcceptedCommandList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterchannel/readattributeacceptedcommandlist%28completion%29.md)
 - [func readAttributeAcceptedCommandList(completionHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterchannel/readattributeacceptedcommandlist%28completionhandler%29.md)
@@ -51,6 +59,7 @@ class MTRBaseClusterChannel
 - [func readAttributeLineup(completion: (MTRChannelClusterLineupInfoStruct?, (any Error)?) -> Void)](./mtrbaseclusterchannel/readattributelineup%28completion%29.md)
 - [func readAttributeLineup(completionHandler: (MTRChannelClusterLineupInfo?, (any Error)?) -> Void)](./mtrbaseclusterchannel/readattributelineup%28completionhandler%29.md)
 - [func skip(with: MTRChannelClusterSkipChannelParams, completion: ((any Error)?) -> Void)](./mtrbaseclusterchannel/skip%28with,completion%29.md)
+  Changes the channel by a given number of positions, wrapping at the ends of the channel list.
 - [func skip(with: MTRChannelClusterSkipChannelParams, completionHandler: ((any Error)?) -> Void)](./mtrbaseclusterchannel/skip%28with,completionhandler%29.md)
 - [func subscribeAttributeAcceptedCommandList(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterchannel/subscribeattributeacceptedcommandlist%28with,subscriptionestablished,reporthandler%29.md)
 - [func subscribeAttributeAcceptedCommandList(withMinInterval: NSNumber, maxInterval: NSNumber, params: MTRSubscribeParams?, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterchannel/subscribeattributeacceptedcommandlist%28withmininterval,maxinterval,params,subscriptionestablished,reporthandler%29.md)
@@ -69,12 +78,12 @@ class MTRBaseClusterChannel
 - [func subscribeAttributeLineup(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: (MTRChannelClusterLineupInfoStruct?, (any Error)?) -> Void)](./mtrbaseclusterchannel/subscribeattributelineup%28with,subscriptionestablished,reporthandler%29.md)
 - [func subscribeAttributeLineup(withMinInterval: NSNumber, maxInterval: NSNumber, params: MTRSubscribeParams?, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: (MTRChannelClusterLineupInfo?, (any Error)?) -> Void)](./mtrbaseclusterchannel/subscribeattributelineup%28withmininterval,maxinterval,params,subscriptionestablished,reporthandler%29.md)
 - [func cancelRecordProgram(with: MTRChannelClusterCancelRecordProgramParams, completion: ((any Error)?) -> Void)](./mtrbaseclusterchannel/cancelrecordprogram%28with,completion%29.md)
-  Command CancelRecordProgram
+  Cancels recording for a specific program or series.
 - [func getProgramGuide(completion: (MTRChannelClusterProgramGuideResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterchannel/getprogramguide%28completion%29.md)
 - [func getProgramGuide(with: MTRChannelClusterGetProgramGuideParams?, completion: (MTRChannelClusterProgramGuideResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterchannel/getprogramguide%28with,completion%29.md)
-  Command GetProgramGuide
+  Retrieves the program guide, using the parameters you provide as filters.
 - [func recordProgram(with: MTRChannelClusterRecordProgramParams, completion: ((any Error)?) -> Void)](./mtrbaseclusterchannel/recordprogram%28with,completion%29.md)
-  Command RecordProgram
+  Records a specific program or series when it goes live.
 ### Type Methods
 - [class func readAttributeAcceptedCommandList(withAttributeCache: MTRAttributeCacheContainer, endpoint: NSNumber, queue: dispatch_queue_t, completionHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterchannel/readattributeacceptedcommandlist%28withattributecache,endpoint,queue,completionhandler%29.md)
 - [class func readAttributeAcceptedCommandList(withClusterStateCache: MTRClusterStateCacheContainer, endpoint: NSNumber, queue: dispatch_queue_t, completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterchannel/readattributeacceptedcommandlist%28withclusterstatecache,endpoint,queue,completion%29.md)

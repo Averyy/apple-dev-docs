@@ -2630,7 +2630,7 @@
     },
     "https://developer.apple.com/documentation/vision/locating-and-displaying-recognized-text": {
       "file_path": "documentation/Vision/locating-and-displaying-recognized-text.md",
-      "hash": "f39934dc9ef89584bbdb9d940cce5effc82e7e899bd647250e508da3aa16f918"
+      "hash": "7b3519699d9b55a5a08524a18e145429004d74e027ce76d5675610f71d928c58"
     },
     "https://developer.apple.com/documentation/vision/normalizedcircle": {
       "file_path": "documentation/Vision/normalizedcircle.md",
@@ -10274,7 +10274,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/vision/locating-and-displaying-recognized-text.json": {
       "file_path": "documentation/Vision/locating-and-displaying-recognized-text.md",
-      "hash": "f39934dc9ef89584bbdb9d940cce5effc82e7e899bd647250e508da3aa16f918"
+      "hash": "7b3519699d9b55a5a08524a18e145429004d74e027ce76d5675610f71d928c58"
     },
     "https://developer.apple.com/tutorials/data/documentation/vision/normalizedcircle.json": {
       "file_path": "documentation/Vision/normalizedcircle.md",
@@ -15290,11 +15290,19 @@
     }
   },
   "metadata": {
-    "gone_links": [
-      "https://developer.apple.com/documentation/vision/vnrequest/2867238-results"
-    ],
     "render": {
       "version": 4
+    },
+    "text_links": {
+      "https://developer.apple.com/tutorials/data/documentation/vision/detecting-objects-in-still-images.json": [
+        "https://developer.apple.com/documentation/vision/vnrequest/2867238-results"
+      ],
+      "https://developer.apple.com/tutorials/data/documentation/vision/tracking-multiple-objects-or-rectangles-in-video.json": [
+        "https://developer.apple.com/documentation/vision/vnrequest/2867238-results"
+      ],
+      "https://developer.apple.com/tutorials/data/documentation/vision/tracking-the-user-s-face-in-real-time.json": [
+        "https://developer.apple.com/documentation/vision/vnrequest/2867238-results"
+      ]
     },
     "total_pages": 3822
   }

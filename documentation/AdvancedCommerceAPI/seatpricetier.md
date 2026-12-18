@@ -22,8 +22,6 @@ object SeatPriceTier
 
 ## Discussion
 
-> ❗ **Important**: Multiseat purchases are only available in the sandbox environment.
-
 The `seatPriceTiers` array of a [`SubscriptionCreateItem`](./subscriptioncreateitem.md), [`SubscriptionModifyChangeItem`](./subscriptionmodifychangeitem.md), or [`SubscriptionPriceChangeItem`](./subscriptionpricechangeitem.md) contains from one to five tiers. A single tier gives every seat the same price, for per-seat pricing. Two or more tiers give volume discount pricing, where the price per seat decreases as the number of seats increases.
 
 Follow these rules when you create the tiers:

@@ -24,6 +24,7 @@ static let didNotConsentToPriceIncrease: Product.SubscriptionInfo.RenewalInfo.Ex
 ## Mentions
 
 - [Managing Price Increases for Auto-Renewable Subscriptions](../../../../managing-price-increases-for-auto-renewable-subscriptions.md)
+- [Testing price increase consent in Xcode](../../../../testing-price-increase-consent-in-xcode.md)
 
 ## Discussion
 
@@ -40,6 +41,8 @@ For more information about subscription price increases that require customer co
   The auto-renewable subscription expired because of a billing error.
 - [static let productUnavailable: Product.SubscriptionInfo.RenewalInfo.ExpirationReason](./productunavailable.md)
   The auto-renewable subscription expired because the product was unavailable for purchase at the time of the renewal.
+- [static var unbundled: Product.SubscriptionInfo.RenewalInfo.ExpirationReason](./unbundled.md)
+  The subscription expired because the customer left the subscription bundle.
 - [static let unknown: Product.SubscriptionInfo.RenewalInfo.ExpirationReason](./unknown.md)
   The auto-renewable subscription expired for an unknown reason.
 

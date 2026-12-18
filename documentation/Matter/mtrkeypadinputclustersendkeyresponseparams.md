@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The response that the Send Key command in the Keypad Input cluster returns, which carries a status that indicates whether the device accepted the key.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -27,6 +29,7 @@ class MTRKeypadInputClusterSendKeyResponseParams
 
 ### Initializers
 - [init(responseValue: [String : Any]) throws](./mtrkeypadinputclustersendkeyresponseparams/init%28responsevalue%29.md)
+  Creates an instance from a response-value dictionary.
 ### Instance Properties
 - [var status: NSNumber](./mtrkeypadinputclustersendkeyresponseparams/status.md)
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrkeypadinputclustersendkeyresponseparams/timedinvoketimeoutms.md)

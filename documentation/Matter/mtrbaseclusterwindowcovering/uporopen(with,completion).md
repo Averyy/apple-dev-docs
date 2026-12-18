@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Opens the covering to its fully open position.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -26,6 +28,15 @@ func upOrOpen(with params: MTRWindowCoveringClusterUpOrOpenParams?) async throws
 ```objc
 - (void) upOrOpenWithParams:(MTRWindowCoveringClusterUpOrOpenParams *) params completion:(MTRStatusCompletion) completion;
 ```
+
+## Discussion
+
+The command moves the lift and tilt of the covering to their installed open limits.
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTRWindowCoveringClusterUpOrOpenParams`](../mtrwindowcoveringclusteruporopenparams.md) object. Pass `nil` if the command doesn’t require any properties from the parameter type.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

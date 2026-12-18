@@ -1,6 +1,6 @@
 # PaymentCardReaderSession
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Kind**: class  
 **Role**: Class
 
@@ -26,7 +26,7 @@ class PaymentCardReaderSession
 
 Use a `PaymentCardReaderSession` object to read payment and loyalty cards from a properly configured device. You don’t create this object directly. Instead, you obtain one by calling the [`prepare(using:)`](./paymentcardreader/prepare%28using%29.md) method of your [`PaymentCardReader`](./paymentcardreader.md) object, which returns a session after the successful configuration of the device.
 
-Maintain a strong reference to a session object for the duration of the card-reading process. You may use the same session object to perform multiple read operations, but you may perform only one read operation at a time from the device.
+Maintain a strong reference to a session object for the duration of the card-reading process. You can use the same session object to perform multiple read operations, but you can perform only one read operation at a time from the device.
 
 ## Topics
 
@@ -48,6 +48,9 @@ Maintain a strong reference to a session object for the duration of the card-rea
 ### Canceling the reading process
 - [func cancelRead() async throws -> Bool](./paymentcardreadersession/cancelread%28%29.md)
   Dismiss the sheet that prompts someone to present their card for reading.
+### Getting the OS deprecation date
+- [let currentOSVersionDeprecationDate: Date?](./paymentcardreadersession/currentosversiondeprecationdate.md)
+  The date when current OS version will be deprecated.
 ### Getting error information
 - [PaymentCardReaderSession.ReadError](./paymentcardreadersession/readerror.md)
   Errors that can occur during a card read.
@@ -64,9 +67,6 @@ Maintain a strong reference to a session object for the duration of the card-rea
   A unique identifier for this object.
 - [PaymentCardReaderSession.Event](./paymentcardreadersession/event.md)
   Optional events you can observe during the card-reading process.
-### Instance Properties
-- [let currentOSVersionDeprecationDate: Date?](./paymentcardreadersession/currentosversiondeprecationdate.md)
-  The date when current OS version will be deprecated.
 
 ## Relationships
 
@@ -78,11 +78,9 @@ Maintain a strong reference to a session object for the duration of the card-rea
 
 ## See Also
 
-### Payment card reader
-- [Setting up Tap to Pay on iPhone](./setting-up-the-entitlement-for-tap-to-pay-on-iphone.md)
-  Request and configure the required entitlement to support Tap to Pay on iPhone.
-- [Adding support for Tap to Pay on iPhone to your app](./adding-support-for-tap-to-pay-on-iphone-to-your-app.md)
-  Configure your app to use Tap to Pay on iPhone to read contactless payment cards.
+### Payment cards
+- [Payment cards](./payment-cards.md)
+  Accept contactless payments and read loyalty passes with Tap to Pay on iPhone.
 - [class PaymentCardReader](./paymentcardreader.md)
   An object you use to configure Tap to Pay on iPhone on the current device.
 

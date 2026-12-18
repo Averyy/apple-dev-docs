@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Down Or Close command in the Window Covering cluster, which moves the covering to its installed closed limits.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -22,6 +24,10 @@ class MTRWindowCoveringClusterDownOrCloseParams
 ```objc
 @interface MTRWindowCoveringClusterDownOrCloseParams : NSObject
 ```
+
+## Overview
+
+Pass an instance of this type to the [`downOrClose(with:completion:)`](./mtrbaseclusterwindowcovering/downorclose%28with,completion%29.md) method.
 
 ## Topics
 

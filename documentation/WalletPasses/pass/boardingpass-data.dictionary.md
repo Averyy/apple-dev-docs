@@ -19,7 +19,7 @@ object Pass.BoardingPass
 
 ## Mentions
 
-- [Creating an airline boarding pass using semantic tags](../creating-an-airline-boarding-pass-using-semantic-tags.md)
+- [Creating dynamic airline boarding passes by using semantic tags](../creating-dynamic-airline-boarding-passes-by-using-semantic-tags.md)
 
 ## Discussion
 
@@ -41,8 +41,8 @@ Use the boarding pass type for transit passes like airline boarding passes, trai
 ## See Also
 
 ### Boarding passes
-- [Creating an airline boarding pass using semantic tags](../creating-an-airline-boarding-pass-using-semantic-tags.md)
-  Update your semantic tags to provide live and interactive passenger information for boarding passes.
+- [Creating dynamic airline boarding passes by using semantic tags](../creating-dynamic-airline-boarding-passes-by-using-semantic-tags.md)
+  Provide live and interactive passenger information by adding machine-readable data to boarding passes.
 - [object SemanticTags](../semantictags.md)
   An object that contains machine-readable metadata the system uses to offer a pass and suggest related actions.
 - [object SemanticTagType](../semantictagtype.md)

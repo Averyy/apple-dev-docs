@@ -1,6 +1,6 @@
 # totalPrice
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Kind**: property  
 **Role**: Instance Property
 
@@ -19,7 +19,7 @@ var totalPrice: Decimal
 
 ## Discussion
 
-The [ProximityReader](../../../ProximityReader.md) framework formats the total price using the customer’s locale and currency symbol.
+The [Proximity Reader](../../../ProximityReader.md) framework formats the total price using the customer’s locale and currency symbol.
 
 
 ---

@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Request Commissioning Approval command in the Commissioner Control cluster, which requests approval to commission a node.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+

@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Step command in the Fan Control cluster, which speeds up or slows down the fan in steps.
+
 **Availability**:
 - iOS 17.6+
 - iPadOS 17.6+

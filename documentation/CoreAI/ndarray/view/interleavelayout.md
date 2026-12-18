@@ -23,6 +23,10 @@ var interleaveLayout: NDArray.InterleaveLayout? { get }
 
 Available when `Element` conforms to `BitwiseCopyable`.
 
+## Mentions
+
+- [Accessing multidimensional array data](../../accessing-multidimensional-array-data.md)
+
 ## Discussion
 
 See [`NDArray.InterleaveLayout`](../interleavelayout-swift.struct.md) for full documentation.

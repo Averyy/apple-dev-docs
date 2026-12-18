@@ -21,8 +21,6 @@ object SubscriptionPriceChangeItem
 
 ## Discussion
 
-> ❗ **Important**: Multiseat purchases are only available in the sandbox environment.
-
 To change the price of a subscription item that a customer buys as a multiseat purchase, provide the complete set of new [`SeatPriceTier`](./seatpricetier.md) objects in `seatPriceTiers` instead of a `price`; a request with a `price` fails with [`SeatPriceTiersRequiredError`](./seatpricetiersrequirederror.md). The new tiers replace all of the item’s existing tiers. A price change doesn’t change the number of seats.
 
 Whether the change is a price increase depends on the change to the total price of the group purchaser’s seats, and the usual rules for price changes apply. For more information, see [Handling subscription price changes](./handling-subscription-price-changes.md).

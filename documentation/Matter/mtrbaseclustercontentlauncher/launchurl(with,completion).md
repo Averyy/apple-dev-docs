@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Launches content from a specified URL.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -26,6 +28,11 @@ func launchURL(with params: MTRContentLauncherClusterLaunchURLParams) async thro
 ```objc
 - (void) launchURLWithParams:(MTRContentLauncherClusterLaunchURLParams *) params completion:(void (^)(MTRContentLauncherClusterLauncherResponseParams *data, NSError *error)) completion;
 ```
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTRContentLauncherClusterLaunchURLParams`](../mtrcontentlauncherclusterlaunchurlparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the handler receives a response, an [`MTRContentLauncherClusterLauncherResponseParams`](../mtrcontentlauncherclusterlauncherresponseparams.md) parameter.
 
 
 ---

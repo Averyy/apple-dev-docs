@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Speeds up or slows down the fan in steps, without requiring the client to know the fan speed.
+
 **Availability**:
 - iOS 17.6+
 - iPadOS 17.6+
@@ -26,6 +28,11 @@ func step(with params: MTRFanControlClusterStepParams) async throws
 ```objc
 - (void) stepWithParams:(MTRFanControlClusterStepParams *) params completion:(MTRStatusCompletion) completion;
 ```
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTRFanControlClusterStepParams`](../mtrfancontrolclusterstepparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

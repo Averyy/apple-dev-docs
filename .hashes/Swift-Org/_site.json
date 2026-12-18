@@ -12,6 +12,8 @@
       "Distributed",
       "docc",
       "EmbeddedSwift",
+      "FoundationEssentials",
+      "FoundationInternationalization",
       "Libraries",
       "MigrationGuide",
       "Observation",

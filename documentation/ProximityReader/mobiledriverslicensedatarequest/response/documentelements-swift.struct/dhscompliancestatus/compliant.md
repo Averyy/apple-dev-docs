@@ -1,6 +1,6 @@
 # MobileDriversLicenseDataRequest.Response.DocumentElements.DHSComplianceStatus.compliant
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Kind**: case  
 **Role**: Case
 

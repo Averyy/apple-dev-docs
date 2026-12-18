@@ -50,6 +50,8 @@ If your app uses model types other than neural networks, such as decision trees 
 - [Background Inference](../BundleResources/entitlements/com.apple.developer.background-tasks.continued-processing.inference.md)
   An entitlement that lets a background task run inference on the Neural Engine.
 ### Multidimensional arrays
+- [Accessing multidimensional array data](./accessing-multidimensional-array-data.md)
+  Read and write model inputs and outputs through views that match your memory layout.
 - [struct NDArray](./ndarray.md)
   A multidimensional array of scalar values used for model inference.
 - [struct NDArrayDescriptor](./ndarraydescriptor.md)

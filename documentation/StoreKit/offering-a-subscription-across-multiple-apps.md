@@ -7,6 +7,8 @@ Support a single auto-renewable subscription across multiple apps.
 
 ## Overview
 
+> ❗ **Important**:  Use a subscription suite to offer a single subscription across several of your apps. To adopt a subscription suite, see [Merchandising subscription suites in your app](./merchandising-suites.md). The App Store entitles the subscription in every app in the suite, so you don’t need the process that this article describes.
+
 You can offer customers auto-renewable subscription services that are accessible through multiple apps across one or more operating systems.
 
 To offer this functionality, your server must grant access to the subscription content across all apps, despite the user having purchased the subscription within a specific app. You can use a unified account management database along with server-side receipt validation to validate a user’s purchase and handle in-app transactions. By entitling subscription access from your server, you can provide users the ability to access your subscription across multiple apps.
@@ -15,7 +17,7 @@ To offer this functionality, your server must grant access to the subscription c
 
 To get started, use App Store Connect to create a separate and equivalent [auto-renewable subscription](https://help.apple.com/app-store-connect/#/dev06f89ce98) for each app that offers the multi-app subscription so that users can subscribe from any app. For design guidance, see [Human Interface Guidelines > Apple In-App Purchase](https://developer.apple.com/design/human-interface-guidelines/in-app-purchase/overview/introduction/).
 
-> 💡 **Tip**:  Use an [app bundle](https://help.apple.com/app-store-connect/#/dev96d99635a) to group apps that share auto-renewable subscriptions on the same platform in a single App Store product page. An app bundle enables customers to view and download apps in a single purchase.
+Use an [app bundle](https://help.apple.com/app-store-connect/#/dev96d99635a) to group apps on the same platform in a single App Store product page. An app bundle enables customers to view and download apps in a single purchase. An app bundle isn’t a subscription bundle; it groups apps on a single product page, whereas a subscription bundle is a single subscription product that groups auto-renewable subscriptions.
 
 The following image illustrates the steps for implementing a multi-app subscription:
 

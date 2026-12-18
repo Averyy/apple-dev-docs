@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Reset Counts command in the Thread Network Diagnostics cluster, which resets the cluster’s counts to zero.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

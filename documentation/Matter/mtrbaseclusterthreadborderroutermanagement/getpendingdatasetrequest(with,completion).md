@@ -4,7 +4,7 @@
 **Kind**: method  
 **Role**: Instance Method
 
-Command GetPendingDatasetRequest
+Requests the pending dataset of the border router’s Thread network.
 
 **Availability**:
 - iOS 18.4+
@@ -29,9 +29,10 @@ func pendingDatasetRequest(with params: MTRThreadBorderRouterManagementClusterGe
 - (void) getPendingDatasetRequestWithParams:(MTRThreadBorderRouterManagementClusterGetPendingDatasetRequestParams *) params completion:(void (^)(MTRThreadBorderRouterManagementClusterDatasetResponseParams *data, NSError *error)) completion;
 ```
 
-## Discussion
+## Parameters
 
-This command SHALL be used to request the pending dataset of the Thread network to which the border router is connected.
+- `params`: The parameters of the command, as an [`MTRThreadBorderRouterManagementClusterGetPendingDatasetRequestParams`](../mtrthreadborderroutermanagementclustergetpendingdatasetrequestparams.md) object. Pass `nil` if the command doesn’t require any properties from the parameter type.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the handler receives a response, an [`MTRThreadBorderRouterManagementClusterDatasetResponseParams`](../mtrthreadborderroutermanagementclusterdatasetresponseparams.md) parameter.
 
 
 ---

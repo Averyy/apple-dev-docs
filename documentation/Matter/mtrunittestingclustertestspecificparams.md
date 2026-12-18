@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Test Specific command in the Unit Testing cluster, a command without arguments that has a specific response.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+

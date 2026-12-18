@@ -30,6 +30,8 @@ Other reasons may include, for example, an accidental purchase.
 ### Revocation reasons
 - [static let developerIssue: Transaction.RevocationReason](./developerissue.md)
   The value that indicates a customer canceled the transaction due to an actual or perceived issue within your app.
+- [static var upgradedToBundle: Transaction.RevocationReason](./upgradedtobundle.md)
+  The value that indicates the App Store revoked the transaction because the customer upgraded to a subscription bundle.
 
 
 ---

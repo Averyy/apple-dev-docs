@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Record Program command in the Channel cluster, which records a program or series when it goes live.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+

@@ -25,6 +25,10 @@ typealias TimeInterval = Double
 typedef double NSTimeInterval;
 ```
 
+## Mentions
+
+- [Comparing points in time and time spans](./comparing-points-in-time-and-time-spans.md)
+
 ## Discussion
 
 A [`TimeInterval`](./timeinterval.md) value is always specified in seconds; it yields sub-millisecond precision over a range of 10,000 years.

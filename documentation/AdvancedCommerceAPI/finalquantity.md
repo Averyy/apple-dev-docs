@@ -26,8 +26,6 @@ int32 finalQuantity
 
 ## Discussion
 
-> ❗ **Important**: Multiseat purchases are only available in the sandbox environment.
-
 In a [`SubscriptionCreateItem`](./subscriptioncreateitem.md) or [`SubscriptionModifyChangeItem`](./subscriptionmodifychangeitem.md), provide `finalQuantity` together with `seatPriceTiers`; an item that includes one must include the other. Don’t provide `finalQuantity` for an item that has a `price`.
 
 The value is the total number of seats the item has after the request, not the number of seats to add. For example, to add 4 seats to an item that has 8, provide `12`. In a [`SubscriptionModifyChangeItem`](./subscriptionmodifychangeitem.md), the value can’t be lower than the item’s current number of seats.

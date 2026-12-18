@@ -4,7 +4,7 @@
 **Kind**: property  
 **Role**: Instance Property
 
-The level of this subscription relative to other subscriptions in the same group.
+The level of the subscription that the bundle contains within its own app’s subscription group.
 
 **Availability**:
 - iOS 27.0+
@@ -20,6 +20,24 @@ The level of this subscription relative to other subscriptions in the same group
 ```swift
 let subscriptionGroupLevel: Int
 ```
+
+## Mentions
+
+- [Merchandising subscription bundles in your app](../../../merchandising-bundles.md)
+
+## Discussion
+
+This value is the rank that the app offering the subscription assigns to it in App Store Connect, relative to the other subscriptions in that same group. Subscriptions with the highest level of service in a group have a level of `1`, and subscriptions with lower levels of service have levels of `2` or greater. For more information about these levels, see [`groupLevel`](../grouplevel.md).
+
+> ❗ **Important**:  This level describes the subscription’s position in its own app’s subscription group. It doesn’t rank the subscriptions within the bundle, and it doesn’t describe the bundle’s position in the bundle’s own subscription group.
+
+## See Also
+
+### Identifying the subscription group
+- [let subscriptionGroupID: String](./subscriptiongroupid.md)
+  The subscription group identifier of the subscription that the bundle contains.
+- [let subscriptionGroupDisplayName: String](./subscriptiongroupdisplayname.md)
+  The localized display name of the subscription group to which the bundled subscription belongs.
 
 
 ---

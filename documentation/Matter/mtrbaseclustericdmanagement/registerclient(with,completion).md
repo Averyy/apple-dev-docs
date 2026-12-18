@@ -4,7 +4,7 @@
 **Kind**: method  
 **Role**: Instance Method
 
-Command RegisterClient
+Registers a client that the device notifies when it is available for communication.
 
 **Availability**:
 - iOS 18.4+
@@ -29,9 +29,10 @@ func registerClient(with params: MTRICDManagementClusterRegisterClientParams) as
 - (void) registerClientWithParams:(MTRICDManagementClusterRegisterClientParams *) params completion:(void (^)(MTRICDManagementClusterRegisterClientResponseParams *data, NSError *error)) completion;
 ```
 
-## Discussion
+## Parameters
 
-This command allows a client to register itself with the ICD to be notified when the device is available for communication.
+- `params`: The parameters of the command, as an [`MTRICDManagementClusterRegisterClientParams`](../mtricdmanagementclusterregisterclientparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the handler receives a response, an [`MTRICDManagementClusterRegisterClientResponseParams`](../mtricdmanagementclusterregisterclientresponseparams.md) parameter.
 
 
 ---

@@ -7,6 +7,13 @@ Compare dates and times, and perform calendar and time zone calculations.
 
 ## Topics
 
+### Essentials
+- [Comparing points in time and time spans](./comparing-points-in-time-and-time-spans.md)
+  Order events, measure the spans between them, and convert a date to a number using its position on a timeline.
+- [Representing spans of time with date intervals](./representing-spans-of-time-with-date-intervals.md)
+  Create a span with a start and an end, check whether dates fall inside it, and compare it with other spans.
+- [Using calendars and date components](./using-calendars-and-date-components.md)
+  Create dates from fields like year, month, and day, read those fields back, and account for time zones, calendars, and week numbering.
 ### Date Representations
 - [struct Date](./date.md)
   A specific point in time, independent of any calendar or time zone.

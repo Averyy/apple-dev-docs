@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Instructs the barrier to move to a specified percent-open position.
+
 **Availability**:
 - iOS 16.4+ - Deprecated in 18.2
 - iPadOS 16.4+ - Deprecated in 18.2
@@ -28,6 +30,11 @@ func barrierControlGoToPercent(with params: MTRBarrierControlClusterBarrierContr
 ```objc
 - (void) barrierControlGoToPercentWithParams:(MTRBarrierControlClusterBarrierControlGoToPercentParams *) params completion:(MTRStatusCompletion) completion;
 ```
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTRBarrierControlClusterBarrierControlGoToPercentParams`](../mtrbarriercontrolclusterbarriercontrolgotopercentparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

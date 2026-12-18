@@ -63,7 +63,7 @@ For more information about anchors, see [ARKit](../ARKit/ARKit.md).
   Options for how an entity tracks its target anchor.
 - [AnchoringComponent.PhysicsSimulation](./anchoringcomponent/physicssimulation-swift.enum.md)
   Describes the physics simulation space of the entity and its descendants.
-### Anchoring to accessories
+### Anchoring accessories
 - [AnchoringComponent.AccessoryAnchoringSource](./anchoringcomponent/accessoryanchoringsource.md)
   Defines the source of accessory anchoring target based on how it is created.
 - [AnchoringComponent.AccessoryLocation](./anchoringcomponent/accessorylocation.md)

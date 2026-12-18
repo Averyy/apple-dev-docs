@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The response that the Key Set Read command in the Group Key Management cluster returns, which carries the requested group key set.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -27,6 +29,7 @@ class MTRGroupKeyManagementClusterKeySetReadResponseParams
 
 ### Initializers
 - [init(responseValue: [String : Any]) throws](./mtrgroupkeymanagementclusterkeysetreadresponseparams/init%28responsevalue%29.md)
+  Creates an instance from a response-value dictionary.
 ### Instance Properties
 - [var groupKeySet: MTRGroupKeyManagementClusterGroupKeySetStruct](./mtrgroupkeymanagementclusterkeysetreadresponseparams/groupkeyset.md)
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrgroupkeymanagementclusterkeysetreadresponseparams/timedinvoketimeoutms.md)

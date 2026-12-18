@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Toggle command in the On/Off cluster, which switches a device between its on and off states.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -22,6 +24,10 @@ class MTROnOffClusterToggleParams
 ```objc
 @interface MTROnOffClusterToggleParams : NSObject
 ```
+
+## Overview
+
+Pass an instance of this type to the [`toggle(with:completion:)`](./mtrbaseclusteronoff/toggle%28with,completion%29.md) method.
 
 ## Topics
 

@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Logs a test event to the buffer and returns its event ID.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -26,6 +28,15 @@ func testEmitTestEventRequest(with params: MTRUnitTestingClusterTestEmitTestEven
 ```objc
 - (void) testEmitTestEventRequestWithParams:(MTRUnitTestingClusterTestEmitTestEventRequestParams *) params completion:(void (^)(MTRUnitTestingClusterTestEmitTestEventResponseParams *data, NSError *error)) completion;
 ```
+
+## Discussion
+
+The command takes arguments identical to the properties of the `TestEvent` and logs the `TestEvent` to the buffer. It returns an event ID as the response.
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTRUnitTestingClusterTestEmitTestEventRequestParams`](../mtrunittestingclustertestemittesteventrequestparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the handler receives a response, an [`MTRUnitTestingClusterTestEmitTestEventResponseParams`](../mtrunittestingclustertestemittesteventresponseparams.md) parameter.
 
 
 ---

@@ -4,6 +4,8 @@
 **Kind**: property  
 **Role**: Instance Property
 
+A Boolean value that indicates whether the item is currently focused.
+
 **Availability**:
 - iOS 11.0+
 - iPadOS 11.0+
@@ -17,6 +19,14 @@
 @MainActor
 @preconcurrency var isFocused: Bool { get }
 ```
+
+## See Also
+
+### Determining focusability
+- [var canBecomeFocused: Bool](./canbecomefocused.md)
+  A Boolean value that indicates whether the item can become focused.
+- [var isFocused: Bool](./isfocused-7tl52.md)
+  A Boolean value that indicates whether the item is currently focused.
 
 
 ---

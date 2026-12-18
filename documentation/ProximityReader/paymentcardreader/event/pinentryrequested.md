@@ -1,6 +1,6 @@
 # PaymentCardReader.Event.pinEntryRequested
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Kind**: case  
 **Role**: Case
 

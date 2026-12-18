@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Move To Level With On Off command in the Level Control cluster, which also updates whether a device is on or off.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

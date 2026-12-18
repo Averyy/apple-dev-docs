@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Trigger Effect command in the Identify cluster, which triggers an identification effect on a device.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -22,6 +24,10 @@ class MTRIdentifyClusterTriggerEffectParams
 ```objc
 @interface MTRIdentifyClusterTriggerEffectParams : NSObject
 ```
+
+## Overview
+
+Pass an instance of this type to the [`triggerEffect(with:completion:)`](./mtrbaseclusteridentify/triggereffect%28with,completion%29.md) method.
 
 ## Topics
 

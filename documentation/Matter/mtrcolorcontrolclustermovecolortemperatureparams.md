@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Move Color Temperature command in the Color Control cluster, which moves a light’s color temperature at a set rate.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

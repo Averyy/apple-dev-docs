@@ -4,7 +4,7 @@
 **Kind**: method  
 **Role**: Instance Method
 
-Command SetTrustedTimeSource
+Sets the node’s trusted time source.
 
 **Availability**:
 - iOS 18.4+
@@ -31,7 +31,12 @@ func setTrustedTimeSourceWith(_ params: MTRTimeSynchronizationClusterSetTrustedT
 
 ## Discussion
 
-This command is used to set the TrustedTimeSource attribute.
+Sets the `TrustedTimeSource` attribute.
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTRTimeSynchronizationClusterSetTrustedTimeSourceParams`](../mtrtimesynchronizationclustersettrustedtimesourceparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

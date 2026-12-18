@@ -4,7 +4,7 @@
 **Kind**: class  
 **Role**: Class
 
-Cluster Commissioner Control
+An interface that lets a client request the commissioning of itself or other nodes onto a fabric that the cluster server can commission onto.
 
 **Availability**:
 - iOS 18.4+
@@ -25,10 +25,6 @@ class MTRBaseClusterCommissionerControl
 @interface MTRBaseClusterCommissionerControl : MTRGenericBaseCluster
 ```
 
-## Overview
-
-Supports the ability for clients to request the commissioning of themselves or other nodes onto a fabric which the cluster server can commission onto.
-
 ## Topics
 
 ### Initializers
@@ -36,7 +32,7 @@ Supports the ability for clients to request the commissioning of themselves or o
   For all instance methods (reads, writes, commands) that take a completion, the completion will be called on the provided queue.
 ### Instance Methods
 - [func commissionNode(with: MTRCommissionerControlClusterCommissionNodeParams, completion: (MTRCommissionerControlClusterReverseOpenCommissioningWindowParams?, (any Error)?) -> Void)](./mtrbaseclustercommissionercontrol/commissionnode%28with,completion%29.md)
-  Command CommissionNode
+  Requests that the server begin commissioning a previously approved request.
 - [func readAttributeAcceptedCommandList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclustercommissionercontrol/readattributeacceptedcommandlist%28completion%29.md)
 - [func readAttributeAttributeList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclustercommissionercontrol/readattributeattributelist%28completion%29.md)
 - [func readAttributeClusterRevision(completion: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclustercommissionercontrol/readattributeclusterrevision%28completion%29.md)
@@ -44,7 +40,7 @@ Supports the ability for clients to request the commissioning of themselves or o
 - [func readAttributeGeneratedCommandList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclustercommissionercontrol/readattributegeneratedcommandlist%28completion%29.md)
 - [func readAttributeSupportedDeviceCategories(completion: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclustercommissionercontrol/readattributesupporteddevicecategories%28completion%29.md)
 - [func requestCommissioningApproval(with: MTRCommissionerControlClusterRequestCommissioningApprovalParams, completion: ((any Error)?) -> Void)](./mtrbaseclustercommissionercontrol/requestcommissioningapproval%28with,completion%29.md)
-  Command RequestCommissioningApproval
+  Requests approval for a future commissioning request.
 - [func subscribeAttributeAcceptedCommandList(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclustercommissionercontrol/subscribeattributeacceptedcommandlist%28with,subscriptionestablished,reporthandler%29.md)
 - [func subscribeAttributeAttributeList(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclustercommissionercontrol/subscribeattributeattributelist%28with,subscriptionestablished,reporthandler%29.md)
 - [func subscribeAttributeClusterRevision(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclustercommissionercontrol/subscribeattributeclusterrevision%28with,subscriptionestablished,reporthandler%29.md)

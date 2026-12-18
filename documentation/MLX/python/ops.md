@@ -70,7 +70,7 @@ url: https://ml-explore.github.io/mlx/build/html/python/ops.html
 | [dequantize](_autosummary/mlx.core.dequantize.md#mlx.core.dequantize)(w, /, scales[, biases, ...]) | Dequantize the matrix `w` using quantization parameters. |
 | [diag](_autosummary/mlx.core.diag.md#mlx.core.diag)(a, /[, k, stream]) | Extract a diagonal or construct a diagonal matrix. |
 | [diagonal](_autosummary/mlx.core.diagonal.md#mlx.core.diagonal)(a[, offset, axis1, axis2, stream]) | Return specified diagonals. |
-| [diff](_autosummary/mlx.core.diff.md#mlx.core.diff)(a, /[, n, axis, stream]) | The n-th discrete difference along the given axis. |
+| [diff](_autosummary/mlx.core.diff.md#mlx.core.diff)(a, /[, n, axis, prepend, append, stream]) | The n-th discrete difference along the given axis. |
 | [divide](_autosummary/mlx.core.divide.md#mlx.core.divide)(a, b, *[, stream]) | Element-wise division. |
 | [divmod](_autosummary/mlx.core.divmod.md#mlx.core.divmod)(a, b, *[, stream]) | Element-wise quotient and remainder. |
 | [einsum](_autosummary/mlx.core.einsum.md#mlx.core.einsum)(subscripts, *operands[, stream]) | Perform the Einstein summation convention on the operands. |
@@ -135,7 +135,7 @@ url: https://ml-explore.github.io/mlx/build/html/python/ops.html
 | [min](_autosummary/mlx.core.min.md#mlx.core.min)(a, /[, axis, keepdims, stream]) | A min reduction over the given axes. |
 | [minimum](_autosummary/mlx.core.minimum.md#mlx.core.minimum)(a, b, /, *[, stream]) | Element-wise minimum. |
 | [minmax](_autosummary/mlx.core.minmax.md#mlx.core.minmax)(a, /[, axis, keepdims, stream]) | Return the minimum and maximum over the given axes. |
-| [moveaxis](_autosummary/mlx.core.moveaxis.md#mlx.core.moveaxis)(a, /, source, destination, *[, stream]) | Move an axis to a new position. |
+| [moveaxis](_autosummary/mlx.core.moveaxis.md#mlx.core.moveaxis)(a, /, source, destination, *[, stream]) | Move axes of an array to new positions. |
 | [multiply](_autosummary/mlx.core.multiply.md#mlx.core.multiply)(a, b, *[, stream]) | Element-wise multiplication. |
 | [nan_to_num](_autosummary/mlx.core.nan_to_num.md#mlx.core.nan_to_num)(a[, nan, posinf, neginf, stream]) | Replace NaN and Inf values with finite numbers. |
 | [negative](_autosummary/mlx.core.negative.md#mlx.core.negative)(a, /, *[, stream]) | Element-wise negation. |
@@ -172,6 +172,7 @@ url: https://ml-explore.github.io/mlx/build/html/python/ops.html
 | [searchsorted](_autosummary/mlx.core.searchsorted.md#mlx.core.searchsorted)(sorted_sequence, values, /[, ...]) | Find the indices that keep `sorted_sequence` sorted when inserting `values`. |
 | [sigmoid](_autosummary/mlx.core.sigmoid.md#mlx.core.sigmoid)(a, /, *[, stream]) | Element-wise logistic sigmoid. |
 | [sign](_autosummary/mlx.core.sign.md#mlx.core.sign)(a, /, *[, stream]) | Element-wise sign. |
+| [signbit](_autosummary/mlx.core.signbit.md#mlx.core.signbit)(a, /, *[, stream]) | Test whether the sign bit is set for each element. |
 | [sin](_autosummary/mlx.core.sin.md#mlx.core.sin)(a, /, *[, stream]) | Element-wise sine. |
 | [sinh](_autosummary/mlx.core.sinh.md#mlx.core.sinh)(a, /, *[, stream]) | Element-wise hyperbolic sine. |
 | [slice](_autosummary/mlx.core.slice.md#mlx.core.slice)(a, start_indices, axes, slice_size, *) | Extract a sub-array from the input array. |

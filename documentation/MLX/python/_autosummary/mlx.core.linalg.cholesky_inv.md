@@ -10,7 +10,7 @@ url: https://ml-explore.github.io/mlx/build/html/python/_autosummary/mlx.core.li
 cholesky_inv(a: array, upper: bool = False, *, stream: StreamOrDevice = None) → array
 ```
 
-Compute the inverse of a real symmetric positive semi-definite matrix using it’s Cholesky decomposition.
+Compute the inverse of a real symmetric positive semi-definite matrix using its Cholesky decomposition.
 
 Let \(\mathbf{A}\) be a real symmetric positive semi-definite matrix and \(\mathbf{L}\) its Cholesky decomposition such that:
 
@@ -30,8 +30,8 @@ If the input matrix is not a triangular matrix behaviour is undefined.
 
 - **a** ([array](mlx.core.array.md#mlx.core.array)) – Input array. This is the Cholesky factor
 \(\mathbf{L}\), not \(\mathbf{A}\) itself.
-- **upper** ([bool](https://docs.python.org/3/builtins/functions.html#bool), *optional*) – If `True`, return the upper triangular Cholesky factor.
-If `False`, return the lower triangular Cholesky factor. Default: `False`.
+- **upper** ([bool](https://docs.python.org/3/builtins/functions.html#bool), *optional*) – If `True`, assumes `a` is the upper triangular Cholesky factor.
+If `False`, assumes `a` is the lower triangular Cholesky factor. Default: `False`.
 - **stream** ([Stream](stream_class.md#mlx.core.Stream), *optional*) – Stream or device. Defaults to `None`
 in which case the default stream of the default device is used.
 

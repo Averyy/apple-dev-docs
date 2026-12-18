@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+An interface to the general diagnostic metrics that a node provides for diagnosing problems.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -22,6 +24,12 @@ class MTRBaseClusterGeneralDiagnostics
 ```objc
 @interface MTRBaseClusterGeneralDiagnostics : MTRGenericBaseCluster
 ```
+
+## Overview
+
+The General Diagnostics cluster, along with the other diagnostics clusters, provides standardized diagnostics metrics that a node can use to help a user or an administrative node diagnose potential problems.
+
+Use this class to read the attributes of this cluster and send its commands to one endpoint of a node. Create an instance with [`init(device:endpointID:queue:)`](./mtrbaseclustergeneraldiagnostics/init%28device,endpointid,queue%29.md), passing the [`MTRBaseDevice`](./mtrbasedevice.md) that represents the node, the ID of the endpoint, and the queue on which the framework calls your completion handlers.
 
 ## Topics
 
@@ -87,12 +95,13 @@ class MTRBaseClusterGeneralDiagnostics
 - [func subscribeAttributeUpTime(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclustergeneraldiagnostics/subscribeattributeuptime%28with,subscriptionestablished,reporthandler%29.md)
 - [func subscribeAttributeUpTime(withMinInterval: NSNumber, maxInterval: NSNumber, params: MTRSubscribeParams?, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclustergeneraldiagnostics/subscribeattributeuptime%28withmininterval,maxinterval,params,subscriptionestablished,reporthandler%29.md)
 - [func testEventTrigger(with: MTRGeneralDiagnosticsClusterTestEventTriggerParams, completion: ((any Error)?) -> Void)](./mtrbaseclustergeneraldiagnostics/testeventtrigger%28with,completion%29.md)
+  Triggers a test-plan-specific event for certification testing.
 - [func testEventTrigger(with: MTRGeneralDiagnosticsClusterTestEventTriggerParams, completionHandler: ((any Error)?) -> Void)](./mtrbaseclustergeneraldiagnostics/testeventtrigger%28with,completionhandler%29.md)
 - [func payloadTestRequest(with: MTRGeneralDiagnosticsClusterPayloadTestRequestParams, completion: (MTRGeneralDiagnosticsClusterPayloadTestResponseParams?, (any Error)?) -> Void)](./mtrbaseclustergeneraldiagnostics/payloadtestrequest%28with,completion%29.md)
-  Command PayloadTestRequest
+  Generates a response of a given size, for validating command handling and encoding limits.
 - [func timeSnapshot(completion: (MTRGeneralDiagnosticsClusterTimeSnapshotResponseParams?, (any Error)?) -> Void)](./mtrbaseclustergeneraldiagnostics/timesnapshot%28completion%29.md)
 - [func timeSnapshot(with: MTRGeneralDiagnosticsClusterTimeSnapshotParams?, completion: (MTRGeneralDiagnosticsClusterTimeSnapshotResponseParams?, (any Error)?) -> Void)](./mtrbaseclustergeneraldiagnostics/timesnapshot%28with,completion%29.md)
-  Command TimeSnapshot
+  Obtains a correlated view of the server’s system time and wall-clock time.
 ### Type Methods
 - [class func readAttributeAcceptedCommandList(withAttributeCache: MTRAttributeCacheContainer, endpoint: NSNumber, queue: dispatch_queue_t, completionHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclustergeneraldiagnostics/readattributeacceptedcommandlist%28withattributecache,endpoint,queue,completionhandler%29.md)
 - [class func readAttributeAcceptedCommandList(withClusterStateCache: MTRClusterStateCacheContainer, endpoint: NSNumber, queue: dispatch_queue_t, completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclustergeneraldiagnostics/readattributeacceptedcommandlist%28withclusterstatecache,endpoint,queue,completion%29.md)

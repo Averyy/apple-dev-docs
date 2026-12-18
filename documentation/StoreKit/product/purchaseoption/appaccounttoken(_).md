@@ -23,6 +23,8 @@ static func appAccountToken(_ token: UUID) -> Product.PurchaseOption
 
 ## Mentions
 
+- [Merchandising subscription bundles in your app](../../merchandising-bundles.md)
+- [Merchandising subscription suites in your app](../../merchandising-suites.md)
 - [Supporting multiseat purchases in your app](../../supporting-multiseat-purchases-in-your-app.md)
 
 ## Return Value

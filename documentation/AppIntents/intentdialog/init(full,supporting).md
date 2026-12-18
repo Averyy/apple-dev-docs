@@ -21,6 +21,10 @@ The text you want the system to display, or speak, when requesting a value, aski
 init(full: LocalizedStringResource, supporting: LocalizedStringResource)
 ```
 
+## Mentions
+
+- [Returning results and dialogues from an app intent](../returning-results-and-dialogues-from-an-app-intent.md)
+
 ## Discussion
 
 Parameters:

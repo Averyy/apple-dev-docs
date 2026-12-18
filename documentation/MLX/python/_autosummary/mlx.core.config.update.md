@@ -12,6 +12,10 @@ update(name: str, value: int) → None
 
 Set the value of a process-wide configuration.
 
+The configurations already accessed in threads other than the calling
+thread will not be updated by this API, but new threads created after
+the call will get the updated values.
+
 See [Environment Variables](../../usage/environment_variables.md#environment-variables) for available configurations.
 
 **Parameters:**

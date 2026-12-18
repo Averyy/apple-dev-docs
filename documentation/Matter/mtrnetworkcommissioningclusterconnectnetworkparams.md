@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Connect Network command in the Network Commissioning cluster, which connects to a network with stored credentials.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

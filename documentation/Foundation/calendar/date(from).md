@@ -21,6 +21,10 @@ Returns a date created from the specified components.
 func date(from components: DateComponents) -> Date?
 ```
 
+## Mentions
+
+- [Using calendars and date components](../using-calendars-and-date-components.md)
+
 ## Return Value
 
 A new `Date`, or nil if a date could not be found which matches the components.

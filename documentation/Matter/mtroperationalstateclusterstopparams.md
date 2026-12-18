@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Stop command in the Operational State cluster, which stops the operation of a device.
+
 **Availability**:
 - iOS 17.4+
 - iPadOS 17.4+
@@ -22,6 +24,10 @@ class MTROperationalStateClusterStopParams
 ```objc
 @interface MTROperationalStateClusterStopParams : NSObject
 ```
+
+## Overview
+
+Pass an instance of this type to the [`stop(with:completion:)`](./mtrbaseclusteroperationalstate/stop%28with,completion%29.md) method.
 
 ## Topics
 

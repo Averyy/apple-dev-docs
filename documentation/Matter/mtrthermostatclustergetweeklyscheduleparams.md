@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Get Weekly Schedule command in the Thermostat cluster, which requests the weekly schedule for specific days.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -22,6 +24,10 @@ class MTRThermostatClusterGetWeeklyScheduleParams
 ```objc
 @interface MTRThermostatClusterGetWeeklyScheduleParams : NSObject
 ```
+
+## Overview
+
+Pass an instance of this type to the [`getWeeklySchedule(with:completion:)`](./mtrbaseclusterthermostat/getweeklyschedule%28with,completion%29.md) method.
 
 ## Topics
 

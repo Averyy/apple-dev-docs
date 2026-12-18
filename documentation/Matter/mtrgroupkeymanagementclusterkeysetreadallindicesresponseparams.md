@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The response that the Key Set Read All Indices command in the Group Key Management cluster returns, which carries the group key set IDs.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -27,6 +29,7 @@ class MTRGroupKeyManagementClusterKeySetReadAllIndicesResponseParams
 
 ### Initializers
 - [init(responseValue: [String : Any]) throws](./mtrgroupkeymanagementclusterkeysetreadallindicesresponseparams/init%28responsevalue%29.md)
+  Creates an instance from a response-value dictionary.
 ### Instance Properties
 - [var groupKeySetIDs: [Any]](./mtrgroupkeymanagementclusterkeysetreadallindicesresponseparams/groupkeysetids.md)
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrgroupkeymanagementclusterkeysetreadallindicesresponseparams/timedinvoketimeoutms.md)

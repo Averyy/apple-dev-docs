@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The response that the Scan Networks command in the Network Commissioning cluster returns, which carries the networks the device finds.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -27,6 +29,7 @@ class MTRNetworkCommissioningClusterScanNetworksResponseParams
 
 ### Initializers
 - [init(responseValue: [String : Any]) throws](./mtrnetworkcommissioningclusterscannetworksresponseparams/init%28responsevalue%29.md)
+  Creates an instance from a response-value dictionary.
 ### Instance Properties
 - [var debugText: String?](./mtrnetworkcommissioningclusterscannetworksresponseparams/debugtext.md)
 - [var networkingStatus: NSNumber](./mtrnetworkcommissioningclusterscannetworksresponseparams/networkingstatus.md)

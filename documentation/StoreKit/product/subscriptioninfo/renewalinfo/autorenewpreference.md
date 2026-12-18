@@ -21,6 +21,11 @@ The product ID of the auto-renewable subscription that will automatically renew.
 let autoRenewPreference: String?
 ```
 
+## Mentions
+
+- [Merchandising subscription bundles in your app](../../../merchandising-bundles.md)
+- [Testing the manage subscriptions sheet in Xcode](../../../testing-managing-subscriptions-in-xcode.md)
+
 ## Discussion
 
 This value is the product ID of the auto-renewable subscription that will renew after the current period expires. The value may be:

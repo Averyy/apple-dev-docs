@@ -4,7 +4,7 @@
 **Kind**: property  
 **Role**: Instance Property
 
-Properties and functionality specific to auto-renewable subscriptions included in a subscription bundle.
+The auto-renewable subscriptions that a subscription bundle contains.
 
 **Availability**:
 - iOS 27.0+
@@ -21,9 +21,26 @@ Properties and functionality specific to auto-renewable subscriptions included i
 let bundledSubscriptions: [Product.SubscriptionInfo.BundledSubscription]
 ```
 
+## Mentions
+
+- [Merchandising subscription bundles in your app](../../merchandising-bundles.md)
+- [Testing a subscription bundle or suite in Xcode](../../testing-a-subscription-bundle-or-suite-in-xcode.md)
+
 ## Discussion
 
-This list is only populated if `type` is `.subscriptionBundle`, and always empty for all other product types.
+This array contains a [`Product.SubscriptionInfo.BundledSubscription`](./bundledsubscription.md) for each subscription in a bundle product, which is a product whose [`type`](../type.md) is [`subscriptionBundle`](../producttype/subscriptionbundle.md). The array is empty for every other product type.
+
+Read this array instead of requesting each subscription in the bundle separately with [`products(for:)`](../products%28for%29.md). It provides each subscription’s product identifier, localized name and description, standalone price, and subscription group from the bundle product you already have.
+
+To show how much a customer saves by subscribing to the bundle, add up [`price`](./bundledsubscription/price.md) across the array and subtract the bundle’s [`price`](../price.md). Format the result with the bundle’s [`priceFormatStyle`](../priceformatstyle.md).
+
+For more information about merchandising a bundle in your app, see [Merchandising subscription bundles in your app](../../merchandising-bundles.md).
+
+## See Also
+
+### Getting the subscriptions in a bundle
+- [Product.SubscriptionInfo.BundledSubscription](./bundledsubscription.md)
+  Information about an individual auto-renewable subscription that a subscription bundle contains.
 
 
 ---

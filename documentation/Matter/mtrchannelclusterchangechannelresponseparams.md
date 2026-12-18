@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The response that the Change Channel command in the Channel cluster returns, which carries a match status and optional data.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -27,6 +29,7 @@ class MTRChannelClusterChangeChannelResponseParams
 
 ### Initializers
 - [init(responseValue: [String : Any]) throws](./mtrchannelclusterchangechannelresponseparams/init%28responsevalue%29.md)
+  Creates an instance from a response-value dictionary.
 ### Instance Properties
 - [var data: String?](./mtrchannelclusterchangechannelresponseparams/data.md)
 - [var status: NSNumber](./mtrchannelclusterchangechannelresponseparams/status.md)

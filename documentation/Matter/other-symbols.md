@@ -45,32 +45,57 @@
 - [class MTRAccessGrant](./mtraccessgrant.md)
 - [class MTRActivatedCarbonFilterMonitoringClusterReplacementProductStruct](./mtractivatedcarbonfiltermonitoringclusterreplacementproductstruct.md)
 - [class MTRActivatedCarbonFilterMonitoringClusterResetConditionParams](./mtractivatedcarbonfiltermonitoringclusterresetconditionparams.md)
+  The parameters of the Reset Condition command in the Activated Carbon Filter Monitoring cluster, which resets the filter’s condition.
 - [class MTRBaseClusterActivatedCarbonFilterMonitoring](./mtrbaseclusteractivatedcarbonfiltermonitoring.md)
+  An interface for monitoring activated carbon filters in a device.
 - [class MTRBaseClusterAirQuality](./mtrbaseclusterairquality.md)
+  An interface to air quality classification using distinct levels with human-readable labels.
 - [class MTRBaseClusterBooleanStateConfiguration](./mtrbaseclusterbooleanstateconfiguration.md)
+  An interface for configuring a Boolean sensor.
 - [class MTRBaseClusterCarbonDioxideConcentrationMeasurement](./mtrbaseclustercarbondioxideconcentrationmeasurement.md)
+  An interface for reading carbon dioxide concentration measurements.
 - [class MTRBaseClusterCarbonMonoxideConcentrationMeasurement](./mtrbaseclustercarbonmonoxideconcentrationmeasurement.md)
+  An interface for reading carbon monoxide concentration measurements.
 - [class MTRBaseClusterElectricalEnergyMeasurement](./mtrbaseclusterelectricalenergymeasurement.md)
+  An interface for querying data about the electrical energy that the server imports or provides.
 - [class MTRBaseClusterElectricalPowerMeasurement](./mtrbaseclusterelectricalpowermeasurement.md)
+  An interface for querying data about the electrical power that the server measures.
 - [class MTRBaseClusterFormaldehydeConcentrationMeasurement](./mtrbaseclusterformaldehydeconcentrationmeasurement.md)
+  An interface for reading formaldehyde concentration measurements.
 - [class MTRBaseClusterHEPAFilterMonitoring](./mtrbaseclusterhepafiltermonitoring.md)
+  An interface for monitoring HEPA filters in a device.
 - [class MTRBaseClusterNitrogenDioxideConcentrationMeasurement](./mtrbaseclusternitrogendioxideconcentrationmeasurement.md)
+  An interface for reading nitrogen dioxide concentration measurements.
 - [class MTRBaseClusterOperationalState](./mtrbaseclusteroperationalstate.md)
+  An interface for monitoring and controlling the operational state of a device that uses a state machine.
 - [class MTRBaseClusterOzoneConcentrationMeasurement](./mtrbaseclusterozoneconcentrationmeasurement.md)
+  An interface for reading ozone concentration measurements.
 - [class MTRBaseClusterPM10ConcentrationMeasurement](./mtrbaseclusterpm10concentrationmeasurement.md)
+  An interface for reading particulate matter (PM10) concentration measurements.
 - [class MTRBaseClusterPM1ConcentrationMeasurement](./mtrbaseclusterpm1concentrationmeasurement.md)
+  An interface for reading particulate matter (PM1) concentration measurements.
 - [class MTRBaseClusterPM25ConcentrationMeasurement](./mtrbaseclusterpm25concentrationmeasurement.md)
+  An interface for reading particulate matter (PM2.5) concentration measurements.
 - [class MTRBaseClusterRVCCleanMode](./mtrbaseclusterrvccleanmode.md)
+  An interface for selecting a robotic vacuum cleaner’s cleaning mode from a list of supported options.
 - [class MTRBaseClusterRVCOperationalState](./mtrbaseclusterrvcoperationalstate.md)
+  An interface for monitoring and, where supported, controlling the operational state of a robotic vacuum.
 - [class MTRBaseClusterRVCRunMode](./mtrbaseclusterrvcrunmode.md)
+  An interface for selecting a robotic vacuum cleaner’s run mode from a list of supported options.
 - [class MTRBaseClusterRadonConcentrationMeasurement](./mtrbaseclusterradonconcentrationmeasurement.md)
+  An interface for reading radon concentration measurements.
 - [class MTRBaseClusterSmokeCOAlarm](./mtrbaseclustersmokecoalarm.md)
+  An interface for observing and managing the state of smoke and carbon monoxide (CO) alarms.
 - [class MTRBaseClusterTotalVolatileOrganicCompoundsConcentrationMeasurement](./mtrbaseclustertotalvolatileorganiccompoundsconcentrationmeasurement.md)
+  An interface for reading total volatile organic compounds concentration measurements.
 - [class MTRBaseClusterValveConfigurationAndControl](./mtrbaseclustervalveconfigurationandcontrol.md)
+  An interface for configuring a valve.
 - [class MTRBooleanStateConfigurationClusterAlarmsStateChangedEvent](./mtrbooleanstateconfigurationclusteralarmsstatechangedevent.md)
 - [class MTRBooleanStateConfigurationClusterEnableDisableAlarmParams](./mtrbooleanstateconfigurationclusterenabledisablealarmparams.md)
+  The parameters of the Enable Disable Alarm command in the Boolean State Configuration cluster, which enables or disables alarm modes.
 - [class MTRBooleanStateConfigurationClusterSensorFaultEvent](./mtrbooleanstateconfigurationclustersensorfaultevent.md)
 - [class MTRBooleanStateConfigurationClusterSuppressAlarmParams](./mtrbooleanstateconfigurationclustersuppressalarmparams.md)
+  The parameters of the Suppress Alarm command in the Boolean State Configuration cluster, which suppresses the specified alarm modes.
 - [class MTRClusterActivatedCarbonFilterMonitoring](./mtrclusteractivatedcarbonfiltermonitoring.md)
 - [class MTRClusterAirQuality](./mtrclusterairquality.md)
 - [class MTRClusterBooleanStateConfiguration](./mtrclusterbooleanstateconfiguration.md)
@@ -111,11 +136,13 @@
 - [class MTRElectricalPowerMeasurementClusterMeasurementPeriodRangesEvent](./mtrelectricalpowermeasurementclustermeasurementperiodrangesevent.md)
 - [class MTRElectricalPowerMeasurementClusterMeasurementRangeStruct](./mtrelectricalpowermeasurementclustermeasurementrangestruct.md)
 - [class MTRFanControlClusterStepParams](./mtrfancontrolclusterstepparams.md)
+  The parameters of the Step command in the Fan Control cluster, which speeds up or slows down the fan in steps.
 - [class MTRGenericBaseCluster](./mtrgenericbasecluster.md)
   Base for all MTRBaseCluster* types.
 - [class MTRGenericCluster](./mtrgenericcluster.md)
 - [class MTRHEPAFilterMonitoringClusterReplacementProductStruct](./mtrhepafiltermonitoringclusterreplacementproductstruct.md)
 - [class MTRHEPAFilterMonitoringClusterResetConditionParams](./mtrhepafiltermonitoringclusterresetconditionparams.md)
+  The parameters of the Reset Condition command in the HEPA Filter Monitoring cluster, which resets the filter condition to the non-degraded state.
 - [class MTRMetricData](./mtrmetricdata.md)
 - [class MTRMetrics](./mtrmetrics.md)
 - [class MTRNetworkCommissioningClusterNetworkInfoStruct](./mtrnetworkcommissioningclusternetworkinfostruct.md)
@@ -124,25 +151,37 @@
 - [class MTROperationalStateClusterErrorStateStruct](./mtroperationalstateclustererrorstatestruct.md)
 - [class MTROperationalStateClusterOperationCompletionEvent](./mtroperationalstateclusteroperationcompletionevent.md)
 - [class MTROperationalStateClusterOperationalCommandResponseParams](./mtroperationalstateclusteroperationalcommandresponseparams.md)
+  The response that the Pause, Stop, Start, and Resume commands in the Operational State cluster return, with the resulting error state.
 - [class MTROperationalStateClusterOperationalErrorEvent](./mtroperationalstateclusteroperationalerrorevent.md)
 - [class MTROperationalStateClusterOperationalStateStruct](./mtroperationalstateclusteroperationalstatestruct.md)
 - [class MTROperationalStateClusterPauseParams](./mtroperationalstateclusterpauseparams.md)
+  The parameters of the Pause command in the Operational State cluster, which pauses the operation of a device.
 - [class MTROperationalStateClusterResumeParams](./mtroperationalstateclusterresumeparams.md)
+  The parameters of the Resume command in the Operational State cluster, which resumes the paused operation of a device.
 - [class MTROperationalStateClusterStartParams](./mtroperationalstateclusterstartparams.md)
+  The parameters of the Start command in the Operational State cluster, which starts the operation of a device.
 - [class MTROperationalStateClusterStopParams](./mtroperationalstateclusterstopparams.md)
+  The parameters of the Stop command in the Operational State cluster, which stops the operation of a device.
 - [class MTRRVCCleanModeClusterChangeToModeParams](./mtrrvccleanmodeclusterchangetomodeparams.md)
+  The parameters of the Change To Mode command in the Robotic Vacuum Cleaner (RVC) Clean Mode cluster, which changes the cleaning mode.
 - [class MTRRVCCleanModeClusterChangeToModeResponseParams](./mtrrvccleanmodeclusterchangetomoderesponseparams.md)
+  The response that the Change To Mode command in the Robotic Vacuum Cleaner (RVC) Clean Mode cluster returns, with a status and status text.
 - [class MTRRVCCleanModeClusterModeOptionStruct](./mtrrvccleanmodeclustermodeoptionstruct.md)
 - [class MTRRVCCleanModeClusterModeTagStruct](./mtrrvccleanmodeclustermodetagstruct.md)
 - [class MTRRVCOperationalStateClusterErrorStateStruct](./mtrrvcoperationalstateclustererrorstatestruct.md)
 - [class MTRRVCOperationalStateClusterOperationCompletionEvent](./mtrrvcoperationalstateclusteroperationcompletionevent.md)
 - [class MTRRVCOperationalStateClusterOperationalCommandResponseParams](./mtrrvcoperationalstateclusteroperationalcommandresponseparams.md)
+  The response that the Robotic Vacuum Cleaner (RVC) Operational State cluster returns to commands such as Pause or Go Home, with an error state.
 - [class MTRRVCOperationalStateClusterOperationalErrorEvent](./mtrrvcoperationalstateclusteroperationalerrorevent.md)
 - [class MTRRVCOperationalStateClusterOperationalStateStruct](./mtrrvcoperationalstateclusteroperationalstatestruct.md)
 - [class MTRRVCOperationalStateClusterPauseParams](./mtrrvcoperationalstateclusterpauseparams.md)
+  The parameters of the Pause command in the Robotic Vacuum Cleaner (RVC) Operational State cluster, which pauses the device’s operation.
 - [class MTRRVCOperationalStateClusterResumeParams](./mtrrvcoperationalstateclusterresumeparams.md)
+  The parameters of the Resume command in the Robotic Vacuum Cleaner (RVC) Operational State cluster, which resumes the device’s operation.
 - [class MTRRVCRunModeClusterChangeToModeParams](./mtrrvcrunmodeclusterchangetomodeparams.md)
+  The parameters of the Change To Mode command in the Robotic Vacuum Cleaner (RVC) Run Mode cluster, which changes the run mode.
 - [class MTRRVCRunModeClusterChangeToModeResponseParams](./mtrrvcrunmodeclusterchangetomoderesponseparams.md)
+  The response that the Change To Mode command in the Robotic Vacuum Cleaner (RVC) Run Mode cluster returns, with a status and status text.
 - [class MTRRVCRunModeClusterModeOptionStruct](./mtrrvcrunmodeclustermodeoptionstruct.md)
 - [class MTRRVCRunModeClusterModeTagStruct](./mtrrvcrunmodeclustermodetagstruct.md)
 - [class MTRServerAttribute](./mtrserverattribute.md)
@@ -159,13 +198,17 @@
 - [class MTRSmokeCOAlarmClusterMuteEndedEvent](./mtrsmokecoalarmclustermuteendedevent.md)
 - [class MTRSmokeCOAlarmClusterSelfTestCompleteEvent](./mtrsmokecoalarmclusterselftestcompleteevent.md)
 - [class MTRSmokeCOAlarmClusterSelfTestRequestParams](./mtrsmokecoalarmclusterselftestrequestparams.md)
+  The parameters of the Self Test Request command in the Smoke CO Alarm cluster, which starts a device self-test.
 - [class MTRSmokeCOAlarmClusterSmokeAlarmEvent](./mtrsmokecoalarmclustersmokealarmevent.md)
 - [class MTRThermostatClusterWeeklyScheduleTransitionStruct](./mtrthermostatclusterweeklyscheduletransitionstruct.md)
 - [class MTRThreadNetworkDiagnosticsClusterNeighborTableStruct](./mtrthreadnetworkdiagnosticsclusterneighbortablestruct.md)
 - [class MTRThreadNetworkDiagnosticsClusterRouteTableStruct](./mtrthreadnetworkdiagnosticsclusterroutetablestruct.md)
 - [class MTRTimeSynchronizationClusterSetUTCTimeParams](./mtrtimesynchronizationclustersetutctimeparams-1ru2r.md)
+  The parameters of the Set UTC Time command in the Time Synchronization cluster, which sets the node’s Coordinated Universal Time (UTC).
 - [class MTRValveConfigurationAndControlClusterCloseParams](./mtrvalveconfigurationandcontrolclustercloseparams.md)
+  The parameters of the Close command in the Valve Configuration and Control cluster, which sets the valve to its closed position.
 - [class MTRValveConfigurationAndControlClusterOpenParams](./mtrvalveconfigurationandcontrolclusteropenparams.md)
+  The parameters of the Open command in the Valve Configuration and Control cluster, which sets the valve to its open position.
 - [class MTRValveConfigurationAndControlClusterValveFaultEvent](./mtrvalveconfigurationandcontrolclustervalvefaultevent.md)
 - [class MTRValveConfigurationAndControlClusterValveStateChangedEvent](./mtrvalveconfigurationandcontrolclustervalvestatechangedevent.md)
 ### Protocols

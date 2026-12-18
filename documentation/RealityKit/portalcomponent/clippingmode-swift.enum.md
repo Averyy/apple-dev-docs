@@ -35,7 +35,7 @@ With [`PortalComponent.ClippingMode.volume(_:)`](./clippingmode-swift.enum/volum
 ### Clipping to a volume
 - [PortalComponent.ClippingMode.volume(_:)](./clippingmode-swift.enum/volume%28_%29.md)
   Clips the contents within the portal to a box-shaped region.
-### Disabling clipping
+### Turning off clipping
 - [PortalComponent.ClippingMode.disabled](./clippingmode-swift.enum/disabled.md)
   Disables clipping of the contents within the portal.
 ### Clipping to a plane

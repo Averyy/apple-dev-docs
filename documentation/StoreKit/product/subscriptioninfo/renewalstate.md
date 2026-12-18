@@ -23,8 +23,12 @@ struct RenewalState
 
 ## Mentions
 
+- [Merchandising subscription bundles in your app](../../merchandising-bundles.md)
+- [Merchandising subscription suites in your app](../../merchandising-suites.md)
+- [Testing billing retry and the billing grace period in Xcode](../../testing-billing-retry-and-grace-periods-in-xcode.md)
 - [Testing failing subscription renewals and Apple In-App Purchases](../../testing-failing-subscription-renewals-and-in-app-purchases.md)
 - [Testing Apple In-App Purchases in Xcode](../../testing-in-app-purchases-in-xcode.md)
+- [Testing the manage subscriptions sheet in Xcode](../../testing-managing-subscriptions-in-xcode.md)
 
 ## Overview
 

@@ -2,19 +2,19 @@
   "hashes": {
     "https://developer.apple.com/documentation/creatorstudiodocumentexportingapi": {
       "file_path": "documentation/creatorstudiodocumentexportingapi/creatorstudiodocumentexportingapi.md",
-      "hash": "eba386c3317ec04b6ee34f4077b92e3ba63991913af5b834b1db392fceda1f2e"
+      "hash": "5685dead4555d84cb69d935a6d4f53eeba4192f47821164f19586d3bfcca8b97"
     },
     "https://developer.apple.com/documentation/creatorstudiodocumentexportingapi/create-an-export-job-(v2)": {
       "file_path": "documentation/creatorstudiodocumentexportingapi/create-an-export-job-(v2).md",
-      "hash": "9ef8e796734f3826f39b93c8eaee9d6319c72b645706a292e1a0d04330efe757"
+      "hash": "3f6234645bca34a819b6f15161442869a7f5ef1d3706466f822fd8887edad2e9"
     },
     "https://developer.apple.com/tutorials/data/documentation/creatorstudiodocumentexportingapi.json": {
       "file_path": "documentation/creatorstudiodocumentexportingapi/creatorstudiodocumentexportingapi.md",
-      "hash": "eba386c3317ec04b6ee34f4077b92e3ba63991913af5b834b1db392fceda1f2e"
+      "hash": "5685dead4555d84cb69d935a6d4f53eeba4192f47821164f19586d3bfcca8b97"
     },
     "https://developer.apple.com/tutorials/data/documentation/creatorstudiodocumentexportingapi/create-an-export-job-(v2).json": {
       "file_path": "documentation/creatorstudiodocumentexportingapi/create-an-export-job-(v2).md",
-      "hash": "9ef8e796734f3826f39b93c8eaee9d6319c72b645706a292e1a0d04330efe757"
+      "hash": "3f6234645bca34a819b6f15161442869a7f5ef1d3706466f822fd8887edad2e9"
     }
   },
   "metadata": {

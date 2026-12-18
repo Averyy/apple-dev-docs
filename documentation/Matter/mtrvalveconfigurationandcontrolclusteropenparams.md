@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Open command in the Valve Configuration and Control cluster, which sets the valve to its open position.
+
 **Availability**:
 - iOS 17.6+
 - iPadOS 17.6+

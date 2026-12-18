@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Test List Int8U Reverse Request command in the Unit Testing cluster, which sends a list of integers to reverse.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+

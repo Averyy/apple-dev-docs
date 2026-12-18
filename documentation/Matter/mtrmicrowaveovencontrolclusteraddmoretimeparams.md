@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Add More Time command in the Microwave Oven Control cluster, which adds time to the current cooking time.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+

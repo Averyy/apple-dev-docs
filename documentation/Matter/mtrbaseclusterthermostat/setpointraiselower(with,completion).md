@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Raises or lowers a setpoint by a relative amount.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -26,6 +28,15 @@ func setpointRaiseLower(with params: MTRThermostatClusterSetpointRaiseLowerParam
 ```objc
 - (void) setpointRaiseLowerWithParams:(MTRThermostatClusterSetpointRaiseLowerParams *) params completion:(MTRStatusCompletion) completion;
 ```
+
+## Discussion
+
+The command adjusts the heating setpoint, the cooling setpoint, or both, depending on its mode.
+
+## Parameters
+
+- `params`: An [`MTRThermostatClusterSetpointRaiseLowerParams`](../mtrthermostatclustersetpointraiselowerparams.md) object that contains the command’s parameters, including the setpoint mode and the amount of change.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

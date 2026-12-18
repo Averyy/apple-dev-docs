@@ -4,7 +4,7 @@
 **Kind**: class  
 **Role**: Class
 
-Cluster Service Area
+An interface for controlling the areas where a device operates and for querying the area that it’s servicing.
 
 **Availability**:
 - iOS 18.4+
@@ -25,10 +25,6 @@ class MTRBaseClusterServiceArea
 @interface MTRBaseClusterServiceArea : MTRGenericBaseCluster
 ```
 
-## Overview
-
-The Service Area cluster provides an interface for controlling the areas where a device should operate, and for querying the current area being serviced.
-
 ## Topics
 
 ### Initializers
@@ -47,9 +43,9 @@ The Service Area cluster provides an interface for controlling the areas where a
 - [func readAttributeSupportedAreas(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterservicearea/readattributesupportedareas%28completion%29.md)
 - [func readAttributeSupportedMaps(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterservicearea/readattributesupportedmaps%28completion%29.md)
 - [func selectAreas(with: MTRServiceAreaClusterSelectAreasParams, completion: (MTRServiceAreaClusterSelectAreasResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterservicearea/selectareas%28with,completion%29.md)
-  Command SelectAreas
+  Selects the set of areas where the device operates.
 - [func skip(with: MTRServiceAreaClusterSkipAreaParams, completion: (MTRServiceAreaClusterSkipAreaResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterservicearea/skip%28with,completion%29.md)
-  Command SkipArea
+  Skips the given area and attempts to operate in the remaining selected areas.
 - [func subscribeAttributeAcceptedCommandList(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterservicearea/subscribeattributeacceptedcommandlist%28with,subscriptionestablished,reporthandler%29.md)
 - [func subscribeAttributeAttributeList(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterservicearea/subscribeattributeattributelist%28with,subscriptionestablished,reporthandler%29.md)
 - [func subscribeAttributeClusterRevision(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusterservicearea/subscribeattributeclusterrevision%28with,subscriptionestablished,reporthandler%29.md)

@@ -1,6 +1,6 @@
 # MobileDocumentReaderError
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Kind**: enum  
 **Role**: Enumeration
 
@@ -56,12 +56,6 @@ enum MobileDocumentReaderError
 - [LocalizedError](../Foundation/localizederror.md)
 - [Sendable](../Swift/sendable.md)
 - [SendableMetatype](../Swift/sendablemetatype.md)
-
-## See Also
-
-### Errors
-- [enum PaymentCardReaderError](./paymentcardreadererror.md)
-  An error type that indicates problems with the configuration of the reader.
 
 
 ---

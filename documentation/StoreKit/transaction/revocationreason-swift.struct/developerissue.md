@@ -26,6 +26,8 @@ static let developerIssue: Transaction.RevocationReason
 ### Revocation reasons
 - [static let other: Transaction.RevocationReason](./other.md)
   The value that indicates a customer canceled the transaction for other reasons.
+- [static var upgradedToBundle: Transaction.RevocationReason](./upgradedtobundle.md)
+  The value that indicates the App Store revoked the transaction because the customer upgraded to a subscription bundle.
 
 
 ---

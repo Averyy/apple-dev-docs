@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Network Passphrase Request command in the Wi-Fi Network Management cluster, which requests the network passphrase.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+

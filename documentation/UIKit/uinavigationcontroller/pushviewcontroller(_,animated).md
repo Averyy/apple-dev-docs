@@ -27,7 +27,7 @@ func pushViewController(_ viewController: UIViewController, animated: Bool)
 
 The object in the `viewController` parameter becomes the top view controller on the navigation stack. Pushing a view controller causes its view to be embedded in the navigation interface. If the `animated` parameter is [`true`](../../Swift/true.md), the view is animated into position; otherwise, the view is simply displayed in its final location.
 
-In addition to displaying the view associated with the new view controller at the top of the stack, this method also updates the navigation bar and tool bar accordingly. For information on how the navigation bar is updated, see doc:UINavigationController#Updating-the-navigation-bar.
+In addition to displaying the view associated with the new view controller at the top of the stack, this method also updates the navigation bar and tool bar accordingly. For information on how the navigation bar is updated, see [Update navigation controls](../uinavigationcontroller.md#Update-navigation-controls).
 
 ## Parameters
 

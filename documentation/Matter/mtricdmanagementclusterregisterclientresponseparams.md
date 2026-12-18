@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The response that the Register Client command in the ICD Management cluster returns, which carries the ICD counter value.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+
@@ -27,7 +29,7 @@ class MTRICDManagementClusterRegisterClientResponseParams
 
 ### Initializers
 - [init(responseValue: [String : Any]) throws](./mtricdmanagementclusterregisterclientresponseparams/init%28responsevalue%29.md)
-  Initialize an MTRICDManagementClusterRegisterClientResponseParams with a response-value dictionary of the sort that MTRDeviceResponseHandler would receive.
+  Creates an instance from a response-value dictionary.
 ### Instance Properties
 - [var icdCounter: NSNumber](./mtricdmanagementclusterregisterclientresponseparams/icdcounter.md)
 

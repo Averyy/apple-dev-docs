@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The response that the Navigate Target command in the Target Navigator cluster returns, with a status and optional data.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -27,6 +29,7 @@ class MTRTargetNavigatorClusterNavigateTargetResponseParams
 
 ### Initializers
 - [init(responseValue: [String : Any]) throws](./mtrtargetnavigatorclusternavigatetargetresponseparams/init%28responsevalue%29.md)
+  Creates an instance from a response-value dictionary.
 ### Instance Properties
 - [var data: String?](./mtrtargetnavigatorclusternavigatetargetresponseparams/data.md)
 - [var status: NSNumber](./mtrtargetnavigatorclusternavigatetargetresponseparams/status.md)

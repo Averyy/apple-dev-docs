@@ -1,6 +1,6 @@
 # init(vasMerchants:localizedVASType:)
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Kind**: init  
 **Role**: Initializer
 

@@ -358,7 +358,7 @@
     },
     "https://developer.apple.com/documentation/metal/managing-your-metal-app-window-in-ipados": {
       "file_path": "documentation/Metal/managing-your-metal-app-window-in-ipados.md",
-      "hash": "499e387d8633d3feb85a547df1bdd52da3afff90f2f4020a2f1d41f38241e18f"
+      "hash": "61a9277d0d5a8076a3c3489fb4522bbbed4115745f070ce6cb0ca674df233148"
     },
     "https://developer.apple.com/documentation/metal/manipulating-metal-binary-archives": {
       "file_path": "documentation/Metal/manipulating-metal-binary-archives.md",
@@ -410,7 +410,7 @@
     },
     "https://developer.apple.com/documentation/metal/metal-sample-code-library": {
       "file_path": "documentation/Metal/metal-sample-code-library.md",
-      "hash": "03dd0d3d5293cdb5a226241fae041d667249737d8f905f9662f3bdb500de6696"
+      "hash": "9e36626519b73e035b2a215028e9e7fb6c3f83a2b56319cd399fb2cc54f21f21"
     },
     "https://developer.apple.com/documentation/metal/metal-structures": {
       "file_path": "documentation/Metal/metal-structures.md",
@@ -16850,7 +16850,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/managing-your-metal-app-window-in-ipados.json": {
       "file_path": "documentation/Metal/managing-your-metal-app-window-in-ipados.md",
-      "hash": "499e387d8633d3feb85a547df1bdd52da3afff90f2f4020a2f1d41f38241e18f"
+      "hash": "61a9277d0d5a8076a3c3489fb4522bbbed4115745f070ce6cb0ca674df233148"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/manipulating-metal-binary-archives.json": {
       "file_path": "documentation/Metal/manipulating-metal-binary-archives.md",
@@ -16902,7 +16902,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/metal-sample-code-library.json": {
       "file_path": "documentation/Metal/metal-sample-code-library.md",
-      "hash": "03dd0d3d5293cdb5a226241fae041d667249737d8f905f9662f3bdb500de6696"
+      "hash": "9e36626519b73e035b2a215028e9e7fb6c3f83a2b56319cd399fb2cc54f21f21"
     },
     "https://developer.apple.com/tutorials/data/documentation/metal/metal-structures.json": {
       "file_path": "documentation/Metal/metal-structures.md",

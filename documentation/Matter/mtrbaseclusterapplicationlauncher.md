@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+An interface for launching apps on a video player device such as a TV.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -23,6 +25,10 @@ class MTRBaseClusterApplicationLauncher
 @interface MTRBaseClusterApplicationLauncher : MTRGenericBaseCluster
 ```
 
+## Overview
+
+Use this class to read and write the attributes of this cluster and send its commands to one endpoint of a node. Create an instance with [`init(device:endpointID:queue:)`](./mtrbaseclusterapplicationlauncher/init%28device,endpointid,queue%29.md), passing the [`MTRBaseDevice`](./mtrbasedevice.md) that represents the node, the ID of the endpoint, and the queue on which the framework calls your completion handlers.
+
 ## Topics
 
 ### Initializers
@@ -32,9 +38,11 @@ class MTRBaseClusterApplicationLauncher
 ### Instance Methods
 - [func hideApp(completion: (MTRApplicationLauncherClusterLauncherResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterapplicationlauncher/hideapp%28completion%29.md)
 - [func hideApp(with: MTRApplicationLauncherClusterHideAppParams?, completion: (MTRApplicationLauncherClusterLauncherResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterapplicationlauncher/hideapp%28with,completion%29.md)
+  Hides the app.
 - [func hideApp(with: MTRApplicationLauncherClusterHideAppParams?, completionHandler: (MTRApplicationLauncherClusterLauncherResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterapplicationlauncher/hideapp%28with,completionhandler%29.md)
 - [func launchApp(completion: (MTRApplicationLauncherClusterLauncherResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterapplicationlauncher/launchapp%28completion%29.md)
 - [func launchApp(with: MTRApplicationLauncherClusterLaunchAppParams?, completion: (MTRApplicationLauncherClusterLauncherResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterapplicationlauncher/launchapp%28with,completion%29.md)
+  Launches the app, optionally passing it data.
 - [func launchApp(with: MTRApplicationLauncherClusterLaunchAppParams?, completionHandler: (MTRApplicationLauncherClusterLauncherResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterapplicationlauncher/launchapp%28with,completionhandler%29.md)
 - [func readAttributeAcceptedCommandList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterapplicationlauncher/readattributeacceptedcommandlist%28completion%29.md)
 - [func readAttributeAcceptedCommandList(completionHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterapplicationlauncher/readattributeacceptedcommandlist%28completionhandler%29.md)
@@ -52,6 +60,7 @@ class MTRBaseClusterApplicationLauncher
 - [func readAttributeGeneratedCommandList(completionHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterapplicationlauncher/readattributegeneratedcommandlist%28completionhandler%29.md)
 - [func stopApp(completion: (MTRApplicationLauncherClusterLauncherResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterapplicationlauncher/stopapp%28completion%29.md)
 - [func stopApp(with: MTRApplicationLauncherClusterStopAppParams?, completion: (MTRApplicationLauncherClusterLauncherResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterapplicationlauncher/stopapp%28with,completion%29.md)
+  Stops the app if it is running.
 - [func stopApp(with: MTRApplicationLauncherClusterStopAppParams?, completionHandler: (MTRApplicationLauncherClusterLauncherResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterapplicationlauncher/stopapp%28with,completionhandler%29.md)
 - [func subscribeAttributeAcceptedCommandList(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterapplicationlauncher/subscribeattributeacceptedcommandlist%28with,subscriptionestablished,reporthandler%29.md)
 - [func subscribeAttributeAcceptedCommandList(withMinInterval: NSNumber, maxInterval: NSNumber, params: MTRSubscribeParams?, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterapplicationlauncher/subscribeattributeacceptedcommandlist%28withmininterval,maxinterval,params,subscriptionestablished,reporthandler%29.md)

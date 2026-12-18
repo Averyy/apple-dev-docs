@@ -21,7 +21,7 @@ init() throws
 
 ## Discussion
 
-Check the status of Rosetta by examining the [`availability`](./availability.md) class property before creating a new Rosetta directory share to ensure the capability is both supported and available on host Mac. For complete instructions on installing Rosetta see doc:running-intel-binaries-in-linux-vms-with-rosetta.
+Check the status of Rosetta by examining the [`availability`](./availability.md) class property before creating a new Rosetta directory share to ensure the capability is both supported and available on host Mac. For complete instructions on installing Rosetta see [Running Intel Binaries in Linux VMs](../running-intel-binaries-in-linux-vms.md).
 
 
 ---

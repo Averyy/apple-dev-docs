@@ -21,6 +21,10 @@ Returns an interval that represents the interval where the given date interval a
 func intersection(with dateInterval: DateInterval) -> DateInterval?
 ```
 
+## Mentions
+
+- [Representing spans of time with date intervals](../representing-spans-of-time-with-date-intervals.md)
+
 ## Discussion
 
 In the event that there is no intersection, the method returns nil.

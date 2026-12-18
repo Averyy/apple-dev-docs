@@ -34,9 +34,9 @@ The following example demonstrates how to create and run a `VZVirtualMachineView
 
 ## Topics
 
-### Initializers
+### Creating virtual machine view adaptor
 - [init(virtualMachine: VZVirtualMachine)](./vzvirtualmachineviewadaptor/init%28virtualmachine%29.md)
-  Initialize an adaptor for a virtual machine.
+  Initializes a new virtual machine view adaptor with the specified virtual machine object.
 
 ## Relationships
 

@@ -4,7 +4,7 @@
 **Kind**: method  
 **Role**: Instance Method
 
-Command SetCookingParameters
+Sets the cooking parameters for the device’s operation.
 
 **Availability**:
 - iOS 18.4+
@@ -29,9 +29,10 @@ func setCookingParametersWith(_ params: MTRMicrowaveOvenControlClusterSetCooking
 - (void) setCookingParametersWithParams:(MTRMicrowaveOvenControlClusterSetCookingParametersParams *) params completion:(MTRStatusCompletion) completion;
 ```
 
-## Discussion
+## Parameters
 
-This command is used to set the cooking parameters associated with the operation of the device.
+- `params`: The parameters of the command, as an [`MTRMicrowaveOvenControlClusterSetCookingParametersParams`](../mtrmicrowaveovencontrolclustersetcookingparametersparams.md) object. Pass `nil` if the command doesn’t require any properties from the parameter type.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Changes the level of the device continuously.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -26,6 +28,15 @@ func move(with params: MTRLevelControlClusterMoveParams) async throws
 ```objc
 - (void) moveWithParams:(MTRLevelControlClusterMoveParams *) params completion:(MTRStatusCompletion) completion;
 ```
+
+## Discussion
+
+The command changes the level at a set rate until it receives a stop command.
+
+## Parameters
+
+- `params`: An [`MTRLevelControlClusterMoveParams`](../mtrlevelcontrolclustermoveparams.md) object that contains the command’s parameters, including the move mode that sets the direction and the rate of change.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

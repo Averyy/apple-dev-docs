@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Stop Action command in the Actions cluster, which stops an action.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

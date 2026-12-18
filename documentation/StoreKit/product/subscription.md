@@ -21,6 +21,12 @@ The subscription information for an auto-renewable subscripton.
 let subscription: Product.SubscriptionInfo?
 ```
 
+## Mentions
+
+- [Merchandising subscription bundles in your app](../merchandising-bundles.md)
+- [Merchandising subscription suites in your app](../merchandising-suites.md)
+- [Testing a subscription bundle or suite in Xcode](../testing-a-subscription-bundle-or-suite-in-xcode.md)
+
 ## Discussion
 
 A `nil` value indicates that this product isn’t an auto-renewable subscription.

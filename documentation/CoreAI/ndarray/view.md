@@ -23,6 +23,7 @@ struct View<Element> where Element : BitwiseCopyable
 
 ## Mentions
 
+- [Accessing multidimensional array data](../accessing-multidimensional-array-data.md)
 - [Integrating on-device AI models in your app with Core AI](../integrating-on-device-ai-models-in-your-app-with-core-ai.md)
 
 ## Topics

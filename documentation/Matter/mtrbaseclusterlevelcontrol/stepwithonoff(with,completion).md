@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Adjusts the level of the device, and may turn it on or off.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -26,6 +28,15 @@ func stepWithOnOff(with params: MTRLevelControlClusterStepWithOnOffParams) async
 ```objc
 - (void) stepWithOnOffWithParams:(MTRLevelControlClusterStepWithOnOffParams *) params completion:(MTRStatusCompletion) completion;
 ```
+
+## Discussion
+
+The command has the same effect as [`step(with:completion:)`](./step%28with,completion%29.md), and additionally affects the `OnOff` attribute of the On/Off cluster.
+
+## Parameters
+
+- `params`: An [`MTRLevelControlClusterStepWithOnOffParams`](../mtrlevelcontrolclusterstepwithonoffparams.md) object that contains the command’s parameters, including the step size and the transition time.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

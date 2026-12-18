@@ -43,10 +43,15 @@ array mlx::core::fast::scaled_dot_product_attention(const array &queries, const 
 Computes: O = softmax(Q @ K.T) @ V *
 
 ```cpp
-std::vector<array> mlx::core::fast::gated_delta_update(const array &queries, const array &keys, const array &values, const array &gates, const array &beta_, const std::optional<array> &initial_state, const std::optional<array> &mask, StreamOrDevice s)
+std::vector<array> mlx::core::fast::gated_delta_update(const array &queries, const array &keys, const array &values, const array &gates, const array &beta_, const std::optional<array> &initial_state, const std::optional<array> &mask, std::optional<int> state_at, bool intermediate_states, StreamOrDevice s)
 ```
 
 Updates recurrent state with the gated delta rule.
+
+Returns the output and the final state [B, Hv, Dv, Dk]. With state_at
+= c (0 < c < T) the state output is [2, B, Hv, Dv, Dk] and holds the states
+after c and after T time steps. With intermediate_states it is [T, B, Hv,
+Dv, Dk] and holds the state after every time step.
 
 ```cpp
 CustomKernelFunction mlx::core::fast::metal_kernel(const std::string &name, const std::vector<std::string> &input_names, const std::vector<std::string> &output_names, const std::string &source, const std::string &header, bool ensure_row_contiguous, bool atomic_outputs, const CompileOptions &compile_options)

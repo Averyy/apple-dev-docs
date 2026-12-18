@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+An interface for configuring, enabling, and disabling network credentials and access on a Matter device.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -23,6 +25,10 @@ class MTRBaseClusterNetworkCommissioning
 @interface MTRBaseClusterNetworkCommissioning : MTRGenericBaseCluster
 ```
 
+## Overview
+
+Use this class to read and write the attributes of this cluster and send its commands to one endpoint of a node. Create an instance with [`init(device:endpointID:queue:)`](./mtrbaseclusternetworkcommissioning/init%28device,endpointid,queue%29.md), passing the [`MTRBaseDevice`](./mtrbasedevice.md) that represents the node, the ID of the endpoint, and the queue on which the framework calls your completion handlers.
+
 ## Topics
 
 ### Initializers
@@ -31,10 +37,13 @@ class MTRBaseClusterNetworkCommissioning
   For all instance methods (reads, writes, commands) that take a completion, the completion will be called on the provided queue.
 ### Instance Methods
 - [func addOrUpdateThreadNetwork(with: MTRNetworkCommissioningClusterAddOrUpdateThreadNetworkParams, completion: (MTRNetworkCommissioningClusterNetworkConfigResponseParams?, (any Error)?) -> Void)](./mtrbaseclusternetworkcommissioning/addorupdatethreadnetwork%28with,completion%29.md)
+  Adds or updates a Thread network configuration.
 - [func addOrUpdateThreadNetwork(with: MTRNetworkCommissioningClusterAddOrUpdateThreadNetworkParams, completionHandler: (MTRNetworkCommissioningClusterNetworkConfigResponseParams?, (any Error)?) -> Void)](./mtrbaseclusternetworkcommissioning/addorupdatethreadnetwork%28with,completionhandler%29.md)
 - [func addOrUpdateWiFiNetwork(with: MTRNetworkCommissioningClusterAddOrUpdateWiFiNetworkParams, completion: (MTRNetworkCommissioningClusterNetworkConfigResponseParams?, (any Error)?) -> Void)](./mtrbaseclusternetworkcommissioning/addorupdatewifinetwork%28with,completion%29.md)
+  Adds or updates a Wi-Fi network configuration.
 - [func addOrUpdateWiFiNetwork(with: MTRNetworkCommissioningClusterAddOrUpdateWiFiNetworkParams, completionHandler: (MTRNetworkCommissioningClusterNetworkConfigResponseParams?, (any Error)?) -> Void)](./mtrbaseclusternetworkcommissioning/addorupdatewifinetwork%28with,completionhandler%29.md)
 - [func connectNetwork(with: MTRNetworkCommissioningClusterConnectNetworkParams, completion: (MTRNetworkCommissioningClusterConnectNetworkResponseParams?, (any Error)?) -> Void)](./mtrbaseclusternetworkcommissioning/connectnetwork%28with,completion%29.md)
+  Connects to a network on the network interface associated with the cluster instance.
 - [func connectNetwork(with: MTRNetworkCommissioningClusterConnectNetworkParams, completionHandler: (MTRNetworkCommissioningClusterConnectNetworkResponseParams?, (any Error)?) -> Void)](./mtrbaseclusternetworkcommissioning/connectnetwork%28with,completionhandler%29.md)
 - [func readAttributeAcceptedCommandList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusternetworkcommissioning/readattributeacceptedcommandlist%28completion%29.md)
 - [func readAttributeAcceptedCommandList(completionHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusternetworkcommissioning/readattributeacceptedcommandlist%28completionhandler%29.md)
@@ -63,11 +72,14 @@ class MTRBaseClusterNetworkCommissioning
 - [func readAttributeScanMaxTimeSeconds(completion: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusternetworkcommissioning/readattributescanmaxtimeseconds%28completion%29.md)
 - [func readAttributeScanMaxTimeSeconds(completionHandler: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusternetworkcommissioning/readattributescanmaxtimeseconds%28completionhandler%29.md)
 - [func removeNetwork(with: MTRNetworkCommissioningClusterRemoveNetworkParams, completion: (MTRNetworkCommissioningClusterNetworkConfigResponseParams?, (any Error)?) -> Void)](./mtrbaseclusternetworkcommissioning/removenetwork%28with,completion%29.md)
+  Removes a network configuration on the network interface associated with the cluster instance.
 - [func removeNetwork(with: MTRNetworkCommissioningClusterRemoveNetworkParams, completionHandler: (MTRNetworkCommissioningClusterNetworkConfigResponseParams?, (any Error)?) -> Void)](./mtrbaseclusternetworkcommissioning/removenetwork%28with,completionhandler%29.md)
 - [func reorderNetwork(with: MTRNetworkCommissioningClusterReorderNetworkParams, completion: (MTRNetworkCommissioningClusterNetworkConfigResponseParams?, (any Error)?) -> Void)](./mtrbaseclusternetworkcommissioning/reordernetwork%28with,completion%29.md)
+  Reorders the network configuration list.
 - [func reorderNetwork(with: MTRNetworkCommissioningClusterReorderNetworkParams, completionHandler: (MTRNetworkCommissioningClusterNetworkConfigResponseParams?, (any Error)?) -> Void)](./mtrbaseclusternetworkcommissioning/reordernetwork%28with,completionhandler%29.md)
 - [func scanNetworks(completion: (MTRNetworkCommissioningClusterScanNetworksResponseParams?, (any Error)?) -> Void)](./mtrbaseclusternetworkcommissioning/scannetworks%28completion%29.md)
 - [func scanNetworks(with: MTRNetworkCommissioningClusterScanNetworksParams?, completion: (MTRNetworkCommissioningClusterScanNetworksResponseParams?, (any Error)?) -> Void)](./mtrbaseclusternetworkcommissioning/scannetworks%28with,completion%29.md)
+  Scans for available networks on the network interface associated with the cluster instance.
 - [func scanNetworks(with: MTRNetworkCommissioningClusterScanNetworksParams?, completionHandler: (MTRNetworkCommissioningClusterScanNetworksResponseParams?, (any Error)?) -> Void)](./mtrbaseclusternetworkcommissioning/scannetworks%28with,completionhandler%29.md)
 - [func subscribeAttributeAcceptedCommandList(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusternetworkcommissioning/subscribeattributeacceptedcommandlist%28with,subscriptionestablished,reporthandler%29.md)
 - [func subscribeAttributeAcceptedCommandList(withMinInterval: NSNumber, maxInterval: NSNumber, params: MTRSubscribeParams?, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusternetworkcommissioning/subscribeattributeacceptedcommandlist%28withmininterval,maxinterval,params,subscriptionestablished,reporthandler%29.md)

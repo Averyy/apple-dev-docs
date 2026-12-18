@@ -6,7 +6,7 @@
     },
     "https://developer.apple.com/documentation/virtualization/accelerating-the-performance-of-rosetta": {
       "file_path": "documentation/Virtualization/accelerating-the-performance-of-rosetta.md",
-      "hash": "6b179529d421c7eea45fe649e3451326db1a9d048cbfb2f87f6f255e88f56411"
+      "hash": "91bcb121a14600ce1c8810f9e1c26a17fbffe6d00f0bda67bc93f822e8498394"
     },
     "https://developer.apple.com/documentation/virtualization/adding-the-virtualization-entitlement-to-your-project": {
       "file_path": "documentation/Virtualization/adding-the-virtualization-entitlement-to-your-project.md",
@@ -70,7 +70,7 @@
     },
     "https://developer.apple.com/documentation/virtualization/running-macos-in-a-virtual-machine-on-apple-silicon": {
       "file_path": "documentation/Virtualization/running-macos-in-a-virtual-machine-on-apple-silicon.md",
-      "hash": "c3b46d66f74ea33f774cb63a391d748c0dcdc862498ece608a9ea75946079c7e"
+      "hash": "4345d5a48974f15a5ee18e4e271823cd17dd3f0f758529eb1234e21df0910b5c"
     },
     "https://developer.apple.com/documentation/virtualization/serial-ports": {
       "file_path": "documentation/Virtualization/serial-ports.md",
@@ -378,7 +378,7 @@
     },
     "https://developer.apple.com/documentation/virtualization/vzdiskimagestoragedeviceattachment": {
       "file_path": "documentation/Virtualization/vzdiskimagestoragedeviceattachment.md",
-      "hash": "20672557a3efe05e0957ed3d675b01398a1463fdbc97aa346ffcab9c4efa1ce3"
+      "hash": "1ce2a359d5192793c8b4244953dafebeb9cce09268bc3d9b1afca1e3249545e0"
     },
     "https://developer.apple.com/documentation/virtualization/vzdiskimagestoragedeviceattachment/cachingmode": {
       "file_path": "documentation/Virtualization/vzdiskimagestoragedeviceattachment/cachingmode.md",
@@ -386,7 +386,7 @@
     },
     "https://developer.apple.com/documentation/virtualization/vzdiskimagestoragedeviceattachment/init(diskimage:cachingmode:synchronizationmode:)": {
       "file_path": "documentation/Virtualization/vzdiskimagestoragedeviceattachment/init(diskimage,cachingmode,synchronizationmode).md",
-      "hash": "021d3599fae3bf0fe309fa1e0e96713c81da40a36f8814b0eebeac4bd6db35a2"
+      "hash": "3d646e6b5a1186392b8eff821316cec439ad2e8cbf861353ed5f4f6190061b7f"
     },
     "https://developer.apple.com/documentation/virtualization/vzdiskimagestoragedeviceattachment/init(url:readonly:)-498l": {
       "file_path": "documentation/Virtualization/vzdiskimagestoragedeviceattachment/init(url,readonly)-498l.md",
@@ -394,11 +394,11 @@
     },
     "https://developer.apple.com/documentation/virtualization/vzdiskimagestoragedeviceattachment/init(url:readonly:)-9qeco": {
       "file_path": "documentation/Virtualization/vzdiskimagestoragedeviceattachment/init(url,readonly)-9qeco.md",
-      "hash": "25a1e7940860d4b56cc1f3ed9668cf6eafe0cf01028cefd41d6c491ab151e4cb"
+      "hash": "ea395c8ce27e986a38378bc88f23430b1c724f413f0adadc144ff6592cd233bd"
     },
     "https://developer.apple.com/documentation/virtualization/vzdiskimagestoragedeviceattachment/init(url:readonly:cachingmode:synchronizationmode:)-36gc5": {
       "file_path": "documentation/Virtualization/vzdiskimagestoragedeviceattachment/init(url,readonly,cachingmode,synchronizationmode)-36gc5.md",
-      "hash": "a86e2e21b518a11a2ce9a0127db2bd30792a9bab4cea77dcbab53a2ee41a0cba"
+      "hash": "b00c30d9a2a0fb5a14654837eb03cb67204a7da2addfb6555ccf542bc127c1ec"
     },
     "https://developer.apple.com/documentation/virtualization/vzdiskimagestoragedeviceattachment/init(url:readonly:cachingmode:synchronizationmode:)-3wk02": {
       "file_path": "documentation/Virtualization/vzdiskimagestoragedeviceattachment/init(url,readonly,cachingmode,synchronizationmode)-3wk02.md",
@@ -634,7 +634,7 @@
     },
     "https://developer.apple.com/documentation/virtualization/vzerror": {
       "file_path": "documentation/Virtualization/vzerror.md",
-      "hash": "cceaae4753e6113af027dec794dcbe8c8d2374681f7b200aba9068ed614aed77"
+      "hash": "76c91192138739e38c7111afc97d7ccf61acd07452f40aff33e236bf80ef3467"
     },
     "https://developer.apple.com/documentation/virtualization/vzerror/code": {
       "file_path": "documentation/Virtualization/vzerror/code.md",
@@ -786,7 +786,7 @@
     },
     "https://developer.apple.com/documentation/virtualization/vzerror/errordomain": {
       "file_path": "documentation/Virtualization/vzerror/errordomain.md",
-      "hash": "58d4d032ef9136c6303678428d7d53487c186360184855b0cc397cb7c4b1a4b0"
+      "hash": "2608f92a6e25eefad310520d68b67b1ffdcc8fca8b8432efa4f418eade047716"
     },
     "https://developer.apple.com/documentation/virtualization/vzerror/guestprovisioninginvalidfullname": {
       "file_path": "documentation/Virtualization/vzerror/guestprovisioninginvalidfullname.md",
@@ -1138,7 +1138,7 @@
     },
     "https://developer.apple.com/documentation/virtualization/vzlinuxrosettadirectoryshare": {
       "file_path": "documentation/Virtualization/vzlinuxrosettadirectoryshare.md",
-      "hash": "983f97f0fc28aab0df00fb228b157e5aa0dbca58602ded2d37f104d4c5d23e84"
+      "hash": "75356ef61a145ba8ecb29cbdfb47db7cc814aa20c20087113989d475f6e7a634"
     },
     "https://developer.apple.com/documentation/virtualization/vzlinuxrosettadirectoryshare/availability": {
       "file_path": "documentation/Virtualization/vzlinuxrosettadirectoryshare/availability.md",
@@ -1174,7 +1174,7 @@
     },
     "https://developer.apple.com/documentation/virtualization/vzlinuxrosettadirectoryshare/init()": {
       "file_path": "documentation/Virtualization/vzlinuxrosettadirectoryshare/init().md",
-      "hash": "3777f0fa3aafbd8c004164385a0e73a974c5ca5c2cb07c89ffbe357d7561f6f6"
+      "hash": "8cb822a33aae6fbb41393be93c5c19450042241d6d2e2f19caf2fc007513070e"
     },
     "https://developer.apple.com/documentation/virtualization/vzlinuxrosettadirectoryshare/init(error:)": {
       "file_path": "documentation/Virtualization/vzlinuxrosettadirectoryshare/init(error).md",
@@ -2674,11 +2674,11 @@
     },
     "https://developer.apple.com/documentation/virtualization/vzvirtualmachineviewadaptor": {
       "file_path": "documentation/Virtualization/vzvirtualmachineviewadaptor.md",
-      "hash": "1662ab758f0f9b1694791448b7594566e9ce4f0f06259701c946c1feee542f74"
+      "hash": "e6f9a93e1283d670477f249c10753de559183bd7a4f219cc3133f2822a0a73df"
     },
     "https://developer.apple.com/documentation/virtualization/vzvirtualmachineviewadaptor/init(virtualmachine:)": {
       "file_path": "documentation/Virtualization/vzvirtualmachineviewadaptor/init(virtualmachine).md",
-      "hash": "7472cef4b15bf51c93a231a71f1ec472aac6d806294fd150646d768bf7c12e47"
+      "hash": "df09b368670e4ccdea7f705bb06a969c50ec12ccf31904b84da3013210647294"
     },
     "https://developer.apple.com/documentation/virtualization/vzvmnetnetworkdeviceattachment": {
       "file_path": "documentation/Virtualization/vzvmnetnetworkdeviceattachment.md",
@@ -2710,7 +2710,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/virtualization/accelerating-the-performance-of-rosetta.json": {
       "file_path": "documentation/Virtualization/accelerating-the-performance-of-rosetta.md",
-      "hash": "6b179529d421c7eea45fe649e3451326db1a9d048cbfb2f87f6f255e88f56411"
+      "hash": "91bcb121a14600ce1c8810f9e1c26a17fbffe6d00f0bda67bc93f822e8498394"
     },
     "https://developer.apple.com/tutorials/data/documentation/virtualization/adding-the-virtualization-entitlement-to-your-project.json": {
       "file_path": "documentation/Virtualization/adding-the-virtualization-entitlement-to-your-project.md",
@@ -2774,7 +2774,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/virtualization/running-macos-in-a-virtual-machine-on-apple-silicon.json": {
       "file_path": "documentation/Virtualization/running-macos-in-a-virtual-machine-on-apple-silicon.md",
-      "hash": "c3b46d66f74ea33f774cb63a391d748c0dcdc862498ece608a9ea75946079c7e"
+      "hash": "4345d5a48974f15a5ee18e4e271823cd17dd3f0f758529eb1234e21df0910b5c"
     },
     "https://developer.apple.com/tutorials/data/documentation/virtualization/serial-ports.json": {
       "file_path": "documentation/Virtualization/serial-ports.md",
@@ -3082,7 +3082,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/virtualization/vzdiskimagestoragedeviceattachment.json": {
       "file_path": "documentation/Virtualization/vzdiskimagestoragedeviceattachment.md",
-      "hash": "20672557a3efe05e0957ed3d675b01398a1463fdbc97aa346ffcab9c4efa1ce3"
+      "hash": "1ce2a359d5192793c8b4244953dafebeb9cce09268bc3d9b1afca1e3249545e0"
     },
     "https://developer.apple.com/tutorials/data/documentation/virtualization/vzdiskimagestoragedeviceattachment/cachingmode.json": {
       "file_path": "documentation/Virtualization/vzdiskimagestoragedeviceattachment/cachingmode.md",
@@ -3090,7 +3090,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/virtualization/vzdiskimagestoragedeviceattachment/init(diskimage:cachingmode:synchronizationmode:).json": {
       "file_path": "documentation/Virtualization/vzdiskimagestoragedeviceattachment/init(diskimage,cachingmode,synchronizationmode).md",
-      "hash": "021d3599fae3bf0fe309fa1e0e96713c81da40a36f8814b0eebeac4bd6db35a2"
+      "hash": "3d646e6b5a1186392b8eff821316cec439ad2e8cbf861353ed5f4f6190061b7f"
     },
     "https://developer.apple.com/tutorials/data/documentation/virtualization/vzdiskimagestoragedeviceattachment/init(url:readonly:)-498l.json": {
       "file_path": "documentation/Virtualization/vzdiskimagestoragedeviceattachment/init(url,readonly)-498l.md",
@@ -3098,11 +3098,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/virtualization/vzdiskimagestoragedeviceattachment/init(url:readonly:)-9qeco.json": {
       "file_path": "documentation/Virtualization/vzdiskimagestoragedeviceattachment/init(url,readonly)-9qeco.md",
-      "hash": "25a1e7940860d4b56cc1f3ed9668cf6eafe0cf01028cefd41d6c491ab151e4cb"
+      "hash": "ea395c8ce27e986a38378bc88f23430b1c724f413f0adadc144ff6592cd233bd"
     },
     "https://developer.apple.com/tutorials/data/documentation/virtualization/vzdiskimagestoragedeviceattachment/init(url:readonly:cachingmode:synchronizationmode:)-36gc5.json": {
       "file_path": "documentation/Virtualization/vzdiskimagestoragedeviceattachment/init(url,readonly,cachingmode,synchronizationmode)-36gc5.md",
-      "hash": "a86e2e21b518a11a2ce9a0127db2bd30792a9bab4cea77dcbab53a2ee41a0cba"
+      "hash": "b00c30d9a2a0fb5a14654837eb03cb67204a7da2addfb6555ccf542bc127c1ec"
     },
     "https://developer.apple.com/tutorials/data/documentation/virtualization/vzdiskimagestoragedeviceattachment/init(url:readonly:cachingmode:synchronizationmode:)-3wk02.json": {
       "file_path": "documentation/Virtualization/vzdiskimagestoragedeviceattachment/init(url,readonly,cachingmode,synchronizationmode)-3wk02.md",
@@ -3338,7 +3338,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/virtualization/vzerror.json": {
       "file_path": "documentation/Virtualization/vzerror.md",
-      "hash": "cceaae4753e6113af027dec794dcbe8c8d2374681f7b200aba9068ed614aed77"
+      "hash": "76c91192138739e38c7111afc97d7ccf61acd07452f40aff33e236bf80ef3467"
     },
     "https://developer.apple.com/tutorials/data/documentation/virtualization/vzerror/code.json": {
       "file_path": "documentation/Virtualization/vzerror/code.md",
@@ -3490,7 +3490,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/virtualization/vzerror/errordomain.json": {
       "file_path": "documentation/Virtualization/vzerror/errordomain.md",
-      "hash": "58d4d032ef9136c6303678428d7d53487c186360184855b0cc397cb7c4b1a4b0"
+      "hash": "2608f92a6e25eefad310520d68b67b1ffdcc8fca8b8432efa4f418eade047716"
     },
     "https://developer.apple.com/tutorials/data/documentation/virtualization/vzerror/guestprovisioninginvalidfullname.json": {
       "file_path": "documentation/Virtualization/vzerror/guestprovisioninginvalidfullname.md",
@@ -3842,7 +3842,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/virtualization/vzlinuxrosettadirectoryshare.json": {
       "file_path": "documentation/Virtualization/vzlinuxrosettadirectoryshare.md",
-      "hash": "983f97f0fc28aab0df00fb228b157e5aa0dbca58602ded2d37f104d4c5d23e84"
+      "hash": "75356ef61a145ba8ecb29cbdfb47db7cc814aa20c20087113989d475f6e7a634"
     },
     "https://developer.apple.com/tutorials/data/documentation/virtualization/vzlinuxrosettadirectoryshare/availability.json": {
       "file_path": "documentation/Virtualization/vzlinuxrosettadirectoryshare/availability.md",
@@ -3878,7 +3878,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/virtualization/vzlinuxrosettadirectoryshare/init().json": {
       "file_path": "documentation/Virtualization/vzlinuxrosettadirectoryshare/init().md",
-      "hash": "3777f0fa3aafbd8c004164385a0e73a974c5ca5c2cb07c89ffbe357d7561f6f6"
+      "hash": "8cb822a33aae6fbb41393be93c5c19450042241d6d2e2f19caf2fc007513070e"
     },
     "https://developer.apple.com/tutorials/data/documentation/virtualization/vzlinuxrosettadirectoryshare/init(error:).json": {
       "file_path": "documentation/Virtualization/vzlinuxrosettadirectoryshare/init(error).md",
@@ -5378,11 +5378,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/virtualization/vzvirtualmachineviewadaptor.json": {
       "file_path": "documentation/Virtualization/vzvirtualmachineviewadaptor.md",
-      "hash": "1662ab758f0f9b1694791448b7594566e9ce4f0f06259701c946c1feee542f74"
+      "hash": "e6f9a93e1283d670477f249c10753de559183bd7a4f219cc3133f2822a0a73df"
     },
     "https://developer.apple.com/tutorials/data/documentation/virtualization/vzvirtualmachineviewadaptor/init(virtualmachine:).json": {
       "file_path": "documentation/Virtualization/vzvirtualmachineviewadaptor/init(virtualmachine).md",
-      "hash": "7472cef4b15bf51c93a231a71f1ec472aac6d806294fd150646d768bf7c12e47"
+      "hash": "df09b368670e4ccdea7f705bb06a969c50ec12ccf31904b84da3013210647294"
     },
     "https://developer.apple.com/tutorials/data/documentation/virtualization/vzvmnetnetworkdeviceattachment.json": {
       "file_path": "documentation/Virtualization/vzvmnetnetworkdeviceattachment.md",

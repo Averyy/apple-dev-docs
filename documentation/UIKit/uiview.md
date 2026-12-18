@@ -429,6 +429,10 @@ override func viewDidLoad() {
 - [func edgeInsets(for: UIView.LayoutRegion) -> UIEdgeInsets](./uiview/edgeinsets%28for%29.md)
 - [func layoutGuide(for: UIView.LayoutRegion) -> UILayoutGuide](./uiview/layoutguide%28for%29.md)
 - [UIViewLayoutRegion](./uiviewlayoutregion.md)
+- [+ layoutRegionForBarOnDirectionalEdge:extent:](./uiviewlayoutregion/layoutregionforbarondirectionaledge_extent_.md)
+  Returns a bar layout region of a given extent on a given directional edge.
+- [+ layoutRegionForBarOnEdge:extent:](./uiviewlayoutregion/layoutregionforbaronedge_extent_.md)
+  Returns a bar layout region of a given extent on a given edge.
 - [UIViewLayoutRegionAdaptivityAxis](./uiviewlayoutregionadaptivityaxis.md)
 ### Inspecting reserved regions
 - [UIView.ReservedRegion](./uiview/reservedregion.md)

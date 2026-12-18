@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Clear Week Day Schedule command in the Door Lock cluster, which clears one or all of a user’s weekly schedules.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

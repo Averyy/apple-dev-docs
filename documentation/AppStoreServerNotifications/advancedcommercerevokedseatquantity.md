@@ -21,8 +21,6 @@ int32 advancedCommerceRevokedSeatQuantity
 
 ## Discussion
 
-> ❗ **Important**:  Multiseat purchases with the Advanced Commerce API are only available in the sandbox environment.
-
 The `revokedSeatQuantity` field of [`advancedCommerceRefund`](./advancedcommercerefund.md) uses this type. It’s present when a refund revokes some, but not all, of the seats of a subscription that a customer buys as a multiseat purchase.
 
 To revoke seats, call the [`Revoke Subscription`](../AdvancedCommerceAPI/revoke-subscription.md) endpoint and specify the [`revokeSeatQuantity`](../AdvancedCommerceAPI/revokeseatquantity.md). The App Store then sends a `REFUND` [`notificationType`](./notificationtype.md). If the subscription remains active with its remaining seats, the notification has a subtype of `SEATS`. If the request revokes every seat, the notification has no subtype.

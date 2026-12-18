@@ -9,6 +9,10 @@ Learn about new features and updates in the Advanced Commerce API.
 
 Use this changelog to learn about feature updates, deprecations, and removals for the Advanced Commerce API.
 
+## Server update – December 14, 2026
+
+- Added the following error codes: [`MigrationInvitationModeChangeNotAllowedError`](./migrationinvitationmodechangenotallowederror.md), [`ModifyOfBundleItemNotAllowedError`](./modifyofbundleitemnotallowederror.md), and [`ProratedPriceNotAllowedForMultiSeatSubscriptionError`](./proratedpricenotallowedformultiseatsubscriptionerror.md).
+
 ## 1.3 – November 17, 2026
 
 - Added V2 of the following requests:  [`OneTimeChargeCreateRequest`](./onetimechargecreaterequest.md), [`SubscriptionCreateRequest`](./subscriptioncreaterequest.md), [`SubscriptionModifyInAppRequest`](./subscriptionmodifyinapprequest.md), [`SubscriptionReactivateInAppRequest`](./subscriptionreactivateinapprequest.md), [`Change Subscription Price`](./change-subscription-price.md), [`Change Subscription Metadata`](./change-subscription-metadata.md), [`Migrate a Subscription to Advanced Commerce API`](./migrate-subscription-to-advanced-commerce-api.md) and [`Request Transaction Refund`](./request-transaction-refund.md).

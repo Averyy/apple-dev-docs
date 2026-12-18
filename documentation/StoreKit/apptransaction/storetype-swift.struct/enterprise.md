@@ -21,6 +21,10 @@ A value that indicates Apple Business.
 static let enterprise: AppTransaction.StoreType
 ```
 
+## Mentions
+
+- [Testing a volume purchase in Xcode](../../testing-a-volume-purchase-in-xcode.md)
+
 ## See Also
 
 ### Getting store types

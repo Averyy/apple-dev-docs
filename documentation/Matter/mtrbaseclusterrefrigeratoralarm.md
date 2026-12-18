@@ -4,7 +4,7 @@
 **Kind**: class  
 **Role**: Class
 
-Cluster Refrigerator Alarm
+An interface for configuring the alarms of a refrigerator.
 
 **Availability**:
 - iOS 18.4+
@@ -24,10 +24,6 @@ class MTRBaseClusterRefrigeratorAlarm
 ```objc
 @interface MTRBaseClusterRefrigeratorAlarm : MTRGenericBaseCluster
 ```
-
-## Overview
-
-Attributes and commands for configuring the Refrigerator alarm.
 
 ## Topics
 

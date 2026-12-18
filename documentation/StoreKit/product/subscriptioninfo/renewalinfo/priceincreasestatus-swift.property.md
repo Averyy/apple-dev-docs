@@ -23,6 +23,7 @@ let priceIncreaseStatus: Product.SubscriptionInfo.RenewalInfo.PriceIncreaseStatu
 
 ## Mentions
 
+- [Testing price increase consent in Xcode](../../../testing-price-increase-consent-in-xcode.md)
 - [Managing Price Increases for Auto-Renewable Subscriptions](../../../managing-price-increases-for-auto-renewable-subscriptions.md)
 
 ## Discussion

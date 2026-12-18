@@ -4,7 +4,7 @@
 **Kind**: class  
 **Role**: Class
 
-Cluster Power Topology
+An interface for expressing how power flows between endpoints.
 
 **Availability**:
 - iOS 18.4+
@@ -24,10 +24,6 @@ class MTRBaseClusterPowerTopology
 ```objc
 @interface MTRBaseClusterPowerTopology : MTRGenericBaseCluster
 ```
-
-## Overview
-
-The Power Topology Cluster provides a mechanism for expressing how power is flowing between endpoints.
 
 ## Topics
 

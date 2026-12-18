@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Clear Holiday Schedule command in the Door Lock cluster, which clears one or all holiday schedules.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

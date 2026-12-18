@@ -21,6 +21,11 @@ The subscription expired.
 static let expired: Product.SubscriptionInfo.RenewalState
 ```
 
+## Mentions
+
+- [Testing billing retry and the billing grace period in Xcode](../../../testing-billing-retry-and-grace-periods-in-xcode.md)
+- [Testing the manage subscriptions sheet in Xcode](../../../testing-managing-subscriptions-in-xcode.md)
+
 ## See Also
 
 ### Getting the renewal state

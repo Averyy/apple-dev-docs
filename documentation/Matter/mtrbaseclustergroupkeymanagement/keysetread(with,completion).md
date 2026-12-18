@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Lets an administrator read the state of the specified group key set.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -26,6 +28,11 @@ func keySetRead(with params: MTRGroupKeyManagementClusterKeySetReadParams) async
 ```objc
 - (void) keySetReadWithParams:(MTRGroupKeyManagementClusterKeySetReadParams *) params completion:(void (^)(MTRGroupKeyManagementClusterKeySetReadResponseParams *data, NSError *error)) completion;
 ```
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTRGroupKeyManagementClusterKeySetReadParams`](../mtrgroupkeymanagementclusterkeysetreadparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the handler receives a response, an [`MTRGroupKeyManagementClusterKeySetReadResponseParams`](../mtrgroupkeymanagementclusterkeysetreadresponseparams.md) parameter.
 
 
 ---

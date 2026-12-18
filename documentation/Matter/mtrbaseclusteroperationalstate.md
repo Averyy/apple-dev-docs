@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+An interface for monitoring and controlling the operational state of a device that uses a state machine.
+
 **Availability**:
 - iOS 17.4+
 - iPadOS 17.4+
@@ -23,6 +25,10 @@ class MTRBaseClusterOperationalState
 @interface MTRBaseClusterOperationalState : MTRGenericBaseCluster
 ```
 
+## Overview
+
+Use this class to read the attributes of this cluster and send its commands to one endpoint of a node. Create an instance with [`init(device:endpointID:queue:)`](./mtrbaseclusteroperationalstate/init%28device,endpointid,queue%29.md), passing the [`MTRBaseDevice`](./mtrbasedevice.md) that represents the node, the ID of the endpoint, and the queue on which the framework calls your completion handlers.
+
 ## Topics
 
 ### Initializers
@@ -31,6 +37,7 @@ class MTRBaseClusterOperationalState
 ### Instance Methods
 - [func pause(completion: (MTROperationalStateClusterOperationalCommandResponseParams?, (any Error)?) -> Void)](./mtrbaseclusteroperationalstate/pause%28completion%29.md)
 - [func pause(with: MTROperationalStateClusterPauseParams?, completion: (MTROperationalStateClusterOperationalCommandResponseParams?, (any Error)?) -> Void)](./mtrbaseclusteroperationalstate/pause%28with,completion%29.md)
+  Pauses the operation.
 - [func readAttributeAcceptedCommandList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusteroperationalstate/readattributeacceptedcommandlist%28completion%29.md)
 - [func readAttributeAttributeList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusteroperationalstate/readattributeattributelist%28completion%29.md)
 - [func readAttributeClusterRevision(completion: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusteroperationalstate/readattributeclusterrevision%28completion%29.md)
@@ -44,10 +51,13 @@ class MTRBaseClusterOperationalState
 - [func readAttributePhaseList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusteroperationalstate/readattributephaselist%28completion%29.md)
 - [func resume(completion: (MTROperationalStateClusterOperationalCommandResponseParams?, (any Error)?) -> Void)](./mtrbaseclusteroperationalstate/resume%28completion%29.md)
 - [func resume(with: MTROperationalStateClusterResumeParams?, completion: (MTROperationalStateClusterOperationalCommandResponseParams?, (any Error)?) -> Void)](./mtrbaseclusteroperationalstate/resume%28with,completion%29.md)
+  Resumes the operation.
 - [func start(completion: (MTROperationalStateClusterOperationalCommandResponseParams?, (any Error)?) -> Void)](./mtrbaseclusteroperationalstate/start%28completion%29.md)
 - [func start(with: MTROperationalStateClusterStartParams?, completion: (MTROperationalStateClusterOperationalCommandResponseParams?, (any Error)?) -> Void)](./mtrbaseclusteroperationalstate/start%28with,completion%29.md)
+  Starts the operation.
 - [func stop(completion: (MTROperationalStateClusterOperationalCommandResponseParams?, (any Error)?) -> Void)](./mtrbaseclusteroperationalstate/stop%28completion%29.md)
 - [func stop(with: MTROperationalStateClusterStopParams?, completion: (MTROperationalStateClusterOperationalCommandResponseParams?, (any Error)?) -> Void)](./mtrbaseclusteroperationalstate/stop%28with,completion%29.md)
+  Stops the operation.
 - [func subscribeAttributeAcceptedCommandList(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusteroperationalstate/subscribeattributeacceptedcommandlist%28with,subscriptionestablished,reporthandler%29.md)
 - [func subscribeAttributeAttributeList(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusteroperationalstate/subscribeattributeattributelist%28with,subscriptionestablished,reporthandler%29.md)
 - [func subscribeAttributeClusterRevision(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusteroperationalstate/subscribeattributeclusterrevision%28with,subscriptionestablished,reporthandler%29.md)

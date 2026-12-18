@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Move To Hue And Saturation command in the Color Control cluster, which moves a device to a requested hue and saturation.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

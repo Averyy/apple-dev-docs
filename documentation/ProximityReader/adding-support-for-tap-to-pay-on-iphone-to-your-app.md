@@ -1,13 +1,13 @@
 # Adding support for Tap to Pay on iPhone to your app
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Role**: Article
 
 Configure your app to use Tap to Pay on iPhone to read contactless payment cards.
 
 ## Overview
 
-Tap to Pay on iPhone lets an app use the person’s iPhone to read contactless payment cards without any additional hardware. Merchants use your app to request payments from customers, and process the financial transactions using the back-end payment services you offer. Your app uses the [ProximityReader](./ProximityReader.md) framework to read the payment method someone presents. You then pass that payment method and transaction details to the payment service provider you use to handle financial transactions.
+Tap to Pay on iPhone lets an app use the person’s iPhone to read contactless payment cards without any additional hardware. Merchants use your app to request payments from customers, and process the financial transactions using the back-end payment services you offer. Your app uses the [Proximity Reader](./ProximityReader.md) framework to read the payment method someone presents. You then pass that payment method and transaction details to the payment service provider you use to handle financial transactions.
 
 > ❗ **Important**: Apps must have the appropriate entitlements to use Tap to Pay on iPhone. For more information, see [Setting up Tap to Pay on iPhone](./setting-up-the-entitlement-for-tap-to-pay-on-iphone.md).
 
@@ -208,13 +208,9 @@ When you delete the reader and session objects, the system clears out the curren
 
 ## See Also
 
-### Payment card reader
+### Essentials
 - [Setting up Tap to Pay on iPhone](./setting-up-the-entitlement-for-tap-to-pay-on-iphone.md)
   Request and configure the required entitlement to support Tap to Pay on iPhone.
-- [class PaymentCardReader](./paymentcardreader.md)
-  An object you use to configure Tap to Pay on iPhone on the current device.
-- [class PaymentCardReaderSession](./paymentcardreadersession.md)
-  The object you use to start reading a contactless payment or loyalty card.
 
 
 ---

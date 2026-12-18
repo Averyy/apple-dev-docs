@@ -1,6 +1,6 @@
 # prepare(using:updateHandler:)
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Kind**: method  
 **Role**: Instance Method
 

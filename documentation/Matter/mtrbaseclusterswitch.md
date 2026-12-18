@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+An interface to a switch device’s interactions, available as attributes for latching switches and as events for all switches.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -22,6 +24,12 @@ class MTRBaseClusterSwitch
 ```objc
 @interface MTRBaseClusterSwitch : MTRGenericBaseCluster
 ```
+
+## Overview
+
+This cluster exposes interactions with a switch device so that other devices can use them. The cluster supports two types of switch device, which their feature flags distinguish: a latching switch, such as a rocker switch, and a momentary switch, such as a push button. The cluster exposes interactions as attributes for a latching switch, and as events for both types. You can subscribe to these attributes and events to learn of the interactions, and act on them, for example by sending commands to control a light or a window shade.
+
+Use this class to read the attributes of this cluster on one endpoint of a node. Create an instance with [`init(device:endpointID:queue:)`](./mtrbaseclusterswitch/init%28device,endpointid,queue%29.md), passing the [`MTRBaseDevice`](./mtrbasedevice.md) that represents the node, the ID of the endpoint, and the queue on which the framework calls your completion handlers.
 
 ## Topics
 

@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Launches the app, optionally passing it data.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -26,6 +28,11 @@ func launchApp(with params: MTRApplicationLauncherClusterLaunchAppParams?) async
 ```objc
 - (void) launchAppWithParams:(MTRApplicationLauncherClusterLaunchAppParams *) params completion:(void (^)(MTRApplicationLauncherClusterLauncherResponseParams *data, NSError *error)) completion;
 ```
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTRApplicationLauncherClusterLaunchAppParams`](../mtrapplicationlauncherclusterlaunchappparams.md) object. Pass `nil` if the command doesn’t require any properties from the parameter type.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the handler receives a response, an [`MTRApplicationLauncherClusterLauncherResponseParams`](../mtrapplicationlauncherclusterlauncherresponseparams.md) parameter.
 
 
 ---

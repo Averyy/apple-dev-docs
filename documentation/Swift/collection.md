@@ -294,6 +294,8 @@ The performance of some collection operations depends on the type of index that 
 - [Sequence](./sequence.md)
 ### Inherited By
 - [BidirectionalCollection](./bidirectionalcollection.md)
+- [CxxMutableRandomAccessCollection](../Cxx/cxxmutablerandomaccesscollection.md)
+- [CxxRandomAccessCollection](../Cxx/cxxrandomaccesscollection.md)
 - [LazyCollectionProtocol](./lazycollectionprotocol.md)
 - [MutableCollection](./mutablecollection.md)
 - [RandomAccessCollection](./randomaccesscollection.md)

@@ -4,6 +4,8 @@
 **Kind**: typealias  
 **Role**: Type Alias
 
+A handler that the framework calls when an operation completes, with an error if the operation fails.
+
 **Availability**:
 - iOS 16.0+
 - iPadOS 16.0+

@@ -38,6 +38,8 @@ protocol Iterable<Element, Failure> : ~Copyable, ~Escapable
 
 ## Relationships
 
+### Inherited By
+- [CxxIterable](../Cxx/cxxiterable.md)
 ### Conforming Types
 - [InlineArray](./inlinearray.md)
 - [MutableRawSpan](./mutablerawspan.md)

@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Fast Forward command in the Media Playback cluster, which advances through media.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -22,6 +24,10 @@ class MTRMediaPlaybackClusterFastForwardParams
 ```objc
 @interface MTRMediaPlaybackClusterFastForwardParams : NSObject
 ```
+
+## Overview
+
+Pass an instance of this type to the [`fastForward(with:completion:)`](./mtrbaseclustermediaplayback/fastforward%28with,completion%29.md) method.
 
 ## Topics
 

@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Notify Update Applied command in the OTA Software Update Provider cluster, which reports that a node applied an update.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+

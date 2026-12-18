@@ -21,6 +21,10 @@ Returns a Boolean value that determines the customer’s eligibility for an intr
 static func isEligibleForIntroOffer(for groupID: String) async -> Bool
 ```
 
+## Mentions
+
+- [Testing an introductory offer in Xcode](../../testing-an-introductory-offer-in-xcode.md)
+
 ## Return Value
 
 `true` if the customer is eligible for an introductory offer on any auto-renewable subscription within the subscription group; `false` otherwise.

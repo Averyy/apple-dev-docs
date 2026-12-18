@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Set Active Schedule Request command in the Thermostat cluster, which sets the active schedule.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+

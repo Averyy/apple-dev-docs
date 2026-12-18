@@ -4,7 +4,7 @@
 **Kind**: method  
 **Role**: Instance Method
 
-Command GoHome
+Sends the device to seek its charging dock.
 
 **Availability**:
 - iOS 18.4+
@@ -31,7 +31,12 @@ func goHome(with params: MTRRVCOperationalStateClusterGoHomeParams?) async throw
 
 ## Discussion
 
-On receipt of this command, the device SHALL start seeking the charging dock, if possible in the current state of the device.
+The device starts seeking the charging dock, if its current state allows.
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTRRVCOperationalStateClusterGoHomeParams`](../mtrrvcoperationalstateclustergohomeparams.md) object. Pass `nil` if the command doesn’t require any properties from the parameter type.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the handler receives a response, an [`MTRRVCOperationalStateClusterOperationalCommandResponseParams`](../mtrrvcoperationalstateclusteroperationalcommandresponseparams.md) parameter.
 
 
 ---

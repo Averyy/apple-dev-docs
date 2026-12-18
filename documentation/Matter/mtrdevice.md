@@ -51,10 +51,13 @@ class MTRDevice
 ### Instance Methods
 - [func downloadLog(of: MTRDiagnosticLogType, timeout: TimeInterval, queue: dispatch_queue_t, completion: (URL?, (any Error)?) -> Void)](./mtrdevice/downloadlog%28of,timeout,queue,completion%29.md)
 - [func invokeCommand(withEndpointID: NSNumber, clusterID: NSNumber, commandID: NSNumber, commandFields: [String : Any]?, expectedValues: [[String : Any]]?, expectedValueInterval: NSNumber?, queue: dispatch_queue_t, completion: ([[String : Any]]?, (any Error)?) -> Void)](./mtrdevice/invokecommand%28withendpointid,clusterid,commandid,commandfields,expectedvalues,expectedvalueinterval,queue,completion%29.md)
+  Invokes a command at the specified command path.
 - [func invokeCommand(withEndpointID: NSNumber, clusterID: NSNumber, commandID: NSNumber, commandFields: Any, expectedValues: [[String : Any]]?, expectedValueInterval: NSNumber?, timedInvokeTimeout: NSNumber?, clientQueue: dispatch_queue_t, completion: ([[String : Any]]?, (any Error)?) -> Void)](./mtrdevice/invokecommand%28withendpointid,clusterid,commandid,commandfields,expectedvalues,expectedvalueinterval,timedinvoketimeout,clientqueue,completion%29.md)
 - [func invokeCommand(withEndpointID: NSNumber, clusterID: NSNumber, commandID: NSNumber, commandFields: Any, expectedValues: [[String : Any]]?, expectedValueInterval: NSNumber?, timedInvokeTimeout: NSNumber?, queue: dispatch_queue_t, completion: ([[String : Any]]?, (any Error)?) -> Void)](./mtrdevice/invokecommand%28withendpointid,clusterid,commandid,commandfields,expectedvalues,expectedvalueinterval,timedinvoketimeout,queue,completion%29.md)
 - [func openCommissioningWindow(withDiscriminator: NSNumber, duration: NSNumber, queue: dispatch_queue_t, completion: (MTRSetupPayload?, (any Error)?) -> Void)](./mtrdevice/opencommissioningwindow%28withdiscriminator,duration,queue,completion%29.md)
+  Opens a commissioning window on the device, using a random setup passcode.
 - [func openCommissioningWindow(withSetupPasscode: NSNumber, discriminator: NSNumber, duration: NSNumber, queue: dispatch_queue_t, completion: (MTRSetupPayload?, (any Error)?) -> Void)](./mtrdevice/opencommissioningwindow%28withsetuppasscode,discriminator,duration,queue,completion%29.md)
+  Opens a commissioning window on the device.
 - [func readAttribute(withEndpointID: NSNumber, clusterID: NSNumber, attributeID: NSNumber, params: MTRReadParams?) -> [String : Any]?](./mtrdevice/readattribute%28withendpointid,clusterid,attributeid,params%29.md)
 - [func setDelegate(any MTRDeviceDelegate, queue: dispatch_queue_t)](./mtrdevice/setdelegate%28_,queue%29.md)
   Set the delegate to receive asynchronous callbacks about the device.

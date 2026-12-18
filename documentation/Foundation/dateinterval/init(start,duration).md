@@ -21,6 +21,10 @@ Initializes an interval with the specified start date and duration.
 init(start: Date, duration: TimeInterval)
 ```
 
+## Mentions
+
+- [Comparing points in time and time spans](../comparing-points-in-time-and-time-spans.md)
+
 ## Discussion
 
 Precondition: `duration >= 0`

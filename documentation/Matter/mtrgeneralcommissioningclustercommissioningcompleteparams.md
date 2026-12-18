@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Commissioning Complete command in the General Commissioning cluster, which signals that commissioning steps are finished.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

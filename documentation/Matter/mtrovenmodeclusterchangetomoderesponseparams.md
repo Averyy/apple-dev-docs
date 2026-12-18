@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The response that the Change To Mode command in the Oven Mode cluster returns, with a status and optional status text.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+
@@ -27,7 +29,7 @@ class MTROvenModeClusterChangeToModeResponseParams
 
 ### Initializers
 - [init(responseValue: [String : Any]) throws](./mtrovenmodeclusterchangetomoderesponseparams/init%28responsevalue%29.md)
-  Initialize an MTROvenModeClusterChangeToModeResponseParams with a response-value dictionary of the sort that MTRDeviceResponseHandler would receive.
+  Creates an instance from a response-value dictionary.
 ### Instance Properties
 - [var status: NSNumber](./mtrovenmodeclusterchangetomoderesponseparams/status.md)
 - [var statusText: String?](./mtrovenmodeclusterchangetomoderesponseparams/statustext.md)

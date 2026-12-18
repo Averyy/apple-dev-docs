@@ -21,6 +21,7 @@ func beginRefundRequest(in scene: UIWindowScene) async throws -> Transaction.Ref
 ## Mentions
 
 - [Managing the life cycle of multiseat subscriptions](../managing-the-life-cycle-of-multiseat-subscriptions.md)
+- [Merchandising subscription bundles in your app](../merchandising-bundles.md)
 - [Testing multiseat subscriptions](../testing-multiseat-subscriptions.md)
 - [Testing refund requests](../testing-refund-requests.md)
 
@@ -41,6 +42,14 @@ Refund requests in your app aren’t available for multiseat subscriptions. Dire
 For information about setting up your server to receive notifications, see [Enabling App Store Server Notifications](../enabling-app-store-server-notifications.md).
 
 > **Note**:  If your app uses SwiftUI, use [`refundRequestSheet(for:isPresented:onDismiss:)`](../../SwiftUI/view/refundrequestsheet%28for,ispresented,ondismiss%29.md) instead. For example usage, see [Food Truck: Building a SwiftUI multiplatform app](../../SwiftUI/food-truck-building-a-swiftui-multiplatform-app.md).
+
+### Request a refund for a subscription bundle or suite
+
+Refund requests support subscription bundles and subscription suites, in both the sandbox environment and production.
+
+A customer refunds the bundle or the suite itself. There’s no way to refund one of the individual subscriptions it contains while leaving the rest of the purchase in place, because the customer paid for the bundle or suite as a single product. Passing a transaction for a subscription the customer gets through a bundle or a suite starts a refund request for that bundle or suite purchase.
+
+For more information on bundles and suites, see [Merchandising subscription bundles in your app](../merchandising-bundles.md) and [Merchandising subscription suites in your app](../merchandising-suites.md).
 
 ### Test refund requests
 

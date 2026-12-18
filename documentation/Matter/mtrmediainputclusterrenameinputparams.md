@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Rename Input command in the Media Input cluster, which renames the input at a specific index in the input list.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

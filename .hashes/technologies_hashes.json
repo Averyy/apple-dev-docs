@@ -2,11 +2,11 @@
   "hashes": {
     "https://developer.apple.com/documentation/technologies": {
       "file_path": "documentation/technologies/technologies.md",
-      "hash": "6874bab104e3a1cf1b1393f4cd2c371835d89e2f00acc4d93328eec6a4708e15"
+      "hash": "aee505e8e0104d4771b1ec89b04011898f9f03164a1141378475d7173805dd02"
     },
     "https://developer.apple.com/tutorials/data/documentation/technologies.json": {
       "file_path": "documentation/technologies/technologies.md",
-      "hash": "6874bab104e3a1cf1b1393f4cd2c371835d89e2f00acc4d93328eec6a4708e15"
+      "hash": "aee505e8e0104d4771b1ec89b04011898f9f03164a1141378475d7173805dd02"
     }
   },
   "metadata": {

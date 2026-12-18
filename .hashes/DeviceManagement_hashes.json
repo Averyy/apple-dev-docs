@@ -1734,7 +1734,7 @@
     },
     "https://developer.apple.com/documentation/devicemanagement/extensiblesinglesignon": {
       "file_path": "documentation/DeviceManagement/extensiblesinglesignon.md",
-      "hash": "3c3b8b603f3c1964d08be5d63a9d993fca4dfc17b422d4613eb57aa68036bb3d"
+      "hash": "4eecfa18a1241408e6d1c7f9b4a826b6d5c13e237501211b136b2e7832fa5eae"
     },
     "https://developer.apple.com/documentation/devicemanagement/extensiblesinglesignon/extensiondata-data.dictionary": {
       "file_path": "documentation/DeviceManagement/extensiblesinglesignon/extensiondata-data.dictionary.md",
@@ -1758,7 +1758,7 @@
     },
     "https://developer.apple.com/documentation/devicemanagement/extensiblesinglesignonkerberos": {
       "file_path": "documentation/DeviceManagement/extensiblesinglesignonkerberos.md",
-      "hash": "2a6b46ed301a1ef1a24c79726c1f68f23ef566d527ecf77209660690f91b3326"
+      "hash": "1e03cee829420f172e94e8d7aedabd8cc360450318b989a060eee49063dbb72e"
     },
     "https://developer.apple.com/documentation/devicemanagement/extensiblesinglesignonkerberos/extensiondata-data.dictionary": {
       "file_path": "documentation/DeviceManagement/extensiblesinglesignonkerberos/extensiondata-data.dictionary.md",
@@ -2374,7 +2374,7 @@
     },
     "https://developer.apple.com/documentation/devicemanagement/installapplicationcommand/command-data.dictionary/options-data.dictionary": {
       "file_path": "documentation/DeviceManagement/installapplicationcommand/command-data.dictionary/options-data.dictionary.md",
-      "hash": "3d251b60318558f01c0ac7cfddc9d4411344395151c499c8ea411a7da35f8688"
+      "hash": "e29828db9868ffe6d9ffa666ef75852d6b3505a8908c0fe55687251d99d0ece2"
     },
     "https://developer.apple.com/documentation/devicemanagement/installapplicationresponse": {
       "file_path": "documentation/DeviceManagement/installapplicationresponse.md",
@@ -3502,7 +3502,7 @@
     },
     "https://developer.apple.com/documentation/devicemanagement/privacypreferencespolicycontrol/services-data.dictionary": {
       "file_path": "documentation/DeviceManagement/privacypreferencespolicycontrol/services-data.dictionary.md",
-      "hash": "c9db5b7147ea6a5d58bd8b722eb0cd30e90a8a3e01f742ac0f0a1cf30abed8c8"
+      "hash": "d64e7aea8bb8b1875edb74c5f144281940d4914a68f9274f36f7c4332ae839a3"
     },
     "https://developer.apple.com/documentation/devicemanagement/privacypreferencespolicycontrol/services-data.dictionary/identity": {
       "file_path": "documentation/DeviceManagement/privacypreferencespolicycontrol/services-data.dictionary/identity.md",
@@ -3834,7 +3834,7 @@
     },
     "https://developer.apple.com/documentation/devicemanagement/restrictions": {
       "file_path": "documentation/DeviceManagement/restrictions.md",
-      "hash": "d4281335869e64316c844ce60cabefe26241dc198b616796145ed8a49c5d3daa"
+      "hash": "4e74a1dd56e1fa3514e02591f3f817842072172a477cf3ae72e8d9990c084cf7"
     },
     "https://developer.apple.com/documentation/devicemanagement/restrictions-command": {
       "file_path": "documentation/DeviceManagement/restrictions-command.md",
@@ -4486,7 +4486,7 @@
     },
     "https://developer.apple.com/documentation/devicemanagement/settingscommand/command-data.dictionary/settings-data.dictionary/shareddeviceconfiguration-data.dictionary/authenticatedtemporarysession-data.dictionary": {
       "file_path": "documentation/DeviceManagement/settingscommand/command-data.dictionary/settings-data.dictionary/shareddeviceconfiguration-data.dictionary/authenticatedtemporarysession-data.dictionary.md",
-      "hash": "6b4e4cf85564577ec17ea525c5bd66f6e8b151004382aa987232e29642ef0264"
+      "hash": "d9828f7e691982d4f1e7a4259883c8abd40639a88d142acb5a459e98e91487b8"
     },
     "https://developer.apple.com/documentation/devicemanagement/settingscommand/command-data.dictionary/settings-data.dictionary/shareddeviceconfiguration-data.dictionary/awaituserconfiguration-data.dictionary": {
       "file_path": "documentation/DeviceManagement/settingscommand/command-data.dictionary/settings-data.dictionary/shareddeviceconfiguration-data.dictionary/awaituserconfiguration-data.dictionary.md",
@@ -7430,7 +7430,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/extensiblesinglesignon.json": {
       "file_path": "documentation/DeviceManagement/extensiblesinglesignon.md",
-      "hash": "3c3b8b603f3c1964d08be5d63a9d993fca4dfc17b422d4613eb57aa68036bb3d"
+      "hash": "4eecfa18a1241408e6d1c7f9b4a826b6d5c13e237501211b136b2e7832fa5eae"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/extensiblesinglesignon/extensiondata-data.dictionary.json": {
       "file_path": "documentation/DeviceManagement/extensiblesinglesignon/extensiondata-data.dictionary.md",
@@ -7454,7 +7454,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/extensiblesinglesignonkerberos.json": {
       "file_path": "documentation/DeviceManagement/extensiblesinglesignonkerberos.md",
-      "hash": "2a6b46ed301a1ef1a24c79726c1f68f23ef566d527ecf77209660690f91b3326"
+      "hash": "1e03cee829420f172e94e8d7aedabd8cc360450318b989a060eee49063dbb72e"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/extensiblesinglesignonkerberos/extensiondata-data.dictionary.json": {
       "file_path": "documentation/DeviceManagement/extensiblesinglesignonkerberos/extensiondata-data.dictionary.md",
@@ -8070,7 +8070,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/installapplicationcommand/command-data.dictionary/options-data.dictionary.json": {
       "file_path": "documentation/DeviceManagement/installapplicationcommand/command-data.dictionary/options-data.dictionary.md",
-      "hash": "3d251b60318558f01c0ac7cfddc9d4411344395151c499c8ea411a7da35f8688"
+      "hash": "e29828db9868ffe6d9ffa666ef75852d6b3505a8908c0fe55687251d99d0ece2"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/installapplicationresponse.json": {
       "file_path": "documentation/DeviceManagement/installapplicationresponse.md",
@@ -9202,7 +9202,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/privacypreferencespolicycontrol/services-data.dictionary.json": {
       "file_path": "documentation/DeviceManagement/privacypreferencespolicycontrol/services-data.dictionary.md",
-      "hash": "c9db5b7147ea6a5d58bd8b722eb0cd30e90a8a3e01f742ac0f0a1cf30abed8c8"
+      "hash": "d64e7aea8bb8b1875edb74c5f144281940d4914a68f9274f36f7c4332ae839a3"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/privacypreferencespolicycontrol/services-data.dictionary/identity.json": {
       "file_path": "documentation/DeviceManagement/privacypreferencespolicycontrol/services-data.dictionary/identity.md",
@@ -9538,7 +9538,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/restrictions.json": {
       "file_path": "documentation/DeviceManagement/restrictions.md",
-      "hash": "d4281335869e64316c844ce60cabefe26241dc198b616796145ed8a49c5d3daa"
+      "hash": "4e74a1dd56e1fa3514e02591f3f817842072172a477cf3ae72e8d9990c084cf7"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/restrictionscommand.json": {
       "file_path": "documentation/DeviceManagement/restrictionscommand.md",
@@ -10186,7 +10186,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/settingscommand/command-data.dictionary/settings-data.dictionary/shareddeviceconfiguration-data.dictionary/authenticatedtemporarysession-data.dictionary.json": {
       "file_path": "documentation/DeviceManagement/settingscommand/command-data.dictionary/settings-data.dictionary/shareddeviceconfiguration-data.dictionary/authenticatedtemporarysession-data.dictionary.md",
-      "hash": "6b4e4cf85564577ec17ea525c5bd66f6e8b151004382aa987232e29642ef0264"
+      "hash": "d9828f7e691982d4f1e7a4259883c8abd40639a88d142acb5a459e98e91487b8"
     },
     "https://developer.apple.com/tutorials/data/documentation/devicemanagement/settingscommand/command-data.dictionary/settings-data.dictionary/shareddeviceconfiguration-data.dictionary/awaituserconfiguration-data.dictionary.json": {
       "file_path": "documentation/DeviceManagement/settingscommand/command-data.dictionary/settings-data.dictionary/shareddeviceconfiguration-data.dictionary/awaituserconfiguration-data.dictionary.md",

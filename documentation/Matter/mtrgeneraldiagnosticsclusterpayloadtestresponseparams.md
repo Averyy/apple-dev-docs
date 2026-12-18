@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The response that the Payload Test Request command in the General Diagnostics cluster returns, which carries a variable-length payload.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+
@@ -27,7 +29,7 @@ class MTRGeneralDiagnosticsClusterPayloadTestResponseParams
 
 ### Initializers
 - [init(responseValue: [String : Any]) throws](./mtrgeneraldiagnosticsclusterpayloadtestresponseparams/init%28responsevalue%29.md)
-  Initialize an MTRGeneralDiagnosticsClusterPayloadTestResponseParams with a response-value dictionary of the sort that MTRDeviceResponseHandler would receive.
+  Creates an instance from a response-value dictionary.
 ### Instance Properties
 - [var payload: Data](./mtrgeneraldiagnosticsclusterpayloadtestresponseparams/payload.md)
 

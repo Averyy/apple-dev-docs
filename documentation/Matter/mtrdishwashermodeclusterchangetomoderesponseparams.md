@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The response that the Change To Mode command in the Dishwasher Mode cluster returns, with a status and optional text.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+
@@ -27,7 +29,7 @@ class MTRDishwasherModeClusterChangeToModeResponseParams
 
 ### Initializers
 - [init(responseValue: [String : Any]) throws](./mtrdishwashermodeclusterchangetomoderesponseparams/init%28responsevalue%29.md)
-  Initialize an MTRDishwasherModeClusterChangeToModeResponseParams with a response-value dictionary of the sort that MTRDeviceResponseHandler would receive.
+  Creates an instance from a response-value dictionary.
 ### Instance Properties
 - [var status: NSNumber](./mtrdishwashermodeclusterchangetomoderesponseparams/status.md)
 - [var statusText: String?](./mtrdishwashermodeclusterchangetomoderesponseparams/statustext.md)

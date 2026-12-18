@@ -445,6 +445,8 @@ Explore samples that highlight new APIs featured at this year’s conference.
   Configure your navigation app to work with CarPlay by displaying your custom map and directions.
 - [Integrating CarPlay with your quick-ordering app](../CarPlay/integrating-carplay-with-your-quick-ordering-app.md)
   Configure your food-ordering app to work with CarPlay.
+- [Integrating your audio app with CarPlay](../CarPlay/integrating-your-audio-app-with-carplay.md)
+  Control playback of audio files from a vehicle’s built-in screen.
 - [Performing offline audio processing](../AVFAudio/performing-offline-audio-processing.md)
   Add offline audio processing features to your app by enabling offline manual rendering mode.
 - [Playing a Custom Haptic Pattern from a File](../CoreHaptics/playing-a-custom-haptic-pattern-from-a-file.md)
@@ -742,6 +744,8 @@ Explore samples that highlight new APIs featured at this year’s conference.
   Draw overlapping, transparent surfaces in any order by using tile shaders and image blocks.
 - [Improving edge-rendering quality with multisample antialiasing (MSAA)](../Metal/improving-edge-rendering-quality-with-multisample-antialiasing-msaa.md)
   Apply MSAA to enhance the rendering of edges with custom resolve options and immediate and tile-based resolve paths.
+- [Interpolating frames with MetalFX](../MetalFX/interpolating-frames-with-metalfx.md)
+  Increase your app’s visual frame rate by generating extra frames between the ones it renders.
 - [Loading textures and models using Metal fast resource loading](../Metal/loading-textures-and-models-using-metal-fast-resource-loading.md)
   Stream texture and buffer data directly from disk into Metal resources using fast resource loading.
 - [Managing groups of resources with argument buffers](../Metal/managing-groups-of-resources-with-argument-buffers.md)
@@ -882,6 +886,8 @@ Explore samples that highlight new APIs featured at this year’s conference.
   Respond to gestures performed on RealityKit entities using input target and collision components.
 - [Scanning objects using Object Capture](../RealityKit/scanning-objects-using-object-capture.md)
   Implement a full scanning workflow for capturing objects on iOS devices.
+- [Simulating cloth bodies, materials, and forces](../RealityKit/simulating-cloth-bodies-materials-and-forces.md)
+  Create realistic fabric motion with Reality Composer Pro.
 - [Simulating particles in your visionOS app](../RealityKit/simulating-particles-in-your-visionos-app.md)
   Add a range of visual effects to a RealityKit view by attaching a particle emitter component to an entity.
 - [Simulating physics joints in your RealityKit app](../RealityKit/simulating-physics-joints-in-your-realitykit-app.md)

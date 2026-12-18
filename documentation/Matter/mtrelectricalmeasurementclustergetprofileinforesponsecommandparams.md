@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The response that the Get Profile Info command in the Electrical Measurement cluster returns, which lists the profiled attributes and period.
+
 **Availability**:
 - iOS 16.1+ - Deprecated in 18.2
 - iPadOS 16.1+ - Deprecated in 18.2
@@ -29,6 +31,7 @@ class MTRElectricalMeasurementClusterGetProfileInfoResponseCommandParams
 
 ### Initializers
 - [init(responseValue: [String : Any]) throws](./mtrelectricalmeasurementclustergetprofileinforesponsecommandparams/init%28responsevalue%29.md)
+  Creates an instance from a response-value dictionary.
 ### Instance Properties
 - [var listOfAttributes: [Any]](./mtrelectricalmeasurementclustergetprofileinforesponsecommandparams/listofattributes.md)
 - [var maxNumberOfIntervals: NSNumber](./mtrelectricalmeasurementclustergetprofileinforesponsecommandparams/maxnumberofintervals.md)

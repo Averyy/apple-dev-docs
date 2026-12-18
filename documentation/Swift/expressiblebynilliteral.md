@@ -33,6 +33,8 @@ protocol ExpressibleByNilLiteral : ~Copyable, ~Escapable
 
 ## Relationships
 
+### Inherited By
+- [CxxOptional](../Cxx/cxxoptional.md)
 ### Conforming Types
 - [Optional](./optional.md)
 

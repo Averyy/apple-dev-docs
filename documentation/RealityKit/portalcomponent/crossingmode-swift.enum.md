@@ -35,7 +35,7 @@ Use [`PortalComponent.CrossingMode.volume(_:)`](./crossingmode-swift.enum/volume
 ### Setting the crossing mode
 - [PortalComponent.CrossingMode.volume(_:)](./crossingmode-swift.enum/volume%28_%29.md)
   Allows contents within the portal to cross a box-shaped boundary.
-### Disabling crossing
+### Turning off crossing
 - [PortalComponent.CrossingMode.disabled](./crossingmode-swift.enum/disabled.md)
   Disallows contents within the portal to cross out of the portal boundary.
 ### Crossing a plane

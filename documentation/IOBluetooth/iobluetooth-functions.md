@@ -7,8 +7,11 @@
 
 ### Functions
 - [func IOBluetoothNSStringFromDeviceAddressColon(UnsafePointer<BluetoothDeviceAddress>!) -> String!](./iobluetoothnsstringfromdeviceaddresscolon%28_%29.md)
+  Creates a string from a Bluetooth device address, using colons as separators.
 - [func IOBluetoothPackDataList(UnsafeMutableRawPointer!, UnsafePointer<CChar>!, CVaListPointer) -> Int](./iobluetoothpackdatalist%28_,_,_%29.md)
+  Packs data into a buffer according to a printf-style format string and a variable argument list.
 - [func IOBluetoothUnpackDataList(Int, UnsafeRawPointer!, UnsafePointer<CChar>!, CVaListPointer) -> Int](./iobluetoothunpackdatalist%28_,_,_,_%29.md)
+  Unpacks data from a buffer into variables according to a printf-style format string and a variable argument list.
 - [OBEXSessionGetAvailableCommandPayloadLength](./obexsessiongetavailablecommandpayloadlength.md)
   Gets space available for your data for a particular command response you are trying to send.
 

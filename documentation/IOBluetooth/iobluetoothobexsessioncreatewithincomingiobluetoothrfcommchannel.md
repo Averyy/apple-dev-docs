@@ -29,6 +29,7 @@ This assumes that the RFCOMM channel you have passed it is already open and read
 
 - `inRFCOMMChannelRef`: A valid IOBluetoothRFCOMMChannel reference.
 - `inCallback`: A callback for Get requests sent to your session by a remote device. Must be a valid function ptr, otherwise why even call this?
+- `inUserRefCon`: An optional value of your choice, such as a pointer to your own data, that the system passes to your callback.
 - `outSessionRef`: A valid ptr to an IOBluetoothOBEXSessionRef; will contain the newly created session if return value is kOBEXSuccess.
 
 ## See Also

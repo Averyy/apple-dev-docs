@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Barrier Control Go To Percent command in the Barrier Control cluster, which moves a barrier to a percentage open.
+
 **Availability**:
 - iOS 16.1+ - Deprecated in 18.2
 - iPadOS 16.1+ - Deprecated in 18.2

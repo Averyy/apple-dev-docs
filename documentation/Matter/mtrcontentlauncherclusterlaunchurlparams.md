@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Launch URL command in the Content Launcher cluster, which launches content from a URL.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

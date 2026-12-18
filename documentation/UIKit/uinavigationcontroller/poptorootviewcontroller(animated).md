@@ -29,7 +29,7 @@ An array of view controllers representing the items that were popped from the st
 
 ## Discussion
 
-The root view controller becomes the top view controller. For information on how the navigation bar is updated, see doc:UINavigationController#Updating-the-navigation-bar.
+The root view controller becomes the top view controller. For information on how the navigation bar is updated, see [Update navigation controls](../uinavigationcontroller.md#Update-navigation-controls).
 
 ## Parameters
 

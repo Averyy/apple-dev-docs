@@ -13,17 +13,17 @@ The following table lists the rate limits for each endpoint in the production en
 
 | Endpoint | Rate limit (per second) |
 | --- | --- |
-| [`Finish Transaction`](./finish-transaction.md) | 50 |
-| [`Get App Transaction Info`](./get-app-transaction-info.md) | 50 |
-| [`Get Transaction Info`](./get-transaction-info.md) | 50 |
-| [`Get Transaction History`](./get-transaction-history.md) | 50 |
-| [`Get Transaction History V1`](./get-transaction-history-v1.md) | 50 |
-| [`Get All Subscription Statuses`](./get-all-subscription-statuses.md) | 50 |
-| [`Get Customer Groups`](./get-customer-groups.md) | 50 |
-| [`Get Group Members`](./get-group-members.md) | 50 |
-| [`Send Consumption Information`](./send-consumption-information.md) | 50 |
-| [`Send Consumption Information V1`](./send-consumption-information-v1.md) | 50 |
-| [`Get Notification History`](./get-notification-history.md) | 50 |
+| [`Finish Transaction`](./finish-transaction.md) | 150 |
+| [`Get App Transaction Info`](./get-app-transaction-info.md) | 150 |
+| [`Get Transaction Info`](./get-transaction-info.md) | 150 |
+| [`Get Transaction History`](./get-transaction-history.md) | 150 |
+| [`Get Transaction History V1`](./get-transaction-history-v1.md) | 150 |
+| [`Get All Subscription Statuses`](./get-all-subscription-statuses.md) | 150 |
+| [`Get Customer Groups`](./get-customer-groups.md) | 150 |
+| [`Get Group Members`](./get-group-members.md) | 150 |
+| [`Send Consumption Information`](./send-consumption-information.md) | 150 |
+| [`Send Consumption Information V1`](./send-consumption-information-v1.md) | 150 |
+| [`Get Notification History`](./get-notification-history.md) | 150 |
 | [`Extend a Subscription Renewal Date`](./extend-a-subscription-renewal-date.md) | 20 |
 | [`Set App Account Token`](./set-app-account-token.md) | 20 |
 | [`Look Up Order ID`](./look-up-order-id.md) | 10 |

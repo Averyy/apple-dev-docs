@@ -1,6 +1,6 @@
 # givenName
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Kind**: property  
 **Role**: Type Property
 

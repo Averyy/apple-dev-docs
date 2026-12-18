@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The response that the Commission Node command in the Commissioner Control cluster returns, with values for opening a commissioning window.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+
@@ -27,7 +29,7 @@ class MTRCommissionerControlClusterReverseOpenCommissioningWindowParams
 
 ### Initializers
 - [init(responseValue: [String : Any]) throws](./mtrcommissionercontrolclusterreverseopencommissioningwindowparams/init%28responsevalue%29.md)
-  Initialize an MTRCommissionerControlClusterReverseOpenCommissioningWindowParams with a response-value dictionary of the sort that MTRDeviceResponseHandler would receive.
+  Creates an instance from a response-value dictionary.
 ### Instance Properties
 - [var commissioningTimeout: NSNumber](./mtrcommissionercontrolclusterreverseopencommissioningwindowparams/commissioningtimeout.md)
 - [var discriminator: NSNumber](./mtrcommissionercontrolclusterreverseopencommissioningwindowparams/discriminator.md)

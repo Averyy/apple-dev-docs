@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Set UTC Time command in the Time Synchronization cluster, which sets the node’s Coordinated Universal Time (UTC).
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Remove All Groups command in the Groups cluster, which removes an endpoint from all of its groups.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -22,6 +24,10 @@ class MTRGroupsClusterRemoveAllGroupsParams
 ```objc
 @interface MTRGroupsClusterRemoveAllGroupsParams : NSObject
 ```
+
+## Overview
+
+Pass an instance of this type to the [`removeAllGroups(with:completion:)`](./mtrbaseclustergroups/removeallgroups%28with,completion%29.md) method.
 
 ## Topics
 

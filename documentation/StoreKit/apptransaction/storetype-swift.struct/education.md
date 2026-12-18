@@ -21,6 +21,10 @@ A value that indicates Apple School Manager.
 static let education: AppTransaction.StoreType
 ```
 
+## Mentions
+
+- [Testing a volume purchase in Xcode](../../testing-a-volume-purchase-in-xcode.md)
+
 ## See Also
 
 ### Getting store types

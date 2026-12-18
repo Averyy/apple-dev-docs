@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Seeks to a specific position in the media.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -26,6 +28,11 @@ func seek(with params: MTRMediaPlaybackClusterSeekParams) async throws -> MTRMed
 ```objc
 - (void) seekWithParams:(MTRMediaPlaybackClusterSeekParams *) params completion:(void (^)(MTRMediaPlaybackClusterPlaybackResponseParams *data, NSError *error)) completion;
 ```
+
+## Parameters
+
+- `params`: An [`MTRMediaPlaybackClusterSeekParams`](../mtrmediaplaybackclusterseekparams.md) object that contains the command’s parameters, including the target position.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the handler receives a response, an [`MTRMediaPlaybackClusterPlaybackResponseParams`](../mtrmediaplaybackclusterplaybackresponseparams.md) parameter.
 
 
 ---

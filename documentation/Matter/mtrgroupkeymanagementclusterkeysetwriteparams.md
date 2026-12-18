@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Key Set Write command in the Group Key Management cluster, which writes a new set of keys for a group key set ID.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

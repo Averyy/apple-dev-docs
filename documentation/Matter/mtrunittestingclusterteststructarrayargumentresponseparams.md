@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The response that the Test Struct Array Argument Request command in the Unit Testing cluster returns, with list and scalar values.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -27,6 +29,7 @@ class MTRUnitTestingClusterTestStructArrayArgumentResponseParams
 
 ### Initializers
 - [init(responseValue: [String : Any]) throws](./mtrunittestingclusterteststructarrayargumentresponseparams/init%28responsevalue%29.md)
+  Creates an instance from a response-value dictionary.
 ### Instance Properties
 - [var arg1: [Any]](./mtrunittestingclusterteststructarrayargumentresponseparams/arg1.md)
 - [var arg2: [Any]](./mtrunittestingclusterteststructarrayargumentresponseparams/arg2.md)

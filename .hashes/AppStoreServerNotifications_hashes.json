@@ -38,7 +38,7 @@
     },
     "https://developer.apple.com/documentation/appstoreservernotifications/advancedcommercemaximumseatquantity": {
       "file_path": "documentation/AppStoreServerNotifications/advancedcommercemaximumseatquantity.md",
-      "hash": "efc648faeb423d1e2b1f8e81badf3f75cfecb445ff70b088cea6abd2f36ab46c"
+      "hash": "676b6f0b97aeaaeb2d1de80db7e584d34305dc4af24707dc681a75e8023d385c"
     },
     "https://developer.apple.com/documentation/appstoreservernotifications/advancedcommerceoffer": {
       "file_path": "documentation/AppStoreServerNotifications/advancedcommerceoffer.md",
@@ -142,15 +142,15 @@
     },
     "https://developer.apple.com/documentation/appstoreservernotifications/advancedcommercerevokedseatquantity": {
       "file_path": "documentation/AppStoreServerNotifications/advancedcommercerevokedseatquantity.md",
-      "hash": "b0261cb4d46707903ad8585970bc42965a044bc14b11520d084725c49e20fa92"
+      "hash": "e409a1b561bb6b27464b9e62d95b488e8ef6fabb5ca3a74e38cf1b200f14a88d"
     },
     "https://developer.apple.com/documentation/appstoreservernotifications/advancedcommerceseatpricetier": {
       "file_path": "documentation/AppStoreServerNotifications/advancedcommerceseatpricetier.md",
-      "hash": "3b2539301dd1d3ae083a532ad58126fde12a49957f25d60fce401ea2406dfd35"
+      "hash": "cef69e3cc084a480b77596a8063c25029da99686fdf1f7807bcd1cae5980a1d6"
     },
     "https://developer.apple.com/documentation/appstoreservernotifications/advancedcommerceseatpricetiers": {
       "file_path": "documentation/AppStoreServerNotifications/advancedcommerceseatpricetiers.md",
-      "hash": "8aaad76247f08116885745dd73bbc91566675cec197fa88ddb7aa4daebee94ec"
+      "hash": "86968ec21f7746390e2fe97d047234035a8f227a5ac8c38bea91627a0b1b2b5c"
     },
     "https://developer.apple.com/documentation/appstoreservernotifications/advancedcommercesku": {
       "file_path": "documentation/AppStoreServerNotifications/advancedcommercesku.md",
@@ -170,7 +170,7 @@
     },
     "https://developer.apple.com/documentation/appstoreservernotifications/advancedcommercetierprice": {
       "file_path": "documentation/AppStoreServerNotifications/advancedcommercetierprice.md",
-      "hash": "bfda99a8063a41a0874a30ea5d9146d867de52a0c2d978ca1f949869d4299d4c"
+      "hash": "5abffb96c851e12a1a09024b9e540250ee6f1db6b4ae5967dfc87a7c11f49e84"
     },
     "https://developer.apple.com/documentation/appstoreservernotifications/advancedcommercetransactioninfo": {
       "file_path": "documentation/AppStoreServerNotifications/advancedcommercetransactioninfo.md",
@@ -190,7 +190,7 @@
     },
     "https://developer.apple.com/documentation/appstoreservernotifications/app-store-server-notifications-changelog": {
       "file_path": "documentation/AppStoreServerNotifications/app-store-server-notifications-changelog.md",
-      "hash": "df0e7c0c097a94fec0311c33c6daedc361db76b97c1157de8b10cbdba2089c0f"
+      "hash": "91bf225c3c64d90907549c3c1d7da34f320f4726571b273fdda917c1adb36729"
     },
     "https://developer.apple.com/documentation/appstoreservernotifications/app-store-server-notifications-v1": {
       "file_path": "documentation/AppStoreServerNotifications/app-store-server-notifications-v1.md",
@@ -239,6 +239,22 @@
     "https://developer.apple.com/documentation/appstoreservernotifications/bundleid": {
       "file_path": "documentation/AppStoreServerNotifications/bundleid.md",
       "hash": "837d57e10786f63440124c4ee2779e813a71afd922e1e3a40730e109d90f70df"
+    },
+    "https://developer.apple.com/documentation/appstoreservernotifications/bundleoriginaltransactionid": {
+      "file_path": "documentation/AppStoreServerNotifications/bundleoriginaltransactionid.md",
+      "hash": "3dfee4b0bbac1ce12010a5f060f94e4107b2e2d1bd90e77617c93eeb9fa5fc42"
+    },
+    "https://developer.apple.com/documentation/appstoreservernotifications/bundleproductid": {
+      "file_path": "documentation/AppStoreServerNotifications/bundleproductid.md",
+      "hash": "8815ad07d2fc8d177d7be296250b4fd2dfa0033057259bf57b1f2a46b81fbdce"
+    },
+    "https://developer.apple.com/documentation/appstoreservernotifications/bundlesubscriptiongroupidentifier": {
+      "file_path": "documentation/AppStoreServerNotifications/bundlesubscriptiongroupidentifier.md",
+      "hash": "d67b8bdff8875cd0d81e9b4cf7dcef3ed3ac5d41365d8edf110a378d3b0b4cd7"
+    },
+    "https://developer.apple.com/documentation/appstoreservernotifications/bundletransactionid": {
+      "file_path": "documentation/AppStoreServerNotifications/bundletransactionid.md",
+      "hash": "9be7c882c5a67777a9b123843c2623ac1eb5e302ea3d2851ce66318ac37a745f"
     },
     "https://developer.apple.com/documentation/appstoreservernotifications/bundleversion": {
       "file_path": "documentation/AppStoreServerNotifications/bundleversion.md",
@@ -298,7 +314,7 @@
     },
     "https://developer.apple.com/documentation/appstoreservernotifications/expirationintent": {
       "file_path": "documentation/AppStoreServerNotifications/expirationintent.md",
-      "hash": "4cc190e0448391d99f21e57643f0b5c934efef81ee4a7f5fedb29cb4dc26a7c6"
+      "hash": "1f8bb892250f146637dc40452b6917e590896fd315ef00f7ea958ea672a2b4e3"
     },
     "https://developer.apple.com/documentation/appstoreservernotifications/expiresdate": {
       "file_path": "documentation/AppStoreServerNotifications/expiresdate.md",
@@ -350,7 +366,7 @@
     },
     "https://developer.apple.com/documentation/appstoreservernotifications/jwsrenewalinfodecodedpayload": {
       "file_path": "documentation/AppStoreServerNotifications/jwsrenewalinfodecodedpayload.md",
-      "hash": "0a1cc3f01f1af0d44a48e11f66dd581203d919edc72c0130ae8eb81a6f103061"
+      "hash": "f54017674edb8b50b92546bfaa72de0aedd51924c21bfe2b2caa674abdbf2420"
     },
     "https://developer.apple.com/documentation/appstoreservernotifications/jwstransaction": {
       "file_path": "documentation/AppStoreServerNotifications/jwstransaction.md",
@@ -358,7 +374,7 @@
     },
     "https://developer.apple.com/documentation/appstoreservernotifications/jwstransactiondecodedpayload": {
       "file_path": "documentation/AppStoreServerNotifications/jwstransactiondecodedpayload.md",
-      "hash": "a9fd44911a7ef4d7af2d19d456dbc39886a5087c0291a5619369bb92b7314d3f"
+      "hash": "0333e8fca1f339d44fd593777af352c6debb5c6448e940247445910dd5282c04"
     },
     "https://developer.apple.com/documentation/appstoreservernotifications/multiseatpricetier": {
       "file_path": "documentation/AppStoreServerNotifications/multiseatpricetier.md",
@@ -370,7 +386,7 @@
     },
     "https://developer.apple.com/documentation/appstoreservernotifications/notificationtype": {
       "file_path": "documentation/AppStoreServerNotifications/notificationtype.md",
-      "hash": "004c7257ebd0447d90ab5267d85d4616e62d083ee9ad2d45533aa3a516368c60"
+      "hash": "e42f5a73468e6e72d43e7ceeb9a89e46289e1ed75ed91683a0803d2ffec4d7a5"
     },
     "https://developer.apple.com/documentation/appstoreservernotifications/notificationuuid": {
       "file_path": "documentation/AppStoreServerNotifications/notificationuuid.md",
@@ -398,11 +414,11 @@
     },
     "https://developer.apple.com/documentation/appstoreservernotifications/originaltransactionid": {
       "file_path": "documentation/AppStoreServerNotifications/originaltransactionid.md",
-      "hash": "0a1ba762f67dd18b2206f5822046d1b7b20917ff1958a370a713e3e1807fcbf8"
+      "hash": "5c1e344169c8038dceae892843ff29949a63801fc8a331a9eb2dd6733742afef"
     },
     "https://developer.apple.com/documentation/appstoreservernotifications/previousoriginaltransactionid": {
       "file_path": "documentation/AppStoreServerNotifications/previousoriginaltransactionid.md",
-      "hash": "5515180e6d71c06775299f931c4a59c93162a12b88930d5c95f809d790796a1c"
+      "hash": "3e15215784434d74771f7e547d49cf3ef9ed7f2085acb8e62ca2a22f84692c0f"
     },
     "https://developer.apple.com/documentation/appstoreservernotifications/price": {
       "file_path": "documentation/AppStoreServerNotifications/price.md",
@@ -414,7 +430,7 @@
     },
     "https://developer.apple.com/documentation/appstoreservernotifications/productid": {
       "file_path": "documentation/AppStoreServerNotifications/productid.md",
-      "hash": "f2e0454c99022cddc072b18aa39549d5077657b936146ff548f3eb11fa87e116"
+      "hash": "c7976b6af79e3749450a9b453005e111b3bd3111f8de3c7b1d285f29d6be63d1"
     },
     "https://developer.apple.com/documentation/appstoreservernotifications/purchasedate": {
       "file_path": "documentation/AppStoreServerNotifications/purchasedate.md",
@@ -478,19 +494,19 @@
     },
     "https://developer.apple.com/documentation/appstoreservernotifications/revocationdate": {
       "file_path": "documentation/AppStoreServerNotifications/revocationdate.md",
-      "hash": "c121b31f1a6a5a623b6ec39e737d534d9aaa9dff3c1e4a2f314e20024c1067b4"
+      "hash": "730a426658d9500162cb469654d10e6fdc4836b1ad72749e0b625c70a345be7a"
     },
     "https://developer.apple.com/documentation/appstoreservernotifications/revocationpercentage": {
       "file_path": "documentation/AppStoreServerNotifications/revocationpercentage.md",
-      "hash": "529e0c9d63905d59896bf7c5be1b612d03f111091f8972a3e400e4b7ff03e68b"
+      "hash": "d4a92b00f6f0c06a3248388636efcb0db88fde963e20890b1e4df3430b22e619"
     },
     "https://developer.apple.com/documentation/appstoreservernotifications/revocationreason": {
       "file_path": "documentation/AppStoreServerNotifications/revocationreason.md",
-      "hash": "29eb90b919129936de7525ea95eef4089100dcc3dd91fbc04e9bcc0e4efd887b"
+      "hash": "053b20a03669c9349f4889986b9cc16db6d6bbcae22ce8307a18a2cd9e1a2e27"
     },
     "https://developer.apple.com/documentation/appstoreservernotifications/revocationtype": {
       "file_path": "documentation/AppStoreServerNotifications/revocationtype.md",
-      "hash": "598f7d3ec840f29cf93d44735b400f96a985abdb7bb036769317b41a93c80895"
+      "hash": "c9314f24b273c21a49d398d4ddde26e72f4d190c2774dc3597978aca1da955b9"
     },
     "https://developer.apple.com/documentation/appstoreservernotifications/revokedseatquantity": {
       "file_path": "documentation/AppStoreServerNotifications/revokedseatquantity.md",
@@ -530,7 +546,7 @@
     },
     "https://developer.apple.com/documentation/appstoreservernotifications/subtype": {
       "file_path": "documentation/AppStoreServerNotifications/subtype.md",
-      "hash": "01beeca7c343e552c9adf7d9918a533c9c38b6e3d446c311b5236e90dd02e667"
+      "hash": "c0be9957cac03a1ddaf19c0585ac195f7e543fedafe25f567f8c9b1d877db475"
     },
     "https://developer.apple.com/documentation/appstoreservernotifications/succeededcount": {
       "file_path": "documentation/AppStoreServerNotifications/succeededcount.md",
@@ -566,7 +582,7 @@
     },
     "https://developer.apple.com/documentation/appstoreservernotifications/transaction-data-types": {
       "file_path": "documentation/AppStoreServerNotifications/transaction-data-types.md",
-      "hash": "add30a89149496f04fe337acdeb6348ab4e5f18c067f189f9cd8ed5c15c23085"
+      "hash": "364024f6735c4fb8933c99eafaf08f52faae5a46f677db5a5c50b4709a24e118"
     },
     "https://developer.apple.com/documentation/appstoreservernotifications/transactioncommitmentinfo": {
       "file_path": "documentation/AppStoreServerNotifications/transactioncommitmentinfo.md",
@@ -574,7 +590,7 @@
     },
     "https://developer.apple.com/documentation/appstoreservernotifications/transactionid": {
       "file_path": "documentation/AppStoreServerNotifications/transactionid.md",
-      "hash": "1b8b59344e785694bbc6c7b4bc002794f4620864d2b5b17a2f28908ec0d17110"
+      "hash": "90758290f1cb7f6563eed1d6d7e53c2cfd449a21825d0dbda789a008a189fce3"
     },
     "https://developer.apple.com/documentation/appstoreservernotifications/transactionmultiseatinfo": {
       "file_path": "documentation/AppStoreServerNotifications/transactionmultiseatinfo.md",
@@ -614,7 +630,11 @@
     },
     "https://developer.apple.com/documentation/appstoreservernotifications/weborderlineitemid": {
       "file_path": "documentation/AppStoreServerNotifications/weborderlineitemid.md",
-      "hash": "1d8f8ba2ffe2b721ba6dbee29b4564e7389bd670956d88b0d58501ccb6b3408c"
+      "hash": "6cb49eb598fd42ac69e8bb5632e70538f6e35f057d3333612bab8ddb06ab3742"
+    },
+    "https://developer.apple.com/documentation/appstoreservernotifications/willunbundle": {
+      "file_path": "documentation/AppStoreServerNotifications/willunbundle.md",
+      "hash": "c17d50553e1b3ffb4afb8bc7855191cb2c43cf13d697a8b2bd9f3889e78d8074"
     },
     "https://developer.apple.com/documentation/appstoreservernotifications/x5c": {
       "file_path": "documentation/AppStoreServerNotifications/x5c.md",
@@ -658,7 +678,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appstoreservernotifications/advancedcommercemaximumseatquantity.json": {
       "file_path": "documentation/AppStoreServerNotifications/advancedcommercemaximumseatquantity.md",
-      "hash": "efc648faeb423d1e2b1f8e81badf3f75cfecb445ff70b088cea6abd2f36ab46c"
+      "hash": "676b6f0b97aeaaeb2d1de80db7e584d34305dc4af24707dc681a75e8023d385c"
     },
     "https://developer.apple.com/tutorials/data/documentation/appstoreservernotifications/advancedcommerceoffer.json": {
       "file_path": "documentation/AppStoreServerNotifications/advancedcommerceoffer.md",
@@ -762,15 +782,15 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appstoreservernotifications/advancedcommercerevokedseatquantity.json": {
       "file_path": "documentation/AppStoreServerNotifications/advancedcommercerevokedseatquantity.md",
-      "hash": "b0261cb4d46707903ad8585970bc42965a044bc14b11520d084725c49e20fa92"
+      "hash": "e409a1b561bb6b27464b9e62d95b488e8ef6fabb5ca3a74e38cf1b200f14a88d"
     },
     "https://developer.apple.com/tutorials/data/documentation/appstoreservernotifications/advancedcommerceseatpricetier.json": {
       "file_path": "documentation/AppStoreServerNotifications/advancedcommerceseatpricetier.md",
-      "hash": "3b2539301dd1d3ae083a532ad58126fde12a49957f25d60fce401ea2406dfd35"
+      "hash": "cef69e3cc084a480b77596a8063c25029da99686fdf1f7807bcd1cae5980a1d6"
     },
     "https://developer.apple.com/tutorials/data/documentation/appstoreservernotifications/advancedcommerceseatpricetiers.json": {
       "file_path": "documentation/AppStoreServerNotifications/advancedcommerceseatpricetiers.md",
-      "hash": "8aaad76247f08116885745dd73bbc91566675cec197fa88ddb7aa4daebee94ec"
+      "hash": "86968ec21f7746390e2fe97d047234035a8f227a5ac8c38bea91627a0b1b2b5c"
     },
     "https://developer.apple.com/tutorials/data/documentation/appstoreservernotifications/advancedcommercesku.json": {
       "file_path": "documentation/AppStoreServerNotifications/advancedcommercesku.md",
@@ -790,7 +810,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appstoreservernotifications/advancedcommercetierprice.json": {
       "file_path": "documentation/AppStoreServerNotifications/advancedcommercetierprice.md",
-      "hash": "bfda99a8063a41a0874a30ea5d9146d867de52a0c2d978ca1f949869d4299d4c"
+      "hash": "5abffb96c851e12a1a09024b9e540250ee6f1db6b4ae5967dfc87a7c11f49e84"
     },
     "https://developer.apple.com/tutorials/data/documentation/appstoreservernotifications/advancedcommercetransactioninfo.json": {
       "file_path": "documentation/AppStoreServerNotifications/advancedcommercetransactioninfo.md",
@@ -810,7 +830,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appstoreservernotifications/app-store-server-notifications-changelog.json": {
       "file_path": "documentation/AppStoreServerNotifications/app-store-server-notifications-changelog.md",
-      "hash": "df0e7c0c097a94fec0311c33c6daedc361db76b97c1157de8b10cbdba2089c0f"
+      "hash": "91bf225c3c64d90907549c3c1d7da34f320f4726571b273fdda917c1adb36729"
     },
     "https://developer.apple.com/tutorials/data/documentation/appstoreservernotifications/app-store-server-notifications-v1.json": {
       "file_path": "documentation/AppStoreServerNotifications/app-store-server-notifications-v1.md",
@@ -859,6 +879,22 @@
     "https://developer.apple.com/tutorials/data/documentation/appstoreservernotifications/bundleid.json": {
       "file_path": "documentation/AppStoreServerNotifications/bundleid.md",
       "hash": "837d57e10786f63440124c4ee2779e813a71afd922e1e3a40730e109d90f70df"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/appstoreservernotifications/bundleoriginaltransactionid.json": {
+      "file_path": "documentation/AppStoreServerNotifications/bundleoriginaltransactionid.md",
+      "hash": "3dfee4b0bbac1ce12010a5f060f94e4107b2e2d1bd90e77617c93eeb9fa5fc42"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/appstoreservernotifications/bundleproductid.json": {
+      "file_path": "documentation/AppStoreServerNotifications/bundleproductid.md",
+      "hash": "8815ad07d2fc8d177d7be296250b4fd2dfa0033057259bf57b1f2a46b81fbdce"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/appstoreservernotifications/bundlesubscriptiongroupidentifier.json": {
+      "file_path": "documentation/AppStoreServerNotifications/bundlesubscriptiongroupidentifier.md",
+      "hash": "d67b8bdff8875cd0d81e9b4cf7dcef3ed3ac5d41365d8edf110a378d3b0b4cd7"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/appstoreservernotifications/bundletransactionid.json": {
+      "file_path": "documentation/AppStoreServerNotifications/bundletransactionid.md",
+      "hash": "9be7c882c5a67777a9b123843c2623ac1eb5e302ea3d2851ce66318ac37a745f"
     },
     "https://developer.apple.com/tutorials/data/documentation/appstoreservernotifications/bundleversion.json": {
       "file_path": "documentation/AppStoreServerNotifications/bundleversion.md",
@@ -918,7 +954,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appstoreservernotifications/expirationintent.json": {
       "file_path": "documentation/AppStoreServerNotifications/expirationintent.md",
-      "hash": "4cc190e0448391d99f21e57643f0b5c934efef81ee4a7f5fedb29cb4dc26a7c6"
+      "hash": "1f8bb892250f146637dc40452b6917e590896fd315ef00f7ea958ea672a2b4e3"
     },
     "https://developer.apple.com/tutorials/data/documentation/appstoreservernotifications/expiresdate.json": {
       "file_path": "documentation/AppStoreServerNotifications/expiresdate.md",
@@ -970,7 +1006,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appstoreservernotifications/jwsrenewalinfodecodedpayload.json": {
       "file_path": "documentation/AppStoreServerNotifications/jwsrenewalinfodecodedpayload.md",
-      "hash": "0a1cc3f01f1af0d44a48e11f66dd581203d919edc72c0130ae8eb81a6f103061"
+      "hash": "f54017674edb8b50b92546bfaa72de0aedd51924c21bfe2b2caa674abdbf2420"
     },
     "https://developer.apple.com/tutorials/data/documentation/appstoreservernotifications/jwstransaction.json": {
       "file_path": "documentation/AppStoreServerNotifications/jwstransaction.md",
@@ -978,7 +1014,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appstoreservernotifications/jwstransactiondecodedpayload.json": {
       "file_path": "documentation/AppStoreServerNotifications/jwstransactiondecodedpayload.md",
-      "hash": "a9fd44911a7ef4d7af2d19d456dbc39886a5087c0291a5619369bb92b7314d3f"
+      "hash": "0333e8fca1f339d44fd593777af352c6debb5c6448e940247445910dd5282c04"
     },
     "https://developer.apple.com/tutorials/data/documentation/appstoreservernotifications/jwstransactiondecodedpayload/price.json": {
       "error": "HTTP 404",
@@ -994,7 +1030,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appstoreservernotifications/notificationtype.json": {
       "file_path": "documentation/AppStoreServerNotifications/notificationtype.md",
-      "hash": "004c7257ebd0447d90ab5267d85d4616e62d083ee9ad2d45533aa3a516368c60"
+      "hash": "e42f5a73468e6e72d43e7ceeb9a89e46289e1ed75ed91683a0803d2ffec4d7a5"
     },
     "https://developer.apple.com/tutorials/data/documentation/appstoreservernotifications/notificationuuid.json": {
       "file_path": "documentation/AppStoreServerNotifications/notificationuuid.md",
@@ -1022,11 +1058,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appstoreservernotifications/originaltransactionid.json": {
       "file_path": "documentation/AppStoreServerNotifications/originaltransactionid.md",
-      "hash": "0a1ba762f67dd18b2206f5822046d1b7b20917ff1958a370a713e3e1807fcbf8"
+      "hash": "5c1e344169c8038dceae892843ff29949a63801fc8a331a9eb2dd6733742afef"
     },
     "https://developer.apple.com/tutorials/data/documentation/appstoreservernotifications/previousoriginaltransactionid.json": {
       "file_path": "documentation/AppStoreServerNotifications/previousoriginaltransactionid.md",
-      "hash": "5515180e6d71c06775299f931c4a59c93162a12b88930d5c95f809d790796a1c"
+      "hash": "3e15215784434d74771f7e547d49cf3ef9ed7f2085acb8e62ca2a22f84692c0f"
     },
     "https://developer.apple.com/tutorials/data/documentation/appstoreservernotifications/price.json": {
       "file_path": "documentation/AppStoreServerNotifications/price.md",
@@ -1038,7 +1074,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appstoreservernotifications/productid.json": {
       "file_path": "documentation/AppStoreServerNotifications/productid.md",
-      "hash": "f2e0454c99022cddc072b18aa39549d5077657b936146ff548f3eb11fa87e116"
+      "hash": "c7976b6af79e3749450a9b453005e111b3bd3111f8de3c7b1d285f29d6be63d1"
     },
     "https://developer.apple.com/tutorials/data/documentation/appstoreservernotifications/purchasedate.json": {
       "file_path": "documentation/AppStoreServerNotifications/purchasedate.md",
@@ -1110,19 +1146,19 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appstoreservernotifications/revocationdate.json": {
       "file_path": "documentation/AppStoreServerNotifications/revocationdate.md",
-      "hash": "c121b31f1a6a5a623b6ec39e737d534d9aaa9dff3c1e4a2f314e20024c1067b4"
+      "hash": "730a426658d9500162cb469654d10e6fdc4836b1ad72749e0b625c70a345be7a"
     },
     "https://developer.apple.com/tutorials/data/documentation/appstoreservernotifications/revocationpercentage.json": {
       "file_path": "documentation/AppStoreServerNotifications/revocationpercentage.md",
-      "hash": "529e0c9d63905d59896bf7c5be1b612d03f111091f8972a3e400e4b7ff03e68b"
+      "hash": "d4a92b00f6f0c06a3248388636efcb0db88fde963e20890b1e4df3430b22e619"
     },
     "https://developer.apple.com/tutorials/data/documentation/appstoreservernotifications/revocationreason.json": {
       "file_path": "documentation/AppStoreServerNotifications/revocationreason.md",
-      "hash": "29eb90b919129936de7525ea95eef4089100dcc3dd91fbc04e9bcc0e4efd887b"
+      "hash": "053b20a03669c9349f4889986b9cc16db6d6bbcae22ce8307a18a2cd9e1a2e27"
     },
     "https://developer.apple.com/tutorials/data/documentation/appstoreservernotifications/revocationtype.json": {
       "file_path": "documentation/AppStoreServerNotifications/revocationtype.md",
-      "hash": "598f7d3ec840f29cf93d44735b400f96a985abdb7bb036769317b41a93c80895"
+      "hash": "c9314f24b273c21a49d398d4ddde26e72f4d190c2774dc3597978aca1da955b9"
     },
     "https://developer.apple.com/tutorials/data/documentation/appstoreservernotifications/revokedseatquantity.json": {
       "file_path": "documentation/AppStoreServerNotifications/revokedseatquantity.md",
@@ -1162,7 +1198,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appstoreservernotifications/subtype.json": {
       "file_path": "documentation/AppStoreServerNotifications/subtype.md",
-      "hash": "01beeca7c343e552c9adf7d9918a533c9c38b6e3d446c311b5236e90dd02e667"
+      "hash": "c0be9957cac03a1ddaf19c0585ac195f7e543fedafe25f567f8c9b1d877db475"
     },
     "https://developer.apple.com/tutorials/data/documentation/appstoreservernotifications/succeededcount.json": {
       "file_path": "documentation/AppStoreServerNotifications/succeededcount.md",
@@ -1198,7 +1234,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appstoreservernotifications/transaction-data-types.json": {
       "file_path": "documentation/AppStoreServerNotifications/transaction-data-types.md",
-      "hash": "add30a89149496f04fe337acdeb6348ab4e5f18c067f189f9cd8ed5c15c23085"
+      "hash": "364024f6735c4fb8933c99eafaf08f52faae5a46f677db5a5c50b4709a24e118"
     },
     "https://developer.apple.com/tutorials/data/documentation/appstoreservernotifications/transactioncommitmentinfo.json": {
       "file_path": "documentation/AppStoreServerNotifications/transactioncommitmentinfo.md",
@@ -1206,7 +1242,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appstoreservernotifications/transactionid.json": {
       "file_path": "documentation/AppStoreServerNotifications/transactionid.md",
-      "hash": "1b8b59344e785694bbc6c7b4bc002794f4620864d2b5b17a2f28908ec0d17110"
+      "hash": "90758290f1cb7f6563eed1d6d7e53c2cfd449a21825d0dbda789a008a189fce3"
     },
     "https://developer.apple.com/tutorials/data/documentation/appstoreservernotifications/transactionmultiseatinfo.json": {
       "file_path": "documentation/AppStoreServerNotifications/transactionmultiseatinfo.md",
@@ -1258,7 +1294,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/appstoreservernotifications/weborderlineitemid.json": {
       "file_path": "documentation/AppStoreServerNotifications/weborderlineitemid.md",
-      "hash": "1d8f8ba2ffe2b721ba6dbee29b4564e7389bd670956d88b0d58501ccb6b3408c"
+      "hash": "6cb49eb598fd42ac69e8bb5632e70538f6e35f057d3333612bab8ddb06ab3742"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/appstoreservernotifications/willunbundle.json": {
+      "file_path": "documentation/AppStoreServerNotifications/willunbundle.md",
+      "hash": "c17d50553e1b3ffb4afb8bc7855191cb2c43cf13d697a8b2bd9f3889e78d8074"
     },
     "https://developer.apple.com/tutorials/data/documentation/appstoreservernotifications/x5c.json": {
       "file_path": "documentation/AppStoreServerNotifications/x5c.md",
@@ -1287,6 +1327,6 @@
         "https://developer.apple.com/documentation/appstoreservernotifications/unclaiminfo/unclaimseatids"
       ]
     },
-    "total_pages": 316
+    "total_pages": 326
   }
 }

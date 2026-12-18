@@ -21,6 +21,11 @@ The localized display name of the product, if it exists.
 let displayName: String
 ```
 
+## Mentions
+
+- [Merchandising subscription suites in your app](../merchandising-suites.md)
+- [Merchandising subscription bundles in your app](../merchandising-bundles.md)
+
 ## Discussion
 
 The storefront of the device determines the language of the display name, not the preferred language set on the device. For more information, see [`Storefront`](../storefront.md).

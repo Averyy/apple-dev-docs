@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The response that the Test Emit Test Fabric Scoped Event Request command in the Unit Testing cluster returns, with the logged event’s ID.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -27,6 +29,7 @@ class MTRUnitTestingClusterTestEmitTestFabricScopedEventResponseParams
 
 ### Initializers
 - [init(responseValue: [String : Any]) throws](./mtrunittestingclustertestemittestfabricscopedeventresponseparams/init%28responsevalue%29.md)
+  Creates an instance from a response-value dictionary.
 ### Instance Properties
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrunittestingclustertestemittestfabricscopedeventresponseparams/timedinvoketimeoutms.md)
   Controls whether the command is a timed command (using Timed Invoke).

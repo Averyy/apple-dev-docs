@@ -4,7 +4,7 @@
 **Kind**: method  
 **Role**: Instance Method
 
-Command ReviewFabricRestrictions
+Requests a review of the current restrictions on the accessing fabric.
 
 **Availability**:
 - iOS 18.4+
@@ -31,7 +31,12 @@ func reviewFabricRestrictions(with params: MTRAccessControlClusterReviewFabricRe
 
 ## Discussion
 
-This command signals to the service associated with the device vendor that the fabric administrator would like a review of the current restrictions on the accessing fabric.
+The command signals to the service associated with the device vendor that the fabric administrator requests a review.
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTRAccessControlClusterReviewFabricRestrictionsParams`](../mtraccesscontrolclusterreviewfabricrestrictionsparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the handler receives a response, an [`MTRAccessControlClusterReviewFabricRestrictionsResponseParams`](../mtraccesscontrolclusterreviewfabricrestrictionsresponseparams.md) parameter.
 
 
 ---

@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Get Operational Dataset command in the Thread Network Directory cluster, which retrieves a network’s dataset.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+

@@ -25,6 +25,10 @@ case orderedSame
 NSOrderedSame
 ```
 
+## Mentions
+
+- [Representing spans of time with date intervals](../representing-spans-of-time-with-date-intervals.md)
+
 ## See Also
 
 ### Constants

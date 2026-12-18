@@ -11,8 +11,8 @@ Configures a default message for a specific product in a specific locale.
 
 ## Mentions
 
-- [Identifying rate limits](./identifying-rate-limits.md)
 - [Retention Messaging API changelog](./retention-messaging-changelog.md)
+- [Identifying rate limits](./identifying-rate-limits.md)
 - [Setting up retention messages](./setting-up-retention-messages.md)
 
 ## Discussion
@@ -21,9 +21,9 @@ When this request succeeds, the system configures the retention message you spec
 
 You can configure only text-based messages and text-based messages with an image as a default message. Call [`Get Message List`](./get-message-list.md) and [`Get Image List`](./get-image-list.md) to check the current state of messages and images, respectively.
 
-> **Note**: If either the message or the image isn’t in an `APPROVED` state, the request fails with an error.
+> **Note**: If either the message or the image isn’t in an `APPROVED` state, the request fails with a [`MessageNotApprovedError`](./messagenotapprovederror.md) or [`ImageNotApprovedError`](./imagenotapprovederror.md).
 
-To replace a default message, call this endpoint again with a different message identifier. This endpoint is idempotent. If the product already has a default message for the locale, the endpoint overwrites that configuration and responds with a `200` status code.
+To replace a default message, call this endpoint again with a different message identifier. This endpoint is idempotent. If the product already has a default message for the locale, the endpoint overwrites that configuration and responds with a `200` status code. If the `productId` is for a subscription bundle or suite, only the principal app can call this endpoint; the request fails with a [`ForbiddenAppNotBundlePrincipalAppError`](./forbiddenappnotbundleprincipalapperror.md) if the requesting app isn’t the principal app, or if there’s no configured principal app.
 
 To delete a default message, call [`Delete Default Message`](./delete-default-message.md).
 
@@ -42,7 +42,7 @@ To present promotional-offer or switch-plan retention messages instead of defaul
 ### Path Parameters
 
 - `locale` (locale) *(required)*: The locale for the default configuration.
-- `productId` (productId) *(required)*: The product identifier for the default configuration.
+- `productId` (productId) *(required)*: The product identifier for the default configuration. The product can also be a subscription bundle or suite.
 
 ## Request Body
 
@@ -56,7 +56,7 @@ The request body that includes the message identifier to configure as the defaul
 - `200` OK: Request succeeded.
 - `400` Bad Request (`(InvalidProductIdError | InvalidLocaleError)`, `application/json`): The request is invalid and unacceptable.
 - `401` Unauthorized: The JSON Web Token (JWT) in the authorization header is invalid. For more information, see [Generating JSON Web Tokens for API requests](../AppStoreServerAPI/generating-json-web-tokens-for-api-requests.md).
-- `403` Forbidden (`(MessageNotApprovedError | ImageNotApprovedError)`, `application/json`): The provided message or image isn’t in an approved state, so you can’t configure it as a default message.
+- `403` Forbidden (`(MessageNotApprovedError | ImageNotApprovedError | ForbiddenAppNotBundlePrincipalAppError)`, `application/json`): The request is forbidden.
 - `404` Not Found (`MessageNotFoundError`, `application/json`): The system can’t find the message.
 - `429` (`RateLimitExceededError`, `application/json`): The request exceeded the rate limit. For more information, see [Identifying rate limits](./identifying-rate-limits.md).
 - `500` Internal Server Error (`GeneralInternalError`, `application/json`): Server error. Try again later.

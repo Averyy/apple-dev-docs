@@ -21,10 +21,14 @@ object JWSRenewalInfoDecodedPayload
 
 ## Properties
 
-- `appAccountToken` (appAccountToken): A UUID you create at the time of purchase that associates the transaction with a customer on your own service. This is the token that applies to the upcoming renewal transaction. If your app doesn’t provide an `appAccountToken`, this field is omitted.  For more information, see [`appAccountToken(_:)`](../StoreKit/product/purchaseoption/appaccounttoken%28_%29.md).
+- `appAccountToken` (appAccountToken): A UUID you create at the time of purchase that associates the transaction with a customer on your own service. This is the token that applies to the upcoming renewal transaction. If your app doesn’t provide an `appAccountToken`, this field is omitted. For more information, see [`appAccountToken(_:)`](../StoreKit/product/purchaseoption/appaccounttoken%28_%29.md). If you’re using the [Advanced Commerce API](../AdvancedCommerceAPI/AdvancedCommerceAPI.md), see [`RequestInfo`](../AdvancedCommerceAPI/requestinfo.md).
 - `appTransactionId` (appTransactionId): The unique identifier of the app download transaction.
 - `autoRenewProductId` (autoRenewProductId): The identifier of the product that renews at the next billing period.
 - `autoRenewStatus` (autoRenewStatus): The renewal status of the auto-renewable subscription.
+- `bundleOriginalTransactionId` (bundleOriginalTransactionId): The transaction identifier of the original purchase of the bundle that includes this product.
+- `bundleProductId` (bundleProductId): The product identifier of the bundle that includes this product.
+- `bundleSubscriptionGroupIdentifier` (bundleSubscriptionGroupIdentifier): The subscription group identifier of the bundle that includes this product.
+- `bundleTransactionId` (bundleTransactionId): The unique identifier of the transaction for the bundle that includes this product.
 - `currency` (currency): The currency code for the `renewalPrice` of the subscription.
 - `commitmentInfo` (RenewalCommitmentInfo): Information about the renewal of the commitment, such as whether it renews and its renewal price, for a monthly subscription with a 12-month commitment.
 - `eligibleWinBackOfferIds` (eligibleWinBackOfferIds): The list of win-back offer IDs that the customer is eligible for.
@@ -46,6 +50,7 @@ object JWSRenewalInfoDecodedPayload
 - `renewalPrice` (renewalPrice): The renewal price, in milliunits, of the auto-renewable subscription that renews at the next billing period.
 - `renewalQuantity` (renewalQuantity): The number of seats that renew at the next renewal date.
 - `signedDate` (signedDate): The UNIX time, in milliseconds, that the App Store signed the JSON Web Signature (JWS) data.
+- `willUnbundle` (willUnbundle): A Boolean value that indicates the bundle doesn’t renew at the next renewal date, and the standalone subscription your app contributes to the bundle begins or resumes instead.
 - `advancedCommerceInfo` (advancedCommerceRenewalInfo): Renewal information that is present only for Advanced Commerce SKUs.
 
 ## See Also

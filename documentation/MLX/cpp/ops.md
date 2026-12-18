@@ -312,7 +312,7 @@ Swap two axes of an array.
 array mlx::core::moveaxis(const array &a, int source, int destination, StreamOrDevice s)
 ```
 
-Move an axis of an array.
+Move axes of an array to new positions.
 
 ```cpp
 array mlx::core::pad(const array &a, const std::vector<int> &axes, const Shape &low_pad_size, const Shape &high_pad_size, const array &pad_value, const std::string &mode, StreamOrDevice s)
@@ -726,6 +726,12 @@ array mlx::core::searchsorted(const array &sorted_sequence, const array &values,
 Find the indices of values in sorted_sequence.
 
 ```cpp
+array mlx::core::searchsorted(const array &sorted_sequence, const array &values, const std::string &side, const array &sorter, StreamOrDevice s)
+```
+
+Find the indices of values in sorted_sequence using a sorter.
+
+```cpp
 array mlx::core::topk(const array &a, int k, StreamOrDevice s)
 ```
 
@@ -805,6 +811,12 @@ array mlx::core::sign(const array &a, StreamOrDevice s)
 ```
 
 The sign of the elements in an array.
+
+```cpp
+array mlx::core::signbit(const array &a, StreamOrDevice s)
+```
+
+Test whether the sign bit is set for each element of a non-complex array.
 
 ```cpp
 array mlx::core::logical_not(const array &a, StreamOrDevice s)
@@ -1389,7 +1401,7 @@ array mlx::core::conv_transpose3d(const array &input, const array &weight, const
 3D transposed convolution with a filter
 
 ```cpp
-array mlx::core::quantized_matmul(const array &x, const array &w, const array &scales, const std::optional<array> &biases, bool transpose, std::optional<int> group_size, std::optional<int> bits, const std::string &mode, StreamOrDevice s)
+array mlx::core::quantized_matmul(const array &x, const array &w, const array &scales, const std::optional<array> &biases, bool transpose, std::optional<int> group_size, std::optional<int> bits, const std::string &mode, const std::optional<array> &global_scale, StreamOrDevice s)
 ```
 
 Quantized matmul multiplies x with a quantized matrix w
@@ -1472,6 +1484,14 @@ array mlx::core::segmented_mm(array a, array b, array segments, StreamOrDevice s
 
 Compute a matrix product but segment the inner dimension and write the
 result separately for each segment.
+
+```cpp
+array mlx::core::grouped_mm(array a, array b, array token_offsets, StreamOrDevice s)
+```
+
+Compute a matrix product over groups of rows. The rows of the first input
+are sorted by group and the offsets into each group are provided so that
+each group is multiplied by its corresponding matrix in the second input.
 
 ```cpp
 array mlx::core::diagonal(const array &a, int offset, int axis1, int axis2, StreamOrDevice s)

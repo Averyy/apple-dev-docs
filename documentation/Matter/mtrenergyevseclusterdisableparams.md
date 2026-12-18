@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Disable command in the Energy EVSE cluster, which disables charging and discharging.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+

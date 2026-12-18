@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The response that the Change To Mode command in the Robotic Vacuum Cleaner (RVC) Run Mode cluster returns, with a status and status text.
+
 **Availability**:
 - iOS 17.4+
 - iPadOS 17.4+
@@ -27,6 +29,7 @@ class MTRRVCRunModeClusterChangeToModeResponseParams
 
 ### Initializers
 - [init(responseValue: [String : Any]) throws](./mtrrvcrunmodeclusterchangetomoderesponseparams/init%28responsevalue%29.md)
+  Creates an instance from a response-value dictionary.
 ### Instance Properties
 - [var status: NSNumber](./mtrrvcrunmodeclusterchangetomoderesponseparams/status.md)
 - [var statusText: String?](./mtrrvcrunmodeclusterchangetomoderesponseparams/statustext.md)

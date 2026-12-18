@@ -25,6 +25,7 @@ Auto-renewable subscriptions in the following states aren’t eligible for renew
 - Inactive subscriptions in a billing retry state
 - Subscriptions in a grace period state with an expiration date in the past
 - Subscriptions that have already received two renewal date extensions within the past 365 days
+- Subscriptions waiting for the customer to consent to a price increase
 - Expired subscriptions
 
 ## Properties

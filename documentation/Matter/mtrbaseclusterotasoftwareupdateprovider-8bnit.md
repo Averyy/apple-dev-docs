@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+An interface for reading the attributes of, and sending commands to, a node that acts as an over-the-air (OTA) software update provider.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -23,6 +25,10 @@ class MTRBaseClusterOTASoftwareUpdateProvider
 @interface MTRBaseClusterOTASoftwareUpdateProvider : MTRGenericBaseCluster
 ```
 
+## Overview
+
+Use this class to read the attributes of this cluster and send its commands to one endpoint of a node. Create an instance with [`init(device:endpointID:queue:)`](./mtrbaseclusterotasoftwareupdateprovider-8bnit/init%28device,endpointid,queue%29.md), passing the [`MTRBaseDevice`](./mtrbasedevice.md) that represents the node, the ID of the endpoint, and the queue on which the framework calls your completion handlers.
+
 ## Topics
 
 ### Initializers
@@ -30,8 +36,11 @@ class MTRBaseClusterOTASoftwareUpdateProvider
   For all instance methods (reads, writes, commands) that take a completion, the completion will be called on the provided queue.
 ### Instance Methods
 - [func applyUpdateRequest(with: MTROTASoftwareUpdateProviderClusterApplyUpdateRequestParams, completion: (MTROTASoftwareUpdateProviderClusterApplyUpdateResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterotasoftwareupdateprovider-8bnit/applyupdaterequest%28with,completion%29.md)
+  Asks the over-the-air (OTA) provider what to do next with a downloaded software image.
 - [func notifyUpdateApplied(with: MTROTASoftwareUpdateProviderClusterNotifyUpdateAppliedParams, completion: ((any Error)?) -> Void)](./mtrbaseclusterotasoftwareupdateprovider-8bnit/notifyupdateapplied%28with,completion%29.md)
+  Notifies the over-the-air (OTA) provider that the requestor applied the specified software update.
 - [func queryImage(with: MTROTASoftwareUpdateProviderClusterQueryImageParams, completion: (MTROTASoftwareUpdateProviderClusterQueryImageResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterotasoftwareupdateprovider-8bnit/queryimage%28with,completion%29.md)
+  Asks the over-the-air (OTA) provider to find a software image matching the requestor’s constraints.
 - [func readAttributeAcceptedCommandList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterotasoftwareupdateprovider-8bnit/readattributeacceptedcommandlist%28completion%29.md)
 - [func readAttributeAttributeList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterotasoftwareupdateprovider-8bnit/readattributeattributelist%28completion%29.md)
 - [func readAttributeClusterRevision(completion: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusterotasoftwareupdateprovider-8bnit/readattributeclusterrevision%28completion%29.md)

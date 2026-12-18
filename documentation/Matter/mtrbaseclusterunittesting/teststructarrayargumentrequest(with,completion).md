@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Sends a command with several array arguments, including an array of structures that each have a list member.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -26,6 +28,11 @@ func testStructArrayArgumentRequest(with params: MTRUnitTestingClusterTestStruct
 ```objc
 - (void) testStructArrayArgumentRequestWithParams:(MTRUnitTestingClusterTestStructArrayArgumentRequestParams *) params completion:(void (^)(MTRUnitTestingClusterTestStructArrayArgumentResponseParams *data, NSError *error)) completion;
 ```
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTRUnitTestingClusterTestStructArrayArgumentRequestParams`](../mtrunittestingclusterteststructarrayargumentrequestparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the handler receives a response, an [`MTRUnitTestingClusterTestStructArrayArgumentResponseParams`](../mtrunittestingclusterteststructarrayargumentresponseparams.md) parameter.
 
 
 ---

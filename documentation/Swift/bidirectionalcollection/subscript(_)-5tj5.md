@@ -40,6 +40,15 @@ You can subscript a collection with any valid index other than the collection’
 
 - `position`: The position of the element to access. `position` must be a valid index of the collection that is not equal to the `endIndex` property.
 
+## Default Implementations
+
+### CxxMutableRandomAccessCollection Implementations
+- [subscript(Int) -> Self.Element](../../Cxx/cxxmutablerandomaccesscollection/subscript%28_%29.md)
+  A C++ implementation of the subscript might be more performant. This overload should only be used if the C++ type does not define `operator[]`.
+### CxxRandomAccessCollection Implementations
+- [subscript(Int) -> Self.Element](../../Cxx/cxxrandomaccesscollection/subscript%28_%29.md)
+  A C++ implementation of the subscript might be more performant. This overload should only be used if the C++ type does not define `operator[]`.
+
 
 ---
 

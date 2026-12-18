@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+An interface for controlling the color properties of a device, such as a color-capable light.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -23,6 +25,10 @@ class MTRBaseClusterColorControl
 @interface MTRBaseClusterColorControl : MTRGenericBaseCluster
 ```
 
+## Overview
+
+Use this class to read and write the attributes of this cluster and send its commands to one endpoint of a node. Create an instance with [`init(device:endpointID:queue:)`](./mtrbaseclustercolorcontrol/init%28device,endpointid,queue%29.md), passing the [`MTRBaseDevice`](./mtrbasedevice.md) that represents the node, the ID of the endpoint, and the queue on which the framework calls your completion handlers.
+
 ## Topics
 
 ### Initializers
@@ -31,32 +37,46 @@ class MTRBaseClusterColorControl
   For all instance methods (reads, writes, commands) that take a completion, the completion will be called on the provided queue.
 ### Instance Methods
 - [func colorLoopSet(with: MTRColorControlClusterColorLoopSetParams, completion: ((any Error)?) -> Void)](./mtrbaseclustercolorcontrol/colorloopset%28with,completion%29.md)
+  Starts, stops, or configures a color loop that cycles the light through its range of hues.
 - [func colorLoopSet(with: MTRColorControlClusterColorLoopSetParams, completionHandler: ((any Error)?) -> Void)](./mtrbaseclustercolorcontrol/colorloopset%28with,completionhandler%29.md)
 - [func enhancedMoveHue(with: MTRColorControlClusterEnhancedMoveHueParams, completion: ((any Error)?) -> Void)](./mtrbaseclustercolorcontrol/enhancedmovehue%28with,completion%29.md)
+  Changes the hue of the device continuously with a higher-resolution value.
 - [func enhancedMoveHue(with: MTRColorControlClusterEnhancedMoveHueParams, completionHandler: ((any Error)?) -> Void)](./mtrbaseclustercolorcontrol/enhancedmovehue%28with,completionhandler%29.md)
 - [func enhancedMoveToHue(with: MTRColorControlClusterEnhancedMoveToHueParams, completion: ((any Error)?) -> Void)](./mtrbaseclustercolorcontrol/enhancedmovetohue%28with,completion%29.md)
+  Sets the hue of the device with a higher-resolution value.
 - [func enhancedMoveToHue(with: MTRColorControlClusterEnhancedMoveToHueParams, completionHandler: ((any Error)?) -> Void)](./mtrbaseclustercolorcontrol/enhancedmovetohue%28with,completionhandler%29.md)
 - [func enhancedMoveToHueAndSaturation(with: MTRColorControlClusterEnhancedMoveToHueAndSaturationParams, completion: ((any Error)?) -> Void)](./mtrbaseclustercolorcontrol/enhancedmovetohueandsaturation%28with,completion%29.md)
+  Sets the hue and saturation of the device, with a higher-resolution hue value.
 - [func enhancedMoveToHueAndSaturation(with: MTRColorControlClusterEnhancedMoveToHueAndSaturationParams, completionHandler: ((any Error)?) -> Void)](./mtrbaseclustercolorcontrol/enhancedmovetohueandsaturation%28with,completionhandler%29.md)
 - [func enhancedStepHue(with: MTRColorControlClusterEnhancedStepHueParams, completion: ((any Error)?) -> Void)](./mtrbaseclustercolorcontrol/enhancedstephue%28with,completion%29.md)
+  Adjusts the hue of the device with a higher-resolution value.
 - [func enhancedStepHue(with: MTRColorControlClusterEnhancedStepHueParams, completionHandler: ((any Error)?) -> Void)](./mtrbaseclustercolorcontrol/enhancedstephue%28with,completionhandler%29.md)
 - [func moveColor(with: MTRColorControlClusterMoveColorParams, completion: ((any Error)?) -> Void)](./mtrbaseclustercolorcontrol/movecolor%28with,completion%29.md)
+  Changes the color of the device continuously.
 - [func moveColor(with: MTRColorControlClusterMoveColorParams, completionHandler: ((any Error)?) -> Void)](./mtrbaseclustercolorcontrol/movecolor%28with,completionhandler%29.md)
 - [func moveColorTemperature(with: MTRColorControlClusterMoveColorTemperatureParams, completion: ((any Error)?) -> Void)](./mtrbaseclustercolorcontrol/movecolortemperature%28with,completion%29.md)
+  Changes the color temperature of the device continuously.
 - [func moveColorTemperature(with: MTRColorControlClusterMoveColorTemperatureParams, completionHandler: ((any Error)?) -> Void)](./mtrbaseclustercolorcontrol/movecolortemperature%28with,completionhandler%29.md)
 - [func moveHue(with: MTRColorControlClusterMoveHueParams, completion: ((any Error)?) -> Void)](./mtrbaseclustercolorcontrol/movehue%28with,completion%29.md)
+  Changes the hue of the device continuously.
 - [func moveHue(with: MTRColorControlClusterMoveHueParams, completionHandler: ((any Error)?) -> Void)](./mtrbaseclustercolorcontrol/movehue%28with,completionhandler%29.md)
 - [func moveSaturation(with: MTRColorControlClusterMoveSaturationParams, completion: ((any Error)?) -> Void)](./mtrbaseclustercolorcontrol/movesaturation%28with,completion%29.md)
+  Changes the saturation of the device continuously.
 - [func moveSaturation(with: MTRColorControlClusterMoveSaturationParams, completionHandler: ((any Error)?) -> Void)](./mtrbaseclustercolorcontrol/movesaturation%28with,completionhandler%29.md)
 - [func moveToColor(with: MTRColorControlClusterMoveToColorParams, completion: ((any Error)?) -> Void)](./mtrbaseclustercolorcontrol/movetocolor%28with,completion%29.md)
+  Sets the color of the device.
 - [func moveToColor(with: MTRColorControlClusterMoveToColorParams, completionHandler: ((any Error)?) -> Void)](./mtrbaseclustercolorcontrol/movetocolor%28with,completionhandler%29.md)
 - [func moveToColorTemperature(with: MTRColorControlClusterMoveToColorTemperatureParams, completion: ((any Error)?) -> Void)](./mtrbaseclustercolorcontrol/movetocolortemperature%28with,completion%29.md)
+  Sets the color temperature of the device.
 - [func moveToColorTemperature(with: MTRColorControlClusterMoveToColorTemperatureParams, completionHandler: ((any Error)?) -> Void)](./mtrbaseclustercolorcontrol/movetocolortemperature%28with,completionhandler%29.md)
 - [func moveToHue(with: MTRColorControlClusterMoveToHueParams, completion: ((any Error)?) -> Void)](./mtrbaseclustercolorcontrol/movetohue%28with,completion%29.md)
+  Sets the hue of the device.
 - [func moveToHue(with: MTRColorControlClusterMoveToHueParams, completionHandler: ((any Error)?) -> Void)](./mtrbaseclustercolorcontrol/movetohue%28with,completionhandler%29.md)
 - [func moveToHueAndSaturation(with: MTRColorControlClusterMoveToHueAndSaturationParams, completion: ((any Error)?) -> Void)](./mtrbaseclustercolorcontrol/movetohueandsaturation%28with,completion%29.md)
+  Sets the hue and saturation of the device.
 - [func moveToHueAndSaturation(with: MTRColorControlClusterMoveToHueAndSaturationParams, completionHandler: ((any Error)?) -> Void)](./mtrbaseclustercolorcontrol/movetohueandsaturation%28with,completionhandler%29.md)
 - [func moveToSaturation(with: MTRColorControlClusterMoveToSaturationParams, completion: ((any Error)?) -> Void)](./mtrbaseclustercolorcontrol/movetosaturation%28with,completion%29.md)
+  Sets the saturation of the device.
 - [func moveToSaturation(with: MTRColorControlClusterMoveToSaturationParams, completionHandler: ((any Error)?) -> Void)](./mtrbaseclustercolorcontrol/movetosaturation%28with,completionhandler%29.md)
 - [func readAttributeAcceptedCommandList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclustercolorcontrol/readattributeacceptedcommandlist%28completion%29.md)
 - [func readAttributeAcceptedCommandList(completionHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclustercolorcontrol/readattributeacceptedcommandlist%28completionhandler%29.md)
@@ -173,14 +193,19 @@ class MTRBaseClusterColorControl
 - [func readAttributeWhitePointY(completion: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclustercolorcontrol/readattributewhitepointy%28completion%29.md)
 - [func readAttributeWhitePointY(completionHandler: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclustercolorcontrol/readattributewhitepointy%28completionhandler%29.md)
 - [func stepColor(with: MTRColorControlClusterStepColorParams, completion: ((any Error)?) -> Void)](./mtrbaseclustercolorcontrol/stepcolor%28with,completion%29.md)
+  Adjusts the color of the device.
 - [func stepColor(with: MTRColorControlClusterStepColorParams, completionHandler: ((any Error)?) -> Void)](./mtrbaseclustercolorcontrol/stepcolor%28with,completionhandler%29.md)
 - [func stepColorTemperature(with: MTRColorControlClusterStepColorTemperatureParams, completion: ((any Error)?) -> Void)](./mtrbaseclustercolorcontrol/stepcolortemperature%28with,completion%29.md)
+  Adjusts the color temperature of the device.
 - [func stepColorTemperature(with: MTRColorControlClusterStepColorTemperatureParams, completionHandler: ((any Error)?) -> Void)](./mtrbaseclustercolorcontrol/stepcolortemperature%28with,completionhandler%29.md)
 - [func stepHue(with: MTRColorControlClusterStepHueParams, completion: ((any Error)?) -> Void)](./mtrbaseclustercolorcontrol/stephue%28with,completion%29.md)
+  Adjusts the hue of the device.
 - [func stepHue(with: MTRColorControlClusterStepHueParams, completionHandler: ((any Error)?) -> Void)](./mtrbaseclustercolorcontrol/stephue%28with,completionhandler%29.md)
 - [func stepSaturation(with: MTRColorControlClusterStepSaturationParams, completion: ((any Error)?) -> Void)](./mtrbaseclustercolorcontrol/stepsaturation%28with,completion%29.md)
+  Adjusts the saturation of the device.
 - [func stepSaturation(with: MTRColorControlClusterStepSaturationParams, completionHandler: ((any Error)?) -> Void)](./mtrbaseclustercolorcontrol/stepsaturation%28with,completionhandler%29.md)
 - [func stopMoveStep(with: MTRColorControlClusterStopMoveStepParams, completion: ((any Error)?) -> Void)](./mtrbaseclustercolorcontrol/stopmovestep%28with,completion%29.md)
+  Stops an ongoing color transition that a move, move-to, or step command starts.
 - [func stopMoveStep(with: MTRColorControlClusterStopMoveStepParams, completionHandler: ((any Error)?) -> Void)](./mtrbaseclustercolorcontrol/stopmovestep%28with,completionhandler%29.md)
 - [func subscribeAttributeAcceptedCommandList(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclustercolorcontrol/subscribeattributeacceptedcommandlist%28with,subscriptionestablished,reporthandler%29.md)
 - [func subscribeAttributeAcceptedCommandList(withMinInterval: NSNumber, maxInterval: NSNumber, params: MTRSubscribeParams?, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclustercolorcontrol/subscribeattributeacceptedcommandlist%28withmininterval,maxinterval,params,subscriptionestablished,reporthandler%29.md)

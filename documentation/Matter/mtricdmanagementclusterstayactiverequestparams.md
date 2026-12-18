@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Stay Active Request command in the ICD Management cluster, which asks the device to stay in active mode longer.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+

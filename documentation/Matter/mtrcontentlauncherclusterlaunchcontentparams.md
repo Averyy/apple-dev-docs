@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Launch Content command in the Content Launcher cluster, which launches content that matches search criteria.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

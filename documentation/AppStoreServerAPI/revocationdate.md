@@ -19,7 +19,7 @@ timestamp revocationDate
 
 ### Revocation
 - [type revocationReason](./revocationreason.md)
-  The reason for a refunded transaction.
+  The reason for a revoked transaction.
 - [type revocationPercentage](./revocationpercentage.md)
   The percentage, in milliunits, of the transaction that the App Store has refunded or revoked.
 - [type revocationType](./revocationtype.md)

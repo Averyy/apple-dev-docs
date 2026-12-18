@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Get Week Day Schedule command in the Door Lock cluster, which retrieves a weekly repeating schedule for a user.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

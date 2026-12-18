@@ -4,6 +4,8 @@
 **Kind**: property  
 **Role**: Type Property
 
+The error domain for the Virtualization framework.
+
 **Availability**:
 - macOS 11.0+
 

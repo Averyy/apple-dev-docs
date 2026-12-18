@@ -4,7 +4,7 @@
 **Kind**: property  
 **Role**: Instance Property
 
-A localized display name of the product.
+The localized display name of the subscription that the bundle contains.
 
 **Availability**:
 - iOS 27.0+
@@ -20,6 +20,22 @@ A localized display name of the product.
 ```swift
 let displayName: String
 ```
+
+## Mentions
+
+- [Merchandising subscription bundles in your app](../../../merchandising-bundles.md)
+
+## Discussion
+
+This name describes the individual subscription, not the bundle that contains it. Use it to list what a bundle includes; to display the name of the bundle itself, read [`displayName`](../../displayname.md) on the bundle product.
+
+## See Also
+
+### Identifying the subscription
+- [let id: Product.ID](./id.md)
+  The unique product identifier of the subscription that the bundle contains.
+- [let description: String](./description.md)
+  The localized description of the subscription that the bundle contains.
 
 
 ---

@@ -1,6 +1,6 @@
 # MobileDocumentRequest Implementations
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Role**: API Collection
 
 ## Topics

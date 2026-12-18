@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Set User command in the Door Lock cluster, which sets a user’s name, status, type, and credential rule on the lock.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

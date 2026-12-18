@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Move To Closest Frequency command in the Level Control cluster, which changes a device’s frequency to a close match.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

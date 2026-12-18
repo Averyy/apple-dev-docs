@@ -1,6 +1,6 @@
 # presentContent(_:from:)
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Kind**: method  
 **Role**: Instance Method
 
@@ -21,7 +21,7 @@ final func presentContent(_ content: ProximityReaderDiscovery.Content, from view
 
 > **Throws**: This method throws a [`ProximityReaderDiscovery.ContentError`](./contenterror.md) if the sheet fails to appear.
 
-Call this method when you want to display information about how to use [ProximityReader](../ProximityReader.md) features on a merchant’s iPhone.  For example, you might use this method to display instructions for how the merchant uses Tap to Pay on iPhone. This method presents the requested information in a sheet on top of your app’s UI, which remains on-screen until the person dismiss it or an error occurs.
+Call this method when you want to display information about how to use [Proximity Reader](../ProximityReader.md) features on a merchant’s iPhone.  For example, you might use this method to display instructions for how the merchant uses Tap to Pay on iPhone. This method presents the requested information in a sheet on top of your app’s UI, which remains on-screen until the person dismiss it or an error occurs.
 
 ## Parameters
 

@@ -206,6 +206,14 @@ For more information on configuring your Apple In-App Purchase metadata, see [Ma
 ](../SwiftUI/view/refundrequestsheet%28for,ispresented,ondismiss%29.md)
   Display the refund request sheet for the given transaction.
 
+## See Also
+
+### Apple In-App Purchase merchandising
+- [Merchandising subscription bundles in your app](./merchandising-bundles.md)
+  Offer a subscription bundle in your app with the same StoreKit APIs that support any auto-renewable subscription.
+- [Merchandising subscription suites in your app](./merchandising-suites.md)
+  Offer a subscription that entitles a customer to your service in several of your apps, with the same StoreKit APIs that support any auto-renewable subscription.
+
 
 ---
 

@@ -1,6 +1,6 @@
 # CustomerEngagementSession.Purpose.receipt
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Kind**: case  
 **Role**: Case
 

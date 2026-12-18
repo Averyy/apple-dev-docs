@@ -19,8 +19,11 @@ Once you’ve commissioned a Matter accessory, use these methods to read and wri
 - [class MTRBaseDevice](./mtrbasedevice.md)
 - [class MTRClusterStateCacheContainer](./mtrclusterstatecachecontainer.md)
 - [class MTRWriteParams](./mtrwriteparams.md)
+  An object that controls the behavior of cluster writes.
 - [class MTRReadParams](./mtrreadparams.md)
+  An object that controls the behavior of attribute and event reads and subscriptions.
 - [class MTRSubscribeParams](./mtrsubscribeparams.md)
+  An object that controls the behavior of attribute and event subscriptions.
 - [class MTRClusterPath](./mtrclusterpath.md)
 - [class MTRAttributePath](./mtrattributepath.md)
 - [class MTREventPath](./mtreventpath.md)
@@ -36,9 +39,12 @@ Once you’ve commissioned a Matter accessory, use these methods to read and wri
 - [class MTROTAHeaderParser](./mtrotaheaderparser.md)
 ### Logging information
 - [typealias MTRLogCallback](./mtrlogcallback.md)
+  A handler that the Matter framework calls to deliver a log message, along with its log type and module name.
 - [func MTRSetLogCallback(MTRLogType, MTRLogCallback?)](./mtrsetlogcallback%28_,_%29.md)
+  Sets a handler that receives log messages from the Matter stack.
 ### Handling errors
 - [typealias MTRDeviceErrorHandler](./mtrdeviceerrorhandler.md)
+  A handler that receives the error that terminates a subscription to a device.
 - [struct MTRError](./mtrerror.md)
 - [MTRError.Code](./mtrerror/code.md)
 

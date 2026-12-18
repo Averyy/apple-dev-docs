@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Sets the level of the device.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -26,6 +28,15 @@ func moveToLevel(with params: MTRLevelControlClusterMoveToLevelParams) async thr
 ```objc
 - (void) moveToLevelWithParams:(MTRLevelControlClusterMoveToLevelParams *) params completion:(MTRStatusCompletion) completion;
 ```
+
+## Discussion
+
+The command moves the level to a target value over a transition time.
+
+## Parameters
+
+- `params`: An [`MTRLevelControlClusterMoveToLevelParams`](../mtrlevelcontrolclustermovetolevelparams.md) object that contains the command’s parameters, including the target level and the transition time.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

@@ -37,7 +37,7 @@ DragGesture(coordinateSpace: .global).targetedToEntity().updating($state) { stat
 
 ## Topics
 
-### Accessing gesture info
+### Accessing gesture information
 - [var entity: Entity](./entitytargetvalue/entity.md)
   The targeted entity.
 - [var gestureValue: Value](./entitytargetvalue/gesturevalue.md)

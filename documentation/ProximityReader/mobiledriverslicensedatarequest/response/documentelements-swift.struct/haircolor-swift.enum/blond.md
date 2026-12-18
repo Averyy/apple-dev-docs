@@ -1,6 +1,6 @@
 # MobileDriversLicenseDataRequest.Response.DocumentElements.HairColor.blond
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Kind**: case  
 **Role**: Case
 

@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The response that the Get Program Guide command in the Channel cluster returns, which carries a list of programs and paging tokens.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+
@@ -27,7 +29,7 @@ class MTRChannelClusterProgramGuideResponseParams
 
 ### Initializers
 - [init(responseValue: [String : Any]) throws](./mtrchannelclusterprogramguideresponseparams/init%28responsevalue%29.md)
-  Initialize an MTRChannelClusterProgramGuideResponseParams with a response-value dictionary of the sort that MTRDeviceResponseHandler would receive.
+  Creates an instance from a response-value dictionary.
 ### Instance Properties
 - [var paging: MTRChannelClusterChannelPagingStruct](./mtrchannelclusterprogramguideresponseparams/paging.md)
 - [var programList: [Any]](./mtrchannelclusterprogramguideresponseparams/programlist.md)

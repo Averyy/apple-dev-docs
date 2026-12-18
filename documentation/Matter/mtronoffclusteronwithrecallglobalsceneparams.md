@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the On With Recall Global Scene command in the On/Off cluster, which restores the settings a device had when it turned off.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -22,6 +24,10 @@ class MTROnOffClusterOnWithRecallGlobalSceneParams
 ```objc
 @interface MTROnOffClusterOnWithRecallGlobalSceneParams : NSObject
 ```
+
+## Overview
+
+Pass an instance of this type to the [`onWithRecallGlobalScene(with:completion:)`](./mtrbaseclusteronoff/onwithrecallglobalscene%28with,completion%29.md) method.
 
 ## Topics
 

@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Scan Networks command in the Network Commissioning cluster, which finds the networks that a device sees as available.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

@@ -21,6 +21,11 @@ A definition of the relationships between calendar units and absolute points in 
 struct Calendar
 ```
 
+## Mentions
+
+- [Using calendars and date components](./using-calendars-and-date-components.md)
+- [Comparing points in time and time spans](./comparing-points-in-time-and-time-spans.md)
+
 ## Overview
 
 `Calendar` encapsulates information about systems of reckoning time in which the beginning, length, and divisions of a year are defined. It provides information about the calendar and support for calendrical computations such as determining the range of a given calendrical unit and adding units to a given absolute time.

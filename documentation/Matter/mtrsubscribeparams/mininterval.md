@@ -4,6 +4,8 @@
 **Kind**: property  
 **Role**: Instance Property
 
+The minimum time, in seconds, between consecutive reports that a server sends for this subscription.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -23,6 +25,10 @@ var minInterval: NSNumber { get set }
 ```objc
 @property (nonatomic, copy) NSNumber * minInterval;
 ```
+
+## Discussion
+
+You can use this to rate-limit the subscription traffic. Any non-negative value is valid, including 0.
 
 
 ---

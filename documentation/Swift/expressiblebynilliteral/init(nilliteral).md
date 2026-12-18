@@ -22,6 +22,12 @@ Creates an instance initialized with `nil`.
 init(nilLiteral: ())
 ```
 
+## Default Implementations
+
+### CxxOptional Implementations
+- [init(nilLiteral: ())](../../Cxx/cxxoptional/init%28nilliteral%29.md)
+  Creates an instance initialized with `nil`.
+
 
 ---
 

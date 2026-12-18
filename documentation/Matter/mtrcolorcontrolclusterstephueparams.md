@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Step Hue command in the Color Control cluster, which changes the hue of a device by a relative step over a transition time.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -22,6 +24,10 @@ class MTRColorControlClusterStepHueParams
 ```objc
 @interface MTRColorControlClusterStepHueParams : NSObject
 ```
+
+## Overview
+
+Pass an instance of this type to the [`stepHue(with:completion:)`](./mtrbaseclustercolorcontrol/stephue%28with,completion%29.md) method.
 
 ## Topics
 

@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Atomic Request command in the Thermostat cluster, which begins, commits, or cancels an atomic write.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+
@@ -22,6 +24,10 @@ class MTRThermostatClusterAtomicRequestParams
 ```objc
 @interface MTRThermostatClusterAtomicRequestParams : NSObject
 ```
+
+## Overview
+
+Pass an instance of this type to the [`atomicRequest(with:completion:)`](./mtrbaseclusterthermostat/atomicrequest%28with,completion%29.md) method.
 
 ## Topics
 

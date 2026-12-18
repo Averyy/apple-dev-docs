@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Changes the level of the device continuously, and may turn it on or off.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -26,6 +28,15 @@ func moveWithOnOff(with params: MTRLevelControlClusterMoveWithOnOffParams) async
 ```objc
 - (void) moveWithOnOffWithParams:(MTRLevelControlClusterMoveWithOnOffParams *) params completion:(MTRStatusCompletion) completion;
 ```
+
+## Discussion
+
+The command has the same effect as [`move(with:completion:)`](./move%28with,completion%29.md), and additionally affects the `OnOff` attribute of the On/Off cluster.
+
+## Parameters
+
+- `params`: An [`MTRLevelControlClusterMoveWithOnOffParams`](../mtrlevelcontrolclustermovewithonoffparams.md) object that contains the command’s parameters, including the move mode that sets the direction and the rate of change.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

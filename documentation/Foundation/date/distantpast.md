@@ -21,6 +21,10 @@ A date value representing a date in the distant past.
 static let distantPast: Date
 ```
 
+## Mentions
+
+- [Comparing points in time and time spans](../comparing-points-in-time-and-time-spans.md)
+
 ## Discussion
 
 The distant past is in terms of centuries.

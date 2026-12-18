@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Get Setup PIN command in the Account Login cluster, which requests a setup PIN for a matching user account.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

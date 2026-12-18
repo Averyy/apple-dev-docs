@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The response that the Change To Mode command in the Laundry Washer Mode cluster returns, which carries a status and optional status text.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+
@@ -27,7 +29,7 @@ class MTRLaundryWasherModeClusterChangeToModeResponseParams
 
 ### Initializers
 - [init(responseValue: [String : Any]) throws](./mtrlaundrywashermodeclusterchangetomoderesponseparams/init%28responsevalue%29.md)
-  Initialize an MTRLaundryWasherModeClusterChangeToModeResponseParams with a response-value dictionary of the sort that MTRDeviceResponseHandler would receive.
+  Creates an instance from a response-value dictionary.
 ### Instance Properties
 - [var status: NSNumber](./mtrlaundrywashermodeclusterchangetomoderesponseparams/status.md)
 - [var statusText: String?](./mtrlaundrywashermodeclusterchangetomoderesponseparams/statustext.md)

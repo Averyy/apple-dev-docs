@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Add NOC command in the Operational Credentials cluster, which adds a new node operational certificate to a device.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

@@ -4,6 +4,8 @@
 **Kind**: init  
 **Role**: Initializer
 
+Creates an instance from a response-value dictionary.
+
 **Availability**:
 - iOS 17.0+
 - iPadOS 17.0+
@@ -22,6 +24,16 @@ init(responseValue: [String : Any]) throws
 ```objc
 - (instancetype) initWithResponseValue:(NSDictionary<NSString *,id> *) responseValue error:(NSError **) error;
 ```
+
+## Discussion
+
+This initializer fails and reports an error if the response-value dictionary isn’t a data response for this command, or if the data doesn’t match the command’s schema.
+
+> **Throws**: An error if the dictionary isn’t a data response for this command, or doesn’t match the command’s schema.
+
+## Parameters
+
+- `responseValue`: A response-value dictionary of the kind that [`MTRDeviceResponseHandler`](../mtrdeviceresponsehandler.md) receives.
 
 
 ---

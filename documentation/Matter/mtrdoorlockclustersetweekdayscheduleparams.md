@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Set Week Day Schedule command in the Door Lock cluster, which sets a weekly repeating schedule for a user.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

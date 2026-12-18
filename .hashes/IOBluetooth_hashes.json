@@ -4642,7 +4642,7 @@
     },
     "https://developer.apple.com/documentation/iobluetooth/iobluetooth-functions": {
       "file_path": "documentation/IOBluetooth/iobluetooth-functions.md",
-      "hash": "88a3f0feb326e899e1cafca575b90fd2aee0110000a8ee09ab6854fb79aa8519"
+      "hash": "f1a83badfedbc7628d25fed4142c2edbb42eaf75c5294a1aa1e966fc7f3d359a"
     },
     "https://developer.apple.com/documentation/iobluetooth/iobluetooth-structures": {
       "file_path": "documentation/IOBluetooth/iobluetooth-structures.md",
@@ -5298,7 +5298,7 @@
     },
     "https://developer.apple.com/documentation/iobluetooth/iobluetoothfindnumberofregistryentriesofclassname(_:)": {
       "file_path": "documentation/IOBluetooth/iobluetoothfindnumberofregistryentriesofclassname(_).md",
-      "hash": "ecb426ee7ac84a043c466d4b72d87da0ea26323cbe8109ef5996bf6e90767d4e"
+      "hash": "aefb4d2c0e1ac7bb566f3a63a9c6fdc0dd82ad3e58daa7ae738003b6c81550e2"
     },
     "https://developer.apple.com/documentation/iobluetooth/iobluetoothgetuniquefilenameandpath(_:_:)": {
       "file_path": "documentation/IOBluetooth/iobluetoothgetuniquefilenameandpath(_,_).md",
@@ -6206,7 +6206,7 @@
     },
     "https://developer.apple.com/documentation/iobluetooth/iobluetoothnsstringfromdeviceaddresscolon(_:)": {
       "file_path": "documentation/IOBluetooth/iobluetoothnsstringfromdeviceaddresscolon(_).md",
-      "hash": "f3ebc4aed36d09cb2d980d1cfb26821f29dd1cd93b73bf56aed4edd42f88adf7"
+      "hash": "25d66ed50f3b59cd1fdf5b677d4f74e207c438df3a79ab19806c8e07e475e59d"
     },
     "https://developer.apple.com/documentation/iobluetooth/iobluetoothnsstringtodeviceaddress(_:_:)": {
       "file_path": "documentation/IOBluetooth/iobluetoothnsstringtodeviceaddress(_,_).md",
@@ -6358,7 +6358,7 @@
     },
     "https://developer.apple.com/documentation/iobluetooth/iobluetoothobexsessioncreatewithincomingiobluetoothrfcommchannel": {
       "file_path": "documentation/IOBluetooth/iobluetoothobexsessioncreatewithincomingiobluetoothrfcommchannel.md",
-      "hash": "f8223fef1d1704f223f88aea638a66d99e7658ce3e45d7408b41f4c148b91c8e"
+      "hash": "7101c898a29e5a66c44bc8073a3e27e06eeeb4520351b803a348826fc85016c3"
     },
     "https://developer.apple.com/documentation/iobluetooth/iobluetoothobexsessioncreatewithiobluetoothdevicerefandchannelnumber": {
       "file_path": "documentation/IOBluetooth/iobluetoothobexsessioncreatewithiobluetoothdevicerefandchannelnumber.md",
@@ -6406,7 +6406,7 @@
     },
     "https://developer.apple.com/documentation/iobluetooth/iobluetoothpackdatalist(_:_:_:)": {
       "file_path": "documentation/IOBluetooth/iobluetoothpackdatalist(_,_,_).md",
-      "hash": "e0f827fadfc19e6fdfc4d46447cf2d61d463058e02600faf3166cc21edbc805f"
+      "hash": "5b4f2aed2c4759900c63b7700c0d53732afa40d0bf1985326f072387662767fb"
     },
     "https://developer.apple.com/documentation/iobluetooth/iobluetoothpduencoding": {
       "file_path": "documentation/IOBluetooth/iobluetoothpduencoding.md",
@@ -6994,7 +6994,7 @@
     },
     "https://developer.apple.com/documentation/iobluetooth/iobluetoothunpackdatalist(_:_:_:_:)": {
       "file_path": "documentation/IOBluetooth/iobluetoothunpackdatalist(_,_,_,_).md",
-      "hash": "22e6efc62f1361a7d3e31764350fec889ebacc8cd98ed3d0112285f0471e5f5e"
+      "hash": "a072469b9d2a0e0fb566a6923d336d50ecaa67edb35bf6e026f312d82a221385"
     },
     "https://developer.apple.com/documentation/iobluetooth/iobluetoothuserlib-h": {
       "file_path": "documentation/IOBluetooth/iobluetoothuserlib-h.md",
@@ -15290,7 +15290,7 @@
     },
     "https://developer.apple.com/documentation/iobluetooth/obexaddtimeisoheader(_:_:_:)": {
       "file_path": "documentation/IOBluetooth/obexaddtimeisoheader(_,_,_).md",
-      "hash": "c44f3495a1ddd163672cf1068022b725a61a885a283801a9d496d30470f12368"
+      "hash": "e9d0d381dca0fb946ec6521326a4f055e49505789b355d99c62c902389df0da4"
     },
     "https://developer.apple.com/documentation/iobluetooth/obexaddtypeheader(_:_:)": {
       "file_path": "documentation/IOBluetooth/obexaddtypeheader(_,_).md",
@@ -15398,11 +15398,11 @@
     },
     "https://developer.apple.com/documentation/iobluetooth/obexcreatevcard": {
       "file_path": "documentation/IOBluetooth/obexcreatevcard.md",
-      "hash": "e600eac78873f9796a58ad5c4b247ccdb3698585d2fdc47abe18e19aaddc0e59"
+      "hash": "1201d55cf9c0f77324ff59413d1641db9ba0cdfef217b5ecea2185e02e508984"
     },
     "https://developer.apple.com/documentation/iobluetooth/obexcreatevevent": {
       "file_path": "documentation/IOBluetooth/obexcreatevevent.md",
-      "hash": "53150c0cf19ba87f5bde9cda57930b381ac0308b49fdbd838ceb03180c4b63c0"
+      "hash": "176627830a4c5057c9bddb9ae991a167a489e162e8c296cbcf6bff73b342b3f4"
     },
     "https://developer.apple.com/documentation/iobluetooth/obexdisconnectcommanddata": {
       "file_path": "documentation/IOBluetooth/obexdisconnectcommanddata.md",
@@ -15982,7 +15982,7 @@
     },
     "https://developer.apple.com/documentation/iobluetooth/obexsession/obexabortresponse(_:optionalheaders:optionalheaderslength:eventselector:selectortarget:refcon:)": {
       "file_path": "documentation/IOBluetooth/obexsession/obexabortresponse(_,optionalheaders,optionalheaderslength,eventselector,selectortarget,refcon).md",
-      "hash": "f79fd4713082eccf77b08f83b9b90548ec9f152108b817322d1b0b5be62074df"
+      "hash": "9a3060f917764990fc518668918b1dd33748937bb80bce178af40ba2718e1c64"
     },
     "https://developer.apple.com/documentation/iobluetooth/obexsession/obexconnect(_:maxpacketlength:optionalheaders:optionalheaderslength:eventselector:selectortarget:refcon:)": {
       "file_path": "documentation/IOBluetooth/obexsession/obexconnect(_,maxpacketlength,optionalheaders,optionalheaderslength,eventselector,selectortarget,refcon).md",
@@ -15998,7 +15998,7 @@
     },
     "https://developer.apple.com/documentation/iobluetooth/obexsession/obexdisconnectresponse(_:optionalheaders:optionalheaderslength:eventselector:selectortarget:refcon:)": {
       "file_path": "documentation/IOBluetooth/obexsession/obexdisconnectresponse(_,optionalheaders,optionalheaderslength,eventselector,selectortarget,refcon).md",
-      "hash": "3cc805652530b60061e384452f1642f7a885101267b699a5d7d58e96c1e4c057"
+      "hash": "0998397ae6d1aefdd75f7b74e296b640e56b758cf854831da7a8f699a215c7b0"
     },
     "https://developer.apple.com/documentation/iobluetooth/obexsession/obexget(_:headers:headerslength:eventselector:selectortarget:refcon:)": {
       "file_path": "documentation/IOBluetooth/obexsession/obexget(_,headers,headerslength,eventselector,selectortarget,refcon).md",
@@ -16006,7 +16006,7 @@
     },
     "https://developer.apple.com/documentation/iobluetooth/obexsession/obexgetresponse(_:optionalheaders:optionalheaderslength:eventselector:selectortarget:refcon:)": {
       "file_path": "documentation/IOBluetooth/obexsession/obexgetresponse(_,optionalheaders,optionalheaderslength,eventselector,selectortarget,refcon).md",
-      "hash": "8bb384a8084d9559e7ace3f1cc3b7fb97d501cedb979ea3bd28010dc27d69800"
+      "hash": "d573abcdb99c86fe1fade2d917244152ee1db3060647c68273c823b786ee43f6"
     },
     "https://developer.apple.com/documentation/iobluetooth/obexsession/obexput(_:headersdata:headersdatalength:bodydata:bodydatalength:eventselector:selectortarget:refcon:)": {
       "file_path": "documentation/IOBluetooth/obexsession/obexput(_,headersdata,headersdatalength,bodydata,bodydatalength,eventselector,selectortarget,refcon).md",
@@ -16014,7 +16014,7 @@
     },
     "https://developer.apple.com/documentation/iobluetooth/obexsession/obexputresponse(_:optionalheaders:optionalheaderslength:eventselector:selectortarget:refcon:)": {
       "file_path": "documentation/IOBluetooth/obexsession/obexputresponse(_,optionalheaders,optionalheaderslength,eventselector,selectortarget,refcon).md",
-      "hash": "19dab86cc67f0b31deccf39dd39767ec8af0899396ebe82ab67cf9f48132f752"
+      "hash": "6d7714ca8f8b1e4e5c64f40b4f2f1ceb9b7cc60aa9561f97fbfa0fa8f7a23a70"
     },
     "https://developer.apple.com/documentation/iobluetooth/obexsession/obexsetpath(_:constants:optionalheaders:optionalheaderslength:eventselector:selectortarget:refcon:)": {
       "file_path": "documentation/IOBluetooth/obexsession/obexsetpath(_,constants,optionalheaders,optionalheaderslength,eventselector,selectortarget,refcon).md",
@@ -16022,7 +16022,7 @@
     },
     "https://developer.apple.com/documentation/iobluetooth/obexsession/obexsetpathresponse(_:optionalheaders:optionalheaderslength:eventselector:selectortarget:refcon:)": {
       "file_path": "documentation/IOBluetooth/obexsession/obexsetpathresponse(_,optionalheaders,optionalheaderslength,eventselector,selectortarget,refcon).md",
-      "hash": "d2a29026d0f44749ee0d6595357b450375feea879ecc127ca5376de98a84a5ba"
+      "hash": "0bf820d273c0d85a01dfc54a9c1046baf30e1c6027cec5a63d582175ba388ec8"
     },
     "https://developer.apple.com/documentation/iobluetooth/obexsession/opentransportconnection(_:selectortarget:refcon:)": {
       "file_path": "documentation/IOBluetooth/obexsession/opentransportconnection(_,selectortarget,refcon).md",
@@ -16198,7 +16198,7 @@
     },
     "https://developer.apple.com/documentation/iobluetooth/obexsessiongetavailablecommandpayloadlength": {
       "file_path": "documentation/IOBluetooth/obexsessiongetavailablecommandpayloadlength.md",
-      "hash": "b75ef424acaa70f1298589b9cbabba67eecc54c233d3be9fb7324e0c88aa29cc"
+      "hash": "7d344929ba9f583c888055f565d15c48c8b6123c3257826edabaaade69d961e0"
     },
     "https://developer.apple.com/documentation/iobluetooth/obexsessiongetavailablecommandresponsepayloadlength": {
       "file_path": "documentation/IOBluetooth/obexsessiongetavailablecommandresponsepayloadlength.md",
@@ -21130,7 +21130,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/iobluetooth/iobluetooth-functions.json": {
       "file_path": "documentation/IOBluetooth/iobluetooth-functions.md",
-      "hash": "88a3f0feb326e899e1cafca575b90fd2aee0110000a8ee09ab6854fb79aa8519"
+      "hash": "f1a83badfedbc7628d25fed4142c2edbb42eaf75c5294a1aa1e966fc7f3d359a"
     },
     "https://developer.apple.com/tutorials/data/documentation/iobluetooth/iobluetooth-structures.json": {
       "file_path": "documentation/IOBluetooth/iobluetooth-structures.md",
@@ -21786,7 +21786,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/iobluetooth/iobluetoothfindnumberofregistryentriesofclassname(_:).json": {
       "file_path": "documentation/IOBluetooth/iobluetoothfindnumberofregistryentriesofclassname(_).md",
-      "hash": "ecb426ee7ac84a043c466d4b72d87da0ea26323cbe8109ef5996bf6e90767d4e"
+      "hash": "aefb4d2c0e1ac7bb566f3a63a9c6fdc0dd82ad3e58daa7ae738003b6c81550e2"
     },
     "https://developer.apple.com/tutorials/data/documentation/iobluetooth/iobluetoothgetuniquefilenameandpath(_:_:).json": {
       "file_path": "documentation/IOBluetooth/iobluetoothgetuniquefilenameandpath(_,_).md",
@@ -22694,7 +22694,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/iobluetooth/iobluetoothnsstringfromdeviceaddresscolon(_:).json": {
       "file_path": "documentation/IOBluetooth/iobluetoothnsstringfromdeviceaddresscolon(_).md",
-      "hash": "f3ebc4aed36d09cb2d980d1cfb26821f29dd1cd93b73bf56aed4edd42f88adf7"
+      "hash": "25d66ed50f3b59cd1fdf5b677d4f74e207c438df3a79ab19806c8e07e475e59d"
     },
     "https://developer.apple.com/tutorials/data/documentation/iobluetooth/iobluetoothnsstringtodeviceaddress(_:_:).json": {
       "file_path": "documentation/IOBluetooth/iobluetoothnsstringtodeviceaddress(_,_).md",
@@ -22846,7 +22846,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/iobluetooth/iobluetoothobexsessioncreatewithincomingiobluetoothrfcommchannel.json": {
       "file_path": "documentation/IOBluetooth/iobluetoothobexsessioncreatewithincomingiobluetoothrfcommchannel.md",
-      "hash": "f8223fef1d1704f223f88aea638a66d99e7658ce3e45d7408b41f4c148b91c8e"
+      "hash": "7101c898a29e5a66c44bc8073a3e27e06eeeb4520351b803a348826fc85016c3"
     },
     "https://developer.apple.com/tutorials/data/documentation/iobluetooth/iobluetoothobexsessioncreatewithiobluetoothdevicerefandchannelnumber.json": {
       "file_path": "documentation/IOBluetooth/iobluetoothobexsessioncreatewithiobluetoothdevicerefandchannelnumber.md",
@@ -22894,7 +22894,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/iobluetooth/iobluetoothpackdatalist(_:_:_:).json": {
       "file_path": "documentation/IOBluetooth/iobluetoothpackdatalist(_,_,_).md",
-      "hash": "e0f827fadfc19e6fdfc4d46447cf2d61d463058e02600faf3166cc21edbc805f"
+      "hash": "5b4f2aed2c4759900c63b7700c0d53732afa40d0bf1985326f072387662767fb"
     },
     "https://developer.apple.com/tutorials/data/documentation/iobluetooth/iobluetoothpduencoding.json": {
       "file_path": "documentation/IOBluetooth/iobluetoothpduencoding.md",
@@ -23482,7 +23482,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/iobluetooth/iobluetoothunpackdatalist(_:_:_:_:).json": {
       "file_path": "documentation/IOBluetooth/iobluetoothunpackdatalist(_,_,_,_).md",
-      "hash": "22e6efc62f1361a7d3e31764350fec889ebacc8cd98ed3d0112285f0471e5f5e"
+      "hash": "a072469b9d2a0e0fb566a6923d336d50ecaa67edb35bf6e026f312d82a221385"
     },
     "https://developer.apple.com/tutorials/data/documentation/iobluetooth/iobluetoothuserlib-h.json": {
       "file_path": "documentation/IOBluetooth/iobluetoothuserlib-h.md",
@@ -31778,7 +31778,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/iobluetooth/obexaddtimeisoheader(_:_:_:).json": {
       "file_path": "documentation/IOBluetooth/obexaddtimeisoheader(_,_,_).md",
-      "hash": "c44f3495a1ddd163672cf1068022b725a61a885a283801a9d496d30470f12368"
+      "hash": "e9d0d381dca0fb946ec6521326a4f055e49505789b355d99c62c902389df0da4"
     },
     "https://developer.apple.com/tutorials/data/documentation/iobluetooth/obexaddtypeheader(_:_:).json": {
       "file_path": "documentation/IOBluetooth/obexaddtypeheader(_,_).md",
@@ -31886,11 +31886,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/iobluetooth/obexcreatevcard.json": {
       "file_path": "documentation/IOBluetooth/obexcreatevcard.md",
-      "hash": "e600eac78873f9796a58ad5c4b247ccdb3698585d2fdc47abe18e19aaddc0e59"
+      "hash": "1201d55cf9c0f77324ff59413d1641db9ba0cdfef217b5ecea2185e02e508984"
     },
     "https://developer.apple.com/tutorials/data/documentation/iobluetooth/obexcreatevevent.json": {
       "file_path": "documentation/IOBluetooth/obexcreatevevent.md",
-      "hash": "53150c0cf19ba87f5bde9cda57930b381ac0308b49fdbd838ceb03180c4b63c0"
+      "hash": "176627830a4c5057c9bddb9ae991a167a489e162e8c296cbcf6bff73b342b3f4"
     },
     "https://developer.apple.com/tutorials/data/documentation/iobluetooth/obexdisconnectcommanddata.json": {
       "file_path": "documentation/IOBluetooth/obexdisconnectcommanddata.md",
@@ -32470,7 +32470,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/iobluetooth/obexsession/obexabortresponse(_:optionalheaders:optionalheaderslength:eventselector:selectortarget:refcon:).json": {
       "file_path": "documentation/IOBluetooth/obexsession/obexabortresponse(_,optionalheaders,optionalheaderslength,eventselector,selectortarget,refcon).md",
-      "hash": "f79fd4713082eccf77b08f83b9b90548ec9f152108b817322d1b0b5be62074df"
+      "hash": "9a3060f917764990fc518668918b1dd33748937bb80bce178af40ba2718e1c64"
     },
     "https://developer.apple.com/tutorials/data/documentation/iobluetooth/obexsession/obexconnect(_:maxpacketlength:optionalheaders:optionalheaderslength:eventselector:selectortarget:refcon:).json": {
       "file_path": "documentation/IOBluetooth/obexsession/obexconnect(_,maxpacketlength,optionalheaders,optionalheaderslength,eventselector,selectortarget,refcon).md",
@@ -32486,7 +32486,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/iobluetooth/obexsession/obexdisconnectresponse(_:optionalheaders:optionalheaderslength:eventselector:selectortarget:refcon:).json": {
       "file_path": "documentation/IOBluetooth/obexsession/obexdisconnectresponse(_,optionalheaders,optionalheaderslength,eventselector,selectortarget,refcon).md",
-      "hash": "3cc805652530b60061e384452f1642f7a885101267b699a5d7d58e96c1e4c057"
+      "hash": "0998397ae6d1aefdd75f7b74e296b640e56b758cf854831da7a8f699a215c7b0"
     },
     "https://developer.apple.com/tutorials/data/documentation/iobluetooth/obexsession/obexget(_:headers:headerslength:eventselector:selectortarget:refcon:).json": {
       "file_path": "documentation/IOBluetooth/obexsession/obexget(_,headers,headerslength,eventselector,selectortarget,refcon).md",
@@ -32494,7 +32494,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/iobluetooth/obexsession/obexgetresponse(_:optionalheaders:optionalheaderslength:eventselector:selectortarget:refcon:).json": {
       "file_path": "documentation/IOBluetooth/obexsession/obexgetresponse(_,optionalheaders,optionalheaderslength,eventselector,selectortarget,refcon).md",
-      "hash": "8bb384a8084d9559e7ace3f1cc3b7fb97d501cedb979ea3bd28010dc27d69800"
+      "hash": "d573abcdb99c86fe1fade2d917244152ee1db3060647c68273c823b786ee43f6"
     },
     "https://developer.apple.com/tutorials/data/documentation/iobluetooth/obexsession/obexput(_:headersdata:headersdatalength:bodydata:bodydatalength:eventselector:selectortarget:refcon:).json": {
       "file_path": "documentation/IOBluetooth/obexsession/obexput(_,headersdata,headersdatalength,bodydata,bodydatalength,eventselector,selectortarget,refcon).md",
@@ -32502,7 +32502,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/iobluetooth/obexsession/obexputresponse(_:optionalheaders:optionalheaderslength:eventselector:selectortarget:refcon:).json": {
       "file_path": "documentation/IOBluetooth/obexsession/obexputresponse(_,optionalheaders,optionalheaderslength,eventselector,selectortarget,refcon).md",
-      "hash": "19dab86cc67f0b31deccf39dd39767ec8af0899396ebe82ab67cf9f48132f752"
+      "hash": "6d7714ca8f8b1e4e5c64f40b4f2f1ceb9b7cc60aa9561f97fbfa0fa8f7a23a70"
     },
     "https://developer.apple.com/tutorials/data/documentation/iobluetooth/obexsession/obexsetpath(_:constants:optionalheaders:optionalheaderslength:eventselector:selectortarget:refcon:).json": {
       "file_path": "documentation/IOBluetooth/obexsession/obexsetpath(_,constants,optionalheaders,optionalheaderslength,eventselector,selectortarget,refcon).md",
@@ -32510,7 +32510,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/iobluetooth/obexsession/obexsetpathresponse(_:optionalheaders:optionalheaderslength:eventselector:selectortarget:refcon:).json": {
       "file_path": "documentation/IOBluetooth/obexsession/obexsetpathresponse(_,optionalheaders,optionalheaderslength,eventselector,selectortarget,refcon).md",
-      "hash": "d2a29026d0f44749ee0d6595357b450375feea879ecc127ca5376de98a84a5ba"
+      "hash": "0bf820d273c0d85a01dfc54a9c1046baf30e1c6027cec5a63d582175ba388ec8"
     },
     "https://developer.apple.com/tutorials/data/documentation/iobluetooth/obexsession/opentransportconnection(_:selectortarget:refcon:).json": {
       "file_path": "documentation/IOBluetooth/obexsession/opentransportconnection(_,selectortarget,refcon).md",
@@ -32686,7 +32686,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/iobluetooth/obexsessiongetavailablecommandpayloadlength.json": {
       "file_path": "documentation/IOBluetooth/obexsessiongetavailablecommandpayloadlength.md",
-      "hash": "b75ef424acaa70f1298589b9cbabba67eecc54c233d3be9fb7324e0c88aa29cc"
+      "hash": "7d344929ba9f583c888055f565d15c48c8b6123c3257826edabaaade69d961e0"
     },
     "https://developer.apple.com/tutorials/data/documentation/iobluetooth/obexsessiongetavailablecommandresponsepayloadlength.json": {
       "file_path": "documentation/IOBluetooth/obexsessiongetavailablecommandresponsepayloadlength.md",

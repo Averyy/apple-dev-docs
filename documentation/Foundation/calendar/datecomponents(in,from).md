@@ -21,6 +21,10 @@ Returns all the date components of a date, as if in a given time zone (instead o
 func dateComponents(in timeZone: TimeZone, from date: Date) -> DateComponents
 ```
 
+## Mentions
+
+- [Using calendars and date components](../using-calendars-and-date-components.md)
+
 ## Return Value
 
 All components, calculated using the `Calendar` and `TimeZone`.

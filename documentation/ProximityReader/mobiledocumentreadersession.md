@@ -1,6 +1,6 @@
 # MobileDocumentReaderSession
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Kind**: class  
 **Role**: Class
 
@@ -26,7 +26,7 @@ final class MobileDocumentReaderSession
 
 Use a `MobileDocumentReaderSession` object to read mobile documents from a properly configured device. Don’t create this object directly. Instead, obtain one by calling the [`prepare(using:)`](./mobiledocumentreader/prepare%28using%29.md) method of your [`MobileDocumentReader`](./mobiledocumentreader.md) object. This returns a session after the successful configuration of the device.
 
-Maintain a strong reference to a session object for the duration of the document-reading process. You may use the same session object to perform multiple read operations, but you may perform only one read operation at a time from the device.
+Maintain a strong reference to a session object for the duration of the document-reading process. You can use the same session object to perform multiple read operations, but you can perform only one read operation at a time from the device.
 
 ## Topics
 
@@ -42,13 +42,9 @@ Maintain a strong reference to a session object for the duration of the document
 
 ## See Also
 
-### Mobile document reader
-- [Adopting the Verifier API in your iPhone app](./adopting-the-verifier-api-in-your-iphone-app.md)
-  Configure and test ID Verifier support in your app for reading mobile documents.
-- [Generating reader tokens for the Verifier API](./generating-reader-tokens-for-the-verifier-api.md)
-  Configure your server to generate reader tokens to prepare a device for mobile document reading.
-- [Checking IDs with the Verifier API](./checking-ids-with-the-verifier-api.md)
-  Read and verify mobile driver’s license, photo ID, and National ID information without any additional hardware.
+### Mobile documents
+- [Mobile documents](./mobile-documents.md)
+  Read and verify mobile driver’s licenses and other identity documents with the Verifier API.
 - [class MobileDocumentReader](./mobiledocumentreader.md)
   An object for configuring mobile document reading on the current device.
 

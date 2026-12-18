@@ -21,6 +21,10 @@ The calendar used to interpret the other values in this structure.
 var calendar: Calendar? { get set }
 ```
 
+## Mentions
+
+- [Using calendars and date components](../using-calendars-and-date-components.md)
+
 ## Discussion
 
 > **Note**:  API which uses `DateComponents` may have different behavior if this value is `nil`. For example, assuming the current calendar or ignoring certain values.

@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Skip Forward command in the Media Playback cluster, which skips forward in the media by a set amount of time.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -22,6 +24,10 @@ class MTRMediaPlaybackClusterSkipForwardParams
 ```objc
 @interface MTRMediaPlaybackClusterSkipForwardParams : NSObject
 ```
+
+## Overview
+
+Pass an instance of this type to the [`skipForward(with:completion:)`](./mtrbaseclustermediaplayback/skipforward%28with,completion%29.md) method.
 
 ## Topics
 

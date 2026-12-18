@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Hide App command in the Application Launcher cluster, which hides an app.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

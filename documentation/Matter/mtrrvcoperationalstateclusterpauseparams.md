@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Pause command in the Robotic Vacuum Cleaner (RVC) Operational State cluster, which pauses the device’s operation.
+
 **Availability**:
 - iOS 17.4+
 - iPadOS 17.4+

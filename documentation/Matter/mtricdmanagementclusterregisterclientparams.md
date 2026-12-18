@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Register Client command in the Intermittently Connected Device (ICD) Management cluster, which registers a client.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+

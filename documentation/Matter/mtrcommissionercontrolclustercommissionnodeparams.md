@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Commission Node command in the Commissioner Control cluster, which asks the server to commission an approved request.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+

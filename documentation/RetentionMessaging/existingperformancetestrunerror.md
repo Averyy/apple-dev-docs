@@ -33,6 +33,8 @@ This error indicates the service is already processing a test with this ID.
   An error that indicates the body text is too long.
 - [object DefaultMessageNotFoundError](./defaultmessagenotfounderror.md)
   An error that indicates a default message isn’t configured.
+- [object ForbiddenAppNotBundlePrincipalAppError](./forbiddenappnotbundleprincipalapperror.md)
+  An error that indicates the requesting app isn’t the principal app of the subscription bundle or suite.
 - [object ForbiddenNoPassingTestError](./forbiddennopassingtesterror.md)
   An error that indicates that passing a performance test is required before you can set a URL for the production environment.
 - [object HeaderTooLongError](./headertoolongerror.md)
@@ -55,8 +57,6 @@ This error indicates the service is already processing a test with this ID.
   An error that indicates the product ID is invalid.
 - [object InvalidRequestIdError](./invalidrequestiderror.md)
   An error that indicates the request ID is invalid.
-- [object MaximumNumberOfImagesReachedError](./maximumnumberofimagesreachederror.md)
-  An error that indicates when you reach the maximum number of uploaded images.
 
 
 ---

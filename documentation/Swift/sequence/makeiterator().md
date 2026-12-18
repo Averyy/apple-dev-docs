@@ -24,6 +24,9 @@ func makeIterator() -> Self.Iterator
 
 ## Default Implementations
 
+### CxxSequence Implementations
+- [func makeIterator() -> CxxIterator<Self>](../../Cxx/cxxsequence/makeiterator%28%29.md)
+  Returns an iterator over the elements of this C++ container.
 ### Sequence Implementations
 - [func makeIterator() -> IndexingIterator<Self>](./makeiterator%28%29-85cyw.md)
   Returns an iterator over the elements of the collection.

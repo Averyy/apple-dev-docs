@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+An interface for controlling media playback on a media device such as a TV or speaker.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -23,6 +25,10 @@ class MTRBaseClusterMediaPlayback
 @interface MTRBaseClusterMediaPlayback : MTRGenericBaseCluster
 ```
 
+## Overview
+
+Use this class to read the attributes of this cluster and send its commands to one endpoint of a node. Create an instance with [`init(device:endpointID:queue:)`](./mtrbaseclustermediaplayback/init%28device,endpointid,queue%29.md), passing the [`MTRBaseDevice`](./mtrbasedevice.md) that represents the node, the ID of the endpoint, and the queue on which the framework calls your completion handlers.
+
 ## Topics
 
 ### Initializers
@@ -33,22 +39,27 @@ class MTRBaseClusterMediaPlayback
 - [func fastForward(completion: (MTRMediaPlaybackClusterPlaybackResponseParams?, (any Error)?) -> Void)](./mtrbaseclustermediaplayback/fastforward%28completion%29.md)
 - [func fastForward(completionHandler: (MTRMediaPlaybackClusterPlaybackResponseParams?, (any Error)?) -> Void)](./mtrbaseclustermediaplayback/fastforward%28completionhandler%29.md)
 - [func fastForward(with: MTRMediaPlaybackClusterFastForwardParams?, completion: (MTRMediaPlaybackClusterPlaybackResponseParams?, (any Error)?) -> Void)](./mtrbaseclustermediaplayback/fastforward%28with,completion%29.md)
+  Fast-forwards the media.
 - [func fastForward(with: MTRMediaPlaybackClusterFastForwardParams?, completionHandler: (MTRMediaPlaybackClusterPlaybackResponseParams?, (any Error)?) -> Void)](./mtrbaseclustermediaplayback/fastforward%28with,completionhandler%29.md)
 - [func next(completion: (MTRMediaPlaybackClusterPlaybackResponseParams?, (any Error)?) -> Void)](./mtrbaseclustermediaplayback/next%28completion%29.md)
 - [func next(completionHandler: (MTRMediaPlaybackClusterPlaybackResponseParams?, (any Error)?) -> Void)](./mtrbaseclustermediaplayback/next%28completionhandler%29.md)
 - [func next(with: MTRMediaPlaybackClusterNextParams?, completion: (MTRMediaPlaybackClusterPlaybackResponseParams?, (any Error)?) -> Void)](./mtrbaseclustermediaplayback/next%28with,completion%29.md)
+  Goes to the next media playback item.
 - [func next(with: MTRMediaPlaybackClusterNextParams?, completionHandler: (MTRMediaPlaybackClusterPlaybackResponseParams?, (any Error)?) -> Void)](./mtrbaseclustermediaplayback/next%28with,completionhandler%29.md)
 - [func pause(completion: (MTRMediaPlaybackClusterPlaybackResponseParams?, (any Error)?) -> Void)](./mtrbaseclustermediaplayback/pause%28completion%29.md)
 - [func pause(completionHandler: (MTRMediaPlaybackClusterPlaybackResponseParams?, (any Error)?) -> Void)](./mtrbaseclustermediaplayback/pause%28completionhandler%29.md)
 - [func pause(with: MTRMediaPlaybackClusterPauseParams?, completion: (MTRMediaPlaybackClusterPlaybackResponseParams?, (any Error)?) -> Void)](./mtrbaseclustermediaplayback/pause%28with,completion%29.md)
+  Pauses playback of the media.
 - [func pause(with: MTRMediaPlaybackClusterPauseParams?, completionHandler: (MTRMediaPlaybackClusterPlaybackResponseParams?, (any Error)?) -> Void)](./mtrbaseclustermediaplayback/pause%28with,completionhandler%29.md)
 - [func play(completion: (MTRMediaPlaybackClusterPlaybackResponseParams?, (any Error)?) -> Void)](./mtrbaseclustermediaplayback/play%28completion%29.md)
 - [func play(completionHandler: (MTRMediaPlaybackClusterPlaybackResponseParams?, (any Error)?) -> Void)](./mtrbaseclustermediaplayback/play%28completionhandler%29.md)
 - [func play(with: MTRMediaPlaybackClusterPlayParams?, completion: (MTRMediaPlaybackClusterPlaybackResponseParams?, (any Error)?) -> Void)](./mtrbaseclustermediaplayback/play%28with,completion%29.md)
+  Starts playback of the media.
 - [func play(with: MTRMediaPlaybackClusterPlayParams?, completionHandler: (MTRMediaPlaybackClusterPlaybackResponseParams?, (any Error)?) -> Void)](./mtrbaseclustermediaplayback/play%28with,completionhandler%29.md)
 - [func previous(completion: (MTRMediaPlaybackClusterPlaybackResponseParams?, (any Error)?) -> Void)](./mtrbaseclustermediaplayback/previous%28completion%29.md)
 - [func previous(completionHandler: (MTRMediaPlaybackClusterPlaybackResponseParams?, (any Error)?) -> Void)](./mtrbaseclustermediaplayback/previous%28completionhandler%29.md)
 - [func previous(with: MTRMediaPlaybackClusterPreviousParams?, completion: (MTRMediaPlaybackClusterPlaybackResponseParams?, (any Error)?) -> Void)](./mtrbaseclustermediaplayback/previous%28with,completion%29.md)
+  Goes back to the previous media playback item.
 - [func previous(with: MTRMediaPlaybackClusterPreviousParams?, completionHandler: (MTRMediaPlaybackClusterPlaybackResponseParams?, (any Error)?) -> Void)](./mtrbaseclustermediaplayback/previous%28with,completionhandler%29.md)
 - [func readAttributeAcceptedCommandList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclustermediaplayback/readattributeacceptedcommandlist%28completion%29.md)
 - [func readAttributeAcceptedCommandList(completionHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclustermediaplayback/readattributeacceptedcommandlist%28completionhandler%29.md)
@@ -77,20 +88,26 @@ class MTRBaseClusterMediaPlayback
 - [func rewind(completion: (MTRMediaPlaybackClusterPlaybackResponseParams?, (any Error)?) -> Void)](./mtrbaseclustermediaplayback/rewind%28completion%29.md)
 - [func rewind(completionHandler: (MTRMediaPlaybackClusterPlaybackResponseParams?, (any Error)?) -> Void)](./mtrbaseclustermediaplayback/rewind%28completionhandler%29.md)
 - [func rewind(with: MTRMediaPlaybackClusterRewindParams?, completion: (MTRMediaPlaybackClusterPlaybackResponseParams?, (any Error)?) -> Void)](./mtrbaseclustermediaplayback/rewind%28with,completion%29.md)
+  Rewinds the media.
 - [func rewind(with: MTRMediaPlaybackClusterRewindParams?, completionHandler: (MTRMediaPlaybackClusterPlaybackResponseParams?, (any Error)?) -> Void)](./mtrbaseclustermediaplayback/rewind%28with,completionhandler%29.md)
 - [func seek(with: MTRMediaPlaybackClusterSeekParams, completion: (MTRMediaPlaybackClusterPlaybackResponseParams?, (any Error)?) -> Void)](./mtrbaseclustermediaplayback/seek%28with,completion%29.md)
+  Seeks to a specific position in the media.
 - [func seek(with: MTRMediaPlaybackClusterSeekParams, completionHandler: (MTRMediaPlaybackClusterPlaybackResponseParams?, (any Error)?) -> Void)](./mtrbaseclustermediaplayback/seek%28with,completionhandler%29.md)
 - [func skipBackward(with: MTRMediaPlaybackClusterSkipBackwardParams, completion: (MTRMediaPlaybackClusterPlaybackResponseParams?, (any Error)?) -> Void)](./mtrbaseclustermediaplayback/skipbackward%28with,completion%29.md)
+  Skips backward in the media.
 - [func skipBackward(with: MTRMediaPlaybackClusterSkipBackwardParams, completionHandler: (MTRMediaPlaybackClusterPlaybackResponseParams?, (any Error)?) -> Void)](./mtrbaseclustermediaplayback/skipbackward%28with,completionhandler%29.md)
 - [func skipForward(with: MTRMediaPlaybackClusterSkipForwardParams, completion: (MTRMediaPlaybackClusterPlaybackResponseParams?, (any Error)?) -> Void)](./mtrbaseclustermediaplayback/skipforward%28with,completion%29.md)
+  Skips forward in the media.
 - [func skipForward(with: MTRMediaPlaybackClusterSkipForwardParams, completionHandler: (MTRMediaPlaybackClusterPlaybackResponseParams?, (any Error)?) -> Void)](./mtrbaseclustermediaplayback/skipforward%28with,completionhandler%29.md)
 - [func startOver(completion: (MTRMediaPlaybackClusterPlaybackResponseParams?, (any Error)?) -> Void)](./mtrbaseclustermediaplayback/startover%28completion%29.md)
 - [func startOver(completionHandler: (MTRMediaPlaybackClusterPlaybackResponseParams?, (any Error)?) -> Void)](./mtrbaseclustermediaplayback/startover%28completionhandler%29.md)
 - [func startOver(with: MTRMediaPlaybackClusterStartOverParams?, completion: (MTRMediaPlaybackClusterPlaybackResponseParams?, (any Error)?) -> Void)](./mtrbaseclustermediaplayback/startover%28with,completion%29.md)
+  Starts playback of the media from the beginning.
 - [func startOver(with: MTRMediaPlaybackClusterStartOverParams?, completionHandler: (MTRMediaPlaybackClusterPlaybackResponseParams?, (any Error)?) -> Void)](./mtrbaseclustermediaplayback/startover%28with,completionhandler%29.md)
 - [func stop(completion: (MTRMediaPlaybackClusterPlaybackResponseParams?, (any Error)?) -> Void)](./mtrbaseclustermediaplayback/stop%28completion%29.md)
 - [func stop(completionHandler: (MTRMediaPlaybackClusterPlaybackResponseParams?, (any Error)?) -> Void)](./mtrbaseclustermediaplayback/stop%28completionhandler%29.md)
 - [func stop(with: MTRMediaPlaybackClusterStopParams?, completion: (MTRMediaPlaybackClusterPlaybackResponseParams?, (any Error)?) -> Void)](./mtrbaseclustermediaplayback/stop%28with,completion%29.md)
+  Stops playback of the media.
 - [func stop(with: MTRMediaPlaybackClusterStopPlaybackParams?, completionHandler: (MTRMediaPlaybackClusterPlaybackResponseParams?, (any Error)?) -> Void)](./mtrbaseclustermediaplayback/stop%28with,completionhandler%29.md)
 - [func subscribeAttributeAcceptedCommandList(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclustermediaplayback/subscribeattributeacceptedcommandlist%28with,subscriptionestablished,reporthandler%29.md)
 - [func subscribeAttributeAcceptedCommandList(withMinInterval: NSNumber, maxInterval: NSNumber, params: MTRSubscribeParams?, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclustermediaplayback/subscribeattributeacceptedcommandlist%28withmininterval,maxinterval,params,subscriptionestablished,reporthandler%29.md)
@@ -117,12 +134,12 @@ class MTRBaseClusterMediaPlayback
 - [func subscribeAttributeStartTime(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclustermediaplayback/subscribeattributestarttime%28with,subscriptionestablished,reporthandler%29.md)
 - [func subscribeAttributeStartTime(withMinInterval: NSNumber, maxInterval: NSNumber, params: MTRSubscribeParams?, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclustermediaplayback/subscribeattributestarttime%28withmininterval,maxinterval,params,subscriptionestablished,reporthandler%29.md)
 - [func activateAudioTrack(with: MTRMediaPlaybackClusterActivateAudioTrackParams, completion: ((any Error)?) -> Void)](./mtrbaseclustermediaplayback/activateaudiotrack%28with,completion%29.md)
-  Command ActivateAudioTrack
+  Activates a specific audio track for the media that is playing.
 - [func activateTextTrack(with: MTRMediaPlaybackClusterActivateTextTrackParams, completion: ((any Error)?) -> Void)](./mtrbaseclustermediaplayback/activatetexttrack%28with,completion%29.md)
-  Command ActivateTextTrack
+  Activates a specific text track for the media that is playing.
 - [func deactivateTextTrack(completion: ((any Error)?) -> Void)](./mtrbaseclustermediaplayback/deactivatetexttrack%28completion%29.md)
 - [func deactivateTextTrack(with: MTRMediaPlaybackClusterDeactivateTextTrackParams?, completion: ((any Error)?) -> Void)](./mtrbaseclustermediaplayback/deactivatetexttrack%28with,completion%29.md)
-  Command DeactivateTextTrack
+  Deactivates the active text track for the media that is playing.
 ### Type Methods
 - [class func readAttributeAcceptedCommandList(withAttributeCache: MTRAttributeCacheContainer, endpoint: NSNumber, queue: dispatch_queue_t, completionHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclustermediaplayback/readattributeacceptedcommandlist%28withattributecache,endpoint,queue,completionhandler%29.md)
 - [class func readAttributeAcceptedCommandList(withClusterStateCache: MTRClusterStateCacheContainer, endpoint: NSNumber, queue: dispatch_queue_t, completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclustermediaplayback/readattributeacceptedcommandlist%28withclusterstatecache,endpoint,queue,completion%29.md)

@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The response that the Launch App, Stop App, and Hide App commands in the Application Launcher cluster return, with a status and optional data.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -27,6 +29,7 @@ class MTRApplicationLauncherClusterLauncherResponseParams
 
 ### Initializers
 - [init(responseValue: [String : Any]) throws](./mtrapplicationlauncherclusterlauncherresponseparams/init%28responsevalue%29.md)
+  Creates an instance from a response-value dictionary.
 ### Instance Properties
 - [var data: Data?](./mtrapplicationlauncherclusterlauncherresponseparams/data.md)
 - [var status: NSNumber](./mtrapplicationlauncherclusterlauncherresponseparams/status.md)

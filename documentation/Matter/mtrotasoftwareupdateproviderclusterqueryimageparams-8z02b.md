@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Query Image command in the OTA Software Update Provider cluster, which checks whether a new software image is available.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+

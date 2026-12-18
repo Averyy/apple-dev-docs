@@ -21,6 +21,10 @@ The user’s current calendar.
 static var current: Calendar { get }
 ```
 
+## Mentions
+
+- [Using calendars and date components](../using-calendars-and-date-components.md)
+
 ## Discussion
 
 This calendar does not track changes that the user makes to their preferences.

@@ -1,6 +1,6 @@
 # PaymentCardReaderError
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Kind**: enum  
 **Role**: Enumeration
 
@@ -103,12 +103,6 @@ enum PaymentCardReaderError
 - [Error](../Swift/error.md)
 - [Sendable](../Swift/sendable.md)
 - [SendableMetatype](../Swift/sendablemetatype.md)
-
-## See Also
-
-### Errors
-- [enum MobileDocumentReaderError](./mobiledocumentreadererror.md)
-  An error type that indicates problems when preparing a mobile document reader session and performing document requests.
 
 
 ---

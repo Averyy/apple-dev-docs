@@ -21,6 +21,11 @@ The subscription is in a billing retry period.
 static let inBillingRetryPeriod: Product.SubscriptionInfo.RenewalState
 ```
 
+## Mentions
+
+- [Testing billing retry and the billing grace period in Xcode](../../../testing-billing-retry-and-grace-periods-in-xcode.md)
+- [Merchandising subscription bundles in your app](../../../merchandising-bundles.md)
+
 ## See Also
 
 ### Getting the renewal state

@@ -29,6 +29,7 @@ The following types of subscriptions aren’t eligible for renewal date extensio
 - Subscriptions in a billing grace period state with an expiration date in the past
 - Subscriptions that have already received two renewal date extensions within the past 365 days
 - Expired subscriptions
+- Subscription bundles or suites that a customer purchases
 
 The App Store attempts to extend the renewal dates for eligible subscriptions only.
 

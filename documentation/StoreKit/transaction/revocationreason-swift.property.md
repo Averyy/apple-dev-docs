@@ -24,6 +24,8 @@ let revocationReason: Transaction.RevocationReason?
 ## Mentions
 
 - [Testing refund requests](../testing-refund-requests.md)
+- [Merchandising subscription bundles in your app](../merchandising-bundles.md)
+- [Testing a subscription bundle or suite in Xcode](../testing-a-subscription-bundle-or-suite-in-xcode.md)
 - [Testing Family Sharing](../testing-family-sharing.md)
 
 ## Discussion

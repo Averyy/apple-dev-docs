@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+An interface for observing and managing the state of smoke and carbon monoxide (CO) alarms.
+
 **Availability**:
 - iOS 17.6+
 - iPadOS 17.6+
@@ -22,6 +24,10 @@ class MTRBaseClusterSmokeCOAlarm
 ```objc
 @interface MTRBaseClusterSmokeCOAlarm : MTRGenericBaseCluster
 ```
+
+## Overview
+
+Use this class to read and write the attributes of this cluster and send its commands to one endpoint of a node. Create an instance with [`init(device:endpointID:queue:)`](./mtrbaseclustersmokecoalarm/init%28device,endpointid,queue%29.md), passing the [`MTRBaseDevice`](./mtrbasedevice.md) that represents the node, the ID of the endpoint, and the queue on which the framework calls your completion handlers.
 
 ## Topics
 
@@ -49,6 +55,7 @@ class MTRBaseClusterSmokeCOAlarm
 - [func readAttributeTestInProgress(completion: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclustersmokecoalarm/readattributetestinprogress%28completion%29.md)
 - [func selfTestRequest(completion: ((any Error)?) -> Void)](./mtrbaseclustersmokecoalarm/selftestrequest%28completion%29.md)
 - [func selfTestRequest(with: MTRSmokeCOAlarmClusterSelfTestRequestParams?, completion: ((any Error)?) -> Void)](./mtrbaseclustersmokecoalarm/selftestrequest%28with,completion%29.md)
+  Starts a device self-test.
 - [func subscribeAttributeAcceptedCommandList(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclustersmokecoalarm/subscribeattributeacceptedcommandlist%28with,subscriptionestablished,reporthandler%29.md)
 - [func subscribeAttributeAttributeList(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclustersmokecoalarm/subscribeattributeattributelist%28with,subscriptionestablished,reporthandler%29.md)
 - [func subscribeAttributeBatteryAlert(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclustersmokecoalarm/subscribeattributebatteryalert%28with,subscriptionestablished,reporthandler%29.md)

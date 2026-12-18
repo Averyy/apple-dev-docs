@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+An interface for configuring the user interface of a thermostat (which might be remote from the thermostat).
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -22,6 +24,10 @@ class MTRBaseClusterThermostatUserInterfaceConfiguration
 ```objc
 @interface MTRBaseClusterThermostatUserInterfaceConfiguration : MTRGenericBaseCluster
 ```
+
+## Overview
+
+Use this class to read and write the attributes of this cluster on one endpoint of a node. Create an instance with [`init(device:endpointID:queue:)`](./mtrbaseclusterthermostatuserinterfaceconfiguration/init%28device,endpointid,queue%29.md), passing the [`MTRBaseDevice`](./mtrbasedevice.md) that represents the node, the ID of the endpoint, and the queue on which the framework calls your completion handlers.
 
 ## Topics
 

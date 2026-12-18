@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Set Targets command in the Energy EVSE cluster, which sets charging targets.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+

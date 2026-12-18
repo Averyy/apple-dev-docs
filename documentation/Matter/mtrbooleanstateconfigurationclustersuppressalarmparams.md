@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Suppress Alarm command in the Boolean State Configuration cluster, which suppresses the specified alarm modes.
+
 **Availability**:
 - iOS 17.6+
 - iPadOS 17.6+

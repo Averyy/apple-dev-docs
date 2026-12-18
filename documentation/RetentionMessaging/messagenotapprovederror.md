@@ -35,6 +35,8 @@ The [`Configure Default Message`](./configure-default-message.md) endpoint retur
   An error that indicates a default message isn’t configured.
 - [object ExistingPerformanceTestRunError](./existingperformancetestrunerror.md)
   An error that indicates an error with an existing test.
+- [object ForbiddenAppNotBundlePrincipalAppError](./forbiddenappnotbundleprincipalapperror.md)
+  An error that indicates the requesting app isn’t the principal app of the subscription bundle or suite.
 - [object ForbiddenNoPassingTestError](./forbiddennopassingtesterror.md)
   An error that indicates that passing a performance test is required before you can set a URL for the production environment.
 - [object HeaderTooLongError](./headertoolongerror.md)
@@ -55,8 +57,6 @@ The [`Configure Default Message`](./configure-default-message.md) endpoint retur
   An error the API returns that indicates the performance test request is invalid.
 - [object InvalidProductIdError](./invalidproductiderror.md)
   An error that indicates the product ID is invalid.
-- [object InvalidRequestIdError](./invalidrequestiderror.md)
-  An error that indicates the request ID is invalid.
 
 
 ---

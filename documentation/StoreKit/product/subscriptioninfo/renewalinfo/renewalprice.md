@@ -22,6 +22,11 @@ The renewal price of the auto-renewable subscription that renews at the next bil
 var renewalPrice: Decimal? { get }
 ```
 
+## Mentions
+
+- [Merchandising subscription bundles in your app](../../../merchandising-bundles.md)
+- [Merchandising subscription suites in your app](../../../merchandising-suites.md)
+
 ## Discussion
 
 This value represents the renewal price of the auto-renewable subscription, in units of the [`currency`](./currency.md).

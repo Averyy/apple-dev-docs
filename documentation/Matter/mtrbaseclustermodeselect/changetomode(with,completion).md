@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Changes the current mode, or responds with an error if the node does not support the requested mode.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -26,6 +28,15 @@ func changeToMode(with params: MTRModeSelectClusterChangeToModeParams) async thr
 ```objc
 - (void) changeToModeWithParams:(MTRModeSelectClusterChangeToModeParams *) params completion:(MTRStatusCompletion) completion;
 ```
+
+## Discussion
+
+If the `NewMode` field indicates a valid mode transition within the supported list, the server sets the `CurrentMode` attribute to the `NewMode` value. Otherwise, the server responds with an `INVALID_COMMAND` status response.
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTRModeSelectClusterChangeToModeParams`](../mtrmodeselectclusterchangetomodeparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

@@ -134,8 +134,6 @@ In the following request:
 
 ### Example: Change the price tiers of a group subscription
 
-> ❗ **Important**: Multiseat purchases are only available in the sandbox environment.
-
 In the following request:
 
 - The group subscription has 8 seats and uses volume discount pricing.

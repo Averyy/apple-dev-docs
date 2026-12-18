@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Go To Tilt Percentage command in the Window Covering cluster, which sets the tilt position of the covering as a percentage.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -22,6 +24,10 @@ class MTRWindowCoveringClusterGoToTiltPercentageParams
 ```objc
 @interface MTRWindowCoveringClusterGoToTiltPercentageParams : NSObject
 ```
+
+## Overview
+
+Pass an instance of this type to the [`goToTiltPercentage(with:completion:)`](./mtrbaseclusterwindowcovering/gototiltpercentage%28with,completion%29.md) method.
 
 ## Topics
 

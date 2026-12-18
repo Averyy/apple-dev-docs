@@ -21,6 +21,10 @@ A date value representing a date in the distant future.
 static let distantFuture: Date
 ```
 
+## Mentions
+
+- [Comparing points in time and time spans](../comparing-points-in-time-and-time-spans.md)
+
 ## Discussion
 
 The distant future is in terms of centuries.

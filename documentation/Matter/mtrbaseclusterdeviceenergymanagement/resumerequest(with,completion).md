@@ -4,7 +4,7 @@
 **Kind**: method  
 **Role**: Instance Method
 
-Command ResumeRequest
+Cancels a pause and lets the operation resume earlier.
 
 **Availability**:
 - iOS 18.4+
@@ -29,9 +29,10 @@ func resumeRequest(with params: MTRDeviceEnergyManagementClusterResumeRequestPar
 - (void) resumeRequestWithParams:(MTRDeviceEnergyManagementClusterResumeRequestParams *) params completion:(MTRStatusCompletion) completion;
 ```
 
-## Discussion
+## Parameters
 
-Allows a client to cancel the PauseRequest command and enable earlier resumption of operation.
+- `params`: The parameters of the command, as an [`MTRDeviceEnergyManagementClusterResumeRequestParams`](../mtrdeviceenergymanagementclusterresumerequestparams.md) object. Pass `nil` if the command doesn’t require any properties from the parameter type.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

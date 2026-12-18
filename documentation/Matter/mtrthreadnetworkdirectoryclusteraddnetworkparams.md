@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Add Network command in the Thread Network Directory cluster, which adds a network with an operational dataset.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+

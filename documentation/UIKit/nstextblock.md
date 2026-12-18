@@ -32,7 +32,7 @@ class NSTextBlock
 
 A text block lets you control how a paragraph looks and where it sits — you can configure its content dimensions, margin, border, padding, and colors.
 
-You create a text block, configure its properties, then assign it to a paragraph by setting the [`textBlocks`](./nsparagraphstyle/textblocks.md) property on an [`NSMutableParagraphStyle`](./nsmutableparagraphstyle.md) and applying that style to a range in an `NSMutableAttributedString`. To represent a cell inside a table, use [`NSTextTableBlock`](./nstexttableblock.md) instead.
+You create a text block, configure its properties, then assign it to a paragraph by setting the [`textBlocks`](./nsparagraphstyle/textblocks.md) property on an [`NSMutableParagraphStyle`](./nsmutableparagraphstyle.md) and applying that style to a range in an [`NSMutableAttributedString`](../Foundation/nsmutableattributedstring.md). To represent a cell inside a table, use [`NSTextTableBlock`](./nstexttableblock.md) instead.
 
 ### Understand content dimensions
 
@@ -40,7 +40,7 @@ Each text block has three layers around its content: padding, border, and margin
 
 ### Configure visual appearance
 
-Set a background color using [`backgroundColor`](./nstextblock/backgroundcolor.md). Configure border colors per edge using `setBorderColor(_:for:)`, or apply a single color to all four edges at once using [`setBorderColor(_:)`](./nstextblock/setbordercolor%28_%29.md).
+Set a background color using [`backgroundColor`](./nstextblock/backgroundcolor.md). Configure border colors per edge using [`setBorderColor(_:rectEdge:)`](./nstextblock/setbordercolor%28_,rectedge%29.md), or apply a single color to all four edges at once using [`setBorderColor(_:)`](./nstextblock/setbordercolor%28_%29.md).
 
 ## Topics
 

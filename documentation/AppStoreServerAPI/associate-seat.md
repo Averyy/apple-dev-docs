@@ -15,8 +15,6 @@ Associate a customer with a claimed seat in a group subscription that uses devel
 
 ## Discussion
 
-> ❗ **Important**:  This endpoint is only available in the sandbox environment.
-
 Call this endpoint only for an active group subscription that uses developer-hosted invitations, where the [`invitationManagement`](./invitationmanagement.md) value in the purchaser’s transaction is `DEVELOPER`. Use it to tell the App Store which customer occupies a seat that you already claimed, when you learn the customer’s [`appTransactionId`](./apptransactionid.md) after the claim. Provide the `appTransactionId` in an [`AssociateSeatRequest`](./associateseatrequest.md).
 
 If you know the customer’s `appTransactionId` when you claim the seat, include it in the [`ClaimSeatRequest`](./claimseatrequest.md) instead; you don’t need to call this endpoint.

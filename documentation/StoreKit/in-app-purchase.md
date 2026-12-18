@@ -52,6 +52,10 @@ To support a store in your app, implement the following functionality:
 ### Apple In-App Purchase merchandising
 - [StoreKit views](./storekit-views.md)
   Display a customizable Apple In-App Purchase store using StoreKit views for SwiftUI.
+- [Merchandising subscription bundles in your app](./merchandising-bundles.md)
+  Offer a subscription bundle in your app with the same StoreKit APIs that support any auto-renewable subscription.
+- [Merchandising subscription suites in your app](./merchandising-suites.md)
+  Offer a subscription that entitles a customer to your service in several of your apps, with the same StoreKit APIs that support any auto-renewable subscription.
 ### Product and subscription information
 - [Implementing a store in your app using the StoreKit API](./implementing-a-store-in-your-app-using-the-storekit-api.md)
   Offer Apple In-App Purchases and manage entitlements using signed transactions and status information.
@@ -143,6 +147,8 @@ To support a store in your app, implement the following functionality:
 ### Apple In-App Purchase Testing
 - [Testing at all stages of development with Xcode and the sandbox](./testing-at-all-stages-of-development-with-xcode-and-the-sandbox.md)
   Verify your implementation of Apple In-App Purchases by testing your code throughout its development.
+- [Testing Apple In-App Purchases with StoreKit Testing in Xcode](./testing-in-app-purchases-with-storekit-testing-in-xcode.md)
+  Verify your implementation of Apple In-App Purchases against product data you configure locally and transactions that Xcode signs.
 - [Testing Apple In-App Purchases with sandbox](./testing-in-app-purchases-with-sandbox.md)
   Test your implementation of Apple In-App Purchases using real product information and server-to-server transactions in the sandbox environment.
 - [Testing refund requests](./testing-refund-requests.md)

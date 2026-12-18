@@ -21,6 +21,10 @@ The state of an entitlement task.
 enum EntitlementTaskState<Value>
 ```
 
+## Mentions
+
+- [Testing restoring purchases in Xcode](./testing-restoring-purchases-in-xcode.md)
+
 ## Overview
 
 To get an entitlement task state, use [`currentEntitlementTask(for:priority:action:)`](../SwiftUI/view/currententitlementtask%28for,priority,action%29.md) or [`subscriptionStatusTask(for:priority:action:)`](../SwiftUI/view/subscriptionstatustask%28for,priority,action%29.md) on a [`View`](../SwiftUI/view.md).

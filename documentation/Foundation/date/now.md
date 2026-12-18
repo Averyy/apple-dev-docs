@@ -22,6 +22,10 @@ Returns a date instance that represents the current date and time, at the moment
 static var now: Date { get }
 ```
 
+## Mentions
+
+- [Comparing points in time and time spans](../comparing-points-in-time-and-time-spans.md)
+
 ## Discussion
 
 This property is equivalent to calling [`init()`](./init%28%29.md). If you assign this value to a variable or property, the assigned value doesn’t automatically update as time passes.

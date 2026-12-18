@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Enables or disables the specified alarm modes.
+
 **Availability**:
 - iOS 17.6+
 - iPadOS 17.6+
@@ -26,6 +28,11 @@ func enableDisableAlarm(with params: MTRBooleanStateConfigurationClusterEnableDi
 ```objc
 - (void) enableDisableAlarmWithParams:(MTRBooleanStateConfigurationClusterEnableDisableAlarmParams *) params completion:(MTRStatusCompletion) completion;
 ```
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTRBooleanStateConfigurationClusterEnableDisableAlarmParams`](../mtrbooleanstateconfigurationclusterenabledisablealarmparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

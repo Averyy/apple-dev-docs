@@ -40,6 +40,10 @@
 ## See Also
 
 ### Accessing insets and layout guides
+- [+ layoutRegionForBarOnDirectionalEdge:extent:](./uiviewlayoutregion/layoutregionforbarondirectionaledge_extent_.md)
+  Returns a bar layout region of a given extent on a given directional edge.
+- [+ layoutRegionForBarOnEdge:extent:](./uiviewlayoutregion/layoutregionforbaronedge_extent_.md)
+  Returns a bar layout region of a given extent on a given edge.
 - [UIViewLayoutRegionAdaptivityAxis](./uiviewlayoutregionadaptivityaxis.md)
 
 

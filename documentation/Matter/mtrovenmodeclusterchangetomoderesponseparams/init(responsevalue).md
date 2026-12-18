@@ -4,7 +4,7 @@
 **Kind**: init  
 **Role**: Initializer
 
-Initialize an MTROvenModeClusterChangeToModeResponseParams with a response-value dictionary of the sort that MTRDeviceResponseHandler would receive.
+Creates an instance from a response-value dictionary.
 
 **Availability**:
 - iOS 18.4+
@@ -27,9 +27,13 @@ init(responseValue: [String : Any]) throws
 
 ## Discussion
 
-Will return nil and hand out an error if the response-value dictionary is not a command data response or is not the right command response.
+This initializer fails and reports an error if the response-value dictionary isn’t a data response for this command, or if the data doesn’t match the command’s schema.
 
-Will return nil and hand out an error if the data response does not match the known schema for this command.
+> **Throws**: An error if the dictionary is not a data response for this command, or does not match the command’s schema.
+
+## Parameters
+
+- `responseValue`: A response-value dictionary of the kind that [`MTRDeviceResponseHandler`](../mtrdeviceresponsehandler.md) receives.
 
 
 ---

@@ -4,7 +4,7 @@
 **Kind**: method  
 **Role**: Instance Method
 
-Command ChangeToMode
+Changes the water heater to a different mode.
 
 **Availability**:
 - iOS 18.4+
@@ -29,9 +29,10 @@ func changeToMode(with params: MTRWaterHeaterModeClusterChangeToModeParams) asyn
 - (void) changeToModeWithParams:(MTRWaterHeaterModeClusterChangeToModeParams *) params completion:(void (^)(MTRWaterHeaterModeClusterChangeToModeResponseParams *data, NSError *error)) completion;
 ```
 
-## Discussion
+## Parameters
 
-This command is used to change device modes.
+- `params`: The parameters of the command, as an [`MTRWaterHeaterModeClusterChangeToModeParams`](../mtrwaterheatermodeclusterchangetomodeparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the handler receives a response, an [`MTRWaterHeaterModeClusterChangeToModeResponseParams`](../mtrwaterheatermodeclusterchangetomoderesponseparams.md) parameter.
 
 
 ---

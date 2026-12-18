@@ -10,10 +10,13 @@ url: https://ml-explore.github.io/mlx/build/html/python/linalg.html
 | --- | --- |
 | [tri_inv](_autosummary/mlx.core.linalg.tri_inv.md#mlx.core.linalg.tri_inv)(a[, upper, stream]) | Compute the inverse of a triangular square matrix. |
 | [norm](_autosummary/mlx.core.linalg.norm.md#mlx.core.linalg.norm)(a, /[, ord, axis, keepdims, stream]) | Matrix or vector norm. |
+| [vector_norm](_autosummary/mlx.core.linalg.vector_norm.md#mlx.core.linalg.vector_norm)(x, /, *[, axis, keepdims, ord, ...]) | Computes the vector norm of an array. |
+| [matrix_norm](_autosummary/mlx.core.linalg.matrix_norm.md#mlx.core.linalg.matrix_norm)(x, /, *[, keepdims, ord, stream]) | Computes the matrix norm over the last two axes. |
 | [cholesky](_autosummary/mlx.core.linalg.cholesky.md#mlx.core.linalg.cholesky)(a[, upper, stream]) | Compute the Cholesky decomposition of a real symmetric positive semi-definite matrix. |
-| [cholesky_inv](_autosummary/mlx.core.linalg.cholesky_inv.md#mlx.core.linalg.cholesky_inv)(a[, upper, stream]) | Compute the inverse of a real symmetric positive semi-definite matrix using it's Cholesky decomposition. |
+| [cholesky_inv](_autosummary/mlx.core.linalg.cholesky_inv.md#mlx.core.linalg.cholesky_inv)(a[, upper, stream]) | Compute the inverse of a real symmetric positive semi-definite matrix using its Cholesky decomposition. |
 | [cross](_autosummary/mlx.core.linalg.cross.md#mlx.core.linalg.cross)(a, b[, axis, stream]) | Compute the cross product of two arrays along a specified axis. |
 | [det](_autosummary/mlx.core.linalg.det.md#mlx.core.linalg.det)(a, *[, stream]) | Compute the determinant of a square matrix. |
+| [diagonal](_autosummary/mlx.core.linalg.diagonal.md#mlx.core.linalg.diagonal)(a, /, *[, offset, stream]) | Extract the diagonal along the last two axes of `a`. |
 | [qr](_autosummary/mlx.core.linalg.qr.md#mlx.core.linalg.qr)(a, *[, stream]) | The QR factorization of the input matrix. |
 | [svd](_autosummary/mlx.core.linalg.svd.md#mlx.core.linalg.svd)(a[, compute_uv, stream]) | The Singular Value Decomposition (SVD) of the input matrix. |
 | [eigvals](_autosummary/mlx.core.linalg.eigvals.md#mlx.core.linalg.eigvals)(a, *[, stream]) | Compute the eigenvalues of a square matrix. |
@@ -26,3 +29,4 @@ url: https://ml-explore.github.io/mlx/build/html/python/linalg.html
 | [slogdet](_autosummary/mlx.core.linalg.slogdet.md#mlx.core.linalg.slogdet)(a, *[, stream]) | Compute the sign and natural log of the absolute value of the determinant of a square matrix. |
 | [solve](_autosummary/mlx.core.linalg.solve.md#mlx.core.linalg.solve)(a, b, *[, stream]) | Compute the solution to a system of linear equations `AX = B`. |
 | [solve_triangular](_autosummary/mlx.core.linalg.solve_triangular.md#mlx.core.linalg.solve_triangular)(a, b, *[, upper, stream]) | Computes the solution of a triangular system of linear equations `AX = B`. |
+| [trace](_autosummary/mlx.core.linalg.trace.md#mlx.core.linalg.trace)(a, /, *[, offset, dtype, stream]) | Sum the diagonal along the last two axes of `a`. |

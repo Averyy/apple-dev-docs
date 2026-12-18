@@ -21,8 +21,6 @@ int64 advancedCommerceTierPrice
 
 ## Discussion
 
-> ❗ **Important**:  Multiseat purchases with the Advanced Commerce API are only available in the sandbox environment.
-
 The `price` field of [`advancedCommerceSeatPriceTier`](./advancedcommerceseatpricetier.md) uses this type.
 
 ## See Also

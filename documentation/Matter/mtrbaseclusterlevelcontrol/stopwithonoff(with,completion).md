@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Stops an ongoing level change on a device that also turns on and off.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -26,6 +28,15 @@ func stopWithOnOff(with params: MTRLevelControlClusterStopWithOnOffParams) async
 ```objc
 - (void) stopWithOnOffWithParams:(MTRLevelControlClusterStopWithOnOffParams *) params completion:(MTRStatusCompletion) completion;
 ```
+
+## Discussion
+
+The command has the same effect as [`stop(with:completion:)`](./stop%28with,completion%29.md).
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTRLevelControlClusterStopWithOnOffParams`](../mtrlevelcontrolclusterstopwithonoffparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

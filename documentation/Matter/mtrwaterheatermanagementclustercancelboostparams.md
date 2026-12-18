@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Cancel Boost command in the Water Heater Management cluster, which cancels an ongoing boost.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+

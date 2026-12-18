@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Reset Condition command in the HEPA Filter Monitoring cluster, which resets the filter condition to the non-degraded state.
+
 **Availability**:
 - iOS 17.6+
 - iPadOS 17.6+

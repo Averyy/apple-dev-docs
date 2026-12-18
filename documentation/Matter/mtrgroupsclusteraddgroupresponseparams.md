@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The response that the Add Group command in the Groups cluster returns, which carries a status and the group ID.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -27,6 +29,7 @@ class MTRGroupsClusterAddGroupResponseParams
 
 ### Initializers
 - [init(responseValue: [String : Any]) throws](./mtrgroupsclusteraddgroupresponseparams/init%28responsevalue%29.md)
+  Creates an instance from a response-value dictionary.
 ### Instance Properties
 - [var groupID: NSNumber](./mtrgroupsclusteraddgroupresponseparams/groupid-9qo3m.md)
 - [var groupId: NSNumber](./mtrgroupsclusteraddgroupresponseparams/groupid-9qo4i.md)

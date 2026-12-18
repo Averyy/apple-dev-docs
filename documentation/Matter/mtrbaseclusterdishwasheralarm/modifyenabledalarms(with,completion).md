@@ -4,7 +4,7 @@
 **Kind**: method  
 **Role**: Instance Method
 
-Command ModifyEnabledAlarms
+Enables or suppresses the specified alarms.
 
 **Availability**:
 - iOS 18.4+
@@ -29,9 +29,10 @@ func modifyEnabledAlarms(with params: MTRDishwasherAlarmClusterModifyEnabledAlar
 - (void) modifyEnabledAlarmsWithParams:(MTRDishwasherAlarmClusterModifyEnabledAlarmsParams *) params completion:(MTRStatusCompletion) completion;
 ```
 
-## Discussion
+## Parameters
 
-This command allows a client to request that an alarm be enabled or suppressed at the server.
+- `params`: The parameters of the command, as an [`MTRDishwasherAlarmClusterModifyEnabledAlarmsParams`](../mtrdishwasheralarmclustermodifyenabledalarmsparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Open Commissioning Window command in the Administrator Commissioning cluster, which puts a node into commissioning mode.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

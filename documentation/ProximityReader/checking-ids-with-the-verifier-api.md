@@ -1,6 +1,6 @@
 # Checking IDs with the Verifier API
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Role**: Article
 
 Read and verify mobile driver’s license, photo ID, and National ID information without any additional hardware.
@@ -18,15 +18,11 @@ The project contains two targets:
 
 ## See Also
 
-### Mobile document reader
+### Essentials
 - [Adopting the Verifier API in your iPhone app](./adopting-the-verifier-api-in-your-iphone-app.md)
   Configure and test ID Verifier support in your app for reading mobile documents.
 - [Generating reader tokens for the Verifier API](./generating-reader-tokens-for-the-verifier-api.md)
   Configure your server to generate reader tokens to prepare a device for mobile document reading.
-- [class MobileDocumentReader](./mobiledocumentreader.md)
-  An object for configuring mobile document reading on the current device.
-- [class MobileDocumentReaderSession](./mobiledocumentreadersession.md)
-  The object you use to start reading a mobile document.
 
 
 ---

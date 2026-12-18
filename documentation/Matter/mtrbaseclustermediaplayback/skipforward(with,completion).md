@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Skips forward in the media.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -26,6 +28,11 @@ func skipForward(with params: MTRMediaPlaybackClusterSkipForwardParams) async th
 ```objc
 - (void) skipForwardWithParams:(MTRMediaPlaybackClusterSkipForwardParams *) params completion:(void (^)(MTRMediaPlaybackClusterPlaybackResponseParams *data, NSError *error)) completion;
 ```
+
+## Parameters
+
+- `params`: An [`MTRMediaPlaybackClusterSkipForwardParams`](../mtrmediaplaybackclusterskipforwardparams.md) object that contains the command’s parameters, including the amount of time to skip forward.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the handler receives a response, an [`MTRMediaPlaybackClusterPlaybackResponseParams`](../mtrmediaplaybackclusterplaybackresponseparams.md) parameter.
 
 
 ---

@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Update Fabric Label command in the Operational Credentials cluster, which sets the user-visible label of a fabric.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

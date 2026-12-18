@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Identify command in the Identify cluster, which makes a device identify itself for a set duration.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -22,6 +24,10 @@ class MTRIdentifyClusterIdentifyParams
 ```objc
 @interface MTRIdentifyClusterIdentifyParams : NSObject
 ```
+
+## Overview
+
+Pass an instance of this type to the [`identify(with:completion:)`](./mtrbaseclusteridentify/identify%28with,completion%29.md) method.
 
 ## Topics
 

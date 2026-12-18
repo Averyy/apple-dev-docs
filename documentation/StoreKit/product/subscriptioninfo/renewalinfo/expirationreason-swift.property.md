@@ -24,6 +24,9 @@ let expirationReason: Product.SubscriptionInfo.RenewalInfo.ExpirationReason?
 ## Mentions
 
 - [Managing Price Increases for Auto-Renewable Subscriptions](../../../managing-price-increases-for-auto-renewable-subscriptions.md)
+- [Testing billing retry and the billing grace period in Xcode](../../../testing-billing-retry-and-grace-periods-in-xcode.md)
+- [Testing a subscription bundle or suite in Xcode](../../../testing-a-subscription-bundle-or-suite-in-xcode.md)
+- [Testing price increase consent in Xcode](../../../testing-price-increase-consent-in-xcode.md)
 
 ## Discussion
 

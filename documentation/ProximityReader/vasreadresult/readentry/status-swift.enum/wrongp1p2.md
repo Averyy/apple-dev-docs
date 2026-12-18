@@ -1,6 +1,6 @@
 # VASReadResult.ReadEntry.Status.wrongP1P2
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Kind**: case  
 **Role**: Case
 

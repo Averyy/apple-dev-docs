@@ -126,6 +126,9 @@ extension OrderedSet: ExpressibleByArrayLiteral {
 ## Relationships
 
 ### Inherited By
+- [CxxSet](../Cxx/cxxset.md)
+- [CxxUniqueSet](../Cxx/cxxuniqueset.md)
+- [CxxVector](../Cxx/cxxvector.md)
 - [OptionSet](./optionset.md)
 - [SIMD](./simd.md)
 - [SetAlgebra](./setalgebra.md)

@@ -4,7 +4,7 @@
 **Kind**: method  
 **Role**: Instance Method
 
-Command RequestCommissioningApproval
+Requests approval for a future commissioning request.
 
 **Availability**:
 - iOS 18.4+
@@ -31,7 +31,12 @@ func requestCommissioningApproval(with params: MTRCommissionerControlClusterRequ
 
 ## Discussion
 
-This command is sent by a client to request approval for a future CommissionNode call.
+Send this command to request approval for a future call to [`commissionNode(with:completion:)`](./commissionnode%28with,completion%29.md).
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTRCommissionerControlClusterRequestCommissioningApprovalParams`](../mtrcommissionercontrolclusterrequestcommissioningapprovalparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

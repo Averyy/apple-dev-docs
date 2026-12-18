@@ -18,7 +18,11 @@ Refer to these data types for decoded transaction and renewal information payloa
 - [type webOrderLineItemId](./weborderlineitemid.md)
   The unique identifier of subscription purchase events across devices, including subscription renewals.
 - [type previousOriginalTransactionId](./previousoriginaltransactionid.md)
-  The original transaction identifier of a subscription before migration.
+  The original transaction identifier of the subscription that this subscription replaces.
+- [type bundleTransactionId](./bundletransactionid.md)
+  The unique identifier of the transaction for the bundle that includes this product.
+- [type bundleOriginalTransactionId](./bundleoriginaltransactionid.md)
+  The transaction identifier of the original purchase of the bundle that includes this product.
 ### App transaction identifier
 - [type appTransactionId](./apptransactionid.md)
   The unique identifier of the app download transaction.
@@ -101,6 +105,13 @@ Refer to these data types for decoded transaction and renewal information payloa
 - [type commitmentRenewalBillingPlanType](./commitmentrenewalbillingplantype.md)
 - [type commitmentRenewalDate](./commitmentrenewaldate.md)
 - [type commitmentRenewalPrice](./commitmentrenewalprice.md)
+### Bundles and suites
+- [type bundleProductId](./bundleproductid.md)
+  The product identifier of the bundle that includes this product.
+- [type bundleSubscriptionGroupIdentifier](./bundlesubscriptiongroupidentifier.md)
+  The subscription group identifier of the bundle that includes this product.
+- [type willUnbundle](./willunbundle.md)
+  A Boolean value that indicates whether the subscription leaves the bundle at the next renewal and renews as a standalone subscription.
 ### Multiseat purchases
 - [object TransactionMultiSeatInfo](./transactionmultiseatinfo.md)
   Information about the seats in a transaction for a subscription that a customer buys as a multiseat purchase.
@@ -132,7 +143,7 @@ Refer to these data types for decoded transaction and renewal information payloa
 - [type revocationPercentage](./revocationpercentage.md)
   The percentage, in milliunits, of the transaction that the App Store has refunded or revoked.
 - [type revocationReason](./revocationreason.md)
-  The reason for a revoked or refunded transaction.
+  The reason that the App Store refunded the transaction or revoked it from Family Sharing.
 - [type revocationType](./revocationtype.md)
   The type of the refund or revocation that applies to the transaction.
 ### Transaction reason

@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The response that the Certificate Chain Request command in the Operational Credentials cluster returns, with the requested certificate.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -27,6 +29,7 @@ class MTROperationalCredentialsClusterCertificateChainResponseParams
 
 ### Initializers
 - [init(responseValue: [String : Any]) throws](./mtroperationalcredentialsclustercertificatechainresponseparams/init%28responsevalue%29.md)
+  Creates an instance from a response-value dictionary.
 ### Instance Properties
 - [var certificate: Data](./mtroperationalcredentialsclustercertificatechainresponseparams/certificate.md)
 - [var timedInvokeTimeoutMs: NSNumber?](./mtroperationalcredentialsclustercertificatechainresponseparams/timedinvoketimeoutms.md)

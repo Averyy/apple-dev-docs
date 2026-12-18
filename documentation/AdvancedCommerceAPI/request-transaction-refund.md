@@ -24,8 +24,6 @@ Refer to the Advanced Commerce API Addendum to learn the use cases for the [`Can
 
 ### Refund a multiseat purchase
 
-> ❗ **Important**: Multiseat purchases are only available in the sandbox environment.
-
 For a subscription that a customer buys as a multiseat purchase, a request that revokes the subscription needs a refund type of `FULL` or `PRORATED`; a `CUSTOM` refund type with a revocation returns [`CustomRefundWithRevokeNotAllowedForMultiSeatSubscriptionError`](./customrefundwithrevokenotallowedformultiseatsubscriptionerror.md). For more information, see [`RefundItem`](./refunditem.md). To revoke only some of the subscription’s unclaimed seats, call the [`Revoke Subscription`](./revoke-subscription.md) endpoint with a [`revokeSeatQuantity`](./revokeseatquantity.md).
 
 ## Endpoint

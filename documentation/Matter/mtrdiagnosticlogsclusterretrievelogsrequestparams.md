@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Retrieve Logs Request command in the Diagnostic Logs cluster, which requests diagnostic logs from a node.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

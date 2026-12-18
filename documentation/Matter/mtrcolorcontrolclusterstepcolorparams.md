@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Step Color command in the Color Control cluster, which changes the color of a device by a relative step over a transition time.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -22,6 +24,10 @@ class MTRColorControlClusterStepColorParams
 ```objc
 @interface MTRColorControlClusterStepColorParams : NSObject
 ```
+
+## Overview
+
+Pass an instance of this type to the [`stepColor(with:completion:)`](./mtrbaseclustercolorcontrol/stepcolor%28with,completion%29.md) method.
 
 ## Topics
 

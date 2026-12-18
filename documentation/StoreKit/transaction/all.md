@@ -25,6 +25,7 @@ static var all: Transaction.Transactions { get }
 
 - [Supporting subscription offer codes in your app](../supporting-subscription-offer-codes-in-your-app.md)
 - [Supporting win-back offers in your app](../supporting-win-back-offers-in-your-app.md)
+- [Testing restoring purchases in Xcode](../testing-restoring-purchases-in-xcode.md)
 
 ## Discussion
 

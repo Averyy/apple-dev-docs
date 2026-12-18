@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Resume command in the Operational State cluster, which resumes the paused operation of a device.
+
 **Availability**:
 - iOS 17.4+
 - iPadOS 17.4+
@@ -22,6 +24,10 @@ class MTROperationalStateClusterResumeParams
 ```objc
 @interface MTROperationalStateClusterResumeParams : NSObject
 ```
+
+## Overview
+
+Pass an instance of this type to the [`resume(with:completion:)`](./mtrbaseclusteroperationalstate/resume%28with,completion%29.md) method.
 
 ## Topics
 

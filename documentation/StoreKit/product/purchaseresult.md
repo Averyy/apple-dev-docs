@@ -23,7 +23,10 @@ enum PurchaseResult
 
 ## Mentions
 
+- [Merchandising subscription bundles in your app](../merchandising-bundles.md)
+- [Merchandising subscription suites in your app](../merchandising-suites.md)
 - [Supporting monthly subscriptions with a 12-month commitment](../supporting-monthly-subscriptions-with-a-12-month-commitment.md)
+- [Testing an interrupted purchase in Xcode](../testing-an-interrupted-purchase-in-xcode.md)
 
 ## Overview
 

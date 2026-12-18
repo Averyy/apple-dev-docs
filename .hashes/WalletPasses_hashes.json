@@ -2,7 +2,7 @@
   "hashes": {
     "https://developer.apple.com/documentation/WalletPasses": {
       "file_path": "documentation/WalletPasses/WalletPasses.md",
-      "hash": "b3a53041339813f0ff310c0ef2c740e7934f9f8194e7f9461d2ae568e47a03b8"
+      "hash": "09ed6ff804cc14cc152e7bfecdbd5d71f8748250c366105460e4dcda2b8aa777"
     },
     "https://developer.apple.com/documentation/walletpasses/adding-a-web-service-to-update-passes": {
       "file_path": "documentation/WalletPasses/adding-a-web-service-to-update-passes.md",
@@ -18,7 +18,7 @@
     },
     "https://developer.apple.com/documentation/walletpasses/creating-a-pass-with-pass-designer": {
       "file_path": "documentation/WalletPasses/creating-a-pass-with-pass-designer.md",
-      "hash": "a2f011d355a5b29e7a72b8671a0e39b65050ac8c295e7e300773d53c09918796"
+      "hash": "73d1107c956d890b3a469602599e2b863a6c1bb642df0cd08a5013728ddbcbda"
     },
     "https://developer.apple.com/documentation/walletpasses/creating-a-poster-generic-pass": {
       "file_path": "documentation/WalletPasses/creating-a-poster-generic-pass.md",
@@ -28,13 +28,13 @@
       "file_path": "documentation/WalletPasses/creating-a-store-card-pass.md",
       "hash": "27f61f246691b97e17b824b868b0ce3af5c3cae698bb0ca55a249671b93404b4"
     },
-    "https://developer.apple.com/documentation/walletpasses/creating-an-airline-boarding-pass-using-semantic-tags": {
-      "file_path": "documentation/WalletPasses/creating-an-airline-boarding-pass-using-semantic-tags.md",
-      "hash": "179db3d6e388d0cea333ee74d7a81e9d82a042e388848de1a0bd999f74451707"
-    },
     "https://developer.apple.com/documentation/walletpasses/creating-an-event-pass-using-semantic-tags": {
       "file_path": "documentation/WalletPasses/creating-an-event-pass-using-semantic-tags.md",
       "hash": "3cd7b42d49cc4cdfcf2d5b31b5f6ec5a26ffc003eed5a2e4d9a03eb7ef57ca61"
+    },
+    "https://developer.apple.com/documentation/walletpasses/creating-dynamic-airline-boarding-passes-by-using-semantic-tags": {
+      "file_path": "documentation/WalletPasses/creating-dynamic-airline-boarding-passes-by-using-semantic-tags.md",
+      "hash": "769aa718de69be724c6f81f372c6c140129d1f89767e95fb64888e10276ae4b4"
     },
     "https://developer.apple.com/documentation/walletpasses/creating-the-source-for-a-pass": {
       "file_path": "documentation/WalletPasses/creating-the-source-for-a-pass.md",
@@ -42,7 +42,7 @@
     },
     "https://developer.apple.com/documentation/walletpasses/defining-the-metadata-of-your-wallet-pass": {
       "file_path": "documentation/WalletPasses/defining-the-metadata-of-your-wallet-pass.md",
-      "hash": "b6561cd0515609e61991587896d6a5a0cff5ca19ba56ae0e7927e7daa98e0140"
+      "hash": "2a8c538c28d86b90e0f21dde499483dc53a1cea037d49d0ee6da384013d8fc42"
     },
     "https://developer.apple.com/documentation/walletpasses/distributing-and-updating-a-pass": {
       "file_path": "documentation/WalletPasses/distributing-and-updating-a-pass.md",
@@ -62,7 +62,7 @@
     },
     "https://developer.apple.com/documentation/walletpasses/pass": {
       "file_path": "documentation/WalletPasses/pass.md",
-      "hash": "fb9d75a12bffc39f12daa31ba65e082fa78f1ecf996f18ab20d25c856fb50310"
+      "hash": "cc39cff9dcaaeea4140af236f7394c973e4be7f07eaa6db4d6acc1f170977f04"
     },
     "https://developer.apple.com/documentation/walletpasses/pass/barcode-data.dictionary": {
       "file_path": "documentation/WalletPasses/pass/barcode-data.dictionary.md",
@@ -78,7 +78,7 @@
     },
     "https://developer.apple.com/documentation/walletpasses/pass/boardingpass-data.dictionary": {
       "file_path": "documentation/WalletPasses/pass/boardingpass-data.dictionary.md",
-      "hash": "9bb60326e0a7a26018e86d34eb6d8a144e73907cf71704d7a63d48b362e901d5"
+      "hash": "b72fab178de989f14e9b2540355d6173b3a64f44ae26916649c6522a4a064b04"
     },
     "https://developer.apple.com/documentation/walletpasses/pass/coupon-data.dictionary": {
       "file_path": "documentation/WalletPasses/pass/coupon-data.dictionary.md",
@@ -122,7 +122,7 @@
     },
     "https://developer.apple.com/documentation/walletpasses/passfields/auxiliaryfields-data.dictionary": {
       "file_path": "documentation/WalletPasses/passfields/auxiliaryfields-data.dictionary.md",
-      "hash": "8dd1a74550f5108c23736dbfadf061e3b856d415806ff7b7d1051bc08b0f02cb"
+      "hash": "75b11cd76a37e60bac51578f652a0a82979dcdba627d0f35abad5a71988cd288"
     },
     "https://developer.apple.com/documentation/walletpasses/passfields/backfields-data.dictionary": {
       "file_path": "documentation/WalletPasses/passfields/backfields-data.dictionary.md",
@@ -130,15 +130,15 @@
     },
     "https://developer.apple.com/documentation/walletpasses/passfields/headerfields-data.dictionary": {
       "file_path": "documentation/WalletPasses/passfields/headerfields-data.dictionary.md",
-      "hash": "3e92978aa23e33c863626d4031d5469c23cf28f077f8696b69ad1da60701db02"
+      "hash": "b7c57d91705ce212c5a1b7566209dd8dcb0f5e96d8c6933ae2f6895a7918df30"
     },
     "https://developer.apple.com/documentation/walletpasses/passfields/primaryfields-data.dictionary": {
       "file_path": "documentation/WalletPasses/passfields/primaryfields-data.dictionary.md",
-      "hash": "8e27381090124652b63591ac7ac8cf1a3fe00db3c380224be64b82feaa22adb4"
+      "hash": "c04012350288eba46fdb97b295f1a3abcde1a049017a264909f247f409e0757c"
     },
     "https://developer.apple.com/documentation/walletpasses/passfields/secondaryfields-data.dictionary": {
       "file_path": "documentation/WalletPasses/passfields/secondaryfields-data.dictionary.md",
-      "hash": "dae812b243f12323c22d205f232b1bd43ad23fc947e2461dc98c18ffd7dd36d0"
+      "hash": "176998840e184db91a64a1584513256dd77430a61275c03b7344e151860e8b6e"
     },
     "https://developer.apple.com/documentation/walletpasses/personalizationdictionary": {
       "file_path": "documentation/WalletPasses/personalizationdictionary.md",
@@ -166,11 +166,11 @@
     },
     "https://developer.apple.com/documentation/walletpasses/semantictags": {
       "file_path": "documentation/WalletPasses/semantictags.md",
-      "hash": "cffcc7b060bc60900b1d5d4d0c99a9a7fa16f66de2e0589b07017e4b5e5ca625"
+      "hash": "b16eca3f85304523a1d699ea42d2190364f7e168717d0c421db7e290a724b593"
     },
     "https://developer.apple.com/documentation/walletpasses/semantictagtype": {
       "file_path": "documentation/WalletPasses/semantictagtype.md",
-      "hash": "5a6b9f4545867f7441227fdde201500ffd0371b4bb27f8543a9320a896cfced5"
+      "hash": "906d5f35b7b954b8fad0ffc3b6d0d5302a701d4377fa2d2af05f53a3909a7f83"
     },
     "https://developer.apple.com/documentation/walletpasses/semantictagtype/currencyamount-data.dictionary": {
       "file_path": "documentation/WalletPasses/semantictagtype/currencyamount-data.dictionary.md",
@@ -254,7 +254,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/WalletPasses.json": {
       "file_path": "documentation/WalletPasses/WalletPasses.md",
-      "hash": "b3a53041339813f0ff310c0ef2c740e7934f9f8194e7f9461d2ae568e47a03b8"
+      "hash": "09ed6ff804cc14cc152e7bfecdbd5d71f8748250c366105460e4dcda2b8aa777"
     },
     "https://developer.apple.com/tutorials/data/documentation/walletpasses/adding-a-web-service-to-update-passes.json": {
       "file_path": "documentation/WalletPasses/adding-a-web-service-to-update-passes.md",
@@ -270,7 +270,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/walletpasses/creating-a-pass-with-pass-designer.json": {
       "file_path": "documentation/WalletPasses/creating-a-pass-with-pass-designer.md",
-      "hash": "a2f011d355a5b29e7a72b8671a0e39b65050ac8c295e7e300773d53c09918796"
+      "hash": "73d1107c956d890b3a469602599e2b863a6c1bb642df0cd08a5013728ddbcbda"
     },
     "https://developer.apple.com/tutorials/data/documentation/walletpasses/creating-a-poster-generic-pass.json": {
       "file_path": "documentation/WalletPasses/creating-a-poster-generic-pass.md",
@@ -280,13 +280,13 @@
       "file_path": "documentation/WalletPasses/creating-a-store-card-pass.md",
       "hash": "27f61f246691b97e17b824b868b0ce3af5c3cae698bb0ca55a249671b93404b4"
     },
-    "https://developer.apple.com/tutorials/data/documentation/walletpasses/creating-an-airline-boarding-pass-using-semantic-tags.json": {
-      "file_path": "documentation/WalletPasses/creating-an-airline-boarding-pass-using-semantic-tags.md",
-      "hash": "179db3d6e388d0cea333ee74d7a81e9d82a042e388848de1a0bd999f74451707"
-    },
     "https://developer.apple.com/tutorials/data/documentation/walletpasses/creating-an-event-pass-using-semantic-tags.json": {
       "file_path": "documentation/WalletPasses/creating-an-event-pass-using-semantic-tags.md",
       "hash": "3cd7b42d49cc4cdfcf2d5b31b5f6ec5a26ffc003eed5a2e4d9a03eb7ef57ca61"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/walletpasses/creating-dynamic-airline-boarding-passes-by-using-semantic-tags.json": {
+      "file_path": "documentation/WalletPasses/creating-dynamic-airline-boarding-passes-by-using-semantic-tags.md",
+      "hash": "769aa718de69be724c6f81f372c6c140129d1f89767e95fb64888e10276ae4b4"
     },
     "https://developer.apple.com/tutorials/data/documentation/walletpasses/creating-the-source-for-a-pass.json": {
       "file_path": "documentation/WalletPasses/creating-the-source-for-a-pass.md",
@@ -294,7 +294,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/walletpasses/defining-the-metadata-of-your-wallet-pass.json": {
       "file_path": "documentation/WalletPasses/defining-the-metadata-of-your-wallet-pass.md",
-      "hash": "b6561cd0515609e61991587896d6a5a0cff5ca19ba56ae0e7927e7daa98e0140"
+      "hash": "2a8c538c28d86b90e0f21dde499483dc53a1cea037d49d0ee6da384013d8fc42"
     },
     "https://developer.apple.com/tutorials/data/documentation/walletpasses/distributing-and-updating-a-pass.json": {
       "file_path": "documentation/WalletPasses/distributing-and-updating-a-pass.md",
@@ -314,7 +314,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/walletpasses/pass.json": {
       "file_path": "documentation/WalletPasses/pass.md",
-      "hash": "fb9d75a12bffc39f12daa31ba65e082fa78f1ecf996f18ab20d25c856fb50310"
+      "hash": "cc39cff9dcaaeea4140af236f7394c973e4be7f07eaa6db4d6acc1f170977f04"
     },
     "https://developer.apple.com/tutorials/data/documentation/walletpasses/pass/barcode-data.dictionary.json": {
       "file_path": "documentation/WalletPasses/pass/barcode-data.dictionary.md",
@@ -330,7 +330,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/walletpasses/pass/boardingpass-data.dictionary.json": {
       "file_path": "documentation/WalletPasses/pass/boardingpass-data.dictionary.md",
-      "hash": "9bb60326e0a7a26018e86d34eb6d8a144e73907cf71704d7a63d48b362e901d5"
+      "hash": "b72fab178de989f14e9b2540355d6173b3a64f44ae26916649c6522a4a064b04"
     },
     "https://developer.apple.com/tutorials/data/documentation/walletpasses/pass/coupon-data.dictionary.json": {
       "file_path": "documentation/WalletPasses/pass/coupon-data.dictionary.md",
@@ -374,7 +374,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/walletpasses/passfields/auxiliaryfields-data.dictionary.json": {
       "file_path": "documentation/WalletPasses/passfields/auxiliaryfields-data.dictionary.md",
-      "hash": "8dd1a74550f5108c23736dbfadf061e3b856d415806ff7b7d1051bc08b0f02cb"
+      "hash": "75b11cd76a37e60bac51578f652a0a82979dcdba627d0f35abad5a71988cd288"
     },
     "https://developer.apple.com/tutorials/data/documentation/walletpasses/passfields/backfields-data.dictionary.json": {
       "file_path": "documentation/WalletPasses/passfields/backfields-data.dictionary.md",
@@ -382,15 +382,15 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/walletpasses/passfields/headerfields-data.dictionary.json": {
       "file_path": "documentation/WalletPasses/passfields/headerfields-data.dictionary.md",
-      "hash": "3e92978aa23e33c863626d4031d5469c23cf28f077f8696b69ad1da60701db02"
+      "hash": "b7c57d91705ce212c5a1b7566209dd8dcb0f5e96d8c6933ae2f6895a7918df30"
     },
     "https://developer.apple.com/tutorials/data/documentation/walletpasses/passfields/primaryfields-data.dictionary.json": {
       "file_path": "documentation/WalletPasses/passfields/primaryfields-data.dictionary.md",
-      "hash": "8e27381090124652b63591ac7ac8cf1a3fe00db3c380224be64b82feaa22adb4"
+      "hash": "c04012350288eba46fdb97b295f1a3abcde1a049017a264909f247f409e0757c"
     },
     "https://developer.apple.com/tutorials/data/documentation/walletpasses/passfields/secondaryfields-data.dictionary.json": {
       "file_path": "documentation/WalletPasses/passfields/secondaryfields-data.dictionary.md",
-      "hash": "dae812b243f12323c22d205f232b1bd43ad23fc947e2461dc98c18ffd7dd36d0"
+      "hash": "176998840e184db91a64a1584513256dd77430a61275c03b7344e151860e8b6e"
     },
     "https://developer.apple.com/tutorials/data/documentation/walletpasses/personalizationdictionary.json": {
       "file_path": "documentation/WalletPasses/personalizationdictionary.md",
@@ -418,11 +418,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/walletpasses/semantictags.json": {
       "file_path": "documentation/WalletPasses/semantictags.md",
-      "hash": "cffcc7b060bc60900b1d5d4d0c99a9a7fa16f66de2e0589b07017e4b5e5ca625"
+      "hash": "b16eca3f85304523a1d699ea42d2190364f7e168717d0c421db7e290a724b593"
     },
     "https://developer.apple.com/tutorials/data/documentation/walletpasses/semantictagtype.json": {
       "file_path": "documentation/WalletPasses/semantictagtype.md",
-      "hash": "5a6b9f4545867f7441227fdde201500ffd0371b4bb27f8543a9320a896cfced5"
+      "hash": "906d5f35b7b954b8fad0ffc3b6d0d5302a701d4377fa2d2af05f53a3909a7f83"
     },
     "https://developer.apple.com/tutorials/data/documentation/walletpasses/semantictagtype/currencyamount-data.dictionary.json": {
       "file_path": "documentation/WalletPasses/semantictagtype/currencyamount-data.dictionary.md",

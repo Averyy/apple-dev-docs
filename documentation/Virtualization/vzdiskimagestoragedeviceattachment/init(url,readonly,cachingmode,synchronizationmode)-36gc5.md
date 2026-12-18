@@ -31,6 +31,8 @@ init(url: URL, readOnly: Bool, cachingMode: VZDiskImageCachingMode, synchronizat
 ### Creating the attachment point
 - [init(url: URL, readOnly: Bool) throws](./init%28url,readonly%29-9qeco.md)
   Creates the attachment object from the specified disk image.
+- [convenience init(diskImage: DiskImage, cachingMode: VZDiskImageCachingMode, synchronizationMode: VZDiskImageSynchronizationMode) throws](./init%28diskimage,cachingmode,synchronizationmode%29.md)
+  Initializes the attachment from a disk image.
 
 
 ---

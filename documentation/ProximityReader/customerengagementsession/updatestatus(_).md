@@ -1,6 +1,6 @@
 # updateStatus(_:)
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Kind**: method  
 **Role**: Instance Method
 
@@ -36,6 +36,12 @@ When there isn’t any form, like a sign-up form being displayed, the screen def
 ### Updating the customer status and cart
 - [func updateShoppingCart(CustomerEngagement.ShoppingCart) async throws -> CustomerEngagement.ShoppingCartToken](./updateshoppingcart%28_%29.md)
   Updates the shopping cart on the customer’s device.
+- [CustomerEngagement.Status](../customerengagement/status.md)
+  A predefined set of customer engagement screen states.
+- [CustomerEngagement.ShoppingCart](../customerengagement/shoppingcart.md)
+  A structure that describes the shopping cart content.
+- [CustomerEngagement.ShoppingCartToken](../customerengagement/shoppingcarttoken.md)
+  A token referencing the shopping cart.
 
 
 ---

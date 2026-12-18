@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Present Messages Request command in the Messages cluster, which requests that a device present a message.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+

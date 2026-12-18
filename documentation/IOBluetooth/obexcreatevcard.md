@@ -50,13 +50,11 @@ All parameters are optional. The CFDataRef returned to you is NOT retained. Reta
 - `inOrganization`: Pointer to Organization/business data.
 - `inOrganizationLength`: Length of Organization/business data.
 - `inOrganizationCharset`: Pointer to the charset the Organization/business is in.
-
-  Pointer to the charset the Title is in.
 - `inOrganizationCharsetLength`: Length of data for the Organization/business charset.
-
-  Length of data for the Title charset.
 - `inTitle`: Pointer to data with Title of person in biz/org.
 - `inTitleLength`: Length of Title of person in biz/org.
+- `inTitleCharset`: Pointer to the charset the Title is in.
+- `inTitleCharsetLength`: Length of data for the Title charset.
 
 ## See Also
 

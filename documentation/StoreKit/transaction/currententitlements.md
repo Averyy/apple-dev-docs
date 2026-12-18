@@ -23,13 +23,19 @@ static var currentEntitlements: Transaction.Transactions { get }
 
 ## Mentions
 
+- [Merchandising subscription bundles in your app](../merchandising-bundles.md)
+- [Testing a volume purchase in Xcode](../testing-a-volume-purchase-in-xcode.md)
+- [Testing billing retry and the billing grace period in Xcode](../testing-billing-retry-and-grace-periods-in-xcode.md)
+- [Testing restoring purchases in Xcode](../testing-restoring-purchases-in-xcode.md)
 - [Supporting offer codes in your app](../supporting-offer-codes-in-your-app.md)
 - [Supporting subscription offer codes in your app](../supporting-subscription-offer-codes-in-your-app.md)
 - [Supporting win-back offers in your app](../supporting-win-back-offers-in-your-app.md)
 - [Getting started with Apple In-App Purchase using StoreKit views](../getting-started-with-in-app-purchases-using-storekit-views.md)
+- [Merchandising subscription suites in your app](../merchandising-suites.md)
 - [Supporting business model changes by using the app transaction](../supporting-business-model-changes-by-using-the-app-transaction.md)
 - [Supporting monthly subscriptions with a 12-month commitment](../supporting-monthly-subscriptions-with-a-12-month-commitment.md)
 - [Supporting multiseat purchases in your app](../supporting-multiseat-purchases-in-your-app.md)
+- [Testing a subscription bundle or suite in Xcode](../testing-a-subscription-bundle-or-suite-in-xcode.md)
 - [Testing multiseat subscriptions](../testing-multiseat-subscriptions.md)
 
 ## Discussion
@@ -39,6 +45,9 @@ The current entitlements sequence emits the latest transaction for each product 
 - A transaction for each non-consumable Apple In-App Purchase
 - The latest transaction for each auto-renewable subscription that has a [`Product.SubscriptionInfo.RenewalState`](../product/subscriptioninfo/renewalstate.md) state of [`subscribed`](../product/subscriptioninfo/renewalstate/subscribed.md) or [`inGracePeriod`](../product/subscriptioninfo/renewalstate/ingraceperiod.md)
 - The latest transaction for each non-renewing subscription, including finished ones
+- The latest transaction for a subscription the customer gets through a subscription bundle or a subscription suite, on the same terms as any other auto-renewable subscription
+
+Bundles and suites need no special handling here. The transaction that the sequence emits describes your app’s subscription, so the entitlement logic your app already uses works unchanged; read [`bundleProductID`](./bundleproductid.md) on the transaction when you need to know that a bundle or suite is the source of the entitlement. Because the sequence emits transactions, a single pass both entitles the customer and tells you where the entitlement came from. For more information on determining entitlements for a bundle or a suite, see [Determine entitlements and subscription status](../merchandising-bundles.md#Determine-entitlements-and-subscription-status) and [Determine entitlements and subscription status](../merchandising-suites.md#Determine-entitlements-and-subscription-status).
 
 Products that the App Store has refunded or revoked don’t appear in the current entitlements. Consumable Apple In-App Purchases also don’t appear in the current entitlements. To get transactions for unfinished consumables, use the [`unfinished`](./unfinished.md) or [`all`](./all.md) sequences in [`Transaction`](../transaction.md).
 

@@ -1,6 +1,6 @@
 # token
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Kind**: property  
 **Role**: Instance Property
 
@@ -20,6 +20,12 @@ final let token: CustomerEngagementSession.Token
 ## Discussion
 
 This token can be associated with the customer profile and used to check if the new session is a reconnection of the previous session.
+
+## See Also
+
+### Associating a customer and resuming a session
+- [CustomerEngagementSession.Token](./token-swift.struct.md)
+  A session token.
 
 
 ---

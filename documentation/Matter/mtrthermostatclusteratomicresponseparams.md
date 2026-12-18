@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The response that the Atomic Request command in the Thermostat cluster returns, which carries the status of an atomic write.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+
@@ -27,7 +29,7 @@ class MTRThermostatClusterAtomicResponseParams
 
 ### Initializers
 - [init(responseValue: [String : Any]) throws](./mtrthermostatclusteratomicresponseparams/init%28responsevalue%29.md)
-  Initialize an MTRThermostatClusterAtomicResponseParams with a response-value dictionary of the sort that MTRDeviceResponseHandler would receive.
+  Creates an instance from a response-value dictionary.
 ### Instance Properties
 - [var attributeStatus: [Any]](./mtrthermostatclusteratomicresponseparams/attributestatus.md)
 - [var statusCode: NSNumber](./mtrthermostatclusteratomicresponseparams/statuscode.md)

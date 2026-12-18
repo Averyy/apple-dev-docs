@@ -32,6 +32,12 @@ This type represents any [`originalTransactionId`](./originaltransactionid.md), 
   The unique identifier for a transaction, such as an In-App Purchase, restored In-App Purchase, or subscription renewal.
 - [type webOrderLineItemId](./weborderlineitemid.md)
   The unique identifier of subscription-purchase events across devices, including renewals.
+- [type previousOriginalTransactionId](./previousoriginaltransactionid.md)
+  The previous subscription’s original transaction identifier, from before it migrated to the current subscription group.
+- [type bundleTransactionId](./bundletransactionid.md)
+  The unique identifier of the transaction for the bundle that includes this product.
+- [type bundleOriginalTransactionId](./bundleoriginaltransactionid.md)
+  The transaction identifier of the original purchase of the bundle that includes this product.
 
 
 ---

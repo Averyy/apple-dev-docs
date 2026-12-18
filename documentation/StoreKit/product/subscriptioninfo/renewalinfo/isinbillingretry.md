@@ -23,6 +23,7 @@ let isInBillingRetry: Bool
 
 ## Mentions
 
+- [Testing billing retry and the billing grace period in Xcode](../../../testing-billing-retry-and-grace-periods-in-xcode.md)
 - [Testing failing subscription renewals and Apple In-App Purchases](../../../testing-failing-subscription-renewals-and-in-app-purchases.md)
 
 ## Discussion

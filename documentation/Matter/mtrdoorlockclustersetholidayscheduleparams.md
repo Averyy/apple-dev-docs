@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Set Holiday Schedule command in the Door Lock cluster, which sets a holiday schedule’s times and operating mode.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Lock Door command in the Door Lock cluster, which locks the door.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

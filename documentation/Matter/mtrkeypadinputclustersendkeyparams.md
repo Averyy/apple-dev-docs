@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Send Key command in the Keypad Input cluster, which sends a key code to a device.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

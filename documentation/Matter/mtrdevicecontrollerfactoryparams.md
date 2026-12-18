@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters, such as storage and an over-the-air (OTA) provider delegate, that configure a device controller factory when it starts.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+

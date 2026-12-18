@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The response that the Test List Int8U Reverse Request command in the Unit Testing cluster returns, which carries the reversed list.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -27,6 +29,7 @@ class MTRUnitTestingClusterTestListInt8UReverseResponseParams
 
 ### Initializers
 - [init(responseValue: [String : Any]) throws](./mtrunittestingclustertestlistint8ureverseresponseparams/init%28responsevalue%29.md)
+  Creates an instance from a response-value dictionary.
 ### Instance Properties
 - [var arg1: [Any]](./mtrunittestingclustertestlistint8ureverseresponseparams/arg1.md)
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrunittestingclustertestlistint8ureverseresponseparams/timedinvoketimeoutms.md)

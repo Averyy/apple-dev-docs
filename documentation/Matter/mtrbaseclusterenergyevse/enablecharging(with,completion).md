@@ -4,7 +4,7 @@
 **Kind**: method  
 **Role**: Instance Method
 
-Command EnableCharging
+Enables charging and sets the maximum and minimum charge current.
 
 **Availability**:
 - iOS 18.4+
@@ -31,7 +31,12 @@ func enableCharging(with params: MTREnergyEVSEClusterEnableChargingParams) async
 
 ## Discussion
 
-This command allows a client to enable the EVSE to charge an EV, and to provide or update the maximum and minimum charge current.
+The command enables the electric vehicle supply equipment (EVSE) to charge an electric vehicle (EV).
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTREnergyEVSEClusterEnableChargingParams`](../mtrenergyevseclusterenablechargingparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

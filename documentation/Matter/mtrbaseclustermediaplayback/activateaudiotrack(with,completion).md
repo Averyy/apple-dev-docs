@@ -4,7 +4,7 @@
 **Kind**: method  
 **Role**: Instance Method
 
-Command ActivateAudioTrack
+Activates a specific audio track for the media that is playing.
 
 **Availability**:
 - iOS 18.4+
@@ -29,9 +29,10 @@ func activateAudioTrack(with params: MTRMediaPlaybackClusterActivateAudioTrackPa
 - (void) activateAudioTrackWithParams:(MTRMediaPlaybackClusterActivateAudioTrackParams *) params completion:(MTRStatusCompletion) completion;
 ```
 
-## Discussion
+## Parameters
 
-This command is used to activate a specific Audio Track for the media being played.
+- `params`: An [`MTRMediaPlaybackClusterActivateAudioTrackParams`](../mtrmediaplaybackclusteractivateaudiotrackparams.md) object that contains the command’s parameters, including the audio track to activate.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

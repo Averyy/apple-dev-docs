@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Remove Fabric command in the Operational Credentials cluster, which removes a fabric and all its fabric-scoped data.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

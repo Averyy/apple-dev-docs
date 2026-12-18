@@ -4,7 +4,7 @@
 **Kind**: method  
 **Role**: Instance Method
 
-Command GetTargets
+Retrieves the current set of charging targets.
 
 **Availability**:
 - iOS 18.4+
@@ -29,9 +29,10 @@ func targets(with params: MTREnergyEVSEClusterGetTargetsParams?) async throws ->
 - (void) getTargetsWithParams:(MTREnergyEVSEClusterGetTargetsParams *) params completion:(void (^)(MTREnergyEVSEClusterGetTargetsResponseParams *data, NSError *error)) completion;
 ```
 
-## Discussion
+## Parameters
 
-Allows a client to retrieve the current set of charging targets.
+- `params`: The parameters of the command, as an [`MTREnergyEVSEClusterGetTargetsParams`](../mtrenergyevseclustergettargetsparams.md) object. Pass `nil` if the command doesn’t require any properties from the parameter type.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the handler receives a response, an [`MTREnergyEVSEClusterGetTargetsResponseParams`](../mtrenergyevseclustergettargetsresponseparams.md) parameter.
 
 
 ---

@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Off With Effect command in the On/Off cluster, which turns a device off with an enhanced fading effect.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -22,6 +24,10 @@ class MTROnOffClusterOffWithEffectParams
 ```objc
 @interface MTROnOffClusterOffWithEffectParams : NSObject
 ```
+
+## Overview
+
+Pass an instance of this type to the [`offWithEffect(with:completion:)`](./mtrbaseclusteronoff/offwitheffect%28with,completion%29.md) method.
 
 ## Topics
 

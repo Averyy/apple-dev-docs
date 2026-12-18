@@ -23,6 +23,10 @@ Applies a promotional offer for an auto-renewable subscription.
 static func promotionalOffer(offerID: String, keyID: String, nonce: UUID, signature: Data, timestamp: Int) -> Product.PurchaseOption
 ```
 
+## Mentions
+
+- [Testing a promotional offer in Xcode](../../testing-a-promotional-offer-in-xcode.md)
+
 ## Return Value
 
 An instance of [`Product.PurchaseOption`](../purchaseoption.md) to use in [`purchase(options:)`](../purchase%28options%29.md).

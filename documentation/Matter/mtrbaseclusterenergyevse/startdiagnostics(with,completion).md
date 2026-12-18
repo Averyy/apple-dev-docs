@@ -4,7 +4,7 @@
 **Kind**: method  
 **Role**: Instance Method
 
-Command StartDiagnostics
+Puts the charging station into a self-diagnostics mode.
 
 **Availability**:
 - iOS 18.4+
@@ -29,9 +29,10 @@ func startDiagnostics(with params: MTREnergyEVSEClusterStartDiagnosticsParams?) 
 - (void) startDiagnosticsWithParams:(MTREnergyEVSEClusterStartDiagnosticsParams *) params completion:(MTRStatusCompletion) completion;
 ```
 
-## Discussion
+## Parameters
 
-Allows a client to put the EVSE into a self-diagnostics mode.
+- `params`: The parameters of the command, as an [`MTREnergyEVSEClusterStartDiagnosticsParams`](../mtrenergyevseclusterstartdiagnosticsparams.md) object. Pass `nil` if the command doesn’t require any properties from the parameter type.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

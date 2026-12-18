@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Deactivate Text Track command in the Media Playback cluster, which stops displaying the active text track.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+
@@ -22,6 +24,10 @@ class MTRMediaPlaybackClusterDeactivateTextTrackParams
 ```objc
 @interface MTRMediaPlaybackClusterDeactivateTextTrackParams : NSObject
 ```
+
+## Overview
+
+Pass an instance of this type to the [`deactivateTextTrack(with:completion:)`](./mtrbaseclustermediaplayback/deactivatetexttrack%28with,completion%29.md) method.
 
 ## Topics
 

@@ -74,7 +74,7 @@
     },
     "https://developer.apple.com/documentation/storekit/appstore": {
       "file_path": "documentation/StoreKit/appstore.md",
-      "hash": "b95a832b70cf195e239a1715c2456e43471d81a8c25ec63fd9624c2413f254dc"
+      "hash": "764495611ab851f5fa8050cb999052e6999bbce7ba963e781dd46a3d30bc9c56"
     },
     "https://developer.apple.com/documentation/storekit/appstore/ageratingcode": {
       "file_path": "documentation/StoreKit/appstore/ageratingcode.md",
@@ -130,11 +130,11 @@
     },
     "https://developer.apple.com/documentation/storekit/appstore/presentmerchandising(_:from:)-8bblo": {
       "file_path": "documentation/StoreKit/appstore/presentmerchandising(_,from)-8bblo.md",
-      "hash": "be8fe125afe4c4ab0bb0c70cce89f015b21c437d40d085478c04ecf778caff2d"
+      "hash": "079eb60fb9d8e84dca02a3145cb409ee8c50ec601d0fbd0e36a2d3dc85033777"
     },
     "https://developer.apple.com/documentation/storekit/appstore/presentmerchandising(_:from:)-hkrd": {
       "file_path": "documentation/StoreKit/appstore/presentmerchandising(_,from)-hkrd.md",
-      "hash": "1c5aaa2b0779d412bf0132c33153aa40c8820def3ed624126a5b76e462bfc1ce"
+      "hash": "e5f163e3fb64805f73b4075faeb193f47bd97527a6789eb2b319957b87faadc8"
     },
     "https://developer.apple.com/documentation/storekit/appstore/presentmultiseatdatasharingconsentsheet(from:originaltransactionid:)-4cvx8": {
       "file_path": "documentation/StoreKit/appstore/presentmultiseatdatasharingconsentsheet(from,originaltransactionid)-4cvx8.md",
@@ -154,19 +154,19 @@
     },
     "https://developer.apple.com/documentation/storekit/appstore/presentoffercoderedeemsheet(from:)": {
       "file_path": "documentation/StoreKit/appstore/presentoffercoderedeemsheet(from).md",
-      "hash": "b8eb06e6cf68ccb0656982b84854d7664de754b5c993e638dabd70861477ca52"
+      "hash": "ba54508bfcaffc5d84c42d86c1c8a159ca262da69046fd70056bdb7d4f311bf1"
     },
     "https://developer.apple.com/documentation/storekit/appstore/presentoffercoderedeemsheet(from:options:)-89agc": {
       "file_path": "documentation/StoreKit/appstore/presentoffercoderedeemsheet(from,options)-89agc.md",
-      "hash": "05eef57fad1e3c26241d12bed63b58c9c12d3cb3ef993a8974b59bf26fe75af5"
+      "hash": "81fa7e624b559e9d356e8baa017de8344836444b176b535a841d3672f35277fe"
     },
     "https://developer.apple.com/documentation/storekit/appstore/presentoffercoderedeemsheet(from:options:)-gj8m": {
       "file_path": "documentation/StoreKit/appstore/presentoffercoderedeemsheet(from,options)-gj8m.md",
-      "hash": "ebacdf5e86806f7f20dab36703f99366fe0f72ba8d4fc8cf012c80c57983d95b"
+      "hash": "ad384e67727cd94eb6aaf21a7e4563c972c247cdd7a43ec8659e6d387dab6366"
     },
     "https://developer.apple.com/documentation/storekit/appstore/presentoffercoderedeemsheet(in:)": {
       "file_path": "documentation/StoreKit/appstore/presentoffercoderedeemsheet(in).md",
-      "hash": "61fe4e53e072dc330d6bb2e51a2cb3f8e684e5f1f9728d198e9230be368db769"
+      "hash": "d2f68ac54d2d9e8fc72630dc2c1ddddf0ed15a5546ae84de9ffcd21c6bc8edfa"
     },
     "https://developer.apple.com/documentation/storekit/appstore/requestreview(in:)-1q8qs": {
       "file_path": "documentation/StoreKit/appstore/requestreview(in)-1q8qs.md",
@@ -186,35 +186,35 @@
     },
     "https://developer.apple.com/documentation/storekit/appstore/showmanagesubscriptions(in:)": {
       "file_path": "documentation/StoreKit/appstore/showmanagesubscriptions(in).md",
-      "hash": "1ec73e625e37f1312959d4aa18dfdc071d3914906db0f268daed50bf8354bf35"
+      "hash": "766a0fb0a6e1728ef9905eb4ec53b5c06380c50e8b6d521f201c3047c8539a24"
     },
     "https://developer.apple.com/documentation/storekit/appstore/showmanagesubscriptions(in:subscriptiongroupid:)": {
       "file_path": "documentation/StoreKit/appstore/showmanagesubscriptions(in,subscriptiongroupid).md",
-      "hash": "89869450696a95a84080fc95f027932e45e04b30d15f15577d5f306fbb3ec231"
+      "hash": "18cc0abd02fccc218db8b78ffd4fc9ce6e7502d88fe16e23ec1b0b7d75aa2d94"
     },
     "https://developer.apple.com/documentation/storekit/appstore/sync()": {
       "file_path": "documentation/StoreKit/appstore/sync().md",
-      "hash": "d69f31a8196f6074282862aba53d16cda1d5ed20a142ac354748219805097fa9"
+      "hash": "58e3fd213cd6698ccdb811f01810cdab21a6c30416ee0d422e760ab9cbc36d6e"
     },
     "https://developer.apple.com/documentation/storekit/appstoremerchandisingkind": {
       "file_path": "documentation/StoreKit/appstoremerchandisingkind.md",
-      "hash": "c3bea1da4dfa226f425f2de12e80ea393df731dd6d5d3b103188ea8c16a3615c"
+      "hash": "e772795a87cb24d87ae4b7b2ce280125a4bcb44f56eba0b3f815d1ddef1eb25e"
     },
     "https://developer.apple.com/documentation/storekit/appstoremerchandisingkind/presentationresult": {
       "file_path": "documentation/StoreKit/appstoremerchandisingkind/presentationresult.md",
-      "hash": "7e3e03956da39d53171fdfacd4fe62c514d77c78a3e6b663d4c383151a46b503"
+      "hash": "3a694ac2643c74a281681844f1a59be4bcf283d4e48abd6e1ab49e066da189e7"
     },
     "https://developer.apple.com/documentation/storekit/appstoremerchandisingkind/presentationresult/dismissed": {
       "file_path": "documentation/StoreKit/appstoremerchandisingkind/presentationresult/dismissed.md",
-      "hash": "0f1bdfa195f7da773b6ecafd1f9aff7f4e73bb14f947356798a661dcead80c1b"
+      "hash": "1eea55b6b5a8a8603a8d39831db0e70df30150bc8e3a52540eb7bebfa983af25"
     },
     "https://developer.apple.com/documentation/storekit/appstoremerchandisingkind/presentationresult/purchasecompleted(_:)": {
       "file_path": "documentation/StoreKit/appstoremerchandisingkind/presentationresult/purchasecompleted(_).md",
-      "hash": "ab517bcac138239e7b74b89a50ed826d71cb1fd373fbedd90a65fbef77c47e79"
+      "hash": "7d886c19102e8ee9a1464e58c41eab1e49893487cd0553cc3d8a61eb67766ce9"
     },
     "https://developer.apple.com/documentation/storekit/appstoremerchandisingkind/subscriptionbundle(_:)": {
       "file_path": "documentation/StoreKit/appstoremerchandisingkind/subscriptionbundle(_).md",
-      "hash": "d64e6ca5b308d2396f90c8e9d411f1bebf507ffd98ecfe3c5f928670d5d7a874"
+      "hash": "2bb0b6e1a5a1b454729912cce28b8043eefb617f7aa8d05d8294bcebb642f7f6"
     },
     "https://developer.apple.com/documentation/storekit/apptransaction": {
       "file_path": "documentation/StoreKit/apptransaction.md",
@@ -302,7 +302,7 @@
     },
     "https://developer.apple.com/documentation/storekit/apptransaction/storetype-swift.property": {
       "file_path": "documentation/StoreKit/apptransaction/storetype-swift.property.md",
-      "hash": "34872a9af1314d12b570e141bbdfb7c28764f4de3538f4a82071b2bcff983789"
+      "hash": "548919d87d990bae7789c85ac7df8697953f3041c6deed8728738125ada8df80"
     },
     "https://developer.apple.com/documentation/storekit/apptransaction/storetype-swift.struct": {
       "file_path": "documentation/StoreKit/apptransaction/storetype-swift.struct.md",
@@ -310,15 +310,15 @@
     },
     "https://developer.apple.com/documentation/storekit/apptransaction/storetype-swift.struct/consumer": {
       "file_path": "documentation/StoreKit/apptransaction/storetype-swift.struct/consumer.md",
-      "hash": "ec3d2f4c56be72781f7de0255de2ab4b3d9da036145b6a7cf7cb14b38c8745d1"
+      "hash": "e965e5a94c1675855b1656376290ae81a57e0ce3b1dd3cab3ee3da60866bf375"
     },
     "https://developer.apple.com/documentation/storekit/apptransaction/storetype-swift.struct/education": {
       "file_path": "documentation/StoreKit/apptransaction/storetype-swift.struct/education.md",
-      "hash": "f42833fb205428fc52cc173bd989729bbf934c75d59dd54041a6f76b4a3d79bd"
+      "hash": "0cc2dde362fc0917a801b452da43433eb649f6f79c7b0f4ab0572361602ec015"
     },
     "https://developer.apple.com/documentation/storekit/apptransaction/storetype-swift.struct/enterprise": {
       "file_path": "documentation/StoreKit/apptransaction/storetype-swift.struct/enterprise.md",
-      "hash": "7c4cd2ec5ba3a489ae2792d8726d40e748bc52f3528a6d9bd2a7307b029cdb59"
+      "hash": "d466e4c423cd2e7404f441387c7547c4e953f740fbdff933ac62c3d370708a1f"
     },
     "https://developer.apple.com/documentation/storekit/apptransaction/storetypestringrepresentation": {
       "file_path": "documentation/StoreKit/apptransaction/storetypestringrepresentation.md",
@@ -502,7 +502,7 @@
     },
     "https://developer.apple.com/documentation/storekit/displaymessageaction": {
       "file_path": "documentation/StoreKit/displaymessageaction.md",
-      "hash": "f19e58e76653d5bfa01d1aae2ced029833ad75c33c43ce33950a8eea40fc6342"
+      "hash": "7317933920f4d8f642e0a3bbb73b3714e55537cc68c24d9efe1bcec45b0dca36"
     },
     "https://developer.apple.com/documentation/storekit/displaymessageaction/callasfunction(_:)": {
       "file_path": "documentation/StoreKit/displaymessageaction/callasfunction(_).md",
@@ -514,7 +514,7 @@
     },
     "https://developer.apple.com/documentation/storekit/entitlementtaskstate": {
       "file_path": "documentation/StoreKit/entitlementtaskstate.md",
-      "hash": "c0245ae4b9ae80498d7939512423c6594adacd93e39a823083fc885945850308"
+      "hash": "cf8322ac64af31e30f68980d0250dd9d9bb0d398fe79b946c8d7d79dcb313470"
     },
     "https://developer.apple.com/documentation/storekit/entitlementtaskstate/failure(_:)": {
       "file_path": "documentation/StoreKit/entitlementtaskstate/failure(_).md",
@@ -770,7 +770,7 @@
     },
     "https://developer.apple.com/documentation/storekit/in-app-purchase": {
       "file_path": "documentation/StoreKit/in-app-purchase.md",
-      "hash": "7acba0fb1361a87c89a62bdd5826f31e8de1ff297431cc433b980ba461a43b75"
+      "hash": "c722404c57b5ad4600313a70c724eabb81a3c619c7402f2c9d0a12716a67975f"
     },
     "https://developer.apple.com/documentation/storekit/invalidrequesterror": {
       "file_path": "documentation/StoreKit/invalidrequesterror.md",
@@ -820,17 +820,25 @@
       "file_path": "documentation/StoreKit/managing-the-life-cycle-of-multiseat-subscriptions.md",
       "hash": "9e2cd70a3e79dde6930369627e449f7c8a56a428ae75e717aea70db7596082cc"
     },
+    "https://developer.apple.com/documentation/storekit/merchandising-bundles": {
+      "file_path": "documentation/StoreKit/merchandising-bundles.md",
+      "hash": "979fe6eb11b426dc8305c90dcab7a10779ec957aa3561a20e4dddd36e39e80d0"
+    },
+    "https://developer.apple.com/documentation/storekit/merchandising-suites": {
+      "file_path": "documentation/StoreKit/merchandising-suites.md",
+      "hash": "7f3c810c7def0f506a763549c34679969c75779c299345d40fa61905a114e83a"
+    },
     "https://developer.apple.com/documentation/storekit/merchandising-win-back-offers-in-your-app": {
       "file_path": "documentation/StoreKit/merchandising-win-back-offers-in-your-app.md",
       "hash": "07804e04f869d66a26d9cb4fc6cc4413b5ebfa4dfba235e8e6cfdb48ade063c3"
     },
     "https://developer.apple.com/documentation/storekit/message": {
       "file_path": "documentation/StoreKit/message.md",
-      "hash": "de967bc672fe79235922ab16ca6e93c0f787593c4e352b09936cf960994f4b56"
+      "hash": "ada688ec5ee6a1374811159a56e3f134c2ba8933c6f55db3442b90462a7aa783"
     },
     "https://developer.apple.com/documentation/storekit/message/display(in:)": {
       "file_path": "documentation/StoreKit/message/display(in).md",
-      "hash": "54750ec088823912940fbd565fb7718179d62e0f9acd23a7713d237d47011fb6"
+      "hash": "d575a2614289d5aa4dc8e0c244a1a2e9ac7b05563f91961b837cfc585985d97f"
     },
     "https://developer.apple.com/documentation/storekit/message/messages-swift.struct": {
       "file_path": "documentation/StoreKit/message/messages-swift.struct.md",
@@ -838,11 +846,11 @@
     },
     "https://developer.apple.com/documentation/storekit/message/messages-swift.type.property": {
       "file_path": "documentation/StoreKit/message/messages-swift.type.property.md",
-      "hash": "c8db2790f947995beb1fe06e9534717a613f780826d27f60b1131b1cddb53f65"
+      "hash": "278d29078e8caa858d9e3e1e26b4d4d46c7941435f754cf319648764638a1e64"
     },
     "https://developer.apple.com/documentation/storekit/message/reason-swift.property": {
       "file_path": "documentation/StoreKit/message/reason-swift.property.md",
-      "hash": "544a87215529fc149389c492abead264727898145d53f5fbafa61a18f9cdf156"
+      "hash": "4d96f77b1a2a3e8437cc0b45edbf858d341b8937e274c43de2bfe93e911359e7"
     },
     "https://developer.apple.com/documentation/storekit/message/reason-swift.struct": {
       "file_path": "documentation/StoreKit/message/reason-swift.struct.md",
@@ -862,7 +870,7 @@
     },
     "https://developer.apple.com/documentation/storekit/message/reason-swift.struct/priceincreaseconsent": {
       "file_path": "documentation/StoreKit/message/reason-swift.struct/priceincreaseconsent.md",
-      "hash": "942d1b98fb5ff28f647db97ff858827371fd32d310f97ec9fdaf81869c29c0cf"
+      "hash": "200557cc2f540d480931add8fc1d4e0597d798af25aff8a4ff00a9d78eb47d7c"
     },
     "https://developer.apple.com/documentation/storekit/message/reason-swift.struct/winbackoffer": {
       "file_path": "documentation/StoreKit/message/reason-swift.struct/winbackoffer.md",
@@ -882,7 +890,7 @@
     },
     "https://developer.apple.com/documentation/storekit/offering-a-subscription-across-multiple-apps": {
       "file_path": "documentation/StoreKit/offering-a-subscription-across-multiple-apps.md",
-      "hash": "49ccb46560009fef0b793e5e2cbd782bf31248fa8f2eddb96f6997831801e436"
+      "hash": "a5560aa20114a39fbbb9452df63b9f8289d296def3fb037a46b6f446c7b1898b"
     },
     "https://developer.apple.com/documentation/storekit/offering-apple-music-subscription-in-your-app": {
       "file_path": "documentation/StoreKit/offering-apple-music-subscription-in-your-app.md",
@@ -990,7 +998,7 @@
     },
     "https://developer.apple.com/documentation/storekit/product": {
       "file_path": "documentation/StoreKit/product.md",
-      "hash": "d9fc01d1f578d4dcb58097e4dcfe832a845f859d5e46c18390615297ac8e7b9c"
+      "hash": "2f6e24ee2769192e916193781280542d5a1f6d19c0cabfd26b914215efc1f3d5"
     },
     "https://developer.apple.com/documentation/storekit/product-dictionary-keys": {
       "file_path": "documentation/StoreKit/product-dictionary-keys.md",
@@ -1026,19 +1034,19 @@
     },
     "https://developer.apple.com/documentation/storekit/product/description": {
       "file_path": "documentation/StoreKit/product/description.md",
-      "hash": "54fc7d468a483fe3f9c970532db650aa30747b29571a61a8eff7abd850e062bd"
+      "hash": "891e0a1b65cc83298e19e63aa55242be4ca5cf3b484f8575dfe6dc119e6d5257"
     },
     "https://developer.apple.com/documentation/storekit/product/displayname": {
       "file_path": "documentation/StoreKit/product/displayname.md",
-      "hash": "48444182f97d4c9ab2c3f0a8ca3d8c11cdabc451b8d102bc6ae33c74a0904273"
+      "hash": "2f9da7083f064dd127c724d942be53b74ada63719d5527682c44301827c802bf"
     },
     "https://developer.apple.com/documentation/storekit/product/displayprice": {
       "file_path": "documentation/StoreKit/product/displayprice.md",
-      "hash": "a2599b13144062c8f8626d655a8cfe332d9b86e5c274c8b8a8c0dd8fa0e31c93"
+      "hash": "5ebe861a2b25fee388c69dfe375d20854694b49f1922fef0c9e0bb03eefc3666"
     },
     "https://developer.apple.com/documentation/storekit/product/id": {
       "file_path": "documentation/StoreKit/product/id.md",
-      "hash": "aa32fb2e79c5aaadefdeb3bf768c8fba3205e39d962fd7fdbcc80bc0a27b84be"
+      "hash": "e0e673b75fe3b3eb41f33d7e548747bd24d56c53135124cf38bbe6b458773e52"
     },
     "https://developer.apple.com/documentation/storekit/product/isfamilyshareable": {
       "file_path": "documentation/StoreKit/product/isfamilyshareable.md",
@@ -1050,31 +1058,31 @@
     },
     "https://developer.apple.com/documentation/storekit/product/latesttransaction": {
       "file_path": "documentation/StoreKit/product/latesttransaction.md",
-      "hash": "6ba3354e036924fffe9e1c35046a8fb3463cc1402f949fec2103001d07302641"
+      "hash": "7551be679f51a5f62ad4a66eccefca3fc1bc9b0d78db5786dd094432bbe3a584"
     },
     "https://developer.apple.com/documentation/storekit/product/price": {
       "file_path": "documentation/StoreKit/product/price.md",
-      "hash": "08f9657b8b260ec5d90c14f62d246dd7010b7b3605916e29fcdf82c86b691399"
+      "hash": "d42441a4bc435be986613bcdf80d891c6986c090cf34f61ac9c113a3dc051ffd"
     },
     "https://developer.apple.com/documentation/storekit/product/priceformatstyle": {
       "file_path": "documentation/StoreKit/product/priceformatstyle.md",
-      "hash": "62dae1fc3a5789a1e5dc7b8666e0803545edba1902e705b44a40261b20bc3f7e"
+      "hash": "2f0e1f988161e2ac0ef375fc73e001ed4335c7b75b22ec7a0289d14c3b0edce0"
     },
     "https://developer.apple.com/documentation/storekit/product/products(for:)": {
       "file_path": "documentation/StoreKit/product/products(for).md",
-      "hash": "84d6964f3682247b1301e851daff82b343d3e97954ba5d752f663832cf432bf4"
+      "hash": "a51d732faf79ca58bbb127f035de53b45dfb21ee43db5ee249b3c0be6db64db4"
     },
     "https://developer.apple.com/documentation/storekit/product/producttype": {
       "file_path": "documentation/StoreKit/product/producttype.md",
-      "hash": "b2342a8dc45a0508d1e9783daa3f855e717875b53821419fd2ba53749588a271"
+      "hash": "93e7e9030aad4c98618aabeff40db63662aa1587ddb903142693da3aff1b44cc"
     },
     "https://developer.apple.com/documentation/storekit/product/producttype/autorenewable": {
       "file_path": "documentation/StoreKit/product/producttype/autorenewable.md",
-      "hash": "f7d3222c94fab2acc68fc2088ae849d06dbe53f26bba94530dd6acae88d63828"
+      "hash": "050ece0baae6db776e28085dc50bd6305f57dae93e61e291ecbbef4251cb932f"
     },
     "https://developer.apple.com/documentation/storekit/product/producttype/consumable": {
       "file_path": "documentation/StoreKit/product/producttype/consumable.md",
-      "hash": "a93eb58b17daee00b589840bd4ba2766e886e1995dbdc11412ce02c6e6b16fc1"
+      "hash": "7a4d30b5ed0e4e5a103855927c6f7b9df00f8e7c0c30cbfab31de224ad58d66d"
     },
     "https://developer.apple.com/documentation/storekit/product/producttype/localizeddescription": {
       "file_path": "documentation/StoreKit/product/producttype/localizeddescription.md",
@@ -1082,19 +1090,19 @@
     },
     "https://developer.apple.com/documentation/storekit/product/producttype/nonconsumable": {
       "file_path": "documentation/StoreKit/product/producttype/nonconsumable.md",
-      "hash": "d4ac8dfddd851ffe9b46753b3ef52e428942364ff34296226e0c874263b0dd4d"
+      "hash": "6af6ffa5351f2bc43fbb204245bcae2e8b3a700c7cbaac1f42a418467c956f21"
     },
     "https://developer.apple.com/documentation/storekit/product/producttype/nonrenewable": {
       "file_path": "documentation/StoreKit/product/producttype/nonrenewable.md",
-      "hash": "f4f7f456fff5058efd87f882ea09872c325f483101cc2c730a2b17f4f226e055"
+      "hash": "b77dd70f1fa9e3fb93e61de27c5962513dcbc9aec60a959da48aa0ed671b31fe"
     },
     "https://developer.apple.com/documentation/storekit/product/producttype/subscriptionbundle": {
       "file_path": "documentation/StoreKit/product/producttype/subscriptionbundle.md",
-      "hash": "4ba6e386b3a35c6ae84c530ac0e21270fad3483428e0e0645f5b871f72c7c78b"
+      "hash": "08be4ef74146b9bdea08881a53d55bdc88e6bdf8b5b8f439787ac92f397ffee4"
     },
     "https://developer.apple.com/documentation/storekit/product/producttype/subscriptionsuite": {
       "file_path": "documentation/StoreKit/product/producttype/subscriptionsuite.md",
-      "hash": "bd068e91cdf3c19d7e33cfc21e92fb96271b490c52b6b69acf16d7ecf02ca762"
+      "hash": "87e38263137bc29ce27cc3355c05d88aed4978b1abfb44b7a3a3ffea1267d039"
     },
     "https://developer.apple.com/documentation/storekit/product/promotioninfo": {
       "file_path": "documentation/StoreKit/product/promotioninfo.md",
@@ -1150,7 +1158,7 @@
     },
     "https://developer.apple.com/documentation/storekit/product/purchase(confirmin:options:)-6dj6y": {
       "file_path": "documentation/StoreKit/product/purchase(confirmin,options)-6dj6y.md",
-      "hash": "866c800317fe1720f2f0b0714d0a5af10fe1dd5b1e18f1a35f9205cd573b67e2"
+      "hash": "4ead07c722bc8f98547cdb4e27e104cf02bb10143e9494ed77b0f3449f8c1a45"
     },
     "https://developer.apple.com/documentation/storekit/product/purchase(confirmin:options:)-8eai6": {
       "file_path": "documentation/StoreKit/product/purchase(confirmin,options)-8eai6.md",
@@ -1158,11 +1166,11 @@
     },
     "https://developer.apple.com/documentation/storekit/product/purchase(options:)": {
       "file_path": "documentation/StoreKit/product/purchase(options).md",
-      "hash": "40cd485fe36c652554e47623eeb6756ddacd8431b87c220bc7febe4dbcfcfa9d"
+      "hash": "cb39094817f9e4e61101aa9134c6100224e5c31e99fd51554c7dd2361c62e3a9"
     },
     "https://developer.apple.com/documentation/storekit/product/purchaseerror": {
       "file_path": "documentation/StoreKit/product/purchaseerror.md",
-      "hash": "246b51a7ecb0727a050fd75f29d115fd9669f6c6d3a11315a66ecfbfb25663ff"
+      "hash": "a133874d48f201183ffdc421976e37bd66918a460a8ae31d7b94b0c554eb16d7"
     },
     "https://developer.apple.com/documentation/storekit/product/purchaseerror/ineligibleforoffer": {
       "file_path": "documentation/StoreKit/product/purchaseerror/ineligibleforoffer.md",
@@ -1214,7 +1222,7 @@
     },
     "https://developer.apple.com/documentation/storekit/product/purchaseoption/appaccounttoken(_:)": {
       "file_path": "documentation/StoreKit/product/purchaseoption/appaccounttoken(_).md",
-      "hash": "a1dced70c89cd39c52460687b13346a841d24fb2c457871304c7fc326e83050a"
+      "hash": "42f73a5d21cb5853d74a0b0ad70849c8c26621a6332a5c5fb9652e7ceab5df46"
     },
     "https://developer.apple.com/documentation/storekit/product/purchaseoption/billingplantype(_:)": {
       "file_path": "documentation/StoreKit/product/purchaseoption/billingplantype(_).md",
@@ -1222,7 +1230,7 @@
     },
     "https://developer.apple.com/documentation/storekit/product/purchaseoption/codeoffer(referencename:)": {
       "file_path": "documentation/StoreKit/product/purchaseoption/codeoffer(referencename).md",
-      "hash": "a5f829b6e115cfbe12a02ea0345c4313d2d430e48127480910a538e94bfe0da1"
+      "hash": "7ed84b4d9bc04db57e1464c1aea019f136c236a914fde46570a6fe96a8b7a90b"
     },
     "https://developer.apple.com/documentation/storekit/product/purchaseoption/custom(key:value:)-3g3nc": {
       "file_path": "documentation/StoreKit/product/purchaseoption/custom(key,value)-3g3nc.md",
@@ -1242,7 +1250,7 @@
     },
     "https://developer.apple.com/documentation/storekit/product/purchaseoption/introductoryoffereligibility(compactjws:)": {
       "file_path": "documentation/StoreKit/product/purchaseoption/introductoryoffereligibility(compactjws).md",
-      "hash": "318652215fdeb555c1e89f673406a390ef61a13f31c5dc19974010b97b80a78f"
+      "hash": "fcdce0ce10e23306964bdb64b8c0069f81b8d3674685f2146e3ee26db0c4decb"
     },
     "https://developer.apple.com/documentation/storekit/product/purchaseoption/multiseatinvitationsheetsuppressed(_:)": {
       "file_path": "documentation/StoreKit/product/purchaseoption/multiseatinvitationsheetsuppressed(_).md",
@@ -1254,15 +1262,15 @@
     },
     "https://developer.apple.com/documentation/storekit/product/purchaseoption/promotionaloffer(_:compactjws:)": {
       "file_path": "documentation/StoreKit/product/purchaseoption/promotionaloffer(_,compactjws).md",
-      "hash": "d94cac6dd1ba2dbac8c352b3a7479fb2dd37ee811056e6bf9d36ff270ad9e5a4"
+      "hash": "d69d0e4217f79742e7ab0853742cd2ea4c7676a7cdf15c0cfe0673598b7818a4"
     },
     "https://developer.apple.com/documentation/storekit/product/purchaseoption/promotionaloffer(id:)": {
       "file_path": "documentation/StoreKit/product/purchaseoption/promotionaloffer(id).md",
-      "hash": "ab58243f1b2a99020bc199071f215e06621174b4850b324833395f8ee18f1502"
+      "hash": "525c4161b7ac66b29c359ca6523010841af241ad1bf80e773593ce20ef719e04"
     },
     "https://developer.apple.com/documentation/storekit/product/purchaseoption/promotionaloffer(offerid:keyid:nonce:signature:timestamp:)": {
       "file_path": "documentation/StoreKit/product/purchaseoption/promotionaloffer(offerid,keyid,nonce,signature,timestamp).md",
-      "hash": "b9e069db2339981566e13210d83583c680fe2d2b5a06de5fe68a4f1bafd38bba"
+      "hash": "52ac9ff76b1bee3b88858bfedbb2aaf80a8bdef0b3db0daed1ed486a06034eea"
     },
     "https://developer.apple.com/documentation/storekit/product/purchaseoption/promotionaloffer(offerid:signature:)": {
       "file_path": "documentation/StoreKit/product/purchaseoption/promotionaloffer(offerid,signature).md",
@@ -1302,15 +1310,15 @@
     },
     "https://developer.apple.com/documentation/storekit/product/purchaseresult": {
       "file_path": "documentation/StoreKit/product/purchaseresult.md",
-      "hash": "d374edfdd33d6c10dd63e91f8409415590df0ef55951498bc4c1cfcb7e5e715a"
+      "hash": "9098d612f9a4ebd1d9cd7d360e7a9a139c4854ce96517fac4be152f5fb42f649"
     },
     "https://developer.apple.com/documentation/storekit/product/purchaseresult/pending": {
       "file_path": "documentation/StoreKit/product/purchaseresult/pending.md",
-      "hash": "5e5f435fdfa95fea230b1187c42e4d4d5a026b4ab50f83d7ba002e104abbc3b6"
+      "hash": "524dc831c9029d52f278ca675e98bebab839c8df2fe9987661d8b679c0742deb"
     },
     "https://developer.apple.com/documentation/storekit/product/purchaseresult/success(_:)": {
       "file_path": "documentation/StoreKit/product/purchaseresult/success(_).md",
-      "hash": "80958540228b6e1977034906a561fd2f590b7b555c09e325dd7d83021b39381f"
+      "hash": "6d2ecd83959206e74c2ee08ff5f9a1a6b0778f1b035329a5a032e369a7b2fefe"
     },
     "https://developer.apple.com/documentation/storekit/product/purchaseresult/usercancelled": {
       "file_path": "documentation/StoreKit/product/purchaseresult/usercancelled.md",
@@ -1318,11 +1326,11 @@
     },
     "https://developer.apple.com/documentation/storekit/product/subscription": {
       "file_path": "documentation/StoreKit/product/subscription.md",
-      "hash": "c3b033bba2ed7486b9a16fc14dc3d9c6a8337bc2f72b442c692d4e750eac099e"
+      "hash": "0f161d254096e9f9e932aa6e14587876267524951be907c1ec768ba47bb8d6bd"
     },
     "https://developer.apple.com/documentation/storekit/product/subscriptioninfo": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo.md",
-      "hash": "4d28e38eca1f8f294e20d30e807dc9c6af0b1be242b47cace3088f26b18e7c49"
+      "hash": "a9742b37b46aa04a97219a6a388bb4d02cb6b8eaa23c78cb80c8bb1e1b29fc93"
     },
     "https://developer.apple.com/documentation/storekit/product/subscriptioninfo/billinginfo": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/billinginfo.md",
@@ -1358,47 +1366,47 @@
     },
     "https://developer.apple.com/documentation/storekit/product/subscriptioninfo/bundledsubscription": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/bundledsubscription.md",
-      "hash": "84fde333fb2c593240caf2650576ae1e97ebb92f378c6f893a2380672f348811"
+      "hash": "030de5138ddca894acbd65419cdffcf7be0902f707c9d75a2f47f3d8828d3dd4"
     },
     "https://developer.apple.com/documentation/storekit/product/subscriptioninfo/bundledsubscription/description": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/bundledsubscription/description.md",
-      "hash": "dda67c4b79020d219090b6c2c612247275f76e97bd5fa252831e3759b9fdbbad"
+      "hash": "5c05dcbda6081de3bb6b0b6d2f2099182d41adbbb53a9b639c95c676f11948b1"
     },
     "https://developer.apple.com/documentation/storekit/product/subscriptioninfo/bundledsubscription/displayname": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/bundledsubscription/displayname.md",
-      "hash": "513956a88e1fa7db1bebe0655d1830d82e0ec6c04b26fc89669ba8d9ed78d974"
+      "hash": "31d32c3057b804bf7e2d04effd71bde50bf92b9bef31b1e419de007f8aebbe44"
     },
     "https://developer.apple.com/documentation/storekit/product/subscriptioninfo/bundledsubscription/displayprice": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/bundledsubscription/displayprice.md",
-      "hash": "c0377fd50d4f2b5b8711126d5d6ac8d76e77cc30cc0fe5b320fe2d61ed066679"
+      "hash": "4b94b7c57311c1b4e9f2509a8517493e8151c7e3f2a5eaf0796e63f17e60f384"
     },
     "https://developer.apple.com/documentation/storekit/product/subscriptioninfo/bundledsubscription/id": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/bundledsubscription/id.md",
-      "hash": "3e3116d6b2b9a84b236e5b8ff5590be310076374eee4fbd0cf07ddc2043c663f"
+      "hash": "7ff46d6ab7e7b1d7e4a18cef771d30b700798e7c23599d112a6f70484f1732af"
     },
     "https://developer.apple.com/documentation/storekit/product/subscriptioninfo/bundledsubscription/isfamilyshareable": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/bundledsubscription/isfamilyshareable.md",
-      "hash": "6d60beb00d82ee1275ce921c8b0750b0efa9558510a56f3338e8c34b6a6064a4"
+      "hash": "3177c32d921d9ed78dd0a71c6b73f750220b29c6776f73c11c0d9a144fda693f"
     },
     "https://developer.apple.com/documentation/storekit/product/subscriptioninfo/bundledsubscription/price": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/bundledsubscription/price.md",
-      "hash": "a8a7b0cee44da1ef5c145d77e802aea0e0b1982cc137d4140645742a51a0fa0e"
+      "hash": "d3a4c5a9da928290424f920f9ed6c32af931c7f8027ecdfaf32c03ea0fa82db3"
     },
     "https://developer.apple.com/documentation/storekit/product/subscriptioninfo/bundledsubscription/subscriptiongroupdisplayname": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/bundledsubscription/subscriptiongroupdisplayname.md",
-      "hash": "dbc187adb483a286c9a4626eaf27dea6fe9f9b7e276db01a27f026cc9f4a3b95"
+      "hash": "e2bc7457cc1d0d0f575b38653e4f6e7b4e8472c6a92b8e68b2acf6149c66a743"
     },
     "https://developer.apple.com/documentation/storekit/product/subscriptioninfo/bundledsubscription/subscriptiongroupid": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/bundledsubscription/subscriptiongroupid.md",
-      "hash": "3771392f6105199532967df7e31dd0e6bd6373c9012c044b501ee57422a33dfd"
+      "hash": "1fa2a3ba1d248860553e9ca4d30dc022359b6910e7d2bad812c55607a4fdcc05"
     },
     "https://developer.apple.com/documentation/storekit/product/subscriptioninfo/bundledsubscription/subscriptiongrouplevel": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/bundledsubscription/subscriptiongrouplevel.md",
-      "hash": "b99778d743390994c0336ac9014e4131de1bd2ff8c68040fced9b7980dbfbd13"
+      "hash": "df408b6dcbb972a9792df6dbfba5da5f1111cd196c63f4549412b016072fd84f"
     },
     "https://developer.apple.com/documentation/storekit/product/subscriptioninfo/bundledsubscriptions": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/bundledsubscriptions.md",
-      "hash": "0d1c793d76abd616375eb5dcd0f205acf181c2ae9276b62fa52f17ffffe28c9c"
+      "hash": "7ef36988c8ec00a80ab4969c5022ba508d1c3278b1d3eff9d86f02ebc7368cdd"
     },
     "https://developer.apple.com/documentation/storekit/product/subscriptioninfo/commitmentinfo": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/commitmentinfo.md",
@@ -1426,15 +1434,15 @@
     },
     "https://developer.apple.com/documentation/storekit/product/subscriptioninfo/introductoryoffer": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/introductoryoffer.md",
-      "hash": "cec77fd8245eaf312e1727e4275e227c15c99b5eb779fce7ef5180db9a7ba83d"
+      "hash": "cb9107a1c07b9b270f75ebacc21b896cdae953848551bbabd97687804ea2dfa5"
     },
     "https://developer.apple.com/documentation/storekit/product/subscriptioninfo/iseligibleforintrooffer": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/iseligibleforintrooffer.md",
-      "hash": "3e6395455d2ad1bc5565914816492efceffaaec0ab1a416fb62ed1e63e1f2177"
+      "hash": "0998b980338b9bd5a3791fc673960170cd1f7d57e00b345220386ee38ee79c0a"
     },
     "https://developer.apple.com/documentation/storekit/product/subscriptioninfo/iseligibleforintrooffer(for:)": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/iseligibleforintrooffer(for).md",
-      "hash": "1ee2c29a1917aaac6b1c5ef0184ba4fb07a068ae2d25731fe0e0118d16012c23"
+      "hash": "2259909272a8e76802871dd85de3b9f5cca85f17b8265cb1a8edddfde2b067a3"
     },
     "https://developer.apple.com/documentation/storekit/product/subscriptioninfo/multiseatdatasharingconsenteligibility": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/multiseatdatasharingconsenteligibility.md",
@@ -1570,7 +1578,7 @@
     },
     "https://developer.apple.com/documentation/storekit/product/subscriptioninfo/renewalinfo": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalinfo.md",
-      "hash": "7a3d6d7c221d06c6ac2b10aa3c0f30857c7ecd5811937ab6f4094d07dfa941c5"
+      "hash": "4e340d8a5073bf6753be0c47b0d4d10c81f70c7c4a103d6efd857f2221ec3a07"
     },
     "https://developer.apple.com/documentation/storekit/product/subscriptioninfo/renewalinfo/advancedcommerceinfo-swift.property": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalinfo/advancedcommerceinfo-swift.property.md",
@@ -1666,19 +1674,19 @@
     },
     "https://developer.apple.com/documentation/storekit/product/subscriptioninfo/renewalinfo/autorenewpreference": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalinfo/autorenewpreference.md",
-      "hash": "44742170973c1445922665a9d5d3ffdf511912f05a498b5467490a45de5a8dc9"
+      "hash": "48816e526d9a57f8093bd65f1c8c158be748d2c4a510c78b01503b03e4ae1074"
     },
     "https://developer.apple.com/documentation/storekit/product/subscriptioninfo/renewalinfo/bundleoriginaltransactionid": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalinfo/bundleoriginaltransactionid.md",
-      "hash": "1a2087e621734e60878a9f85c66e88a5f38bdb0a1a7479d1ecf0476a27100472"
+      "hash": "b0052178a915f1a4e7e74a023cb01ef4e9640c18f03f6c2ee52f2a02fe6aff76"
     },
     "https://developer.apple.com/documentation/storekit/product/subscriptioninfo/renewalinfo/bundleproductid": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalinfo/bundleproductid.md",
-      "hash": "0927e675a6c4cbbebbf1224407461e90d3ecc0d15193ae3403ac5469acd27146"
+      "hash": "3c1c836a6a2cbcfc77136c4ac3cd2e8e098e1df557c16f48809342ba10ef446e"
     },
     "https://developer.apple.com/documentation/storekit/product/subscriptioninfo/renewalinfo/bundlesubscriptiongroupid": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalinfo/bundlesubscriptiongroupid.md",
-      "hash": "74a5b7f00967a8a8808e94b313e1f77488858cf7d25d7bcbed344f6c5821cdea"
+      "hash": "dda83c44ca87a36b46ed2a74ecc74c53079c5a0e83d5c3b975bf18270dd18c68"
     },
     "https://developer.apple.com/documentation/storekit/product/subscriptioninfo/renewalinfo/commitmentinfo-swift.property": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalinfo/commitmentinfo-swift.property.md",
@@ -1742,23 +1750,23 @@
     },
     "https://developer.apple.com/documentation/storekit/product/subscriptioninfo/renewalinfo/expirationreason-swift.property": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalinfo/expirationreason-swift.property.md",
-      "hash": "18ca06828c7159fdfd8fa4e0696446ac771ed171b3216f92161c2f385051c193"
+      "hash": "5c735319e1b9078d0528f68d54b30832e889a011b8d58be097d4e4566b594078"
     },
     "https://developer.apple.com/documentation/storekit/product/subscriptioninfo/renewalinfo/expirationreason-swift.struct": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalinfo/expirationreason-swift.struct.md",
-      "hash": "26e44b54ca0b92ae6a4788a54f44deae0f28f18e280da9c5cf2c0ef2dc3905a6"
+      "hash": "676eea7a199a45d597a83d09afb692408c378383a896f8badf998d2ce8e62d0e"
     },
     "https://developer.apple.com/documentation/storekit/product/subscriptioninfo/renewalinfo/expirationreason-swift.struct/autorenewdisabled": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalinfo/expirationreason-swift.struct/autorenewdisabled.md",
-      "hash": "a68c32b88cdf677604a79c8f5bfd3904340dd4a2e9eab216dceeea0208abfbc5"
+      "hash": "164055188bea795119a1eaeb7c497b8136ea6246f38cd1a7c26b63111dc4535a"
     },
     "https://developer.apple.com/documentation/storekit/product/subscriptioninfo/renewalinfo/expirationreason-swift.struct/billingerror": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalinfo/expirationreason-swift.struct/billingerror.md",
-      "hash": "5254ad51e8c70744e0b13b45f70d391f7564bd733d208d456b235d6676fb1b15"
+      "hash": "1b69e5597a03f6a0ab1cdd6351c9f14db073045d5383de8e709f5b4d757b2e7e"
     },
     "https://developer.apple.com/documentation/storekit/product/subscriptioninfo/renewalinfo/expirationreason-swift.struct/didnotconsenttopriceincrease": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalinfo/expirationreason-swift.struct/didnotconsenttopriceincrease.md",
-      "hash": "f2b28c955268428e8d4ec022d65c3984062b59e2cc7b8d6c51360dec22ba706d"
+      "hash": "106600c56d1434a22ee668246c045d5b60b8262ebb44025c72f6629e9ad81174"
     },
     "https://developer.apple.com/documentation/storekit/product/subscriptioninfo/renewalinfo/expirationreason-swift.struct/localizeddescription": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalinfo/expirationreason-swift.struct/localizeddescription.md",
@@ -1766,23 +1774,23 @@
     },
     "https://developer.apple.com/documentation/storekit/product/subscriptioninfo/renewalinfo/expirationreason-swift.struct/productunavailable": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalinfo/expirationreason-swift.struct/productunavailable.md",
-      "hash": "a0b7dd5e28a7e350d419eb7cc8db4826b967deb60194cd2af0391c9c37133ccd"
+      "hash": "3e3703d83ace6b1a7a6d1a457edd45c3e07e6ff5089807d841e44f7b64f9a16c"
     },
     "https://developer.apple.com/documentation/storekit/product/subscriptioninfo/renewalinfo/expirationreason-swift.struct/unbundled": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalinfo/expirationreason-swift.struct/unbundled.md",
-      "hash": "ee39c57cf3c07c05556ebbd832ec8df84c4d8f95ceb52c21b870745395044109"
+      "hash": "b97c0be9fb005dd4cd2e55200809a0901feaf43c43f2ffeb8bbdb99bf3dd5195"
     },
     "https://developer.apple.com/documentation/storekit/product/subscriptioninfo/renewalinfo/expirationreason-swift.struct/unknown": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalinfo/expirationreason-swift.struct/unknown.md",
-      "hash": "fbe120b15c27461c999895db9670bcfce8f2a22a90f07456405d395ef1c9a4ba"
+      "hash": "2d771b696cd69fb13337e38c68004b4be227b12efb0f9644d2b5f1adab8d8a56"
     },
     "https://developer.apple.com/documentation/storekit/product/subscriptioninfo/renewalinfo/graceperiodexpirationdate": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalinfo/graceperiodexpirationdate.md",
-      "hash": "e577c0dd49a6e078ab5f7588ba9b7fc6237f9c85d4494c7553364bc8852c1d3e"
+      "hash": "faa43b41c21a79a39ad6570e20f8aa5ef0449a01c8580ed331a98de73e02e71c"
     },
     "https://developer.apple.com/documentation/storekit/product/subscriptioninfo/renewalinfo/isinbillingretry": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalinfo/isinbillingretry.md",
-      "hash": "d8d93e47de573c5dc05f221c69b3f3b10370f7280241cef1512c87d908ab6f5a"
+      "hash": "062cf89f7a01090a7e7a52f4c6a079420856c66ec3d847d9d05d5967dc5f191c"
     },
     "https://developer.apple.com/documentation/storekit/product/subscriptioninfo/renewalinfo/jsonrepresentation": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalinfo/jsonrepresentation.md",
@@ -1830,7 +1838,7 @@
     },
     "https://developer.apple.com/documentation/storekit/product/subscriptioninfo/renewalinfo/priceincreasestatus-swift.enum/agreed": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalinfo/priceincreasestatus-swift.enum/agreed.md",
-      "hash": "3ef04084430989f327060c44c66f842361cf52992f161f2ee21c961f8538d40a"
+      "hash": "d0eab7ea2780823ca2c95d7eb1e53972661f24b725233706a3b7f81c4d1c214d"
     },
     "https://developer.apple.com/documentation/storekit/product/subscriptioninfo/renewalinfo/priceincreasestatus-swift.enum/localizeddescription": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalinfo/priceincreasestatus-swift.enum/localizeddescription.md",
@@ -1838,15 +1846,15 @@
     },
     "https://developer.apple.com/documentation/storekit/product/subscriptioninfo/renewalinfo/priceincreasestatus-swift.enum/noincreasepending": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalinfo/priceincreasestatus-swift.enum/noincreasepending.md",
-      "hash": "8f5e29e5a7c8f94c5fefe67399163b3ec5e99b87c9ac253b89bfa897919d8b9b"
+      "hash": "5b39429411cd725c5c314f17c10d19bf316999d49530c44532378d2c8ac7530c"
     },
     "https://developer.apple.com/documentation/storekit/product/subscriptioninfo/renewalinfo/priceincreasestatus-swift.enum/pending": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalinfo/priceincreasestatus-swift.enum/pending.md",
-      "hash": "b86c032203940fb4053585505f907e6f2a624379f1138608470e49cb8f7eb254"
+      "hash": "441b45528a79a0c96d8c822ed083cbee552a64e5e2e9d72507c12e4458adf630"
     },
     "https://developer.apple.com/documentation/storekit/product/subscriptioninfo/renewalinfo/priceincreasestatus-swift.property": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalinfo/priceincreasestatus-swift.property.md",
-      "hash": "88ebe0faafb15effb5b31a551cc0cf92b9a6bce3bb3b1021637cf3e7984e2b96"
+      "hash": "5de00ec927b84a619fdedf4b30315eaaf172e505cd67af7bcc1eb806021b9d5c"
     },
     "https://developer.apple.com/documentation/storekit/product/subscriptioninfo/renewalinfo/recentsubscriptionstartdate": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalinfo/recentsubscriptionstartdate.md",
@@ -1862,7 +1870,7 @@
     },
     "https://developer.apple.com/documentation/storekit/product/subscriptioninfo/renewalinfo/renewalprice": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalinfo/renewalprice.md",
-      "hash": "d4c14521489d49ba486e7d658e4bae348ff264f2a946ed867600a59b1130aa86"
+      "hash": "2a22ae9904fd87f619e3746df76ecc5c698fa74e7992a046f6489d0b0202e135"
     },
     "https://developer.apple.com/documentation/storekit/product/subscriptioninfo/renewalinfo/renewalquantity": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalinfo/renewalquantity.md",
@@ -1874,55 +1882,55 @@
     },
     "https://developer.apple.com/documentation/storekit/product/subscriptioninfo/renewalinfo/willautorenew": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalinfo/willautorenew.md",
-      "hash": "14c8ddd0b5f47b90ab64620fbfd72bad43dec2754101f45ee60460cb0445ae79"
+      "hash": "23690a661a702174fee06c462f14f02521588b35b97b25b8a601875af3714cbc"
     },
     "https://developer.apple.com/documentation/storekit/product/subscriptioninfo/renewalinfo/willunbundle": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalinfo/willunbundle.md",
-      "hash": "1b56d69344caf0c1c281f1f09a1d3cd00d78b74aa0c331951ad3fd3b8114900c"
+      "hash": "3575c594c68e96a86e033dd5af532013f7ff61c1a1ce1238f2933f4574ba1a12"
     },
     "https://developer.apple.com/documentation/storekit/product/subscriptioninfo/renewalstate": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalstate.md",
-      "hash": "70e17bdb14021b82d46afbd2696a5dad197745ad0538943d274f2fa11488f8ba"
+      "hash": "b6cb9394d0b567fc2bbd26b4623b563cc9c07a62671d40230d0cd217f2ad42d9"
     },
     "https://developer.apple.com/documentation/storekit/product/subscriptioninfo/renewalstate/expired": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalstate/expired.md",
-      "hash": "795d1937c9440e547a52c08308aa2d155bdaa5223fb243caf0b6b204c4908554"
+      "hash": "7a592d993aa628847e20a6bd00557365b023034915b1bb4e09c92e75869eab05"
     },
     "https://developer.apple.com/documentation/storekit/product/subscriptioninfo/renewalstate/inbillingretryperiod": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalstate/inbillingretryperiod.md",
-      "hash": "8b8a8414caf83b51bdde69faf0c1fe97c52ae1920544dab3f2b18138aa7d44b3"
+      "hash": "0947ba867ddd8b5d6e874c07ddc174f4114dbffdf96956f2b575693544f9a336"
     },
     "https://developer.apple.com/documentation/storekit/product/subscriptioninfo/renewalstate/ingraceperiod": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalstate/ingraceperiod.md",
-      "hash": "c430e5dbaca0f961ee2175e0cd3c368b08cb195c162fdb27a9f0c421ffead5b7"
+      "hash": "7ed0f5cccbb08c1609b8a709524f3b6f0a15209a7cc7af5b4d3bae36c1a1191a"
     },
     "https://developer.apple.com/documentation/storekit/product/subscriptioninfo/renewalstate/localizeddescription": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalstate/localizeddescription.md",
-      "hash": "0068f53a0ee37fdde95dbed98a4d499c52c6efd2542ec3bfba85d56168a0db0e"
+      "hash": "9e7fae15234bdd359e996280b73149c262f8c960a9d102ced9d623f5ab94b8b7"
     },
     "https://developer.apple.com/documentation/storekit/product/subscriptioninfo/renewalstate/revoked": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalstate/revoked.md",
-      "hash": "f8a8a8c3f026589c160ef4d021c2c7954ac4cfc880bd8ad32c28c0475d0ccb76"
+      "hash": "a52469e87831a534ab8d4c97ffce0470eefbf3913e46f66289725d7b7f9a99ff"
     },
     "https://developer.apple.com/documentation/storekit/product/subscriptioninfo/renewalstate/subscribed": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalstate/subscribed.md",
-      "hash": "bd150450091e6b3dbd806b506056f542b5aee436949ee4b53c8af4fb53103d19"
+      "hash": "bdfda29d77dc092a0c550426a516bcc8acd13851c7f37e8cc729ce919b300f75"
     },
     "https://developer.apple.com/documentation/storekit/product/subscriptioninfo/status(for:)": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/status(for).md",
-      "hash": "770ea16e46cc159fc44ac49857ccddb926e78ae2780b6aa29803588df88ef471"
+      "hash": "87c63ca6c1e2416c7dd23e6ec408c2db87cc99e9f822b4044fbc456aa62694b4"
     },
     "https://developer.apple.com/documentation/storekit/product/subscriptioninfo/status(transactionid:)": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/status(transactionid).md",
-      "hash": "91e0d9f29c4cf404d8bc0409b175a4831dd8a3508b7b7a3e5f8aceac9f3d7b64"
+      "hash": "c0d7d88560d587b2d0646105bfc6c86b4e4d30793e7b6b88a3244f65ee53b9da"
     },
     "https://developer.apple.com/documentation/storekit/product/subscriptioninfo/status-swift.property": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/status-swift.property.md",
-      "hash": "0673e7b4951c4f0b7b1138f971703cfca9b76f0cf10361ce1246593c22951dd3"
+      "hash": "b9f1c25d95253072e4f778ca5e229cdca3ff45cbc43a8d45538e1f1d9b9101ca"
     },
     "https://developer.apple.com/documentation/storekit/product/subscriptioninfo/status-swift.struct": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/status-swift.struct.md",
-      "hash": "771edd71d2dda8918c05e13c4971e9010937233d3496575a46ed68c446097f06"
+      "hash": "47989b7cde57d60f74ecd8ee403a2e0cffa72918d5fbd8618c9027caf77b5e05"
     },
     "https://developer.apple.com/documentation/storekit/product/subscriptioninfo/status-swift.struct/all": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/status-swift.struct/all.md",
@@ -1930,11 +1938,11 @@
     },
     "https://developer.apple.com/documentation/storekit/product/subscriptioninfo/status-swift.struct/renewalinfo": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/status-swift.struct/renewalinfo.md",
-      "hash": "63dd3e6fbf4ca1f6ad23c48f74f39a88450cf2ccec9f7493940435114034a9a5"
+      "hash": "1c11de528451201a305736969d2d9793cd1a5900b4be60b53f63f8c134a43392"
     },
     "https://developer.apple.com/documentation/storekit/product/subscriptioninfo/status-swift.struct/state": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/status-swift.struct/state.md",
-      "hash": "4590a1178f45e6f89c31ebb419975df9c5f342e54615e5e9398dc6bc826f3725"
+      "hash": "06502c925556fc6fc27390defb94a0f0fb0c856c707a288da6ef03904abf7e36"
     },
     "https://developer.apple.com/documentation/storekit/product/subscriptioninfo/status-swift.struct/statuses": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/status-swift.struct/statuses.md",
@@ -1942,19 +1950,19 @@
     },
     "https://developer.apple.com/documentation/storekit/product/subscriptioninfo/status-swift.struct/transaction": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/status-swift.struct/transaction.md",
-      "hash": "c23ab72b8c31606631c7a1c389f2e44ff5f94d3ade6b8a4d59117247b3d529a8"
+      "hash": "b0ec0bfc82cedbde0455ac883083f1f6a5db2dbccf9d83063e5750d83d73ebfa"
     },
     "https://developer.apple.com/documentation/storekit/product/subscriptioninfo/status-swift.struct/updates": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/status-swift.struct/updates.md",
-      "hash": "e7c8c9a566a4abae0ec1195fd587c9dd8364a5641f10ae1a2762128448193567"
+      "hash": "45c5e15880b622dd675c04b1125c0d0030ade0a9b3810cfd80fdb73642c0de71"
     },
     "https://developer.apple.com/documentation/storekit/product/subscriptioninfo/subscriptiongroupid": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/subscriptiongroupid.md",
-      "hash": "96aa0aa41a8873fd326ed8756643d6ff07432616d0622bd6410371774fa2ad4d"
+      "hash": "96080cc399ded15dc3b446bce92e8d940fea413981339c8d90fb65cfa9290728"
     },
     "https://developer.apple.com/documentation/storekit/product/subscriptioninfo/subscriptionperiod": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/subscriptionperiod.md",
-      "hash": "1f22a54fc76b0c49840f18af6d48a5017ca1a1b0f4beb939b71c9ad22649f12d"
+      "hash": "16125d449f97a0e8a711d46355f18f9a12e2cbee1869e7bc8b34ce6108ba8b6c"
     },
     "https://developer.apple.com/documentation/storekit/product/subscriptioninfo/winbackoffers": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/winbackoffers.md",
@@ -1962,7 +1970,7 @@
     },
     "https://developer.apple.com/documentation/storekit/product/subscriptionoffer": {
       "file_path": "documentation/StoreKit/product/subscriptionoffer.md",
-      "hash": "a33be8dd7699f70bcc1155691a938d19bf6e4b24a11df83217aabe5178d74e12"
+      "hash": "95810db6fb776855fdec602ae3391bbc70a5bc8004675d3532780f2ebec4ec24"
     },
     "https://developer.apple.com/documentation/storekit/product/subscriptionoffer/displayprice": {
       "file_path": "documentation/StoreKit/product/subscriptionoffer/displayprice.md",
@@ -2210,7 +2218,7 @@
     },
     "https://developer.apple.com/documentation/storekit/product/type": {
       "file_path": "documentation/StoreKit/product/type.md",
-      "hash": "e10fa862ed59e973947630cac8b7a8b280e3f7c222c112369d279f8fee4fc2d6"
+      "hash": "c9aaadcfa60b7429fb2135f5a96fdbc86170f3a859708118f7abea13506eff92"
     },
     "https://developer.apple.com/documentation/storekit/producticonphase": {
       "file_path": "documentation/StoreKit/producticonphase.md",
@@ -4238,7 +4246,7 @@
     },
     "https://developer.apple.com/documentation/storekit/storekit-views": {
       "file_path": "documentation/StoreKit/storekit-views.md",
-      "hash": "ec08dbb2937aab5c00d2341c539a7a2a17c3e58afdd018cff0f02fcb4017d9ee"
+      "hash": "f370ef11395e328f2a872bf714f1a58d7a1eedfefe6945bcf94ac0ce2f514aaf"
     },
     "https://developer.apple.com/documentation/storekit/storekitbundle": {
       "file_path": "documentation/StoreKit/storekitbundle.md",
@@ -4246,7 +4254,7 @@
     },
     "https://developer.apple.com/documentation/storekit/storekiterror": {
       "file_path": "documentation/StoreKit/storekiterror.md",
-      "hash": "f6b836e7a06915772782ada5a8fe31a9065b4bc5e34ca9a8127fe408774e4af0"
+      "hash": "8633a7c7c2099d299561a4e15947081f425fcd46a780fd1f8970312216fa3c15"
     },
     "https://developer.apple.com/documentation/storekit/storekiterror/invalidpresentationcontext": {
       "file_path": "documentation/StoreKit/storekiterror/invalidpresentationcontext.md",
@@ -5084,9 +5092,21 @@
       "file_path": "documentation/StoreKit/testing-a-product-request.md",
       "hash": "c6a1420180ceb063848b0566589d97c5e8edce8565bba9888a69a75efb69714d"
     },
+    "https://developer.apple.com/documentation/storekit/testing-a-promotional-offer-in-xcode": {
+      "file_path": "documentation/StoreKit/testing-a-promotional-offer-in-xcode.md",
+      "hash": "f4215fe5c1e583e4c6bb1b86ccd5bf0b69b4cae337d78bf8045200dc84873cd1"
+    },
+    "https://developer.apple.com/documentation/storekit/testing-a-subscription-bundle-or-suite-in-xcode": {
+      "file_path": "documentation/StoreKit/testing-a-subscription-bundle-or-suite-in-xcode.md",
+      "hash": "234b7484be5c28fdab870acf12464f38232b5bcf96da5c3cf5cde4e6cfc6676f"
+    },
     "https://developer.apple.com/documentation/storekit/testing-a-successful-transaction": {
       "file_path": "documentation/StoreKit/testing-a-successful-transaction.md",
       "hash": "5195b78bab918c7eef2e5b8a78622e0d6777b797204cf667edee2ec13859103e"
+    },
+    "https://developer.apple.com/documentation/storekit/testing-a-volume-purchase-in-xcode": {
+      "file_path": "documentation/StoreKit/testing-a-volume-purchase-in-xcode.md",
+      "hash": "3ec3079b478edc21c2cdafd4a3f2072c79829220b53af669f74565190ed1314a"
     },
     "https://developer.apple.com/documentation/storekit/testing-ad-attributions-with-a-downloaded-profile": {
       "file_path": "documentation/StoreKit/testing-ad-attributions-with-a-downloaded-profile.md",
@@ -5104,6 +5124,18 @@
       "file_path": "documentation/StoreKit/testing-an-interrupted-purchase.md",
       "hash": "58c5e5dfc3e3a844c45713cc22f941423e2597eb8faf07dd353fa5acf12eb2e6"
     },
+    "https://developer.apple.com/documentation/storekit/testing-an-interrupted-purchase-in-xcode": {
+      "file_path": "documentation/StoreKit/testing-an-interrupted-purchase-in-xcode.md",
+      "hash": "ffcbfcb045fa5d9912669769588021d798135a983327525cfb31df2df8da6598"
+    },
+    "https://developer.apple.com/documentation/storekit/testing-an-introductory-offer-in-xcode": {
+      "file_path": "documentation/StoreKit/testing-an-introductory-offer-in-xcode.md",
+      "hash": "4bee375e606ab558d72df0a4e7e62ca7d04f0993917bcac812f9df3fed863137"
+    },
+    "https://developer.apple.com/documentation/storekit/testing-an-offer-code-in-xcode": {
+      "file_path": "documentation/StoreKit/testing-an-offer-code-in-xcode.md",
+      "hash": "b9c404dc34ea20d92445d8ed3df8836c597f32eb36f0d585c4fd979feea73530"
+    },
     "https://developer.apple.com/documentation/storekit/testing-app-store-server-notifications": {
       "file_path": "documentation/StoreKit/testing-app-store-server-notifications.md",
       "hash": "6e74679ba560566c330ac02462f9886af40588707e272843ce8fbb9628416fc1"
@@ -5114,11 +5146,15 @@
     },
     "https://developer.apple.com/documentation/storekit/testing-ask-to-buy-in-xcode": {
       "file_path": "documentation/StoreKit/testing-ask-to-buy-in-xcode.md",
-      "hash": "b8ee5d65587c1fb78c86c213d7547ef04e143a3d0c1e2aec799411f4d31f8c16"
+      "hash": "aa2d9594986d1f2e9c8ef540b36524a0c9178c381514c54964f592fd19f5e9e7"
     },
     "https://developer.apple.com/documentation/storekit/testing-at-all-stages-of-development-with-xcode-and-the-sandbox": {
       "file_path": "documentation/StoreKit/testing-at-all-stages-of-development-with-xcode-and-the-sandbox.md",
-      "hash": "b8bf3172a4ee08e30cd9b00e6d2aa7bb6a147944e5be223bb110ebbb30cb54aa"
+      "hash": "9979b55d89bcd1126cdf861d0dc7002d5ab065b8d5b6c0010cfb6f2a974bfbc7"
+    },
+    "https://developer.apple.com/documentation/storekit/testing-billing-retry-and-grace-periods-in-xcode": {
+      "file_path": "documentation/StoreKit/testing-billing-retry-and-grace-periods-in-xcode.md",
+      "hash": "26f04c805c3372bad0c9523b517d9c15ab00bb20fc1a2c98bf21f10e44918a89"
     },
     "https://developer.apple.com/documentation/storekit/testing-complete-transactions": {
       "file_path": "documentation/StoreKit/testing-complete-transactions.md",
@@ -5142,11 +5178,15 @@
     },
     "https://developer.apple.com/documentation/storekit/testing-in-app-purchases-in-xcode": {
       "file_path": "documentation/StoreKit/testing-in-app-purchases-in-xcode.md",
-      "hash": "56862644c369a8fc5809e09819e87404673296c1d4891f99d4c8ac515e93fc17"
+      "hash": "fa4f0b71acc1573981c862c74ba02d0c266fb18b60e0e369ebfcde20082fa0b0"
     },
     "https://developer.apple.com/documentation/storekit/testing-in-app-purchases-with-sandbox": {
       "file_path": "documentation/StoreKit/testing-in-app-purchases-with-sandbox.md",
-      "hash": "05272e06bcf2394d3837484c242ad92c03d87cafbda3cce3b03d53e55f050fa3"
+      "hash": "2e84a4b9ea6be85325ae4c682f01261089fb8536d8b43792c281b9319e6dfd92"
+    },
+    "https://developer.apple.com/documentation/storekit/testing-in-app-purchases-with-storekit-testing-in-xcode": {
+      "file_path": "documentation/StoreKit/testing-in-app-purchases-with-storekit-testing-in-xcode.md",
+      "hash": "81285771423a74b1881d58625df6a004855948282e9910e30c4d0f8f59d526eb"
     },
     "https://developer.apple.com/documentation/storekit/testing-introductory-offers": {
       "file_path": "documentation/StoreKit/testing-introductory-offers.md",
@@ -5156,9 +5196,17 @@
       "file_path": "documentation/StoreKit/testing-invalid-product-identifier-handling.md",
       "hash": "3ff28441e6e4a42b6c49a1271ddd77e1303a8db8e6ddfc45334cb61a3a4ab3f1"
     },
+    "https://developer.apple.com/documentation/storekit/testing-managing-subscriptions-in-xcode": {
+      "file_path": "documentation/StoreKit/testing-managing-subscriptions-in-xcode.md",
+      "hash": "dab59904aaab891ea0d16466455b160e5a3dd9c77035771a15526b28d4d217e3"
+    },
     "https://developer.apple.com/documentation/storekit/testing-multiseat-subscriptions": {
       "file_path": "documentation/StoreKit/testing-multiseat-subscriptions.md",
       "hash": "79e10982e9cc350b45f9361831d70808c498e19c12cfacae8ea00db392e5e471"
+    },
+    "https://developer.apple.com/documentation/storekit/testing-price-increase-consent-in-xcode": {
+      "file_path": "documentation/StoreKit/testing-price-increase-consent-in-xcode.md",
+      "hash": "365b8929efc1b997690b867230878eab59acd60140e2af13bb9db402096f63b3"
     },
     "https://developer.apple.com/documentation/storekit/testing-promoted-in-app-purchases": {
       "file_path": "documentation/StoreKit/testing-promoted-in-app-purchases.md",
@@ -5170,7 +5218,11 @@
     },
     "https://developer.apple.com/documentation/storekit/testing-refund-requests": {
       "file_path": "documentation/StoreKit/testing-refund-requests.md",
-      "hash": "9ca91292ede5d0a6a14e130fc5d58d5d0d42f3177826778431f2a5a11f999327"
+      "hash": "c53286030678cbfe9a2d0353f7f083438e1fb81c89ff512a6b1da4e4660d46f5"
+    },
+    "https://developer.apple.com/documentation/storekit/testing-restoring-purchases-in-xcode": {
+      "file_path": "documentation/StoreKit/testing-restoring-purchases-in-xcode.md",
+      "hash": "75dc28d5cb614cadd6017f912bd52d434682c0f373d09de3850ce78767b20a95"
     },
     "https://developer.apple.com/documentation/storekit/testing-resubscribing-from-the-subscriptions-page": {
       "file_path": "documentation/StoreKit/testing-resubscribing-from-the-subscriptions-page.md",
@@ -5190,15 +5242,15 @@
     },
     "https://developer.apple.com/documentation/storekit/testing-win-back-offers-in-xcode": {
       "file_path": "documentation/StoreKit/testing-win-back-offers-in-xcode.md",
-      "hash": "aada7979816b7655c41421d4dd70d62233cc41cf1176590e65d6e8b7dc7a2f8f"
+      "hash": "c75919531ce98c67303dee4eef7a5ff992d9051bc8568e5ff75eb0bfe766d7f9"
     },
     "https://developer.apple.com/documentation/storekit/transaction": {
       "file_path": "documentation/StoreKit/transaction.md",
-      "hash": "30ca588210f23c79bbdead928f852e63e75219dfb3e0abc5f454522cede21ff1"
+      "hash": "c635e52bf499b1bc3fcba60a4b325a9d5d0af6c23e69bd294aa40c1d6558b0e0"
     },
     "https://developer.apple.com/documentation/storekit/transaction-properties": {
       "file_path": "documentation/StoreKit/transaction-properties.md",
-      "hash": "f278d00d0194bac5e28a56039184abee5e98b39addcc970fe3c5b1839b8803b8"
+      "hash": "ebd86fc8cdb3b42fdd7adfccf34e5c1c243f79855f143fa8568dc1214e8406b9"
     },
     "https://developer.apple.com/documentation/storekit/transaction/additionaltransactionreason-swift.property": {
       "file_path": "documentation/StoreKit/transaction/additionaltransactionreason-swift.property.md",
@@ -5434,7 +5486,7 @@
     },
     "https://developer.apple.com/documentation/storekit/transaction/all": {
       "file_path": "documentation/StoreKit/transaction/all.md",
-      "hash": "498790885c656834ee1337bb3a1c5e1c760585357f110f8613fc6ddf0d36d301"
+      "hash": "8af197fd816552199c99b250eb3bfe899e749eaf730135306a819294f7843356"
     },
     "https://developer.apple.com/documentation/storekit/transaction/all(for:)": {
       "file_path": "documentation/StoreKit/transaction/all(for).md",
@@ -5454,7 +5506,7 @@
     },
     "https://developer.apple.com/documentation/storekit/transaction/beginrefundrequest(for:in:)-65tph": {
       "file_path": "documentation/StoreKit/transaction/beginrefundrequest(for,in)-65tph.md",
-      "hash": "88ec6378ddb7b8d200c9dab4a8a09cbcd4dd266f88e690b7ad8c666fd295e445"
+      "hash": "d451cbc9ba74d621335fd8efa789a652b933a8f6659355b3993952691a448ddc"
     },
     "https://developer.apple.com/documentation/storekit/transaction/beginrefundrequest(for:in:)-9mscy": {
       "file_path": "documentation/StoreKit/transaction/beginrefundrequest(for,in)-9mscy.md",
@@ -5466,7 +5518,7 @@
     },
     "https://developer.apple.com/documentation/storekit/transaction/beginrefundrequest(in:)-9k0pj": {
       "file_path": "documentation/StoreKit/transaction/beginrefundrequest(in)-9k0pj.md",
-      "hash": "0b0b6e1e44537900f7f2cecb26c5d68ca971390f2490647a995a9f45801551d8"
+      "hash": "bcc9e700bf2a12116bf05dbd260d73895ec884ab652eaf739d510f60550d27cb"
     },
     "https://developer.apple.com/documentation/storekit/transaction/billingplantype": {
       "file_path": "documentation/StoreKit/transaction/billingplantype.md",
@@ -5474,19 +5526,19 @@
     },
     "https://developer.apple.com/documentation/storekit/transaction/bundleoriginaltransactionid": {
       "file_path": "documentation/StoreKit/transaction/bundleoriginaltransactionid.md",
-      "hash": "0cc0457a37402026d5ba7dc406a984cb5b5594577c04ecfb4ef96539566d9bed"
+      "hash": "eda48a113fa1ba7ba0e503295d02a506916068ae3f983d048d96facdcd2219c9"
     },
     "https://developer.apple.com/documentation/storekit/transaction/bundleproductid": {
       "file_path": "documentation/StoreKit/transaction/bundleproductid.md",
-      "hash": "e92882e800bd00b1f59bfaecb468dbc6d31cf5920d69f316309f2376b74dafac"
+      "hash": "47ba8136dbacc42366fdc3ea70c1c2c4a87a706c0db46aa94126467d2009506f"
     },
     "https://developer.apple.com/documentation/storekit/transaction/bundlesubscriptiongroupid": {
       "file_path": "documentation/StoreKit/transaction/bundlesubscriptiongroupid.md",
-      "hash": "78936a0ea88674ba6357e920d75338025823fd1af7c3ab8e35660c725dfb4a86"
+      "hash": "866caeeba9c6ed70a7f7a8fa11aa74a58d7a2d22bfb5fe5bf1dc3ef98c24fdf5"
     },
     "https://developer.apple.com/documentation/storekit/transaction/bundletransactionid": {
       "file_path": "documentation/StoreKit/transaction/bundletransactionid.md",
-      "hash": "e093a497845a5051767d9c654aeca9becf73280ac05c401adc3d8869e461acfc"
+      "hash": "3affe85155dc4d74c754c8939c911eaa6394eb0eee2b963fedfc6875655ab3fa"
     },
     "https://developer.apple.com/documentation/storekit/transaction/commitmentinfo-swift.property": {
       "file_path": "documentation/StoreKit/transaction/commitmentinfo-swift.property.md",
@@ -5526,7 +5578,7 @@
     },
     "https://developer.apple.com/documentation/storekit/transaction/currententitlements": {
       "file_path": "documentation/StoreKit/transaction/currententitlements.md",
-      "hash": "f59674bf2972498b63c606bd358e4abcf607dbe3c2c27ff5439f8aa70d602ebd"
+      "hash": "5fa1c80f0fe679649a4c6fe5acf01d2784b6be840e8d4be0eb74ac69bb9b3493"
     },
     "https://developer.apple.com/documentation/storekit/transaction/currententitlements(for:)": {
       "file_path": "documentation/StoreKit/transaction/currententitlements(for).md",
@@ -5550,15 +5602,15 @@
     },
     "https://developer.apple.com/documentation/storekit/transaction/expirationdate": {
       "file_path": "documentation/StoreKit/transaction/expirationdate.md",
-      "hash": "351e072bfe411bd8253010ab67db148e9c998c3c326f7408eca6550fef6f4067"
+      "hash": "23e698c171c7a49820ef05e6674d90190349d5f5dd50b69371b7ef214fe5b2fa"
     },
     "https://developer.apple.com/documentation/storekit/transaction/finish()": {
       "file_path": "documentation/StoreKit/transaction/finish().md",
-      "hash": "324ae1811f9d04bec9de332b0f7617b351037f2801055fbf31127d0295bb84b3"
+      "hash": "0d521dedccdaade76ad651244f318e294583101f058c840ffe18937df9bf1021"
     },
     "https://developer.apple.com/documentation/storekit/transaction/id": {
       "file_path": "documentation/StoreKit/transaction/id.md",
-      "hash": "73b6699e75dd31b5df1d048160494d9fdf6aa7cdae53d0136b3c1e18c729b9f6"
+      "hash": "6a2e259ad12cd8c77a5fed2b5c70e8449d6ce6df6b8051f6bb07872fe93c51f1"
     },
     "https://developer.apple.com/documentation/storekit/transaction/isupgraded": {
       "file_path": "documentation/StoreKit/transaction/isupgraded.md",
@@ -5570,7 +5622,7 @@
     },
     "https://developer.apple.com/documentation/storekit/transaction/latest(for:)": {
       "file_path": "documentation/StoreKit/transaction/latest(for).md",
-      "hash": "65968de59e69784bccfac941343495307a1454db8e148c058ebae2552fb8d544"
+      "hash": "a466ba8ed8a4d0145e049b816f74e98dd55a7477dc0f8c275018592a9030014c"
     },
     "https://developer.apple.com/documentation/storekit/transaction/multiseatinfo-swift.property": {
       "file_path": "documentation/StoreKit/transaction/multiseatinfo-swift.property.md",
@@ -5618,7 +5670,7 @@
     },
     "https://developer.apple.com/documentation/storekit/transaction/offer-swift.property": {
       "file_path": "documentation/StoreKit/transaction/offer-swift.property.md",
-      "hash": "3f411030d6de9448bae1a74310c26c468c55ae3a4f4ac3a4920261ec4be6ffdc"
+      "hash": "400c987c348d74e0fa52133879767a874604021e5bec41fef7573ac6e84f6e50"
     },
     "https://developer.apple.com/documentation/storekit/transaction/offer-swift.struct": {
       "file_path": "documentation/StoreKit/transaction/offer-swift.struct.md",
@@ -5626,7 +5678,7 @@
     },
     "https://developer.apple.com/documentation/storekit/transaction/offer-swift.struct/id": {
       "file_path": "documentation/StoreKit/transaction/offer-swift.struct/id.md",
-      "hash": "703898159ffd8b474fda861459566cc321d0656f32a02cd2c63819281a637035"
+      "hash": "b0f2b1f2d547dd270e645cedd3ed2b7d59ab4752ec0a32ea9a5f155a304b3b06"
     },
     "https://developer.apple.com/documentation/storekit/transaction/offer-swift.struct/paymentmode-swift.property": {
       "file_path": "documentation/StoreKit/transaction/offer-swift.struct/paymentmode-swift.property.md",
@@ -5658,7 +5710,7 @@
     },
     "https://developer.apple.com/documentation/storekit/transaction/offer-swift.struct/type": {
       "file_path": "documentation/StoreKit/transaction/offer-swift.struct/type.md",
-      "hash": "cc66da112fd91dda3d1f5d37bd3e21c8642f2508b1f48c659124c9d138871cb8"
+      "hash": "8e996e8c8757db56e355bd8e66febfe87dd83486ddd3794c9a00af02d5fb38f3"
     },
     "https://developer.apple.com/documentation/storekit/transaction/offerid": {
       "file_path": "documentation/StoreKit/transaction/offerid.md",
@@ -5682,11 +5734,11 @@
     },
     "https://developer.apple.com/documentation/storekit/transaction/offertype-swift.struct/code": {
       "file_path": "documentation/StoreKit/transaction/offertype-swift.struct/code.md",
-      "hash": "3b98ae6998705836748102f4180161ece7dd2ff5c36e25cdf8f0b9e6d3bf1094"
+      "hash": "5d2d7ca620844cbac8749801818d887173f85897513d99689cf5a926557a7dc6"
     },
     "https://developer.apple.com/documentation/storekit/transaction/offertype-swift.struct/introductory": {
       "file_path": "documentation/StoreKit/transaction/offertype-swift.struct/introductory.md",
-      "hash": "10f81c3ecbc7c573019272517e85b13dc5a0dfe7d98000500e75ece556d1b7d9"
+      "hash": "21534343e59ff591754110a81de68a8e5437c713a7b425f3f13538829c70a085"
     },
     "https://developer.apple.com/documentation/storekit/transaction/offertype-swift.struct/localizeddescription": {
       "file_path": "documentation/StoreKit/transaction/offertype-swift.struct/localizeddescription.md",
@@ -5694,7 +5746,7 @@
     },
     "https://developer.apple.com/documentation/storekit/transaction/offertype-swift.struct/promotional": {
       "file_path": "documentation/StoreKit/transaction/offertype-swift.struct/promotional.md",
-      "hash": "c3e3f1d32c08c3b682f03215eaceeca440ff0bc9e2a75967b75792b43ef5e075"
+      "hash": "445926f78d0cd38601ea5014d238876edf60e790d3353a0a2641d4bd41e3802a"
     },
     "https://developer.apple.com/documentation/storekit/transaction/offertype-swift.struct/retention": {
       "file_path": "documentation/StoreKit/transaction/offertype-swift.struct/retention.md",
@@ -5706,7 +5758,7 @@
     },
     "https://developer.apple.com/documentation/storekit/transaction/originalid": {
       "file_path": "documentation/StoreKit/transaction/originalid.md",
-      "hash": "34d9e43cc0a9d02a96590d95cff5bd43bf3af091e66baf470fecdbd32822a50f"
+      "hash": "f3b166a4ea0c4c86beb2f92a543bb3152651a201ee19ea65e729dc2bf3bcdf05"
     },
     "https://developer.apple.com/documentation/storekit/transaction/originalpurchasedate": {
       "file_path": "documentation/StoreKit/transaction/originalpurchasedate.md",
@@ -5714,7 +5766,7 @@
     },
     "https://developer.apple.com/documentation/storekit/transaction/ownershiptype-swift.property": {
       "file_path": "documentation/StoreKit/transaction/ownershiptype-swift.property.md",
-      "hash": "887a40a4355315d9d1daf17fcca93fe8b4dc7514a432b6e88cbedcd13c62678c"
+      "hash": "2dda8ea7afa7ebe151872a218292035b37ba20d6fc27c61aaad28627c5211c8c"
     },
     "https://developer.apple.com/documentation/storekit/transaction/ownershiptype-swift.struct": {
       "file_path": "documentation/StoreKit/transaction/ownershiptype-swift.struct.md",
@@ -5722,7 +5774,7 @@
     },
     "https://developer.apple.com/documentation/storekit/transaction/ownershiptype-swift.struct/assigned": {
       "file_path": "documentation/StoreKit/transaction/ownershiptype-swift.struct/assigned.md",
-      "hash": "642edf33962164a5e3146892233132e6fff727031f6b71fccdde5dd2070ef1f8"
+      "hash": "8fe304c7f5b59cdaa2504f06dabe8837ba54e8ae4e1ceee9d94e84bd3e41e06e"
     },
     "https://developer.apple.com/documentation/storekit/transaction/ownershiptype-swift.struct/familyshared": {
       "file_path": "documentation/StoreKit/transaction/ownershiptype-swift.struct/familyshared.md",
@@ -5734,7 +5786,7 @@
     },
     "https://developer.apple.com/documentation/storekit/transaction/ownershiptype-swift.struct/purchased": {
       "file_path": "documentation/StoreKit/transaction/ownershiptype-swift.struct/purchased.md",
-      "hash": "363c9e5477096c77032289075f30fd6c792461c6340202833533e048cc60877a"
+      "hash": "e7582cc190e925edb16ead6ee1e77836540cc4bdc9af845d8d8f77c3906be232"
     },
     "https://developer.apple.com/documentation/storekit/transaction/previousoriginaltransactionid": {
       "file_path": "documentation/StoreKit/transaction/previousoriginaltransactionid.md",
@@ -5742,19 +5794,19 @@
     },
     "https://developer.apple.com/documentation/storekit/transaction/price": {
       "file_path": "documentation/StoreKit/transaction/price.md",
-      "hash": "de2e0455588cc74ca93f00a3c9373b6d03a0b54e050eb1218601b4152e25f6c7"
+      "hash": "2901c77aef55845be67eb9c3da37f21b7db2093624ba7a3f3dc1c0d6e21bc7f2"
     },
     "https://developer.apple.com/documentation/storekit/transaction/productid": {
       "file_path": "documentation/StoreKit/transaction/productid.md",
-      "hash": "8709e1092221e753d7b62081c86064f83b1d99aa60bc50143d99d62bacfea21b"
+      "hash": "e910c3cecb00f89ca0ec32dc26d7fb9c4bbd136be6b60167b5cad78e3ee86fa3"
     },
     "https://developer.apple.com/documentation/storekit/transaction/producttype": {
       "file_path": "documentation/StoreKit/transaction/producttype.md",
-      "hash": "9d5053e4bab7e708d9f595c960f6c623383e19be2d1b53875ab7359aeae9b60d"
+      "hash": "c3c38865e129a61b509b4b2db8674254511ddb1197d076e5891b0c0cbe700dc7"
     },
     "https://developer.apple.com/documentation/storekit/transaction/purchasedate": {
       "file_path": "documentation/StoreKit/transaction/purchasedate.md",
-      "hash": "0c8958fde5fa424209df8c482383e5e527c4c239a4d11d15413e69f520d36558"
+      "hash": "b149ade2233e93377cbb86052063d5b04d9b319dfba52940a4f1813518dab2df"
     },
     "https://developer.apple.com/documentation/storekit/transaction/purchasedquantity": {
       "file_path": "documentation/StoreKit/transaction/purchasedquantity.md",
@@ -5810,7 +5862,7 @@
     },
     "https://developer.apple.com/documentation/storekit/transaction/revocationdate": {
       "file_path": "documentation/StoreKit/transaction/revocationdate.md",
-      "hash": "5061733511e851c197233e575fab40c5d49c0f1912d30f59e277f338b237fe11"
+      "hash": "ec20ad94004441b54dca1dda9dd719f7171929b3d4c4366890e92b0263076807"
     },
     "https://developer.apple.com/documentation/storekit/transaction/revocationpercentage": {
       "file_path": "documentation/StoreKit/transaction/revocationpercentage.md",
@@ -5818,15 +5870,15 @@
     },
     "https://developer.apple.com/documentation/storekit/transaction/revocationreason-swift.property": {
       "file_path": "documentation/StoreKit/transaction/revocationreason-swift.property.md",
-      "hash": "9cf48b1e9f8e2513f63c7bb448a2e14f33d757f84b1b5e976422900d47ec9313"
+      "hash": "324b91a6d002e1c2124aea0d7b594273876327d6e17af012267d397a4fc17315"
     },
     "https://developer.apple.com/documentation/storekit/transaction/revocationreason-swift.struct": {
       "file_path": "documentation/StoreKit/transaction/revocationreason-swift.struct.md",
-      "hash": "b3d2c57c61b5d5d72893b2cc43a3a02cf7711e4c8a6172fe73e7e2bd1f9be8c4"
+      "hash": "14f8c07c9b0f02239883cd64265aeb4e067c7d5751dbab5a157cf632fbcc06f2"
     },
     "https://developer.apple.com/documentation/storekit/transaction/revocationreason-swift.struct/developerissue": {
       "file_path": "documentation/StoreKit/transaction/revocationreason-swift.struct/developerissue.md",
-      "hash": "1f8c6b6d72eec80f5cb6b234fb1636e6af1213c745f916700cb84d8548227f04"
+      "hash": "bc7014f7a49dd555aebfcaedd2d4447db3a1c0e0a88e53ff791b8dc301a4c58a"
     },
     "https://developer.apple.com/documentation/storekit/transaction/revocationreason-swift.struct/localizeddescription": {
       "file_path": "documentation/StoreKit/transaction/revocationreason-swift.struct/localizeddescription.md",
@@ -5834,11 +5886,11 @@
     },
     "https://developer.apple.com/documentation/storekit/transaction/revocationreason-swift.struct/other": {
       "file_path": "documentation/StoreKit/transaction/revocationreason-swift.struct/other.md",
-      "hash": "232a7d5f9cd4a2fd8a18c643ba279f21bdd484e8bdcb29cf58621ba387bf4caf"
+      "hash": "d92f8bdd13491840ed98992584601ef5ef77fbc79de26304e59582971304c231"
     },
     "https://developer.apple.com/documentation/storekit/transaction/revocationreason-swift.struct/upgradedtobundle": {
       "file_path": "documentation/StoreKit/transaction/revocationreason-swift.struct/upgradedtobundle.md",
-      "hash": "8b07d14e0906952712517ee205b07dbd20c0df13364b3b48a62265ed73e1a3bc"
+      "hash": "6b9430727c0f6cd5b1026ee8eea345e91a1ed5d04a4a39dcbcc311e0502e8abc"
     },
     "https://developer.apple.com/documentation/storekit/transaction/revocationtype-swift.property": {
       "file_path": "documentation/StoreKit/transaction/revocationtype-swift.property.md",
@@ -5882,7 +5934,7 @@
     },
     "https://developer.apple.com/documentation/storekit/transaction/subscriptiongroupid": {
       "file_path": "documentation/StoreKit/transaction/subscriptiongroupid.md",
-      "hash": "e40bd58e8f9261e26145b215d9ab926785aac770669116c418f0f55688c232eb"
+      "hash": "37f3009130b38b4a00422c89823ffc95e53d4b006543bfc0b01167f5a9ce1c29"
     },
     "https://developer.apple.com/documentation/storekit/transaction/subscriptionstatus": {
       "file_path": "documentation/StoreKit/transaction/subscriptionstatus.md",
@@ -5894,11 +5946,11 @@
     },
     "https://developer.apple.com/documentation/storekit/transaction/unfinished": {
       "file_path": "documentation/StoreKit/transaction/unfinished.md",
-      "hash": "fc19fb2c96afb5eaba196a9512e78ec45095dcdb1624bea42247453f14c74db1"
+      "hash": "3e3edeb7ba00ebf4dd5c3181a98192a554e43167c7cd5c057c0f76e87a992f96"
     },
     "https://developer.apple.com/documentation/storekit/transaction/updates": {
       "file_path": "documentation/StoreKit/transaction/updates.md",
-      "hash": "2a53dde5e48e4e783049da83cf789254b01c93005f6d76bcab2de18553f70458"
+      "hash": "74cd16fd4444a2a42065e15a1f616bb0487f6b2c9bd54f1937963a280c8c5df8"
     },
     "https://developer.apple.com/documentation/storekit/transaction/weborderlineitemid": {
       "file_path": "documentation/StoreKit/transaction/weborderlineitemid.md",
@@ -5926,7 +5978,7 @@
     },
     "https://developer.apple.com/documentation/storekit/verificationresult": {
       "file_path": "documentation/StoreKit/verificationresult.md",
-      "hash": "cf2726338f924b5c5dd83a87c5b861e88ef78353be74cc22e611f8bb1a95f2c7"
+      "hash": "e0bab5f2a4fd1f9333ff824e1bfd56ad8ebc7501ecd2e47a26c61b5f5a53b10f"
     },
     "https://developer.apple.com/documentation/storekit/verificationresult/deviceverification-5hvi9": {
       "file_path": "documentation/StoreKit/verificationresult/deviceverification-5hvi9.md",
@@ -5970,7 +6022,7 @@
     },
     "https://developer.apple.com/documentation/storekit/verificationresult/jwsrepresentation-21vgo": {
       "file_path": "documentation/StoreKit/verificationresult/jwsrepresentation-21vgo.md",
-      "hash": "214ae08b5e85ad398d0d5573e3792f1b3b4da1beea9e6e6cbd7994fc3acaba42"
+      "hash": "e003d25907a2f844ad93b9215a42aef4bc962a218830dbd7e69a99afcde38227"
     },
     "https://developer.apple.com/documentation/storekit/verificationresult/jwsrepresentation-6ma59": {
       "file_path": "documentation/StoreKit/verificationresult/jwsrepresentation-6ma59.md",
@@ -5990,7 +6042,7 @@
     },
     "https://developer.apple.com/documentation/storekit/verificationresult/payloadvalue": {
       "file_path": "documentation/StoreKit/verificationresult/payloadvalue.md",
-      "hash": "492014693e4ec682837e3c8c5f3ef3697ada307f73bb2cd6e63a0d1efe283679"
+      "hash": "c927bb103cbf5263a323cba3ac7f37d1b0373d8d046c9491876c1d2e1238bd87"
     },
     "https://developer.apple.com/documentation/storekit/verificationresult/signature-6d5ue": {
       "file_path": "documentation/StoreKit/verificationresult/signature-6d5ue.md",
@@ -6046,7 +6098,7 @@
     },
     "https://developer.apple.com/documentation/storekit/verificationresult/unverified(_:_:)": {
       "file_path": "documentation/StoreKit/verificationresult/unverified(_,_).md",
-      "hash": "df9e996e8764d43b3577e2b3b8845e7af583e4e79c8289a2b886d496c77c98ab"
+      "hash": "f620a30499bbed94ffccc8b329d8cd987721ac41077aff4f73455681a4b7d929"
     },
     "https://developer.apple.com/documentation/storekit/verificationresult/verificationerror": {
       "file_path": "documentation/StoreKit/verificationresult/verificationerror.md",
@@ -6078,7 +6130,7 @@
     },
     "https://developer.apple.com/documentation/storekit/verificationresult/verified(_:)": {
       "file_path": "documentation/StoreKit/verificationresult/verified(_).md",
-      "hash": "5ca644a3627819cbc3fd0cc195df72b6db70bfb1db1c5480ea016083ad609ecb"
+      "hash": "964e61cfbbe85e0c5c97f53a8537c6f8c0a6d70a10a057250d2a7795db2c9e98"
     },
     "https://developer.apple.com/documentation/storekit/verifying-an-install-validation-postback": {
       "file_path": "documentation/StoreKit/verifying-an-install-validation-postback.md",
@@ -6158,7 +6210,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/appstore.json": {
       "file_path": "documentation/StoreKit/appstore.md",
-      "hash": "b95a832b70cf195e239a1715c2456e43471d81a8c25ec63fd9624c2413f254dc"
+      "hash": "764495611ab851f5fa8050cb999052e6999bbce7ba963e781dd46a3d30bc9c56"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/appstore/ageratingcode.json": {
       "file_path": "documentation/StoreKit/appstore/ageratingcode.md",
@@ -6214,11 +6266,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/appstore/presentmerchandising(_:from:)-8bblo.json": {
       "file_path": "documentation/StoreKit/appstore/presentmerchandising(_,from)-8bblo.md",
-      "hash": "be8fe125afe4c4ab0bb0c70cce89f015b21c437d40d085478c04ecf778caff2d"
+      "hash": "079eb60fb9d8e84dca02a3145cb409ee8c50ec601d0fbd0e36a2d3dc85033777"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/appstore/presentmerchandising(_:from:)-hkrd.json": {
       "file_path": "documentation/StoreKit/appstore/presentmerchandising(_,from)-hkrd.md",
-      "hash": "1c5aaa2b0779d412bf0132c33153aa40c8820def3ed624126a5b76e462bfc1ce"
+      "hash": "e5f163e3fb64805f73b4075faeb193f47bd97527a6789eb2b319957b87faadc8"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/appstore/presentmultiseatdatasharingconsentsheet(from:originaltransactionid:)-4cvx8.json": {
       "file_path": "documentation/StoreKit/appstore/presentmultiseatdatasharingconsentsheet(from,originaltransactionid)-4cvx8.md",
@@ -6238,19 +6290,19 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/appstore/presentoffercoderedeemsheet(from:).json": {
       "file_path": "documentation/StoreKit/appstore/presentoffercoderedeemsheet(from).md",
-      "hash": "b8eb06e6cf68ccb0656982b84854d7664de754b5c993e638dabd70861477ca52"
+      "hash": "ba54508bfcaffc5d84c42d86c1c8a159ca262da69046fd70056bdb7d4f311bf1"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/appstore/presentoffercoderedeemsheet(from:options:)-89agc.json": {
       "file_path": "documentation/StoreKit/appstore/presentoffercoderedeemsheet(from,options)-89agc.md",
-      "hash": "05eef57fad1e3c26241d12bed63b58c9c12d3cb3ef993a8974b59bf26fe75af5"
+      "hash": "81fa7e624b559e9d356e8baa017de8344836444b176b535a841d3672f35277fe"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/appstore/presentoffercoderedeemsheet(from:options:)-gj8m.json": {
       "file_path": "documentation/StoreKit/appstore/presentoffercoderedeemsheet(from,options)-gj8m.md",
-      "hash": "ebacdf5e86806f7f20dab36703f99366fe0f72ba8d4fc8cf012c80c57983d95b"
+      "hash": "ad384e67727cd94eb6aaf21a7e4563c972c247cdd7a43ec8659e6d387dab6366"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/appstore/presentoffercoderedeemsheet(in:).json": {
       "file_path": "documentation/StoreKit/appstore/presentoffercoderedeemsheet(in).md",
-      "hash": "61fe4e53e072dc330d6bb2e51a2cb3f8e684e5f1f9728d198e9230be368db769"
+      "hash": "d2f68ac54d2d9e8fc72630dc2c1ddddf0ed15a5546ae84de9ffcd21c6bc8edfa"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/appstore/requestreview(in:)-1q8qs.json": {
       "file_path": "documentation/StoreKit/appstore/requestreview(in)-1q8qs.md",
@@ -6270,35 +6322,35 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/appstore/showmanagesubscriptions(in:).json": {
       "file_path": "documentation/StoreKit/appstore/showmanagesubscriptions(in).md",
-      "hash": "1ec73e625e37f1312959d4aa18dfdc071d3914906db0f268daed50bf8354bf35"
+      "hash": "766a0fb0a6e1728ef9905eb4ec53b5c06380c50e8b6d521f201c3047c8539a24"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/appstore/showmanagesubscriptions(in:subscriptiongroupid:).json": {
       "file_path": "documentation/StoreKit/appstore/showmanagesubscriptions(in,subscriptiongroupid).md",
-      "hash": "89869450696a95a84080fc95f027932e45e04b30d15f15577d5f306fbb3ec231"
+      "hash": "18cc0abd02fccc218db8b78ffd4fc9ce6e7502d88fe16e23ec1b0b7d75aa2d94"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/appstore/sync().json": {
       "file_path": "documentation/StoreKit/appstore/sync().md",
-      "hash": "d69f31a8196f6074282862aba53d16cda1d5ed20a142ac354748219805097fa9"
+      "hash": "58e3fd213cd6698ccdb811f01810cdab21a6c30416ee0d422e760ab9cbc36d6e"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/appstoremerchandisingkind.json": {
       "file_path": "documentation/StoreKit/appstoremerchandisingkind.md",
-      "hash": "c3bea1da4dfa226f425f2de12e80ea393df731dd6d5d3b103188ea8c16a3615c"
+      "hash": "e772795a87cb24d87ae4b7b2ce280125a4bcb44f56eba0b3f815d1ddef1eb25e"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/appstoremerchandisingkind/presentationresult.json": {
       "file_path": "documentation/StoreKit/appstoremerchandisingkind/presentationresult.md",
-      "hash": "7e3e03956da39d53171fdfacd4fe62c514d77c78a3e6b663d4c383151a46b503"
+      "hash": "3a694ac2643c74a281681844f1a59be4bcf283d4e48abd6e1ab49e066da189e7"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/appstoremerchandisingkind/presentationresult/dismissed.json": {
       "file_path": "documentation/StoreKit/appstoremerchandisingkind/presentationresult/dismissed.md",
-      "hash": "0f1bdfa195f7da773b6ecafd1f9aff7f4e73bb14f947356798a661dcead80c1b"
+      "hash": "1eea55b6b5a8a8603a8d39831db0e70df30150bc8e3a52540eb7bebfa983af25"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/appstoremerchandisingkind/presentationresult/purchasecompleted(_:).json": {
       "file_path": "documentation/StoreKit/appstoremerchandisingkind/presentationresult/purchasecompleted(_).md",
-      "hash": "ab517bcac138239e7b74b89a50ed826d71cb1fd373fbedd90a65fbef77c47e79"
+      "hash": "7d886c19102e8ee9a1464e58c41eab1e49893487cd0553cc3d8a61eb67766ce9"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/appstoremerchandisingkind/subscriptionbundle(_:).json": {
       "file_path": "documentation/StoreKit/appstoremerchandisingkind/subscriptionbundle(_).md",
-      "hash": "d64e6ca5b308d2396f90c8e9d411f1bebf507ffd98ecfe3c5f928670d5d7a874"
+      "hash": "2bb0b6e1a5a1b454729912cce28b8043eefb617f7aa8d05d8294bcebb642f7f6"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/apptransaction.json": {
       "file_path": "documentation/StoreKit/apptransaction.md",
@@ -6386,7 +6438,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/apptransaction/storetype-swift.property.json": {
       "file_path": "documentation/StoreKit/apptransaction/storetype-swift.property.md",
-      "hash": "34872a9af1314d12b570e141bbdfb7c28764f4de3538f4a82071b2bcff983789"
+      "hash": "548919d87d990bae7789c85ac7df8697953f3041c6deed8728738125ada8df80"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/apptransaction/storetype-swift.struct.json": {
       "file_path": "documentation/StoreKit/apptransaction/storetype-swift.struct.md",
@@ -6394,15 +6446,15 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/apptransaction/storetype-swift.struct/consumer.json": {
       "file_path": "documentation/StoreKit/apptransaction/storetype-swift.struct/consumer.md",
-      "hash": "ec3d2f4c56be72781f7de0255de2ab4b3d9da036145b6a7cf7cb14b38c8745d1"
+      "hash": "e965e5a94c1675855b1656376290ae81a57e0ce3b1dd3cab3ee3da60866bf375"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/apptransaction/storetype-swift.struct/education.json": {
       "file_path": "documentation/StoreKit/apptransaction/storetype-swift.struct/education.md",
-      "hash": "f42833fb205428fc52cc173bd989729bbf934c75d59dd54041a6f76b4a3d79bd"
+      "hash": "0cc2dde362fc0917a801b452da43433eb649f6f79c7b0f4ab0572361602ec015"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/apptransaction/storetype-swift.struct/enterprise.json": {
       "file_path": "documentation/StoreKit/apptransaction/storetype-swift.struct/enterprise.md",
-      "hash": "7c4cd2ec5ba3a489ae2792d8726d40e748bc52f3528a6d9bd2a7307b029cdb59"
+      "hash": "d466e4c423cd2e7404f441387c7547c4e953f740fbdff933ac62c3d370708a1f"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/apptransaction/storetypestringrepresentation.json": {
       "file_path": "documentation/StoreKit/apptransaction/storetypestringrepresentation.md",
@@ -6586,7 +6638,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/displaymessageaction.json": {
       "file_path": "documentation/StoreKit/displaymessageaction.md",
-      "hash": "f19e58e76653d5bfa01d1aae2ced029833ad75c33c43ce33950a8eea40fc6342"
+      "hash": "7317933920f4d8f642e0a3bbb73b3714e55537cc68c24d9efe1bcec45b0dca36"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/displaymessageaction/callasfunction(_:).json": {
       "file_path": "documentation/StoreKit/displaymessageaction/callasfunction(_).md",
@@ -6598,7 +6650,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/entitlementtaskstate.json": {
       "file_path": "documentation/StoreKit/entitlementtaskstate.md",
-      "hash": "c0245ae4b9ae80498d7939512423c6594adacd93e39a823083fc885945850308"
+      "hash": "cf8322ac64af31e30f68980d0250dd9d9bb0d398fe79b946c8d7d79dcb313470"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/entitlementtaskstate/failure(_:).json": {
       "file_path": "documentation/StoreKit/entitlementtaskstate/failure(_).md",
@@ -6854,7 +6906,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/in-app-purchase.json": {
       "file_path": "documentation/StoreKit/in-app-purchase.md",
-      "hash": "7acba0fb1361a87c89a62bdd5826f31e8de1ff297431cc433b980ba461a43b75"
+      "hash": "c722404c57b5ad4600313a70c724eabb81a3c619c7402f2c9d0a12716a67975f"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/invalidrequesterror.json": {
       "file_path": "documentation/StoreKit/invalidrequesterror.md",
@@ -6904,17 +6956,25 @@
       "file_path": "documentation/StoreKit/managing-the-life-cycle-of-multiseat-subscriptions.md",
       "hash": "9e2cd70a3e79dde6930369627e449f7c8a56a428ae75e717aea70db7596082cc"
     },
+    "https://developer.apple.com/tutorials/data/documentation/storekit/merchandising-bundles.json": {
+      "file_path": "documentation/StoreKit/merchandising-bundles.md",
+      "hash": "979fe6eb11b426dc8305c90dcab7a10779ec957aa3561a20e4dddd36e39e80d0"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/storekit/merchandising-suites.json": {
+      "file_path": "documentation/StoreKit/merchandising-suites.md",
+      "hash": "7f3c810c7def0f506a763549c34679969c75779c299345d40fa61905a114e83a"
+    },
     "https://developer.apple.com/tutorials/data/documentation/storekit/merchandising-win-back-offers-in-your-app.json": {
       "file_path": "documentation/StoreKit/merchandising-win-back-offers-in-your-app.md",
       "hash": "07804e04f869d66a26d9cb4fc6cc4413b5ebfa4dfba235e8e6cfdb48ade063c3"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/message.json": {
       "file_path": "documentation/StoreKit/message.md",
-      "hash": "de967bc672fe79235922ab16ca6e93c0f787593c4e352b09936cf960994f4b56"
+      "hash": "ada688ec5ee6a1374811159a56e3f134c2ba8933c6f55db3442b90462a7aa783"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/message/display(in:).json": {
       "file_path": "documentation/StoreKit/message/display(in).md",
-      "hash": "54750ec088823912940fbd565fb7718179d62e0f9acd23a7713d237d47011fb6"
+      "hash": "d575a2614289d5aa4dc8e0c244a1a2e9ac7b05563f91961b837cfc585985d97f"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/message/messages-swift.struct.json": {
       "file_path": "documentation/StoreKit/message/messages-swift.struct.md",
@@ -6922,11 +6982,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/message/messages-swift.type.property.json": {
       "file_path": "documentation/StoreKit/message/messages-swift.type.property.md",
-      "hash": "c8db2790f947995beb1fe06e9534717a613f780826d27f60b1131b1cddb53f65"
+      "hash": "278d29078e8caa858d9e3e1e26b4d4d46c7941435f754cf319648764638a1e64"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/message/reason-swift.property.json": {
       "file_path": "documentation/StoreKit/message/reason-swift.property.md",
-      "hash": "544a87215529fc149389c492abead264727898145d53f5fbafa61a18f9cdf156"
+      "hash": "4d96f77b1a2a3e8437cc0b45edbf858d341b8937e274c43de2bfe93e911359e7"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/message/reason-swift.struct.json": {
       "file_path": "documentation/StoreKit/message/reason-swift.struct.md",
@@ -6946,7 +7006,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/message/reason-swift.struct/priceincreaseconsent.json": {
       "file_path": "documentation/StoreKit/message/reason-swift.struct/priceincreaseconsent.md",
-      "hash": "942d1b98fb5ff28f647db97ff858827371fd32d310f97ec9fdaf81869c29c0cf"
+      "hash": "200557cc2f540d480931add8fc1d4e0597d798af25aff8a4ff00a9d78eb47d7c"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/message/reason-swift.struct/winbackoffer.json": {
       "file_path": "documentation/StoreKit/message/reason-swift.struct/winbackoffer.md",
@@ -6966,7 +7026,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/offering-a-subscription-across-multiple-apps.json": {
       "file_path": "documentation/StoreKit/offering-a-subscription-across-multiple-apps.md",
-      "hash": "49ccb46560009fef0b793e5e2cbd782bf31248fa8f2eddb96f6997831801e436"
+      "hash": "a5560aa20114a39fbbb9452df63b9f8289d296def3fb037a46b6f446c7b1898b"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/offering-apple-music-subscription-in-your-app.json": {
       "file_path": "documentation/StoreKit/offering-apple-music-subscription-in-your-app.md",
@@ -7078,7 +7138,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product.json": {
       "file_path": "documentation/StoreKit/product.md",
-      "hash": "d9fc01d1f578d4dcb58097e4dcfe832a845f859d5e46c18390615297ac8e7b9c"
+      "hash": "2f6e24ee2769192e916193781280542d5a1f6d19c0cabfd26b914215efc1f3d5"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/collectiontaskstate.json": {
       "file_path": "documentation/StoreKit/product/collectiontaskstate.md",
@@ -7110,19 +7170,19 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/description.json": {
       "file_path": "documentation/StoreKit/product/description.md",
-      "hash": "54fc7d468a483fe3f9c970532db650aa30747b29571a61a8eff7abd850e062bd"
+      "hash": "891e0a1b65cc83298e19e63aa55242be4ca5cf3b484f8575dfe6dc119e6d5257"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/displayname.json": {
       "file_path": "documentation/StoreKit/product/displayname.md",
-      "hash": "48444182f97d4c9ab2c3f0a8ca3d8c11cdabc451b8d102bc6ae33c74a0904273"
+      "hash": "2f9da7083f064dd127c724d942be53b74ada63719d5527682c44301827c802bf"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/displayprice.json": {
       "file_path": "documentation/StoreKit/product/displayprice.md",
-      "hash": "a2599b13144062c8f8626d655a8cfe332d9b86e5c274c8b8a8c0dd8fa0e31c93"
+      "hash": "5ebe861a2b25fee388c69dfe375d20854694b49f1922fef0c9e0bb03eefc3666"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/id.json": {
       "file_path": "documentation/StoreKit/product/id.md",
-      "hash": "aa32fb2e79c5aaadefdeb3bf768c8fba3205e39d962fd7fdbcc80bc0a27b84be"
+      "hash": "e0e673b75fe3b3eb41f33d7e548747bd24d56c53135124cf38bbe6b458773e52"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/isfamilyshareable.json": {
       "file_path": "documentation/StoreKit/product/isfamilyshareable.md",
@@ -7134,31 +7194,31 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/latesttransaction.json": {
       "file_path": "documentation/StoreKit/product/latesttransaction.md",
-      "hash": "6ba3354e036924fffe9e1c35046a8fb3463cc1402f949fec2103001d07302641"
+      "hash": "7551be679f51a5f62ad4a66eccefca3fc1bc9b0d78db5786dd094432bbe3a584"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/price.json": {
       "file_path": "documentation/StoreKit/product/price.md",
-      "hash": "08f9657b8b260ec5d90c14f62d246dd7010b7b3605916e29fcdf82c86b691399"
+      "hash": "d42441a4bc435be986613bcdf80d891c6986c090cf34f61ac9c113a3dc051ffd"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/priceformatstyle.json": {
       "file_path": "documentation/StoreKit/product/priceformatstyle.md",
-      "hash": "62dae1fc3a5789a1e5dc7b8666e0803545edba1902e705b44a40261b20bc3f7e"
+      "hash": "2f0e1f988161e2ac0ef375fc73e001ed4335c7b75b22ec7a0289d14c3b0edce0"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/products(for:).json": {
       "file_path": "documentation/StoreKit/product/products(for).md",
-      "hash": "84d6964f3682247b1301e851daff82b343d3e97954ba5d752f663832cf432bf4"
+      "hash": "a51d732faf79ca58bbb127f035de53b45dfb21ee43db5ee249b3c0be6db64db4"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/producttype.json": {
       "file_path": "documentation/StoreKit/product/producttype.md",
-      "hash": "b2342a8dc45a0508d1e9783daa3f855e717875b53821419fd2ba53749588a271"
+      "hash": "93e7e9030aad4c98618aabeff40db63662aa1587ddb903142693da3aff1b44cc"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/producttype/autorenewable.json": {
       "file_path": "documentation/StoreKit/product/producttype/autorenewable.md",
-      "hash": "f7d3222c94fab2acc68fc2088ae849d06dbe53f26bba94530dd6acae88d63828"
+      "hash": "050ece0baae6db776e28085dc50bd6305f57dae93e61e291ecbbef4251cb932f"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/producttype/consumable.json": {
       "file_path": "documentation/StoreKit/product/producttype/consumable.md",
-      "hash": "a93eb58b17daee00b589840bd4ba2766e886e1995dbdc11412ce02c6e6b16fc1"
+      "hash": "7a4d30b5ed0e4e5a103855927c6f7b9df00f8e7c0c30cbfab31de224ad58d66d"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/producttype/localizeddescription.json": {
       "file_path": "documentation/StoreKit/product/producttype/localizeddescription.md",
@@ -7166,19 +7226,19 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/producttype/nonconsumable.json": {
       "file_path": "documentation/StoreKit/product/producttype/nonconsumable.md",
-      "hash": "d4ac8dfddd851ffe9b46753b3ef52e428942364ff34296226e0c874263b0dd4d"
+      "hash": "6af6ffa5351f2bc43fbb204245bcae2e8b3a700c7cbaac1f42a418467c956f21"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/producttype/nonrenewable.json": {
       "file_path": "documentation/StoreKit/product/producttype/nonrenewable.md",
-      "hash": "f4f7f456fff5058efd87f882ea09872c325f483101cc2c730a2b17f4f226e055"
+      "hash": "b77dd70f1fa9e3fb93e61de27c5962513dcbc9aec60a959da48aa0ed671b31fe"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/producttype/subscriptionbundle.json": {
       "file_path": "documentation/StoreKit/product/producttype/subscriptionbundle.md",
-      "hash": "4ba6e386b3a35c6ae84c530ac0e21270fad3483428e0e0645f5b871f72c7c78b"
+      "hash": "08be4ef74146b9bdea08881a53d55bdc88e6bdf8b5b8f439787ac92f397ffee4"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/producttype/subscriptionsuite.json": {
       "file_path": "documentation/StoreKit/product/producttype/subscriptionsuite.md",
-      "hash": "bd068e91cdf3c19d7e33cfc21e92fb96271b490c52b6b69acf16d7ecf02ca762"
+      "hash": "87e38263137bc29ce27cc3355c05d88aed4978b1abfb44b7a3a3ffea1267d039"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/promotioninfo.json": {
       "file_path": "documentation/StoreKit/product/promotioninfo.md",
@@ -7234,7 +7294,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/purchase(confirmin:options:)-6dj6y.json": {
       "file_path": "documentation/StoreKit/product/purchase(confirmin,options)-6dj6y.md",
-      "hash": "866c800317fe1720f2f0b0714d0a5af10fe1dd5b1e18f1a35f9205cd573b67e2"
+      "hash": "4ead07c722bc8f98547cdb4e27e104cf02bb10143e9494ed77b0f3449f8c1a45"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/purchase(confirmin:options:)-8eai6.json": {
       "file_path": "documentation/StoreKit/product/purchase(confirmin,options)-8eai6.md",
@@ -7242,11 +7302,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/purchase(options:).json": {
       "file_path": "documentation/StoreKit/product/purchase(options).md",
-      "hash": "40cd485fe36c652554e47623eeb6756ddacd8431b87c220bc7febe4dbcfcfa9d"
+      "hash": "cb39094817f9e4e61101aa9134c6100224e5c31e99fd51554c7dd2361c62e3a9"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/purchaseerror.json": {
       "file_path": "documentation/StoreKit/product/purchaseerror.md",
-      "hash": "246b51a7ecb0727a050fd75f29d115fd9669f6c6d3a11315a66ecfbfb25663ff"
+      "hash": "a133874d48f201183ffdc421976e37bd66918a460a8ae31d7b94b0c554eb16d7"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/purchaseerror/ineligibleforoffer.json": {
       "file_path": "documentation/StoreKit/product/purchaseerror/ineligibleforoffer.md",
@@ -7298,7 +7358,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/purchaseoption/appaccounttoken(_:).json": {
       "file_path": "documentation/StoreKit/product/purchaseoption/appaccounttoken(_).md",
-      "hash": "a1dced70c89cd39c52460687b13346a841d24fb2c457871304c7fc326e83050a"
+      "hash": "42f73a5d21cb5853d74a0b0ad70849c8c26621a6332a5c5fb9652e7ceab5df46"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/purchaseoption/billingplantype(_:).json": {
       "file_path": "documentation/StoreKit/product/purchaseoption/billingplantype(_).md",
@@ -7306,7 +7366,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/purchaseoption/codeoffer(referencename:).json": {
       "file_path": "documentation/StoreKit/product/purchaseoption/codeoffer(referencename).md",
-      "hash": "a5f829b6e115cfbe12a02ea0345c4313d2d430e48127480910a538e94bfe0da1"
+      "hash": "7ed84b4d9bc04db57e1464c1aea019f136c236a914fde46570a6fe96a8b7a90b"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/purchaseoption/custom(key:value:)-3g3nc.json": {
       "file_path": "documentation/StoreKit/product/purchaseoption/custom(key,value)-3g3nc.md",
@@ -7326,7 +7386,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/purchaseoption/introductoryoffereligibility(compactjws:).json": {
       "file_path": "documentation/StoreKit/product/purchaseoption/introductoryoffereligibility(compactjws).md",
-      "hash": "318652215fdeb555c1e89f673406a390ef61a13f31c5dc19974010b97b80a78f"
+      "hash": "fcdce0ce10e23306964bdb64b8c0069f81b8d3674685f2146e3ee26db0c4decb"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/purchaseoption/multiseatinvitationsheetsuppressed(_:).json": {
       "file_path": "documentation/StoreKit/product/purchaseoption/multiseatinvitationsheetsuppressed(_).md",
@@ -7338,15 +7398,15 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/purchaseoption/promotionaloffer(_:compactjws:).json": {
       "file_path": "documentation/StoreKit/product/purchaseoption/promotionaloffer(_,compactjws).md",
-      "hash": "d94cac6dd1ba2dbac8c352b3a7479fb2dd37ee811056e6bf9d36ff270ad9e5a4"
+      "hash": "d69d0e4217f79742e7ab0853742cd2ea4c7676a7cdf15c0cfe0673598b7818a4"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/purchaseoption/promotionaloffer(id:).json": {
       "file_path": "documentation/StoreKit/product/purchaseoption/promotionaloffer(id).md",
-      "hash": "ab58243f1b2a99020bc199071f215e06621174b4850b324833395f8ee18f1502"
+      "hash": "525c4161b7ac66b29c359ca6523010841af241ad1bf80e773593ce20ef719e04"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/purchaseoption/promotionaloffer(offerid:keyid:nonce:signature:timestamp:).json": {
       "file_path": "documentation/StoreKit/product/purchaseoption/promotionaloffer(offerid,keyid,nonce,signature,timestamp).md",
-      "hash": "b9e069db2339981566e13210d83583c680fe2d2b5a06de5fe68a4f1bafd38bba"
+      "hash": "52ac9ff76b1bee3b88858bfedbb2aaf80a8bdef0b3db0daed1ed486a06034eea"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/purchaseoption/promotionaloffer(offerid:signature:).json": {
       "file_path": "documentation/StoreKit/product/purchaseoption/promotionaloffer(offerid,signature).md",
@@ -7386,15 +7446,15 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/purchaseresult.json": {
       "file_path": "documentation/StoreKit/product/purchaseresult.md",
-      "hash": "d374edfdd33d6c10dd63e91f8409415590df0ef55951498bc4c1cfcb7e5e715a"
+      "hash": "9098d612f9a4ebd1d9cd7d360e7a9a139c4854ce96517fac4be152f5fb42f649"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/purchaseresult/pending.json": {
       "file_path": "documentation/StoreKit/product/purchaseresult/pending.md",
-      "hash": "5e5f435fdfa95fea230b1187c42e4d4d5a026b4ab50f83d7ba002e104abbc3b6"
+      "hash": "524dc831c9029d52f278ca675e98bebab839c8df2fe9987661d8b679c0742deb"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/purchaseresult/success(_:).json": {
       "file_path": "documentation/StoreKit/product/purchaseresult/success(_).md",
-      "hash": "80958540228b6e1977034906a561fd2f590b7b555c09e325dd7d83021b39381f"
+      "hash": "6d2ecd83959206e74c2ee08ff5f9a1a6b0778f1b035329a5a032e369a7b2fefe"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/purchaseresult/usercancelled.json": {
       "file_path": "documentation/StoreKit/product/purchaseresult/usercancelled.md",
@@ -7402,11 +7462,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscription.json": {
       "file_path": "documentation/StoreKit/product/subscription.md",
-      "hash": "c3b033bba2ed7486b9a16fc14dc3d9c6a8337bc2f72b442c692d4e750eac099e"
+      "hash": "0f161d254096e9f9e932aa6e14587876267524951be907c1ec768ba47bb8d6bd"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscriptioninfo.json": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo.md",
-      "hash": "4d28e38eca1f8f294e20d30e807dc9c6af0b1be242b47cace3088f26b18e7c49"
+      "hash": "a9742b37b46aa04a97219a6a388bb4d02cb6b8eaa23c78cb80c8bb1e1b29fc93"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscriptioninfo/billinginfo.json": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/billinginfo.md",
@@ -7442,47 +7502,47 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscriptioninfo/bundledsubscription.json": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/bundledsubscription.md",
-      "hash": "84fde333fb2c593240caf2650576ae1e97ebb92f378c6f893a2380672f348811"
+      "hash": "030de5138ddca894acbd65419cdffcf7be0902f707c9d75a2f47f3d8828d3dd4"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscriptioninfo/bundledsubscription/description.json": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/bundledsubscription/description.md",
-      "hash": "dda67c4b79020d219090b6c2c612247275f76e97bd5fa252831e3759b9fdbbad"
+      "hash": "5c05dcbda6081de3bb6b0b6d2f2099182d41adbbb53a9b639c95c676f11948b1"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscriptioninfo/bundledsubscription/displayname.json": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/bundledsubscription/displayname.md",
-      "hash": "513956a88e1fa7db1bebe0655d1830d82e0ec6c04b26fc89669ba8d9ed78d974"
+      "hash": "31d32c3057b804bf7e2d04effd71bde50bf92b9bef31b1e419de007f8aebbe44"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscriptioninfo/bundledsubscription/displayprice.json": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/bundledsubscription/displayprice.md",
-      "hash": "c0377fd50d4f2b5b8711126d5d6ac8d76e77cc30cc0fe5b320fe2d61ed066679"
+      "hash": "4b94b7c57311c1b4e9f2509a8517493e8151c7e3f2a5eaf0796e63f17e60f384"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscriptioninfo/bundledsubscription/id.json": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/bundledsubscription/id.md",
-      "hash": "3e3116d6b2b9a84b236e5b8ff5590be310076374eee4fbd0cf07ddc2043c663f"
+      "hash": "7ff46d6ab7e7b1d7e4a18cef771d30b700798e7c23599d112a6f70484f1732af"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscriptioninfo/bundledsubscription/isfamilyshareable.json": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/bundledsubscription/isfamilyshareable.md",
-      "hash": "6d60beb00d82ee1275ce921c8b0750b0efa9558510a56f3338e8c34b6a6064a4"
+      "hash": "3177c32d921d9ed78dd0a71c6b73f750220b29c6776f73c11c0d9a144fda693f"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscriptioninfo/bundledsubscription/price.json": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/bundledsubscription/price.md",
-      "hash": "a8a7b0cee44da1ef5c145d77e802aea0e0b1982cc137d4140645742a51a0fa0e"
+      "hash": "d3a4c5a9da928290424f920f9ed6c32af931c7f8027ecdfaf32c03ea0fa82db3"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscriptioninfo/bundledsubscription/subscriptiongroupdisplayname.json": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/bundledsubscription/subscriptiongroupdisplayname.md",
-      "hash": "dbc187adb483a286c9a4626eaf27dea6fe9f9b7e276db01a27f026cc9f4a3b95"
+      "hash": "e2bc7457cc1d0d0f575b38653e4f6e7b4e8472c6a92b8e68b2acf6149c66a743"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscriptioninfo/bundledsubscription/subscriptiongroupid.json": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/bundledsubscription/subscriptiongroupid.md",
-      "hash": "3771392f6105199532967df7e31dd0e6bd6373c9012c044b501ee57422a33dfd"
+      "hash": "1fa2a3ba1d248860553e9ca4d30dc022359b6910e7d2bad812c55607a4fdcc05"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscriptioninfo/bundledsubscription/subscriptiongrouplevel.json": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/bundledsubscription/subscriptiongrouplevel.md",
-      "hash": "b99778d743390994c0336ac9014e4131de1bd2ff8c68040fced9b7980dbfbd13"
+      "hash": "df408b6dcbb972a9792df6dbfba5da5f1111cd196c63f4549412b016072fd84f"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscriptioninfo/bundledsubscriptions.json": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/bundledsubscriptions.md",
-      "hash": "0d1c793d76abd616375eb5dcd0f205acf181c2ae9276b62fa52f17ffffe28c9c"
+      "hash": "7ef36988c8ec00a80ab4969c5022ba508d1c3278b1d3eff9d86f02ebc7368cdd"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscriptioninfo/commitmentinfo.json": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/commitmentinfo.md",
@@ -7510,15 +7570,15 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscriptioninfo/introductoryoffer.json": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/introductoryoffer.md",
-      "hash": "cec77fd8245eaf312e1727e4275e227c15c99b5eb779fce7ef5180db9a7ba83d"
+      "hash": "cb9107a1c07b9b270f75ebacc21b896cdae953848551bbabd97687804ea2dfa5"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscriptioninfo/iseligibleforintrooffer(for:).json": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/iseligibleforintrooffer(for).md",
-      "hash": "1ee2c29a1917aaac6b1c5ef0184ba4fb07a068ae2d25731fe0e0118d16012c23"
+      "hash": "2259909272a8e76802871dd85de3b9f5cca85f17b8265cb1a8edddfde2b067a3"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscriptioninfo/iseligibleforintrooffer.json": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/iseligibleforintrooffer.md",
-      "hash": "3e6395455d2ad1bc5565914816492efceffaaec0ab1a416fb62ed1e63e1f2177"
+      "hash": "0998b980338b9bd5a3791fc673960170cd1f7d57e00b345220386ee38ee79c0a"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscriptioninfo/multiseatdatasharingconsenteligibility(originaltransactionid:).json": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/multiseatdatasharingconsenteligibility(originaltransactionid).md",
@@ -7654,7 +7714,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscriptioninfo/renewalinfo.json": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalinfo.md",
-      "hash": "7a3d6d7c221d06c6ac2b10aa3c0f30857c7ecd5811937ab6f4094d07dfa941c5"
+      "hash": "4e340d8a5073bf6753be0c47b0d4d10c81f70c7c4a103d6efd857f2221ec3a07"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscriptioninfo/renewalinfo/advancedcommerceinfo-swift.property.json": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalinfo/advancedcommerceinfo-swift.property.md",
@@ -7750,19 +7810,19 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscriptioninfo/renewalinfo/autorenewpreference.json": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalinfo/autorenewpreference.md",
-      "hash": "44742170973c1445922665a9d5d3ffdf511912f05a498b5467490a45de5a8dc9"
+      "hash": "48816e526d9a57f8093bd65f1c8c158be748d2c4a510c78b01503b03e4ae1074"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscriptioninfo/renewalinfo/bundleoriginaltransactionid.json": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalinfo/bundleoriginaltransactionid.md",
-      "hash": "1a2087e621734e60878a9f85c66e88a5f38bdb0a1a7479d1ecf0476a27100472"
+      "hash": "b0052178a915f1a4e7e74a023cb01ef4e9640c18f03f6c2ee52f2a02fe6aff76"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscriptioninfo/renewalinfo/bundleproductid.json": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalinfo/bundleproductid.md",
-      "hash": "0927e675a6c4cbbebbf1224407461e90d3ecc0d15193ae3403ac5469acd27146"
+      "hash": "3c1c836a6a2cbcfc77136c4ac3cd2e8e098e1df557c16f48809342ba10ef446e"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscriptioninfo/renewalinfo/bundlesubscriptiongroupid.json": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalinfo/bundlesubscriptiongroupid.md",
-      "hash": "74a5b7f00967a8a8808e94b313e1f77488858cf7d25d7bcbed344f6c5821cdea"
+      "hash": "dda83c44ca87a36b46ed2a74ecc74c53079c5a0e83d5c3b975bf18270dd18c68"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscriptioninfo/renewalinfo/commitmentinfo-swift.property.json": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalinfo/commitmentinfo-swift.property.md",
@@ -7826,23 +7886,23 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscriptioninfo/renewalinfo/expirationreason-swift.property.json": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalinfo/expirationreason-swift.property.md",
-      "hash": "18ca06828c7159fdfd8fa4e0696446ac771ed171b3216f92161c2f385051c193"
+      "hash": "5c735319e1b9078d0528f68d54b30832e889a011b8d58be097d4e4566b594078"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscriptioninfo/renewalinfo/expirationreason-swift.struct.json": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalinfo/expirationreason-swift.struct.md",
-      "hash": "26e44b54ca0b92ae6a4788a54f44deae0f28f18e280da9c5cf2c0ef2dc3905a6"
+      "hash": "676eea7a199a45d597a83d09afb692408c378383a896f8badf998d2ce8e62d0e"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscriptioninfo/renewalinfo/expirationreason-swift.struct/autorenewdisabled.json": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalinfo/expirationreason-swift.struct/autorenewdisabled.md",
-      "hash": "a68c32b88cdf677604a79c8f5bfd3904340dd4a2e9eab216dceeea0208abfbc5"
+      "hash": "164055188bea795119a1eaeb7c497b8136ea6246f38cd1a7c26b63111dc4535a"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscriptioninfo/renewalinfo/expirationreason-swift.struct/billingerror.json": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalinfo/expirationreason-swift.struct/billingerror.md",
-      "hash": "5254ad51e8c70744e0b13b45f70d391f7564bd733d208d456b235d6676fb1b15"
+      "hash": "1b69e5597a03f6a0ab1cdd6351c9f14db073045d5383de8e709f5b4d757b2e7e"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscriptioninfo/renewalinfo/expirationreason-swift.struct/didnotconsenttopriceincrease.json": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalinfo/expirationreason-swift.struct/didnotconsenttopriceincrease.md",
-      "hash": "f2b28c955268428e8d4ec022d65c3984062b59e2cc7b8d6c51360dec22ba706d"
+      "hash": "106600c56d1434a22ee668246c045d5b60b8262ebb44025c72f6629e9ad81174"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscriptioninfo/renewalinfo/expirationreason-swift.struct/localizeddescription.json": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalinfo/expirationreason-swift.struct/localizeddescription.md",
@@ -7850,23 +7910,23 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscriptioninfo/renewalinfo/expirationreason-swift.struct/productunavailable.json": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalinfo/expirationreason-swift.struct/productunavailable.md",
-      "hash": "a0b7dd5e28a7e350d419eb7cc8db4826b967deb60194cd2af0391c9c37133ccd"
+      "hash": "3e3703d83ace6b1a7a6d1a457edd45c3e07e6ff5089807d841e44f7b64f9a16c"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscriptioninfo/renewalinfo/expirationreason-swift.struct/unbundled.json": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalinfo/expirationreason-swift.struct/unbundled.md",
-      "hash": "ee39c57cf3c07c05556ebbd832ec8df84c4d8f95ceb52c21b870745395044109"
+      "hash": "b97c0be9fb005dd4cd2e55200809a0901feaf43c43f2ffeb8bbdb99bf3dd5195"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscriptioninfo/renewalinfo/expirationreason-swift.struct/unknown.json": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalinfo/expirationreason-swift.struct/unknown.md",
-      "hash": "fbe120b15c27461c999895db9670bcfce8f2a22a90f07456405d395ef1c9a4ba"
+      "hash": "2d771b696cd69fb13337e38c68004b4be227b12efb0f9644d2b5f1adab8d8a56"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscriptioninfo/renewalinfo/graceperiodexpirationdate.json": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalinfo/graceperiodexpirationdate.md",
-      "hash": "e577c0dd49a6e078ab5f7588ba9b7fc6237f9c85d4494c7553364bc8852c1d3e"
+      "hash": "faa43b41c21a79a39ad6570e20f8aa5ef0449a01c8580ed331a98de73e02e71c"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscriptioninfo/renewalinfo/isinbillingretry.json": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalinfo/isinbillingretry.md",
-      "hash": "d8d93e47de573c5dc05f221c69b3f3b10370f7280241cef1512c87d908ab6f5a"
+      "hash": "062cf89f7a01090a7e7a52f4c6a079420856c66ec3d847d9d05d5967dc5f191c"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscriptioninfo/renewalinfo/jsonrepresentation.json": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalinfo/jsonrepresentation.md",
@@ -7914,7 +7974,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscriptioninfo/renewalinfo/priceincreasestatus-swift.enum/agreed.json": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalinfo/priceincreasestatus-swift.enum/agreed.md",
-      "hash": "3ef04084430989f327060c44c66f842361cf52992f161f2ee21c961f8538d40a"
+      "hash": "d0eab7ea2780823ca2c95d7eb1e53972661f24b725233706a3b7f81c4d1c214d"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscriptioninfo/renewalinfo/priceincreasestatus-swift.enum/localizeddescription.json": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalinfo/priceincreasestatus-swift.enum/localizeddescription.md",
@@ -7922,15 +7982,15 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscriptioninfo/renewalinfo/priceincreasestatus-swift.enum/noincreasepending.json": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalinfo/priceincreasestatus-swift.enum/noincreasepending.md",
-      "hash": "8f5e29e5a7c8f94c5fefe67399163b3ec5e99b87c9ac253b89bfa897919d8b9b"
+      "hash": "5b39429411cd725c5c314f17c10d19bf316999d49530c44532378d2c8ac7530c"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscriptioninfo/renewalinfo/priceincreasestatus-swift.enum/pending.json": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalinfo/priceincreasestatus-swift.enum/pending.md",
-      "hash": "b86c032203940fb4053585505f907e6f2a624379f1138608470e49cb8f7eb254"
+      "hash": "441b45528a79a0c96d8c822ed083cbee552a64e5e2e9d72507c12e4458adf630"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscriptioninfo/renewalinfo/priceincreasestatus-swift.property.json": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalinfo/priceincreasestatus-swift.property.md",
-      "hash": "88ebe0faafb15effb5b31a551cc0cf92b9a6bce3bb3b1021637cf3e7984e2b96"
+      "hash": "5de00ec927b84a619fdedf4b30315eaaf172e505cd67af7bcc1eb806021b9d5c"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscriptioninfo/renewalinfo/recentsubscriptionstartdate.json": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalinfo/recentsubscriptionstartdate.md",
@@ -7946,7 +8006,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscriptioninfo/renewalinfo/renewalprice.json": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalinfo/renewalprice.md",
-      "hash": "d4c14521489d49ba486e7d658e4bae348ff264f2a946ed867600a59b1130aa86"
+      "hash": "2a22ae9904fd87f619e3746df76ecc5c698fa74e7992a046f6489d0b0202e135"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscriptioninfo/renewalinfo/renewalquantity.json": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalinfo/renewalquantity.md",
@@ -7958,55 +8018,55 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscriptioninfo/renewalinfo/willautorenew.json": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalinfo/willautorenew.md",
-      "hash": "14c8ddd0b5f47b90ab64620fbfd72bad43dec2754101f45ee60460cb0445ae79"
+      "hash": "23690a661a702174fee06c462f14f02521588b35b97b25b8a601875af3714cbc"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscriptioninfo/renewalinfo/willunbundle.json": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalinfo/willunbundle.md",
-      "hash": "1b56d69344caf0c1c281f1f09a1d3cd00d78b74aa0c331951ad3fd3b8114900c"
+      "hash": "3575c594c68e96a86e033dd5af532013f7ff61c1a1ce1238f2933f4574ba1a12"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscriptioninfo/renewalstate.json": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalstate.md",
-      "hash": "70e17bdb14021b82d46afbd2696a5dad197745ad0538943d274f2fa11488f8ba"
+      "hash": "b6cb9394d0b567fc2bbd26b4623b563cc9c07a62671d40230d0cd217f2ad42d9"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscriptioninfo/renewalstate/expired.json": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalstate/expired.md",
-      "hash": "795d1937c9440e547a52c08308aa2d155bdaa5223fb243caf0b6b204c4908554"
+      "hash": "7a592d993aa628847e20a6bd00557365b023034915b1bb4e09c92e75869eab05"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscriptioninfo/renewalstate/inbillingretryperiod.json": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalstate/inbillingretryperiod.md",
-      "hash": "8b8a8414caf83b51bdde69faf0c1fe97c52ae1920544dab3f2b18138aa7d44b3"
+      "hash": "0947ba867ddd8b5d6e874c07ddc174f4114dbffdf96956f2b575693544f9a336"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscriptioninfo/renewalstate/ingraceperiod.json": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalstate/ingraceperiod.md",
-      "hash": "c430e5dbaca0f961ee2175e0cd3c368b08cb195c162fdb27a9f0c421ffead5b7"
+      "hash": "7ed0f5cccbb08c1609b8a709524f3b6f0a15209a7cc7af5b4d3bae36c1a1191a"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscriptioninfo/renewalstate/localizeddescription.json": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalstate/localizeddescription.md",
-      "hash": "0068f53a0ee37fdde95dbed98a4d499c52c6efd2542ec3bfba85d56168a0db0e"
+      "hash": "9e7fae15234bdd359e996280b73149c262f8c960a9d102ced9d623f5ab94b8b7"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscriptioninfo/renewalstate/revoked.json": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalstate/revoked.md",
-      "hash": "f8a8a8c3f026589c160ef4d021c2c7954ac4cfc880bd8ad32c28c0475d0ccb76"
+      "hash": "a52469e87831a534ab8d4c97ffce0470eefbf3913e46f66289725d7b7f9a99ff"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscriptioninfo/renewalstate/subscribed.json": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/renewalstate/subscribed.md",
-      "hash": "bd150450091e6b3dbd806b506056f542b5aee436949ee4b53c8af4fb53103d19"
+      "hash": "bdfda29d77dc092a0c550426a516bcc8acd13851c7f37e8cc729ce919b300f75"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscriptioninfo/status(for:).json": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/status(for).md",
-      "hash": "770ea16e46cc159fc44ac49857ccddb926e78ae2780b6aa29803588df88ef471"
+      "hash": "87c63ca6c1e2416c7dd23e6ec408c2db87cc99e9f822b4044fbc456aa62694b4"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscriptioninfo/status(transactionid:).json": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/status(transactionid).md",
-      "hash": "91e0d9f29c4cf404d8bc0409b175a4831dd8a3508b7b7a3e5f8aceac9f3d7b64"
+      "hash": "c0d7d88560d587b2d0646105bfc6c86b4e4d30793e7b6b88a3244f65ee53b9da"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscriptioninfo/status-swift.property.json": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/status-swift.property.md",
-      "hash": "0673e7b4951c4f0b7b1138f971703cfca9b76f0cf10361ce1246593c22951dd3"
+      "hash": "b9f1c25d95253072e4f778ca5e229cdca3ff45cbc43a8d45538e1f1d9b9101ca"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscriptioninfo/status-swift.struct.json": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/status-swift.struct.md",
-      "hash": "771edd71d2dda8918c05e13c4971e9010937233d3496575a46ed68c446097f06"
+      "hash": "47989b7cde57d60f74ecd8ee403a2e0cffa72918d5fbd8618c9027caf77b5e05"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscriptioninfo/status-swift.struct/all.json": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/status-swift.struct/all.md",
@@ -8014,11 +8074,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscriptioninfo/status-swift.struct/renewalinfo.json": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/status-swift.struct/renewalinfo.md",
-      "hash": "63dd3e6fbf4ca1f6ad23c48f74f39a88450cf2ccec9f7493940435114034a9a5"
+      "hash": "1c11de528451201a305736969d2d9793cd1a5900b4be60b53f63f8c134a43392"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscriptioninfo/status-swift.struct/state.json": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/status-swift.struct/state.md",
-      "hash": "4590a1178f45e6f89c31ebb419975df9c5f342e54615e5e9398dc6bc826f3725"
+      "hash": "06502c925556fc6fc27390defb94a0f0fb0c856c707a288da6ef03904abf7e36"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscriptioninfo/status-swift.struct/statuses.json": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/status-swift.struct/statuses.md",
@@ -8026,19 +8086,19 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscriptioninfo/status-swift.struct/transaction.json": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/status-swift.struct/transaction.md",
-      "hash": "c23ab72b8c31606631c7a1c389f2e44ff5f94d3ade6b8a4d59117247b3d529a8"
+      "hash": "b0ec0bfc82cedbde0455ac883083f1f6a5db2dbccf9d83063e5750d83d73ebfa"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscriptioninfo/status-swift.struct/updates.json": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/status-swift.struct/updates.md",
-      "hash": "e7c8c9a566a4abae0ec1195fd587c9dd8364a5641f10ae1a2762128448193567"
+      "hash": "45c5e15880b622dd675c04b1125c0d0030ade0a9b3810cfd80fdb73642c0de71"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscriptioninfo/subscriptiongroupid.json": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/subscriptiongroupid.md",
-      "hash": "96aa0aa41a8873fd326ed8756643d6ff07432616d0622bd6410371774fa2ad4d"
+      "hash": "96080cc399ded15dc3b446bce92e8d940fea413981339c8d90fb65cfa9290728"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscriptioninfo/subscriptionperiod.json": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/subscriptionperiod.md",
-      "hash": "1f22a54fc76b0c49840f18af6d48a5017ca1a1b0f4beb939b71c9ad22649f12d"
+      "hash": "16125d449f97a0e8a711d46355f18f9a12e2cbee1869e7bc8b34ce6108ba8b6c"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscriptioninfo/winbackoffers.json": {
       "file_path": "documentation/StoreKit/product/subscriptioninfo/winbackoffers.md",
@@ -8046,7 +8106,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscriptionoffer.json": {
       "file_path": "documentation/StoreKit/product/subscriptionoffer.md",
-      "hash": "a33be8dd7699f70bcc1155691a938d19bf6e4b24a11df83217aabe5178d74e12"
+      "hash": "95810db6fb776855fdec602ae3391bbc70a5bc8004675d3532780f2ebec4ec24"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/subscriptionoffer/displayprice.json": {
       "file_path": "documentation/StoreKit/product/subscriptionoffer/displayprice.md",
@@ -8294,7 +8354,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/product/type.json": {
       "file_path": "documentation/StoreKit/product/type.md",
-      "hash": "e10fa862ed59e973947630cac8b7a8b280e3f7c222c112369d279f8fee4fc2d6"
+      "hash": "c9aaadcfa60b7429fb2135f5a96fdbc86170f3a859708118f7abea13506eff92"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/producticonphase.json": {
       "file_path": "documentation/StoreKit/producticonphase.md",
@@ -10322,7 +10382,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/storekit-views.json": {
       "file_path": "documentation/StoreKit/storekit-views.md",
-      "hash": "ec08dbb2937aab5c00d2341c539a7a2a17c3e58afdd018cff0f02fcb4017d9ee"
+      "hash": "f370ef11395e328f2a872bf714f1a58d7a1eedfefe6945bcf94ac0ce2f514aaf"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/storekitbundle.json": {
       "file_path": "documentation/StoreKit/storekitbundle.md",
@@ -10330,7 +10390,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/storekiterror.json": {
       "file_path": "documentation/StoreKit/storekiterror.md",
-      "hash": "f6b836e7a06915772782ada5a8fe31a9065b4bc5e34ca9a8127fe408774e4af0"
+      "hash": "8633a7c7c2099d299561a4e15947081f425fcd46a780fd1f8970312216fa3c15"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/storekiterror/invalidpresentationcontext.json": {
       "file_path": "documentation/StoreKit/storekiterror/invalidpresentationcontext.md",
@@ -11168,9 +11228,21 @@
       "file_path": "documentation/StoreKit/testing-a-product-request.md",
       "hash": "c6a1420180ceb063848b0566589d97c5e8edce8565bba9888a69a75efb69714d"
     },
+    "https://developer.apple.com/tutorials/data/documentation/storekit/testing-a-promotional-offer-in-xcode.json": {
+      "file_path": "documentation/StoreKit/testing-a-promotional-offer-in-xcode.md",
+      "hash": "f4215fe5c1e583e4c6bb1b86ccd5bf0b69b4cae337d78bf8045200dc84873cd1"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/storekit/testing-a-subscription-bundle-or-suite-in-xcode.json": {
+      "file_path": "documentation/StoreKit/testing-a-subscription-bundle-or-suite-in-xcode.md",
+      "hash": "234b7484be5c28fdab870acf12464f38232b5bcf96da5c3cf5cde4e6cfc6676f"
+    },
     "https://developer.apple.com/tutorials/data/documentation/storekit/testing-a-successful-transaction.json": {
       "file_path": "documentation/StoreKit/testing-a-successful-transaction.md",
       "hash": "5195b78bab918c7eef2e5b8a78622e0d6777b797204cf667edee2ec13859103e"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/storekit/testing-a-volume-purchase-in-xcode.json": {
+      "file_path": "documentation/StoreKit/testing-a-volume-purchase-in-xcode.md",
+      "hash": "3ec3079b478edc21c2cdafd4a3f2072c79829220b53af669f74565190ed1314a"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/testing-ad-attributions-with-a-downloaded-profile.json": {
       "file_path": "documentation/StoreKit/testing-ad-attributions-with-a-downloaded-profile.md",
@@ -11184,9 +11256,21 @@
       "file_path": "documentation/StoreKit/testing-an-auto-renewable-subscription.md",
       "hash": "d0f015a632b3359cfa91e9a31c748a160a687cc5fb6d28129e87e795b28173ff"
     },
+    "https://developer.apple.com/tutorials/data/documentation/storekit/testing-an-interrupted-purchase-in-xcode.json": {
+      "file_path": "documentation/StoreKit/testing-an-interrupted-purchase-in-xcode.md",
+      "hash": "ffcbfcb045fa5d9912669769588021d798135a983327525cfb31df2df8da6598"
+    },
     "https://developer.apple.com/tutorials/data/documentation/storekit/testing-an-interrupted-purchase.json": {
       "file_path": "documentation/StoreKit/testing-an-interrupted-purchase.md",
       "hash": "58c5e5dfc3e3a844c45713cc22f941423e2597eb8faf07dd353fa5acf12eb2e6"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/storekit/testing-an-introductory-offer-in-xcode.json": {
+      "file_path": "documentation/StoreKit/testing-an-introductory-offer-in-xcode.md",
+      "hash": "4bee375e606ab558d72df0a4e7e62ca7d04f0993917bcac812f9df3fed863137"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/storekit/testing-an-offer-code-in-xcode.json": {
+      "file_path": "documentation/StoreKit/testing-an-offer-code-in-xcode.md",
+      "hash": "b9c404dc34ea20d92445d8ed3df8836c597f32eb36f0d585c4fd979feea73530"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/testing-app-store-server-notifications.json": {
       "file_path": "documentation/StoreKit/testing-app-store-server-notifications.md",
@@ -11198,11 +11282,15 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/testing-ask-to-buy-in-xcode.json": {
       "file_path": "documentation/StoreKit/testing-ask-to-buy-in-xcode.md",
-      "hash": "b8ee5d65587c1fb78c86c213d7547ef04e143a3d0c1e2aec799411f4d31f8c16"
+      "hash": "aa2d9594986d1f2e9c8ef540b36524a0c9178c381514c54964f592fd19f5e9e7"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/testing-at-all-stages-of-development-with-xcode-and-the-sandbox.json": {
       "file_path": "documentation/StoreKit/testing-at-all-stages-of-development-with-xcode-and-the-sandbox.md",
-      "hash": "b8bf3172a4ee08e30cd9b00e6d2aa7bb6a147944e5be223bb110ebbb30cb54aa"
+      "hash": "9979b55d89bcd1126cdf861d0dc7002d5ab065b8d5b6c0010cfb6f2a974bfbc7"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/storekit/testing-billing-retry-and-grace-periods-in-xcode.json": {
+      "file_path": "documentation/StoreKit/testing-billing-retry-and-grace-periods-in-xcode.md",
+      "hash": "26f04c805c3372bad0c9523b517d9c15ab00bb20fc1a2c98bf21f10e44918a89"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/testing-complete-transactions.json": {
       "file_path": "documentation/StoreKit/testing-complete-transactions.md",
@@ -11226,11 +11314,15 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/testing-in-app-purchases-in-xcode.json": {
       "file_path": "documentation/StoreKit/testing-in-app-purchases-in-xcode.md",
-      "hash": "56862644c369a8fc5809e09819e87404673296c1d4891f99d4c8ac515e93fc17"
+      "hash": "fa4f0b71acc1573981c862c74ba02d0c266fb18b60e0e369ebfcde20082fa0b0"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/testing-in-app-purchases-with-sandbox.json": {
       "file_path": "documentation/StoreKit/testing-in-app-purchases-with-sandbox.md",
-      "hash": "05272e06bcf2394d3837484c242ad92c03d87cafbda3cce3b03d53e55f050fa3"
+      "hash": "2e84a4b9ea6be85325ae4c682f01261089fb8536d8b43792c281b9319e6dfd92"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/storekit/testing-in-app-purchases-with-storekit-testing-in-xcode.json": {
+      "file_path": "documentation/StoreKit/testing-in-app-purchases-with-storekit-testing-in-xcode.md",
+      "hash": "81285771423a74b1881d58625df6a004855948282e9910e30c4d0f8f59d526eb"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/testing-introductory-offers.json": {
       "file_path": "documentation/StoreKit/testing-introductory-offers.md",
@@ -11240,9 +11332,17 @@
       "file_path": "documentation/StoreKit/testing-invalid-product-identifier-handling.md",
       "hash": "3ff28441e6e4a42b6c49a1271ddd77e1303a8db8e6ddfc45334cb61a3a4ab3f1"
     },
+    "https://developer.apple.com/tutorials/data/documentation/storekit/testing-managing-subscriptions-in-xcode.json": {
+      "file_path": "documentation/StoreKit/testing-managing-subscriptions-in-xcode.md",
+      "hash": "dab59904aaab891ea0d16466455b160e5a3dd9c77035771a15526b28d4d217e3"
+    },
     "https://developer.apple.com/tutorials/data/documentation/storekit/testing-multiseat-subscriptions.json": {
       "file_path": "documentation/StoreKit/testing-multiseat-subscriptions.md",
       "hash": "79e10982e9cc350b45f9361831d70808c498e19c12cfacae8ea00db392e5e471"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/storekit/testing-price-increase-consent-in-xcode.json": {
+      "file_path": "documentation/StoreKit/testing-price-increase-consent-in-xcode.md",
+      "hash": "365b8929efc1b997690b867230878eab59acd60140e2af13bb9db402096f63b3"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/testing-promoted-in-app-purchases.json": {
       "file_path": "documentation/StoreKit/testing-promoted-in-app-purchases.md",
@@ -11254,7 +11354,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/testing-refund-requests.json": {
       "file_path": "documentation/StoreKit/testing-refund-requests.md",
-      "hash": "9ca91292ede5d0a6a14e130fc5d58d5d0d42f3177826778431f2a5a11f999327"
+      "hash": "c53286030678cbfe9a2d0353f7f083438e1fb81c89ff512a6b1da4e4660d46f5"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/storekit/testing-restoring-purchases-in-xcode.json": {
+      "file_path": "documentation/StoreKit/testing-restoring-purchases-in-xcode.md",
+      "hash": "75dc28d5cb614cadd6017f912bd52d434682c0f373d09de3850ce78767b20a95"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/testing-resubscribing-from-the-subscriptions-page.json": {
       "file_path": "documentation/StoreKit/testing-resubscribing-from-the-subscriptions-page.md",
@@ -11274,15 +11378,15 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/testing-win-back-offers-in-xcode.json": {
       "file_path": "documentation/StoreKit/testing-win-back-offers-in-xcode.md",
-      "hash": "aada7979816b7655c41421d4dd70d62233cc41cf1176590e65d6e8b7dc7a2f8f"
+      "hash": "c75919531ce98c67303dee4eef7a5ff992d9051bc8568e5ff75eb0bfe766d7f9"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/transaction-properties.json": {
       "file_path": "documentation/StoreKit/transaction-properties.md",
-      "hash": "f278d00d0194bac5e28a56039184abee5e98b39addcc970fe3c5b1839b8803b8"
+      "hash": "ebd86fc8cdb3b42fdd7adfccf34e5c1c243f79855f143fa8568dc1214e8406b9"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/transaction.json": {
       "file_path": "documentation/StoreKit/transaction.md",
-      "hash": "30ca588210f23c79bbdead928f852e63e75219dfb3e0abc5f454522cede21ff1"
+      "hash": "c635e52bf499b1bc3fcba60a4b325a9d5d0af6c23e69bd294aa40c1d6558b0e0"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/transaction/additionaltransactionreason-swift.property.json": {
       "file_path": "documentation/StoreKit/transaction/additionaltransactionreason-swift.property.md",
@@ -11522,7 +11626,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/transaction/all.json": {
       "file_path": "documentation/StoreKit/transaction/all.md",
-      "hash": "498790885c656834ee1337bb3a1c5e1c760585357f110f8613fc6ddf0d36d301"
+      "hash": "8af197fd816552199c99b250eb3bfe899e749eaf730135306a819294f7843356"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/transaction/appaccounttoken.json": {
       "file_path": "documentation/StoreKit/transaction/appaccounttoken.md",
@@ -11538,7 +11642,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/transaction/beginrefundrequest(for:in:)-65tph.json": {
       "file_path": "documentation/StoreKit/transaction/beginrefundrequest(for,in)-65tph.md",
-      "hash": "88ec6378ddb7b8d200c9dab4a8a09cbcd4dd266f88e690b7ad8c666fd295e445"
+      "hash": "d451cbc9ba74d621335fd8efa789a652b933a8f6659355b3993952691a448ddc"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/transaction/beginrefundrequest(for:in:)-9mscy.json": {
       "file_path": "documentation/StoreKit/transaction/beginrefundrequest(for,in)-9mscy.md",
@@ -11550,7 +11654,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/transaction/beginrefundrequest(in:)-9k0pj.json": {
       "file_path": "documentation/StoreKit/transaction/beginrefundrequest(in)-9k0pj.md",
-      "hash": "0b0b6e1e44537900f7f2cecb26c5d68ca971390f2490647a995a9f45801551d8"
+      "hash": "bcc9e700bf2a12116bf05dbd260d73895ec884ab652eaf739d510f60550d27cb"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/transaction/billingplantype.json": {
       "file_path": "documentation/StoreKit/transaction/billingplantype.md",
@@ -11558,19 +11662,19 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/transaction/bundleoriginaltransactionid.json": {
       "file_path": "documentation/StoreKit/transaction/bundleoriginaltransactionid.md",
-      "hash": "0cc0457a37402026d5ba7dc406a984cb5b5594577c04ecfb4ef96539566d9bed"
+      "hash": "eda48a113fa1ba7ba0e503295d02a506916068ae3f983d048d96facdcd2219c9"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/transaction/bundleproductid.json": {
       "file_path": "documentation/StoreKit/transaction/bundleproductid.md",
-      "hash": "e92882e800bd00b1f59bfaecb468dbc6d31cf5920d69f316309f2376b74dafac"
+      "hash": "47ba8136dbacc42366fdc3ea70c1c2c4a87a706c0db46aa94126467d2009506f"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/transaction/bundlesubscriptiongroupid.json": {
       "file_path": "documentation/StoreKit/transaction/bundlesubscriptiongroupid.md",
-      "hash": "78936a0ea88674ba6357e920d75338025823fd1af7c3ab8e35660c725dfb4a86"
+      "hash": "866caeeba9c6ed70a7f7a8fa11aa74a58d7a2d22bfb5fe5bf1dc3ef98c24fdf5"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/transaction/bundletransactionid.json": {
       "file_path": "documentation/StoreKit/transaction/bundletransactionid.md",
-      "hash": "e093a497845a5051767d9c654aeca9becf73280ac05c401adc3d8869e461acfc"
+      "hash": "3affe85155dc4d74c754c8939c911eaa6394eb0eee2b963fedfc6875655ab3fa"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/transaction/commitmentinfo-swift.property.json": {
       "file_path": "documentation/StoreKit/transaction/commitmentinfo-swift.property.md",
@@ -11614,7 +11718,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/transaction/currententitlements.json": {
       "file_path": "documentation/StoreKit/transaction/currententitlements.md",
-      "hash": "f59674bf2972498b63c606bd358e4abcf607dbe3c2c27ff5439f8aa70d602ebd"
+      "hash": "5fa1c80f0fe679649a4c6fe5acf01d2784b6be840e8d4be0eb74ac69bb9b3493"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/transaction/deviceverification.json": {
       "file_path": "documentation/StoreKit/transaction/deviceverification.md",
@@ -11634,15 +11738,15 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/transaction/expirationdate.json": {
       "file_path": "documentation/StoreKit/transaction/expirationdate.md",
-      "hash": "351e072bfe411bd8253010ab67db148e9c998c3c326f7408eca6550fef6f4067"
+      "hash": "23e698c171c7a49820ef05e6674d90190349d5f5dd50b69371b7ef214fe5b2fa"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/transaction/finish().json": {
       "file_path": "documentation/StoreKit/transaction/finish().md",
-      "hash": "324ae1811f9d04bec9de332b0f7617b351037f2801055fbf31127d0295bb84b3"
+      "hash": "0d521dedccdaade76ad651244f318e294583101f058c840ffe18937df9bf1021"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/transaction/id.json": {
       "file_path": "documentation/StoreKit/transaction/id.md",
-      "hash": "73b6699e75dd31b5df1d048160494d9fdf6aa7cdae53d0136b3c1e18c729b9f6"
+      "hash": "6a2e259ad12cd8c77a5fed2b5c70e8449d6ce6df6b8051f6bb07872fe93c51f1"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/transaction/isupgraded.json": {
       "file_path": "documentation/StoreKit/transaction/isupgraded.md",
@@ -11654,7 +11758,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/transaction/latest(for:).json": {
       "file_path": "documentation/StoreKit/transaction/latest(for).md",
-      "hash": "65968de59e69784bccfac941343495307a1454db8e148c058ebae2552fb8d544"
+      "hash": "a466ba8ed8a4d0145e049b816f74e98dd55a7477dc0f8c275018592a9030014c"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/transaction/multiseatinfo-swift.property.json": {
       "file_path": "documentation/StoreKit/transaction/multiseatinfo-swift.property.md",
@@ -11702,7 +11806,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/transaction/offer-swift.property.json": {
       "file_path": "documentation/StoreKit/transaction/offer-swift.property.md",
-      "hash": "3f411030d6de9448bae1a74310c26c468c55ae3a4f4ac3a4920261ec4be6ffdc"
+      "hash": "400c987c348d74e0fa52133879767a874604021e5bec41fef7573ac6e84f6e50"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/transaction/offer-swift.struct.json": {
       "file_path": "documentation/StoreKit/transaction/offer-swift.struct.md",
@@ -11710,7 +11814,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/transaction/offer-swift.struct/id.json": {
       "file_path": "documentation/StoreKit/transaction/offer-swift.struct/id.md",
-      "hash": "703898159ffd8b474fda861459566cc321d0656f32a02cd2c63819281a637035"
+      "hash": "b0f2b1f2d547dd270e645cedd3ed2b7d59ab4752ec0a32ea9a5f155a304b3b06"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/transaction/offer-swift.struct/paymentmode-swift.property.json": {
       "file_path": "documentation/StoreKit/transaction/offer-swift.struct/paymentmode-swift.property.md",
@@ -11742,7 +11846,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/transaction/offer-swift.struct/type.json": {
       "file_path": "documentation/StoreKit/transaction/offer-swift.struct/type.md",
-      "hash": "cc66da112fd91dda3d1f5d37bd3e21c8642f2508b1f48c659124c9d138871cb8"
+      "hash": "8e996e8c8757db56e355bd8e66febfe87dd83486ddd3794c9a00af02d5fb38f3"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/transaction/offerid.json": {
       "file_path": "documentation/StoreKit/transaction/offerid.md",
@@ -11766,11 +11870,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/transaction/offertype-swift.struct/code.json": {
       "file_path": "documentation/StoreKit/transaction/offertype-swift.struct/code.md",
-      "hash": "3b98ae6998705836748102f4180161ece7dd2ff5c36e25cdf8f0b9e6d3bf1094"
+      "hash": "5d2d7ca620844cbac8749801818d887173f85897513d99689cf5a926557a7dc6"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/transaction/offertype-swift.struct/introductory.json": {
       "file_path": "documentation/StoreKit/transaction/offertype-swift.struct/introductory.md",
-      "hash": "10f81c3ecbc7c573019272517e85b13dc5a0dfe7d98000500e75ece556d1b7d9"
+      "hash": "21534343e59ff591754110a81de68a8e5437c713a7b425f3f13538829c70a085"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/transaction/offertype-swift.struct/localizeddescription.json": {
       "file_path": "documentation/StoreKit/transaction/offertype-swift.struct/localizeddescription.md",
@@ -11778,7 +11882,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/transaction/offertype-swift.struct/promotional.json": {
       "file_path": "documentation/StoreKit/transaction/offertype-swift.struct/promotional.md",
-      "hash": "c3e3f1d32c08c3b682f03215eaceeca440ff0bc9e2a75967b75792b43ef5e075"
+      "hash": "445926f78d0cd38601ea5014d238876edf60e790d3353a0a2641d4bd41e3802a"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/transaction/offertype-swift.struct/retention.json": {
       "file_path": "documentation/StoreKit/transaction/offertype-swift.struct/retention.md",
@@ -11790,7 +11894,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/transaction/originalid.json": {
       "file_path": "documentation/StoreKit/transaction/originalid.md",
-      "hash": "34d9e43cc0a9d02a96590d95cff5bd43bf3af091e66baf470fecdbd32822a50f"
+      "hash": "f3b166a4ea0c4c86beb2f92a543bb3152651a201ee19ea65e729dc2bf3bcdf05"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/transaction/originalpurchasedate.json": {
       "file_path": "documentation/StoreKit/transaction/originalpurchasedate.md",
@@ -11798,7 +11902,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/transaction/ownershiptype-swift.property.json": {
       "file_path": "documentation/StoreKit/transaction/ownershiptype-swift.property.md",
-      "hash": "887a40a4355315d9d1daf17fcca93fe8b4dc7514a432b6e88cbedcd13c62678c"
+      "hash": "2dda8ea7afa7ebe151872a218292035b37ba20d6fc27c61aaad28627c5211c8c"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/transaction/ownershiptype-swift.struct.json": {
       "file_path": "documentation/StoreKit/transaction/ownershiptype-swift.struct.md",
@@ -11806,7 +11910,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/transaction/ownershiptype-swift.struct/assigned.json": {
       "file_path": "documentation/StoreKit/transaction/ownershiptype-swift.struct/assigned.md",
-      "hash": "642edf33962164a5e3146892233132e6fff727031f6b71fccdde5dd2070ef1f8"
+      "hash": "8fe304c7f5b59cdaa2504f06dabe8837ba54e8ae4e1ceee9d94e84bd3e41e06e"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/transaction/ownershiptype-swift.struct/familyshared.json": {
       "file_path": "documentation/StoreKit/transaction/ownershiptype-swift.struct/familyshared.md",
@@ -11818,7 +11922,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/transaction/ownershiptype-swift.struct/purchased.json": {
       "file_path": "documentation/StoreKit/transaction/ownershiptype-swift.struct/purchased.md",
-      "hash": "363c9e5477096c77032289075f30fd6c792461c6340202833533e048cc60877a"
+      "hash": "e7582cc190e925edb16ead6ee1e77836540cc4bdc9af845d8d8f77c3906be232"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/transaction/previousoriginaltransactionid.json": {
       "file_path": "documentation/StoreKit/transaction/previousoriginaltransactionid.md",
@@ -11826,19 +11930,19 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/transaction/price.json": {
       "file_path": "documentation/StoreKit/transaction/price.md",
-      "hash": "de2e0455588cc74ca93f00a3c9373b6d03a0b54e050eb1218601b4152e25f6c7"
+      "hash": "2901c77aef55845be67eb9c3da37f21b7db2093624ba7a3f3dc1c0d6e21bc7f2"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/transaction/productid.json": {
       "file_path": "documentation/StoreKit/transaction/productid.md",
-      "hash": "8709e1092221e753d7b62081c86064f83b1d99aa60bc50143d99d62bacfea21b"
+      "hash": "e910c3cecb00f89ca0ec32dc26d7fb9c4bbd136be6b60167b5cad78e3ee86fa3"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/transaction/producttype.json": {
       "file_path": "documentation/StoreKit/transaction/producttype.md",
-      "hash": "9d5053e4bab7e708d9f595c960f6c623383e19be2d1b53875ab7359aeae9b60d"
+      "hash": "c3c38865e129a61b509b4b2db8674254511ddb1197d076e5891b0c0cbe700dc7"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/transaction/purchasedate.json": {
       "file_path": "documentation/StoreKit/transaction/purchasedate.md",
-      "hash": "0c8958fde5fa424209df8c482383e5e527c4c239a4d11d15413e69f520d36558"
+      "hash": "b149ade2233e93377cbb86052063d5b04d9b319dfba52940a4f1813518dab2df"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/transaction/purchasedquantity.json": {
       "file_path": "documentation/StoreKit/transaction/purchasedquantity.md",
@@ -11894,7 +11998,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/transaction/revocationdate.json": {
       "file_path": "documentation/StoreKit/transaction/revocationdate.md",
-      "hash": "5061733511e851c197233e575fab40c5d49c0f1912d30f59e277f338b237fe11"
+      "hash": "ec20ad94004441b54dca1dda9dd719f7171929b3d4c4366890e92b0263076807"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/transaction/revocationpercentage.json": {
       "file_path": "documentation/StoreKit/transaction/revocationpercentage.md",
@@ -11902,15 +12006,15 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/transaction/revocationreason-swift.property.json": {
       "file_path": "documentation/StoreKit/transaction/revocationreason-swift.property.md",
-      "hash": "9cf48b1e9f8e2513f63c7bb448a2e14f33d757f84b1b5e976422900d47ec9313"
+      "hash": "324b91a6d002e1c2124aea0d7b594273876327d6e17af012267d397a4fc17315"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/transaction/revocationreason-swift.struct.json": {
       "file_path": "documentation/StoreKit/transaction/revocationreason-swift.struct.md",
-      "hash": "b3d2c57c61b5d5d72893b2cc43a3a02cf7711e4c8a6172fe73e7e2bd1f9be8c4"
+      "hash": "14f8c07c9b0f02239883cd64265aeb4e067c7d5751dbab5a157cf632fbcc06f2"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/transaction/revocationreason-swift.struct/developerissue.json": {
       "file_path": "documentation/StoreKit/transaction/revocationreason-swift.struct/developerissue.md",
-      "hash": "1f8c6b6d72eec80f5cb6b234fb1636e6af1213c745f916700cb84d8548227f04"
+      "hash": "bc7014f7a49dd555aebfcaedd2d4447db3a1c0e0a88e53ff791b8dc301a4c58a"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/transaction/revocationreason-swift.struct/localizeddescription.json": {
       "file_path": "documentation/StoreKit/transaction/revocationreason-swift.struct/localizeddescription.md",
@@ -11918,11 +12022,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/transaction/revocationreason-swift.struct/other.json": {
       "file_path": "documentation/StoreKit/transaction/revocationreason-swift.struct/other.md",
-      "hash": "232a7d5f9cd4a2fd8a18c643ba279f21bdd484e8bdcb29cf58621ba387bf4caf"
+      "hash": "d92f8bdd13491840ed98992584601ef5ef77fbc79de26304e59582971304c231"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/transaction/revocationreason-swift.struct/upgradedtobundle.json": {
       "file_path": "documentation/StoreKit/transaction/revocationreason-swift.struct/upgradedtobundle.md",
-      "hash": "8b07d14e0906952712517ee205b07dbd20c0df13364b3b48a62265ed73e1a3bc"
+      "hash": "6b9430727c0f6cd5b1026ee8eea345e91a1ed5d04a4a39dcbcc311e0502e8abc"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/transaction/revocationtype-swift.property.json": {
       "file_path": "documentation/StoreKit/transaction/revocationtype-swift.property.md",
@@ -11966,7 +12070,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/transaction/subscriptiongroupid.json": {
       "file_path": "documentation/StoreKit/transaction/subscriptiongroupid.md",
-      "hash": "e40bd58e8f9261e26145b215d9ab926785aac770669116c418f0f55688c232eb"
+      "hash": "37f3009130b38b4a00422c89823ffc95e53d4b006543bfc0b01167f5a9ce1c29"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/transaction/subscriptionstatus.json": {
       "file_path": "documentation/StoreKit/transaction/subscriptionstatus.md",
@@ -11978,11 +12082,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/transaction/unfinished.json": {
       "file_path": "documentation/StoreKit/transaction/unfinished.md",
-      "hash": "fc19fb2c96afb5eaba196a9512e78ec45095dcdb1624bea42247453f14c74db1"
+      "hash": "3e3edeb7ba00ebf4dd5c3181a98192a554e43167c7cd5c057c0f76e87a992f96"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/transaction/updates.json": {
       "file_path": "documentation/StoreKit/transaction/updates.md",
-      "hash": "2a53dde5e48e4e783049da83cf789254b01c93005f6d76bcab2de18553f70458"
+      "hash": "74cd16fd4444a2a42065e15a1f616bb0487f6b2c9bd54f1937963a280c8c5df8"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/transaction/weborderlineitemid.json": {
       "file_path": "documentation/StoreKit/transaction/weborderlineitemid.md",
@@ -12010,7 +12114,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/verificationresult.json": {
       "file_path": "documentation/StoreKit/verificationresult.md",
-      "hash": "cf2726338f924b5c5dd83a87c5b861e88ef78353be74cc22e611f8bb1a95f2c7"
+      "hash": "e0bab5f2a4fd1f9333ff824e1bfd56ad8ebc7501ecd2e47a26c61b5f5a53b10f"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/verificationresult/deviceverification-5hvi9.json": {
       "file_path": "documentation/StoreKit/verificationresult/deviceverification-5hvi9.md",
@@ -12054,7 +12158,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/verificationresult/jwsrepresentation-21vgo.json": {
       "file_path": "documentation/StoreKit/verificationresult/jwsrepresentation-21vgo.md",
-      "hash": "214ae08b5e85ad398d0d5573e3792f1b3b4da1beea9e6e6cbd7994fc3acaba42"
+      "hash": "e003d25907a2f844ad93b9215a42aef4bc962a218830dbd7e69a99afcde38227"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/verificationresult/jwsrepresentation-6ma59.json": {
       "file_path": "documentation/StoreKit/verificationresult/jwsrepresentation-6ma59.md",
@@ -12074,7 +12178,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/verificationresult/payloadvalue.json": {
       "file_path": "documentation/StoreKit/verificationresult/payloadvalue.md",
-      "hash": "492014693e4ec682837e3c8c5f3ef3697ada307f73bb2cd6e63a0d1efe283679"
+      "hash": "c927bb103cbf5263a323cba3ac7f37d1b0373d8d046c9491876c1d2e1238bd87"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/verificationresult/signature-6d5ue.json": {
       "file_path": "documentation/StoreKit/verificationresult/signature-6d5ue.md",
@@ -12130,7 +12234,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/verificationresult/unverified(_:_:).json": {
       "file_path": "documentation/StoreKit/verificationresult/unverified(_,_).md",
-      "hash": "df9e996e8764d43b3577e2b3b8845e7af583e4e79c8289a2b886d496c77c98ab"
+      "hash": "f620a30499bbed94ffccc8b329d8cd987721ac41077aff4f73455681a4b7d929"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/verificationresult/verificationerror.json": {
       "file_path": "documentation/StoreKit/verificationresult/verificationerror.md",
@@ -12162,7 +12266,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/verificationresult/verified(_:).json": {
       "file_path": "documentation/StoreKit/verificationresult/verified(_).md",
-      "hash": "5ca644a3627819cbc3fd0cc195df72b6db70bfb1db1c5480ea016083ad609ecb"
+      "hash": "964e61cfbbe85e0c5c97f53a8537c6f8c0a6d70a10a057250d2a7795db2c9e98"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/verifying-an-install-validation-postback.json": {
       "file_path": "documentation/StoreKit/verifying-an-install-validation-postback.md",
@@ -12173,6 +12277,6 @@
     "render": {
       "version": 4
     },
-    "total_pages": 3042
+    "total_pages": 3068
   }
 }

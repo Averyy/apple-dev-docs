@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Enhanced Step Hue command in the Color Control cluster, which moves a device’s hue in a stepped transition.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

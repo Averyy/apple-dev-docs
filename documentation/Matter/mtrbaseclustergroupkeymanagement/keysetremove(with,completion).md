@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Lets an administrator remove all state of the specified group key set.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -26,6 +28,11 @@ func keySetRemove(with params: MTRGroupKeyManagementClusterKeySetRemoveParams) a
 ```objc
 - (void) keySetRemoveWithParams:(MTRGroupKeyManagementClusterKeySetRemoveParams *) params completion:(MTRStatusCompletion) completion;
 ```
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTRGroupKeyManagementClusterKeySetRemoveParams`](../mtrgroupkeymanagementclusterkeysetremoveparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

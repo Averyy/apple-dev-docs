@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The response that the Get Setup PIN command in the Account Login cluster returns, which carries the setup PIN.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -27,6 +29,7 @@ class MTRAccountLoginClusterGetSetupPINResponseParams
 
 ### Initializers
 - [init(responseValue: [String : Any]) throws](./mtraccountloginclustergetsetuppinresponseparams/init%28responsevalue%29.md)
+  Creates an instance from a response-value dictionary.
 ### Instance Properties
 - [var setupPIN: String](./mtraccountloginclustergetsetuppinresponseparams/setuppin.md)
 - [var timedInvokeTimeoutMs: NSNumber?](./mtraccountloginclustergetsetuppinresponseparams/timedinvoketimeoutms.md)

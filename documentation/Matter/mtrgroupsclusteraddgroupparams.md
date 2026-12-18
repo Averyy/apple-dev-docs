@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Add Group command in the Groups cluster, which adds an endpoint to a group with an optional name.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -22,6 +24,10 @@ class MTRGroupsClusterAddGroupParams
 ```objc
 @interface MTRGroupsClusterAddGroupParams : NSObject
 ```
+
+## Overview
+
+Pass an instance of this type to the [`addGroup(with:completion:)`](./mtrbaseclustergroups/addgroup%28with,completion%29.md) method.
 
 ## Topics
 

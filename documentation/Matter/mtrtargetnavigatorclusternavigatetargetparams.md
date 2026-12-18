@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Navigate Target command in the Target Navigator cluster, which navigates the user interface to a target.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

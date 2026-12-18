@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Test Event Trigger command in the General Diagnostics cluster, which certification tests use to trigger test-specific events.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

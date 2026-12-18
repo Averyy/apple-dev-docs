@@ -25,6 +25,7 @@ static var unfinished: Transaction.Transactions { get }
 
 - [Supporting offer codes in your app](../supporting-offer-codes-in-your-app.md)
 - [Getting started with Apple In-App Purchase using StoreKit views](../getting-started-with-in-app-purchases-using-storekit-views.md)
+- [Testing an interrupted purchase in Xcode](../testing-an-interrupted-purchase-in-xcode.md)
 
 ## Discussion
 

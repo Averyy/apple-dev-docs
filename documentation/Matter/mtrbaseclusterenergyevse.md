@@ -4,7 +4,7 @@
 **Kind**: class  
 **Role**: Class
 
-Cluster Energy EVSE
+An interface for managing electric vehicle supply equipment (EVSE).
 
 **Availability**:
 - iOS 18.4+
@@ -27,7 +27,7 @@ class MTRBaseClusterEnergyEVSE
 
 ## Overview
 
-Electric Vehicle Supply Equipment (EVSE) is equipment used to charge an Electric Vehicle (EV) or Plug-In Hybrid Electric Vehicle. This cluster provides an interface to the functionality of Electric Vehicle Supply Equipment (EVSE) management.
+EVSE is equipment that charges an electric vehicle (EV) or plug-in hybrid electric vehicle.
 
 ## Topics
 
@@ -37,14 +37,14 @@ Electric Vehicle Supply Equipment (EVSE) is equipment used to charge an Electric
 ### Instance Methods
 - [func clearTargets(completion: ((any Error)?) -> Void)](./mtrbaseclusterenergyevse/cleartargets%28completion%29.md)
 - [func clearTargets(with: MTREnergyEVSEClusterClearTargetsParams?, completion: ((any Error)?) -> Void)](./mtrbaseclusterenergyevse/cleartargets%28with,completion%29.md)
-  Command ClearTargets
+  Clears all stored charging targets.
 - [func disable(completion: ((any Error)?) -> Void)](./mtrbaseclusterenergyevse/disable%28completion%29.md)
 - [func disable(with: MTREnergyEVSEClusterDisableParams?, completion: ((any Error)?) -> Void)](./mtrbaseclusterenergyevse/disable%28with,completion%29.md)
-  Command Disable
+  Disables charging and discharging.
 - [func enableCharging(with: MTREnergyEVSEClusterEnableChargingParams, completion: ((any Error)?) -> Void)](./mtrbaseclusterenergyevse/enablecharging%28with,completion%29.md)
-  Command EnableCharging
+  Enables charging and sets the maximum and minimum charge current.
 - [func getTargetsWith(MTREnergyEVSEClusterGetTargetsParams?, completion: (MTREnergyEVSEClusterGetTargetsResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterenergyevse/gettargetswith%28_,completion%29.md)
-  Command GetTargets
+  Retrieves the current set of charging targets.
 - [func getTargetsWithCompletion((MTREnergyEVSEClusterGetTargetsResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterenergyevse/gettargetswithcompletion%28_%29.md)
 - [func readAttributeAcceptedCommandList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterenergyevse/readattributeacceptedcommandlist%28completion%29.md)
 - [func readAttributeApproximateEVEfficiency(completion: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusterenergyevse/readattributeapproximateevefficiency%28completion%29.md)
@@ -69,10 +69,10 @@ Electric Vehicle Supply Equipment (EVSE) is equipment used to charge an Electric
 - [func readAttributeSupplyState(completion: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusterenergyevse/readattributesupplystate%28completion%29.md)
 - [func readAttributeUserMaximumChargeCurrent(completion: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusterenergyevse/readattributeusermaximumchargecurrent%28completion%29.md)
 - [func setTargetsWith(MTREnergyEVSEClusterSetTargetsParams, completion: ((any Error)?) -> Void)](./mtrbaseclusterenergyevse/settargetswith%28_,completion%29.md)
-  Command SetTargets
+  Sets the user-specified charging targets.
 - [func startDiagnostics(completion: ((any Error)?) -> Void)](./mtrbaseclusterenergyevse/startdiagnostics%28completion%29.md)
 - [func startDiagnostics(with: MTREnergyEVSEClusterStartDiagnosticsParams?, completion: ((any Error)?) -> Void)](./mtrbaseclusterenergyevse/startdiagnostics%28with,completion%29.md)
-  Command StartDiagnostics
+  Puts the charging station into a self-diagnostics mode.
 - [func subscribeAttributeAcceptedCommandList(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterenergyevse/subscribeattributeacceptedcommandlist%28with,subscriptionestablished,reporthandler%29.md)
 - [func subscribeAttributeApproximateEVEfficiency(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusterenergyevse/subscribeattributeapproximateevefficiency%28with,subscriptionestablished,reporthandler%29.md)
 - [func subscribeAttributeAttributeList(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterenergyevse/subscribeattributeattributelist%28with,subscriptionestablished,reporthandler%29.md)

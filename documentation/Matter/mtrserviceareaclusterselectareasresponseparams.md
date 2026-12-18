@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The response that the Select Areas command in the Service Area cluster returns, with a status and status text.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+
@@ -27,7 +29,7 @@ class MTRServiceAreaClusterSelectAreasResponseParams
 
 ### Initializers
 - [init(responseValue: [String : Any]) throws](./mtrserviceareaclusterselectareasresponseparams/init%28responsevalue%29.md)
-  Initialize an MTRServiceAreaClusterSelectAreasResponseParams with a response-value dictionary of the sort that MTRDeviceResponseHandler would receive.
+  Creates an instance from a response-value dictionary.
 ### Instance Properties
 - [var status: NSNumber](./mtrserviceareaclusterselectareasresponseparams/status.md)
 - [var statusText: String](./mtrserviceareaclusterselectareasresponseparams/statustext.md)

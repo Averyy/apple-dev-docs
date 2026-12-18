@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Triggers a visual effect, such as a blink, to help a person find the device.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -26,6 +28,11 @@ func triggerEffect(with params: MTRIdentifyClusterTriggerEffectParams) async thr
 ```objc
 - (void) triggerEffectWithParams:(MTRIdentifyClusterTriggerEffectParams *) params completion:(MTRStatusCompletion) completion;
 ```
+
+## Parameters
+
+- `params`: An [`MTRIdentifyClusterTriggerEffectParams`](../mtridentifyclustertriggereffectparams.md) object that contains the command’s parameters, including the effect identifier and its variant.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

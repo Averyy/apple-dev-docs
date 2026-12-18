@@ -23,7 +23,9 @@ case success(VerificationResult<Transaction>)
 
 ## Mentions
 
+- [Testing a promotional offer in Xcode](../../testing-a-promotional-offer-in-xcode.md)
 - [Testing Ask to Buy in Xcode](../../testing-ask-to-buy-in-xcode.md)
+- [Testing Apple In-App Purchases with StoreKit Testing in Xcode](../../testing-in-app-purchases-with-storekit-testing-in-xcode.md)
 
 ## See Also
 

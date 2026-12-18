@@ -4,7 +4,7 @@
 **Kind**: class  
 **Role**: Class
 
-Cluster Laundry Dryer Controls
+An interface for accessing the options that apply to the operation of a laundry dryer.
 
 **Availability**:
 - iOS 18.4+
@@ -24,10 +24,6 @@ class MTRBaseClusterLaundryDryerControls
 ```objc
 @interface MTRBaseClusterLaundryDryerControls : MTRGenericBaseCluster
 ```
-
-## Overview
-
-This cluster provides a way to access options associated with the operation of a laundry dryer device type.
 
 ## Topics
 

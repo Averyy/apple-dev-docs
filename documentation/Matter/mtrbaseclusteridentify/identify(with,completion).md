@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Starts or stops the device identifying itself.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -26,6 +28,11 @@ func identify(with params: MTRIdentifyClusterIdentifyParams) async throws
 ```objc
 - (void) identifyWithParams:(MTRIdentifyClusterIdentifyParams *) params completion:(MTRStatusCompletion) completion;
 ```
+
+## Parameters
+
+- `params`: An [`MTRIdentifyClusterIdentifyParams`](../mtridentifyclusteridentifyparams.md) object that contains the command’s parameters, including the identify time.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

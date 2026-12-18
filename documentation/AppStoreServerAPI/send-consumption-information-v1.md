@@ -26,6 +26,8 @@ When a customer initiates a refund request for a consumable In-App Purchase or a
 
 Respond within 12 hours of receiving the `CONSUMPTION_REQUEST` notification.
 
+> **Note**:  This endpoint doesn’t support a subscription bundle or suite that a customer purchases.
+
 For information about configuring your server to receive App Store server notifications, see [Enabling App Store Server Notifications](../AppStoreServerNotifications/enabling-app-store-server-notifications.md). For information about initiating refund requests in an app, see any of the refund request methods, including [`beginRefundRequest(in:)`](../StoreKit/transaction/beginrefundrequest%28in%29-9k0pj.md), [`beginRefundRequest(for:in:)`](../StoreKit/transaction/beginrefundrequest%28for,in%29-65tph.md), [`beginRefundRequest(in:)`](../StoreKit/transaction/beginrefundrequest%28in%29-63bvd.md), and [`beginRefundRequest(for:in:)`](../StoreKit/transaction/beginrefundrequest%28for,in%29-9mscy.md).
 
 ### Obtain valid consent

@@ -1,6 +1,6 @@
 # Response
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Kind**: associatedtype  
 **Role**: Associated Type  
 **Required**: Yes

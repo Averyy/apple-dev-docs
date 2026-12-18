@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The response that the Skip Area command in the Service Area cluster returns, with a status and status text.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+
@@ -27,7 +29,7 @@ class MTRServiceAreaClusterSkipAreaResponseParams
 
 ### Initializers
 - [init(responseValue: [String : Any]) throws](./mtrserviceareaclusterskiparearesponseparams/init%28responsevalue%29.md)
-  Initialize an MTRServiceAreaClusterSkipAreaResponseParams with a response-value dictionary of the sort that MTRDeviceResponseHandler would receive.
+  Creates an instance from a response-value dictionary.
 ### Instance Properties
 - [var status: NSNumber](./mtrserviceareaclusterskiparearesponseparams/status.md)
 - [var statusText: String](./mtrserviceareaclusterskiparearesponseparams/statustext.md)

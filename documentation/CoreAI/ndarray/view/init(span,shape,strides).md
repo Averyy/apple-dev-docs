@@ -23,6 +23,10 @@ init(span: Span<Element>, shape: [Int], strides: [Int] = [])
 
 Available when `Element` conforms to `BitwiseCopyable`.
 
+## Mentions
+
+- [Accessing multidimensional array data](../../accessing-multidimensional-array-data.md)
+
 ## Discussion
 
 The lifetime of the resulting view copies the lifetime of the provided span.

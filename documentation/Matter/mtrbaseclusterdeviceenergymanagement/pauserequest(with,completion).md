@@ -4,7 +4,7 @@
 **Kind**: method  
 **Role**: Instance Method
 
-Command PauseRequest
+Temporarily pauses an operation to reduce the appliance’s energy demand.
 
 **Availability**:
 - iOS 18.4+
@@ -29,9 +29,10 @@ func pauseRequest(with params: MTRDeviceEnergyManagementClusterPauseRequestParam
 - (void) pauseRequestWithParams:(MTRDeviceEnergyManagementClusterPauseRequestParams *) params completion:(MTRStatusCompletion) completion;
 ```
 
-## Discussion
+## Parameters
 
-Allows a client to temporarily pause an operation and reduce the ESAs energy demand.
+- `params`: The parameters of the command, as an [`MTRDeviceEnergyManagementClusterPauseRequestParams`](../mtrdeviceenergymanagementclusterpauserequestparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

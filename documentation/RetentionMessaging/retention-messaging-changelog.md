@@ -9,6 +9,16 @@ Learn about new features and updates in the Retention Messaging API.
 
 Use this changelog to learn about feature updates, deprecations, and removals for the Retention Messaging API.
 
+### 1.7 2026/12/16
+
+**New features**
+
+- Added the [`ForbiddenAppNotBundlePrincipalAppError`](./forbiddenappnotbundleprincipalapperror.md) error, which [`Configure Default Message`](./configure-default-message.md), [`Get Default Message`](./get-default-message.md), and [`Delete Default Message`](./delete-default-message.md) return when the `productId` is for a subscription bundle or suite and the requesting app isn’t its principal app.
+
+**Updates**
+
+- The `productId` parameter of [`Configure Default Message`](./configure-default-message.md), [`Get Default Message`](./get-default-message.md), and [`Delete Default Message`](./delete-default-message.md) can also identify a subscription bundle or suite. Only the principal app of the bundle or suite can call these endpoints for that product.
+
 ### 1.6 2026/11/04
 
 **New features**

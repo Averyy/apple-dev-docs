@@ -4,7 +4,7 @@
 **Kind**: method  
 **Role**: Instance Method
 
-Command SetActivePresetRequest
+Sets the active preset to the preset you provide.
 
 **Availability**:
 - iOS 18.4+
@@ -29,9 +29,10 @@ func setActivePresetRequestWith(_ params: MTRThermostatClusterSetActivePresetReq
 - (void) setActivePresetRequestWithParams:(MTRThermostatClusterSetActivePresetRequestParams *) params completion:(MTRStatusCompletion) completion;
 ```
 
-## Discussion
+## Parameters
 
-This command will set the active preset to the provided preset handle.
+- `params`: The parameters of the command, as an [`MTRThermostatClusterSetActivePresetRequestParams`](../mtrthermostatclustersetactivepresetrequestparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

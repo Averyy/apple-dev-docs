@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Reset Watermarks command in the Software Diagnostics cluster, which resets the heap and stack high watermarks.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

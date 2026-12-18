@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+An interface for adding and removing operational credentials on a commissionee or node, and for managing the associated fabrics.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -23,6 +25,10 @@ class MTRBaseClusterOperationalCredentials
 @interface MTRBaseClusterOperationalCredentials : MTRGenericBaseCluster
 ```
 
+## Overview
+
+Use this class to read the attributes of this cluster and send its commands to one endpoint of a node. Create an instance with [`init(device:endpointID:queue:)`](./mtrbaseclusteroperationalcredentials/init%28device,endpointid,queue%29.md), passing the [`MTRBaseDevice`](./mtrbasedevice.md) that represents the node, the ID of the endpoint, and the queue on which the framework calls your completion handlers.
+
 ## Topics
 
 ### Initializers
@@ -31,14 +37,19 @@ class MTRBaseClusterOperationalCredentials
   For all instance methods (reads, writes, commands) that take a completion, the completion will be called on the provided queue.
 ### Instance Methods
 - [func addNOC(with: MTROperationalCredentialsClusterAddNOCParams, completion: (MTROperationalCredentialsClusterNOCResponseParams?, (any Error)?) -> Void)](./mtrbaseclusteroperationalcredentials/addnoc%28with,completion%29.md)
+  Adds a new node operational certificate (NOC) to the device.
 - [func addNOC(with: MTROperationalCredentialsClusterAddNOCParams, completionHandler: (MTROperationalCredentialsClusterNOCResponseParams?, (any Error)?) -> Void)](./mtrbaseclusteroperationalcredentials/addnoc%28with,completionhandler%29.md)
 - [func addTrustedRootCertificate(with: MTROperationalCredentialsClusterAddTrustedRootCertificateParams, completion: ((any Error)?) -> Void)](./mtrbaseclusteroperationalcredentials/addtrustedrootcertificate%28with,completion%29.md)
+  Adds a trusted root certificate to the device.
 - [func addTrustedRootCertificate(with: MTROperationalCredentialsClusterAddTrustedRootCertificateParams, completionHandler: ((any Error)?) -> Void)](./mtrbaseclusteroperationalcredentials/addtrustedrootcertificate%28with,completionhandler%29.md)
 - [func attestationRequest(with: MTROperationalCredentialsClusterAttestationRequestParams, completion: (MTROperationalCredentialsClusterAttestationResponseParams?, (any Error)?) -> Void)](./mtrbaseclusteroperationalcredentials/attestationrequest%28with,completion%29.md)
+  Asks the node for its attestation information, signed over the nonce that you provide.
 - [func attestationRequest(with: MTROperationalCredentialsClusterAttestationRequestParams, completionHandler: (MTROperationalCredentialsClusterAttestationResponseParams?, (any Error)?) -> Void)](./mtrbaseclusteroperationalcredentials/attestationrequest%28with,completionhandler%29.md)
 - [func certificateChainRequest(with: MTROperationalCredentialsClusterCertificateChainRequestParams, completion: (MTROperationalCredentialsClusterCertificateChainResponseParams?, (any Error)?) -> Void)](./mtrbaseclusteroperationalcredentials/certificatechainrequest%28with,completion%29.md)
+  Requests a certificate from the device attestation certificate chain.
 - [func certificateChainRequest(with: MTROperationalCredentialsClusterCertificateChainRequestParams, completionHandler: (MTROperationalCredentialsClusterCertificateChainResponseParams?, (any Error)?) -> Void)](./mtrbaseclusteroperationalcredentials/certificatechainrequest%28with,completionhandler%29.md)
 - [func csrRequest(with: MTROperationalCredentialsClusterCSRRequestParams, completion: (MTROperationalCredentialsClusterCSRResponseParams?, (any Error)?) -> Void)](./mtrbaseclusteroperationalcredentials/csrrequest%28with,completion%29.md)
+  Asks the node for a certificate signing request (CSR).
 - [func csrRequest(with: MTROperationalCredentialsClusterCSRRequestParams, completionHandler: (MTROperationalCredentialsClusterCSRResponseParams?, (any Error)?) -> Void)](./mtrbaseclusteroperationalcredentials/csrrequest%28with,completionhandler%29.md)
 - [func readAttributeAcceptedCommandList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusteroperationalcredentials/readattributeacceptedcommandlist%28completion%29.md)
 - [func readAttributeAcceptedCommandList(completionHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusteroperationalcredentials/readattributeacceptedcommandlist%28completionhandler%29.md)
@@ -63,6 +74,7 @@ class MTRBaseClusterOperationalCredentials
 - [func readAttributeTrustedRootCertificates(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusteroperationalcredentials/readattributetrustedrootcertificates%28completion%29.md)
 - [func readAttributeTrustedRootCertificates(completionHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusteroperationalcredentials/readattributetrustedrootcertificates%28completionhandler%29.md)
 - [func removeFabric(with: MTROperationalCredentialsClusterRemoveFabricParams, completion: (MTROperationalCredentialsClusterNOCResponseParams?, (any Error)?) -> Void)](./mtrbaseclusteroperationalcredentials/removefabric%28with,completion%29.md)
+  Removes a fabric from the device.
 - [func removeFabric(with: MTROperationalCredentialsClusterRemoveFabricParams, completionHandler: (MTROperationalCredentialsClusterNOCResponseParams?, (any Error)?) -> Void)](./mtrbaseclusteroperationalcredentials/removefabric%28with,completionhandler%29.md)
 - [func subscribeAttributeAcceptedCommandList(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusteroperationalcredentials/subscribeattributeacceptedcommandlist%28with,subscriptionestablished,reporthandler%29.md)
 - [func subscribeAttributeAcceptedCommandList(withMinInterval: NSNumber, maxInterval: NSNumber, params: MTRSubscribeParams?, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusteroperationalcredentials/subscribeattributeacceptedcommandlist%28withmininterval,maxinterval,params,subscriptionestablished,reporthandler%29.md)
@@ -87,8 +99,10 @@ class MTRBaseClusterOperationalCredentials
 - [func subscribeAttributeTrustedRootCertificates(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusteroperationalcredentials/subscribeattributetrustedrootcertificates%28with,subscriptionestablished,reporthandler%29.md)
 - [func subscribeAttributeTrustedRootCertificates(withMinInterval: NSNumber, maxInterval: NSNumber, params: MTRSubscribeParams?, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusteroperationalcredentials/subscribeattributetrustedrootcertificates%28withmininterval,maxinterval,params,subscriptionestablished,reporthandler%29.md)
 - [func updateFabricLabel(with: MTROperationalCredentialsClusterUpdateFabricLabelParams, completion: (MTROperationalCredentialsClusterNOCResponseParams?, (any Error)?) -> Void)](./mtrbaseclusteroperationalcredentials/updatefabriclabel%28with,completion%29.md)
+  Sets the user-visible fabric label for a given fabric.
 - [func updateFabricLabel(with: MTROperationalCredentialsClusterUpdateFabricLabelParams, completionHandler: (MTROperationalCredentialsClusterNOCResponseParams?, (any Error)?) -> Void)](./mtrbaseclusteroperationalcredentials/updatefabriclabel%28with,completionhandler%29.md)
 - [func updateNOC(with: MTROperationalCredentialsClusterUpdateNOCParams, completion: (MTROperationalCredentialsClusterNOCResponseParams?, (any Error)?) -> Void)](./mtrbaseclusteroperationalcredentials/updatenoc%28with,completion%29.md)
+  Updates an existing node operational certificate (NOC) on the device.
 - [func updateNOC(with: MTROperationalCredentialsClusterUpdateNOCParams, completionHandler: (MTROperationalCredentialsClusterNOCResponseParams?, (any Error)?) -> Void)](./mtrbaseclusteroperationalcredentials/updatenoc%28with,completionhandler%29.md)
 ### Type Methods
 - [class func readAttributeAcceptedCommandList(withAttributeCache: MTRAttributeCacheContainer, endpoint: NSNumber, queue: dispatch_queue_t, completionHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusteroperationalcredentials/readattributeacceptedcommandlist%28withattributecache,endpoint,queue,completionhandler%29.md)

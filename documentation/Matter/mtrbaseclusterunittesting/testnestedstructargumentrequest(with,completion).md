@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Sends a command with a nested-structure argument and receives a response that echoes the nested structure’s b property.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -26,6 +28,15 @@ func testNestedStructArgumentRequest(with params: MTRUnitTestingClusterTestNeste
 ```objc
 - (void) testNestedStructArgumentRequestWithParams:(MTRUnitTestingClusterTestNestedStructArgumentRequestParams *) params completion:(void (^)(MTRUnitTestingClusterBooleanResponseParams *data, NSError *error)) completion;
 ```
+
+## Discussion
+
+The response echoes the `b` property of `arg1.c`.
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTRUnitTestingClusterTestNestedStructArgumentRequestParams`](../mtrunittestingclustertestnestedstructargumentrequestparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the handler receives a response, an [`MTRUnitTestingClusterBooleanResponseParams`](../mtrunittestingclusterbooleanresponseparams.md) parameter.
 
 
 ---

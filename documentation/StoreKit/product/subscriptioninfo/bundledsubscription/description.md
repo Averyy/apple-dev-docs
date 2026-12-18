@@ -4,7 +4,7 @@
 **Kind**: property  
 **Role**: Instance Property
 
-A localized description of the product.
+The localized description of the subscription that the bundle contains.
 
 **Availability**:
 - iOS 27.0+
@@ -20,6 +20,22 @@ A localized description of the product.
 ```swift
 let description: String
 ```
+
+## Mentions
+
+- [Merchandising subscription bundles in your app](../../../merchandising-bundles.md)
+
+## Discussion
+
+This value describes the individual subscription, not the bundle that contains it. To display the description of the bundle itself, read [`description`](../../description.md) on the bundle product.
+
+## See Also
+
+### Identifying the subscription
+- [let id: Product.ID](./id.md)
+  The unique product identifier of the subscription that the bundle contains.
+- [let displayName: String](./displayname.md)
+  The localized display name of the subscription that the bundle contains.
 
 
 ---

@@ -4,7 +4,7 @@
 **Kind**: method  
 **Role**: Instance Method
 
-Command RecordProgram
+Records a specific program or series when it goes live.
 
 **Availability**:
 - iOS 18.4+
@@ -31,7 +31,12 @@ func recordProgram(with params: MTRChannelClusterRecordProgramParams) async thro
 
 ## Discussion
 
-Record a specific program or series when it goes live. This functionality enables DVR recording features.
+This functionality enables digital video recorder (DVR) recording features.
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTRChannelClusterRecordProgramParams`](../mtrchannelclusterrecordprogramparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

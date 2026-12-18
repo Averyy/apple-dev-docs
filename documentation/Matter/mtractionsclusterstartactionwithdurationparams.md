@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Start Action With Duration command in the Actions cluster, which starts an action for a duration.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

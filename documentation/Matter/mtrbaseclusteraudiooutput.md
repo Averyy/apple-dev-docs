@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+An interface for controlling the output on a video player device such as a TV.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -22,6 +24,10 @@ class MTRBaseClusterAudioOutput
 ```objc
 @interface MTRBaseClusterAudioOutput : MTRGenericBaseCluster
 ```
+
+## Overview
+
+Use this class to read the attributes of this cluster and send its commands to one endpoint of a node. Create an instance with [`init(device:endpointID:queue:)`](./mtrbaseclusteraudiooutput/init%28device,endpointid,queue%29.md), passing the [`MTRBaseDevice`](./mtrbasedevice.md) that represents the node, the ID of the endpoint, and the queue on which the framework calls your completion handlers.
 
 ## Topics
 
@@ -45,8 +51,10 @@ class MTRBaseClusterAudioOutput
 - [func readAttributeOutputList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusteraudiooutput/readattributeoutputlist%28completion%29.md)
 - [func readAttributeOutputList(completionHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusteraudiooutput/readattributeoutputlist%28completionhandler%29.md)
 - [func renameOutput(with: MTRAudioOutputClusterRenameOutputParams, completion: ((any Error)?) -> Void)](./mtrbaseclusteraudiooutput/renameoutput%28with,completion%29.md)
+  Renames the output at a specified index.
 - [func renameOutput(with: MTRAudioOutputClusterRenameOutputParams, completionHandler: ((any Error)?) -> Void)](./mtrbaseclusteraudiooutput/renameoutput%28with,completionhandler%29.md)
 - [func select(with: MTRAudioOutputClusterSelectOutputParams, completion: ((any Error)?) -> Void)](./mtrbaseclusteraudiooutput/select%28with,completion%29.md)
+  Changes the device’s output to the one at a specified index.
 - [func select(with: MTRAudioOutputClusterSelectOutputParams, completionHandler: ((any Error)?) -> Void)](./mtrbaseclusteraudiooutput/select%28with,completionhandler%29.md)
 - [func subscribeAttributeAcceptedCommandList(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusteraudiooutput/subscribeattributeacceptedcommandlist%28with,subscriptionestablished,reporthandler%29.md)
 - [func subscribeAttributeAcceptedCommandList(withMinInterval: NSNumber, maxInterval: NSNumber, params: MTRSubscribeParams?, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusteraudiooutput/subscribeattributeacceptedcommandlist%28withmininterval,maxinterval,params,subscriptionestablished,reporthandler%29.md)

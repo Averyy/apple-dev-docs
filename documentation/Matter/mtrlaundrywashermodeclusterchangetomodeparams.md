@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Change To Mode command in the Laundry Washer Mode cluster, which changes the current mode of a laundry washer.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+

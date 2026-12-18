@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Enhanced Move To Hue command in the Color Control cluster, which moves a light smoothly to a target hue.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

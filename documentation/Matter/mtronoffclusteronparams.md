@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the On command in the On/Off cluster, which turns a device on.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -22,6 +24,10 @@ class MTROnOffClusterOnParams
 ```objc
 @interface MTROnOffClusterOnParams : NSObject
 ```
+
+## Overview
+
+Pass an instance of this type to the [`on(with:completion:)`](./mtrbaseclusteronoff/on%28with,completion%29.md) method.
 
 ## Topics
 

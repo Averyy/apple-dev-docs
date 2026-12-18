@@ -21,6 +21,10 @@ Indicates the `AppIntent` finished performing
 static func result<Value, Content>(value: Value, dialog: IntentDialog, view: Content = EmptyView()) -> Self where Self == IntentResultContainer<Value, Never, _SnippetViewContainer, IntentDialog>, Value : _IntentValue, Content : View
 ```
 
+## Mentions
+
+- [Returning results and dialogues from an app intent](../returning-results-and-dialogues-from-an-app-intent.md)
+
 ## Parameters
 
 - `value`: The value produced by the `AppIntent`

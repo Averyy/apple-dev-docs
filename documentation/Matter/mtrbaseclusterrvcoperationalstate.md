@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+An interface for monitoring and, where supported, controlling the operational state of a robotic vacuum.
+
 **Availability**:
 - iOS 17.4+
 - iPadOS 17.4+
@@ -23,6 +25,10 @@ class MTRBaseClusterRVCOperationalState
 @interface MTRBaseClusterRVCOperationalState : MTRGenericBaseCluster
 ```
 
+## Overview
+
+Use this class to read the attributes of this cluster and send its commands to one endpoint of a node. Create an instance with [`init(device:endpointID:queue:)`](./mtrbaseclusterrvcoperationalstate/init%28device,endpointid,queue%29.md), passing the [`MTRBaseDevice`](./mtrbasedevice.md) that represents the node, the ID of the endpoint, and the queue on which the framework calls your completion handlers.
+
 ## Topics
 
 ### Initializers
@@ -31,6 +37,7 @@ class MTRBaseClusterRVCOperationalState
 ### Instance Methods
 - [func pause(completion: (MTRRVCOperationalStateClusterOperationalCommandResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterrvcoperationalstate/pause%28completion%29.md)
 - [func pause(with: MTRRVCOperationalStateClusterPauseParams?, completion: (MTRRVCOperationalStateClusterOperationalCommandResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterrvcoperationalstate/pause%28with,completion%29.md)
+  Pauses the operation.
 - [func readAttributeAcceptedCommandList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterrvcoperationalstate/readattributeacceptedcommandlist%28completion%29.md)
 - [func readAttributeAttributeList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterrvcoperationalstate/readattributeattributelist%28completion%29.md)
 - [func readAttributeClusterRevision(completion: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusterrvcoperationalstate/readattributeclusterrevision%28completion%29.md)
@@ -44,6 +51,7 @@ class MTRBaseClusterRVCOperationalState
 - [func readAttributePhaseList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterrvcoperationalstate/readattributephaselist%28completion%29.md)
 - [func resume(completion: (MTRRVCOperationalStateClusterOperationalCommandResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterrvcoperationalstate/resume%28completion%29.md)
 - [func resume(with: MTRRVCOperationalStateClusterResumeParams?, completion: (MTRRVCOperationalStateClusterOperationalCommandResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterrvcoperationalstate/resume%28with,completion%29.md)
+  Resumes the operation.
 - [func subscribeAttributeAcceptedCommandList(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterrvcoperationalstate/subscribeattributeacceptedcommandlist%28with,subscriptionestablished,reporthandler%29.md)
 - [func subscribeAttributeAttributeList(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterrvcoperationalstate/subscribeattributeattributelist%28with,subscriptionestablished,reporthandler%29.md)
 - [func subscribeAttributeClusterRevision(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusterrvcoperationalstate/subscribeattributeclusterrevision%28with,subscriptionestablished,reporthandler%29.md)
@@ -57,7 +65,7 @@ class MTRBaseClusterRVCOperationalState
 - [func subscribeAttributePhaseList(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterrvcoperationalstate/subscribeattributephaselist%28with,subscriptionestablished,reporthandler%29.md)
 - [func goHome(completion: (MTRRVCOperationalStateClusterOperationalCommandResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterrvcoperationalstate/gohome%28completion%29.md)
 - [func goHome(with: MTRRVCOperationalStateClusterGoHomeParams?, completion: (MTRRVCOperationalStateClusterOperationalCommandResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterrvcoperationalstate/gohome%28with,completion%29.md)
-  Command GoHome
+  Sends the device to seek its charging dock.
 ### Type Methods
 - [class func readAttributeAcceptedCommandList(withClusterStateCache: MTRClusterStateCacheContainer, endpoint: NSNumber, queue: dispatch_queue_t, completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterrvcoperationalstate/readattributeacceptedcommandlist%28withclusterstatecache,endpoint,queue,completion%29.md)
 - [class func readAttributeAttributeList(withClusterStateCache: MTRClusterStateCacheContainer, endpoint: NSNumber, queue: dispatch_queue_t, completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterrvcoperationalstate/readattributeattributelist%28withclusterstatecache,endpoint,queue,completion%29.md)

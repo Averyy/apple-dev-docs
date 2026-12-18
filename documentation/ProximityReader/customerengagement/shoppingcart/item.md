@@ -1,6 +1,6 @@
 # CustomerEngagement.ShoppingCart.Item
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Kind**: struct  
 **Role**: Structure
 
@@ -44,6 +44,18 @@ struct Item
 - [Hashable](../../../Swift/hashable.md)
 - [Sendable](../../../Swift/sendable.md)
 - [SendableMetatype](../../../Swift/sendablemetatype.md)
+
+## See Also
+
+### Customer screen states, cart data, and cart token
+- [CustomerEngagement.Status](../status.md)
+  A predefined set of customer engagement screen states.
+- [CustomerEngagement.ShoppingCart](../shoppingcart.md)
+  A structure that describes the shopping cart content.
+- [CustomerEngagement.ShoppingCart.Summary](./summary-swift.struct.md)
+  A breakdown of totals, line items, and optional footer text for a shopping cart.
+- [CustomerEngagement.ShoppingCartToken](../shoppingcarttoken.md)
+  A token referencing the shopping cart.
 
 
 ---

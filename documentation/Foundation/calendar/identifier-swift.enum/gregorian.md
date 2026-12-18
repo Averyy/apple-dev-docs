@@ -21,6 +21,10 @@ Identifier for the Gregorian calendar.
 case gregorian
 ```
 
+## Mentions
+
+- [Using calendars and date components](../../using-calendars-and-date-components.md)
+
 ## Discussion
 
 This is the common calendar in Europe, the Western Hemisphere, and elsewhere.

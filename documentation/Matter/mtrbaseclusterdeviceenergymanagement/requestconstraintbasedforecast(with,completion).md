@@ -4,7 +4,7 @@
 **Kind**: method  
 **Role**: Instance Method
 
-Command RequestConstraintBasedForecast
+Asks the appliance to recompute its forecast using power and time constraints.
 
 **Availability**:
 - iOS 18.4+
@@ -29,9 +29,10 @@ func requestConstraintBasedForecast(with params: MTRDeviceEnergyManagementCluste
 - (void) requestConstraintBasedForecastWithParams:(MTRDeviceEnergyManagementClusterRequestConstraintBasedForecastParams *) params completion:(MTRStatusCompletion) completion;
 ```
 
-## Discussion
+## Parameters
 
-Allows a client to ask the ESA to recompute its Forecast based on power and time constraints.
+- `params`: The parameters of the command, as an [`MTRDeviceEnergyManagementClusterRequestConstraintBasedForecastParams`](../mtrdeviceenergymanagementclusterrequestconstraintbasedforecastparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

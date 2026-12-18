@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Move Hue command in the Color Control cluster, which changes a device’s hue at a requested rate.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

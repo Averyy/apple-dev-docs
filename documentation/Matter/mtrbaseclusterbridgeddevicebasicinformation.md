@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+An interface to basic information about a device bridged from a non-Matter technology.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -22,6 +24,12 @@ class MTRBaseClusterBridgedDeviceBasicInformation
 ```objc
 @interface MTRBaseClusterBridgedDeviceBasicInformation : MTRGenericBaseCluster
 ```
+
+## Overview
+
+This cluster serves two purposes for a node communicating with a bridge. It indicates that the functionality on the endpoint that contains the cluster, and on the parts of that endpoint, comes through a bridge from a non-Matter technology. It also provides a centralized collection of attributes that the node can collect to convey information about the bridged device to a user, such as the vendor name, the model name, or a user-assigned name.
+
+Use this class to read and write the attributes of this cluster and send its commands to one endpoint of a node. Create an instance with [`init(device:endpointID:queue:)`](./mtrbaseclusterbridgeddevicebasicinformation/init%28device,endpointid,queue%29.md), passing the [`MTRBaseDevice`](./mtrbasedevice.md) that represents the node, the ID of the endpoint, and the queue the framework uses to call your completion handlers.
 
 ## Topics
 
@@ -74,7 +82,7 @@ class MTRBaseClusterBridgedDeviceBasicInformation
 - [func writeAttributeNodeLabel(withValue: String, completion: ((any Error)?) -> Void)](./mtrbaseclusterbridgeddevicebasicinformation/writeattributenodelabel%28withvalue,completion%29.md)
 - [func writeAttributeNodeLabel(withValue: String, params: MTRWriteParams?, completion: ((any Error)?) -> Void)](./mtrbaseclusterbridgeddevicebasicinformation/writeattributenodelabel%28withvalue,params,completion%29.md)
 - [func keepActive(with: MTRBridgedDeviceBasicInformationClusterKeepActiveParams, completion: ((any Error)?) -> Void)](./mtrbaseclusterbridgeddevicebasicinformation/keepactive%28with,completion%29.md)
-  Command KeepActive
+  Requests that a bridged device stay active for a given duration the next time it becomes active.
 - [func readAttributeProductID(completion: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusterbridgeddevicebasicinformation/readattributeproductid%28completion%29.md)
 - [func subscribeAttributeProductID(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusterbridgeddevicebasicinformation/subscribeattributeproductid%28with,subscriptionestablished,reporthandler%29.md)
 ### Type Methods

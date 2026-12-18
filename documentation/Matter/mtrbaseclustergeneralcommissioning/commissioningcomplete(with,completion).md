@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Indicates that the commissioning process is complete.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -26,6 +28,11 @@ func commissioningComplete(with params: MTRGeneralCommissioningClusterCommission
 ```objc
 - (void) commissioningCompleteWithParams:(MTRGeneralCommissioningClusterCommissioningCompleteParams *) params completion:(void (^)(MTRGeneralCommissioningClusterCommissioningCompleteResponseParams *data, NSError *error)) completion;
 ```
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTRGeneralCommissioningClusterCommissioningCompleteParams`](../mtrgeneralcommissioningclustercommissioningcompleteparams.md) object. Pass `nil` if the command doesn’t require any properties from the parameter type.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the handler receives a response, an [`MTRGeneralCommissioningClusterCommissioningCompleteResponseParams`](../mtrgeneralcommissioningclustercommissioningcompleteresponseparams.md) parameter. A device that rejects the command reports that in the `errorCode` property of the response, so check `errorCode` to confirm that the device completes commissioning.
 
 
 ---

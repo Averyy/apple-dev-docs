@@ -31,6 +31,7 @@ TimeISO header - OBEX Spec, 2.2.5: Byte Sequence
 
 - `inHeaderData`: Time ISO 8601 header data, local times in format YYYYMMDDTHHMMSS and UTC in the format YYYYMMDDTHHMMSSZ.
 - `inHeaderDataLength`: Length of header data.
+- `dictRef`: The mutable dictionary that holds the headers. The function adds the Time ISO header to it.
 
 ## See Also
 

@@ -21,6 +21,11 @@ An array that contains status information for a subscription group, including re
 var status: [Product.SubscriptionInfo.Status] { get async throws }
 ```
 
+## Mentions
+
+- [Merchandising subscription bundles in your app](../../merchandising-bundles.md)
+- [Merchandising subscription suites in your app](../../merchandising-suites.md)
+
 ## Discussion
 
 This array is empty if the customer was never subscribed to a product in this subscription group.

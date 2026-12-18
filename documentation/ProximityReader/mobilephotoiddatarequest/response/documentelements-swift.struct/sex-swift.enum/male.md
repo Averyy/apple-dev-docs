@@ -1,6 +1,6 @@
 # MobilePhotoIDDataRequest.Response.DocumentElements.Sex.male
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Kind**: case  
 **Role**: Case
 

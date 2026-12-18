@@ -1,6 +1,6 @@
 # PaymentCardReadResult.CardExpirationState
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Kind**: enum  
 **Role**: Enumeration
 

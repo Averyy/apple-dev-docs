@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Test Emit Test Fabric Scoped Event Request command in the Unit Testing cluster, which logs a fabric-scoped test event.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+

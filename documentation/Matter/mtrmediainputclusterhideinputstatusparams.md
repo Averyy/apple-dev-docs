@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Hide Input Status command in the Media Input cluster, which hides the input list from the screen.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

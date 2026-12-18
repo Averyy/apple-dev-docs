@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+An object that controls the behavior of attribute and event reads and subscriptions.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -23,6 +25,10 @@ class MTRReadParams
 @interface MTRReadParams : NSObject
 ```
 
+## Overview
+
+This object controls the behavior of attribute and event reads and subscriptions. If you do not provide one (that is, you pass `nil` for the `MTRReadParams` argument), the framework treats it as a default-initialized object.
+
 ## Topics
 
 ### Instance Properties
@@ -30,6 +36,7 @@ class MTRReadParams
 - [var minEventNumber: NSNumber?](./mtrreadparams/mineventnumber.md)
   Sets a filter for which events will be reported in the read/subscribe interaction.
 - [var shouldAssumeUnknownAttributesReportable: Bool](./mtrreadparams/shouldassumeunknownattributesreportable.md)
+  A Boolean value that determines whether the framework assumes that attributes with no known schema are reportable through subscriptions.
 - [var shouldFilterByFabric: Bool](./mtrreadparams/shouldfilterbyfabric.md)
   Whether the read/subscribe is fabric-filtered. The default is YES.
 ### Initializers

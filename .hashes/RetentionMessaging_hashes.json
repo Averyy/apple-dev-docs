@@ -26,7 +26,7 @@
     },
     "https://developer.apple.com/documentation/retentionmessaging/alttexttoolongerror": {
       "file_path": "documentation/RetentionMessaging/alttexttoolongerror.md",
-      "hash": "035dd9f0ba842b600ad010234d8a100d0e5d1275c95ba4a677f33fd0eab41be1"
+      "hash": "165fcb90fcbe011a66de4d4fb67e061d1d52c21665231f5e3e1d585fcbc34c45"
     },
     "https://developer.apple.com/documentation/retentionmessaging/appappleid": {
       "file_path": "documentation/RetentionMessaging/appappleid.md",
@@ -82,7 +82,7 @@
     },
     "https://developer.apple.com/documentation/retentionmessaging/bodytoolongerror": {
       "file_path": "documentation/RetentionMessaging/bodytoolongerror.md",
-      "hash": "d0a0a312968d2f29494322991c03d1f8fc1821fcc1d62aee8dbaa26443177cfe"
+      "hash": "b5fc5382b073a68a188f7f10dd617239ca6ead0fdc44fd2cde3c9ba8fda16cc8"
     },
     "https://developer.apple.com/documentation/retentionmessaging/bulletpoint": {
       "file_path": "documentation/RetentionMessaging/bulletpoint.md",
@@ -94,7 +94,7 @@
     },
     "https://developer.apple.com/documentation/retentionmessaging/configure-default-message": {
       "file_path": "documentation/RetentionMessaging/configure-default-message.md",
-      "hash": "3e2ba5267dfcbfce9061a2b20ecd14d947cd76cca4d5e0a52b47a3d8ee8dda9c"
+      "hash": "0beeeab978131d13dcc6bb3534ba135777ae0cd574899b1bd435e89e06c7abb5"
     },
     "https://developer.apple.com/documentation/retentionmessaging/configure-realtime-url": {
       "file_path": "documentation/RetentionMessaging/configure-realtime-url.md",
@@ -118,11 +118,11 @@
     },
     "https://developer.apple.com/documentation/retentionmessaging/defaultmessagenotfounderror": {
       "file_path": "documentation/RetentionMessaging/defaultmessagenotfounderror.md",
-      "hash": "cd2740c2d691e078b4c694e2b5d368ecb20953fa300caac8e2e1195ac3b55916"
+      "hash": "1aab0967c8253fefd040007565d89c04f1afe856454c863056e51a565f308706"
     },
     "https://developer.apple.com/documentation/retentionmessaging/delete-default-message": {
       "file_path": "documentation/RetentionMessaging/delete-default-message.md",
-      "hash": "f9a6b94a3eeef9a57f98530137f58fccbb730045780a11c57c42d70c570dbe5f"
+      "hash": "12cab4d94cf37cdf1a07f90282b3ea6f9dec02c04c6741f04d1671becf26f1b1"
     },
     "https://developer.apple.com/documentation/retentionmessaging/delete-image": {
       "file_path": "documentation/RetentionMessaging/delete-image.md",
@@ -142,19 +142,23 @@
     },
     "https://developer.apple.com/documentation/retentionmessaging/error-codes": {
       "file_path": "documentation/RetentionMessaging/error-codes.md",
-      "hash": "f5520023a9560d1889517fd50ebed022c8e7dfcc2b746ed1fac7c8aaa66ef252"
+      "hash": "2864a36919ea7042cf7d310449adf422a207bc3905361f8946dfe2cf685284ce"
     },
     "https://developer.apple.com/documentation/retentionmessaging/existingperformancetestrunerror": {
       "file_path": "documentation/RetentionMessaging/existingperformancetestrunerror.md",
-      "hash": "97a246fc9782d6c34f6ec323a848d6a223b2c43f24e5afc058b658185157d209"
+      "hash": "2088bedb75e58c3611aaf128cd4e73b5eb3075b72f8d315084856b9d5d6729a3"
     },
     "https://developer.apple.com/documentation/retentionmessaging/failures": {
       "file_path": "documentation/RetentionMessaging/failures.md",
       "hash": "2b8550f4db6affb8fd2265f0f5f5d73d02d39358a652362c98352a60130459ef"
     },
+    "https://developer.apple.com/documentation/retentionmessaging/forbiddenappnotbundleprincipalapperror": {
+      "file_path": "documentation/RetentionMessaging/forbiddenappnotbundleprincipalapperror.md",
+      "hash": "0f7f755266800e35ee6714ece2e3d77ae051a3b49bbecf98e16aafeb0fdbc3e6"
+    },
     "https://developer.apple.com/documentation/retentionmessaging/forbiddennopassingtesterror": {
       "file_path": "documentation/RetentionMessaging/forbiddennopassingtesterror.md",
-      "hash": "48520dbf344e2657742c5c5698d7c8ce0671c18cddcc8b637f13ecb3a9b5a3cb"
+      "hash": "8044b09aeda11daa353f2443991a803ad55bdf8cb05d20f9e585c1cdf3764b31"
     },
     "https://developer.apple.com/documentation/retentionmessaging/generalinternalerror": {
       "file_path": "documentation/RetentionMessaging/generalinternalerror.md",
@@ -162,7 +166,7 @@
     },
     "https://developer.apple.com/documentation/retentionmessaging/get-default-message": {
       "file_path": "documentation/RetentionMessaging/get-default-message.md",
-      "hash": "de7bf662c55edffe0051d698b3ad86c95f8763ffab21e18216ad9acf27e90802"
+      "hash": "4b506e567c12518813caca676e86c312d7b4a28b2bd1f4af099c97d6ba1c85c7"
     },
     "https://developer.apple.com/documentation/retentionmessaging/get-image-list": {
       "file_path": "documentation/RetentionMessaging/get-image-list.md",
@@ -206,7 +210,7 @@
     },
     "https://developer.apple.com/documentation/retentionmessaging/headertoolongerror": {
       "file_path": "documentation/RetentionMessaging/headertoolongerror.md",
-      "hash": "18c6e92ccedcaa224abf48ccd3bfd334a5605182bbd24ea0e79a1d869a24d1e7"
+      "hash": "55150594e1e07a01eff2cb58b136d2c851aa0a34389960f41721d9a3f0cb57b9"
     },
     "https://developer.apple.com/documentation/retentionmessaging/identifying-rate-limits": {
       "file_path": "documentation/RetentionMessaging/identifying-rate-limits.md",
@@ -214,7 +218,7 @@
     },
     "https://developer.apple.com/documentation/retentionmessaging/imagealreadyexistserror": {
       "file_path": "documentation/RetentionMessaging/imagealreadyexistserror.md",
-      "hash": "dfa30a5276051ec97626bb64249b126661626a2f15ef69f2a5ee1a803a53d945"
+      "hash": "e17fe33d0349da37a986aaa6d4c295b6050c25f50a55a64917868a8090a96e97"
     },
     "https://developer.apple.com/documentation/retentionmessaging/imageidentifier": {
       "file_path": "documentation/RetentionMessaging/imageidentifier.md",
@@ -222,15 +226,15 @@
     },
     "https://developer.apple.com/documentation/retentionmessaging/imageinuseerror": {
       "file_path": "documentation/RetentionMessaging/imageinuseerror.md",
-      "hash": "c0c27c420bf543d8265d1698e0dd8ae5bf166efcfc7b90c77f08c0acaf609ef1"
+      "hash": "b7dc39724fbc7eaaa7cc86e70d2776c9e227c5c686096c452c0afba7a2a3e2cd"
     },
     "https://developer.apple.com/documentation/retentionmessaging/imagenotapprovederror": {
       "file_path": "documentation/RetentionMessaging/imagenotapprovederror.md",
-      "hash": "4cab46cc4ade2a9f380c83b45139ec0c9627e95bb4102b430b59587008de5dcb"
+      "hash": "2e9b125cf278f2acf9359b2eb37687c8375f9773d5bb04a453df9d7e80574da9"
     },
     "https://developer.apple.com/documentation/retentionmessaging/imagenotfounderror": {
       "file_path": "documentation/RetentionMessaging/imagenotfounderror.md",
-      "hash": "691f937121f3d7f38fdc9025bd112950c65eae3edadd3b45954146dc94f4dd7b"
+      "hash": "4c542b39dd80f931b18bebc4e72552c571a134c0880caee762783c94c474dee7"
     },
     "https://developer.apple.com/documentation/retentionmessaging/imagesize": {
       "file_path": "documentation/RetentionMessaging/imagesize.md",
@@ -246,23 +250,23 @@
     },
     "https://developer.apple.com/documentation/retentionmessaging/invalidimageerror": {
       "file_path": "documentation/RetentionMessaging/invalidimageerror.md",
-      "hash": "687f5f10985b8517650a6e2516e726c50761f0cdb309a7b49df9362c91044cdc"
+      "hash": "1d7288fc1dcd2709b40468d7948d69fdaa0c3ebc10301b117e2673ba9730b450"
     },
     "https://developer.apple.com/documentation/retentionmessaging/invalidlocaleerror": {
       "file_path": "documentation/RetentionMessaging/invalidlocaleerror.md",
-      "hash": "f79745c1722a2a562035fd5cc2cdfc9a434ba373e9cdb11049df6d6cd823097a"
+      "hash": "4d04a608fca15154992b345c1335265cbac3c45ed8848e9e5e1373649ea680ef"
     },
     "https://developer.apple.com/documentation/retentionmessaging/invalidperformancetestrequesterror": {
       "file_path": "documentation/RetentionMessaging/invalidperformancetestrequesterror.md",
-      "hash": "4e19011aaa5401ee0c66fcdb9af2b6459165e9dabfe24aa2cdda41ec0707e22d"
+      "hash": "fe7c322a88846b5fcdb7084eb1a7b80d0871e34de0380f7aaef22fee8f4e6e7d"
     },
     "https://developer.apple.com/documentation/retentionmessaging/invalidproductiderror": {
       "file_path": "documentation/RetentionMessaging/invalidproductiderror.md",
-      "hash": "62c895499079c6bb5bcddc601f9998ec22f7c53ba81ff32db92e7cc0567fb4e6"
+      "hash": "6ccd03562bdfc3afe0247a1a6f6cfeaabb12ce70b8e12f5927990e7ecedf8be3"
     },
     "https://developer.apple.com/documentation/retentionmessaging/invalidrequestiderror": {
       "file_path": "documentation/RetentionMessaging/invalidrequestiderror.md",
-      "hash": "2ea0ebdb315dc5efc60652de59844c0d39471360c07a413334a485311656732f"
+      "hash": "a2f98c0ff8641be4b3a9521011e430817d1edded6f7794c6b47eef83e668580c"
     },
     "https://developer.apple.com/documentation/retentionmessaging/jwsdecodedheader": {
       "file_path": "documentation/RetentionMessaging/jwsdecodedheader.md",
@@ -274,11 +278,11 @@
     },
     "https://developer.apple.com/documentation/retentionmessaging/maximumnumberofimagesreachederror": {
       "file_path": "documentation/RetentionMessaging/maximumnumberofimagesreachederror.md",
-      "hash": "4d54aabec5dde5413e99a2395c0ceae25dca2c80e8641b9868b2c11ade1e0733"
+      "hash": "55ac0c81a15ee7701ad201da0d02ba407731cc1c01526b11c94fe81dc84acd61"
     },
     "https://developer.apple.com/documentation/retentionmessaging/maximumnumberofmessagesreachederror": {
       "file_path": "documentation/RetentionMessaging/maximumnumberofmessagesreachederror.md",
-      "hash": "6767ca1c8bd6c4829f812a02862f018780aed112bb3638e8863e49a4cbfa32d3"
+      "hash": "89558a2d90c469deb8b7ab91af6ac3759356ffbeb8abdf94d851439a6a9c32be"
     },
     "https://developer.apple.com/documentation/retentionmessaging/message": {
       "file_path": "documentation/RetentionMessaging/message.md",
@@ -286,7 +290,7 @@
     },
     "https://developer.apple.com/documentation/retentionmessaging/messagealreadyexistserror": {
       "file_path": "documentation/RetentionMessaging/messagealreadyexistserror.md",
-      "hash": "a4e4934ba4dee8560b48cb67264def265ac6ea86f9640c3c5202bdcad4addc3f"
+      "hash": "9fcd8a7b4cdcc3329c2de6a3ce8ad8c3c25bb7ba7ef2a0f086e8821da991ceef"
     },
     "https://developer.apple.com/documentation/retentionmessaging/messageidentifier": {
       "file_path": "documentation/RetentionMessaging/messageidentifier.md",
@@ -294,11 +298,11 @@
     },
     "https://developer.apple.com/documentation/retentionmessaging/messagenotapprovederror": {
       "file_path": "documentation/RetentionMessaging/messagenotapprovederror.md",
-      "hash": "8aea0641a366d59094f46e8c0136e7b1e3d93c84f3d9a1d7f04b0725a2f17d1b"
+      "hash": "53d5479cab9f604d9fda7ca439781f0d02f95743dc9d94f3c0fda1ffe5c14ee5"
     },
     "https://developer.apple.com/documentation/retentionmessaging/messagenotfounderror": {
       "file_path": "documentation/RetentionMessaging/messagenotfounderror.md",
-      "hash": "b202b4567c18bd77794ef55cca24996a7767b4aa52a2c3baeed10ac84187d1cc"
+      "hash": "123b2dc648fa620489e2fbaff50efe55fc6ca3d39a088d3081f1c68a15c764ee"
     },
     "https://developer.apple.com/documentation/retentionmessaging/messagestate": {
       "file_path": "documentation/RetentionMessaging/messagestate.md",
@@ -330,7 +334,7 @@
     },
     "https://developer.apple.com/documentation/retentionmessaging/performancetestrunnotfounderror": {
       "file_path": "documentation/RetentionMessaging/performancetestrunnotfounderror.md",
-      "hash": "c38b507780e79ceb95d90b3c848e698d4d9c30bca203b250b225ee9539a2f2e2"
+      "hash": "9a8b3910f2edc3a5f4d41f090166181240a097f97d8415b14dcd1ebb42a3a28c"
     },
     "https://developer.apple.com/documentation/retentionmessaging/performanceteststatus": {
       "file_path": "documentation/RetentionMessaging/performanceteststatus.md",
@@ -354,7 +358,7 @@
     },
     "https://developer.apple.com/documentation/retentionmessaging/ratelimitexceedederror": {
       "file_path": "documentation/RetentionMessaging/ratelimitexceedederror.md",
-      "hash": "393f2a624c43da6f11baa2c494c7cd4b67851869b1954d842e823fd4ab13d6f9"
+      "hash": "116b075c1ac3bb308ad4c26663a0af03bbeddebbad69cf950750f7a0841d3e74"
     },
     "https://developer.apple.com/documentation/retentionmessaging/realtimerequestbody": {
       "file_path": "documentation/RetentionMessaging/realtimerequestbody.md",
@@ -370,7 +374,7 @@
     },
     "https://developer.apple.com/documentation/retentionmessaging/realtimeurlnotfounderror": {
       "file_path": "documentation/RetentionMessaging/realtimeurlnotfounderror.md",
-      "hash": "a311aab851e1913ad6e6df98af67a1eaf1e306fb04941402cfe5a78c80151d34"
+      "hash": "8a5d0ce345c0773ac72dce92f71e5dca3e86331b0fbee3fc5445e7146b136ca7"
     },
     "https://developer.apple.com/documentation/retentionmessaging/realtimeurlrequest": {
       "file_path": "documentation/RetentionMessaging/realtimeurlrequest.md",
@@ -394,7 +398,7 @@
     },
     "https://developer.apple.com/documentation/retentionmessaging/retention-messaging-changelog": {
       "file_path": "documentation/RetentionMessaging/retention-messaging-changelog.md",
-      "hash": "38e155c1dcbe4593a3d240b386586668af7857f0eee72f983031206b7382ccdc"
+      "hash": "7538991e6f0dcb6d9aec08e6c98283a8878b06fb04b096e54fd4944b5ed4d10b"
     },
     "https://developer.apple.com/documentation/retentionmessaging/sendattemptresult": {
       "file_path": "documentation/RetentionMessaging/sendattemptresult.md",
@@ -462,7 +466,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/retentionmessaging/alttexttoolongerror.json": {
       "file_path": "documentation/RetentionMessaging/alttexttoolongerror.md",
-      "hash": "035dd9f0ba842b600ad010234d8a100d0e5d1275c95ba4a677f33fd0eab41be1"
+      "hash": "165fcb90fcbe011a66de4d4fb67e061d1d52c21665231f5e3e1d585fcbc34c45"
     },
     "https://developer.apple.com/tutorials/data/documentation/retentionmessaging/appappleid.json": {
       "file_path": "documentation/RetentionMessaging/appappleid.md",
@@ -518,7 +522,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/retentionmessaging/bodytoolongerror.json": {
       "file_path": "documentation/RetentionMessaging/bodytoolongerror.md",
-      "hash": "d0a0a312968d2f29494322991c03d1f8fc1821fcc1d62aee8dbaa26443177cfe"
+      "hash": "b5fc5382b073a68a188f7f10dd617239ca6ead0fdc44fd2cde3c9ba8fda16cc8"
     },
     "https://developer.apple.com/tutorials/data/documentation/retentionmessaging/bulletpoint.json": {
       "file_path": "documentation/RetentionMessaging/bulletpoint.md",
@@ -530,7 +534,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/retentionmessaging/configure-default-message.json": {
       "file_path": "documentation/RetentionMessaging/configure-default-message.md",
-      "hash": "3e2ba5267dfcbfce9061a2b20ecd14d947cd76cca4d5e0a52b47a3d8ee8dda9c"
+      "hash": "0beeeab978131d13dcc6bb3534ba135777ae0cd574899b1bd435e89e06c7abb5"
     },
     "https://developer.apple.com/tutorials/data/documentation/retentionmessaging/configure-realtime-url.json": {
       "file_path": "documentation/RetentionMessaging/configure-realtime-url.md",
@@ -554,11 +558,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/retentionmessaging/defaultmessagenotfounderror.json": {
       "file_path": "documentation/RetentionMessaging/defaultmessagenotfounderror.md",
-      "hash": "cd2740c2d691e078b4c694e2b5d368ecb20953fa300caac8e2e1195ac3b55916"
+      "hash": "1aab0967c8253fefd040007565d89c04f1afe856454c863056e51a565f308706"
     },
     "https://developer.apple.com/tutorials/data/documentation/retentionmessaging/delete-default-message.json": {
       "file_path": "documentation/RetentionMessaging/delete-default-message.md",
-      "hash": "f9a6b94a3eeef9a57f98530137f58fccbb730045780a11c57c42d70c570dbe5f"
+      "hash": "12cab4d94cf37cdf1a07f90282b3ea6f9dec02c04c6741f04d1671becf26f1b1"
     },
     "https://developer.apple.com/tutorials/data/documentation/retentionmessaging/delete-image.json": {
       "file_path": "documentation/RetentionMessaging/delete-image.md",
@@ -578,19 +582,23 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/retentionmessaging/error-codes.json": {
       "file_path": "documentation/RetentionMessaging/error-codes.md",
-      "hash": "f5520023a9560d1889517fd50ebed022c8e7dfcc2b746ed1fac7c8aaa66ef252"
+      "hash": "2864a36919ea7042cf7d310449adf422a207bc3905361f8946dfe2cf685284ce"
     },
     "https://developer.apple.com/tutorials/data/documentation/retentionmessaging/existingperformancetestrunerror.json": {
       "file_path": "documentation/RetentionMessaging/existingperformancetestrunerror.md",
-      "hash": "97a246fc9782d6c34f6ec323a848d6a223b2c43f24e5afc058b658185157d209"
+      "hash": "2088bedb75e58c3611aaf128cd4e73b5eb3075b72f8d315084856b9d5d6729a3"
     },
     "https://developer.apple.com/tutorials/data/documentation/retentionmessaging/failures.json": {
       "file_path": "documentation/RetentionMessaging/failures.md",
       "hash": "2b8550f4db6affb8fd2265f0f5f5d73d02d39358a652362c98352a60130459ef"
     },
+    "https://developer.apple.com/tutorials/data/documentation/retentionmessaging/forbiddenappnotbundleprincipalapperror.json": {
+      "file_path": "documentation/RetentionMessaging/forbiddenappnotbundleprincipalapperror.md",
+      "hash": "0f7f755266800e35ee6714ece2e3d77ae051a3b49bbecf98e16aafeb0fdbc3e6"
+    },
     "https://developer.apple.com/tutorials/data/documentation/retentionmessaging/forbiddennopassingtesterror.json": {
       "file_path": "documentation/RetentionMessaging/forbiddennopassingtesterror.md",
-      "hash": "48520dbf344e2657742c5c5698d7c8ce0671c18cddcc8b637f13ecb3a9b5a3cb"
+      "hash": "8044b09aeda11daa353f2443991a803ad55bdf8cb05d20f9e585c1cdf3764b31"
     },
     "https://developer.apple.com/tutorials/data/documentation/retentionmessaging/generalinternalerror.json": {
       "file_path": "documentation/RetentionMessaging/generalinternalerror.md",
@@ -598,7 +606,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/retentionmessaging/get-default-message.json": {
       "file_path": "documentation/RetentionMessaging/get-default-message.md",
-      "hash": "de7bf662c55edffe0051d698b3ad86c95f8763ffab21e18216ad9acf27e90802"
+      "hash": "4b506e567c12518813caca676e86c312d7b4a28b2bd1f4af099c97d6ba1c85c7"
     },
     "https://developer.apple.com/tutorials/data/documentation/retentionmessaging/get-image-list.json": {
       "file_path": "documentation/RetentionMessaging/get-image-list.md",
@@ -642,7 +650,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/retentionmessaging/headertoolongerror.json": {
       "file_path": "documentation/RetentionMessaging/headertoolongerror.md",
-      "hash": "18c6e92ccedcaa224abf48ccd3bfd334a5605182bbd24ea0e79a1d869a24d1e7"
+      "hash": "55150594e1e07a01eff2cb58b136d2c851aa0a34389960f41721d9a3f0cb57b9"
     },
     "https://developer.apple.com/tutorials/data/documentation/retentionmessaging/identifying-rate-limits.json": {
       "file_path": "documentation/RetentionMessaging/identifying-rate-limits.md",
@@ -650,7 +658,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/retentionmessaging/imagealreadyexistserror.json": {
       "file_path": "documentation/RetentionMessaging/imagealreadyexistserror.md",
-      "hash": "dfa30a5276051ec97626bb64249b126661626a2f15ef69f2a5ee1a803a53d945"
+      "hash": "e17fe33d0349da37a986aaa6d4c295b6050c25f50a55a64917868a8090a96e97"
     },
     "https://developer.apple.com/tutorials/data/documentation/retentionmessaging/imageidentifier.json": {
       "file_path": "documentation/RetentionMessaging/imageidentifier.md",
@@ -658,15 +666,15 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/retentionmessaging/imageinuseerror.json": {
       "file_path": "documentation/RetentionMessaging/imageinuseerror.md",
-      "hash": "c0c27c420bf543d8265d1698e0dd8ae5bf166efcfc7b90c77f08c0acaf609ef1"
+      "hash": "b7dc39724fbc7eaaa7cc86e70d2776c9e227c5c686096c452c0afba7a2a3e2cd"
     },
     "https://developer.apple.com/tutorials/data/documentation/retentionmessaging/imagenotapprovederror.json": {
       "file_path": "documentation/RetentionMessaging/imagenotapprovederror.md",
-      "hash": "4cab46cc4ade2a9f380c83b45139ec0c9627e95bb4102b430b59587008de5dcb"
+      "hash": "2e9b125cf278f2acf9359b2eb37687c8375f9773d5bb04a453df9d7e80574da9"
     },
     "https://developer.apple.com/tutorials/data/documentation/retentionmessaging/imagenotfounderror.json": {
       "file_path": "documentation/RetentionMessaging/imagenotfounderror.md",
-      "hash": "691f937121f3d7f38fdc9025bd112950c65eae3edadd3b45954146dc94f4dd7b"
+      "hash": "4c542b39dd80f931b18bebc4e72552c571a134c0880caee762783c94c474dee7"
     },
     "https://developer.apple.com/tutorials/data/documentation/retentionmessaging/imagesize.json": {
       "file_path": "documentation/RetentionMessaging/imagesize.md",
@@ -682,23 +690,23 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/retentionmessaging/invalidimageerror.json": {
       "file_path": "documentation/RetentionMessaging/invalidimageerror.md",
-      "hash": "687f5f10985b8517650a6e2516e726c50761f0cdb309a7b49df9362c91044cdc"
+      "hash": "1d7288fc1dcd2709b40468d7948d69fdaa0c3ebc10301b117e2673ba9730b450"
     },
     "https://developer.apple.com/tutorials/data/documentation/retentionmessaging/invalidlocaleerror.json": {
       "file_path": "documentation/RetentionMessaging/invalidlocaleerror.md",
-      "hash": "f79745c1722a2a562035fd5cc2cdfc9a434ba373e9cdb11049df6d6cd823097a"
+      "hash": "4d04a608fca15154992b345c1335265cbac3c45ed8848e9e5e1373649ea680ef"
     },
     "https://developer.apple.com/tutorials/data/documentation/retentionmessaging/invalidperformancetestrequesterror.json": {
       "file_path": "documentation/RetentionMessaging/invalidperformancetestrequesterror.md",
-      "hash": "4e19011aaa5401ee0c66fcdb9af2b6459165e9dabfe24aa2cdda41ec0707e22d"
+      "hash": "fe7c322a88846b5fcdb7084eb1a7b80d0871e34de0380f7aaef22fee8f4e6e7d"
     },
     "https://developer.apple.com/tutorials/data/documentation/retentionmessaging/invalidproductiderror.json": {
       "file_path": "documentation/RetentionMessaging/invalidproductiderror.md",
-      "hash": "62c895499079c6bb5bcddc601f9998ec22f7c53ba81ff32db92e7cc0567fb4e6"
+      "hash": "6ccd03562bdfc3afe0247a1a6f6cfeaabb12ce70b8e12f5927990e7ecedf8be3"
     },
     "https://developer.apple.com/tutorials/data/documentation/retentionmessaging/invalidrequestiderror.json": {
       "file_path": "documentation/RetentionMessaging/invalidrequestiderror.md",
-      "hash": "2ea0ebdb315dc5efc60652de59844c0d39471360c07a413334a485311656732f"
+      "hash": "a2f98c0ff8641be4b3a9521011e430817d1edded6f7794c6b47eef83e668580c"
     },
     "https://developer.apple.com/tutorials/data/documentation/retentionmessaging/jwsdecodedheader.json": {
       "file_path": "documentation/RetentionMessaging/jwsdecodedheader.md",
@@ -710,11 +718,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/retentionmessaging/maximumnumberofimagesreachederror.json": {
       "file_path": "documentation/RetentionMessaging/maximumnumberofimagesreachederror.md",
-      "hash": "4d54aabec5dde5413e99a2395c0ceae25dca2c80e8641b9868b2c11ade1e0733"
+      "hash": "55ac0c81a15ee7701ad201da0d02ba407731cc1c01526b11c94fe81dc84acd61"
     },
     "https://developer.apple.com/tutorials/data/documentation/retentionmessaging/maximumnumberofmessagesreachederror.json": {
       "file_path": "documentation/RetentionMessaging/maximumnumberofmessagesreachederror.md",
-      "hash": "6767ca1c8bd6c4829f812a02862f018780aed112bb3638e8863e49a4cbfa32d3"
+      "hash": "89558a2d90c469deb8b7ab91af6ac3759356ffbeb8abdf94d851439a6a9c32be"
     },
     "https://developer.apple.com/tutorials/data/documentation/retentionmessaging/message.json": {
       "file_path": "documentation/RetentionMessaging/message.md",
@@ -722,7 +730,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/retentionmessaging/messagealreadyexistserror.json": {
       "file_path": "documentation/RetentionMessaging/messagealreadyexistserror.md",
-      "hash": "a4e4934ba4dee8560b48cb67264def265ac6ea86f9640c3c5202bdcad4addc3f"
+      "hash": "9fcd8a7b4cdcc3329c2de6a3ce8ad8c3c25bb7ba7ef2a0f086e8821da991ceef"
     },
     "https://developer.apple.com/tutorials/data/documentation/retentionmessaging/messageidentifier.json": {
       "file_path": "documentation/RetentionMessaging/messageidentifier.md",
@@ -730,11 +738,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/retentionmessaging/messagenotapprovederror.json": {
       "file_path": "documentation/RetentionMessaging/messagenotapprovederror.md",
-      "hash": "8aea0641a366d59094f46e8c0136e7b1e3d93c84f3d9a1d7f04b0725a2f17d1b"
+      "hash": "53d5479cab9f604d9fda7ca439781f0d02f95743dc9d94f3c0fda1ffe5c14ee5"
     },
     "https://developer.apple.com/tutorials/data/documentation/retentionmessaging/messagenotfounderror.json": {
       "file_path": "documentation/RetentionMessaging/messagenotfounderror.md",
-      "hash": "b202b4567c18bd77794ef55cca24996a7767b4aa52a2c3baeed10ac84187d1cc"
+      "hash": "123b2dc648fa620489e2fbaff50efe55fc6ca3d39a088d3081f1c68a15c764ee"
     },
     "https://developer.apple.com/tutorials/data/documentation/retentionmessaging/messagestate.json": {
       "file_path": "documentation/RetentionMessaging/messagestate.md",
@@ -766,7 +774,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/retentionmessaging/performancetestrunnotfounderror.json": {
       "file_path": "documentation/RetentionMessaging/performancetestrunnotfounderror.md",
-      "hash": "c38b507780e79ceb95d90b3c848e698d4d9c30bca203b250b225ee9539a2f2e2"
+      "hash": "9a8b3910f2edc3a5f4d41f090166181240a097f97d8415b14dcd1ebb42a3a28c"
     },
     "https://developer.apple.com/tutorials/data/documentation/retentionmessaging/performanceteststatus.json": {
       "file_path": "documentation/RetentionMessaging/performanceteststatus.md",
@@ -790,7 +798,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/retentionmessaging/ratelimitexceedederror.json": {
       "file_path": "documentation/RetentionMessaging/ratelimitexceedederror.md",
-      "hash": "393f2a624c43da6f11baa2c494c7cd4b67851869b1954d842e823fd4ab13d6f9"
+      "hash": "116b075c1ac3bb308ad4c26663a0af03bbeddebbad69cf950750f7a0841d3e74"
     },
     "https://developer.apple.com/tutorials/data/documentation/retentionmessaging/realtimerequestbody.json": {
       "file_path": "documentation/RetentionMessaging/realtimerequestbody.md",
@@ -806,7 +814,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/retentionmessaging/realtimeurlnotfounderror.json": {
       "file_path": "documentation/RetentionMessaging/realtimeurlnotfounderror.md",
-      "hash": "a311aab851e1913ad6e6df98af67a1eaf1e306fb04941402cfe5a78c80151d34"
+      "hash": "8a5d0ce345c0773ac72dce92f71e5dca3e86331b0fbee3fc5445e7146b136ca7"
     },
     "https://developer.apple.com/tutorials/data/documentation/retentionmessaging/realtimeurlrequest.json": {
       "file_path": "documentation/RetentionMessaging/realtimeurlrequest.md",
@@ -830,7 +838,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/retentionmessaging/retention-messaging-changelog.json": {
       "file_path": "documentation/RetentionMessaging/retention-messaging-changelog.md",
-      "hash": "38e155c1dcbe4593a3d240b386586668af7857f0eee72f983031206b7382ccdc"
+      "hash": "7538991e6f0dcb6d9aec08e6c98283a8878b06fb04b096e54fd4944b5ed4d10b"
     },
     "https://developer.apple.com/tutorials/data/documentation/retentionmessaging/sendattemptresult.json": {
       "file_path": "documentation/RetentionMessaging/sendattemptresult.md",
@@ -877,6 +885,6 @@
     "render": {
       "version": 4
     },
-    "total_pages": 218
+    "total_pages": 220
   }
 }

@@ -24,6 +24,8 @@ func makeBorrowingIterator() -> Self.BorrowingIterator
 
 ## Default Implementations
 
+### CxxIterable Implementations
+- [func makeBorrowingIterator() -> CxxBorrowingIterator<Self>](../../Cxx/cxxiterable/makeborrowingiterator%28%29.md)
 ### Iterable Implementations
 - [func makeBorrowingIterator() -> Self](./makeborrowingiterator%28%29-37ib.md)
 

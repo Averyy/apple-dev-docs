@@ -23,7 +23,10 @@ struct Date
 
 ## Mentions
 
+- [Comparing points in time and time spans](./comparing-points-in-time-and-time-spans.md)
+- [Using calendars and date components](./using-calendars-and-date-components.md)
 - [Encoding and Decoding Custom Types](./encoding-and-decoding-custom-types.md)
+- [Representing spans of time with date intervals](./representing-spans-of-time-with-date-intervals.md)
 
 ## Overview
 

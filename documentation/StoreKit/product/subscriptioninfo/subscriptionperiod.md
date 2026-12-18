@@ -21,6 +21,11 @@ The duration of time between subscription renewals.
 let subscriptionPeriod: Product.SubscriptionPeriod
 ```
 
+## Mentions
+
+- [Merchandising subscription bundles in your app](../../merchandising-bundles.md)
+- [Merchandising subscription suites in your app](../../merchandising-suites.md)
+
 ## See Also
 
 ### Getting the subscription period

@@ -21,6 +21,10 @@ Creates an array with the specified shape and scalar type.
 init(shape: [Int], scalarType: NDArray.ScalarType)
 ```
 
+## Mentions
+
+- [Accessing multidimensional array data](../accessing-multidimensional-array-data.md)
+
 ## Discussion
 
 This initializer creates an array with contiguous, row-major strides.

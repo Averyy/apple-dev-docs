@@ -21,6 +21,11 @@ Gets the subscription status for a transaction ID.
 static func status(transactionID: UInt64) async throws -> SubscriptionStatus?
 ```
 
+## Mentions
+
+- [Merchandising subscription bundles in your app](../../merchandising-bundles.md)
+- [Merchandising subscription suites in your app](../../merchandising-suites.md)
+
 ## See Also
 
 ### Determining the subscription status

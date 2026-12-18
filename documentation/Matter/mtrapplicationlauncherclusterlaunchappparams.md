@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Launch App command in the Application Launcher cluster, which launches an app with optional data.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

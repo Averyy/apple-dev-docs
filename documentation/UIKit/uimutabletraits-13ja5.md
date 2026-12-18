@@ -87,6 +87,8 @@ view.traitOverrides.theme = .monochrome
   The style associated with the user interface.
 - [var verticalSizeClass: UIUserInterfaceSizeClass](./uimutabletraits-13ja5/verticalsizeclass.md)
   The vertical size class of the trait collection.
+### Bridging traits
+- [protocol UITraitBridgedEnvironmentKey](./uitraitbridgedenvironmentkey.md)
 ### Instance Properties
 - [var navigationTitleAlignment: UINavigationItem.TitleAlignment](./uimutabletraits-13ja5/navigationtitlealignment.md)
 - [var systemPrefersReducedResourceUsage: Bool](./uimutabletraits-13ja5/systemprefersreducedresourceusage.md)

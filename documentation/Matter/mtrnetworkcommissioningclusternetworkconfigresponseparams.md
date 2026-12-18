@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The response that network configuration commands in the Network Commissioning cluster return, which carries a status and network index.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -27,6 +29,7 @@ class MTRNetworkCommissioningClusterNetworkConfigResponseParams
 
 ### Initializers
 - [init(responseValue: [String : Any]) throws](./mtrnetworkcommissioningclusternetworkconfigresponseparams/init%28responsevalue%29.md)
+  Creates an instance from a response-value dictionary.
 ### Instance Properties
 - [var debugText: String?](./mtrnetworkcommissioningclusternetworkconfigresponseparams/debugtext.md)
 - [var networkIndex: NSNumber?](./mtrnetworkcommissioningclusternetworkconfigresponseparams/networkindex.md)

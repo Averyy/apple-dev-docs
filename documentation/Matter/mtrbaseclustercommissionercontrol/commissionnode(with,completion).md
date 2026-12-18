@@ -4,7 +4,7 @@
 **Kind**: method  
 **Role**: Instance Method
 
-Command CommissionNode
+Requests that the server begin commissioning a previously approved request.
 
 **Availability**:
 - iOS 18.4+
@@ -29,9 +29,10 @@ func commissionNode(with params: MTRCommissionerControlClusterCommissionNodePara
 - (void) commissionNodeWithParams:(MTRCommissionerControlClusterCommissionNodeParams *) params completion:(void (^)(MTRCommissionerControlClusterReverseOpenCommissioningWindowParams *data, NSError *error)) completion;
 ```
 
-## Discussion
+## Parameters
 
-This command is sent by a client to request that the server begins commissioning a previously approved request.
+- `params`: The parameters of the command, as an [`MTRCommissionerControlClusterCommissionNodeParams`](../mtrcommissionercontrolclustercommissionnodeparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the handler receives a response, an [`MTRCommissionerControlClusterReverseOpenCommissioningWindowParams`](../mtrcommissionercontrolclusterreverseopencommissioningwindowparams.md) parameter.
 
 
 ---

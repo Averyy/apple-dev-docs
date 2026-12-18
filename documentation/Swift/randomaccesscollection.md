@@ -74,6 +74,9 @@ The `RandomAccessCollection` protocol adds further constraints on the associated
 - [BidirectionalCollection](./bidirectionalcollection.md)
 - [Collection](./collection.md)
 - [Sequence](./sequence.md)
+### Inherited By
+- [CxxMutableRandomAccessCollection](../Cxx/cxxmutablerandomaccesscollection.md)
+- [CxxRandomAccessCollection](../Cxx/cxxrandomaccesscollection.md)
 ### Conforming Types
 - [AnyRandomAccessCollection](./anyrandomaccesscollection.md)
 - [AnyRegexOutput](./anyregexoutput.md)

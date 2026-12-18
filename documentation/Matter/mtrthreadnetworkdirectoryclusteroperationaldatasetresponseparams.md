@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The response that the Get Operational Dataset command in the Thread Network Directory cluster returns, which carries the dataset.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+
@@ -27,7 +29,7 @@ class MTRThreadNetworkDirectoryClusterOperationalDatasetResponseParams
 
 ### Initializers
 - [init(responseValue: [String : Any]) throws](./mtrthreadnetworkdirectoryclusteroperationaldatasetresponseparams/init%28responsevalue%29.md)
-  Initialize an MTRThreadNetworkDirectoryClusterOperationalDatasetResponseParams with a response-value dictionary of the sort that MTRDeviceResponseHandler would receive.
+  Creates an instance from a response-value dictionary.
 ### Instance Properties
 - [var operationalDataset: Data](./mtrthreadnetworkdirectoryclusteroperationaldatasetresponseparams/operationaldataset.md)
 

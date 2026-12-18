@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Move command in the Level Control cluster, which moves the level of a device up or down at a specified rate.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

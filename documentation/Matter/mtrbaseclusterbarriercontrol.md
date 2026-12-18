@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+An interface for controlling a barrier, such as a garage door.
+
 **Availability**:
 - iOS 16.1+ - Deprecated in 18.2
 - iPadOS 16.1+ - Deprecated in 18.2
@@ -25,6 +27,10 @@ class MTRBaseClusterBarrierControl
 @interface MTRBaseClusterBarrierControl : MTRGenericBaseCluster
 ```
 
+## Overview
+
+Use this class to read and write the attributes of this cluster and send its commands to one endpoint of a node. Create an instance with [`init(device:endpointID:queue:)`](./mtrbaseclusterbarriercontrol/init%28device,endpointid,queue%29.md), passing the [`MTRBaseDevice`](./mtrbasedevice.md) that represents the node, the ID of the endpoint, and the queue on which the framework calls your completion handlers.
+
 ## Topics
 
 ### Initializers
@@ -33,10 +39,12 @@ class MTRBaseClusterBarrierControl
   For all instance methods (reads, writes, commands) that take a completion, the completion will be called on the provided queue.
 ### Instance Methods
 - [func barrierControlGoToPercent(with: MTRBarrierControlClusterBarrierControlGoToPercentParams, completion: ((any Error)?) -> Void)](./mtrbaseclusterbarriercontrol/barriercontrolgotopercent%28with,completion%29.md)
+  Instructs the barrier to move to a specified percent-open position.
 - [func barrierControlGoToPercent(with: MTRBarrierControlClusterBarrierControlGoToPercentParams, completionHandler: ((any Error)?) -> Void)](./mtrbaseclusterbarriercontrol/barriercontrolgotopercent%28with,completionhandler%29.md)
 - [func barrierControlStop(completion: ((any Error)?) -> Void)](./mtrbaseclusterbarriercontrol/barriercontrolstop%28completion%29.md)
 - [func barrierControlStop(completionHandler: ((any Error)?) -> Void)](./mtrbaseclusterbarriercontrol/barriercontrolstop%28completionhandler%29.md)
 - [func barrierControlStop(with: MTRBarrierControlClusterBarrierControlStopParams?, completion: ((any Error)?) -> Void)](./mtrbaseclusterbarriercontrol/barriercontrolstop%28with,completion%29.md)
+  Instructs the barrier to stop moving.
 - [func barrierControlStop(with: MTRBarrierControlClusterBarrierControlStopParams?, completionHandler: ((any Error)?) -> Void)](./mtrbaseclusterbarriercontrol/barriercontrolstop%28with,completionhandler%29.md)
 - [func readAttributeAcceptedCommandList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterbarriercontrol/readattributeacceptedcommandlist%28completion%29.md)
 - [func readAttributeAcceptedCommandList(completionHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterbarriercontrol/readattributeacceptedcommandlist%28completionhandler%29.md)

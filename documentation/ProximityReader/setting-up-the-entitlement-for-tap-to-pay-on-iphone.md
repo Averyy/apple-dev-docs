@@ -1,13 +1,13 @@
 # Setting up Tap to Pay on iPhone
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Role**: Article
 
 Request and configure the required entitlement to support Tap to Pay on iPhone.
 
 ## Overview
 
-Tap to Pay on iPhone lets merchants accept contactless payments using an app on their iPhone, without having to connect external hardware. Your app uses the [ProximityReader](./ProximityReader.md) framework to read the payment method someone presents.
+Tap to Pay on iPhone lets merchants accept contactless payments using an app on their iPhone, without having to connect external hardware. Your app uses the [Proximity Reader](./ProximityReader.md) framework to read the payment method someone presents.
 
 To integrate with ProximityReader and use Tap to Pay on iPhone, you need to request the [Tap to Pay on iPhone Entitlement](https://developer.apple.com/contact/request/tap-to-pay-on-iphone/). To access the request form, you need to have an organization-level Apple Developer account and be logged in as the Account Holder. Apple reviews each application using predefined criteria. If your request meets the criteria, Apple adds the entitlement to your developer account using managed capabilities. For more information, see [Provisioning with capabilities](https://developer.apple.com/help/account/reference/provisioning-with-managed-capabilities).
 
@@ -68,13 +68,9 @@ Once you add your entitlements file, add the file to your app’s information pr
 
 ## See Also
 
-### Payment card reader
+### Essentials
 - [Adding support for Tap to Pay on iPhone to your app](./adding-support-for-tap-to-pay-on-iphone-to-your-app.md)
   Configure your app to use Tap to Pay on iPhone to read contactless payment cards.
-- [class PaymentCardReader](./paymentcardreader.md)
-  An object you use to configure Tap to Pay on iPhone on the current device.
-- [class PaymentCardReaderSession](./paymentcardreadersession.md)
-  The object you use to start reading a contactless payment or loyalty card.
 
 
 ---

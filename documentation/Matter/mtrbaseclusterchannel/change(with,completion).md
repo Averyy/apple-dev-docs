@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Changes the channel on the media player to the channel that exactly matches the specified value, ignoring case.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -26,6 +28,11 @@ func change(with params: MTRChannelClusterChangeChannelParams) async throws -> M
 ```objc
 - (void) changeChannelWithParams:(MTRChannelClusterChangeChannelParams *) params completion:(void (^)(MTRChannelClusterChangeChannelResponseParams *data, NSError *error)) completion;
 ```
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTRChannelClusterChangeChannelParams`](../mtrchannelclusterchangechannelparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the handler receives a response, an [`MTRChannelClusterChangeChannelResponseParams`](../mtrchannelclusterchangechannelresponseparams.md) parameter.
 
 
 ---

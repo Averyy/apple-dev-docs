@@ -2,7 +2,11 @@
   "hashes": {
     "https://developer.apple.com/documentation/CoreAI": {
       "file_path": "documentation/CoreAI/CoreAI.md",
-      "hash": "40aaa6329b67dbff4d57dd5e37941564440d45c8e6f323edbcc9f9f712885dbb"
+      "hash": "f56cb8f4b5c865a5d5bf747dda0e698f581c83d97d133f46131a53e04feb46a3"
+    },
+    "https://developer.apple.com/documentation/coreai/accessing-multidimensional-array-data": {
+      "file_path": "documentation/CoreAI/accessing-multidimensional-array-data.md",
+      "hash": "e96ada52cea7b817683131257be096a53fe11f277e8b1f429704ed3965260dd6"
     },
     "https://developer.apple.com/documentation/coreai/aimodel": {
       "file_path": "documentation/CoreAI/aimodel.md",
@@ -714,11 +718,11 @@
     },
     "https://developer.apple.com/documentation/coreai/ndarray": {
       "file_path": "documentation/CoreAI/ndarray.md",
-      "hash": "46dbd3b0bf280443fe61429d098c0b5cc5f33b2da2edfbcb7bcbf5adcde07cb1"
+      "hash": "777f5467fe02f9bf8d79037e348c6d06647d248f6b4df405621a67f5c44ee4c6"
     },
     "https://developer.apple.com/documentation/coreai/ndarray/init(descriptor:)": {
       "file_path": "documentation/CoreAI/ndarray/init(descriptor).md",
-      "hash": "d2143db2d5d009c640475357bf5732d787bfffa83ed3662f0dab9d7e77f7c69b"
+      "hash": "723d4ee1116f595b8618096ec513e6cd7809d76f9670cdffce20572b99d577f6"
     },
     "https://developer.apple.com/documentation/coreai/ndarray/init(scalars:shape:)": {
       "file_path": "documentation/CoreAI/ndarray/init(scalars,shape).md",
@@ -726,7 +730,7 @@
     },
     "https://developer.apple.com/documentation/coreai/ndarray/init(shape:scalartype:)": {
       "file_path": "documentation/CoreAI/ndarray/init(shape,scalartype).md",
-      "hash": "7a4ba10df2790db88f3d076cb08c1ae81c16b4c444790068141874554946a65e"
+      "hash": "ab75e7137687ab27934e65bf061a53665a849fbead8b2196bedc2c77123bc128"
     },
     "https://developer.apple.com/documentation/coreai/ndarray/init(shape:scalartype:strides:)": {
       "file_path": "documentation/CoreAI/ndarray/init(shape,scalartype,strides).md",
@@ -758,7 +762,7 @@
     },
     "https://developer.apple.com/documentation/coreai/ndarray/mutablerawview": {
       "file_path": "documentation/CoreAI/ndarray/mutablerawview.md",
-      "hash": "69cbda7e16245bde22e2f3b3239fd15c568b4f25e2701e6c89bddf5a2a2ce120"
+      "hash": "5a2bae815a3b18d131993023a68da42825f75e80f859a95f1e6841cda7f04bd2"
     },
     "https://developer.apple.com/documentation/coreai/ndarray/mutablerawview()": {
       "file_path": "documentation/CoreAI/ndarray/mutablerawview().md",
@@ -826,7 +830,7 @@
     },
     "https://developer.apple.com/documentation/coreai/ndarray/mutableview": {
       "file_path": "documentation/CoreAI/ndarray/mutableview.md",
-      "hash": "b0e5865eb77a5db6a382b7363e5a5395e544db6ab65240d46813d6ae0ff55b24"
+      "hash": "654fd19601e22e35aa1400965285ccb9d59531df2ba2beacfca8a570ccf3582d"
     },
     "https://developer.apple.com/documentation/coreai/ndarray/mutableview(as:)": {
       "file_path": "documentation/CoreAI/ndarray/mutableview(as).md",
@@ -846,7 +850,7 @@
     },
     "https://developer.apple.com/documentation/coreai/ndarray/mutableview/init(mutablespan:shape:strides:)": {
       "file_path": "documentation/CoreAI/ndarray/mutableview/init(mutablespan,shape,strides).md",
-      "hash": "10894b0c7b458abe8ca0e8f45b919a1cc68c43d31ba0cc48301af116d5752321"
+      "hash": "1845f05377b98b8a1297981054a21bae4e46128ae530fc0e7274f8802d015436"
     },
     "https://developer.apple.com/documentation/coreai/ndarray/mutableview/interleavelayout": {
       "file_path": "documentation/CoreAI/ndarray/mutableview/interleavelayout.md",
@@ -914,7 +918,7 @@
     },
     "https://developer.apple.com/documentation/coreai/ndarray/rawview": {
       "file_path": "documentation/CoreAI/ndarray/rawview.md",
-      "hash": "f8bcee107bc0e5e7bf0ccdbe2d7ecf08acb7b7f2398ade32e1b5776667b869a7"
+      "hash": "51567034188d43f09a21dfb183f8859f199aa0430195c490a99a907df2a80a0d"
     },
     "https://developer.apple.com/documentation/coreai/ndarray/rawview()": {
       "file_path": "documentation/CoreAI/ndarray/rawview().md",
@@ -1126,27 +1130,27 @@
     },
     "https://developer.apple.com/documentation/coreai/ndarray/view": {
       "file_path": "documentation/CoreAI/ndarray/view.md",
-      "hash": "3aff8e66487030658405461a2f0dfe0d2b268bfa31233e117f5297a5ebba826e"
+      "hash": "6bead6a345bd47eea9b59675c6f684f7f13e8d4a617fa23140018078c208a0ab"
     },
     "https://developer.apple.com/documentation/coreai/ndarray/view(as:)": {
       "file_path": "documentation/CoreAI/ndarray/view(as).md",
-      "hash": "a09d3319628ec4ef475d695d44891e226acf8702025843ea85b257de5babe760"
+      "hash": "0d0f17f5fb9c798db7bc1a8fe16e4cd78e1be8a45f2c269dc668768b1d8b7ece"
     },
     "https://developer.apple.com/documentation/coreai/ndarray/view/contiguouselements": {
       "file_path": "documentation/CoreAI/ndarray/view/contiguouselements.md",
-      "hash": "bd53e52f58f0d11fe1a4ac7f2c0358044e4dd26a5f85b8912879d8d90d21b6ce"
+      "hash": "f76b3f8e9c450a1cee839fcf4d72aa0b7927577f1161af69e4e1bb2b8a27489d"
     },
     "https://developer.apple.com/documentation/coreai/ndarray/view/init(span:shape:strides:)": {
       "file_path": "documentation/CoreAI/ndarray/view/init(span,shape,strides).md",
-      "hash": "aff6350a4814c018692c30e5bb80c41415a979012b5dc05708ddc70615e4036c"
+      "hash": "ec534353a88240b7dc6a7eb0fa199cb232cb5ba1bdc0655172527b488580d835"
     },
     "https://developer.apple.com/documentation/coreai/ndarray/view/interleavelayout": {
       "file_path": "documentation/CoreAI/ndarray/view/interleavelayout.md",
-      "hash": "66bc9180482ba1830bf90205d9c8393093173501c713977de386923209b02749"
+      "hash": "bcb8e64d271528afffd4428d20d2077ea24f800d66534563421be066cd1b3d43"
     },
     "https://developer.apple.com/documentation/coreai/ndarray/view/iscontiguous": {
       "file_path": "documentation/CoreAI/ndarray/view/iscontiguous.md",
-      "hash": "e5cdd0f571f25e28ed313fc66ffafba636397f38b75add190caddef5214f0890"
+      "hash": "7ef4c46803bc9540a7a65a8800ff29f4ddd0eb25e86bf071ae6377a18c1f94a5"
     },
     "https://developer.apple.com/documentation/coreai/ndarray/view/rank": {
       "file_path": "documentation/CoreAI/ndarray/view/rank.md",
@@ -1178,19 +1182,19 @@
     },
     "https://developer.apple.com/documentation/coreai/ndarray/view/withunsafepointer(_:)": {
       "file_path": "documentation/CoreAI/ndarray/view/withunsafepointer(_).md",
-      "hash": "acceef720bc8c771d8375ab614f9b597a72bb1f4b2ae702c7ed0865a518f975b"
+      "hash": "91120e72b16dd5ecad0f04d4aacb13f9a390e9a7c58404c370ee8028211ba5a6"
     },
     "https://developer.apple.com/documentation/coreai/ndarraydescriptor": {
       "file_path": "documentation/CoreAI/ndarraydescriptor.md",
-      "hash": "00d2d909975be6460e29aa4d751f9c2687860c1472f1aa24eb41122c31f1e2e7"
+      "hash": "5be187703766c3b406f2bcaadd31b7e357843ecd311cb58c786df47a98987ebe"
     },
     "https://developer.apple.com/documentation/coreai/ndarraydescriptor/hasdynamicshape": {
       "file_path": "documentation/CoreAI/ndarraydescriptor/hasdynamicshape.md",
-      "hash": "50fd452ea62ccb9e248e113ac5c4047d78a21a335f243cecc873f7d57a88ec78"
+      "hash": "6051d666fd128d90de529870927b58987e42834508c34b6b8e0d4bf8d7c80210"
     },
     "https://developer.apple.com/documentation/coreai/ndarraydescriptor/interleavelayout": {
       "file_path": "documentation/CoreAI/ndarraydescriptor/interleavelayout.md",
-      "hash": "a576dcb198087b949c954d1b41e1688f5f4e6166b8bb347e0a2db0f5a91e1590"
+      "hash": "580448812877e72669d07a91a15fcc80a11bebf138b992e908c7b91d8ec06c44"
     },
     "https://developer.apple.com/documentation/coreai/ndarraydescriptor/minimumbytecount": {
       "file_path": "documentation/CoreAI/ndarraydescriptor/minimumbytecount.md",
@@ -1206,7 +1210,7 @@
     },
     "https://developer.apple.com/documentation/coreai/ndarraydescriptor/resolvingdynamicdimensions(_:)": {
       "file_path": "documentation/CoreAI/ndarraydescriptor/resolvingdynamicdimensions(_).md",
-      "hash": "ae326cea6216d6f963caebc3c147a091c28dd78e9f10afa8913956bc4bcc6131"
+      "hash": "d8145b3c5d835c1441b06969ed6f28e34f3a4a04baa1965af93c089a426939ea"
     },
     "https://developer.apple.com/documentation/coreai/ndarraydescriptor/scalartype": {
       "file_path": "documentation/CoreAI/ndarraydescriptor/scalartype.md",
@@ -1250,7 +1254,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/CoreAI.json": {
       "file_path": "documentation/CoreAI/CoreAI.md",
-      "hash": "40aaa6329b67dbff4d57dd5e37941564440d45c8e6f323edbcc9f9f712885dbb"
+      "hash": "f56cb8f4b5c865a5d5bf747dda0e698f581c83d97d133f46131a53e04feb46a3"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/coreai/accessing-multidimensional-array-data.json": {
+      "file_path": "documentation/CoreAI/accessing-multidimensional-array-data.md",
+      "hash": "e96ada52cea7b817683131257be096a53fe11f277e8b1f429704ed3965260dd6"
     },
     "https://developer.apple.com/tutorials/data/documentation/coreai/aimodel.json": {
       "file_path": "documentation/CoreAI/aimodel.md",
@@ -1962,11 +1970,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/coreai/ndarray.json": {
       "file_path": "documentation/CoreAI/ndarray.md",
-      "hash": "46dbd3b0bf280443fe61429d098c0b5cc5f33b2da2edfbcb7bcbf5adcde07cb1"
+      "hash": "777f5467fe02f9bf8d79037e348c6d06647d248f6b4df405621a67f5c44ee4c6"
     },
     "https://developer.apple.com/tutorials/data/documentation/coreai/ndarray/init(descriptor:).json": {
       "file_path": "documentation/CoreAI/ndarray/init(descriptor).md",
-      "hash": "d2143db2d5d009c640475357bf5732d787bfffa83ed3662f0dab9d7e77f7c69b"
+      "hash": "723d4ee1116f595b8618096ec513e6cd7809d76f9670cdffce20572b99d577f6"
     },
     "https://developer.apple.com/tutorials/data/documentation/coreai/ndarray/init(scalars:shape:).json": {
       "file_path": "documentation/CoreAI/ndarray/init(scalars,shape).md",
@@ -1974,7 +1982,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/coreai/ndarray/init(shape:scalartype:).json": {
       "file_path": "documentation/CoreAI/ndarray/init(shape,scalartype).md",
-      "hash": "7a4ba10df2790db88f3d076cb08c1ae81c16b4c444790068141874554946a65e"
+      "hash": "ab75e7137687ab27934e65bf061a53665a849fbead8b2196bedc2c77123bc128"
     },
     "https://developer.apple.com/tutorials/data/documentation/coreai/ndarray/init(shape:scalartype:strides:).json": {
       "file_path": "documentation/CoreAI/ndarray/init(shape,scalartype,strides).md",
@@ -2010,7 +2018,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/coreai/ndarray/mutablerawview.json": {
       "file_path": "documentation/CoreAI/ndarray/mutablerawview.md",
-      "hash": "69cbda7e16245bde22e2f3b3239fd15c568b4f25e2701e6c89bddf5a2a2ce120"
+      "hash": "5a2bae815a3b18d131993023a68da42825f75e80f859a95f1e6841cda7f04bd2"
     },
     "https://developer.apple.com/tutorials/data/documentation/coreai/ndarray/mutablerawview/init(iosurface:byteoffset:scalartype:shape:strides:interleavelayout:).json": {
       "file_path": "documentation/CoreAI/ndarray/mutablerawview/init(iosurface,byteoffset,scalartype,shape,strides,interleavelayout).md",
@@ -2078,7 +2086,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/coreai/ndarray/mutableview.json": {
       "file_path": "documentation/CoreAI/ndarray/mutableview.md",
-      "hash": "b0e5865eb77a5db6a382b7363e5a5395e544db6ab65240d46813d6ae0ff55b24"
+      "hash": "654fd19601e22e35aa1400965285ccb9d59531df2ba2beacfca8a570ccf3582d"
     },
     "https://developer.apple.com/tutorials/data/documentation/coreai/ndarray/mutableview/contiguouselements.json": {
       "file_path": "documentation/CoreAI/ndarray/mutableview/contiguouselements.md",
@@ -2094,7 +2102,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/coreai/ndarray/mutableview/init(mutablespan:shape:strides:).json": {
       "file_path": "documentation/CoreAI/ndarray/mutableview/init(mutablespan,shape,strides).md",
-      "hash": "10894b0c7b458abe8ca0e8f45b919a1cc68c43d31ba0cc48301af116d5752321"
+      "hash": "1845f05377b98b8a1297981054a21bae4e46128ae530fc0e7274f8802d015436"
     },
     "https://developer.apple.com/tutorials/data/documentation/coreai/ndarray/mutableview/interleavelayout.json": {
       "file_path": "documentation/CoreAI/ndarray/mutableview/interleavelayout.md",
@@ -2166,7 +2174,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/coreai/ndarray/rawview.json": {
       "file_path": "documentation/CoreAI/ndarray/rawview.md",
-      "hash": "f8bcee107bc0e5e7bf0ccdbe2d7ecf08acb7b7f2398ade32e1b5776667b869a7"
+      "hash": "51567034188d43f09a21dfb183f8859f199aa0430195c490a99a907df2a80a0d"
     },
     "https://developer.apple.com/tutorials/data/documentation/coreai/ndarray/rawview/bytes.json": {
       "file_path": "documentation/CoreAI/ndarray/rawview/bytes.md",
@@ -2374,27 +2382,27 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/coreai/ndarray/view(as:).json": {
       "file_path": "documentation/CoreAI/ndarray/view(as).md",
-      "hash": "a09d3319628ec4ef475d695d44891e226acf8702025843ea85b257de5babe760"
+      "hash": "0d0f17f5fb9c798db7bc1a8fe16e4cd78e1be8a45f2c269dc668768b1d8b7ece"
     },
     "https://developer.apple.com/tutorials/data/documentation/coreai/ndarray/view.json": {
       "file_path": "documentation/CoreAI/ndarray/view.md",
-      "hash": "3aff8e66487030658405461a2f0dfe0d2b268bfa31233e117f5297a5ebba826e"
+      "hash": "6bead6a345bd47eea9b59675c6f684f7f13e8d4a617fa23140018078c208a0ab"
     },
     "https://developer.apple.com/tutorials/data/documentation/coreai/ndarray/view/contiguouselements.json": {
       "file_path": "documentation/CoreAI/ndarray/view/contiguouselements.md",
-      "hash": "bd53e52f58f0d11fe1a4ac7f2c0358044e4dd26a5f85b8912879d8d90d21b6ce"
+      "hash": "f76b3f8e9c450a1cee839fcf4d72aa0b7927577f1161af69e4e1bb2b8a27489d"
     },
     "https://developer.apple.com/tutorials/data/documentation/coreai/ndarray/view/init(span:shape:strides:).json": {
       "file_path": "documentation/CoreAI/ndarray/view/init(span,shape,strides).md",
-      "hash": "aff6350a4814c018692c30e5bb80c41415a979012b5dc05708ddc70615e4036c"
+      "hash": "ec534353a88240b7dc6a7eb0fa199cb232cb5ba1bdc0655172527b488580d835"
     },
     "https://developer.apple.com/tutorials/data/documentation/coreai/ndarray/view/interleavelayout.json": {
       "file_path": "documentation/CoreAI/ndarray/view/interleavelayout.md",
-      "hash": "66bc9180482ba1830bf90205d9c8393093173501c713977de386923209b02749"
+      "hash": "bcb8e64d271528afffd4428d20d2077ea24f800d66534563421be066cd1b3d43"
     },
     "https://developer.apple.com/tutorials/data/documentation/coreai/ndarray/view/iscontiguous.json": {
       "file_path": "documentation/CoreAI/ndarray/view/iscontiguous.md",
-      "hash": "e5cdd0f571f25e28ed313fc66ffafba636397f38b75add190caddef5214f0890"
+      "hash": "7ef4c46803bc9540a7a65a8800ff29f4ddd0eb25e86bf071ae6377a18c1f94a5"
     },
     "https://developer.apple.com/tutorials/data/documentation/coreai/ndarray/view/rank.json": {
       "file_path": "documentation/CoreAI/ndarray/view/rank.md",
@@ -2426,19 +2434,19 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/coreai/ndarray/view/withunsafepointer(_:).json": {
       "file_path": "documentation/CoreAI/ndarray/view/withunsafepointer(_).md",
-      "hash": "acceef720bc8c771d8375ab614f9b597a72bb1f4b2ae702c7ed0865a518f975b"
+      "hash": "91120e72b16dd5ecad0f04d4aacb13f9a390e9a7c58404c370ee8028211ba5a6"
     },
     "https://developer.apple.com/tutorials/data/documentation/coreai/ndarraydescriptor.json": {
       "file_path": "documentation/CoreAI/ndarraydescriptor.md",
-      "hash": "00d2d909975be6460e29aa4d751f9c2687860c1472f1aa24eb41122c31f1e2e7"
+      "hash": "5be187703766c3b406f2bcaadd31b7e357843ecd311cb58c786df47a98987ebe"
     },
     "https://developer.apple.com/tutorials/data/documentation/coreai/ndarraydescriptor/hasdynamicshape.json": {
       "file_path": "documentation/CoreAI/ndarraydescriptor/hasdynamicshape.md",
-      "hash": "50fd452ea62ccb9e248e113ac5c4047d78a21a335f243cecc873f7d57a88ec78"
+      "hash": "6051d666fd128d90de529870927b58987e42834508c34b6b8e0d4bf8d7c80210"
     },
     "https://developer.apple.com/tutorials/data/documentation/coreai/ndarraydescriptor/interleavelayout.json": {
       "file_path": "documentation/CoreAI/ndarraydescriptor/interleavelayout.md",
-      "hash": "a576dcb198087b949c954d1b41e1688f5f4e6166b8bb347e0a2db0f5a91e1590"
+      "hash": "580448812877e72669d07a91a15fcc80a11bebf138b992e908c7b91d8ec06c44"
     },
     "https://developer.apple.com/tutorials/data/documentation/coreai/ndarraydescriptor/minimumbytecount.json": {
       "file_path": "documentation/CoreAI/ndarraydescriptor/minimumbytecount.md",
@@ -2454,7 +2462,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/coreai/ndarraydescriptor/resolvingdynamicdimensions(_:).json": {
       "file_path": "documentation/CoreAI/ndarraydescriptor/resolvingdynamicdimensions(_).md",
-      "hash": "ae326cea6216d6f963caebc3c147a091c28dd78e9f10afa8913956bc4bcc6131"
+      "hash": "d8145b3c5d835c1441b06969ed6f28e34f3a4a04baa1965af93c089a426939ea"
     },
     "https://developer.apple.com/tutorials/data/documentation/coreai/ndarraydescriptor/scalartype.json": {
       "file_path": "documentation/CoreAI/ndarraydescriptor/scalartype.md",
@@ -2501,6 +2509,6 @@
     "render": {
       "version": 4
     },
-    "total_pages": 624
+    "total_pages": 626
   }
 }

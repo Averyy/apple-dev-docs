@@ -69,6 +69,12 @@ print(streetsSlice[0])
   Accesses a view of this collection with the elements at the given indices.
 - [subscript(Range<Self.Index>) -> Slice<Self>](./subscript%28_%29-6nizk.md)
   Accesses a contiguous subrange of the collection’s elements.
+### CxxMutableRandomAccessCollection Implementations
+- [subscript(Int) -> Self.Element](../../Cxx/cxxmutablerandomaccesscollection/subscript%28_%29.md)
+  A C++ implementation of the subscript might be more performant. This overload should only be used if the C++ type does not define `operator[]`.
+### CxxRandomAccessCollection Implementations
+- [subscript(Int) -> Self.Element](../../Cxx/cxxrandomaccesscollection/subscript%28_%29.md)
+  A C++ implementation of the subscript might be more performant. This overload should only be used if the C++ type does not define `operator[]`.
 ### MutableCollection Implementations
 - [subscript<R>(R) -> Self.SubSequence](../mutablecollection/subscript%28_%29-1wd4v.md)
 - [subscript(Range<Self.Index>) -> Slice<Self>](../mutablecollection/subscript%28_%29-2qem1.md)

@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Removes the specified server endpoint from this controller.
+
 **Availability**:
 - iOS 17.6+
 - iPadOS 17.6+
@@ -26,6 +28,16 @@ func remove(_ endpoint: MTRServerEndpoint, queue: dispatch_queue_t) async
 ```objc
 - (void) removeServerEndpoint:(MTRServerEndpoint *) endpoint queue:(dispatch_queue_t) queue completion:(dispatch_block_t) completion;
 ```
+
+## Discussion
+
+If this controller does not have the endpoint attached, the method calls `completion` and does nothing else.
+
+## Parameters
+
+- `endpoint`: The server endpoint to remove.
+- `queue`: The queue on which to call `completion`.
+- `completion`: A handler that the framework calls after it removes the endpoint.
 
 
 ---

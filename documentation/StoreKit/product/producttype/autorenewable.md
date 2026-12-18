@@ -21,6 +21,10 @@ An auto-renewable subscription.
 static let autoRenewable: Product.ProductType
 ```
 
+## Mentions
+
+- [Merchandising subscription suites in your app](../../merchandising-suites.md)
+
 ## See Also
 
 ### Getting the Product Type
@@ -30,6 +34,10 @@ static let autoRenewable: Product.ProductType
   A non-consumable Apple In-App Purchase.
 - [static let nonRenewable: Product.ProductType](./nonrenewable.md)
   A non-renewing subscription.
+- [static let subscriptionBundle: Product.ProductType](./subscriptionbundle.md)
+  A single product that groups auto-renewable subscriptions from one or more apps.
+- [static let subscriptionSuite: Product.ProductType](./subscriptionsuite.md)
+  A subscription that a customer can use across several of your apps.
 
 
 ---

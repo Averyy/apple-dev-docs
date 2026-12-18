@@ -118,7 +118,7 @@
     },
     "https://developer.apple.com/documentation/advancedcommerceapi/change-subscription-price": {
       "file_path": "documentation/AdvancedCommerceAPI/change-subscription-price.md",
-      "hash": "5998acccb9b22c10debbd9f62a62fbae777a113f8dc58bc3bf9b38f5a45b18b9"
+      "hash": "3e2a1df5f1ffcb94eb8b9ad67ecf71d5c4a36271fa1c831e7d3eb2daf621e164"
     },
     "https://developer.apple.com/documentation/advancedcommerceapi/change-subscription-price-v1": {
       "file_path": "documentation/AdvancedCommerceAPI/change-subscription-price-v1.md",
@@ -130,7 +130,7 @@
     },
     "https://developer.apple.com/documentation/advancedcommerceapi/changelog": {
       "file_path": "documentation/AdvancedCommerceAPI/changelog.md",
-      "hash": "ee07a59c7bafc76b4e585de4063224e46fc5ce7b4d900c3d04481b66c79aebaa"
+      "hash": "d5bf4b9819e3aab2ab717a256444c80a4fbd1c4fe73ac42d9f0a200a96f43180"
     },
     "https://developer.apple.com/documentation/advancedcommerceapi/changemetadatabundleitem": {
       "file_path": "documentation/AdvancedCommerceAPI/changemetadatabundleitem.md",
@@ -146,7 +146,7 @@
     },
     "https://developer.apple.com/documentation/advancedcommerceapi/creating-multiseat-purchases": {
       "file_path": "documentation/AdvancedCommerceAPI/creating-multiseat-purchases.md",
-      "hash": "a9ff94e1684e590f6a930b9a3c9f49914db9fd11a4f38cf4a0a8b8cf4089d5c8"
+      "hash": "718abee0ff80c52612f5483c91e978e42aa1369f2971fbb335be6e5380b1fd43"
     },
     "https://developer.apple.com/documentation/advancedcommerceapi/creating-skus-for-the-mini-app-partner-program": {
       "file_path": "documentation/AdvancedCommerceAPI/creating-skus-for-the-mini-app-partner-program.md",
@@ -222,7 +222,7 @@
     },
     "https://developer.apple.com/documentation/advancedcommerceapi/errorcodes": {
       "file_path": "documentation/AdvancedCommerceAPI/errorcodes.md",
-      "hash": "87b7c972096851a7fd89e7b5fbbe34fff446845c289952f0294d3e6706b7538f"
+      "hash": "7205b36cfddc8c4dcaaeaf253eb0d4194dc2c084efb0b21ccb687bb0ad94972e"
     },
     "https://developer.apple.com/documentation/advancedcommerceapi/familytransactionnotsupportederror": {
       "file_path": "documentation/AdvancedCommerceAPI/familytransactionnotsupportederror.md",
@@ -230,7 +230,7 @@
     },
     "https://developer.apple.com/documentation/advancedcommerceapi/finalquantity": {
       "file_path": "documentation/AdvancedCommerceAPI/finalquantity.md",
-      "hash": "81f52207aa4a979304527c443a33d2298d3efb1b7b32e9ad33e496e979a24a5d"
+      "hash": "e160989f1c4b1bda07608ef122e50b1549e11c9c80802f7884ab0d6e2a810416"
     },
     "https://developer.apple.com/documentation/advancedcommerceapi/finalquantityandseatpricetiersnotpairederror": {
       "file_path": "documentation/AdvancedCommerceAPI/finalquantityandseatpricetiersnotpairederror.md",
@@ -450,15 +450,19 @@
     },
     "https://developer.apple.com/documentation/advancedcommerceapi/migrate-subscription-to-advanced-commerce-api": {
       "file_path": "documentation/AdvancedCommerceAPI/migrate-subscription-to-advanced-commerce-api.md",
-      "hash": "650bf9c43b65ef6272ec4bb7540ad5d1834695cd64024e07278e1f29d30077d4"
+      "hash": "d23bd4d6aa9e51c994c86b85fed7e7fcf9ab682eb1506a2b01e152f307ff6908"
     },
     "https://developer.apple.com/documentation/advancedcommerceapi/migrate-subscription-to-advanced-commerce-api-v1": {
       "file_path": "documentation/AdvancedCommerceAPI/migrate-subscription-to-advanced-commerce-api-v1.md",
-      "hash": "b555f162dc7e55430733852e72b58991b9125b72ee14ef9739afc0b5224e64d5"
+      "hash": "d2e9c200a477a1725810531b8110ef3be76640b85fa323a28d3d415823ae5c34"
     },
     "https://developer.apple.com/documentation/advancedcommerceapi/migratebundleitem": {
       "file_path": "documentation/AdvancedCommerceAPI/migratebundleitem.md",
       "hash": "140af53305aa9786c7b45703b1bb78878d498746b1cd33fb43a607e9c432eb7f"
+    },
+    "https://developer.apple.com/documentation/advancedcommerceapi/migrationinvitationmodechangenotallowederror": {
+      "file_path": "documentation/AdvancedCommerceAPI/migrationinvitationmodechangenotallowederror.md",
+      "hash": "ac3b4b122d6594aaa6f9e0c5718476da158bfc2e73327641de20ee9cdf8e4c5c"
     },
     "https://developer.apple.com/documentation/advancedcommerceapi/migrationnotallowedwhenpriceincreasecommunicatederror": {
       "file_path": "documentation/AdvancedCommerceAPI/migrationnotallowedwhenpriceincreasecommunicatederror.md",
@@ -483,6 +487,10 @@
     "https://developer.apple.com/documentation/advancedcommerceapi/modifybundleitem": {
       "file_path": "documentation/AdvancedCommerceAPI/modifybundleitem.md",
       "hash": "1720fb64ba2e80c3589c4aa97955f42b03ad625eafbf5f1ea1c82551d9cd26fb"
+    },
+    "https://developer.apple.com/documentation/advancedcommerceapi/modifyofbundleitemnotallowederror": {
+      "file_path": "documentation/AdvancedCommerceAPI/modifyofbundleitemnotallowederror.md",
+      "hash": "9462ffd9b83cfc58d312c791186b814f379fe1329e14f62a641afdbf2d4db697"
     },
     "https://developer.apple.com/documentation/advancedcommerceapi/moreitemsthanallowederror": {
       "file_path": "documentation/AdvancedCommerceAPI/moreitemsthanallowederror.md",
@@ -650,7 +658,7 @@
     },
     "https://developer.apple.com/documentation/advancedcommerceapi/onetimechargecreaterequest": {
       "file_path": "documentation/AdvancedCommerceAPI/onetimechargecreaterequest.md",
-      "hash": "f5301f998c536cbcd54a95298dc188d806edd031b11f701711e3fd1a6f11bed4"
+      "hash": "34390cb7aa7b0994a70438d1e04ded46567133e96a960205acfd2047b91b2586"
     },
     "https://developer.apple.com/documentation/advancedcommerceapi/onetimechargecreaterequestv1": {
       "file_path": "documentation/AdvancedCommerceAPI/onetimechargecreaterequestv1.md",
@@ -658,7 +666,7 @@
     },
     "https://developer.apple.com/documentation/advancedcommerceapi/onetimechargeitem": {
       "file_path": "documentation/AdvancedCommerceAPI/onetimechargeitem.md",
-      "hash": "68d9f7d1fe55c0bc875521c2768f9a66eef5cf1edc22ba0105aec0dd1898fd38"
+      "hash": "fdbf0f1a7e55abed9923ab0b3fd6c4c171db0950e2a07d44298851784b7752b1"
     },
     "https://developer.apple.com/documentation/advancedcommerceapi/onetimechargeitemv1": {
       "file_path": "documentation/AdvancedCommerceAPI/onetimechargeitemv1.md",
@@ -756,6 +764,10 @@
       "file_path": "documentation/AdvancedCommerceAPI/proratedprice.md",
       "hash": "1f331cd721cfc29c16f45b15bc091c77f24a7e5115456d38b774c9411d0fa95f"
     },
+    "https://developer.apple.com/documentation/advancedcommerceapi/proratedpricenotallowedformultiseatsubscriptionerror": {
+      "file_path": "documentation/AdvancedCommerceAPI/proratedpricenotallowedformultiseatsubscriptionerror.md",
+      "hash": "870f9f708bd7ee8491adc93e156a574e2bc6e80f8ad8a81a6894cd9d1e026817"
+    },
     "https://developer.apple.com/documentation/advancedcommerceapi/ratelimitexceedederror": {
       "file_path": "documentation/AdvancedCommerceAPI/ratelimitexceedederror.md",
       "hash": "2e95d8c6c313b96d573e862ca6b98364f1aca4dbc84ffefe4986daffd77ad89d"
@@ -782,7 +794,7 @@
     },
     "https://developer.apple.com/documentation/advancedcommerceapi/refunditem": {
       "file_path": "documentation/AdvancedCommerceAPI/refunditem.md",
-      "hash": "c5d7f5beab9c461ccf62fc0932ffad2c6b3a60908f59673222a0cfcb48d66abd"
+      "hash": "b4a532cb478a452bbdb40c9e2928f8aed6ecc8361d0568dbe862f655e5666bd8"
     },
     "https://developer.apple.com/documentation/advancedcommerceapi/refundofbundleitemnotallowederror": {
       "file_path": "documentation/AdvancedCommerceAPI/refundofbundleitemnotallowederror.md",
@@ -814,7 +826,7 @@
     },
     "https://developer.apple.com/documentation/advancedcommerceapi/request-transaction-refund": {
       "file_path": "documentation/AdvancedCommerceAPI/request-transaction-refund.md",
-      "hash": "b651ea58758dc85583a3e386d8e1f34a6008afed7d35073137c387c9d75e0060"
+      "hash": "302d637da067197108ed12dee73e01c7988dde980d96f954e164e5a5fafdb04c"
     },
     "https://developer.apple.com/documentation/advancedcommerceapi/request-transaction-refund-v1": {
       "file_path": "documentation/AdvancedCommerceAPI/request-transaction-refund-v1.md",
@@ -846,7 +858,7 @@
     },
     "https://developer.apple.com/documentation/advancedcommerceapi/revoke-subscription": {
       "file_path": "documentation/AdvancedCommerceAPI/revoke-subscription.md",
-      "hash": "1f50e2a819e53946bd06dd57eedd0065d40a05136d3077647b9dd4482e1e2399"
+      "hash": "699bcc70d9fc0d476a96e12cfb96eaac225894246980f69cc728b95b8da27379"
     },
     "https://developer.apple.com/documentation/advancedcommerceapi/revokeofbundleitemnotallowederror": {
       "file_path": "documentation/AdvancedCommerceAPI/revokeofbundleitemnotallowederror.md",
@@ -858,7 +870,7 @@
     },
     "https://developer.apple.com/documentation/advancedcommerceapi/revokeseatquantity": {
       "file_path": "documentation/AdvancedCommerceAPI/revokeseatquantity.md",
-      "hash": "98a9c322d7798dfbeea4bcc8701ae9b0ebd06e25764f34b399075533ff2c5544"
+      "hash": "e18f9abc28038983c40911020e2f449d59247b3fd250845deda35df32f643f76"
     },
     "https://developer.apple.com/documentation/advancedcommerceapi/revokeseatquantityrequiresmultiseatsubscriptionerror": {
       "file_path": "documentation/AdvancedCommerceAPI/revokeseatquantityrequiresmultiseatsubscriptionerror.md",
@@ -874,7 +886,7 @@
     },
     "https://developer.apple.com/documentation/advancedcommerceapi/seatpricetier": {
       "file_path": "documentation/AdvancedCommerceAPI/seatpricetier.md",
-      "hash": "6b5f519fd116259519999480346c1d1533e0d38b92944af9c0b6ba4a906c6745"
+      "hash": "eaf5d2899809e21aa88343c248545cb15e536d2139cb7af31f1c98579b06bbfe"
     },
     "https://developer.apple.com/documentation/advancedcommerceapi/seatpricetiersnotallowedforbundleerror": {
       "file_path": "documentation/AdvancedCommerceAPI/seatpricetiersnotallowedforbundleerror.md",
@@ -978,7 +990,7 @@
     },
     "https://developer.apple.com/documentation/advancedcommerceapi/subscriptioncreateitem": {
       "file_path": "documentation/AdvancedCommerceAPI/subscriptioncreateitem.md",
-      "hash": "18b64d7d1b38d533694f425d8a17c7fd2e706e4c440ec6e1d28b6fdc4097f61c"
+      "hash": "f0a14a3a87bafbd7cbf19c0f3b04ebd42d1b4cbaa11921d82ee969f03e0210ac"
     },
     "https://developer.apple.com/documentation/advancedcommerceapi/subscriptioncreateitemv1": {
       "file_path": "documentation/AdvancedCommerceAPI/subscriptioncreateitemv1.md",
@@ -986,7 +998,7 @@
     },
     "https://developer.apple.com/documentation/advancedcommerceapi/subscriptioncreaterequest": {
       "file_path": "documentation/AdvancedCommerceAPI/subscriptioncreaterequest.md",
-      "hash": "a28190c7a444d0a894db2a11fb9596a741642c047cdab809898f44186b67e233"
+      "hash": "72ae931e868cc5ebda0f54470b0618549307045a7415897e2a60fe0ca4e5581d"
     },
     "https://developer.apple.com/documentation/advancedcommerceapi/subscriptioncreaterequestv1": {
       "file_path": "documentation/AdvancedCommerceAPI/subscriptioncreaterequestv1.md",
@@ -1030,7 +1042,7 @@
     },
     "https://developer.apple.com/documentation/advancedcommerceapi/subscriptionmodifychangeitem": {
       "file_path": "documentation/AdvancedCommerceAPI/subscriptionmodifychangeitem.md",
-      "hash": "2a61c013b6288df3ddb388d898e1d3542136388f076caedab44a0236faca2abe"
+      "hash": "2b14222940d37a396b6a846d33b3955f04da82db5d39420e6f9479aa47aa4be7"
     },
     "https://developer.apple.com/documentation/advancedcommerceapi/subscriptionmodifychangeitemv1": {
       "file_path": "documentation/AdvancedCommerceAPI/subscriptionmodifychangeitemv1.md",
@@ -1042,7 +1054,7 @@
     },
     "https://developer.apple.com/documentation/advancedcommerceapi/subscriptionmodifyinapprequest": {
       "file_path": "documentation/AdvancedCommerceAPI/subscriptionmodifyinapprequest.md",
-      "hash": "298d8f29c7bf7ac3901306508a7acd344b98bf955d9ade1925e8744a35ddca21"
+      "hash": "798394f4cb5d13bb093255adaa1de665d427f52f8859141e04f3306d1c49bfab"
     },
     "https://developer.apple.com/documentation/advancedcommerceapi/subscriptionmodifyinapprequestv1": {
       "file_path": "documentation/AdvancedCommerceAPI/subscriptionmodifyinapprequestv1.md",
@@ -1062,7 +1074,7 @@
     },
     "https://developer.apple.com/documentation/advancedcommerceapi/subscriptionpricechangeitem": {
       "file_path": "documentation/AdvancedCommerceAPI/subscriptionpricechangeitem.md",
-      "hash": "6ef9fe27b07bc829178a0875aba98a4ed737447cee6041adf5ba3ae3dcd284cd"
+      "hash": "fc018d1c1ce62a37369389c9719b31f15d4a4f1800842203cff25856149cfaee"
     },
     "https://developer.apple.com/documentation/advancedcommerceapi/subscriptionpricechangeitemv1": {
       "file_path": "documentation/AdvancedCommerceAPI/subscriptionpricechangeitemv1.md",
@@ -1094,7 +1106,7 @@
     },
     "https://developer.apple.com/documentation/advancedcommerceapi/subscriptionrevokerequest": {
       "file_path": "documentation/AdvancedCommerceAPI/subscriptionrevokerequest.md",
-      "hash": "2a031af29e422718aa7897bf4d122232480d8f03ccc14722c53d35b12e422d7e"
+      "hash": "1db6c4aef65b5d34e519bded50f085414ed28420e3b73ed1723212616dacd07c"
     },
     "https://developer.apple.com/documentation/advancedcommerceapi/subscriptionrevokeresponse": {
       "file_path": "documentation/AdvancedCommerceAPI/subscriptionrevokeresponse.md",
@@ -1294,7 +1306,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/advancedcommerceapi/change-subscription-price.json": {
       "file_path": "documentation/AdvancedCommerceAPI/change-subscription-price.md",
-      "hash": "5998acccb9b22c10debbd9f62a62fbae777a113f8dc58bc3bf9b38f5a45b18b9"
+      "hash": "3e2a1df5f1ffcb94eb8b9ad67ecf71d5c4a36271fa1c831e7d3eb2daf621e164"
     },
     "https://developer.apple.com/tutorials/data/documentation/advancedcommerceapi/changeitemnotfounderror.json": {
       "file_path": "documentation/AdvancedCommerceAPI/changeitemnotfounderror.md",
@@ -1302,7 +1314,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/advancedcommerceapi/changelog.json": {
       "file_path": "documentation/AdvancedCommerceAPI/changelog.md",
-      "hash": "ee07a59c7bafc76b4e585de4063224e46fc5ce7b4d900c3d04481b66c79aebaa"
+      "hash": "d5bf4b9819e3aab2ab717a256444c80a4fbd1c4fe73ac42d9f0a200a96f43180"
     },
     "https://developer.apple.com/tutorials/data/documentation/advancedcommerceapi/changemetadatabundleitem.json": {
       "file_path": "documentation/AdvancedCommerceAPI/changemetadatabundleitem.md",
@@ -1318,7 +1330,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/advancedcommerceapi/creating-multiseat-purchases.json": {
       "file_path": "documentation/AdvancedCommerceAPI/creating-multiseat-purchases.md",
-      "hash": "a9ff94e1684e590f6a930b9a3c9f49914db9fd11a4f38cf4a0a8b8cf4089d5c8"
+      "hash": "718abee0ff80c52612f5483c91e978e42aa1369f2971fbb335be6e5380b1fd43"
     },
     "https://developer.apple.com/tutorials/data/documentation/advancedcommerceapi/creating-skus-for-the-mini-app-partner-program.json": {
       "file_path": "documentation/AdvancedCommerceAPI/creating-skus-for-the-mini-app-partner-program.md",
@@ -1394,7 +1406,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/advancedcommerceapi/errorcodes.json": {
       "file_path": "documentation/AdvancedCommerceAPI/errorcodes.md",
-      "hash": "87b7c972096851a7fd89e7b5fbbe34fff446845c289952f0294d3e6706b7538f"
+      "hash": "7205b36cfddc8c4dcaaeaf253eb0d4194dc2c084efb0b21ccb687bb0ad94972e"
     },
     "https://developer.apple.com/tutorials/data/documentation/advancedcommerceapi/familytransactionnotsupportederror.json": {
       "file_path": "documentation/AdvancedCommerceAPI/familytransactionnotsupportederror.md",
@@ -1402,7 +1414,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/advancedcommerceapi/finalquantity.json": {
       "file_path": "documentation/AdvancedCommerceAPI/finalquantity.md",
-      "hash": "81f52207aa4a979304527c443a33d2298d3efb1b7b32e9ad33e496e979a24a5d"
+      "hash": "e160989f1c4b1bda07608ef122e50b1549e11c9c80802f7884ab0d6e2a810416"
     },
     "https://developer.apple.com/tutorials/data/documentation/advancedcommerceapi/finalquantityandseatpricetiersnotpairederror.json": {
       "file_path": "documentation/AdvancedCommerceAPI/finalquantityandseatpricetiersnotpairederror.md",
@@ -1622,15 +1634,19 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/advancedcommerceapi/migrate-subscription-to-advanced-commerce-api-v1.json": {
       "file_path": "documentation/AdvancedCommerceAPI/migrate-subscription-to-advanced-commerce-api-v1.md",
-      "hash": "b555f162dc7e55430733852e72b58991b9125b72ee14ef9739afc0b5224e64d5"
+      "hash": "d2e9c200a477a1725810531b8110ef3be76640b85fa323a28d3d415823ae5c34"
     },
     "https://developer.apple.com/tutorials/data/documentation/advancedcommerceapi/migrate-subscription-to-advanced-commerce-api.json": {
       "file_path": "documentation/AdvancedCommerceAPI/migrate-subscription-to-advanced-commerce-api.md",
-      "hash": "650bf9c43b65ef6272ec4bb7540ad5d1834695cd64024e07278e1f29d30077d4"
+      "hash": "d23bd4d6aa9e51c994c86b85fed7e7fcf9ab682eb1506a2b01e152f307ff6908"
     },
     "https://developer.apple.com/tutorials/data/documentation/advancedcommerceapi/migratebundleitem.json": {
       "file_path": "documentation/AdvancedCommerceAPI/migratebundleitem.md",
       "hash": "140af53305aa9786c7b45703b1bb78878d498746b1cd33fb43a607e9c432eb7f"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/advancedcommerceapi/migrationinvitationmodechangenotallowederror.json": {
+      "file_path": "documentation/AdvancedCommerceAPI/migrationinvitationmodechangenotallowederror.md",
+      "hash": "ac3b4b122d6594aaa6f9e0c5718476da158bfc2e73327641de20ee9cdf8e4c5c"
     },
     "https://developer.apple.com/tutorials/data/documentation/advancedcommerceapi/migrationnotallowedwhenpriceincreasecommunicatederror.json": {
       "file_path": "documentation/AdvancedCommerceAPI/migrationnotallowedwhenpriceincreasecommunicatederror.md",
@@ -1655,6 +1671,10 @@
     "https://developer.apple.com/tutorials/data/documentation/advancedcommerceapi/modifybundleitem.json": {
       "file_path": "documentation/AdvancedCommerceAPI/modifybundleitem.md",
       "hash": "1720fb64ba2e80c3589c4aa97955f42b03ad625eafbf5f1ea1c82551d9cd26fb"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/advancedcommerceapi/modifyofbundleitemnotallowederror.json": {
+      "file_path": "documentation/AdvancedCommerceAPI/modifyofbundleitemnotallowederror.md",
+      "hash": "9462ffd9b83cfc58d312c791186b814f379fe1329e14f62a641afdbf2d4db697"
     },
     "https://developer.apple.com/tutorials/data/documentation/advancedcommerceapi/moreitemsthanallowederror.json": {
       "file_path": "documentation/AdvancedCommerceAPI/moreitemsthanallowederror.md",
@@ -1822,7 +1842,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/advancedcommerceapi/onetimechargecreaterequest.json": {
       "file_path": "documentation/AdvancedCommerceAPI/onetimechargecreaterequest.md",
-      "hash": "f5301f998c536cbcd54a95298dc188d806edd031b11f701711e3fd1a6f11bed4"
+      "hash": "34390cb7aa7b0994a70438d1e04ded46567133e96a960205acfd2047b91b2586"
     },
     "https://developer.apple.com/tutorials/data/documentation/advancedcommerceapi/onetimechargecreaterequestv1.json": {
       "file_path": "documentation/AdvancedCommerceAPI/onetimechargecreaterequestv1.md",
@@ -1830,7 +1850,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/advancedcommerceapi/onetimechargeitem.json": {
       "file_path": "documentation/AdvancedCommerceAPI/onetimechargeitem.md",
-      "hash": "68d9f7d1fe55c0bc875521c2768f9a66eef5cf1edc22ba0105aec0dd1898fd38"
+      "hash": "fdbf0f1a7e55abed9923ab0b3fd6c4c171db0950e2a07d44298851784b7752b1"
     },
     "https://developer.apple.com/tutorials/data/documentation/advancedcommerceapi/onetimechargeitemv1.json": {
       "file_path": "documentation/AdvancedCommerceAPI/onetimechargeitemv1.md",
@@ -1928,6 +1948,10 @@
       "file_path": "documentation/AdvancedCommerceAPI/proratedprice.md",
       "hash": "1f331cd721cfc29c16f45b15bc091c77f24a7e5115456d38b774c9411d0fa95f"
     },
+    "https://developer.apple.com/tutorials/data/documentation/advancedcommerceapi/proratedpricenotallowedformultiseatsubscriptionerror.json": {
+      "file_path": "documentation/AdvancedCommerceAPI/proratedpricenotallowedformultiseatsubscriptionerror.md",
+      "hash": "870f9f708bd7ee8491adc93e156a574e2bc6e80f8ad8a81a6894cd9d1e026817"
+    },
     "https://developer.apple.com/tutorials/data/documentation/advancedcommerceapi/ratelimitexceedederror.json": {
       "file_path": "documentation/AdvancedCommerceAPI/ratelimitexceedederror.md",
       "hash": "2e95d8c6c313b96d573e862ca6b98364f1aca4dbc84ffefe4986daffd77ad89d"
@@ -1954,7 +1978,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/advancedcommerceapi/refunditem.json": {
       "file_path": "documentation/AdvancedCommerceAPI/refunditem.md",
-      "hash": "c5d7f5beab9c461ccf62fc0932ffad2c6b3a60908f59673222a0cfcb48d66abd"
+      "hash": "b4a532cb478a452bbdb40c9e2928f8aed6ecc8361d0568dbe862f655e5666bd8"
     },
     "https://developer.apple.com/tutorials/data/documentation/advancedcommerceapi/refundofbundleitemnotallowederror.json": {
       "file_path": "documentation/AdvancedCommerceAPI/refundofbundleitemnotallowederror.md",
@@ -1990,7 +2014,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/advancedcommerceapi/request-transaction-refund.json": {
       "file_path": "documentation/AdvancedCommerceAPI/request-transaction-refund.md",
-      "hash": "b651ea58758dc85583a3e386d8e1f34a6008afed7d35073137c387c9d75e0060"
+      "hash": "302d637da067197108ed12dee73e01c7988dde980d96f954e164e5a5fafdb04c"
     },
     "https://developer.apple.com/tutorials/data/documentation/advancedcommerceapi/requestinfo.json": {
       "file_path": "documentation/AdvancedCommerceAPI/requestinfo.md",
@@ -2018,7 +2042,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/advancedcommerceapi/revoke-subscription.json": {
       "file_path": "documentation/AdvancedCommerceAPI/revoke-subscription.md",
-      "hash": "1f50e2a819e53946bd06dd57eedd0065d40a05136d3077647b9dd4482e1e2399"
+      "hash": "699bcc70d9fc0d476a96e12cfb96eaac225894246980f69cc728b95b8da27379"
     },
     "https://developer.apple.com/tutorials/data/documentation/advancedcommerceapi/revokeofbundleitemnotallowederror.json": {
       "file_path": "documentation/AdvancedCommerceAPI/revokeofbundleitemnotallowederror.md",
@@ -2030,7 +2054,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/advancedcommerceapi/revokeseatquantity.json": {
       "file_path": "documentation/AdvancedCommerceAPI/revokeseatquantity.md",
-      "hash": "98a9c322d7798dfbeea4bcc8701ae9b0ebd06e25764f34b399075533ff2c5544"
+      "hash": "e18f9abc28038983c40911020e2f449d59247b3fd250845deda35df32f643f76"
     },
     "https://developer.apple.com/tutorials/data/documentation/advancedcommerceapi/revokeseatquantityrequiresmultiseatsubscriptionerror.json": {
       "file_path": "documentation/AdvancedCommerceAPI/revokeseatquantityrequiresmultiseatsubscriptionerror.md",
@@ -2046,7 +2070,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/advancedcommerceapi/seatpricetier.json": {
       "file_path": "documentation/AdvancedCommerceAPI/seatpricetier.md",
-      "hash": "6b5f519fd116259519999480346c1d1533e0d38b92944af9c0b6ba4a906c6745"
+      "hash": "eaf5d2899809e21aa88343c248545cb15e536d2139cb7af31f1c98579b06bbfe"
     },
     "https://developer.apple.com/tutorials/data/documentation/advancedcommerceapi/seatpricetiersnotallowedforbundleerror.json": {
       "file_path": "documentation/AdvancedCommerceAPI/seatpricetiersnotallowedforbundleerror.md",
@@ -2150,7 +2174,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/advancedcommerceapi/subscriptioncreateitem.json": {
       "file_path": "documentation/AdvancedCommerceAPI/subscriptioncreateitem.md",
-      "hash": "18b64d7d1b38d533694f425d8a17c7fd2e706e4c440ec6e1d28b6fdc4097f61c"
+      "hash": "f0a14a3a87bafbd7cbf19c0f3b04ebd42d1b4cbaa11921d82ee969f03e0210ac"
     },
     "https://developer.apple.com/tutorials/data/documentation/advancedcommerceapi/subscriptioncreateitem/finalquantity.json": {
       "error": "HTTP 404",
@@ -2162,7 +2186,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/advancedcommerceapi/subscriptioncreaterequest.json": {
       "file_path": "documentation/AdvancedCommerceAPI/subscriptioncreaterequest.md",
-      "hash": "a28190c7a444d0a894db2a11fb9596a741642c047cdab809898f44186b67e233"
+      "hash": "72ae931e868cc5ebda0f54470b0618549307045a7415897e2a60fe0ca4e5581d"
     },
     "https://developer.apple.com/tutorials/data/documentation/advancedcommerceapi/subscriptioncreaterequestv1.json": {
       "file_path": "documentation/AdvancedCommerceAPI/subscriptioncreaterequestv1.md",
@@ -2206,7 +2230,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/advancedcommerceapi/subscriptionmodifychangeitem.json": {
       "file_path": "documentation/AdvancedCommerceAPI/subscriptionmodifychangeitem.md",
-      "hash": "2a61c013b6288df3ddb388d898e1d3542136388f076caedab44a0236faca2abe"
+      "hash": "2b14222940d37a396b6a846d33b3955f04da82db5d39420e6f9479aa47aa4be7"
     },
     "https://developer.apple.com/tutorials/data/documentation/advancedcommerceapi/subscriptionmodifychangeitem/finalquantity.json": {
       "error": "HTTP 404",
@@ -2222,7 +2246,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/advancedcommerceapi/subscriptionmodifyinapprequest.json": {
       "file_path": "documentation/AdvancedCommerceAPI/subscriptionmodifyinapprequest.md",
-      "hash": "298d8f29c7bf7ac3901306508a7acd344b98bf955d9ade1925e8744a35ddca21"
+      "hash": "798394f4cb5d13bb093255adaa1de665d427f52f8859141e04f3306d1c49bfab"
     },
     "https://developer.apple.com/tutorials/data/documentation/advancedcommerceapi/subscriptionmodifyinapprequestv1.json": {
       "file_path": "documentation/AdvancedCommerceAPI/subscriptionmodifyinapprequestv1.md",
@@ -2242,7 +2266,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/advancedcommerceapi/subscriptionpricechangeitem.json": {
       "file_path": "documentation/AdvancedCommerceAPI/subscriptionpricechangeitem.md",
-      "hash": "6ef9fe27b07bc829178a0875aba98a4ed737447cee6041adf5ba3ae3dcd284cd"
+      "hash": "fc018d1c1ce62a37369389c9719b31f15d4a4f1800842203cff25856149cfaee"
     },
     "https://developer.apple.com/tutorials/data/documentation/advancedcommerceapi/subscriptionpricechangeitemv1.json": {
       "file_path": "documentation/AdvancedCommerceAPI/subscriptionpricechangeitemv1.md",
@@ -2274,7 +2298,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/advancedcommerceapi/subscriptionrevokerequest.json": {
       "file_path": "documentation/AdvancedCommerceAPI/subscriptionrevokerequest.md",
-      "hash": "2a031af29e422718aa7897bf4d122232480d8f03ccc14722c53d35b12e422d7e"
+      "hash": "1db6c4aef65b5d34e519bded50f085414ed28420e3b73ed1723212616dacd07c"
     },
     "https://developer.apple.com/tutorials/data/documentation/advancedcommerceapi/subscriptionrevokerequest/revokeseatquantity.json": {
       "error": "HTTP 404",
@@ -2375,6 +2399,6 @@
         "https://developer.apple.com/documentation/advancedcommerceapi/subscriptionrevokerequest/revokeseatquantity"
       ]
     },
-    "total_pages": 589
+    "total_pages": 595
   }
 }

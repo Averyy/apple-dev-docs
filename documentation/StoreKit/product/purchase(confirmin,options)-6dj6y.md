@@ -20,6 +20,10 @@ Initiates a purchase for the product with the App Store and displays the confirm
 func purchase(confirmIn scene: some UIScene, options: Set<Product.PurchaseOption> = []) async throws -> Product.PurchaseResult
 ```
 
+## Mentions
+
+- [Testing Apple In-App Purchases with StoreKit Testing in Xcode](../testing-in-app-purchases-with-storekit-testing-in-xcode.md)
+
 ## Return Value
 
 The result of the purchase, [`Product.PurchaseResult`](./purchaseresult.md).

@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Get Holiday Schedule command in the Door Lock cluster, which retrieves the holiday schedule at an index.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

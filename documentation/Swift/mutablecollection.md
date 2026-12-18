@@ -107,6 +107,8 @@ let y = x
 ### Inherits From
 - [Collection](./collection.md)
 - [Sequence](./sequence.md)
+### Inherited By
+- [CxxMutableRandomAccessCollection](../Cxx/cxxmutablerandomaccesscollection.md)
 ### Conforming Types
 - [Array](./array.md)
 - [ArraySlice](./arrayslice.md)

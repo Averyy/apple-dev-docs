@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Renames the output at a specified index.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -26,6 +28,11 @@ func renameOutput(with params: MTRAudioOutputClusterRenameOutputParams) async th
 ```objc
 - (void) renameOutputWithParams:(MTRAudioOutputClusterRenameOutputParams *) params completion:(MTRStatusCompletion) completion;
 ```
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTRAudioOutputClusterRenameOutputParams`](../mtraudiooutputclusterrenameoutputparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

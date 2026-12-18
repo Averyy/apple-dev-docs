@@ -16,8 +16,6 @@ Get the groups that a customer belongs to, and their role in each group.
 
 ## Discussion
 
-> ❗ **Important**:  In the production environment, this endpoint returns only groups with a [`groupType`](./grouptype.md) of `ORGANIZATION`.
-
 Call this endpoint to determine whether a customer has access to your app or its in-app purchases through an organization or group, and what role they hold in it. A *group* consists of customers whose access is purchased and managed centrally by a single account, rather than individually. Groups come from multiseat purchases: an organization buys seats through Volume Purchasing, or a subscriber buys seats through Group Purchases and invites others to join.
 
 Use this endpoint only if your app offers a group experience where a customer’s group or role changes what you present — for example, exposing extra controls to a customer with the `ADMIN` [`role`](./role.md), or grouping members into that administrator’s shared workspace. Group membership is separate from entitlement. To unlock content for a customer, read their transactions; don’t depend on group membership.

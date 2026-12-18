@@ -1,6 +1,6 @@
 # init(id:url:localizedName:)
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Kind**: init  
 **Role**: Initializer
 

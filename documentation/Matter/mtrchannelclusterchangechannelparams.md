@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Change Channel command in the Channel cluster, which changes to the channel that matches a string.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Activate Audio Track command in the Media Playback cluster, which sets the active audio track of the streaming media.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+
@@ -22,6 +24,10 @@ class MTRMediaPlaybackClusterActivateAudioTrackParams
 ```objc
 @interface MTRMediaPlaybackClusterActivateAudioTrackParams : NSObject
 ```
+
+## Overview
+
+Pass an instance of this type to the [`activateAudioTrack(with:completion:)`](./mtrbaseclustermediaplayback/activateaudiotrack%28with,completion%29.md) method.
 
 ## Topics
 

@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Sets the frequency of the device.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -26,6 +28,15 @@ func moveToClosestFrequency(with params: MTRLevelControlClusterMoveToClosestFreq
 ```objc
 - (void) moveToClosestFrequencyWithParams:(MTRLevelControlClusterMoveToClosestFrequencyParams *) params completion:(MTRStatusCompletion) completion;
 ```
+
+## Discussion
+
+The command moves the frequency to the value you request, or to the closest value the device supports when there isn’t an exact match.
+
+## Parameters
+
+- `params`: An [`MTRLevelControlClusterMoveToClosestFrequencyParams`](../mtrlevelcontrolclustermovetoclosestfrequencyparams.md) object that contains the command’s parameters, including the target frequency.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

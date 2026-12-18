@@ -3498,7 +3498,7 @@
     },
     "https://developer.apple.com/documentation/foundation/calendar": {
       "file_path": "documentation/Foundation/calendar.md",
-      "hash": "b94a83a942bc3e1992d214369f829b7b5c926b707f88d420212d9afef5fe8991"
+      "hash": "b5f74712fb3bd59a67e8996e9d3af787a33e514d9401f28fdcca5a474b866304"
     },
     "https://developer.apple.com/documentation/foundation/calendar/amsymbol": {
       "file_path": "documentation/Foundation/calendar/amsymbol.md",
@@ -3506,7 +3506,7 @@
     },
     "https://developer.apple.com/documentation/foundation/calendar/autoupdatingcurrent": {
       "file_path": "documentation/Foundation/calendar/autoupdatingcurrent.md",
-      "hash": "407ece6bd04fbc784d80e29a73d55f58707557fa25e65262694bd5f5df52294c"
+      "hash": "10b24245cdff04f07f546d0a5a12a60a94da45d2c883666aa28513efbd17396c"
     },
     "https://developer.apple.com/documentation/foundation/calendar/calendardaychangedmessage": {
       "file_path": "documentation/Foundation/calendar/calendardaychangedmessage.md",
@@ -3522,11 +3522,11 @@
     },
     "https://developer.apple.com/documentation/foundation/calendar/component": {
       "file_path": "documentation/Foundation/calendar/component.md",
-      "hash": "5fc1825732706ffb8a6583803116e133d72f4934e8c05eb377c44338e0129d00"
+      "hash": "a60b966db858cd8becb510302672e4517cbe325a99abac525aca14ccbdda5685"
     },
     "https://developer.apple.com/documentation/foundation/calendar/component(_:from:)": {
       "file_path": "documentation/Foundation/calendar/component(_,from).md",
-      "hash": "983c9005a6df4f21d555c7170d3209fe302a1d44834413a5e7511ad9839ee606"
+      "hash": "e6b1b225883de648e776740d38aea54eebec4fdbaa234106c1a7c1af217e9c0e"
     },
     "https://developer.apple.com/documentation/foundation/calendar/component/calendar": {
       "file_path": "documentation/Foundation/calendar/component/calendar.md",
@@ -3582,7 +3582,7 @@
     },
     "https://developer.apple.com/documentation/foundation/calendar/component/weekday": {
       "file_path": "documentation/Foundation/calendar/component/weekday.md",
-      "hash": "b98c1390e772383f74320078b7d2bd0796cb65d3a9918a88f3258a17b8da4b2c"
+      "hash": "ebd792d8da4d7af8468b95557ef6480138613e3c48f49cf6787d9997d303441d"
     },
     "https://developer.apple.com/documentation/foundation/calendar/component/weekdayordinal": {
       "file_path": "documentation/Foundation/calendar/component/weekdayordinal.md",
@@ -3606,7 +3606,7 @@
     },
     "https://developer.apple.com/documentation/foundation/calendar/current": {
       "file_path": "documentation/Foundation/calendar/current.md",
-      "hash": "a5054b7eb0ce11ed09e605f126af1f902a9958a392c04de15810e356a7017fce"
+      "hash": "ad66450f1c667f832d1653930835d408301a9223fa098f32f32fbfde60219147"
     },
     "https://developer.apple.com/documentation/foundation/calendar/date(_:matchescomponents:)": {
       "file_path": "documentation/Foundation/calendar/date(_,matchescomponents).md",
@@ -3630,11 +3630,11 @@
     },
     "https://developer.apple.com/documentation/foundation/calendar/date(from:)": {
       "file_path": "documentation/Foundation/calendar/date(from).md",
-      "hash": "b9740ab9ec45434067a83abe882809b1f28e0cd0dd9aee60ee3478d7bf6e406a"
+      "hash": "bd334c8e5b7a1edfdada068069e514db166a988ac920c78ed1de1295bc734695"
     },
     "https://developer.apple.com/documentation/foundation/calendar/datecomponents(_:from:)": {
       "file_path": "documentation/Foundation/calendar/datecomponents(_,from).md",
-      "hash": "d379ebf8324e1f64f1d48f084d41d41533581c546e54d2df0a4958a93266ce14"
+      "hash": "27ead3bbca39d56928d958862b74198d4a48a7f6868e50e65a3739b2b54e8532"
     },
     "https://developer.apple.com/documentation/foundation/calendar/datecomponents(_:from:to:)-2kcg": {
       "file_path": "documentation/Foundation/calendar/datecomponents(_,from,to)-2kcg.md",
@@ -3646,7 +3646,7 @@
     },
     "https://developer.apple.com/documentation/foundation/calendar/datecomponents(in:from:)": {
       "file_path": "documentation/Foundation/calendar/datecomponents(in,from).md",
-      "hash": "fc6a86f5a90a5715e02f7db312b1bae8cf594a64a845dc6f5bf4782b3a29f70c"
+      "hash": "dff94ee10d3f869aee22a340302751f9b0a9d3335e7b6f8b6262f162bc95d225"
     },
     "https://developer.apple.com/documentation/foundation/calendar/dateinterval(of:for:)": {
       "file_path": "documentation/Foundation/calendar/dateinterval(of,for).md",
@@ -3690,7 +3690,7 @@
     },
     "https://developer.apple.com/documentation/foundation/calendar/identifier-swift.enum": {
       "file_path": "documentation/Foundation/calendar/identifier-swift.enum.md",
-      "hash": "16aa082c5389476b0bcc5daebfdceaf08caba284ddd88f9ce4c2eb21432ab276"
+      "hash": "2c58fd32ab354218b05c0b6fd7d8e8667b2dba377830980b03b06736ea9e3ef8"
     },
     "https://developer.apple.com/documentation/foundation/calendar/identifier-swift.enum/bangla": {
       "file_path": "documentation/Foundation/calendar/identifier-swift.enum/bangla.md",
@@ -3722,7 +3722,7 @@
     },
     "https://developer.apple.com/documentation/foundation/calendar/identifier-swift.enum/gregorian": {
       "file_path": "documentation/Foundation/calendar/identifier-swift.enum/gregorian.md",
-      "hash": "c279cb6c13b7a105ce033ea5bcc522b860944535a63f5407f51c0e6b35d7681f"
+      "hash": "d923861436339a7ea4b35eef49f131e56a71720063b32a40fe0d1a8e055f896d"
     },
     "https://developer.apple.com/documentation/foundation/calendar/identifier-swift.enum/gujarati": {
       "file_path": "documentation/Foundation/calendar/identifier-swift.enum/gujarati.md",
@@ -3754,7 +3754,7 @@
     },
     "https://developer.apple.com/documentation/foundation/calendar/identifier-swift.enum/iso8601": {
       "file_path": "documentation/Foundation/calendar/identifier-swift.enum/iso8601.md",
-      "hash": "bbbda275d03a8afbd8053795d33094208c727cf8299cea34fbc659b7fb98ee33"
+      "hash": "fa52fc71f47d856bec202b25c457ffcaa15435e956e8d7905e81fb504e9f3b09"
     },
     "https://developer.apple.com/documentation/foundation/calendar/identifier-swift.enum/japanese": {
       "file_path": "documentation/Foundation/calendar/identifier-swift.enum/japanese.md",
@@ -3806,7 +3806,7 @@
     },
     "https://developer.apple.com/documentation/foundation/calendar/init(identifier:)": {
       "file_path": "documentation/Foundation/calendar/init(identifier).md",
-      "hash": "68066bbb1b9f412208d2ebb808bfb16b60841d1fddec1a5e808bec6d29bab6ce"
+      "hash": "9cc201f2b71c8d00ebfa0a2f253102ae582dfcc708d74fcea9e8cc3482948755"
     },
     "https://developer.apple.com/documentation/foundation/calendar/isdate(_:equalto:togranularity:)": {
       "file_path": "documentation/Foundation/calendar/isdate(_,equalto,togranularity).md",
@@ -4174,11 +4174,11 @@
     },
     "https://developer.apple.com/documentation/foundation/calendar/startofday(for:)": {
       "file_path": "documentation/Foundation/calendar/startofday(for).md",
-      "hash": "a2f5691a91256abb5156c2a41c585cf7abe28e0055e138d48fb42178411a650e"
+      "hash": "3dc13441157d7ab2bc8acac77bbfd390a07c3c0ff0ff612355fde0e03bffa4cb"
     },
     "https://developer.apple.com/documentation/foundation/calendar/timezone": {
       "file_path": "documentation/Foundation/calendar/timezone.md",
-      "hash": "991ceb0428bc512807545e1e76148bf16fd833c52d1fbdac0e3270072aa2ba89"
+      "hash": "4bb2062cce525f44729ad1330478180e445ec1653c5d0c6dcf3165632993bcdd"
     },
     "https://developer.apple.com/documentation/foundation/calendar/veryshortmonthsymbols": {
       "file_path": "documentation/Foundation/calendar/veryshortmonthsymbols.md",
@@ -6212,9 +6212,13 @@
       "file_path": "documentation/Foundation/comparator.md",
       "hash": "002898ada5c0496864d8903eb96415afee375b0ddd63e694eb50ec095095033c"
     },
+    "https://developer.apple.com/documentation/foundation/comparing-points-in-time-and-time-spans": {
+      "file_path": "documentation/Foundation/comparing-points-in-time-and-time-spans.md",
+      "hash": "b3d3da4b4f760e0e608c6cd3cddecef102d9369607c632e7f86e0b5c2e531218"
+    },
     "https://developer.apple.com/documentation/foundation/comparisonresult": {
       "file_path": "documentation/Foundation/comparisonresult.md",
-      "hash": "c492c834ee846fda6e14f5700a40c6e0a0d7877a1285a804bba423f879b56632"
+      "hash": "35af2e74dfb5477fb817f6ebde62b5b0a5d2e6d4f23174cb6dcb75355c1f15b6"
     },
     "https://developer.apple.com/documentation/foundation/comparisonresult/init(rawvalue:)": {
       "file_path": "documentation/Foundation/comparisonresult/init(rawvalue).md",
@@ -6222,15 +6226,15 @@
     },
     "https://developer.apple.com/documentation/foundation/comparisonresult/orderedascending": {
       "file_path": "documentation/Foundation/comparisonresult/orderedascending.md",
-      "hash": "8f0902c116bfc3083c789e52fd50a192c2ab0bc236c365d6a69279af6b4cc241"
+      "hash": "87f522b906096b80e1608f8f27db3353257c37c1b0c09865ae5afbb48df86367"
     },
     "https://developer.apple.com/documentation/foundation/comparisonresult/ordereddescending": {
       "file_path": "documentation/Foundation/comparisonresult/ordereddescending.md",
-      "hash": "96d97c6fcb4a9335337f0cecc3c088ba066cfaf7a1a2625d945bfe4be21ffb2d"
+      "hash": "6405e1e0d93fa874423cc736917d9deece6972d65f6e9fa7b7089025591dccd2"
     },
     "https://developer.apple.com/documentation/foundation/comparisonresult/orderedsame": {
       "file_path": "documentation/Foundation/comparisonresult/orderedsame.md",
-      "hash": "fd58c4b5fc25996fd368f717599abdb4a7ca770bd111632b546dc8edbdf6288d"
+      "hash": "04479e6cbeed4ff15543fdb3133cfb8401d37688bfb79fa6371d3f7dc7555fde"
     },
     "https://developer.apple.com/documentation/foundation/component-delimiter": {
       "file_path": "documentation/Foundation/component-delimiter.md",
@@ -6786,7 +6790,7 @@
     },
     "https://developer.apple.com/documentation/foundation/date": {
       "file_path": "documentation/Foundation/date.md",
-      "hash": "e4cdc5fb4345d33f4524f387502438f77cc312387b2474ee85576d3d106c0bde"
+      "hash": "477cac4100aeddda4ee5aee17492f860e5e0293ce54d19c810626f77d7b3247d"
     },
     "https://developer.apple.com/documentation/foundation/date/+(_:_:)": {
       "file_path": "documentation/Foundation/date/plus(_,_).md",
@@ -6826,7 +6830,7 @@
     },
     "https://developer.apple.com/documentation/foundation/date/addingtimeinterval(_:)": {
       "file_path": "documentation/Foundation/date/addingtimeinterval(_).md",
-      "hash": "7d7f564acd3a5e2be33fecb57e77d178e4872114030e4a4d5b531d50a46b7201"
+      "hash": "d8866510fe122d651f1497623d57a4ebdb76be25a3790554d582e93369dcae6d"
     },
     "https://developer.apple.com/documentation/foundation/date/addtimeinterval(_:)": {
       "file_path": "documentation/Foundation/date/addtimeinterval(_).md",
@@ -6834,7 +6838,7 @@
     },
     "https://developer.apple.com/documentation/foundation/date/advanced(by:)": {
       "file_path": "documentation/Foundation/date/advanced(by).md",
-      "hash": "69f7a28f94461b065b05701be06004491978c865f7d16f12d72eafd9048ef573"
+      "hash": "f56bbd59e5a02a80be07009e682ffe45119a20a80c076bf43bd268da6a5531d9"
     },
     "https://developer.apple.com/documentation/foundation/date/anchoredrelativeformatstyle": {
       "file_path": "documentation/Foundation/date/anchoredrelativeformatstyle.md",
@@ -6902,7 +6906,7 @@
     },
     "https://developer.apple.com/documentation/foundation/date/compare(_:)": {
       "file_path": "documentation/Foundation/date/compare(_).md",
-      "hash": "c632f65c50702342b0eb7f82707988b9c2ec86ea8f8670cd79aef0c014851c9d"
+      "hash": "aa471517f84c8abeba0d7e3c25900143c739ccdbe63413a36b46f263a68b3882"
     },
     "https://developer.apple.com/documentation/foundation/date/componentsformatstyle": {
       "file_path": "documentation/Foundation/date/componentsformatstyle.md",
@@ -7034,15 +7038,15 @@
     },
     "https://developer.apple.com/documentation/foundation/date/distance(to:)": {
       "file_path": "documentation/Foundation/date/distance(to).md",
-      "hash": "9f108cbefbcb836f6117e0b9b2117ed36e2d0e22506954b432d6bd969db64a2a"
+      "hash": "59b8ede25ed75aad00b3e635b1880a92e0b2ebab47c2c83949fff2954eacd478"
     },
     "https://developer.apple.com/documentation/foundation/date/distantfuture": {
       "file_path": "documentation/Foundation/date/distantfuture.md",
-      "hash": "05dee2632f750dd59946cc03fc6d3a263c7ad14c514ffe57d27abbbd0fba8cf3"
+      "hash": "fba82db3388e3b9f533a5cccee2117e4674f74d00314cfd0ca04a7a000c0c7d2"
     },
     "https://developer.apple.com/documentation/foundation/date/distantpast": {
       "file_path": "documentation/Foundation/date/distantpast.md",
-      "hash": "831ee3a8886510fafcea90cd3f9c819daa2e50fbee707df288b71216570611bd"
+      "hash": "924821155c96ae1ebd2a3141b99a546fbcc9821c859a500aa8eca52930a1bd6b"
     },
     "https://developer.apple.com/documentation/foundation/date/formatstring": {
       "file_path": "documentation/Foundation/date/formatstring.md",
@@ -7942,7 +7946,7 @@
     },
     "https://developer.apple.com/documentation/foundation/date/init()": {
       "file_path": "documentation/Foundation/date/init().md",
-      "hash": "c0ae8f32831f31946b54024d23e08508e3b91ee08c6a37b1326f4b01007ad99e"
+      "hash": "501d00dc92da66b0640ca3761660465892147776359420e546e2857ede45362a"
     },
     "https://developer.apple.com/documentation/foundation/date/init(_:strategy:)-2oqi": {
       "file_path": "documentation/Foundation/date/init(_,strategy)-2oqi.md",
@@ -8210,7 +8214,7 @@
     },
     "https://developer.apple.com/documentation/foundation/date/now": {
       "file_path": "documentation/Foundation/date/now.md",
-      "hash": "7d775a16356677296ee2d3db28fe5d7e245fd5c19904a097b979731a9355ad46"
+      "hash": "36ee68f0e68e3e30a0dcb60191879efcff906e4cc7c66abeac38a6dd23432401"
     },
     "https://developer.apple.com/documentation/foundation/date/parsestrategy": {
       "file_path": "documentation/Foundation/date/parsestrategy.md",
@@ -8370,15 +8374,15 @@
     },
     "https://developer.apple.com/documentation/foundation/date/timeintervalbetween1970andreferencedate": {
       "file_path": "documentation/Foundation/date/timeintervalbetween1970andreferencedate.md",
-      "hash": "4848bd3b3dca4c65949d8f0cc9b0167c6bca7b15065b58a69a5cf7936c372778"
+      "hash": "eab4922c7fedeeb822a3682c7f46cb0571c3eee029d22b041251288544738e04"
     },
     "https://developer.apple.com/documentation/foundation/date/timeintervalsince(_:)": {
       "file_path": "documentation/Foundation/date/timeintervalsince(_).md",
-      "hash": "10aea472f564f23cf08cd4d91846fe605d19c8002d38fa9dbb747e0a689b9eda"
+      "hash": "251be3d92ea209d654b8a957ace78f17c354660464b8a673d772b64bff495eaf"
     },
     "https://developer.apple.com/documentation/foundation/date/timeintervalsince1970": {
       "file_path": "documentation/Foundation/date/timeintervalsince1970.md",
-      "hash": "0d460cba5d33de717f5c282e1fdd75570ae04b905f4ddf800daa01031f9f13a9"
+      "hash": "1442b0d4410f7fc8eba48a74c2bd9126fcae82c60183cf4fb57e8bf99e0ae857"
     },
     "https://developer.apple.com/documentation/foundation/date/timeintervalsincenow": {
       "file_path": "documentation/Foundation/date/timeintervalsincenow.md",
@@ -8386,7 +8390,7 @@
     },
     "https://developer.apple.com/documentation/foundation/date/timeintervalsincereferencedate-swift.property": {
       "file_path": "documentation/Foundation/date/timeintervalsincereferencedate-swift.property.md",
-      "hash": "27d4264f0f97a22c3d99c57353bf88d936e2a81938c70c0db79a4c5ba6215166"
+      "hash": "c4691ad496e51ce5cb5039e6df77b60e773a4f9b3d44679ef922b5dd34ccfe87"
     },
     "https://developer.apple.com/documentation/foundation/date/timeintervalsincereferencedate-swift.type.property": {
       "file_path": "documentation/Foundation/date/timeintervalsincereferencedate-swift.type.property.md",
@@ -8442,15 +8446,15 @@
     },
     "https://developer.apple.com/documentation/foundation/datecomponents": {
       "file_path": "documentation/Foundation/datecomponents.md",
-      "hash": "21add30f576309862288224fe3fc60f4efe244bf9c09c1e3c27083b4d95d7ff5"
+      "hash": "8fd99e8c9f68588a3f820b1445ede745fabb7175b3a84734c0ae0e6fd91c766b"
     },
     "https://developer.apple.com/documentation/foundation/datecomponents/calendar": {
       "file_path": "documentation/Foundation/datecomponents/calendar.md",
-      "hash": "57aafbe79e414b0fe79eb29b78b10184f64b703e79cb9ebcb0f24fbaea0e62f1"
+      "hash": "ecef09f71ddf4a9b785bd83050cc5ab9972c834412692bfcfd92af7aab971dca"
     },
     "https://developer.apple.com/documentation/foundation/datecomponents/date": {
       "file_path": "documentation/Foundation/datecomponents/date.md",
-      "hash": "80388145d5adedfb4a3c81914e05029916030692c24eb33cfa87e4d12c3dcb47"
+      "hash": "28f58e3bd28d0ecf54adccf74835d916b196d098cfaeae10283808aba0fc8904"
     },
     "https://developer.apple.com/documentation/foundation/datecomponents/day": {
       "file_path": "documentation/Foundation/datecomponents/day.md",
@@ -8586,7 +8590,7 @@
     },
     "https://developer.apple.com/documentation/foundation/datecomponents/isvaliddate(in:)": {
       "file_path": "documentation/Foundation/datecomponents/isvaliddate(in).md",
-      "hash": "c103301d0248a7fd06a22010790297b0ca1155e8a03cca2be6a423462cfd50e7"
+      "hash": "5804bcde56580f6a77f22cdc6959d8aff5853cad13f9a8278f96fadb87a8a522"
     },
     "https://developer.apple.com/documentation/foundation/datecomponents/minute": {
       "file_path": "documentation/Foundation/datecomponents/minute.md",
@@ -8654,7 +8658,7 @@
     },
     "https://developer.apple.com/documentation/foundation/datecomponents/yearforweekofyear": {
       "file_path": "documentation/Foundation/datecomponents/yearforweekofyear.md",
-      "hash": "3a2e4514e46d54f8420f9b0f4279c22f00a6e398b221264dc892244e7732f2f7"
+      "hash": "e8c5c716e81d19fc4e64713db0d1fcd382b5f03162ab1be247849f171f05af21"
     },
     "https://developer.apple.com/documentation/foundation/datecomponentsformatter": {
       "file_path": "documentation/Foundation/datecomponentsformatter.md",
@@ -9010,23 +9014,23 @@
     },
     "https://developer.apple.com/documentation/foundation/dateinterval": {
       "file_path": "documentation/Foundation/dateinterval.md",
-      "hash": "c35d09fddef1545e43cc9ca412e4e021d6e245d04815b6ebfa00cf2cca850705"
+      "hash": "2b737ae9c43dfac20b5d123763f6361ba545731bfc7c6637862134e6b9f69908"
     },
     "https://developer.apple.com/documentation/foundation/dateinterval/compare(_:)": {
       "file_path": "documentation/Foundation/dateinterval/compare(_).md",
-      "hash": "d37c3e43e0a421cb8f41a59ba6d2b63ea33211eb0e670aaede9bd7260855c524"
+      "hash": "8c8570bfe9c2be00e652efce9669028f72b15b05f9f0701c7a878e4aca076146"
     },
     "https://developer.apple.com/documentation/foundation/dateinterval/contains(_:)": {
       "file_path": "documentation/Foundation/dateinterval/contains(_).md",
-      "hash": "0482ecf2fdc1590bf866c5386520e56a04e4b39873407d2f7a22498a9fda43fa"
+      "hash": "a1026dc539a4105b5ed0dbad756480000bf51d31e47e08d2676d5a5d7a252296"
     },
     "https://developer.apple.com/documentation/foundation/dateinterval/duration": {
       "file_path": "documentation/Foundation/dateinterval/duration.md",
-      "hash": "d859cdd3cae5d3471957ee8fba6a05c932bfd58b04b60ee12a91690c7ef89e4f"
+      "hash": "7069de23bf2308254277042df046dfc992b2a5171d313d77d713d834051c0103"
     },
     "https://developer.apple.com/documentation/foundation/dateinterval/end": {
       "file_path": "documentation/Foundation/dateinterval/end.md",
-      "hash": "d6054ee51b2432cc08ca23d9b734acbf41e46b0b8f7b950f9f8d193115de8969"
+      "hash": "49af8fce0eb2b44014720d6078fbdf884c1ad6e0e632583c12376403bd6e881d"
     },
     "https://developer.apple.com/documentation/foundation/dateinterval/init()": {
       "file_path": "documentation/Foundation/dateinterval/init().md",
@@ -9034,23 +9038,23 @@
     },
     "https://developer.apple.com/documentation/foundation/dateinterval/init(start:duration:)": {
       "file_path": "documentation/Foundation/dateinterval/init(start,duration).md",
-      "hash": "cddca18f67976211b4fb105bdd41005cb1748b0165f747929c2d2684cf6eef2b"
+      "hash": "3f28711e425c18dc6f282107eeb4ebc77e5ef07973287e3ed705a105faba69ef"
     },
     "https://developer.apple.com/documentation/foundation/dateinterval/init(start:end:)": {
       "file_path": "documentation/Foundation/dateinterval/init(start,end).md",
-      "hash": "81480d599d9a1ef3eb40a236ce085bed5f106ececb3a790ef1613ab251e2bd8d"
+      "hash": "5953068271cc2faca82a3a1a3bcf5bb9255f4ec7797a070c5d0b053949b6d2b0"
     },
     "https://developer.apple.com/documentation/foundation/dateinterval/intersection(with:)": {
       "file_path": "documentation/Foundation/dateinterval/intersection(with).md",
-      "hash": "92bc58b7f78754b831a558e96c07f76666573da73d69f69a56f330c9848ebbc2"
+      "hash": "fc137b78cd849183ef3d915cadd763f77a85172eea11a74868880fa546e43c64"
     },
     "https://developer.apple.com/documentation/foundation/dateinterval/intersects(_:)": {
       "file_path": "documentation/Foundation/dateinterval/intersects(_).md",
-      "hash": "d03c49a8156f5ede98de9f89e62649a1318353ee3d6abcfef4670ac1e538730f"
+      "hash": "ec243339d511a561bee531fe30c67cecfcdc894f5cde24dadc3107836cf92599"
     },
     "https://developer.apple.com/documentation/foundation/dateinterval/start": {
       "file_path": "documentation/Foundation/dateinterval/start.md",
-      "hash": "24a270c4cd1d7f3f23a8f42624921c790f39befba9ad2c51fed855f895f75874"
+      "hash": "4d463f4965da054ad479d96f01c4a78babc2fd08733f4bf85e3eccfde64ab5a8"
     },
     "https://developer.apple.com/documentation/foundation/dateintervalformatter": {
       "file_path": "documentation/Foundation/dateintervalformatter.md",
@@ -9118,7 +9122,7 @@
     },
     "https://developer.apple.com/documentation/foundation/dates-and-times": {
       "file_path": "documentation/Foundation/dates-and-times.md",
-      "hash": "2c975576ab9c87a122938c919477189b88bed65baf1c2497d4f5ddb16b9d8e67"
+      "hash": "320f22f3aba6e7b94ec8ecf8b337b614b6263a954623b82d9ffe260a6e7d695b"
     },
     "https://developer.apple.com/documentation/foundation/decimal": {
       "file_path": "documentation/Foundation/decimal.md",
@@ -47732,6 +47736,10 @@
       "file_path": "documentation/Foundation/relativedatetimeformatter/unitsstyle-swift.property.md",
       "hash": "bdc4ca7c533319e895b97344416dd13ea330078b2e6b5e1d61385853b7042383"
     },
+    "https://developer.apple.com/documentation/foundation/representing-spans-of-time-with-date-intervals": {
+      "file_path": "documentation/Foundation/representing-spans-of-time-with-date-intervals.md",
+      "hash": "24048f89cd97895aeba4b9f9696f0170719bbdbd066e19de963520e1813fa772"
+    },
     "https://developer.apple.com/documentation/foundation/resources": {
       "file_path": "documentation/Foundation/resources.md",
       "hash": "78ca6b8eba75d092b7517b1da91e8d7d8689fb65dd5b2be0d0f3e9ec21a57e0c"
@@ -48998,7 +49006,7 @@
     },
     "https://developer.apple.com/documentation/foundation/timeinterval": {
       "file_path": "documentation/Foundation/timeinterval.md",
-      "hash": "92280628ff6b15c96aade3cb5da72e995cf7473b65a634fc747cdfd7229b44cb"
+      "hash": "e52c422cbb74493cd29f6936b5600617d9dd921fe8f19a60780b8f1c93a162c5"
     },
     "https://developer.apple.com/documentation/foundation/timer": {
       "file_path": "documentation/Foundation/timer.md",
@@ -49106,7 +49114,7 @@
     },
     "https://developer.apple.com/documentation/foundation/timezone": {
       "file_path": "documentation/Foundation/timezone.md",
-      "hash": "9cf7e4e9ceed1a08c878ea41936cc89cb193a0d6c20ac15655fd41756ebeb3cb"
+      "hash": "47fc9bf1da85c2bb63389358f97a81216211870756b2c641dae3a9d5f9c57b11"
     },
     "https://developer.apple.com/documentation/foundation/timezone/abbreviation(for:)": {
       "file_path": "documentation/Foundation/timezone/abbreviation(for).md",
@@ -55052,6 +55060,10 @@
       "file_path": "documentation/Foundation/userdefaults/volatiledomainnames.md",
       "hash": "d42f43287a1929f594a4aaacf4fae4e2244e2e73b587bbc10ef966bcc7e152f7"
     },
+    "https://developer.apple.com/documentation/foundation/using-calendars-and-date-components": {
+      "file_path": "documentation/Foundation/using-calendars-and-date-components.md",
+      "hash": "36abfee8dbaba55d65dbad22fe7506f8293af7afb8e4d699f142761256d3c5d3"
+    },
     "https://developer.apple.com/documentation/foundation/using-json-with-custom-types": {
       "file_path": "documentation/Foundation/using-json-with-custom-types.md",
       "hash": "e72cd2f5d74dc3b83b336ed5b25dde4c09d36bf970d5ebc5903a312f71ad345b"
@@ -60030,7 +60042,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/calendar.json": {
       "file_path": "documentation/Foundation/calendar.md",
-      "hash": "b94a83a942bc3e1992d214369f829b7b5c926b707f88d420212d9afef5fe8991"
+      "hash": "b5f74712fb3bd59a67e8996e9d3af787a33e514d9401f28fdcca5a474b866304"
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/calendar/amsymbol.json": {
       "file_path": "documentation/Foundation/calendar/amsymbol.md",
@@ -60038,7 +60050,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/calendar/autoupdatingcurrent.json": {
       "file_path": "documentation/Foundation/calendar/autoupdatingcurrent.md",
-      "hash": "407ece6bd04fbc784d80e29a73d55f58707557fa25e65262694bd5f5df52294c"
+      "hash": "10b24245cdff04f07f546d0a5a12a60a94da45d2c883666aa28513efbd17396c"
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/calendar/calendardaychangedmessage.json": {
       "file_path": "documentation/Foundation/calendar/calendardaychangedmessage.md",
@@ -60054,11 +60066,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/calendar/component(_:from:).json": {
       "file_path": "documentation/Foundation/calendar/component(_,from).md",
-      "hash": "983c9005a6df4f21d555c7170d3209fe302a1d44834413a5e7511ad9839ee606"
+      "hash": "e6b1b225883de648e776740d38aea54eebec4fdbaa234106c1a7c1af217e9c0e"
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/calendar/component.json": {
       "file_path": "documentation/Foundation/calendar/component.md",
-      "hash": "5fc1825732706ffb8a6583803116e133d72f4934e8c05eb377c44338e0129d00"
+      "hash": "a60b966db858cd8becb510302672e4517cbe325a99abac525aca14ccbdda5685"
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/calendar/component/calendar.json": {
       "file_path": "documentation/Foundation/calendar/component/calendar.md",
@@ -60114,7 +60126,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/calendar/component/weekday.json": {
       "file_path": "documentation/Foundation/calendar/component/weekday.md",
-      "hash": "b98c1390e772383f74320078b7d2bd0796cb65d3a9918a88f3258a17b8da4b2c"
+      "hash": "ebd792d8da4d7af8468b95557ef6480138613e3c48f49cf6787d9997d303441d"
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/calendar/component/weekdayordinal.json": {
       "file_path": "documentation/Foundation/calendar/component/weekdayordinal.md",
@@ -60138,7 +60150,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/calendar/current.json": {
       "file_path": "documentation/Foundation/calendar/current.md",
-      "hash": "a5054b7eb0ce11ed09e605f126af1f902a9958a392c04de15810e356a7017fce"
+      "hash": "ad66450f1c667f832d1653930835d408301a9223fa098f32f32fbfde60219147"
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/calendar/date(_:matchescomponents:).json": {
       "file_path": "documentation/Foundation/calendar/date(_,matchescomponents).md",
@@ -60162,11 +60174,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/calendar/date(from:).json": {
       "file_path": "documentation/Foundation/calendar/date(from).md",
-      "hash": "b9740ab9ec45434067a83abe882809b1f28e0cd0dd9aee60ee3478d7bf6e406a"
+      "hash": "bd334c8e5b7a1edfdada068069e514db166a988ac920c78ed1de1295bc734695"
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/calendar/datecomponents(_:from:).json": {
       "file_path": "documentation/Foundation/calendar/datecomponents(_,from).md",
-      "hash": "d379ebf8324e1f64f1d48f084d41d41533581c546e54d2df0a4958a93266ce14"
+      "hash": "27ead3bbca39d56928d958862b74198d4a48a7f6868e50e65a3739b2b54e8532"
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/calendar/datecomponents(_:from:to:)-2kcg.json": {
       "file_path": "documentation/Foundation/calendar/datecomponents(_,from,to)-2kcg.md",
@@ -60178,7 +60190,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/calendar/datecomponents(in:from:).json": {
       "file_path": "documentation/Foundation/calendar/datecomponents(in,from).md",
-      "hash": "fc6a86f5a90a5715e02f7db312b1bae8cf594a64a845dc6f5bf4782b3a29f70c"
+      "hash": "dff94ee10d3f869aee22a340302751f9b0a9d3335e7b6f8b6262f162bc95d225"
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/calendar/dateinterval(of:for:).json": {
       "file_path": "documentation/Foundation/calendar/dateinterval(of,for).md",
@@ -60222,7 +60234,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/calendar/identifier-swift.enum.json": {
       "file_path": "documentation/Foundation/calendar/identifier-swift.enum.md",
-      "hash": "16aa082c5389476b0bcc5daebfdceaf08caba284ddd88f9ce4c2eb21432ab276"
+      "hash": "2c58fd32ab354218b05c0b6fd7d8e8667b2dba377830980b03b06736ea9e3ef8"
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/calendar/identifier-swift.enum/bangla.json": {
       "file_path": "documentation/Foundation/calendar/identifier-swift.enum/bangla.md",
@@ -60254,7 +60266,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/calendar/identifier-swift.enum/gregorian.json": {
       "file_path": "documentation/Foundation/calendar/identifier-swift.enum/gregorian.md",
-      "hash": "c279cb6c13b7a105ce033ea5bcc522b860944535a63f5407f51c0e6b35d7681f"
+      "hash": "d923861436339a7ea4b35eef49f131e56a71720063b32a40fe0d1a8e055f896d"
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/calendar/identifier-swift.enum/gujarati.json": {
       "file_path": "documentation/Foundation/calendar/identifier-swift.enum/gujarati.md",
@@ -60286,7 +60298,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/calendar/identifier-swift.enum/iso8601.json": {
       "file_path": "documentation/Foundation/calendar/identifier-swift.enum/iso8601.md",
-      "hash": "bbbda275d03a8afbd8053795d33094208c727cf8299cea34fbc659b7fb98ee33"
+      "hash": "fa52fc71f47d856bec202b25c457ffcaa15435e956e8d7905e81fb504e9f3b09"
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/calendar/identifier-swift.enum/japanese.json": {
       "file_path": "documentation/Foundation/calendar/identifier-swift.enum/japanese.md",
@@ -60338,7 +60350,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/calendar/init(identifier:).json": {
       "file_path": "documentation/Foundation/calendar/init(identifier).md",
-      "hash": "68066bbb1b9f412208d2ebb808bfb16b60841d1fddec1a5e808bec6d29bab6ce"
+      "hash": "9cc201f2b71c8d00ebfa0a2f253102ae582dfcc708d74fcea9e8cc3482948755"
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/calendar/isdate(_:equalto:togranularity:).json": {
       "file_path": "documentation/Foundation/calendar/isdate(_,equalto,togranularity).md",
@@ -60706,11 +60718,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/calendar/startofday(for:).json": {
       "file_path": "documentation/Foundation/calendar/startofday(for).md",
-      "hash": "a2f5691a91256abb5156c2a41c585cf7abe28e0055e138d48fb42178411a650e"
+      "hash": "3dc13441157d7ab2bc8acac77bbfd390a07c3c0ff0ff612355fde0e03bffa4cb"
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/calendar/timezone.json": {
       "file_path": "documentation/Foundation/calendar/timezone.md",
-      "hash": "991ceb0428bc512807545e1e76148bf16fd833c52d1fbdac0e3270072aa2ba89"
+      "hash": "4bb2062cce525f44729ad1330478180e445ec1653c5d0c6dcf3165632993bcdd"
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/calendar/veryshortmonthsymbols.json": {
       "file_path": "documentation/Foundation/calendar/veryshortmonthsymbols.md",
@@ -62744,9 +62756,13 @@
       "file_path": "documentation/Foundation/comparator.md",
       "hash": "002898ada5c0496864d8903eb96415afee375b0ddd63e694eb50ec095095033c"
     },
+    "https://developer.apple.com/tutorials/data/documentation/foundation/comparing-points-in-time-and-time-spans.json": {
+      "file_path": "documentation/Foundation/comparing-points-in-time-and-time-spans.md",
+      "hash": "b3d3da4b4f760e0e608c6cd3cddecef102d9369607c632e7f86e0b5c2e531218"
+    },
     "https://developer.apple.com/tutorials/data/documentation/foundation/comparisonresult.json": {
       "file_path": "documentation/Foundation/comparisonresult.md",
-      "hash": "c492c834ee846fda6e14f5700a40c6e0a0d7877a1285a804bba423f879b56632"
+      "hash": "35af2e74dfb5477fb817f6ebde62b5b0a5d2e6d4f23174cb6dcb75355c1f15b6"
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/comparisonresult/init(rawvalue:).json": {
       "file_path": "documentation/Foundation/comparisonresult/init(rawvalue).md",
@@ -62754,15 +62770,15 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/comparisonresult/orderedascending.json": {
       "file_path": "documentation/Foundation/comparisonresult/orderedascending.md",
-      "hash": "8f0902c116bfc3083c789e52fd50a192c2ab0bc236c365d6a69279af6b4cc241"
+      "hash": "87f522b906096b80e1608f8f27db3353257c37c1b0c09865ae5afbb48df86367"
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/comparisonresult/ordereddescending.json": {
       "file_path": "documentation/Foundation/comparisonresult/ordereddescending.md",
-      "hash": "96d97c6fcb4a9335337f0cecc3c088ba066cfaf7a1a2625d945bfe4be21ffb2d"
+      "hash": "6405e1e0d93fa874423cc736917d9deece6972d65f6e9fa7b7089025591dccd2"
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/comparisonresult/orderedsame.json": {
       "file_path": "documentation/Foundation/comparisonresult/orderedsame.md",
-      "hash": "fd58c4b5fc25996fd368f717599abdb4a7ca770bd111632b546dc8edbdf6288d"
+      "hash": "04479e6cbeed4ff15543fdb3133cfb8401d37688bfb79fa6371d3f7dc7555fde"
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/component-delimiter.json": {
       "file_path": "documentation/Foundation/component-delimiter.md",
@@ -63318,7 +63334,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/date.json": {
       "file_path": "documentation/Foundation/date.md",
-      "hash": "e4cdc5fb4345d33f4524f387502438f77cc312387b2474ee85576d3d106c0bde"
+      "hash": "477cac4100aeddda4ee5aee17492f860e5e0293ce54d19c810626f77d7b3247d"
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/date/+(_:_:).json": {
       "file_path": "documentation/Foundation/date/plus(_,_).md",
@@ -63358,7 +63374,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/date/addingtimeinterval(_:).json": {
       "file_path": "documentation/Foundation/date/addingtimeinterval(_).md",
-      "hash": "7d7f564acd3a5e2be33fecb57e77d178e4872114030e4a4d5b531d50a46b7201"
+      "hash": "d8866510fe122d651f1497623d57a4ebdb76be25a3790554d582e93369dcae6d"
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/date/addtimeinterval(_:).json": {
       "file_path": "documentation/Foundation/date/addtimeinterval(_).md",
@@ -63366,7 +63382,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/date/advanced(by:).json": {
       "file_path": "documentation/Foundation/date/advanced(by).md",
-      "hash": "69f7a28f94461b065b05701be06004491978c865f7d16f12d72eafd9048ef573"
+      "hash": "f56bbd59e5a02a80be07009e682ffe45119a20a80c076bf43bd268da6a5531d9"
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/date/anchoredrelativeformatstyle.json": {
       "file_path": "documentation/Foundation/date/anchoredrelativeformatstyle.md",
@@ -63434,7 +63450,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/date/compare(_:).json": {
       "file_path": "documentation/Foundation/date/compare(_).md",
-      "hash": "c632f65c50702342b0eb7f82707988b9c2ec86ea8f8670cd79aef0c014851c9d"
+      "hash": "aa471517f84c8abeba0d7e3c25900143c739ccdbe63413a36b46f263a68b3882"
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/date/componentsformatstyle.json": {
       "file_path": "documentation/Foundation/date/componentsformatstyle.md",
@@ -63566,15 +63582,15 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/date/distance(to:).json": {
       "file_path": "documentation/Foundation/date/distance(to).md",
-      "hash": "9f108cbefbcb836f6117e0b9b2117ed36e2d0e22506954b432d6bd969db64a2a"
+      "hash": "59b8ede25ed75aad00b3e635b1880a92e0b2ebab47c2c83949fff2954eacd478"
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/date/distantfuture.json": {
       "file_path": "documentation/Foundation/date/distantfuture.md",
-      "hash": "05dee2632f750dd59946cc03fc6d3a263c7ad14c514ffe57d27abbbd0fba8cf3"
+      "hash": "fba82db3388e3b9f533a5cccee2117e4674f74d00314cfd0ca04a7a000c0c7d2"
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/date/distantpast.json": {
       "file_path": "documentation/Foundation/date/distantpast.md",
-      "hash": "831ee3a8886510fafcea90cd3f9c819daa2e50fbee707df288b71216570611bd"
+      "hash": "924821155c96ae1ebd2a3141b99a546fbcc9821c859a500aa8eca52930a1bd6b"
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/date/formatstring.json": {
       "file_path": "documentation/Foundation/date/formatstring.md",
@@ -64474,7 +64490,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/date/init().json": {
       "file_path": "documentation/Foundation/date/init().md",
-      "hash": "c0ae8f32831f31946b54024d23e08508e3b91ee08c6a37b1326f4b01007ad99e"
+      "hash": "501d00dc92da66b0640ca3761660465892147776359420e546e2857ede45362a"
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/date/init(_:strategy:)-2oqi.json": {
       "file_path": "documentation/Foundation/date/init(_,strategy)-2oqi.md",
@@ -64742,7 +64758,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/date/now.json": {
       "file_path": "documentation/Foundation/date/now.md",
-      "hash": "7d775a16356677296ee2d3db28fe5d7e245fd5c19904a097b979731a9355ad46"
+      "hash": "36ee68f0e68e3e30a0dcb60191879efcff906e4cc7c66abeac38a6dd23432401"
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/date/parsestrategy.json": {
       "file_path": "documentation/Foundation/date/parsestrategy.md",
@@ -64902,15 +64918,15 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/date/timeintervalbetween1970andreferencedate.json": {
       "file_path": "documentation/Foundation/date/timeintervalbetween1970andreferencedate.md",
-      "hash": "4848bd3b3dca4c65949d8f0cc9b0167c6bca7b15065b58a69a5cf7936c372778"
+      "hash": "eab4922c7fedeeb822a3682c7f46cb0571c3eee029d22b041251288544738e04"
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/date/timeintervalsince(_:).json": {
       "file_path": "documentation/Foundation/date/timeintervalsince(_).md",
-      "hash": "10aea472f564f23cf08cd4d91846fe605d19c8002d38fa9dbb747e0a689b9eda"
+      "hash": "251be3d92ea209d654b8a957ace78f17c354660464b8a673d772b64bff495eaf"
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/date/timeintervalsince1970.json": {
       "file_path": "documentation/Foundation/date/timeintervalsince1970.md",
-      "hash": "0d460cba5d33de717f5c282e1fdd75570ae04b905f4ddf800daa01031f9f13a9"
+      "hash": "1442b0d4410f7fc8eba48a74c2bd9126fcae82c60183cf4fb57e8bf99e0ae857"
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/date/timeintervalsincenow.json": {
       "file_path": "documentation/Foundation/date/timeintervalsincenow.md",
@@ -64918,7 +64934,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/date/timeintervalsincereferencedate-swift.property.json": {
       "file_path": "documentation/Foundation/date/timeintervalsincereferencedate-swift.property.md",
-      "hash": "27d4264f0f97a22c3d99c57353bf88d936e2a81938c70c0db79a4c5ba6215166"
+      "hash": "c4691ad496e51ce5cb5039e6df77b60e773a4f9b3d44679ef922b5dd34ccfe87"
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/date/timeintervalsincereferencedate-swift.type.property.json": {
       "file_path": "documentation/Foundation/date/timeintervalsincereferencedate-swift.type.property.md",
@@ -64974,15 +64990,15 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/datecomponents.json": {
       "file_path": "documentation/Foundation/datecomponents.md",
-      "hash": "21add30f576309862288224fe3fc60f4efe244bf9c09c1e3c27083b4d95d7ff5"
+      "hash": "8fd99e8c9f68588a3f820b1445ede745fabb7175b3a84734c0ae0e6fd91c766b"
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/datecomponents/calendar.json": {
       "file_path": "documentation/Foundation/datecomponents/calendar.md",
-      "hash": "57aafbe79e414b0fe79eb29b78b10184f64b703e79cb9ebcb0f24fbaea0e62f1"
+      "hash": "ecef09f71ddf4a9b785bd83050cc5ab9972c834412692bfcfd92af7aab971dca"
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/datecomponents/date.json": {
       "file_path": "documentation/Foundation/datecomponents/date.md",
-      "hash": "80388145d5adedfb4a3c81914e05029916030692c24eb33cfa87e4d12c3dcb47"
+      "hash": "28f58e3bd28d0ecf54adccf74835d916b196d098cfaeae10283808aba0fc8904"
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/datecomponents/day.json": {
       "file_path": "documentation/Foundation/datecomponents/day.md",
@@ -65114,7 +65130,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/datecomponents/isvaliddate(in:).json": {
       "file_path": "documentation/Foundation/datecomponents/isvaliddate(in).md",
-      "hash": "c103301d0248a7fd06a22010790297b0ca1155e8a03cca2be6a423462cfd50e7"
+      "hash": "5804bcde56580f6a77f22cdc6959d8aff5853cad13f9a8278f96fadb87a8a522"
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/datecomponents/isvaliddate.json": {
       "file_path": "documentation/Foundation/datecomponents/isvaliddate.md",
@@ -65186,7 +65202,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/datecomponents/yearforweekofyear.json": {
       "file_path": "documentation/Foundation/datecomponents/yearforweekofyear.md",
-      "hash": "3a2e4514e46d54f8420f9b0f4279c22f00a6e398b221264dc892244e7732f2f7"
+      "hash": "e8c5c716e81d19fc4e64713db0d1fcd382b5f03162ab1be247849f171f05af21"
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/datecomponentsformatter.json": {
       "file_path": "documentation/Foundation/datecomponentsformatter.md",
@@ -65542,23 +65558,23 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/dateinterval.json": {
       "file_path": "documentation/Foundation/dateinterval.md",
-      "hash": "c35d09fddef1545e43cc9ca412e4e021d6e245d04815b6ebfa00cf2cca850705"
+      "hash": "2b737ae9c43dfac20b5d123763f6361ba545731bfc7c6637862134e6b9f69908"
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/dateinterval/compare(_:).json": {
       "file_path": "documentation/Foundation/dateinterval/compare(_).md",
-      "hash": "d37c3e43e0a421cb8f41a59ba6d2b63ea33211eb0e670aaede9bd7260855c524"
+      "hash": "8c8570bfe9c2be00e652efce9669028f72b15b05f9f0701c7a878e4aca076146"
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/dateinterval/contains(_:).json": {
       "file_path": "documentation/Foundation/dateinterval/contains(_).md",
-      "hash": "0482ecf2fdc1590bf866c5386520e56a04e4b39873407d2f7a22498a9fda43fa"
+      "hash": "a1026dc539a4105b5ed0dbad756480000bf51d31e47e08d2676d5a5d7a252296"
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/dateinterval/duration.json": {
       "file_path": "documentation/Foundation/dateinterval/duration.md",
-      "hash": "d859cdd3cae5d3471957ee8fba6a05c932bfd58b04b60ee12a91690c7ef89e4f"
+      "hash": "7069de23bf2308254277042df046dfc992b2a5171d313d77d713d834051c0103"
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/dateinterval/end.json": {
       "file_path": "documentation/Foundation/dateinterval/end.md",
-      "hash": "d6054ee51b2432cc08ca23d9b734acbf41e46b0b8f7b950f9f8d193115de8969"
+      "hash": "49af8fce0eb2b44014720d6078fbdf884c1ad6e0e632583c12376403bd6e881d"
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/dateinterval/init().json": {
       "file_path": "documentation/Foundation/dateinterval/init().md",
@@ -65566,23 +65582,23 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/dateinterval/init(start:duration:).json": {
       "file_path": "documentation/Foundation/dateinterval/init(start,duration).md",
-      "hash": "cddca18f67976211b4fb105bdd41005cb1748b0165f747929c2d2684cf6eef2b"
+      "hash": "3f28711e425c18dc6f282107eeb4ebc77e5ef07973287e3ed705a105faba69ef"
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/dateinterval/init(start:end:).json": {
       "file_path": "documentation/Foundation/dateinterval/init(start,end).md",
-      "hash": "81480d599d9a1ef3eb40a236ce085bed5f106ececb3a790ef1613ab251e2bd8d"
+      "hash": "5953068271cc2faca82a3a1a3bcf5bb9255f4ec7797a070c5d0b053949b6d2b0"
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/dateinterval/intersection(with:).json": {
       "file_path": "documentation/Foundation/dateinterval/intersection(with).md",
-      "hash": "92bc58b7f78754b831a558e96c07f76666573da73d69f69a56f330c9848ebbc2"
+      "hash": "fc137b78cd849183ef3d915cadd763f77a85172eea11a74868880fa546e43c64"
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/dateinterval/intersects(_:).json": {
       "file_path": "documentation/Foundation/dateinterval/intersects(_).md",
-      "hash": "d03c49a8156f5ede98de9f89e62649a1318353ee3d6abcfef4670ac1e538730f"
+      "hash": "ec243339d511a561bee531fe30c67cecfcdc894f5cde24dadc3107836cf92599"
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/dateinterval/start.json": {
       "file_path": "documentation/Foundation/dateinterval/start.md",
-      "hash": "24a270c4cd1d7f3f23a8f42624921c790f39befba9ad2c51fed855f895f75874"
+      "hash": "4d463f4965da054ad479d96f01c4a78babc2fd08733f4bf85e3eccfde64ab5a8"
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/dateintervalformatter.json": {
       "file_path": "documentation/Foundation/dateintervalformatter.md",
@@ -65650,7 +65666,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/dates-and-times.json": {
       "file_path": "documentation/Foundation/dates-and-times.md",
-      "hash": "2c975576ab9c87a122938c919477189b88bed65baf1c2497d4f5ddb16b9d8e67"
+      "hash": "320f22f3aba6e7b94ec8ecf8b337b614b6263a954623b82d9ffe260a6e7d695b"
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/decimal.json": {
       "file_path": "documentation/Foundation/decimal.md",
@@ -104268,6 +104284,10 @@
       "file_path": "documentation/Foundation/relativedatetimeformatter/unitsstyle-swift.property.md",
       "hash": "bdc4ca7c533319e895b97344416dd13ea330078b2e6b5e1d61385853b7042383"
     },
+    "https://developer.apple.com/tutorials/data/documentation/foundation/representing-spans-of-time-with-date-intervals.json": {
+      "file_path": "documentation/Foundation/representing-spans-of-time-with-date-intervals.md",
+      "hash": "24048f89cd97895aeba4b9f9696f0170719bbdbd066e19de963520e1813fa772"
+    },
     "https://developer.apple.com/tutorials/data/documentation/foundation/resources.json": {
       "file_path": "documentation/Foundation/resources.md",
       "hash": "78ca6b8eba75d092b7517b1da91e8d7d8689fb65dd5b2be0d0f3e9ec21a57e0c"
@@ -105534,7 +105554,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/timeinterval.json": {
       "file_path": "documentation/Foundation/timeinterval.md",
-      "hash": "92280628ff6b15c96aade3cb5da72e995cf7473b65a634fc747cdfd7229b44cb"
+      "hash": "e52c422cbb74493cd29f6936b5600617d9dd921fe8f19a60780b8f1c93a162c5"
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/timer.json": {
       "file_path": "documentation/Foundation/timer.md",
@@ -105642,7 +105662,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/timezone.json": {
       "file_path": "documentation/Foundation/timezone.md",
-      "hash": "9cf7e4e9ceed1a08c878ea41936cc89cb193a0d6c20ac15655fd41756ebeb3cb"
+      "hash": "47fc9bf1da85c2bb63389358f97a81216211870756b2c641dae3a9d5f9c57b11"
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/timezone/abbreviation(for:).json": {
       "file_path": "documentation/Foundation/timezone/abbreviation(for).md",
@@ -111588,6 +111608,10 @@
       "file_path": "documentation/Foundation/userdefaults/volatiledomainnames.md",
       "hash": "d42f43287a1929f594a4aaacf4fae4e2244e2e73b587bbc10ef966bcc7e152f7"
     },
+    "https://developer.apple.com/tutorials/data/documentation/foundation/using-calendars-and-date-components.json": {
+      "file_path": "documentation/Foundation/using-calendars-and-date-components.md",
+      "hash": "36abfee8dbaba55d65dbad22fe7506f8293af7afb8e4d699f142761256d3c5d3"
+    },
     "https://developer.apple.com/tutorials/data/documentation/foundation/using-json-with-custom-types.json": {
       "file_path": "documentation/Foundation/using-json-with-custom-types.md",
       "hash": "e72cd2f5d74dc3b83b336ed5b25dde4c09d36bf970d5ebc5903a312f71ad345b"
@@ -113078,6 +113102,6 @@
         "https://developer.apple.com/documentation/foundation/date/formatstyle/3798884-datetime"
       ]
     },
-    "total_pages": 28267
+    "total_pages": 28273
   }
 }

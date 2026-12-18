@@ -4,7 +4,7 @@
 **Kind**: class  
 **Role**: Class
 
-Cluster Device Energy Management
+An interface for managing the power draw of a device.
 
 **Availability**:
 - iOS 18.4+
@@ -27,7 +27,7 @@ class MTRBaseClusterDeviceEnergyManagement
 
 ## Overview
 
-This cluster allows a client to manage the power draw of a device. An example of such a client could be an Energy Management System (EMS) which controls an Energy Smart Appliance (ESA).
+An example of a client that uses this cluster is an energy management system (EMS) that controls an energy smart appliance (ESA).
 
 ## Topics
 
@@ -37,16 +37,16 @@ This cluster allows a client to manage the power draw of a device. An example of
 ### Instance Methods
 - [func cancelPowerAdjustRequest(completion: ((any Error)?) -> Void)](./mtrbaseclusterdeviceenergymanagement/cancelpoweradjustrequest%28completion%29.md)
 - [func cancelPowerAdjustRequest(with: MTRDeviceEnergyManagementClusterCancelPowerAdjustRequestParams?, completion: ((any Error)?) -> Void)](./mtrbaseclusterdeviceenergymanagement/cancelpoweradjustrequest%28with,completion%29.md)
-  Command CancelPowerAdjustRequest
+  Cancels an ongoing power adjustment operation.
 - [func cancelRequest(completion: ((any Error)?) -> Void)](./mtrbaseclusterdeviceenergymanagement/cancelrequest%28completion%29.md)
 - [func cancelRequest(with: MTRDeviceEnergyManagementClusterCancelRequestParams?, completion: ((any Error)?) -> Void)](./mtrbaseclusterdeviceenergymanagement/cancelrequest%28with,completion%29.md)
-  Command CancelRequest
+  Requests cancellation of a previous forecast or start-time adjustment.
 - [func modifyForecastRequest(with: MTRDeviceEnergyManagementClusterModifyForecastRequestParams, completion: ((any Error)?) -> Void)](./mtrbaseclusterdeviceenergymanagement/modifyforecastrequest%28with,completion%29.md)
-  Command ModifyForecastRequest
+  Modifies a forecast within the limits the energy smart appliance allows.
 - [func pauseRequest(with: MTRDeviceEnergyManagementClusterPauseRequestParams, completion: ((any Error)?) -> Void)](./mtrbaseclusterdeviceenergymanagement/pauserequest%28with,completion%29.md)
-  Command PauseRequest
+  Temporarily pauses an operation to reduce the appliance’s energy demand.
 - [func powerAdjustRequest(with: MTRDeviceEnergyManagementClusterPowerAdjustRequestParams, completion: ((any Error)?) -> Void)](./mtrbaseclusterdeviceenergymanagement/poweradjustrequest%28with,completion%29.md)
-  Command PowerAdjustRequest
+  Requests an adjustment to the appliance’s power consumption for a set duration.
 - [func readAttributeAbsMaxPower(completion: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusterdeviceenergymanagement/readattributeabsmaxpower%28completion%29.md)
 - [func readAttributeAbsMinPower(completion: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusterdeviceenergymanagement/readattributeabsminpower%28completion%29.md)
 - [func readAttributeAcceptedCommandList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterdeviceenergymanagement/readattributeacceptedcommandlist%28completion%29.md)
@@ -61,12 +61,12 @@ This cluster allows a client to manage the power draw of a device. An example of
 - [func readAttributeOptOutState(completion: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusterdeviceenergymanagement/readattributeoptoutstate%28completion%29.md)
 - [func readAttributePowerAdjustmentCapability(completion: (MTRDeviceEnergyManagementClusterPowerAdjustCapabilityStruct?, (any Error)?) -> Void)](./mtrbaseclusterdeviceenergymanagement/readattributepoweradjustmentcapability%28completion%29.md)
 - [func requestConstraintBasedForecast(with: MTRDeviceEnergyManagementClusterRequestConstraintBasedForecastParams, completion: ((any Error)?) -> Void)](./mtrbaseclusterdeviceenergymanagement/requestconstraintbasedforecast%28with,completion%29.md)
-  Command RequestConstraintBasedForecast
+  Asks the appliance to recompute its forecast using power and time constraints.
 - [func resumeRequest(completion: ((any Error)?) -> Void)](./mtrbaseclusterdeviceenergymanagement/resumerequest%28completion%29.md)
 - [func resumeRequest(with: MTRDeviceEnergyManagementClusterResumeRequestParams?, completion: ((any Error)?) -> Void)](./mtrbaseclusterdeviceenergymanagement/resumerequest%28with,completion%29.md)
-  Command ResumeRequest
+  Cancels a pause and lets the operation resume earlier.
 - [func startTimeAdjustRequest(with: MTRDeviceEnergyManagementClusterStartTimeAdjustRequestParams, completion: ((any Error)?) -> Void)](./mtrbaseclusterdeviceenergymanagement/starttimeadjustrequest%28with,completion%29.md)
-  Command StartTimeAdjustRequest
+  Adjusts the start time of a forecast sequence that is not yet running.
 - [func subscribeAttributeAbsMaxPower(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusterdeviceenergymanagement/subscribeattributeabsmaxpower%28with,subscriptionestablished,reporthandler%29.md)
 - [func subscribeAttributeAbsMinPower(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusterdeviceenergymanagement/subscribeattributeabsminpower%28with,subscriptionestablished,reporthandler%29.md)
 - [func subscribeAttributeAcceptedCommandList(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterdeviceenergymanagement/subscribeattributeacceptedcommandlist%28with,subscriptionestablished,reporthandler%29.md)

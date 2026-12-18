@@ -25,6 +25,7 @@ static func presentOfferCodeRedeemSheet(in scene: UIWindowScene) async throws
 
 - [Implementing offer codes in your app](../implementing-offer-codes-in-your-app.md)
 - [Supporting subscription offer codes in your app](../supporting-subscription-offer-codes-in-your-app.md)
+- [Testing an offer code in Xcode](../testing-an-offer-code-in-xcode.md)
 - [Testing purchases made outside your app](../testing-purchases-made-outside-your-app.md)
 
 ## Discussion

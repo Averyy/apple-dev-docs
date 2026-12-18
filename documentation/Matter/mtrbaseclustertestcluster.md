@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+An interface to a test cluster that validates the generated cluster code.
+
 **Availability**:
 - iOS 16.1+ - Deprecated in 16.4
 - iPadOS 16.1+ - Deprecated in 16.4

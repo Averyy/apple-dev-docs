@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+An interface for monitoring HEPA filters in a device.
+
 **Availability**:
 - iOS 17.6+
 - iPadOS 17.6+
@@ -22,6 +24,10 @@ class MTRBaseClusterHEPAFilterMonitoring
 ```objc
 @interface MTRBaseClusterHEPAFilterMonitoring : MTRGenericBaseCluster
 ```
+
+## Overview
+
+Use this class to read and write the attributes of this cluster and send its commands to one endpoint of a node. Create an instance with [`init(device:endpointID:queue:)`](./mtrbaseclusterhepafiltermonitoring/init%28device,endpointid,queue%29.md), passing the [`MTRBaseDevice`](./mtrbasedevice.md) that represents the node, the ID of the endpoint, and the queue on which the framework calls your completion handlers.
 
 ## Topics
 
@@ -42,6 +48,7 @@ class MTRBaseClusterHEPAFilterMonitoring
 - [func readAttributeReplacementProductList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterhepafiltermonitoring/readattributereplacementproductlist%28completion%29.md)
 - [func resetCondition(completion: ((any Error)?) -> Void)](./mtrbaseclusterhepafiltermonitoring/resetcondition%28completion%29.md)
 - [func resetCondition(with: MTRHEPAFilterMonitoringClusterResetConditionParams?, completion: ((any Error)?) -> Void)](./mtrbaseclusterhepafiltermonitoring/resetcondition%28with,completion%29.md)
+  Resets the filter condition and change indicator to full resource availability.
 - [func subscribeAttributeAcceptedCommandList(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterhepafiltermonitoring/subscribeattributeacceptedcommandlist%28with,subscriptionestablished,reporthandler%29.md)
 - [func subscribeAttributeAttributeList(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterhepafiltermonitoring/subscribeattributeattributelist%28with,subscriptionestablished,reporthandler%29.md)
 - [func subscribeAttributeChangeIndication(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusterhepafiltermonitoring/subscribeattributechangeindication%28with,subscriptionestablished,reporthandler%29.md)

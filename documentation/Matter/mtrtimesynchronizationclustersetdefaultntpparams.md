@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Set Default NTP command in the Time Synchronization cluster, which sets the default Network Time Protocol (NTP) server.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+

@@ -92,8 +92,6 @@ In the following request:
 
 ### Example: Add seats to a group subscription
 
-> ❗ **Important**: Multiseat purchases are only available in the sandbox environment.
-
 In the following request:
 
 - The group purchaser adds 4 seats to a group subscription that has 8 seats, effective immediately.

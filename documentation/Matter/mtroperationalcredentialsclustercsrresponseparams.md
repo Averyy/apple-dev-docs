@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The response that the CSR Request command in the Operational Credentials cluster returns, with a certificate signing request and a signature.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -27,6 +29,7 @@ class MTROperationalCredentialsClusterCSRResponseParams
 
 ### Initializers
 - [init(responseValue: [String : Any]) throws](./mtroperationalcredentialsclustercsrresponseparams/init%28responsevalue%29.md)
+  Creates an instance from a response-value dictionary.
 ### Instance Properties
 - [var attestationSignature: Data](./mtroperationalcredentialsclustercsrresponseparams/attestationsignature.md)
 - [var nocsrElements: Data](./mtroperationalcredentialsclustercsrresponseparams/nocsrelements.md)

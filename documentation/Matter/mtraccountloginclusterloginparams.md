@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Login command in the Account Login cluster, which lets a content app assume a commissionee’s user account.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

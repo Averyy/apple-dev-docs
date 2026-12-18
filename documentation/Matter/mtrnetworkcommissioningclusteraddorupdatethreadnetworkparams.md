@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Add Or Update Thread Network command in the Network Commissioning cluster, which sets credentials for a Thread network.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

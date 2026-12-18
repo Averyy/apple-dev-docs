@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The response that the Simple Struct Echo Request command in the Unit Testing cluster returns, which carries a simple structure.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -27,6 +29,7 @@ class MTRUnitTestingClusterSimpleStructResponseParams
 
 ### Initializers
 - [init(responseValue: [String : Any]) throws](./mtrunittestingclustersimplestructresponseparams/init%28responsevalue%29.md)
+  Creates an instance from a response-value dictionary.
 ### Instance Properties
 - [var arg1: MTRUnitTestingClusterSimpleStruct](./mtrunittestingclustersimplestructresponseparams/arg1.md)
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrunittestingclustersimplestructresponseparams/timedinvoketimeoutms.md)

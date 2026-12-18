@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Resets the filter condition and change indicator to full resource availability.
+
 **Availability**:
 - iOS 17.6+
 - iPadOS 17.6+
@@ -26,6 +28,15 @@ func resetCondition(with params: MTRHEPAFilterMonitoringClusterResetConditionPar
 ```objc
 - (void) resetConditionWithParams:(MTRHEPAFilterMonitoringClusterResetConditionParams *) params completion:(MTRStatusCompletion) completion;
 ```
+
+## Discussion
+
+The device resets the `Condition` and `ChangeIndication` attributes, indicating full resource availability and readiness for use, as initially configured.
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTRHEPAFilterMonitoringClusterResetConditionParams`](../mtrhepafiltermonitoringclusterresetconditionparams.md) object. Pass `nil` if the command doesn’t require any properties from the parameter type.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

@@ -1,6 +1,6 @@
 # CustomerEngagement.ShoppingCart
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Kind**: struct  
 **Role**: Structure
 
@@ -45,13 +45,15 @@ struct ShoppingCart
 
 ## See Also
 
-### Getting customer information
-- [CustomerEngagement.Address](./address.md)
-  A customer’s address collected during a customer engagement session.
-- [CustomerEngagement.CustomerInfo](./customerinfo.md)
-  A response structure that describes customer information.
-- [CustomerEngagement.SignUp](./signup.md)
-  Contact information and marketing consent selections a customer provides during a sign-up request.
+### Customer screen states, cart data, and cart token
+- [CustomerEngagement.Status](./status.md)
+  A predefined set of customer engagement screen states.
+- [CustomerEngagement.ShoppingCart.Item](./shoppingcart/item.md)
+  An item in a shopping cart, including details like price and quantity.
+- [CustomerEngagement.ShoppingCart.Summary](./shoppingcart/summary-swift.struct.md)
+  A breakdown of totals, line items, and optional footer text for a shopping cart.
+- [CustomerEngagement.ShoppingCartToken](./shoppingcarttoken.md)
+  A token referencing the shopping cart.
 
 
 ---

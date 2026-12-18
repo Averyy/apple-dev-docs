@@ -26,6 +26,8 @@ This type of app supports the following CarPlay templates:
 ### Essentials
 - [CarPlay Video App](../BundleResources/entitlements/com.apple.developer.carplay-video.md)
   A Boolean value that indicates whether the CarPlay app plays video content.
+- [Integrating your video app with CarPlay](./integrating-your-video-app-with-carplay.md)
+  Sync streaming video playback between CarPlay and your app.
 
 ## See Also
 

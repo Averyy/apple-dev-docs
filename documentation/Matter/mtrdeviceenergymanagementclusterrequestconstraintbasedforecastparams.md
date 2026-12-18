@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Request Constraint Based Forecast command in the Device Energy Management cluster, which requests a new forecast.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+

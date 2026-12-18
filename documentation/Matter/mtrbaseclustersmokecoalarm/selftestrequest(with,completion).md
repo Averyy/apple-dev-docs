@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Starts a device self-test.
+
 **Availability**:
 - iOS 17.6+
 - iPadOS 17.6+
@@ -26,6 +28,11 @@ func selfTestRequest(with params: MTRSmokeCOAlarmClusterSelfTestRequestParams?) 
 ```objc
 - (void) selfTestRequestWithParams:(MTRSmokeCOAlarmClusterSelfTestRequestParams *) params completion:(MTRStatusCompletion) completion;
 ```
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTRSmokeCOAlarmClusterSelfTestRequestParams`](../mtrsmokecoalarmclusterselftestrequestparams.md) object. Pass `nil` if the command doesn’t require any properties from the parameter type.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

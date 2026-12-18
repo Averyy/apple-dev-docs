@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The response to a dataset request in the Thread Border Router Management cluster, which carries the requested operational dataset.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+
@@ -27,7 +29,7 @@ class MTRThreadBorderRouterManagementClusterDatasetResponseParams
 
 ### Initializers
 - [init(responseValue: [String : Any]) throws](./mtrthreadborderroutermanagementclusterdatasetresponseparams/init%28responsevalue%29.md)
-  Initialize an MTRThreadBorderRouterManagementClusterDatasetResponseParams with a response-value dictionary of the sort that MTRDeviceResponseHandler would receive.
+  Creates an instance from a response-value dictionary.
 ### Instance Properties
 - [var dataset: Data](./mtrthreadborderroutermanagementclusterdatasetresponseparams/dataset.md)
 

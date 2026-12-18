@@ -21,6 +21,10 @@ An enumeration for the available calendars.
 enum Identifier
 ```
 
+## Mentions
+
+- [Using calendars and date components](../using-calendars-and-date-components.md)
+
 ## Topics
 
 ### Identifiers

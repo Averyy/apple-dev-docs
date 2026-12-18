@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Remove Network command in the Thread Network Directory cluster, which removes a network from the directory.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+

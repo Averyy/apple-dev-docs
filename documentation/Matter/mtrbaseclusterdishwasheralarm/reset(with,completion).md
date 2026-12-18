@@ -4,7 +4,7 @@
 **Kind**: method  
 **Role**: Instance Method
 
-Command Reset
+Resets active and latched alarms, where possible.
 
 **Availability**:
 - iOS 18.4+
@@ -29,9 +29,10 @@ func reset(with params: MTRDishwasherAlarmClusterResetParams) async throws
 - (void) resetWithParams:(MTRDishwasherAlarmClusterResetParams *) params completion:(MTRStatusCompletion) completion;
 ```
 
-## Discussion
+## Parameters
 
-This command resets active and latched alarms (if possible).
+- `params`: The parameters of the command, as an [`MTRDishwasherAlarmClusterResetParams`](../mtrdishwasheralarmclusterresetparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

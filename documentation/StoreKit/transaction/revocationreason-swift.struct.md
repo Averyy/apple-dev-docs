@@ -28,12 +28,11 @@ struct RevocationReason
   The value that indicates a customer canceled the transaction due to an actual or perceived issue within your app.
 - [static let other: Transaction.RevocationReason](./revocationreason-swift.struct/other.md)
   The value that indicates a customer canceled the transaction for other reasons.
+- [static var upgradedToBundle: Transaction.RevocationReason](./revocationreason-swift.struct/upgradedtobundle.md)
+  The value that indicates the App Store revoked the transaction because the customer upgraded to a subscription bundle.
 ### Getting a localized description
 - [var localizedDescription: String](./revocationreason-swift.struct/localizeddescription.md)
   The localized text that describes the revocation reason.
-### Type Properties
-- [static var upgradedToBundle: Transaction.RevocationReason](./revocationreason-swift.struct/upgradedtobundle.md)
-  The transaction was revoked because the customer switched to a subscription bundle.
 
 ## Relationships
 

@@ -19,7 +19,7 @@ subscript<T>(dynamicMember keyPath: KeyPath<Value, T>) -> T { get }
 
 ## See Also
 
-### Accessing gesture info
+### Accessing gesture information
 - [var entity: Entity](./entity.md)
   The targeted entity.
 - [var gestureValue: Value](./gesturevalue.md)

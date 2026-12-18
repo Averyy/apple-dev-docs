@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+An interface that lets a device tag an endpoint with zero or more read-only labels.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -22,6 +24,10 @@ class MTRBaseClusterFixedLabel
 ```objc
 @interface MTRBaseClusterFixedLabel : MTRGenericBaseCluster
 ```
+
+## Overview
+
+Use this class to read the attributes of this cluster on one endpoint of a node. Create an instance with [`init(device:endpointID:queue:)`](./mtrbaseclusterfixedlabel/init%28device,endpointid,queue%29.md), passing the [`MTRBaseDevice`](./mtrbasedevice.md) that represents the node, the ID of the endpoint, and the queue on which the framework calls your completion handlers.
 
 ## Topics
 

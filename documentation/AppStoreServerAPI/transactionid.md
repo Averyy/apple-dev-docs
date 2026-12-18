@@ -32,6 +32,12 @@ In a purchase transaction, the `transactionId` matches the original transaction 
   The unique identifier of subscription-purchase events across devices, including renewals.
 - [type anyTransactionId](./anytransactionid.md)
   A type that represents an original transaction ID, transaction ID, or app transaction ID.
+- [type previousOriginalTransactionId](./previousoriginaltransactionid.md)
+  The previous subscription’s original transaction identifier, from before it migrated to the current subscription group.
+- [type bundleTransactionId](./bundletransactionid.md)
+  The unique identifier of the transaction for the bundle that includes this product.
+- [type bundleOriginalTransactionId](./bundleoriginaltransactionid.md)
+  The transaction identifier of the original purchase of the bundle that includes this product.
 
 
 ---

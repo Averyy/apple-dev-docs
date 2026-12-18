@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Sleep command in the Low Power cluster, which puts a device into low power mode.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

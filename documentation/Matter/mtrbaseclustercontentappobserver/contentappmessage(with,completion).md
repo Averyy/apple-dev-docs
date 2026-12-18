@@ -4,7 +4,7 @@
 **Kind**: method  
 **Role**: Instance Method
 
-Command ContentAppMessage
+Sends a message that the content app can parse and interpret.
 
 **Availability**:
 - iOS 18.4+
@@ -31,7 +31,12 @@ func contentAppMessage(with params: MTRContentAppObserverClusterContentAppMessag
 
 ## Discussion
 
-Upon receipt, the data field MAY be parsed and interpreted.
+The receiving app can parse and interpret the data field.
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTRContentAppObserverClusterContentAppMessageParams`](../mtrcontentappobserverclustercontentappmessageparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the handler receives a response, an [`MTRContentAppObserverClusterContentAppMessageResponseParams`](../mtrcontentappobserverclustercontentappmessageresponseparams.md) parameter.
 
 
 ---

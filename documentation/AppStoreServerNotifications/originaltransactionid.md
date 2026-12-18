@@ -27,7 +27,11 @@ This value is identical to the transaction identifier ([`transactionId`](./trans
 - [type webOrderLineItemId](./weborderlineitemid.md)
   The unique identifier of subscription purchase events across devices, including subscription renewals.
 - [type previousOriginalTransactionId](./previousoriginaltransactionid.md)
-  The original transaction identifier of a subscription before migration.
+  The original transaction identifier of the subscription that this subscription replaces.
+- [type bundleTransactionId](./bundletransactionid.md)
+  The unique identifier of the transaction for the bundle that includes this product.
+- [type bundleOriginalTransactionId](./bundleoriginaltransactionid.md)
+  The transaction identifier of the original purchase of the bundle that includes this product.
 
 
 ---

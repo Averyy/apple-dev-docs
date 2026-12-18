@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Update NOC command in the Operational Credentials cluster, which updates the node operational certificates of a device.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

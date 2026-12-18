@@ -24,6 +24,7 @@ struct SubscriptionOffer
 ## Mentions
 
 - [Merchandising win-back offers in your app](../merchandising-win-back-offers-in-your-app.md)
+- [Testing a promotional offer in Xcode](../testing-a-promotional-offer-in-xcode.md)
 
 ## Overview
 

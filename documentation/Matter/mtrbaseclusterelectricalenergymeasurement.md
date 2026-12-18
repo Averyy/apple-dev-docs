@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+An interface for querying data about the electrical energy that the server imports or provides.
+
 **Availability**:
 - iOS 17.6+
 - iPadOS 17.6+
@@ -22,6 +24,10 @@ class MTRBaseClusterElectricalEnergyMeasurement
 ```objc
 @interface MTRBaseClusterElectricalEnergyMeasurement : MTRGenericBaseCluster
 ```
+
+## Overview
+
+Use this class to read the attributes of this cluster on one endpoint of a node. Create an instance with [`init(device:endpointID:queue:)`](./mtrbaseclusterelectricalenergymeasurement/init%28device,endpointid,queue%29.md), passing the [`MTRBaseDevice`](./mtrbasedevice.md) that represents the node, the ID of the endpoint, and the queue on which the framework calls your completion handlers.
 
 ## Topics
 

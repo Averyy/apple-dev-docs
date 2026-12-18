@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Reset Counts command in the Wi-Fi Network Diagnostics cluster, which resets the beacon and packet counts.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

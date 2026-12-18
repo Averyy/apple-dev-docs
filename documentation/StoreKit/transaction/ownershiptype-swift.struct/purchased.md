@@ -23,6 +23,7 @@ static let purchased: Transaction.OwnershipType
 
 ## Mentions
 
+- [Testing a volume purchase in Xcode](../../testing-a-volume-purchase-in-xcode.md)
 - [Supporting multiseat purchases in your app](../../supporting-multiseat-purchases-in-your-app.md)
 - [Testing multiseat subscriptions](../../testing-multiseat-subscriptions.md)
 

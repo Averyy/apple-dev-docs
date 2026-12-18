@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Sends a structure and receives the same structure back in the response.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -26,6 +28,11 @@ func simpleStructEchoRequest(with params: MTRUnitTestingClusterSimpleStructEchoR
 ```objc
 - (void) simpleStructEchoRequestWithParams:(MTRUnitTestingClusterSimpleStructEchoRequestParams *) params completion:(void (^)(MTRUnitTestingClusterSimpleStructResponseParams *data, NSError *error)) completion;
 ```
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTRUnitTestingClusterSimpleStructEchoRequestParams`](../mtrunittestingclustersimplestructechorequestparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the handler receives a response, an [`MTRUnitTestingClusterSimpleStructResponseParams`](../mtrunittestingclustersimplestructresponseparams.md) parameter.
 
 
 ---

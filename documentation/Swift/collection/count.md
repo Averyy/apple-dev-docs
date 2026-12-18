@@ -33,6 +33,8 @@ To check whether a collection is empty, use its `isEmpty` property instead of co
 ### Collection Implementations
 - [var count: Int](./count-34z72.md)
   The number of elements in the collection.
+### CxxRandomAccessCollection Implementations
+- [var count: Int](../../Cxx/cxxrandomaccesscollection/count.md)
 
 
 ---

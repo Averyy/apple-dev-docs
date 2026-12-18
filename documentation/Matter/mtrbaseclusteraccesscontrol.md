@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+An interface to a node’s access control list, which governs access to its endpoints and clusters.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -22,6 +24,12 @@ class MTRBaseClusterAccessControl
 ```objc
 @interface MTRBaseClusterAccessControl : MTRGenericBaseCluster
 ```
+
+## Overview
+
+The Access Control cluster exposes a data model view of a node’s access control list (ACL), which codifies the rules used to manage and enforce access control for the node’s endpoints and their associated cluster instances.
+
+Use this class to read and write the attributes of this cluster and send its commands to one endpoint of a node. Create an instance with [`init(device:endpointID:queue:)`](./mtrbaseclusteraccesscontrol/init%28device,endpointid,queue%29.md), passing the [`MTRBaseDevice`](./mtrbasedevice.md) that represents the node, the ID of the endpoint, and the queue on which the framework calls your completion handlers.
 
 ## Topics
 
@@ -81,7 +89,7 @@ class MTRBaseClusterAccessControl
 - [func readAttributeARL(with: MTRReadParams?, completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusteraccesscontrol/readattributearl%28with,completion%29.md)
 - [func readAttributeCommissioningARL(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusteraccesscontrol/readattributecommissioningarl%28completion%29.md)
 - [func reviewFabricRestrictions(with: MTRAccessControlClusterReviewFabricRestrictionsParams, completion: (MTRAccessControlClusterReviewFabricRestrictionsResponseParams?, (any Error)?) -> Void)](./mtrbaseclusteraccesscontrol/reviewfabricrestrictions%28with,completion%29.md)
-  Command ReviewFabricRestrictions
+  Requests a review of the current restrictions on the accessing fabric.
 - [func subscribeAttributeARL(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusteraccesscontrol/subscribeattributearl%28with,subscriptionestablished,reporthandler%29.md)
 - [func subscribeAttributeCommissioningARL(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusteraccesscontrol/subscribeattributecommissioningarl%28with,subscriptionestablished,reporthandler%29.md)
 ### Type Methods

@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The response that the Pause, Stop, Start, and Resume commands in the Operational State cluster return, with the resulting error state.
+
 **Availability**:
 - iOS 17.4+
 - iPadOS 17.4+
@@ -27,6 +29,7 @@ class MTROperationalStateClusterOperationalCommandResponseParams
 
 ### Initializers
 - [init(responseValue: [String : Any]) throws](./mtroperationalstateclusteroperationalcommandresponseparams/init%28responsevalue%29.md)
+  Creates an instance from a response-value dictionary.
 ### Instance Properties
 - [var commandResponseState: MTROperationalStateClusterErrorStateStruct](./mtroperationalstateclusteroperationalcommandresponseparams/commandresponsestate.md)
 

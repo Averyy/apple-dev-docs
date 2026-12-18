@@ -1,6 +1,6 @@
 # photoIDRawData(retaining:notRetaining:issuerIdentifiers:)
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Kind**: method  
 **Role**: Type Method
 

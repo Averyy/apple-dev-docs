@@ -4,7 +4,7 @@
 **Kind**: method  
 **Role**: Instance Method
 
-Command SetDefaultNTP
+Sets the default Network Time Protocol (NTP) server for the node.
 
 **Availability**:
 - iOS 18.4+
@@ -31,7 +31,12 @@ func setDefaultNTPWith(_ params: MTRTimeSynchronizationClusterSetDefaultNTPParam
 
 ## Discussion
 
-This command is used to set the DefaultNTP attribute.
+Sets the `DefaultNTP` attribute.
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTRTimeSynchronizationClusterSetDefaultNTPParams`](../mtrtimesynchronizationclustersetdefaultntpparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

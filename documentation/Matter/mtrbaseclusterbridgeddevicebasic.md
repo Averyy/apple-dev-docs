@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+An interface to basic information about a device bridged from a non-Matter technology.
+
 **Availability**:
 - iOS 16.1+ - Deprecated in 17.0
 - iPadOS 16.1+ - Deprecated in 17.0

@@ -101,10 +101,14 @@ Error messages and codes for the Advanced Commerce API.
 - [object MalformedPayloadError](./malformedpayloaderror.md)
 - [object MetadataChangeRequiresNextBillCycleError](./metadatachangerequiresnextbillcycleerror.md)
 - [object MisalignedBillingCycleError](./misalignedbillingcycleerror.md)
+- [object MigrationInvitationModeChangeNotAllowedError](./migrationinvitationmodechangenotallowederror.md)
+  An error that indicates the migration would change how the group subscription’s invitations are hosted.
 - [object MigrationNotAllowedWhenPriceIncreaseCommunicatedError](./migrationnotallowedwhenpriceincreasecommunicatederror.md)
 - [object MismatchedStorefrontError](./mismatchedstorefronterror.md)
 - [object MissingPricingConfigForStorefrontError](./missingpricingconfigforstorefronterror.md)
 - [object MissingUpdatedItemsWithPeriodChangeError](./missingupdateditemswithperiodchangeerror.md)
+- [object ModifyOfBundleItemNotAllowedError](./modifyofbundleitemnotallowederror.md)
+  An error that indicates the request modifies an individual item of a bundle.
 - [object MoreItemsThanAllowedError](./moreitemsthanallowederror.md)
 - [object MoreOffersThanAllowedError](./moreoffersthanallowederror.md)
 - [object MultipleOperationsOnSingleSKUError](./multipleoperationsonsingleskuerror.md)
@@ -163,6 +167,8 @@ Error messages and codes for the Advanced Commerce API.
 - [object ProductNotFoundError](./productnotfounderror.md)
 - [object ProductNotOwnedError](./productnotownederror.md)
 - [object ProratedOnlyLatestTransactionError](./proratedonlylatesttransactionerror.md)
+- [object ProratedPriceNotAllowedForMultiSeatSubscriptionError](./proratedpricenotallowedformultiseatsubscriptionerror.md)
+  An error that indicates the request includes a prorated price for a multiseat purchase.
 - [object RateLimitExceededError](./ratelimitexceedederror.md)
 - [object ReactivationOfBundleItemNotAllowedError](./reactivationofbundleitemnotallowederror.md)
 - [object ReactivationOfMigratedSubscriptionNotAllowedError](./reactivationofmigratedsubscriptionnotallowederror.md)

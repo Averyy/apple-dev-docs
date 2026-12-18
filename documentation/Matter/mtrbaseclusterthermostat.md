@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+An interface for configuring and controlling the functionality of a thermostat.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -23,6 +25,10 @@ class MTRBaseClusterThermostat
 @interface MTRBaseClusterThermostat : MTRGenericBaseCluster
 ```
 
+## Overview
+
+Use this class to read and write the attributes of this cluster and send its commands to one endpoint of a node. Create an instance with [`init(device:endpointID:queue:)`](./mtrbaseclusterthermostat/init%28device,endpointid,queue%29.md), passing the [`MTRBaseDevice`](./mtrbasedevice.md) that represents the node, the ID of the endpoint, and the queue on which the framework calls your completion handlers.
+
 ## Topics
 
 ### Initializers
@@ -33,8 +39,10 @@ class MTRBaseClusterThermostat
 - [func clearWeeklySchedule(completion: ((any Error)?) -> Void)](./mtrbaseclusterthermostat/clearweeklyschedule%28completion%29.md)
 - [func clearWeeklySchedule(completionHandler: ((any Error)?) -> Void)](./mtrbaseclusterthermostat/clearweeklyschedule%28completionhandler%29.md)
 - [func clearWeeklySchedule(with: MTRThermostatClusterClearWeeklyScheduleParams?, completion: ((any Error)?) -> Void)](./mtrbaseclusterthermostat/clearweeklyschedule%28with,completion%29.md)
+  Clears the weekly schedule.
 - [func clearWeeklySchedule(with: MTRThermostatClusterClearWeeklyScheduleParams?, completionHandler: ((any Error)?) -> Void)](./mtrbaseclusterthermostat/clearweeklyschedule%28with,completionhandler%29.md)
 - [func getWeeklySchedule(with: MTRThermostatClusterGetWeeklyScheduleParams, completion: (MTRThermostatClusterGetWeeklyScheduleResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterthermostat/getweeklyschedule%28with,completion%29.md)
+  Requests the weekly schedule from a thermostat.
 - [func getWeeklySchedule(with: MTRThermostatClusterGetWeeklyScheduleParams, completionHandler: (MTRThermostatClusterGetWeeklyScheduleResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterthermostat/getweeklyschedule%28with,completionhandler%29.md)
 - [func readAttributeACCapacity(completion: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusterthermostat/readattributeaccapacity%28completion%29.md)
 - [func readAttributeACCapacity(completionHandler: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusterthermostat/readattributeaccapacity%28completionhandler%29.md)
@@ -145,8 +153,10 @@ class MTRBaseClusterThermostat
 - [func readAttributeUnoccupiedSetbackMin(completion: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusterthermostat/readattributeunoccupiedsetbackmin%28completion%29.md)
 - [func readAttributeUnoccupiedSetbackMin(completionHandler: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusterthermostat/readattributeunoccupiedsetbackmin%28completionhandler%29.md)
 - [func setWeeklyScheduleWith(MTRThermostatClusterSetWeeklyScheduleParams, completion: ((any Error)?) -> Void)](./mtrbaseclusterthermostat/setweeklyschedulewith%28_,completion%29.md)
+  Updates the thermostat weekly setpoint schedule from a management system.
 - [func setWeeklyScheduleWith(MTRThermostatClusterSetWeeklyScheduleParams, completionHandler: ((any Error)?) -> Void)](./mtrbaseclusterthermostat/setweeklyschedulewith%28_,completionhandler%29.md)
 - [func setpointRaiseLower(with: MTRThermostatClusterSetpointRaiseLowerParams, completion: ((any Error)?) -> Void)](./mtrbaseclusterthermostat/setpointraiselower%28with,completion%29.md)
+  Raises or lowers a setpoint by a relative amount.
 - [func setpointRaiseLower(with: MTRThermostatClusterSetpointRaiseLowerParams, completionHandler: ((any Error)?) -> Void)](./mtrbaseclusterthermostat/setpointraiselower%28with,completionhandler%29.md)
 - [func subscribeAttributeACCapacity(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusterthermostat/subscribeattributeaccapacity%28with,subscriptionestablished,reporthandler%29.md)
 - [func subscribeAttributeACCapacity(withMinInterval: NSNumber, maxInterval: NSNumber, params: MTRSubscribeParams?, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusterthermostat/subscribeattributeaccapacity%28withmininterval,maxinterval,params,subscriptionestablished,reporthandler%29.md)
@@ -365,7 +375,7 @@ class MTRBaseClusterThermostat
 - [func writeAttributeUnoccupiedSetback(withValue: NSNumber?, params: MTRWriteParams?, completion: ((any Error)?) -> Void)](./mtrbaseclusterthermostat/writeattributeunoccupiedsetback%28withvalue,params,completion%29.md)
 - [func writeAttributeUnoccupiedSetback(withValue: NSNumber?, params: MTRWriteParams?, completionHandler: ((any Error)?) -> Void)](./mtrbaseclusterthermostat/writeattributeunoccupiedsetback%28withvalue,params,completionhandler%29.md)
 - [func atomicRequest(with: MTRThermostatClusterAtomicRequestParams, completion: (MTRThermostatClusterAtomicResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterthermostat/atomicrequest%28with,completion%29.md)
-  Command AtomicRequest
+  Begins, commits, or cancels an atomic write.
 - [func readAttributeActivePresetHandle(completion: (Data?, (any Error)?) -> Void)](./mtrbaseclusterthermostat/readattributeactivepresethandle%28completion%29.md)
 - [func readAttributeActiveScheduleHandle(completion: (Data?, (any Error)?) -> Void)](./mtrbaseclusterthermostat/readattributeactiveschedulehandle%28completion%29.md)
 - [func readAttributeNumberOfPresets(completion: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusterthermostat/readattributenumberofpresets%28completion%29.md)
@@ -378,9 +388,9 @@ class MTRBaseClusterThermostat
 - [func readAttributeSchedules(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterthermostat/readattributeschedules%28completion%29.md)
 - [func readAttributeSetpointHoldExpiryTimestamp(completion: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusterthermostat/readattributesetpointholdexpirytimestamp%28completion%29.md)
 - [func setActivePresetRequestWith(MTRThermostatClusterSetActivePresetRequestParams, completion: ((any Error)?) -> Void)](./mtrbaseclusterthermostat/setactivepresetrequestwith%28_,completion%29.md)
-  Command SetActivePresetRequest
+  Sets the active preset to the preset you provide.
 - [func setActiveScheduleRequestWith(MTRThermostatClusterSetActiveScheduleRequestParams, completion: ((any Error)?) -> Void)](./mtrbaseclusterthermostat/setactiveschedulerequestwith%28_,completion%29.md)
-  Command SetActiveScheduleRequest
+  Sets the active schedule to the schedule you provide.
 - [func subscribeAttributeActivePresetHandle(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: (Data?, (any Error)?) -> Void)](./mtrbaseclusterthermostat/subscribeattributeactivepresethandle%28with,subscriptionestablished,reporthandler%29.md)
 - [func subscribeAttributeActiveScheduleHandle(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: (Data?, (any Error)?) -> Void)](./mtrbaseclusterthermostat/subscribeattributeactiveschedulehandle%28with,subscriptionestablished,reporthandler%29.md)
 - [func subscribeAttributeNumberOfPresets(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusterthermostat/subscribeattributenumberofpresets%28with,subscriptionestablished,reporthandler%29.md)

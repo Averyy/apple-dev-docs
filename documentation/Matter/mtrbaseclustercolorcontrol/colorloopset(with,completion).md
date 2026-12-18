@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Starts, stops, or configures a color loop that cycles the light through its range of hues.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -26,6 +28,11 @@ func colorLoopSet(with params: MTRColorControlClusterColorLoopSetParams) async t
 ```objc
 - (void) colorLoopSetWithParams:(MTRColorControlClusterColorLoopSetParams *) params completion:(MTRStatusCompletion) completion;
 ```
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTRColorControlClusterColorLoopSetParams`](../mtrcolorcontrolclustercolorloopsetparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

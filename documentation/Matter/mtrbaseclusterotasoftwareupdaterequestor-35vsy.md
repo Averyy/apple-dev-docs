@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+An interface for reading the attributes of, and sending commands to, a node that acts as an over-the-air (OTA) software update requestor.
+
 **Availability**:
 - iOS 16.1+ - Deprecated in 16.4
 - iPadOS 16.1+ - Deprecated in 16.4

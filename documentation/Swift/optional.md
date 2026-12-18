@@ -248,6 +248,7 @@ Unconditionally unwrapping a `nil` instance with `!` triggers a runtime error.
 - [TableColumnContent](../SwiftUI/tablecolumncontent.md)
 - [TableRowContent](../SwiftUI/tablerowcontent.md)
 - [ToolbarContent](../SwiftUI/toolbarcontent.md)
+- [UnsafeCxxInputIterator](../Cxx/unsafecxxinputiterator.md)
 - [View](../SwiftUI/view.md)
 
 

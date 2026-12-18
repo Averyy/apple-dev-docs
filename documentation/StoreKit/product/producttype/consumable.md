@@ -30,6 +30,10 @@ static let consumable: Product.ProductType
   A non-renewing subscription.
 - [static let autoRenewable: Product.ProductType](./autorenewable.md)
   An auto-renewable subscription.
+- [static let subscriptionBundle: Product.ProductType](./subscriptionbundle.md)
+  A single product that groups auto-renewable subscriptions from one or more apps.
+- [static let subscriptionSuite: Product.ProductType](./subscriptionsuite.md)
+  A subscription that a customer can use across several of your apps.
 
 
 ---

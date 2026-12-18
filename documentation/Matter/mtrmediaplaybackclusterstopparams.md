@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Stop command in the Media Playback cluster, which stops media.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -22,6 +24,10 @@ class MTRMediaPlaybackClusterStopParams
 ```objc
 @interface MTRMediaPlaybackClusterStopParams : NSObject
 ```
+
+## Overview
+
+Pass an instance of this type to the [`stop(with:completion:)`](./mtrbaseclustermediaplayback/stop%28with,completion%29.md) method.
 
 ## Topics
 

@@ -4,7 +4,7 @@
 **Kind**: method  
 **Role**: Instance Method
 
-Command PowerAdjustRequest
+Requests an adjustment to the appliance’s power consumption for a set duration.
 
 **Availability**:
 - iOS 18.4+
@@ -29,9 +29,10 @@ func powerAdjustRequest(with params: MTRDeviceEnergyManagementClusterPowerAdjust
 - (void) powerAdjustRequestWithParams:(MTRDeviceEnergyManagementClusterPowerAdjustRequestParams *) params completion:(MTRStatusCompletion) completion;
 ```
 
-## Discussion
+## Parameters
 
-Allows a client to request an adjustment in the power consumption of an ESA for a specified duration.
+- `params`: The parameters of the command, as an [`MTRDeviceEnergyManagementClusterPowerAdjustRequestParams`](../mtrdeviceenergymanagementclusterpoweradjustrequestparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

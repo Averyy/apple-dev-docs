@@ -21,6 +21,10 @@ A promotional offer for an auto-renewable subscription.
 static let promotional: Transaction.OfferType
 ```
 
+## Mentions
+
+- [Testing a promotional offer in Xcode](../../testing-a-promotional-offer-in-xcode.md)
+
 ## Discussion
 
 For more information about promotional offers, see [Set up promotional offers for auto-renewable subscriptions](https://developer.apple.com/help/app-store-connect/manage-subscriptions/set-up-promotional-offers-for-auto-renewable-subscriptions).

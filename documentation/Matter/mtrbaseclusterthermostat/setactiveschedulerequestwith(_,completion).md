@@ -4,7 +4,7 @@
 **Kind**: method  
 **Role**: Instance Method
 
-Command SetActiveScheduleRequest
+Sets the active schedule to the schedule you provide.
 
 **Availability**:
 - iOS 18.4+
@@ -29,9 +29,10 @@ func setActiveScheduleRequestWith(_ params: MTRThermostatClusterSetActiveSchedul
 - (void) setActiveScheduleRequestWithParams:(MTRThermostatClusterSetActiveScheduleRequestParams *) params completion:(MTRStatusCompletion) completion;
 ```
 
-## Discussion
+## Parameters
 
-This command will set the active schedule to the provided schedule handle.
+- `params`: The parameters of the command, as an [`MTRThermostatClusterSetActiveScheduleRequestParams`](../mtrthermostatclustersetactiveschedulerequestparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Key Set Read command in the Group Key Management cluster, which reads the group key set with a given ID.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

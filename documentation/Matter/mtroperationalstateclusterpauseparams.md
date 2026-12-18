@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Pause command in the Operational State cluster, which pauses the operation of a device.
+
 **Availability**:
 - iOS 17.4+
 - iPadOS 17.4+
@@ -22,6 +24,10 @@ class MTROperationalStateClusterPauseParams
 ```objc
 @interface MTROperationalStateClusterPauseParams : NSObject
 ```
+
+## Overview
+
+Pass an instance of this type to the [`pause(with:completion:)`](./mtrbaseclusteroperationalstate/pause%28with,completion%29.md) method.
 
 ## Topics
 

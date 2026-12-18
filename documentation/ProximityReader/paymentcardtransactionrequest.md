@@ -1,6 +1,6 @@
 # PaymentCardTransactionRequest
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Kind**: struct  
 **Role**: Structure
 
@@ -64,7 +64,7 @@ Create a `PaymentCardTransactionRequest` to specify the amount of a purchase or 
 
 ## See Also
 
-### Payment requests
+### Requesting payments
 - [struct PaymentCardVerificationRequest](./paymentcardverificationrequest.md)
   A request to verify details for a contactless payment card.
 - [struct PaymentCardReadResult](./paymentcardreadresult.md)

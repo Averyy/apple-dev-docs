@@ -4,7 +4,7 @@
 **Kind**: method  
 **Role**: Instance Method
 
-Command PresentMessagesRequest
+Appends a message to the list of messages the device presents.
 
 **Availability**:
 - iOS 18.4+
@@ -31,7 +31,12 @@ func presentRequest(with params: MTRMessagesClusterPresentMessagesRequestParams)
 
 ## Discussion
 
-Upon receipt, this SHALL cause the message in the passed fields to be appended to the Messages attribute.
+The server appends the message in the passed properties to the `Messages` attribute.
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTRMessagesClusterPresentMessagesRequestParams`](../mtrmessagesclusterpresentmessagesrequestparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

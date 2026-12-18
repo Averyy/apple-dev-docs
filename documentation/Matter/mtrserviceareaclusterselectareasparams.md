@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Select Areas command in the Service Area cluster, which selects the areas where a device operates.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+

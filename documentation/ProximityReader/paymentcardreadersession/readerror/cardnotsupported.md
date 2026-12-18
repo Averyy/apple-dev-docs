@@ -1,6 +1,6 @@
 # PaymentCardReaderSession.ReadError.cardNotSupported
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Kind**: case  
 **Role**: Case
 

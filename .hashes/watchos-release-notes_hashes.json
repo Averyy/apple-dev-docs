@@ -2,7 +2,7 @@
   "hashes": {
     "https://developer.apple.com/documentation/watchos-release-notes": {
       "file_path": "documentation/watchos-release-notes/watchos-release-notes.md",
-      "hash": "2092b88f00e04471aaa778a2bbc22d9bf4f2a28673c1e811403c547eff4fa2c8"
+      "hash": "41da365dabe9d0c5a2e559eafd45d085b61d0707c0e48057b799f45044704d7e"
     },
     "https://developer.apple.com/documentation/watchos-release-notes/watchos-10-release-notes": {
       "file_path": "documentation/watchos-release-notes/watchos-10-release-notes.md",
@@ -90,15 +90,19 @@
     },
     "https://developer.apple.com/documentation/watchos-release-notes/watchos-27-release-notes": {
       "file_path": "documentation/watchos-release-notes/watchos-27-release-notes.md",
-      "hash": "26387f409c6229938926f61aa724509f1b0a7c775488f4abed197e3108f14bfb"
+      "hash": "0f5e78f6561c45718d9f57c451573417ba74b0a5525d57f1cc4e792e844e83f0"
     },
     "https://developer.apple.com/documentation/watchos-release-notes/watchos-27_2-release-notes": {
       "file_path": "documentation/watchos-release-notes/watchos-27_2-release-notes.md",
-      "hash": "dfc40fc979cd8bc56715c416f2af64d7cd6ed5c41bb942cdd95b54918e298ebd"
+      "hash": "f29a80afdc4733ffa2674b89ca2fc562daaad51a768e085f91a74751479ad635"
     },
     "https://developer.apple.com/documentation/watchos-release-notes/watchos-27_3-release-notes": {
       "file_path": "documentation/watchos-release-notes/watchos-27_3-release-notes.md",
-      "hash": "040857c15be45d1c3bf829cf75daa89419fd593e5f8e5726e5c879c6756c71c3"
+      "hash": "845765460d24de47355397caa68d4971db8492140444a7134675517b7b4f3ef4"
+    },
+    "https://developer.apple.com/documentation/watchos-release-notes/watchos-27_4-release-notes": {
+      "file_path": "documentation/watchos-release-notes/watchos-27_4-release-notes.md",
+      "hash": "3e746214c1740e3050e091f415f525d96ea7794b1ebbbe724579c05bcd630998"
     },
     "https://developer.apple.com/documentation/watchos-release-notes/watchos-5-release-notes": {
       "file_path": "documentation/watchos-release-notes/watchos-5-release-notes.md",
@@ -118,7 +122,7 @@
     },
     "https://developer.apple.com/documentation/watchos-release-notes/watchos-6-release-notes": {
       "file_path": "documentation/watchos-release-notes/watchos-6-release-notes.md",
-      "hash": "78aab630b27dfeaf05cc74e6b0941a3977a8ff75dbab4b7b793f517412503b72"
+      "hash": "fcfb3f57eb6bd4217d2feb3ac729c7d3cf2ed5ac68533154a6ec320e5d5f15a2"
     },
     "https://developer.apple.com/documentation/watchos-release-notes/watchos-6_1-release-notes": {
       "file_path": "documentation/watchos-release-notes/watchos-6_1-release-notes.md",
@@ -174,7 +178,7 @@
     },
     "https://developer.apple.com/documentation/watchos-release-notes/watchos-8-release-notes": {
       "file_path": "documentation/watchos-release-notes/watchos-8-release-notes.md",
-      "hash": "dbb165e731e4f0b1e7f551551a6483ebd61c5e80ad9c884f241182bb85ee2975"
+      "hash": "ebc8adf15730ed058e42b29e906ecdcfb8847c5c1cc7973149a59c400ec2a870"
     },
     "https://developer.apple.com/documentation/watchos-release-notes/watchos-8_1-release-notes": {
       "file_path": "documentation/watchos-release-notes/watchos-8_1-release-notes.md",
@@ -202,7 +206,7 @@
     },
     "https://developer.apple.com/documentation/watchos-release-notes/watchos-9-release-notes": {
       "file_path": "documentation/watchos-release-notes/watchos-9-release-notes.md",
-      "hash": "84cc0f14a1bc6ff5077d1c8216025f7bacf8c850c65f82de6ac10ca4356bb6d1"
+      "hash": "969f2236c0232e92f09b0618df8061066d3b05c11156d2cb1c1a8c56b275de49"
     },
     "https://developer.apple.com/documentation/watchos-release-notes/watchos-9_1-release-notes": {
       "file_path": "documentation/watchos-release-notes/watchos-9_1-release-notes.md",
@@ -230,7 +234,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/watchos-release-notes.json": {
       "file_path": "documentation/watchos-release-notes/watchos-release-notes.md",
-      "hash": "2092b88f00e04471aaa778a2bbc22d9bf4f2a28673c1e811403c547eff4fa2c8"
+      "hash": "41da365dabe9d0c5a2e559eafd45d085b61d0707c0e48057b799f45044704d7e"
     },
     "https://developer.apple.com/tutorials/data/documentation/watchos-release-notes/watchos-10-release-notes.json": {
       "file_path": "documentation/watchos-release-notes/watchos-10-release-notes.md",
@@ -318,15 +322,19 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/watchos-release-notes/watchos-27-release-notes.json": {
       "file_path": "documentation/watchos-release-notes/watchos-27-release-notes.md",
-      "hash": "26387f409c6229938926f61aa724509f1b0a7c775488f4abed197e3108f14bfb"
+      "hash": "0f5e78f6561c45718d9f57c451573417ba74b0a5525d57f1cc4e792e844e83f0"
     },
     "https://developer.apple.com/tutorials/data/documentation/watchos-release-notes/watchos-27_2-release-notes.json": {
       "file_path": "documentation/watchos-release-notes/watchos-27_2-release-notes.md",
-      "hash": "dfc40fc979cd8bc56715c416f2af64d7cd6ed5c41bb942cdd95b54918e298ebd"
+      "hash": "f29a80afdc4733ffa2674b89ca2fc562daaad51a768e085f91a74751479ad635"
     },
     "https://developer.apple.com/tutorials/data/documentation/watchos-release-notes/watchos-27_3-release-notes.json": {
       "file_path": "documentation/watchos-release-notes/watchos-27_3-release-notes.md",
-      "hash": "040857c15be45d1c3bf829cf75daa89419fd593e5f8e5726e5c879c6756c71c3"
+      "hash": "845765460d24de47355397caa68d4971db8492140444a7134675517b7b4f3ef4"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/watchos-release-notes/watchos-27_4-release-notes.json": {
+      "file_path": "documentation/watchos-release-notes/watchos-27_4-release-notes.md",
+      "hash": "3e746214c1740e3050e091f415f525d96ea7794b1ebbbe724579c05bcd630998"
     },
     "https://developer.apple.com/tutorials/data/documentation/watchos-release-notes/watchos-5-release-notes.json": {
       "file_path": "documentation/watchos-release-notes/watchos-5-release-notes.md",
@@ -346,7 +354,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/watchos-release-notes/watchos-6-release-notes.json": {
       "file_path": "documentation/watchos-release-notes/watchos-6-release-notes.md",
-      "hash": "78aab630b27dfeaf05cc74e6b0941a3977a8ff75dbab4b7b793f517412503b72"
+      "hash": "fcfb3f57eb6bd4217d2feb3ac729c7d3cf2ed5ac68533154a6ec320e5d5f15a2"
     },
     "https://developer.apple.com/tutorials/data/documentation/watchos-release-notes/watchos-6_1-release-notes.json": {
       "file_path": "documentation/watchos-release-notes/watchos-6_1-release-notes.md",
@@ -402,7 +410,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/watchos-release-notes/watchos-8-release-notes.json": {
       "file_path": "documentation/watchos-release-notes/watchos-8-release-notes.md",
-      "hash": "dbb165e731e4f0b1e7f551551a6483ebd61c5e80ad9c884f241182bb85ee2975"
+      "hash": "ebc8adf15730ed058e42b29e906ecdcfb8847c5c1cc7973149a59c400ec2a870"
     },
     "https://developer.apple.com/tutorials/data/documentation/watchos-release-notes/watchos-8_1-release-notes.json": {
       "file_path": "documentation/watchos-release-notes/watchos-8_1-release-notes.md",
@@ -430,7 +438,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/watchos-release-notes/watchos-9-release-notes.json": {
       "file_path": "documentation/watchos-release-notes/watchos-9-release-notes.md",
-      "hash": "84cc0f14a1bc6ff5077d1c8216025f7bacf8c850c65f82de6ac10ca4356bb6d1"
+      "hash": "969f2236c0232e92f09b0618df8061066d3b05c11156d2cb1c1a8c56b275de49"
     },
     "https://developer.apple.com/tutorials/data/documentation/watchos-release-notes/watchos-9_1-release-notes.json": {
       "file_path": "documentation/watchos-release-notes/watchos-9_1-release-notes.md",
@@ -458,9 +466,12 @@
     }
   },
   "metadata": {
+    "gone_links": [
+      "https://developer.apple.com/documentation/Xcode-Release-Notes/xcode-27_4-release-notes"
+    ],
     "render": {
       "version": 4
     },
-    "total_pages": 114
+    "total_pages": 116
   }
 }

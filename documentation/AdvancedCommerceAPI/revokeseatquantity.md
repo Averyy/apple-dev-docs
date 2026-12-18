@@ -26,8 +26,6 @@ int32 revokeSeatQuantity
 
 ## Discussion
 
-> ❗ **Important**: Multiseat purchases are only available in the sandbox environment.
-
 Include `revokeSeatQuantity` in a [`SubscriptionRevokeRequest`](./subscriptionrevokerequest.md) to revoke some of a subscription’s seats rather than the entire subscription. Omit it to revoke the entire subscription, including claimed seats. When you revoke seats, the App Store sends a `REFUND` notification with a subtype of `SEATS`. For more information, see [`subtype`](../AppStoreServerNotifications/subtype.md).
 
 You can revoke only unclaimed seats, which are seats that no member occupies. The value needs to be a positive number that doesn’t exceed the subscription’s number of unclaimed seats. The App Store revokes seats from the least expensive tier first.

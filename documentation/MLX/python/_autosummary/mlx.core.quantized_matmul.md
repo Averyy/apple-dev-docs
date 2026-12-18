@@ -7,7 +7,7 @@ url: https://ml-explore.github.io/mlx/build/html/python/_autosummary/mlx.core.qu
 # mlx.core.quantized_matmul
 
 ```python
-quantized_matmul(x: array, w: array, /, scales: array, biases: array | None = None, transpose: bool = True, group_size: int | None = None, bits: int | None = None, mode: str = 'affine', *, stream: StreamOrDevice = None) → array
+quantized_matmul(x: array, w: array, /, scales: array, biases: array | None = None, transpose: bool = True, group_size: int | None = None, bits: int | None = None, mode: str = 'affine', global_scale: array | None = None, *, stream: StreamOrDevice = None) → array
 ```
 
 Perform the matrix multiplication with the quantized matrix `w`. The
@@ -32,6 +32,8 @@ scale and bias. See supported values and defaults in the
 `w` in the quantized array. See supported values and defaults in the
 [table of quantization modes](mlx.core.quantize.md#quantize-modes). Default: `None`.
 - **mode** ([str](https://docs.python.org/3/builtins/stdtypes.html#str), *optional*) – The quantization mode. Default: `"affine"`.
+- **global_scale** ([array](mlx.core.array.md#mlx.core.array), *optional*) – The per-input float32 scale used for
+`nvfp4` quantization of `w`. Default: `None`.
 
 **Returns:**
 : The result of the multiplication of `x` with `w`.

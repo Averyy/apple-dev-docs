@@ -31,6 +31,10 @@ object JWSRenewalInfoDecodedPayload
 - `appTransactionId` (appTransactionId): The unique identifier of the app download transaction.
 - `autoRenewProductId` (autoRenewProductId): The product identifier of the product that renews at the next billing period.
 - `autoRenewStatus` (autoRenewStatus): The renewal status of the auto-renewable subscription.
+- `bundleOriginalTransactionId` (bundleOriginalTransactionId): The transaction identifier of the original purchase of the bundle that includes this product.
+- `bundleProductId` (bundleProductId): The product identifier of the bundle that includes this product.
+- `bundleSubscriptionGroupIdentifier` (bundleSubscriptionGroupIdentifier): The subscription group identifier of the bundle that includes this product.
+- `bundleTransactionId` (bundleTransactionId): The unique identifier of the transaction for the bundle that includes this product.
 - `currency` (currency): The currency code for the `renewalPrice` of the subscription.
 - `commitmentInfo` (RenewalCommitmentInfo): Information about the renewal of the commitment, such as whether it renews and its renewal price, for a monthly subscription with a 12-month commitment.
 - `eligibleWinBackOfferIds` (eligibleWinBackOfferIds): The list of win-back offer IDs that the customer is eligible for.
@@ -38,6 +42,7 @@ object JWSRenewalInfoDecodedPayload
 - `expirationIntent` (expirationIntent): The reason the subscription expired.
 - `gracePeriodExpiresDate` (gracePeriodExpiresDate): The time when the Billing Grace Period for subscription renewals expires.
 - `isInBillingRetryPeriod` (isInBillingRetryPeriod): The Boolean value that indicates whether the App Store is attempting to automatically renew the expired subscription.
+- `willUnbundle` (willUnbundle): A Boolean value that indicates whether the subscription leaves the bundle at the next renewal and renews as a standalone subscription.
 - `multiSeatInfo` (RenewalMultiSeatInfo): Information about the seats in the next renewal. This field is present only if the subscription renews as a multiseat purchase.
 - `offerDiscountType` (offerDiscountType): The payment mode of the discount offer.
 - `offerIdentifier` (offerIdentifier): The offer code or the promotional offer identifier.

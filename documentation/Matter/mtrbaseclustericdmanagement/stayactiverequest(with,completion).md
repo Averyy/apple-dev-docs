@@ -4,7 +4,7 @@
 **Kind**: method  
 **Role**: Instance Method
 
-Command StayActiveRequest
+Requests that the server stay in active mode for at least a given duration.
 
 **Availability**:
 - iOS 18.4+
@@ -31,7 +31,12 @@ func stayActiveRequest(with params: MTRICDManagementClusterStayActiveRequestPara
 
 ## Discussion
 
-This command allows a client to request that the server stays in active mode for at least a given time duration (in milliseconds) from when this command is received.
+The duration is in milliseconds, measured from when the server receives the command.
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTRICDManagementClusterStayActiveRequestParams`](../mtricdmanagementclusterstayactiverequestparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the handler receives a response, an [`MTRICDManagementClusterStayActiveResponseParams`](../mtricdmanagementclusterstayactiveresponseparams.md) parameter.
 
 
 ---

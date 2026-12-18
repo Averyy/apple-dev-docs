@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Sets the lift position of the covering to an absolute value.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -26,6 +28,15 @@ func goToLiftValue(with params: MTRWindowCoveringClusterGoToLiftValueParams) asy
 ```objc
 - (void) goToLiftValueWithParams:(MTRWindowCoveringClusterGoToLiftValueParams *) params completion:(MTRStatusCompletion) completion;
 ```
+
+## Discussion
+
+The command moves the covering to an absolute lift position.
+
+## Parameters
+
+- `params`: An [`MTRWindowCoveringClusterGoToLiftValueParams`](../mtrwindowcoveringclustergotoliftvalueparams.md) object that contains the command’s parameters, including the target lift value.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

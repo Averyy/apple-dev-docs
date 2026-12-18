@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+An interface for configuring the units that a node uses to convey measurable values.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -22,6 +24,12 @@ class MTRBaseClusterUnitLocalization
 ```objc
 @interface MTRBaseClusterUnitLocalization : MTRGenericBaseCluster
 ```
+
+## Overview
+
+Nodes can operate in any region of the world. These regions can have differing preferences for the units in which to convey values in communication to a person. As such, nodes that visually or audibly convey measurable values to people need a mechanism that lets people configure them to use their preferred unit.
+
+Use this class to read and write the attributes of this cluster on one endpoint of a node. Create an instance with [`init(device:endpointID:queue:)`](./mtrbaseclusterunitlocalization/init%28device,endpointid,queue%29.md), passing the [`MTRBaseDevice`](./mtrbasedevice.md) that represents the node, the ID of the endpoint, and the queue on which the framework calls your completion handlers.
 
 ## Topics
 

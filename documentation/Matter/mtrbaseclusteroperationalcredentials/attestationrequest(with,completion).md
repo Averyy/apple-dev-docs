@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Asks the node for its attestation information, signed over the nonce that you provide.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -26,6 +28,11 @@ func attestationRequest(with params: MTROperationalCredentialsClusterAttestation
 ```objc
 - (void) attestationRequestWithParams:(MTROperationalCredentialsClusterAttestationRequestParams *) params completion:(void (^)(MTROperationalCredentialsClusterAttestationResponseParams *data, NSError *error)) completion;
 ```
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTROperationalCredentialsClusterAttestationRequestParams`](../mtroperationalcredentialsclusterattestationrequestparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the handler receives a response, an [`MTROperationalCredentialsClusterAttestationResponseParams`](../mtroperationalcredentialsclusterattestationresponseparams.md) parameter.
 
 
 ---

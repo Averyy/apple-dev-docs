@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+An interface for configuring the date and time format that a node uses to convey time information.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -22,6 +24,12 @@ class MTRBaseClusterTimeFormatLocalization
 ```objc
 @interface MTRBaseClusterTimeFormatLocalization : MTRGenericBaseCluster
 ```
+
+## Overview
+
+Nodes can operate in any region of the world. These regions can have differing preferences for how to convey dates and times. As such, nodes that visually or audibly convey time information need a mechanism that lets people configure them to use their preferred format.
+
+Use this class to read and write the attributes of this cluster on one endpoint of a node. Create an instance with [`init(device:endpointID:queue:)`](./mtrbaseclustertimeformatlocalization/init%28device,endpointid,queue%29.md), passing the [`MTRBaseDevice`](./mtrbasedevice.md) that represents the node, the ID of the endpoint, and the queue on which the framework calls your completion handlers.
 
 ## Topics
 

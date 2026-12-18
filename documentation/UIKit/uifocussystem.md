@@ -31,6 +31,10 @@ Use a [`UIFocusSystem`](./uifocussystem.md) object to obtain the focus-related s
 ## Topics
 
 ### Getting a focus system object
+- [class func focusSystem(for: any UIFocusEnvironment) -> UIFocusSystem?](./uifocussystem/focussystem%28for%29-5htbd.md)
+  Retrieves the focus system for the specified environment.
+- [class func focusSystem(for: any UIFocusEnvironment) -> UIFocusSystem?](./uifocussystem/focussystem%28for%29-7tm2f.md)
+  Retrieves the focus system for the specified environment.
 - [init?(for: any UIFocusEnvironment)](./uifocussystem/init%28for%29.md)
   Retrieves a focus system object that contains the state information for the specified object.
 ### Getting the currently focused item
@@ -58,9 +62,6 @@ Use a [`UIFocusSystem`](./uifocussystem.md) object to obtain the focus-related s
 - [UIFocusSystem.MovementDidFailMessage](./uifocussystem/movementdidfailmessage.md)
 ### Initializers
 - [init?(forEnvironment: any UIFocusEnvironment)](./uifocussystem/init%28forenvironment%29.md)
-### Type Methods
-- [class func focusSystem(for: any UIFocusEnvironment) -> UIFocusSystem?](./uifocussystem/focussystem%28for%29-5htbd.md)
-- [class func focusSystem(for: any UIFocusEnvironment) -> UIFocusSystem?](./uifocussystem/focussystem%28for%29-7tm2f.md)
 ### Checking the ancestry of the environment
 - [+ environment:containsEnvironment:](./uifocussystem/environment_containsenvironment_.md)
   Returns a Boolean value that indicates whether one focus environment is contained by another.

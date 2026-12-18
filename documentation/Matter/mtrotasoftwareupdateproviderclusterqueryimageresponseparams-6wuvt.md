@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The response that the Query Image command in the OTA Software Update Provider cluster returns, with an update status and image details.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -27,6 +29,7 @@ class MTROTASoftwareUpdateProviderClusterQueryImageResponseParams
 
 ### Initializers
 - [init(responseValue: [String : Any]) throws](./mtrotasoftwareupdateproviderclusterqueryimageresponseparams-6wuvt/init%28responsevalue%29.md)
+  Creates an instance from a response-value dictionary.
 ### Instance Properties
 - [var delayedActionTime: NSNumber?](./mtrotasoftwareupdateproviderclusterqueryimageresponseparams-6wuvt/delayedactiontime.md)
 - [var imageURI: String?](./mtrotasoftwareupdateproviderclusterqueryimageresponseparams-6wuvt/imageuri.md)

@@ -4,7 +4,7 @@
 **Kind**: method  
 **Role**: Instance Method
 
-Command CancelBoost
+Cancels an ongoing boost operation.
 
 **Availability**:
 - iOS 18.4+
@@ -29,9 +29,10 @@ func cancelBoost(with params: MTRWaterHeaterManagementClusterCancelBoostParams?)
 - (void) cancelBoostWithParams:(MTRWaterHeaterManagementClusterCancelBoostParams *) params completion:(MTRStatusCompletion) completion;
 ```
 
-## Discussion
+## Parameters
 
-Allows a client to cancel an ongoing Boost operation.
+- `params`: The parameters of the command, as an [`MTRWaterHeaterManagementClusterCancelBoostParams`](../mtrwaterheatermanagementclustercancelboostparams.md) object. Pass `nil` if the command doesn’t require any properties from the parameter type.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

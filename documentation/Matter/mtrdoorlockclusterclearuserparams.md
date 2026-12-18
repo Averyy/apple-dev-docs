@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Clear User command in the Door Lock cluster, which clears one or all users.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

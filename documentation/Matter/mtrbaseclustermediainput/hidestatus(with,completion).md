@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Hides the input list from the screen.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -26,6 +28,11 @@ func hideStatus(with params: MTRMediaInputClusterHideInputStatusParams?) async t
 ```objc
 - (void) hideInputStatusWithParams:(MTRMediaInputClusterHideInputStatusParams *) params completion:(MTRStatusCompletion) completion;
 ```
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTRMediaInputClusterHideInputStatusParams`](../mtrmediainputclusterhideinputstatusparams.md) object. Pass `nil` if the command doesn’t require any properties from the parameter type.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

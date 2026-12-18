@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Type Method
 
+Returns a shared device controller proxy for the controller object over an XPC connection.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -22,6 +24,15 @@ class func sharedController(withID controllerID: (any NSCopying)?, xpcConnect xp
 ```objc
 + (MTRDeviceController *) sharedControllerWithID:(id<NSCopying>) controllerID xpcConnectBlock:(MTRXPCConnectBlock) xpcConnectBlock;
 ```
+
+## Return Value
+
+A proxy for the shared device controller.
+
+## Parameters
+
+- `controllerID`: An implementation-specific ID, in case multiple shared device controllers are available over an XPC connection.
+- `xpcConnectBlock`: A handler that connects to an XPC listener that serves the shared device controllers in an implementation-specific way.
 
 
 ---

@@ -21,6 +21,12 @@ The Apple In-App Purchase product type.
 let type: Product.ProductType
 ```
 
+## Mentions
+
+- [Merchandising subscription bundles in your app](../merchandising-bundles.md)
+- [Testing a subscription bundle or suite in Xcode](../testing-a-subscription-bundle-or-suite-in-xcode.md)
+- [Merchandising subscription suites in your app](../merchandising-suites.md)
+
 ## See Also
 
 ### Getting product identifiers and type

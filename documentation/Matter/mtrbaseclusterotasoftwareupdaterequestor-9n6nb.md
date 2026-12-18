@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+An interface for reading the attributes of, and sending commands to, a node that acts as an over-the-air (OTA) software update requestor.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -23,6 +25,10 @@ class MTRBaseClusterOTASoftwareUpdateRequestor
 @interface MTRBaseClusterOTASoftwareUpdateRequestor : MTRGenericBaseCluster
 ```
 
+## Overview
+
+Use this class to read and write the attributes of this cluster and send its commands to one endpoint of a node. Create an instance with [`init(device:endpointID:queue:)`](./mtrbaseclusterotasoftwareupdaterequestor-9n6nb/init%28device,endpointid,queue%29.md), passing the [`MTRBaseDevice`](./mtrbasedevice.md) that represents the node, the ID of the endpoint, and the queue on which the framework calls your completion handlers.
+
 ## Topics
 
 ### Initializers
@@ -30,6 +36,7 @@ class MTRBaseClusterOTASoftwareUpdateRequestor
   For all instance methods (reads, writes, commands) that take a completion, the completion will be called on the provided queue.
 ### Instance Methods
 - [func announceOTAProvider(with: MTROTASoftwareUpdateRequestorClusterAnnounceOTAProviderParams, completion: ((any Error)?) -> Void)](./mtrbaseclusterotasoftwareupdaterequestor-9n6nb/announceotaprovider%28with,completion%29.md)
+  Announces the presence of a particular over-the-air (OTA) provider.
 - [func readAttributeAcceptedCommandList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterotasoftwareupdaterequestor-9n6nb/readattributeacceptedcommandlist%28completion%29.md)
 - [func readAttributeAttributeList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterotasoftwareupdaterequestor-9n6nb/readattributeattributelist%28completion%29.md)
 - [func readAttributeClusterRevision(completion: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusterotasoftwareupdaterequestor-9n6nb/readattributeclusterrevision%28completion%29.md)

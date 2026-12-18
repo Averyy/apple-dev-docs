@@ -21,7 +21,9 @@ url: https://ml-explore.github.io/mlx/build/html/python/fft.html
 | [irfftn](_autosummary/mlx.core.fft.irfftn.md#mlx.core.fft.irfftn)(a[, s, axes, norm, stream]) | The inverse of [rfftn()](_autosummary/mlx.core.fft.rfftn.md#mlx.core.fft.rfftn). |
 | [stft](_autosummary/mlx.core.fft.stft.md#mlx.core.fft.stft)(x[, n_fft, hop_length, win_length, ...]) | Short-Time Fourier Transform. |
 | [istft](_autosummary/mlx.core.fft.istft.md#mlx.core.fft.istft)(stft_matrix[, n_fft, hop_length, ...]) | Inverse Short-Time Fourier Transform. |
-| [fftfreq](_autosummary/mlx.core.fft.fftfreq.md#mlx.core.fft.fftfreq)(n[, d, stream]) | Return the discrete Fourier Transform sample frequencies. |
-| [rfftfreq](_autosummary/mlx.core.fft.rfftfreq.md#mlx.core.fft.rfftfreq)(n[, d, stream]) | Return the discrete Fourier Transform sample frequencies for use with [rfft()](_autosummary/mlx.core.fft.rfft.md#mlx.core.fft.rfft) and [irfft()](_autosummary/mlx.core.fft.irfft.md#mlx.core.fft.irfft). |
+| [hfft](_autosummary/mlx.core.fft.hfft.md#mlx.core.fft.hfft)(a[, n, axis, norm, stream]) | One dimensional discrete Hermitian Fourier Transform on a complex input. |
+| [ihfft](_autosummary/mlx.core.fft.ihfft.md#mlx.core.fft.ihfft)(a[, n, axis, norm, stream]) | The inverse of [hfft()](_autosummary/mlx.core.fft.hfft.md#mlx.core.fft.hfft). |
+| [fftfreq](_autosummary/mlx.core.fft.fftfreq.md#mlx.core.fft.fftfreq)(n[, d, dtype, stream]) | Return the discrete Fourier Transform sample frequencies. |
+| [rfftfreq](_autosummary/mlx.core.fft.rfftfreq.md#mlx.core.fft.rfftfreq)(n[, d, dtype, stream]) | Return the discrete Fourier Transform sample frequencies for use with [rfft()](_autosummary/mlx.core.fft.rfft.md#mlx.core.fft.rfft) and [irfft()](_autosummary/mlx.core.fft.irfft.md#mlx.core.fft.irfft). |
 | [fftshift](_autosummary/mlx.core.fft.fftshift.md#mlx.core.fft.fftshift)(a[, axes, stream]) | Shift the zero-frequency component to the center of the spectrum. |
 | [ifftshift](_autosummary/mlx.core.fft.ifftshift.md#mlx.core.fft.ifftshift)(a[, axes, stream]) | The inverse of [fftshift()](_autosummary/mlx.core.fft.fftshift.md#mlx.core.fft.fftshift). |

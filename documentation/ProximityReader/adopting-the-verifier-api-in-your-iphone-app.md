@@ -1,13 +1,13 @@
 # Adopting the Verifier API in your iPhone app
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Role**: Article
 
 Configure and test ID Verifier support in your app for reading mobile documents.
 
 ## Overview
 
-[ProximityReader](./ProximityReader.md) enables support for the Verifier API, which allows your app to read mobile documents such as driver’s licenses, state IDs, and national IDs without any additional hardware. After configuration, `ProximityReader` can begin a [`MobileDocumentReaderSession`](./mobiledocumentreadersession.md) to read a mobile document. A `MobileDocumentReaderSession` brings up a sheet that collects and returns the document information you need to perform age and identity verification.
+[Proximity Reader](./ProximityReader.md) enables support for the Verifier API, which allows your app to read mobile documents such as driver’s licenses, state IDs, and national IDs without any additional hardware. After configuration, `ProximityReader` can begin a [`MobileDocumentReaderSession`](./mobiledocumentreadersession.md) to read a mobile document. A `MobileDocumentReaderSession` brings up a sheet that collects and returns the document information you need to perform age and identity verification.
 
 To enable the Verifier API, verify that the person’s iPhone supports it, then prepare the device to read mobile documents.
 
@@ -127,15 +127,11 @@ To enable the simulated test mode on your iPhone, download and install the “Mo
 
 ## See Also
 
-### Mobile document reader
+### Essentials
 - [Generating reader tokens for the Verifier API](./generating-reader-tokens-for-the-verifier-api.md)
   Configure your server to generate reader tokens to prepare a device for mobile document reading.
 - [Checking IDs with the Verifier API](./checking-ids-with-the-verifier-api.md)
   Read and verify mobile driver’s license, photo ID, and National ID information without any additional hardware.
-- [class MobileDocumentReader](./mobiledocumentreader.md)
-  An object for configuring mobile document reading on the current device.
-- [class MobileDocumentReaderSession](./mobiledocumentreadersession.md)
-  The object you use to start reading a mobile document.
 
 
 ---

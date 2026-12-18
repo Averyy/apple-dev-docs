@@ -4,7 +4,7 @@
 **Kind**: class  
 **Role**: Class
 
-Cluster Content App Observer
+An interface for sending targeted commands to an observer of a content app on a video player device.
 
 **Availability**:
 - iOS 18.4+
@@ -27,7 +27,9 @@ class MTRBaseClusterContentAppObserver
 
 ## Overview
 
-This cluster provides an interface for sending targeted commands to an Observer of a Content App on a Video Player device such as a Streaming Media Player, Smart TV or Smart Screen. The cluster server for Content App Observer is implemented by an endpoint that communicates with a Content App, such as a Casting Video Client. The cluster client for Content App Observer is implemented by a Content App endpoint. A Content App is informed of the NodeId of an Observer when a binding is set on the Content App. The Content App can then send the ContentAppMessage to the Observer (server cluster), and the Observer responds with a ContentAppMessageResponse.
+Video player devices include streaming media players, smart TVs, and smart screens. An endpoint that communicates with a content app, such as a casting video client, implements the cluster server for Content App Observer. A content app endpoint implements the cluster client.
+
+A content app learns the node ID of an observer from a binding on the content app. The content app can then send the `ContentAppMessage` command to the observer, which is the server cluster, and the observer responds with a `ContentAppMessageResponse`.
 
 ## Topics
 
@@ -36,7 +38,7 @@ This cluster provides an interface for sending targeted commands to an Observer 
   For all instance methods (reads, writes, commands) that take a completion, the completion will be called on the provided queue.
 ### Instance Methods
 - [func contentAppMessage(with: MTRContentAppObserverClusterContentAppMessageParams, completion: (MTRContentAppObserverClusterContentAppMessageResponseParams?, (any Error)?) -> Void)](./mtrbaseclustercontentappobserver/contentappmessage%28with,completion%29.md)
-  Command ContentAppMessage
+  Sends a message that the content app can parse and interpret.
 - [func readAttributeAcceptedCommandList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclustercontentappobserver/readattributeacceptedcommandlist%28completion%29.md)
 - [func readAttributeAttributeList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclustercontentappobserver/readattributeattributelist%28completion%29.md)
 - [func readAttributeClusterRevision(completion: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclustercontentappobserver/readattributeclusterrevision%28completion%29.md)

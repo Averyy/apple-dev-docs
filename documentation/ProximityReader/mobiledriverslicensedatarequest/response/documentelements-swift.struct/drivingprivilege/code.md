@@ -1,6 +1,6 @@
 # MobileDriversLicenseDataRequest.Response.DocumentElements.DrivingPrivilege.Code
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Kind**: struct  
 **Role**: Structure
 

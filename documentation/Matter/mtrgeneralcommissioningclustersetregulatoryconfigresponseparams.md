@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The response that the Set Regulatory Config command in the General Commissioning cluster returns, which carries an error code and debug text.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -27,6 +29,7 @@ class MTRGeneralCommissioningClusterSetRegulatoryConfigResponseParams
 
 ### Initializers
 - [init(responseValue: [String : Any]) throws](./mtrgeneralcommissioningclustersetregulatoryconfigresponseparams/init%28responsevalue%29.md)
+  Creates an instance from a response-value dictionary.
 ### Instance Properties
 - [var debugText: String](./mtrgeneralcommissioningclustersetregulatoryconfigresponseparams/debugtext.md)
 - [var errorCode: NSNumber](./mtrgeneralcommissioningclustersetregulatoryconfigresponseparams/errorcode.md)

@@ -24,7 +24,13 @@ enum VerificationResult<SignedType>
 
 ## Mentions
 
+- [Testing Apple In-App Purchases with StoreKit Testing in Xcode](./testing-in-app-purchases-with-storekit-testing-in-xcode.md)
+- [Merchandising subscription bundles in your app](./merchandising-bundles.md)
+- [Merchandising subscription suites in your app](./merchandising-suites.md)
+- [Testing an offer code in Xcode](./testing-an-offer-code-in-xcode.md)
 - [Supporting offer codes in your app](./supporting-offer-codes-in-your-app.md)
+- [Testing a volume purchase in Xcode](./testing-a-volume-purchase-in-xcode.md)
+- [Testing the manage subscriptions sheet in Xcode](./testing-managing-subscriptions-in-xcode.md)
 
 ## Overview
 

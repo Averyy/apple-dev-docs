@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Move To Color Temperature command in the Color Control cluster, which moves a device to a requested color temperature.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

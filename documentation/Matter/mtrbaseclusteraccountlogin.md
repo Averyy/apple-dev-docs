@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+An interface for aligning the user account on a content app with the user account on a client.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -23,6 +25,12 @@ class MTRBaseClusterAccountLogin
 @interface MTRBaseClusterAccountLogin : MTRGenericBaseCluster
 ```
 
+## Overview
+
+This cluster provides commands that facilitate user account login on a content app or a node. For example, a content app running on a video player device that appears as an endpoint can use this cluster to help make the user account on the content app match the user account on the client.
+
+Use this class to read the attributes of this cluster and send its commands to one endpoint of a node. Create an instance with [`init(device:endpointID:queue:)`](./mtrbaseclusteraccountlogin/init%28device,endpointid,queue%29.md), passing the [`MTRBaseDevice`](./mtrbasedevice.md) that represents the node, the ID of the endpoint, and the queue on which the framework calls your completion handlers.
+
 ## Topics
 
 ### Initializers
@@ -31,12 +39,15 @@ class MTRBaseClusterAccountLogin
   For all instance methods (reads, writes, commands) that take a completion, the completion will be called on the provided queue.
 ### Instance Methods
 - [func getSetupPIN(with: MTRAccountLoginClusterGetSetupPINParams, completion: (MTRAccountLoginClusterGetSetupPINResponseParams?, (any Error)?) -> Void)](./mtrbaseclusteraccountlogin/getsetuppin%28with,completion%29.md)
+  Returns a setup PIN when the content app and the commissionee share the same active user account.
 - [func getSetupPIN(with: MTRAccountLoginClusterGetSetupPINParams, completionHandler: (MTRAccountLoginClusterGetSetupPINResponseParams?, (any Error)?) -> Void)](./mtrbaseclusteraccountlogin/getsetuppin%28with,completionhandler%29.md)
 - [func login(with: MTRAccountLoginClusterLoginParams, completion: ((any Error)?) -> Void)](./mtrbaseclusteraccountlogin/login%28with,completion%29.md)
+  Signs the content app in to the user account of a commissionee, using the setup PIN.
 - [func login(with: MTRAccountLoginClusterLoginParams, completionHandler: ((any Error)?) -> Void)](./mtrbaseclusteraccountlogin/login%28with,completionhandler%29.md)
 - [func logout(completion: ((any Error)?) -> Void)](./mtrbaseclusteraccountlogin/logout%28completion%29.md)
 - [func logout(completionHandler: ((any Error)?) -> Void)](./mtrbaseclusteraccountlogin/logout%28completionhandler%29.md)
 - [func logout(with: MTRAccountLoginClusterLogoutParams?, completion: ((any Error)?) -> Void)](./mtrbaseclusteraccountlogin/logout%28with,completion%29.md)
+  Instructs the content app to clear the current user account.
 - [func logout(with: MTRAccountLoginClusterLogoutParams?, completionHandler: ((any Error)?) -> Void)](./mtrbaseclusteraccountlogin/logout%28with,completionhandler%29.md)
 - [func readAttributeAcceptedCommandList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusteraccountlogin/readattributeacceptedcommandlist%28completion%29.md)
 - [func readAttributeAcceptedCommandList(completionHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusteraccountlogin/readattributeacceptedcommandlist%28completionhandler%29.md)

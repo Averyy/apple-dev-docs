@@ -7,7 +7,7 @@ url: https://ml-explore.github.io/mlx/build/html/python/_autosummary/mlx.core.ro
 # mlx.core.round
 
 ```python
-round(a: array, /, decimals: int = 0, *, stream: StreamOrDevice = None) → array
+round(a: scalar | array, /, decimals: int = 0, *, stream: StreamOrDevice = None) → array
 ```
 
 Round to the given number of decimals.
@@ -21,7 +21,7 @@ x = round(x * s) / s
 
 **Parameters:**
 
-- **a** ([array](mlx.core.array.md#mlx.core.array)) – Input array
+- **a** ([array](mlx.core.array.md#mlx.core.array) *or* *scalar*) – Input array or scalar
 - **decimals** ([int](https://docs.python.org/3/builtins/functions.html#int)) – Number of decimal places to round to. (default: 0)
 
 **Returns:**

@@ -4,7 +4,7 @@
 **Kind**: method  
 **Role**: Instance Method
 
-Command CancelRequest
+Requests cancellation of a previous forecast or start-time adjustment.
 
 **Availability**:
 - iOS 18.4+
@@ -31,7 +31,12 @@ func cancelRequest(with params: MTRDeviceEnergyManagementClusterCancelRequestPar
 
 ## Discussion
 
-Allows a client to request cancellation of a previous adjustment request in a StartTimeAdjustRequest, ModifyForecastRequest or RequestConstraintBasedForecast command.
+Cancels an adjustment request that you start with [`startTimeAdjustRequest(with:completion:)`](./starttimeadjustrequest%28with,completion%29.md), [`modifyForecastRequest(with:completion:)`](./modifyforecastrequest%28with,completion%29.md), or [`requestConstraintBasedForecast(with:completion:)`](./requestconstraintbasedforecast%28with,completion%29.md).
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTRDeviceEnergyManagementClusterCancelRequestParams`](../mtrdeviceenergymanagementclustercancelrequestparams.md) object. Pass `nil` if the command doesn’t require any properties from the parameter type.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Requests a certificate from the device attestation certificate chain.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -26,6 +28,11 @@ func certificateChainRequest(with params: MTROperationalCredentialsClusterCertif
 ```objc
 - (void) certificateChainRequestWithParams:(MTROperationalCredentialsClusterCertificateChainRequestParams *) params completion:(void (^)(MTROperationalCredentialsClusterCertificateChainResponseParams *data, NSError *error)) completion;
 ```
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTROperationalCredentialsClusterCertificateChainRequestParams`](../mtroperationalcredentialsclustercertificatechainrequestparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the handler receives a response, an [`MTROperationalCredentialsClusterCertificateChainResponseParams`](../mtroperationalcredentialsclustercertificatechainresponseparams.md) parameter.
 
 
 ---

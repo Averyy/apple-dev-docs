@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The response that the Test Complex Nullable Optional Request command in the Unit Testing cluster returns, describing what it received.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -27,6 +29,7 @@ class MTRUnitTestingClusterTestComplexNullableOptionalResponseParams
 
 ### Initializers
 - [init(responseValue: [String : Any]) throws](./mtrunittestingclustertestcomplexnullableoptionalresponseparams/init%28responsevalue%29.md)
+  Creates an instance from a response-value dictionary.
 ### Instance Properties
 - [var nullableIntValue: NSNumber?](./mtrunittestingclustertestcomplexnullableoptionalresponseparams/nullableintvalue.md)
 - [var nullableIntWasNull: NSNumber](./mtrunittestingclustertestcomplexnullableoptionalresponseparams/nullableintwasnull.md)

@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The response that the Launch Content and Launch URL commands in the Content Launcher cluster return, which carries a status and optional data.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -27,6 +29,7 @@ class MTRContentLauncherClusterLauncherResponseParams
 
 ### Initializers
 - [init(responseValue: [String : Any]) throws](./mtrcontentlauncherclusterlauncherresponseparams/init%28responsevalue%29.md)
+  Creates an instance from a response-value dictionary.
 ### Instance Properties
 - [var data: String?](./mtrcontentlauncherclusterlauncherresponseparams/data.md)
 - [var status: NSNumber](./mtrcontentlauncherclusterlauncherresponseparams/status.md)

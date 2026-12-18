@@ -4,7 +4,7 @@
 **Kind**: class  
 **Role**: Class
 
-Cluster Device Energy Management Mode
+An interface for selecting a device energy management mode from a list of supported options.
 
 **Availability**:
 - iOS 18.4+
@@ -25,10 +25,6 @@ class MTRBaseClusterDeviceEnergyManagementMode
 @interface MTRBaseClusterDeviceEnergyManagementMode : MTRGenericBaseCluster
 ```
 
-## Overview
-
-Attributes and commands for selecting a mode from a list of supported options.
-
 ## Topics
 
 ### Initializers
@@ -36,7 +32,7 @@ Attributes and commands for selecting a mode from a list of supported options.
   For all instance methods (reads, writes, commands) that take a completion, the completion will be called on the provided queue.
 ### Instance Methods
 - [func changeToMode(with: MTRDeviceEnergyManagementModeClusterChangeToModeParams, completion: (MTRDeviceEnergyManagementModeClusterChangeToModeResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterdeviceenergymanagementmode/changetomode%28with,completion%29.md)
-  Command ChangeToMode
+  Changes the device’s energy management to a different mode.
 - [func readAttributeAcceptedCommandList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterdeviceenergymanagementmode/readattributeacceptedcommandlist%28completion%29.md)
 - [func readAttributeAttributeList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterdeviceenergymanagementmode/readattributeattributelist%28completion%29.md)
 - [func readAttributeClusterRevision(completion: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusterdeviceenergymanagementmode/readattributeclusterrevision%28completion%29.md)

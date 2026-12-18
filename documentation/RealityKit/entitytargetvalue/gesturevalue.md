@@ -21,7 +21,7 @@ var gestureValue: Value
 
 ## See Also
 
-### Accessing gesture info
+### Accessing gesture information
 - [var entity: Entity](./entity.md)
   The targeted entity.
 - [subscript<T>(dynamicMember _: KeyPath<Value, T>) -> T](./subscript%28dynamicmember%29.md)

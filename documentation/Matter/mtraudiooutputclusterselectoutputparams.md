@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Select Output command in the Audio Output cluster, which changes the device’s output to the one at a specific index.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

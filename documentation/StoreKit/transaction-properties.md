@@ -31,6 +31,15 @@ The properties of a transaction, including identifiers, purchase and revocation 
   The type of the Apple In-App Purchase.
 - [let subscriptionGroupID: String?](./transaction/subscriptiongroupid.md)
   The identifier of the subscription group that the subscription belongs to.
+### Identifying a subscription bundle
+- [var bundleProductID: String?](./transaction/bundleproductid.md)
+  The product identifier of the bundle to which the transaction belongs.
+- [var bundleSubscriptionGroupID: String?](./transaction/bundlesubscriptiongroupid.md)
+  The subscription group identifier of the bundle to which the transaction belongs.
+- [var bundleTransactionID: String?](./transaction/bundletransactionid.md)
+  The transaction identifier of the bundle purchase to which the transaction belongs.
+- [var bundleOriginalTransactionID: String?](./transaction/bundleoriginaltransactionid.md)
+  The original transaction identifier of the bundle purchase to which the transaction belongs.
 ### Getting purchase and expiration dates
 - [let purchaseDate: Date](./transaction/purchasedate.md)
   The date that the App Store charged the user’s account for a purchased or restored product, or for a subscription purchase or renewal after a lapse.

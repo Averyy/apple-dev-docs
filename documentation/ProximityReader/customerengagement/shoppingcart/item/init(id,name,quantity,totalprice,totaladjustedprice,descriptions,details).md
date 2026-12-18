@@ -1,6 +1,6 @@
 # init(id:name:quantity:totalPrice:totalAdjustedPrice:descriptions:details:)
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Kind**: init  
 **Role**: Initializer
 

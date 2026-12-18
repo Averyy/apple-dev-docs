@@ -27,6 +27,10 @@ Number of HID devices.
 
 Returns total number of registry entries with the provided device classname. For example, [`IOHIPointing`](../kernel/iohipointing.md).
 
+## Parameters
+
+- `deviceType`: The class name of the registry entries to count, for example, `IOHIPointing`.
+
 ## See Also
 
 ### Miscellaneous

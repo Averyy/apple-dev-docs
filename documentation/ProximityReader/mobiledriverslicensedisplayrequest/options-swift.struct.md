@@ -1,6 +1,6 @@
 # MobileDriversLicenseDisplayRequest.Options
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Kind**: struct  
 **Role**: Structure
 

@@ -21,6 +21,10 @@ Indicates whether the current combination of properties represents a date which 
 func isValidDate(in calendar: Calendar) -> Bool
 ```
 
+## Mentions
+
+- [Using calendars and date components](../using-calendars-and-date-components.md)
+
 ## Discussion
 
 This method is not appropriate for use on `DateComponents` values which are specifying relative quantities of calendar components.

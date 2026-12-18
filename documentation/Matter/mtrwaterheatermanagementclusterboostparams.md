@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Boost command in the Water Heater Management cluster, which requests that the water heater enter a boost state.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+

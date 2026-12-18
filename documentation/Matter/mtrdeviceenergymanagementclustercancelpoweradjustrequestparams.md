@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Cancel Power Adjust Request command in the Device Energy Management cluster, which cancels a power adjustment.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+

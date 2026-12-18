@@ -4,7 +4,7 @@
 **Kind**: class  
 **Role**: Class
 
-Cluster Microwave Oven Control
+An interface for configuring the controls of a microwave oven and reading its cooking statistics.
 
 **Availability**:
 - iOS 18.4+
@@ -25,10 +25,6 @@ class MTRBaseClusterMicrowaveOvenControl
 @interface MTRBaseClusterMicrowaveOvenControl : MTRGenericBaseCluster
 ```
 
-## Overview
-
-Attributes and commands for configuring the microwave oven control, and reporting cooking stats.
-
 ## Topics
 
 ### Initializers
@@ -36,7 +32,7 @@ Attributes and commands for configuring the microwave oven control, and reportin
   For all instance methods (reads, writes, commands) that take a completion, the completion will be called on the provided queue.
 ### Instance Methods
 - [func addMoreTime(with: MTRMicrowaveOvenControlClusterAddMoreTimeParams, completion: ((any Error)?) -> Void)](./mtrbaseclustermicrowaveovencontrol/addmoretime%28with,completion%29.md)
-  Command AddMoreTime
+  Adds more time to the current cooking time.
 - [func readAttributeAcceptedCommandList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclustermicrowaveovencontrol/readattributeacceptedcommandlist%28completion%29.md)
 - [func readAttributeAttributeList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclustermicrowaveovencontrol/readattributeattributelist%28completion%29.md)
 - [func readAttributeClusterRevision(completion: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclustermicrowaveovencontrol/readattributeclusterrevision%28completion%29.md)
@@ -50,7 +46,7 @@ Attributes and commands for configuring the microwave oven control, and reportin
 - [func readAttributePowerStep(completion: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclustermicrowaveovencontrol/readattributepowerstep%28completion%29.md)
 - [func readAttributeWattRating(completion: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclustermicrowaveovencontrol/readattributewattrating%28completion%29.md)
 - [func setCookingParametersWith(MTRMicrowaveOvenControlClusterSetCookingParametersParams?, completion: ((any Error)?) -> Void)](./mtrbaseclustermicrowaveovencontrol/setcookingparameterswith%28_,completion%29.md)
-  Command SetCookingParameters
+  Sets the cooking parameters for the device’s operation.
 - [func setCookingParametersWithCompletion(((any Error)?) -> Void)](./mtrbaseclustermicrowaveovencontrol/setcookingparameterswithcompletion%28_%29.md)
 - [func subscribeAttributeAcceptedCommandList(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclustermicrowaveovencontrol/subscribeattributeacceptedcommandlist%28with,subscriptionestablished,reporthandler%29.md)
 - [func subscribeAttributeAttributeList(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclustermicrowaveovencontrol/subscribeattributeattributelist%28with,subscriptionestablished,reporthandler%29.md)

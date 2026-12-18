@@ -20,6 +20,10 @@ Sets a promotional offer for the transaction in the testing environment.
 static func promotionalOffer(id identifier: String) -> Product.PurchaseOption
 ```
 
+## Mentions
+
+- [Testing a promotional offer in Xcode](../../testing-a-promotional-offer-in-xcode.md)
+
 ## Discussion
 
 Use this purchase option when you test your app in Xcode using [StoreKit Test](../../../StoreKitTest/StoreKitTest.md) and call [`buyProduct(identifier:options:)`](../../../StoreKitTest/sktestsession/buyproduct%28identifier,options%29.md). This method makes it possible to test promotional offers without supplying a signature.

@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Modify Forecast Request command in the Device Energy Management cluster, which adjusts the slots of a forecast.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+

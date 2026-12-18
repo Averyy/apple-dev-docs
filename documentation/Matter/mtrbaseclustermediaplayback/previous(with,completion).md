@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Goes back to the previous media playback item.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -26,6 +28,11 @@ func previous(with params: MTRMediaPlaybackClusterPreviousParams?) async throws 
 ```objc
 - (void) previousWithParams:(MTRMediaPlaybackClusterPreviousParams *) params completion:(void (^)(MTRMediaPlaybackClusterPlaybackResponseParams *data, NSError *error)) completion;
 ```
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTRMediaPlaybackClusterPreviousParams`](../mtrmediaplaybackclusterpreviousparams.md) object. Pass `nil` if the command doesn’t require any properties from the parameter type.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the handler receives a response, an [`MTRMediaPlaybackClusterPlaybackResponseParams`](../mtrmediaplaybackclusterplaybackresponseparams.md) parameter.
 
 
 ---

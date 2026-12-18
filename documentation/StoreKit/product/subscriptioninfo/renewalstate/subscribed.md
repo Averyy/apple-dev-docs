@@ -21,6 +21,14 @@ The customer is currently subscribed.
 static let subscribed: Product.SubscriptionInfo.RenewalState
 ```
 
+## Mentions
+
+- [Merchandising subscription bundles in your app](../../../merchandising-bundles.md)
+- [Merchandising subscription suites in your app](../../../merchandising-suites.md)
+- [Testing a subscription bundle or suite in Xcode](../../../testing-a-subscription-bundle-or-suite-in-xcode.md)
+- [Testing billing retry and the billing grace period in Xcode](../../../testing-billing-retry-and-grace-periods-in-xcode.md)
+- [Testing the manage subscriptions sheet in Xcode](../../../testing-managing-subscriptions-in-xcode.md)
+
 ## Discussion
 
 An auto-renewable subscription in this state is entitled to service.

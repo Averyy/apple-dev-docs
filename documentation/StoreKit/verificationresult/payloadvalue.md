@@ -21,6 +21,13 @@ The verified value of the signed type that StoreKit confirms as verified.
 var payloadValue: SignedType { get throws }
 ```
 
+## Mentions
+
+- [Testing Apple In-App Purchases with StoreKit Testing in Xcode](../testing-in-app-purchases-with-storekit-testing-in-xcode.md)
+- [Merchandising subscription bundles in your app](../merchandising-bundles.md)
+- [Merchandising subscription suites in your app](../merchandising-suites.md)
+- [Testing the manage subscriptions sheet in Xcode](../testing-managing-subscriptions-in-xcode.md)
+
 ## Discussion
 
 This property represents the value of a payload in a JSON Web Signature (JWS) value that passed StoreKit verification.

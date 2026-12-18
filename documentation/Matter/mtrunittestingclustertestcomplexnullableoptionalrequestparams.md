@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Test Complex Nullable Optional Request command in the Unit Testing cluster, which sends nullable and optional values.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+

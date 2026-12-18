@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The response that the playback commands in the Media Playback cluster return, which carries a status and optional data.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -27,6 +29,7 @@ class MTRMediaPlaybackClusterPlaybackResponseParams
 
 ### Initializers
 - [init(responseValue: [String : Any]) throws](./mtrmediaplaybackclusterplaybackresponseparams/init%28responsevalue%29.md)
+  Creates an instance from a response-value dictionary.
 ### Instance Properties
 - [var data: String?](./mtrmediaplaybackclusterplaybackresponseparams/data.md)
 - [var status: NSNumber](./mtrmediaplaybackclusterplaybackresponseparams/status.md)

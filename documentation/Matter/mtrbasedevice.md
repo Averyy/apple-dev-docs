@@ -36,9 +36,12 @@ class MTRBaseDevice
 - [func deregisterReportHandlers(withClientQueue: dispatch_queue_t, completion: () -> Void)](./mtrbasedevice/deregisterreporthandlers%28withclientqueue,completion%29.md)
 - [func downloadLog(of: MTRDiagnosticLogType, timeout: TimeInterval, queue: dispatch_queue_t, completion: (URL?, (any Error)?) -> Void)](./mtrbasedevice/downloadlog%28of,timeout,queue,completion%29.md)
 - [func invokeCommand(withEndpointID: NSNumber, clusterID: NSNumber, commandID: NSNumber, commandFields: Any, timedInvokeTimeout: NSNumber?, queue: dispatch_queue_t, completion: ([[String : Any]]?, (any Error)?) -> Void)](./mtrbasedevice/invokecommand%28withendpointid,clusterid,commandid,commandfields,timedinvoketimeout,queue,completion%29.md)
+  Invokes a command at the specified command path.
 - [func invokeCommand(withEndpointId: NSNumber, clusterId: NSNumber, commandId: NSNumber, commandFields: Any, timedInvokeTimeout: NSNumber?, clientQueue: dispatch_queue_t, completion: ([[String : Any]]?, (any Error)?) -> Void)](./mtrbasedevice/invokecommand%28withendpointid,clusterid,commandid,commandfields,timedinvoketimeout,clientqueue,completion%29.md)
 - [func openCommissioningWindow(withDiscriminator: NSNumber, duration: NSNumber, queue: dispatch_queue_t, completion: (MTRSetupPayload?, (any Error)?) -> Void)](./mtrbasedevice/opencommissioningwindow%28withdiscriminator,duration,queue,completion%29.md)
+  Opens a commissioning window on the device using a random setup passcode.
 - [func openCommissioningWindow(withSetupPasscode: NSNumber, discriminator: NSNumber, duration: NSNumber, queue: dispatch_queue_t, completion: (MTRSetupPayload?, (any Error)?) -> Void)](./mtrbasedevice/opencommissioningwindow%28withsetuppasscode,discriminator,duration,queue,completion%29.md)
+  Opens a commissioning window on the device using the specified setup passcode.
 - [func readAttribute(withEndpointId: NSNumber?, clusterId: NSNumber?, attributeId: NSNumber?, params: MTRReadParams?, clientQueue: dispatch_queue_t, completion: ([[String : Any]]?, (any Error)?) -> Void)](./mtrbasedevice/readattribute%28withendpointid,clusterid,attributeid,params,clientqueue,completion%29.md)
 - [func readAttributePaths([MTRAttributeRequestPath]?, eventPaths: [MTREventRequestPath]?, params: MTRReadParams?, queue: dispatch_queue_t, completion: ([[String : Any]]?, (any Error)?) -> Void)](./mtrbasedevice/readattributepaths%28_,eventpaths,params,queue,completion%29.md)
   Reads multiple attribute or event paths from the device.
@@ -58,6 +61,7 @@ class MTRBaseDevice
 - [func subscribeToEvents(withEndpointID: NSNumber?, clusterID: NSNumber?, eventID: NSNumber?, params: MTRSubscribeParams?, queue: dispatch_queue_t, reportHandler: MTRDeviceResponseHandler, subscriptionEstablished: MTRSubscriptionEstablishedHandler?)](./mtrbasedevice/subscribetoevents%28withendpointid,clusterid,eventid,params,queue,reporthandler,subscriptionestablished%29.md)
   Subscribes to the specified events on the device.
 - [func writeAttribute(withEndpointID: NSNumber, clusterID: NSNumber, attributeID: NSNumber, value: Any, timedWriteTimeout: NSNumber?, queue: dispatch_queue_t, completion: ([[String : Any]]?, (any Error)?) -> Void)](./mtrbasedevice/writeattribute%28withendpointid,clusterid,attributeid,value,timedwritetimeout,queue,completion%29.md)
+  Writes a value to the attribute at the specified attribute path.
 - [func writeAttribute(withEndpointId: NSNumber, clusterId: NSNumber, attributeId: NSNumber, value: Any, timedWriteTimeout: NSNumber?, clientQueue: dispatch_queue_t, completion: ([[String : Any]]?, (any Error)?) -> Void)](./mtrbasedevice/writeattribute%28withendpointid,clusterid,attributeid,value,timedwritetimeout,clientqueue,completion%29.md)
 
 ## Relationships

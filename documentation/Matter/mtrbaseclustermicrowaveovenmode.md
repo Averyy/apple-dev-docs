@@ -4,7 +4,7 @@
 **Kind**: class  
 **Role**: Class
 
-Cluster Microwave Oven Mode
+An interface for selecting a microwave oven mode from a list of supported options.
 
 **Availability**:
 - iOS 18.4+
@@ -24,10 +24,6 @@ class MTRBaseClusterMicrowaveOvenMode
 ```objc
 @interface MTRBaseClusterMicrowaveOvenMode : MTRGenericBaseCluster
 ```
-
-## Overview
-
-Attributes and commands for selecting a mode from a list of supported options.
 
 ## Topics
 

@@ -1,6 +1,6 @@
 # Accepting loyalty passes from Wallet
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Role**: Article
 
 Set up the necessary components so your app can begin using Tap to Pay on iPhone to read and issue loyalty passes.
@@ -137,7 +137,7 @@ Use [`readPaymentCard(_:vasRequest:stopOnVASResult:)`](./paymentcardreadersessio
 
 ## See Also
 
-### Loyalty card requests
+### Reading loyalty passes
 - [class VASRequest](./vasrequest.md)
   A request to read a contactless loyalty card and retrieve loyalty program identifiers for the person.
 - [struct VASReadResult](./vasreadresult.md)

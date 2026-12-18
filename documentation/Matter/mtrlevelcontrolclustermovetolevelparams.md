@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Move To Level command in the Level Control cluster, which moves a device to a specified level.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

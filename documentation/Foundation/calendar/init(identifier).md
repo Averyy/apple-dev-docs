@@ -21,6 +21,10 @@ Returns a new Calendar.
 init(identifier: Calendar.Identifier)
 ```
 
+## Mentions
+
+- [Using calendars and date components](../using-calendars-and-date-components.md)
+
 ## Parameters
 
 - `identifier`: The kind of calendar to use.

@@ -4,7 +4,7 @@
 **Kind**: method  
 **Role**: Instance Method
 
-Command NetworkPassphraseRequest
+Requests the passphrase or pre-shared key (PSK) for the Wi-Fi network this device provides.
 
 **Availability**:
 - iOS 18.4+
@@ -31,7 +31,14 @@ func networkPassphraseRequest(with params: MTRWiFiNetworkManagementClusterNetwor
 
 ## Discussion
 
-This command is used to request the current WPA-Personal passphrase or PSK associated with the Wi-Fi network provided by this device.
+The response contains the current WPA-Personal passphrase or PSK associated with the Wi-Fi network.
+
+> ❗ **Important**: Store the passphrase or PSK in iCloud Keychain.
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTRWiFiNetworkManagementClusterNetworkPassphraseRequestParams`](../mtrwifinetworkmanagementclusternetworkpassphraserequestparams.md) object. Pass `nil` if the command doesn’t require any properties from the parameter type.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the handler receives a response, an [`MTRWiFiNetworkManagementClusterNetworkPassphraseResponseParams`](../mtrwifinetworkmanagementclusternetworkpassphraseresponseparams.md) parameter.
 
 
 ---

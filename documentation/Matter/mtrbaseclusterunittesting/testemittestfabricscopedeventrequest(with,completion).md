@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Logs a fabric-scoped test event to the buffer and returns its event ID.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -26,6 +28,15 @@ func testEmitTestFabricScopedEventRequest(with params: MTRUnitTestingClusterTest
 ```objc
 - (void) testEmitTestFabricScopedEventRequestWithParams:(MTRUnitTestingClusterTestEmitTestFabricScopedEventRequestParams *) params completion:(void (^)(MTRUnitTestingClusterTestEmitTestFabricScopedEventResponseParams *data, NSError *error)) completion;
 ```
+
+## Discussion
+
+The command takes arguments identical to the properties of `TestFabricScopedEvent` and logs the `TestFabricScopedEvent` to the buffer. It returns an event ID as the response.
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTRUnitTestingClusterTestEmitTestFabricScopedEventRequestParams`](../mtrunittestingclustertestemittestfabricscopedeventrequestparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the handler receives a response, an [`MTRUnitTestingClusterTestEmitTestFabricScopedEventResponseParams`](../mtrunittestingclustertestemittestfabricscopedeventresponseparams.md) parameter.
 
 
 ---

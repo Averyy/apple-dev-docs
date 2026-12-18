@@ -21,6 +21,11 @@ The App Store has revoked the customer’s access to the subscription group.
 static let revoked: Product.SubscriptionInfo.RenewalState
 ```
 
+## Mentions
+
+- [Merchandising subscription bundles in your app](../../../merchandising-bundles.md)
+- [Testing a subscription bundle or suite in Xcode](../../../testing-a-subscription-bundle-or-suite-in-xcode.md)
+
 ## See Also
 
 ### Getting the renewal state

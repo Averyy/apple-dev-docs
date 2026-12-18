@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Key Set Remove command in the Group Key Management cluster, which removes the group key set with a given ID.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

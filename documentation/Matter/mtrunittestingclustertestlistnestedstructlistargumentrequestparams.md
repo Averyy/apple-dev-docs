@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Test List Nested Struct List Argument Request command in the Unit Testing cluster, which sends nested structures.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+

@@ -4,7 +4,7 @@
 **Kind**: method  
 **Role**: Instance Method
 
-Command PayloadTestRequest
+Generates a response of a given size, for validating command handling and encoding limits.
 
 **Availability**:
 - iOS 18.4+
@@ -31,7 +31,12 @@ func payloadTestRequest(with params: MTRGeneralDiagnosticsClusterPayloadTestRequ
 
 ## Discussion
 
-This command provides a means for certification tests or manufacturer’s internal tests to validate particular command handling and encoding constraints by generating a response of a given size.
+Provides a means for certification tests, or a manufacturer’s internal tests, to validate particular command handling and encoding constraints.
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTRGeneralDiagnosticsClusterPayloadTestRequestParams`](../mtrgeneraldiagnosticsclusterpayloadtestrequestparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the handler receives a response, an [`MTRGeneralDiagnosticsClusterPayloadTestResponseParams`](../mtrgeneraldiagnosticsclusterpayloadtestresponseparams.md) parameter.
 
 
 ---

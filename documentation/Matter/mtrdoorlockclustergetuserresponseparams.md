@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The response that the Get User command in the Door Lock cluster returns, which carries a user’s name, status, type, and credentials.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -27,6 +29,7 @@ class MTRDoorLockClusterGetUserResponseParams
 
 ### Initializers
 - [init(responseValue: [String : Any]) throws](./mtrdoorlockclustergetuserresponseparams/init%28responsevalue%29.md)
+  Creates an instance from a response-value dictionary.
 ### Instance Properties
 - [var creatorFabricIndex: NSNumber?](./mtrdoorlockclustergetuserresponseparams/creatorfabricindex.md)
 - [var credentialRule: NSNumber?](./mtrdoorlockclustergetuserresponseparams/credentialrule.md)

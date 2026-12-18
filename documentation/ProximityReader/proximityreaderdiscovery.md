@@ -1,6 +1,6 @@
 # ProximityReaderDiscovery
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Kind**: class  
 **Role**: Class
 
@@ -62,6 +62,12 @@ Task {
 ### Conforms To
 - [Sendable](../Swift/sendable.md)
 - [SendableMetatype](../Swift/sendablemetatype.md)
+
+## See Also
+
+### Merchant education
+- [Merchant education](./merchant-education.md)
+  Show merchants how to accept contactless payments with Tap to Pay on iPhone.
 
 
 ---

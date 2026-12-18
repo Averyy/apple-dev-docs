@@ -1,6 +1,6 @@
 # ProximityReaderDiscovery.ContentError.notSupported
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Kind**: case  
 **Role**: Case
 

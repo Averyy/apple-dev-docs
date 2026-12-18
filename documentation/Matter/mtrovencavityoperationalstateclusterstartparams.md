@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Start command in the Oven Cavity Operational State cluster, which starts the oven’s operation.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+

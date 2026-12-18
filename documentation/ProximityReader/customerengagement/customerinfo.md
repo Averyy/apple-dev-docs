@@ -1,6 +1,6 @@
 # CustomerEngagement.CustomerInfo
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Kind**: struct  
 **Role**: Structure
 
@@ -45,13 +45,11 @@ You receive a `CustomerInfo` value when                    [`requestCustomerInfo
 
 ## See Also
 
-### Getting customer information
-- [CustomerEngagement.Address](./address.md)
-  A customer’s address collected during a customer engagement session.
+### Shared customer information structures
 - [CustomerEngagement.SignUp](./signup.md)
   Contact information and marketing consent selections a customer provides during a sign-up request.
-- [CustomerEngagement.ShoppingCart](./shoppingcart.md)
-  A structure that describes the shopping cart content.
+- [CustomerEngagement.Address](./address.md)
+  A customer’s address collected during a customer engagement session.
 
 
 ---

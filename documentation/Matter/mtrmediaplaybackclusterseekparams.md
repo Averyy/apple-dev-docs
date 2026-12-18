@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Seek command in the Media Playback cluster, which moves playback to a target position in the media.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -22,6 +24,10 @@ class MTRMediaPlaybackClusterSeekParams
 ```objc
 @interface MTRMediaPlaybackClusterSeekParams : NSObject
 ```
+
+## Overview
+
+Pass an instance of this type to the [`seek(with:completion:)`](./mtrbaseclustermediaplayback/seek%28with,completion%29.md) method.
 
 ## Topics
 

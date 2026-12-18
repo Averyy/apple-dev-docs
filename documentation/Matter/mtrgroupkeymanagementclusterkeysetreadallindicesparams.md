@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Key Set Read All Indices command in the Group Key Management cluster, which lists the group key sets for the fabric.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Enable Action With Duration command in the Actions cluster, which enables an action for a duration.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

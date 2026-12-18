@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Payload Test Request command in the General Diagnostics cluster, which requests a response with a variable-length payload.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+

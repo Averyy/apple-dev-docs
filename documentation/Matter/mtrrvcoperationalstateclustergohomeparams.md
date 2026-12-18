@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Go Home command in the Robotic Vacuum Cleaner (RVC) Operational State cluster, which seeks the charging dock.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+

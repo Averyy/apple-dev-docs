@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Set Credential command in the Door Lock cluster, which sets a credential, such as a PIN or fingerprint, for a user.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

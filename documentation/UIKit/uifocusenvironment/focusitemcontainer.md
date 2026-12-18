@@ -31,6 +31,10 @@ The value of this property is `nil` when no container exists.
 ## See Also
 
 ### Checking the ancestry of the environment
+- [func contains(any UIFocusEnvironment) -> Bool](./contains%28_%29-4budh.md)
+  Returns a Boolean value that indicates whether the focus environment contains the specified environment.
+- [func contains(any UIFocusEnvironment) -> Bool](./contains%28_%29-8yqav.md)
+  Returns a Boolean value that indicates whether the focus environment contains the specified environment.
 - [var parentFocusEnvironment: (any UIFocusEnvironment)?](./parentfocusenvironment.md)
   The parent focus environment for this environment.
 

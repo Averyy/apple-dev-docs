@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Reinitializes attribute storage to its default values.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -26,6 +28,15 @@ func test(with params: MTRUnitTestingClusterTestParams?) async throws
 ```objc
 - (void) testWithParams:(MTRUnitTestingClusterTestParams *) params completion:(MTRStatusCompletion) completion;
 ```
+
+## Discussion
+
+The command aids unit testing.
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTRUnitTestingClusterTestParams`](../mtrunittestingclustertestparams.md) object. Pass `nil` if the command doesn’t require any properties from the parameter type.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

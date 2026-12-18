@@ -4,7 +4,7 @@
 **Kind**: method  
 **Role**: Instance Method
 
-Command SetPendingDatasetRequest
+Sets or updates the pending dataset of the border router’s Thread network.
 
 **Availability**:
 - iOS 18.4+
@@ -31,7 +31,12 @@ func setPendingDatasetRequestWith(_ params: MTRThreadBorderRouterManagementClust
 
 ## Discussion
 
-This command SHALL be used to set or update the pending Dataset of the Thread network to which the Border Router is connected, if the Border Router supports PANChange Feature.
+The command requires a border router that supports the `PANChange` feature.
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTRThreadBorderRouterManagementClusterSetPendingDatasetRequestParams`](../mtrthreadborderroutermanagementclustersetpendingdatasetrequestparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

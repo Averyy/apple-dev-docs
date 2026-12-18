@@ -1,6 +1,6 @@
 # init(currency:region:privacyPolicyURL:websiteURL:storeName:deviceName:passTypeIdentifiers:)
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Kind**: init  
 **Role**: Initializer
 

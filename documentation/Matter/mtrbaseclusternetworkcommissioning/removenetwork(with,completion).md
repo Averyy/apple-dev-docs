@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Removes a network configuration on the network interface associated with the cluster instance.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -26,6 +28,11 @@ func removeNetwork(with params: MTRNetworkCommissioningClusterRemoveNetworkParam
 ```objc
 - (void) removeNetworkWithParams:(MTRNetworkCommissioningClusterRemoveNetworkParams *) params completion:(void (^)(MTRNetworkCommissioningClusterNetworkConfigResponseParams *data, NSError *error)) completion;
 ```
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTRNetworkCommissioningClusterRemoveNetworkParams`](../mtrnetworkcommissioningclusterremovenetworkparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the handler receives a response, an [`MTRNetworkCommissioningClusterNetworkConfigResponseParams`](../mtrnetworkcommissioningclusternetworkconfigresponseparams.md) parameter.
 
 
 ---

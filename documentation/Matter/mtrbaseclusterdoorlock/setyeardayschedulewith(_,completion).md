@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Sets a year day schedule that gives a specified user access between a local start time and a local end time.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -26,6 +28,11 @@ func setYearDayScheduleWith(_ params: MTRDoorLockClusterSetYearDayScheduleParams
 ```objc
 - (void) setYearDayScheduleWithParams:(MTRDoorLockClusterSetYearDayScheduleParams *) params completion:(MTRStatusCompletion) completion;
 ```
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTRDoorLockClusterSetYearDayScheduleParams`](../mtrdoorlockclustersetyeardayscheduleparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

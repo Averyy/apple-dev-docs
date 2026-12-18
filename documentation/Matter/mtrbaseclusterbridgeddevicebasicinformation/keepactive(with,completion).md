@@ -4,7 +4,7 @@
 **Kind**: method  
 **Role**: Instance Method
 
-Command KeepActive
+Requests that a bridged device stay active for a given duration the next time it becomes active.
 
 **Availability**:
 - iOS 18.4+
@@ -31,7 +31,12 @@ func keepActive(with params: MTRBridgedDeviceBasicInformationClusterKeepActivePa
 
 ## Discussion
 
-Upon receipt, the server SHALL attempt to keep the bridged device active for the duration specified by the command, when the device is next active.
+The server attempts to keep the bridged device active for the duration that the command specifies, when the device is next active.
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTRBridgedDeviceBasicInformationClusterKeepActiveParams`](../mtrbridgeddevicebasicinformationclusterkeepactiveparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

@@ -36,6 +36,16 @@ The following example shows how to initialize a storage attachment object using 
 - `cachingMode`: The host-level [`VZDiskImageCachingMode`](../vzdiskimagecachingmode.md) policy for the disk image. This is independent of cache layers in the disk image stack.
 - `synchronizationMode`: How the disk image synchronizes with the underlying storage when the guest operating system flushes data, described by one of the available [`VZDiskImageSynchronizationMode`](../vzdiskimagesynchronizationmode.md) modes.
 
+## See Also
+
+### Creating the attachment point
+- [init(url: URL, readOnly: Bool) throws](./init%28url,readonly%29-9qeco.md)
+  Creates the attachment object from the specified disk image.
+- [init(url: URL, readOnly: Bool, cachingMode: VZDiskImageCachingMode, synchronizationMode: VZDiskImageSynchronizationMode) throws](./init%28url,readonly,cachingmode,synchronizationmode%29-36gc5.md)
+  Initialize the attachment from a local file URL.
+- [init(url: URL, readOnly: Bool, cachingMode: VZDiskImageCachingMode, synchronizationMode: VZDiskImageSynchronizationMode) throws](./init%28url,readonly,cachingmode,synchronizationmode%29-36gc5.md)
+  Initialize the attachment from a local file URL.
+
 
 ---
 

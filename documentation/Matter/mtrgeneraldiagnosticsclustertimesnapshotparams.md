@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Time Snapshot command in the General Diagnostics cluster, which takes a snapshot of the system time and the epoch time.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+

@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the View Group command in the Groups cluster, which retrieves the name of a group that an endpoint belongs to.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -22,6 +24,10 @@ class MTRGroupsClusterViewGroupParams
 ```objc
 @interface MTRGroupsClusterViewGroupParams : NSObject
 ```
+
+## Overview
+
+Pass an instance of this type to the [`viewGroup(with:completion:)`](./mtrbaseclustergroups/viewgroup%28with,completion%29.md) method.
 
 ## Topics
 

@@ -21,6 +21,10 @@ A value that indicates the App Store.
 static let consumer: AppTransaction.StoreType
 ```
 
+## Mentions
+
+- [Testing a volume purchase in Xcode](../../testing-a-volume-purchase-in-xcode.md)
+
 ## See Also
 
 ### Getting store types

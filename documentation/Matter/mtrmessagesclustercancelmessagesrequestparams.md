@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Cancel Messages Request command in the Messages cluster, which cancels requests to present messages.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+

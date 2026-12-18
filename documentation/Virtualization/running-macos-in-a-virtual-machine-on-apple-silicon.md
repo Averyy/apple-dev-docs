@@ -12,7 +12,7 @@ Install and run macOS in a virtual machine using the Virtualization framework.
 
 ## Overview
 
-> ❗ **Important**: Starting with macOS 27, this sample project includes an additional Swift scheme and app build target: `sharedBaseImageSampleApp`. This new app demonstrates Swift-only features, such as `DiskImageKit`. While the other versions of the sample `macOSVirtualMachineSampleApp-Objective-C` and `macOSVirtualMachineSampleApp-Swift` compile and run correctly, to take advantage of stacked disk images and other DiskImageKit features, use `sharedBaseImageSampleApp`.
+> ❗ **Important**: Starting with macOS 27, this sample project includes an additional Swift scheme and app build target: `sharedBaseImageSampleApp`. This new app demonstrates Swift-only features, such as [DiskImageKit](../DiskImageKit/DiskImageKit.md). While the other versions of the sample `macOSVirtualMachineSampleApp-Objective-C` and `macOSVirtualMachineSampleApp-Swift` compile and run correctly, to take advantage of stacked disk images and other DiskImageKit features, use `sharedBaseImageSampleApp`.
 
 This sample code project demonstrates how to install and run macOS virtual machines (VMs) on Apple silicon. The Xcode project includes three separate apps:
 

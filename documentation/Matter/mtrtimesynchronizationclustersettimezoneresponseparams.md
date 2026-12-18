@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The response that the Set Time Zone command in the Time Synchronization cluster returns, which indicates whether the node needs a DST offset.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+
@@ -27,7 +29,7 @@ class MTRTimeSynchronizationClusterSetTimeZoneResponseParams
 
 ### Initializers
 - [init(responseValue: [String : Any]) throws](./mtrtimesynchronizationclustersettimezoneresponseparams/init%28responsevalue%29.md)
-  Initialize an MTRTimeSynchronizationClusterSetTimeZoneResponseParams with a response-value dictionary of the sort that MTRDeviceResponseHandler would receive.
+  Creates an instance from a response-value dictionary.
 ### Instance Properties
 - [var dstOffsetRequired: NSNumber](./mtrtimesynchronizationclustersettimezoneresponseparams/dstoffsetrequired.md)
 

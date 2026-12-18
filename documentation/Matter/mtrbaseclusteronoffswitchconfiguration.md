@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+An interface for configuring on and off switching devices.
+
 **Availability**:
 - iOS 16.1+ - Deprecated in 18.2
 - iPadOS 16.1+ - Deprecated in 18.2
@@ -24,6 +26,10 @@ class MTRBaseClusterOnOffSwitchConfiguration
 ```objc
 @interface MTRBaseClusterOnOffSwitchConfiguration : MTRGenericBaseCluster
 ```
+
+## Overview
+
+Use this class to read and write the attributes of this cluster on one endpoint of a node. Create an instance with [`init(device:endpointID:queue:)`](./mtrbaseclusteronoffswitchconfiguration/init%28device,endpointid,queue%29.md), passing the [`MTRBaseDevice`](./mtrbasedevice.md) that represents the node, the ID of the endpoint, and the queue on which the framework calls your completion handlers.
 
 ## Topics
 

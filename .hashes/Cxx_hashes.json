@@ -1,0 +1,1106 @@
+{
+  "hashes": {
+    "https://developer.apple.com/documentation/cxx": {
+      "file_path": "documentation/Cxx/Cxx.md",
+      "hash": "cf426d485b59d7eeae20c9d9ce19f4418ad9f8e46351d4641b9027a9f2174145"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxborrowingiterator": {
+      "file_path": "documentation/Cxx/cxxborrowingiterator.md",
+      "hash": "4a057934b44ad067552ca71d579ef9df732ad10f420c20b28610d42e095edb77"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxborrowingiterator/count": {
+      "file_path": "documentation/Cxx/cxxborrowingiterator/count.md",
+      "hash": "e62270f422f8e8f4b786751723b7beed840f931b9f984645a90ed4491b282754"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxborrowingiterator/init(begin:end:sequence:)": {
+      "file_path": "documentation/Cxx/cxxborrowingiterator/init(begin,end,sequence).md",
+      "hash": "9fdb27156037d1c5cb393e84d9a2e7d0ad2f7d6991e5175867fb4554109d57c6"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxborrowingiterator/nextspan()": {
+      "file_path": "documentation/Cxx/cxxborrowingiterator/nextspan().md",
+      "hash": "b4dd8d6dc5c0ba1b6f51742f5f5eb11118b011bcab5f7303e55d1555541a3dc6"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxborrowingiterator/nextspan(maxcount:)": {
+      "file_path": "documentation/Cxx/cxxborrowingiterator/nextspan(maxcount).md",
+      "hash": "884ee0a1fc6773992bda3f48ec6c6e21efa5cbc3dd3e3110d9d47356a1f16169"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxconvertibletobool": {
+      "file_path": "documentation/Cxx/cxxconvertibletobool.md",
+      "hash": "6fa8720524824e6469f23373c62c7f3fc33bbb8f9dcf22a327f76502bce3e7ac"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxconvertibletocollection": {
+      "file_path": "documentation/Cxx/cxxconvertibletocollection.md",
+      "hash": "39139b433fe6442bd74f31c956e827d8a509d3409a04a9da7b11c7147242406e"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxconvertibletocollection/element": {
+      "file_path": "documentation/Cxx/cxxconvertibletocollection/element.md",
+      "hash": "71d752d1e81eed685693f47c1d1c69375a79894d75c24911bceab2c5c6a90955"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxconvertibletocollection/rawiterator": {
+      "file_path": "documentation/Cxx/cxxconvertibletocollection/rawiterator.md",
+      "hash": "6ce1817039f292904dd0334df760576fba7903b6a0afaf38c73dad4632b8614c"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxdictionary": {
+      "file_path": "documentation/Cxx/cxxdictionary.md",
+      "hash": "f4cfc1f7963388ec4bf62e928080b3dbe535e944efb0508acbe19d205895d89e"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxdictionary/compactmapvalues(_:)-218g4": {
+      "file_path": "documentation/Cxx/cxxdictionary/compactmapvalues(_)-218g4.md",
+      "hash": "accefa2040e09c1821bedf513bbe9bf974a50652582877f60216ab3b015c3915"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxdictionary/compactmapvalues(_:)-9wz36": {
+      "file_path": "documentation/Cxx/cxxdictionary/compactmapvalues(_)-9wz36.md",
+      "hash": "a6b95dc3b820037a1febd50eeb9fbdc823602648fd54dd16e7268e4ea63b3d04"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxdictionary/element": {
+      "file_path": "documentation/Cxx/cxxdictionary/element.md",
+      "hash": "8051c112db063b7632c64beb57d6982886589ff47d709cb4d1472c23f1e58698"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxdictionary/erase(_:)": {
+      "file_path": "documentation/Cxx/cxxdictionary/erase(_).md",
+      "hash": "9a36ffe2856b066654fad44ddf839bca7442bd40f76b5519707c5bcfd18ac21e"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxdictionary/expressiblebydictionaryliteral-implementations": {
+      "file_path": "documentation/Cxx/cxxdictionary/expressiblebydictionaryliteral-implementations.md",
+      "hash": "59fda3bd6d0941336ccec2161273b4029068dfa2ed78e02ff968357e103b5339"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxdictionary/filter(_:)": {
+      "file_path": "documentation/Cxx/cxxdictionary/filter(_).md",
+      "hash": "7122fb65c5dcb7b6bdd2b71db42a6d4df1109e96b2db5e90adf504d730494f6c"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxdictionary/init()": {
+      "file_path": "documentation/Cxx/cxxdictionary/init().md",
+      "hash": "559e510b2e1c9a4b4a4ebc963fde36ae2dde6ba4f878a2f84ff393e414c58d81"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxdictionary/init(_:)": {
+      "file_path": "documentation/Cxx/cxxdictionary/init(_).md",
+      "hash": "b94b1a1d4e9bc6efc0b71e2a37b2e3ccdf424cac2f52763f3902b98a87e8f808"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxdictionary/init(dictionaryliteral:)": {
+      "file_path": "documentation/Cxx/cxxdictionary/init(dictionaryliteral).md",
+      "hash": "bc33ad58745da1923eb1f9a6b03a9762e19ec0fb90a279318c21aeba015fec2e"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxdictionary/init(grouping:by:)": {
+      "file_path": "documentation/Cxx/cxxdictionary/init(grouping,by).md",
+      "hash": "17c9aa9b087283b305032c63e35f4ede31c5efbd7dfd2facd8614cfc6eb944d0"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxdictionary/insertionresult": {
+      "file_path": "documentation/Cxx/cxxdictionary/insertionresult.md",
+      "hash": "bf57fbf109235d2d4bd2e5e666688c0befe7802c0ce0d2daab578684512b0337"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxdictionary/key": {
+      "file_path": "documentation/Cxx/cxxdictionary/key.md",
+      "hash": "99b943e6b26fa221c87eef038031eef41db7363670f83bc5578e39ce42ff7b26"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxdictionary/mapvalues(_:)-46s22": {
+      "file_path": "documentation/Cxx/cxxdictionary/mapvalues(_)-46s22.md",
+      "hash": "50b4c7107f9084e66f59755149b947d17e87ca30fc28965b6aaa811b20a0b4e2"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxdictionary/mapvalues(_:)-9bek8": {
+      "file_path": "documentation/Cxx/cxxdictionary/mapvalues(_)-9bek8.md",
+      "hash": "ecf970659d50ff7de5bdcb1f960bd852f1e4156927209ce5c1b965a5089df7da"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxdictionary/merge(_:uniquingkeyswith:)-5agb4": {
+      "file_path": "documentation/Cxx/cxxdictionary/merge(_,uniquingkeyswith)-5agb4.md",
+      "hash": "ca7c3f607a1d81a631dd1140bbe2f682bdc539bba182156f869d818e7d9aa5de"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxdictionary/merge(_:uniquingkeyswith:)-7h62": {
+      "file_path": "documentation/Cxx/cxxdictionary/merge(_,uniquingkeyswith)-7h62.md",
+      "hash": "42512df461670ce958aa02b666f2052a57f6d1a71629f77af2046fdc19f874bc"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxdictionary/merge(_:uniquingkeyswith:)-885ha": {
+      "file_path": "documentation/Cxx/cxxdictionary/merge(_,uniquingkeyswith)-885ha.md",
+      "hash": "de2f13655d0e91dc89280dbb80aa24bdcd9f1008306065ffb54ba216f37c1463"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxdictionary/merging(_:uniquingkeyswith:)-2gsmu": {
+      "file_path": "documentation/Cxx/cxxdictionary/merging(_,uniquingkeyswith)-2gsmu.md",
+      "hash": "b73f0fe975b763b3e9fb176f194985996a78dfbfaed66e24940ba13371ab3259"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxdictionary/merging(_:uniquingkeyswith:)-5ehky": {
+      "file_path": "documentation/Cxx/cxxdictionary/merging(_,uniquingkeyswith)-5ehky.md",
+      "hash": "d13e414ebafa9d5e66444d83168288481e599b83276ad91d21f4e2f0d4986ade"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxdictionary/merging(_:uniquingkeyswith:)-6epld": {
+      "file_path": "documentation/Cxx/cxxdictionary/merging(_,uniquingkeyswith)-6epld.md",
+      "hash": "d8054aa53a1f95898fe170a4efa45680db5436299b6a7f28eec6dc67192e26aa"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxdictionary/rawiterator": {
+      "file_path": "documentation/Cxx/cxxdictionary/rawiterator.md",
+      "hash": "088c00970c979d0277ec5f8384659d49e329483ef63be5a382fa26513e4f4c65"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxdictionary/rawmutableiterator": {
+      "file_path": "documentation/Cxx/cxxdictionary/rawmutableiterator.md",
+      "hash": "e58d5c7d19ea601a1bea96437e31812b2c3fc3f8f7ccdc0a8b6e3ee87eae9083"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxdictionary/removevalue(forkey:)": {
+      "file_path": "documentation/Cxx/cxxdictionary/removevalue(forkey).md",
+      "hash": "0a1aec45ce7a9bc8bf26c6267d346ee59e50813636d9ba36cf0f94ff63ad6ac9"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxdictionary/size": {
+      "file_path": "documentation/Cxx/cxxdictionary/size.md",
+      "hash": "7cb12b5184aa2bdb517001a4e7e2564d59c20d87267f7703411004d00f234a2d"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxdictionary/subscript(_:)": {
+      "file_path": "documentation/Cxx/cxxdictionary/subscript(_).md",
+      "hash": "310f0c2c9c1600b461e8de9b6f256d82aae57b816a63b915ad0be9b2534a3c3a"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxdictionary/subscript(_:default:)": {
+      "file_path": "documentation/Cxx/cxxdictionary/subscript(_,default).md",
+      "hash": "ff16c8e89430586054291db9c062cb69686688fc395a375c9b1ff842e959c1de"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxdictionary/value": {
+      "file_path": "documentation/Cxx/cxxdictionary/value.md",
+      "hash": "d84dadf2b7ee60ebeee9c0bec3f2ae5aaf991f33b8ec64967ef487c5fde9b35f"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxiterable": {
+      "file_path": "documentation/Cxx/cxxiterable.md",
+      "hash": "eea7bdea8f7015490f8f07e980f60d328a71efc828e1324fc28bbcf4f684bb94"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxiterable/borrowingiterator": {
+      "file_path": "documentation/Cxx/cxxiterable/borrowingiterator.md",
+      "hash": "be92281fc61e6cb6bd9f19aab2e06c09b523a05a5e7fc78d5c71841a4ca64ac7"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxiterable/element": {
+      "file_path": "documentation/Cxx/cxxiterable/element.md",
+      "hash": "cc007c32bf084e03db738462c9f21f995fac7dd1165d1150a811ad3de3d03b60"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxiterable/makeborrowingiterator()": {
+      "file_path": "documentation/Cxx/cxxiterable/makeborrowingiterator().md",
+      "hash": "4022979d38e1701426ebca2ce7d0075fac60154209527ec7b8757ee5aae4fcd9"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxiterable/rawiterator": {
+      "file_path": "documentation/Cxx/cxxiterable/rawiterator.md",
+      "hash": "823189240b01e691d49e88728c2b9d80fae97e5980275493c2d31c4645c96891"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxiterator": {
+      "file_path": "documentation/Cxx/cxxiterator.md",
+      "hash": "3cede5a63fafc7783da490d5517b9b92b555aaaf432eca00fd323d7fd63223c5"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxiterator/init(sequence:)": {
+      "file_path": "documentation/Cxx/cxxiterator/init(sequence).md",
+      "hash": "4b1bba6db3031b3aa239b131fd71877b4a4a0889a310be921f4d64a8088fdc02"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxmutablerandomaccesscollection": {
+      "file_path": "documentation/Cxx/cxxmutablerandomaccesscollection.md",
+      "hash": "e35c32f97095466917106f4d7c01a65b0c173692817cb77a13bca60c549c82eb"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxmutablerandomaccesscollection/rawmutableiterator": {
+      "file_path": "documentation/Cxx/cxxmutablerandomaccesscollection/rawmutableiterator.md",
+      "hash": "17d3fadec2681e93b40fea581eb5592e4b13bbeff27fbdffbdc7ea8c1e0922d7"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxmutablerandomaccesscollection/subscript(_:)": {
+      "file_path": "documentation/Cxx/cxxmutablerandomaccesscollection/subscript(_).md",
+      "hash": "1c705eba99dbe6f9fc332cd229a26fdf72953f138d728fb2d2249b7fdc85ea23"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxmutablespan": {
+      "file_path": "documentation/Cxx/cxxmutablespan.md",
+      "hash": "d3d306910365ecd4bd66e2433ab1e3a0a99f0f5a5247a19cc0189a01b5a2381b"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxmutablespan/element": {
+      "file_path": "documentation/Cxx/cxxmutablespan/element.md",
+      "hash": "79fc80883d6c5fc6713888fc96a5e31f9e5b1ae9f5d5bfc37eef56bbe4001564"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxmutablespan/init()": {
+      "file_path": "documentation/Cxx/cxxmutablespan/init().md",
+      "hash": "5f0bd9a8e204327f5fb3483b94674199abb4dafc1e11cb712b2327f03b0ae47e"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxmutablespan/init(_:)-2yxw9": {
+      "file_path": "documentation/Cxx/cxxmutablespan/init(_)-2yxw9.md",
+      "hash": "490bc45cd7275d2ab8eb3ea0d916641d3610bbccdf454d4ed62b4580d057a344"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxmutablespan/init(_:)-6j9kz": {
+      "file_path": "documentation/Cxx/cxxmutablespan/init(_)-6j9kz.md",
+      "hash": "86f4f9d546a79ba4c851c6ef21191d32dc321f649ef2637370db4d3513763a39"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxmutablespan/init(_:_:)": {
+      "file_path": "documentation/Cxx/cxxmutablespan/init(_,_).md",
+      "hash": "fe08bb74922e04a891ce34a33cb7a4f3a6342c801e80f4a9b3bdac1ac5e360cf"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxmutablespan/size": {
+      "file_path": "documentation/Cxx/cxxmutablespan/size.md",
+      "hash": "a80243d4aba093e7593310599e902363bbc87fd21c0bf0e75456a70a7d21e16c"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxmutablespan/size()": {
+      "file_path": "documentation/Cxx/cxxmutablespan/size().md",
+      "hash": "f5e7a6821aec6d45c34a4a3a908003fa6eb64f5e25d9d570ec0dcf94bf32b49d"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxoptional": {
+      "file_path": "documentation/Cxx/cxxoptional.md",
+      "hash": "2c86592a16a745370442d4a0dc11aaad8655f449ebbf92d1c66729071548fc87"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxoptional/expressiblebynilliteral-implementations": {
+      "file_path": "documentation/Cxx/cxxoptional/expressiblebynilliteral-implementations.md",
+      "hash": "c2f4891e1edc6fdd954aa73617952069f63e4aa5be2943b422d71f5397d93228"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxoptional/hasvalue": {
+      "file_path": "documentation/Cxx/cxxoptional/hasvalue.md",
+      "hash": "e0e6a536b1b6ba08b2145ce0040593632d1c0ea593acc5f6cd4601dc16053acf"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxoptional/init()": {
+      "file_path": "documentation/Cxx/cxxoptional/init().md",
+      "hash": "9dae79b742cf8f4a8cb55f3d09f57d5077227aff5a9d38e6c8f8b39b3fbff321"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxoptional/init(_:)": {
+      "file_path": "documentation/Cxx/cxxoptional/init(_).md",
+      "hash": "c6d41104ae96c3e4b0e106c60ac3831927404e7aee2871b087926f426babf356"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxoptional/init(nilliteral:)": {
+      "file_path": "documentation/Cxx/cxxoptional/init(nilliteral).md",
+      "hash": "004222a02dfa9ed540a450e566f563c643ed6b16cc5be45316fd1c2fef71d5f0"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxoptional/pointee": {
+      "file_path": "documentation/Cxx/cxxoptional/pointee.md",
+      "hash": "c93f19d78ea1916cfa06616d2e1fa4977f3a80032e78eb7498324a71e577c235"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxoptional/value": {
+      "file_path": "documentation/Cxx/cxxoptional/value.md",
+      "hash": "f5b30e6190e86092debd67aff42ae8059e1d765a3fb11407407786f6fa5db2ac"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxoptional/wrapped": {
+      "file_path": "documentation/Cxx/cxxoptional/wrapped.md",
+      "hash": "80ae66005f5e23bdb25b007276d3d74640a1fc8ed95fa8d0310ea49ae5548a82"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxpair": {
+      "file_path": "documentation/Cxx/cxxpair.md",
+      "hash": "469c315fed65333f02ac8eb1fbe7e21c254cc5b1d9b2628af91f60b5b5f913d4"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxpair/first-swift.associatedtype": {
+      "file_path": "documentation/Cxx/cxxpair/first-swift.associatedtype.md",
+      "hash": "59c9cd33b0b9535f6dcfaf8c4eda755825458201f3a5ec47e547415a3559eaa3"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxpair/first-swift.property": {
+      "file_path": "documentation/Cxx/cxxpair/first-swift.property.md",
+      "hash": "28e99c4bb4be2eebd8463f2eb3549cc8e3b1efedf9457e553a25bfdfa6423450"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxpair/init(first:second:)": {
+      "file_path": "documentation/Cxx/cxxpair/init(first,second).md",
+      "hash": "2b8c59e301881742dec1ced6f4fa4755299f7d0d3046ca022fd720f30a412c5a"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxpair/second-swift.associatedtype": {
+      "file_path": "documentation/Cxx/cxxpair/second-swift.associatedtype.md",
+      "hash": "14c17ea896299b0bdc954f1dcacb2053f7ec158646b5a76b1a2999366b6a80a3"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxpair/second-swift.property": {
+      "file_path": "documentation/Cxx/cxxpair/second-swift.property.md",
+      "hash": "c2f5640a35fb88425884351d5c6b7910e8e710c8b622d5daa114b6a6276f5f55"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxrandomaccesscollection": {
+      "file_path": "documentation/Cxx/cxxrandomaccesscollection.md",
+      "hash": "9afc58bb5526b5183db6db7772c6d93fbc9c37e09083ed1ca18a888f347f030a"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxrandomaccesscollection/count": {
+      "file_path": "documentation/Cxx/cxxrandomaccesscollection/count.md",
+      "hash": "da7ef7e55474541604f223881ff21e7faede07c298751ddd11095ebbab0af87e"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxrandomaccesscollection/element": {
+      "file_path": "documentation/Cxx/cxxrandomaccesscollection/element.md",
+      "hash": "b2a59ac4a4ef4fd6168217e78af629bf1eb240f95d9fe330b0220d2a588e385a"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxrandomaccesscollection/endindex": {
+      "file_path": "documentation/Cxx/cxxrandomaccesscollection/endindex.md",
+      "hash": "a8fa53707b8436340b7c293b3262bc9161363bd47d2b1baab7975874aee4741f"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxrandomaccesscollection/index": {
+      "file_path": "documentation/Cxx/cxxrandomaccesscollection/index.md",
+      "hash": "bfd40cbaedf696c7218498a0651e5f2db6367e4b3e6fe5153628aa8c1a089bde"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxrandomaccesscollection/indices": {
+      "file_path": "documentation/Cxx/cxxrandomaccesscollection/indices.md",
+      "hash": "9fe433ef025a25a1b087c0e7ff1b79eaa5366bf411bb67caaaaf18a4e6ffff4f"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxrandomaccesscollection/iterator": {
+      "file_path": "documentation/Cxx/cxxrandomaccesscollection/iterator.md",
+      "hash": "889cff3df023980e2024ddce2889e596c29a445f8f9059925295b8e7756d2298"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxrandomaccesscollection/rawiterator": {
+      "file_path": "documentation/Cxx/cxxrandomaccesscollection/rawiterator.md",
+      "hash": "fb8fdbc78ba823d7654d2a7d1c4b9230035e248c4b11354b6ce6f4ed447adaa1"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxrandomaccesscollection/startindex": {
+      "file_path": "documentation/Cxx/cxxrandomaccesscollection/startindex.md",
+      "hash": "b07f62162d1fdf1b457aea3c658a495de1ebaa41bb2517652b53f922393336ab"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxrandomaccesscollection/subscript(_:)": {
+      "file_path": "documentation/Cxx/cxxrandomaccesscollection/subscript(_).md",
+      "hash": "d766396e40707c08b1e4500de5cc174016d0ed2d2718f3280defe7fe5da78aa6"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxrandomaccesscollection/subsequence": {
+      "file_path": "documentation/Cxx/cxxrandomaccesscollection/subsequence.md",
+      "hash": "91954627afcd6b252a7fcb620a249da834e2acb13e1347aaa3a170baa337420f"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxsequence": {
+      "file_path": "documentation/Cxx/cxxsequence.md",
+      "hash": "27c4d37b78c16fdd22bdc6f51924ab63a9bce930a384d9fac77aa33343c39d32"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxsequence/element": {
+      "file_path": "documentation/Cxx/cxxsequence/element.md",
+      "hash": "28b51f8c0b3f1568db4c75d1644bc7781add687b082630a2107fb1b83c90c1db"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxsequence/iterator": {
+      "file_path": "documentation/Cxx/cxxsequence/iterator.md",
+      "hash": "46c8d1353cea5151a3f37400120e7409c328ebb6f3dd01740500e3c107a24d14"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxsequence/makeiterator()": {
+      "file_path": "documentation/Cxx/cxxsequence/makeiterator().md",
+      "hash": "afa006a82a9821e52496625a28958fbc7be54889e554006e54f53dbb32491648"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxsequence/rawiterator": {
+      "file_path": "documentation/Cxx/cxxsequence/rawiterator.md",
+      "hash": "5c55077fe6d0893d00acb8c05ed4337cc4fd27c1e5b8ce72d0521536eeb84370"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxset": {
+      "file_path": "documentation/Cxx/cxxset.md",
+      "hash": "3b93a57e13793155914ed9332cd88c66a146b4ff6d1543f37282ef5ecb1e4829"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxset/contains(_:)": {
+      "file_path": "documentation/Cxx/cxxset/contains(_).md",
+      "hash": "3b4c231572bf92ccc7de2008f814293c40062124c432431a53417265e8d5668c"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxset/count(_:)": {
+      "file_path": "documentation/Cxx/cxxset/count(_).md",
+      "hash": "475c1dd3419427b2f15405f1e4e0def77a5989322ddca867c2dfc50388017bf9"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxset/element": {
+      "file_path": "documentation/Cxx/cxxset/element.md",
+      "hash": "245ace37df3f0655fb7e5bb2d7f2bd7a2c185bc71ebff5b4fbfeb9309ebe9219"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxset/init()": {
+      "file_path": "documentation/Cxx/cxxset/init().md",
+      "hash": "d80b06e50ae7d332b7d6f9721d084e83caad625f0a030b6fc4f851967f7b8184"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxset/init(_:)": {
+      "file_path": "documentation/Cxx/cxxset/init(_).md",
+      "hash": "604975e7ee8a22852e8af0fcd0d8474970645a11ee68ee060c9bf2c55af33304"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxset/init(arrayliteral:)": {
+      "file_path": "documentation/Cxx/cxxset/init(arrayliteral).md",
+      "hash": "eef085c06a32956c4a7d936fd48b4f90967262d559962494fa587564c88e9960"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxset/insertionresult": {
+      "file_path": "documentation/Cxx/cxxset/insertionresult.md",
+      "hash": "9386f55b5ae6d5553fd614f12456afc639eaeeea5e0e8010975ff6efdf9e2e7a"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxset/rawiterator": {
+      "file_path": "documentation/Cxx/cxxset/rawiterator.md",
+      "hash": "6134bb28f227d5d0cf3d67ba3800588b1b01af9f18b885789def0aa5bf5845db"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxset/rawmutableiterator": {
+      "file_path": "documentation/Cxx/cxxset/rawmutableiterator.md",
+      "hash": "0360756090ba5e0cc9c8e8bc9ed657bc83d8f16aeb9c6c1c94079c45b40af7fd"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxset/size": {
+      "file_path": "documentation/Cxx/cxxset/size.md",
+      "hash": "524cc2f09c00298dff0338fa79b7ecb511024e504848bafdf3f71cf1b0410dbd"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxspan": {
+      "file_path": "documentation/Cxx/cxxspan.md",
+      "hash": "181c2bf2e5490af3b51753ad461456bbec0e1897edff624f192b6ee5afd17b3e"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxspan/element": {
+      "file_path": "documentation/Cxx/cxxspan/element.md",
+      "hash": "46c534add1fb282a97cccded101e9f7b00b322b7ce427363cd5731c14524ae98"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxspan/init()": {
+      "file_path": "documentation/Cxx/cxxspan/init().md",
+      "hash": "76800cd51ca24c0c3cf5cc9a3db6171df1a9d594ec7b220dfe4d43873d33a45c"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxspan/init(_:)-1orx7": {
+      "file_path": "documentation/Cxx/cxxspan/init(_)-1orx7.md",
+      "hash": "8bb4bbe50cad2b4c23decb377b27f41450f60cb49e025b66701bf8c4748d3af4"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxspan/init(_:)-73hp6": {
+      "file_path": "documentation/Cxx/cxxspan/init(_)-73hp6.md",
+      "hash": "242b9aa8f82bc60370bbcce15ace725c0b57db5ac4dbebba9fd4f640ef7d5b9a"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxspan/init(_:)-749nt": {
+      "file_path": "documentation/Cxx/cxxspan/init(_)-749nt.md",
+      "hash": "e8b33c3f74b9a43b1efe0e1fc9d81a849f07f3a3fb6b07afbb676187b1e890e4"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxspan/init(_:_:)": {
+      "file_path": "documentation/Cxx/cxxspan/init(_,_).md",
+      "hash": "c17ae7c23f278fab18ec37f046a8e1fbb56ebc57888feb85bbd695611f53f932"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxspan/size": {
+      "file_path": "documentation/Cxx/cxxspan/size.md",
+      "hash": "a83fc6a61e7bdf97e6b815362746bc57fa0a1c3367d6faf18692c980bb8f3726"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxspan/size()": {
+      "file_path": "documentation/Cxx/cxxspan/size().md",
+      "hash": "a77fae67cbbd69cf1f2c5af9327c0e1eebc157b584374ec6dcb9174bca4ed0c9"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxuniqueset": {
+      "file_path": "documentation/Cxx/cxxuniqueset.md",
+      "hash": "0e48e29fcd5ed07dfe4e3ab38284cd3e890ab4e15ee60c0baf2371bab65a7bf5"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxuniqueset/insert(_:)": {
+      "file_path": "documentation/Cxx/cxxuniqueset/insert(_).md",
+      "hash": "f0fc85c88ddac6ed4eb9266d2a79ea0f49fde4db237e989c0a2710b9697527e1"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxuniqueset/insertionresult": {
+      "file_path": "documentation/Cxx/cxxuniqueset/insertionresult.md",
+      "hash": "66465d230e5e464297880210d9b6e39ddc0b5ef6a7be5794da316c285cda178d"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxuniqueset/remove(_:)": {
+      "file_path": "documentation/Cxx/cxxuniqueset/remove(_).md",
+      "hash": "84a48a7c193d8021bb588d462326c0d702b98ca7365597dc12977284a413d49e"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxvector": {
+      "file_path": "documentation/Cxx/cxxvector.md",
+      "hash": "c3a334e2e64137af0c77429cf11ebc4c626a483955ba7b44ea138db76db814c8"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxvector/element": {
+      "file_path": "documentation/Cxx/cxxvector/element.md",
+      "hash": "9da6f05173669816032a65222d1abe1d381cf102d21a53420fc0f0377e3f8ccc"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxvector/init()": {
+      "file_path": "documentation/Cxx/cxxvector/init().md",
+      "hash": "8460c6430d14bf9649d074a405d0368c4aacc61ba74e076a291c264913034956"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxvector/init(_:)": {
+      "file_path": "documentation/Cxx/cxxvector/init(_).md",
+      "hash": "e7d9e63e82017e69138355c6a8180a3798776f6c1dcfbfd6b463df40359f1e62"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxvector/init(arrayliteral:)": {
+      "file_path": "documentation/Cxx/cxxvector/init(arrayliteral).md",
+      "hash": "76431a6453bf063a54dd01c0abf9219efafc810adea40b16a4bb6b88a24d558d"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxvector/push_back(_:)": {
+      "file_path": "documentation/Cxx/cxxvector/push_back(_).md",
+      "hash": "6ea55bb2e34607cb3223f848b06fe8b8194fc29f6b8fbdee8cbdda6978d25036"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxvector/rawiterator": {
+      "file_path": "documentation/Cxx/cxxvector/rawiterator.md",
+      "hash": "893f4add4a57a7cf886f20ea7762012cf9f305e404b548e99714313e7db820ce"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxvector/size": {
+      "file_path": "documentation/Cxx/cxxvector/size.md",
+      "hash": "a30acc65c1458e773036a9d11e1cef5bc0b9fd5c04d50471caf40c91481ce9c7"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxvector/size()": {
+      "file_path": "documentation/Cxx/cxxvector/size().md",
+      "hash": "2efb381f86dfc05498f59c3b2cc616737cb852da379793822f92eed6d6e63a9c"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxvector/span": {
+      "file_path": "documentation/Cxx/cxxvector/span.md",
+      "hash": "f303892d2606c3a021fa74fa3a3b2814c6174e9e53b81cc25cd7c179b66e9fa2"
+    },
+    "https://developer.apple.com/documentation/cxx/unsafecxxcontiguousiterator": {
+      "file_path": "documentation/Cxx/unsafecxxcontiguousiterator.md",
+      "hash": "85d89d45ef8d86697da834eb351eb585860bdc2654097d722f6bbfbb51691798"
+    },
+    "https://developer.apple.com/documentation/cxx/unsafecxxinputiterator": {
+      "file_path": "documentation/Cxx/unsafecxxinputiterator.md",
+      "hash": "6dfa4efca88c471fa0668c0a49e7405bc29278ba3f162a0b29a543bef2233ed8"
+    },
+    "https://developer.apple.com/documentation/cxx/unsafecxxinputiterator/dereferenceresult": {
+      "file_path": "documentation/Cxx/unsafecxxinputiterator/dereferenceresult.md",
+      "hash": "0c8a69987e43927d537d17d4a5eefd2767ba0030f330283b2a364583a514dc3e"
+    },
+    "https://developer.apple.com/documentation/cxx/unsafecxxinputiterator/pointee-swift.associatedtype": {
+      "file_path": "documentation/Cxx/unsafecxxinputiterator/pointee-swift.associatedtype.md",
+      "hash": "458ca5dca00a7364dede27d45e11d901e5ff60ebb6862999b5cc6ad145c68ae8"
+    },
+    "https://developer.apple.com/documentation/cxx/unsafecxxinputiterator/pointee-swift.property": {
+      "file_path": "documentation/Cxx/unsafecxxinputiterator/pointee-swift.property.md",
+      "hash": "0e92dcbd9821b656e0987150405f9c045d70f194716055f36a0c28a511e3aa23"
+    },
+    "https://developer.apple.com/documentation/cxx/unsafecxxinputiterator/successor()": {
+      "file_path": "documentation/Cxx/unsafecxxinputiterator/successor().md",
+      "hash": "869831e768a3dde116ba837d3617a2cd3663c937f8edef2c0923f1dc98cdc9ca"
+    },
+    "https://developer.apple.com/documentation/cxx/unsafecxxmutablecontiguousiterator": {
+      "file_path": "documentation/Cxx/unsafecxxmutablecontiguousiterator.md",
+      "hash": "85fce245f24b6a08a24cce69519974df669d840792f55895c8a45eedaa5e4d37"
+    },
+    "https://developer.apple.com/documentation/cxx/unsafecxxmutableinputiterator": {
+      "file_path": "documentation/Cxx/unsafecxxmutableinputiterator.md",
+      "hash": "12501536e78382660409d4d13a65f463e035eae4d193a55848e1bbae7adeab28"
+    },
+    "https://developer.apple.com/documentation/cxx/unsafecxxmutableinputiterator/pointee": {
+      "file_path": "documentation/Cxx/unsafecxxmutableinputiterator/pointee.md",
+      "hash": "bbe832575532a5a2bc22ddc8ffc5495f4dff6b3872df535c7fe0d1e39d597b1a"
+    },
+    "https://developer.apple.com/documentation/cxx/unsafecxxmutablerandomaccessiterator": {
+      "file_path": "documentation/Cxx/unsafecxxmutablerandomaccessiterator.md",
+      "hash": "0daa47a8c9984064aaef647e9b022ff8ae7b128befab3bf90622316c298706f0"
+    },
+    "https://developer.apple.com/documentation/cxx/unsafecxxrandomaccessiterator": {
+      "file_path": "documentation/Cxx/unsafecxxrandomaccessiterator.md",
+      "hash": "5976674516bf07cb3ece9bd0f4636500f70eb7b9d7cf4acfe523775b1b317c84"
+    },
+    "https://developer.apple.com/documentation/cxx/unsafecxxrandomaccessiterator/+=(_:_:)": {
+      "file_path": "documentation/Cxx/unsafecxxrandomaccessiterator/pluseq(_,_).md",
+      "hash": "ab1d6484d860213de8928e20b43881729dafb35c68da998f5eb083d024936bd1"
+    },
+    "https://developer.apple.com/documentation/cxx/unsafecxxrandomaccessiterator/-(_:_:)": {
+      "file_path": "documentation/Cxx/unsafecxxrandomaccessiterator/minus(_,_).md",
+      "hash": "7493525fc4ab09006c290729b813cf36148ce88f7c4270dba97db3549ca1b52a"
+    },
+    "https://developer.apple.com/documentation/cxx/unsafecxxrandomaccessiterator/distance": {
+      "file_path": "documentation/Cxx/unsafecxxrandomaccessiterator/distance.md",
+      "hash": "858439db5fe8495f55828deeaed3f6aed9a3cf4dd4508f6ad1f8af81b68833e6"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx.json": {
+      "file_path": "documentation/Cxx/Cxx.md",
+      "hash": "cf426d485b59d7eeae20c9d9ce19f4418ad9f8e46351d4641b9027a9f2174145"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxborrowingiterator.json": {
+      "file_path": "documentation/Cxx/cxxborrowingiterator.md",
+      "hash": "4a057934b44ad067552ca71d579ef9df732ad10f420c20b28610d42e095edb77"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxborrowingiterator/count.json": {
+      "file_path": "documentation/Cxx/cxxborrowingiterator/count.md",
+      "hash": "e62270f422f8e8f4b786751723b7beed840f931b9f984645a90ed4491b282754"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxborrowingiterator/init(begin:end:sequence:).json": {
+      "file_path": "documentation/Cxx/cxxborrowingiterator/init(begin,end,sequence).md",
+      "hash": "9fdb27156037d1c5cb393e84d9a2e7d0ad2f7d6991e5175867fb4554109d57c6"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxborrowingiterator/nextspan().json": {
+      "file_path": "documentation/Cxx/cxxborrowingiterator/nextspan().md",
+      "hash": "b4dd8d6dc5c0ba1b6f51742f5f5eb11118b011bcab5f7303e55d1555541a3dc6"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxborrowingiterator/nextspan(maxcount:).json": {
+      "file_path": "documentation/Cxx/cxxborrowingiterator/nextspan(maxcount).md",
+      "hash": "884ee0a1fc6773992bda3f48ec6c6e21efa5cbc3dd3e3110d9d47356a1f16169"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxconvertibletobool.json": {
+      "file_path": "documentation/Cxx/cxxconvertibletobool.md",
+      "hash": "6fa8720524824e6469f23373c62c7f3fc33bbb8f9dcf22a327f76502bce3e7ac"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxconvertibletocollection.json": {
+      "file_path": "documentation/Cxx/cxxconvertibletocollection.md",
+      "hash": "39139b433fe6442bd74f31c956e827d8a509d3409a04a9da7b11c7147242406e"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxconvertibletocollection/element.json": {
+      "file_path": "documentation/Cxx/cxxconvertibletocollection/element.md",
+      "hash": "71d752d1e81eed685693f47c1d1c69375a79894d75c24911bceab2c5c6a90955"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxconvertibletocollection/foreach(_:)-5ds8r.json": {
+      "error": "HTTP 403",
+      "status": "error"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxconvertibletocollection/foreach(_:)-7bkbm.json": {
+      "error": "HTTP 403",
+      "status": "error"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxconvertibletocollection/rawiterator.json": {
+      "file_path": "documentation/Cxx/cxxconvertibletocollection/rawiterator.md",
+      "hash": "6ce1817039f292904dd0334df760576fba7903b6a0afaf38c73dad4632b8614c"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxdictionary.json": {
+      "file_path": "documentation/Cxx/cxxdictionary.md",
+      "hash": "f4cfc1f7963388ec4bf62e928080b3dbe535e944efb0508acbe19d205895d89e"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxdictionary/compactmapvalues(_:)-218g4.json": {
+      "file_path": "documentation/Cxx/cxxdictionary/compactmapvalues(_)-218g4.md",
+      "hash": "accefa2040e09c1821bedf513bbe9bf974a50652582877f60216ab3b015c3915"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxdictionary/compactmapvalues(_:)-9wz36.json": {
+      "file_path": "documentation/Cxx/cxxdictionary/compactmapvalues(_)-9wz36.md",
+      "hash": "a6b95dc3b820037a1febd50eeb9fbdc823602648fd54dd16e7268e4ea63b3d04"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxdictionary/element.json": {
+      "file_path": "documentation/Cxx/cxxdictionary/element.md",
+      "hash": "8051c112db063b7632c64beb57d6982886589ff47d709cb4d1472c23f1e58698"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxdictionary/erase(_:).json": {
+      "file_path": "documentation/Cxx/cxxdictionary/erase(_).md",
+      "hash": "9a36ffe2856b066654fad44ddf839bca7442bd40f76b5519707c5bcfd18ac21e"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxdictionary/expressiblebydictionaryliteral-implementations.json": {
+      "file_path": "documentation/Cxx/cxxdictionary/expressiblebydictionaryliteral-implementations.md",
+      "hash": "59fda3bd6d0941336ccec2161273b4029068dfa2ed78e02ff968357e103b5339"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxdictionary/filter(_:).json": {
+      "file_path": "documentation/Cxx/cxxdictionary/filter(_).md",
+      "hash": "7122fb65c5dcb7b6bdd2b71db42a6d4df1109e96b2db5e90adf504d730494f6c"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxdictionary/init().json": {
+      "file_path": "documentation/Cxx/cxxdictionary/init().md",
+      "hash": "559e510b2e1c9a4b4a4ebc963fde36ae2dde6ba4f878a2f84ff393e414c58d81"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxdictionary/init(_:).json": {
+      "file_path": "documentation/Cxx/cxxdictionary/init(_).md",
+      "hash": "b94b1a1d4e9bc6efc0b71e2a37b2e3ccdf424cac2f52763f3902b98a87e8f808"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxdictionary/init(dictionaryliteral:).json": {
+      "file_path": "documentation/Cxx/cxxdictionary/init(dictionaryliteral).md",
+      "hash": "bc33ad58745da1923eb1f9a6b03a9762e19ec0fb90a279318c21aeba015fec2e"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxdictionary/init(grouping:by:).json": {
+      "file_path": "documentation/Cxx/cxxdictionary/init(grouping,by).md",
+      "hash": "17c9aa9b087283b305032c63e35f4ede31c5efbd7dfd2facd8614cfc6eb944d0"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxdictionary/insertionresult.json": {
+      "file_path": "documentation/Cxx/cxxdictionary/insertionresult.md",
+      "hash": "bf57fbf109235d2d4bd2e5e666688c0befe7802c0ce0d2daab578684512b0337"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxdictionary/key.json": {
+      "file_path": "documentation/Cxx/cxxdictionary/key.md",
+      "hash": "99b943e6b26fa221c87eef038031eef41db7363670f83bc5578e39ce42ff7b26"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxdictionary/mapvalues(_:)-46s22.json": {
+      "file_path": "documentation/Cxx/cxxdictionary/mapvalues(_)-46s22.md",
+      "hash": "50b4c7107f9084e66f59755149b947d17e87ca30fc28965b6aaa811b20a0b4e2"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxdictionary/mapvalues(_:)-9bek8.json": {
+      "file_path": "documentation/Cxx/cxxdictionary/mapvalues(_)-9bek8.md",
+      "hash": "ecf970659d50ff7de5bdcb1f960bd852f1e4156927209ce5c1b965a5089df7da"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxdictionary/merge(_:uniquingkeyswith:)-5agb4.json": {
+      "file_path": "documentation/Cxx/cxxdictionary/merge(_,uniquingkeyswith)-5agb4.md",
+      "hash": "ca7c3f607a1d81a631dd1140bbe2f682bdc539bba182156f869d818e7d9aa5de"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxdictionary/merge(_:uniquingkeyswith:)-7h62.json": {
+      "file_path": "documentation/Cxx/cxxdictionary/merge(_,uniquingkeyswith)-7h62.md",
+      "hash": "42512df461670ce958aa02b666f2052a57f6d1a71629f77af2046fdc19f874bc"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxdictionary/merge(_:uniquingkeyswith:)-885ha.json": {
+      "file_path": "documentation/Cxx/cxxdictionary/merge(_,uniquingkeyswith)-885ha.md",
+      "hash": "de2f13655d0e91dc89280dbb80aa24bdcd9f1008306065ffb54ba216f37c1463"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxdictionary/merging(_:uniquingkeyswith:)-2gsmu.json": {
+      "file_path": "documentation/Cxx/cxxdictionary/merging(_,uniquingkeyswith)-2gsmu.md",
+      "hash": "b73f0fe975b763b3e9fb176f194985996a78dfbfaed66e24940ba13371ab3259"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxdictionary/merging(_:uniquingkeyswith:)-5ehky.json": {
+      "file_path": "documentation/Cxx/cxxdictionary/merging(_,uniquingkeyswith)-5ehky.md",
+      "hash": "d13e414ebafa9d5e66444d83168288481e599b83276ad91d21f4e2f0d4986ade"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxdictionary/merging(_:uniquingkeyswith:)-6epld.json": {
+      "file_path": "documentation/Cxx/cxxdictionary/merging(_,uniquingkeyswith)-6epld.md",
+      "hash": "d8054aa53a1f95898fe170a4efa45680db5436299b6a7f28eec6dc67192e26aa"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxdictionary/rawiterator.json": {
+      "file_path": "documentation/Cxx/cxxdictionary/rawiterator.md",
+      "hash": "088c00970c979d0277ec5f8384659d49e329483ef63be5a382fa26513e4f4c65"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxdictionary/rawmutableiterator.json": {
+      "file_path": "documentation/Cxx/cxxdictionary/rawmutableiterator.md",
+      "hash": "e58d5c7d19ea601a1bea96437e31812b2c3fc3f8f7ccdc0a8b6e3ee87eae9083"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxdictionary/removevalue(forkey:).json": {
+      "file_path": "documentation/Cxx/cxxdictionary/removevalue(forkey).md",
+      "hash": "0a1aec45ce7a9bc8bf26c6267d346ee59e50813636d9ba36cf0f94ff63ad6ac9"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxdictionary/size.json": {
+      "file_path": "documentation/Cxx/cxxdictionary/size.md",
+      "hash": "7cb12b5184aa2bdb517001a4e7e2564d59c20d87267f7703411004d00f234a2d"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxdictionary/subscript(_:).json": {
+      "file_path": "documentation/Cxx/cxxdictionary/subscript(_).md",
+      "hash": "310f0c2c9c1600b461e8de9b6f256d82aae57b816a63b915ad0be9b2534a3c3a"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxdictionary/subscript(_:default:).json": {
+      "file_path": "documentation/Cxx/cxxdictionary/subscript(_,default).md",
+      "hash": "ff16c8e89430586054291db9c062cb69686688fc395a375c9b1ff842e959c1de"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxdictionary/value.json": {
+      "file_path": "documentation/Cxx/cxxdictionary/value.md",
+      "hash": "d84dadf2b7ee60ebeee9c0bec3f2ae5aaf991f33b8ec64967ef487c5fde9b35f"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxiterable.json": {
+      "file_path": "documentation/Cxx/cxxiterable.md",
+      "hash": "eea7bdea8f7015490f8f07e980f60d328a71efc828e1324fc28bbcf4f684bb94"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxiterable/borrowingiterator.json": {
+      "file_path": "documentation/Cxx/cxxiterable/borrowingiterator.md",
+      "hash": "be92281fc61e6cb6bd9f19aab2e06c09b523a05a5e7fc78d5c71841a4ca64ac7"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxiterable/element.json": {
+      "file_path": "documentation/Cxx/cxxiterable/element.md",
+      "hash": "cc007c32bf084e03db738462c9f21f995fac7dd1165d1150a811ad3de3d03b60"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxiterable/makeborrowingiterator().json": {
+      "file_path": "documentation/Cxx/cxxiterable/makeborrowingiterator().md",
+      "hash": "4022979d38e1701426ebca2ce7d0075fac60154209527ec7b8757ee5aae4fcd9"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxiterable/rawiterator.json": {
+      "file_path": "documentation/Cxx/cxxiterable/rawiterator.md",
+      "hash": "823189240b01e691d49e88728c2b9d80fae97e5980275493c2d31c4645c96891"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxiterator.json": {
+      "file_path": "documentation/Cxx/cxxiterator.md",
+      "hash": "3cede5a63fafc7783da490d5517b9b92b555aaaf432eca00fd323d7fd63223c5"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxiterator/init(sequence:).json": {
+      "file_path": "documentation/Cxx/cxxiterator/init(sequence).md",
+      "hash": "4b1bba6db3031b3aa239b131fd71877b4a4a0889a310be921f4d64a8088fdc02"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxmutablerandomaccesscollection.json": {
+      "file_path": "documentation/Cxx/cxxmutablerandomaccesscollection.md",
+      "hash": "e35c32f97095466917106f4d7c01a65b0c173692817cb77a13bca60c549c82eb"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxmutablerandomaccesscollection/rawmutableiterator.json": {
+      "file_path": "documentation/Cxx/cxxmutablerandomaccesscollection/rawmutableiterator.md",
+      "hash": "17d3fadec2681e93b40fea581eb5592e4b13bbeff27fbdffbdc7ea8c1e0922d7"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxmutablerandomaccesscollection/subscript(_:).json": {
+      "file_path": "documentation/Cxx/cxxmutablerandomaccesscollection/subscript(_).md",
+      "hash": "1c705eba99dbe6f9fc332cd229a26fdf72953f138d728fb2d2249b7fdc85ea23"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxmutablespan.json": {
+      "file_path": "documentation/Cxx/cxxmutablespan.md",
+      "hash": "d3d306910365ecd4bd66e2433ab1e3a0a99f0f5a5247a19cc0189a01b5a2381b"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxmutablespan/element.json": {
+      "file_path": "documentation/Cxx/cxxmutablespan/element.md",
+      "hash": "79fc80883d6c5fc6713888fc96a5e31f9e5b1ae9f5d5bfc37eef56bbe4001564"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxmutablespan/init().json": {
+      "file_path": "documentation/Cxx/cxxmutablespan/init().md",
+      "hash": "5f0bd9a8e204327f5fb3483b94674199abb4dafc1e11cb712b2327f03b0ae47e"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxmutablespan/init(_:)-2yxw9.json": {
+      "file_path": "documentation/Cxx/cxxmutablespan/init(_)-2yxw9.md",
+      "hash": "490bc45cd7275d2ab8eb3ea0d916641d3610bbccdf454d4ed62b4580d057a344"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxmutablespan/init(_:)-6j9kz.json": {
+      "file_path": "documentation/Cxx/cxxmutablespan/init(_)-6j9kz.md",
+      "hash": "86f4f9d546a79ba4c851c6ef21191d32dc321f649ef2637370db4d3513763a39"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxmutablespan/init(_:_:).json": {
+      "file_path": "documentation/Cxx/cxxmutablespan/init(_,_).md",
+      "hash": "fe08bb74922e04a891ce34a33cb7a4f3a6342c801e80f4a9b3bdac1ac5e360cf"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxmutablespan/size().json": {
+      "file_path": "documentation/Cxx/cxxmutablespan/size().md",
+      "hash": "f5e7a6821aec6d45c34a4a3a908003fa6eb64f5e25d9d570ec0dcf94bf32b49d"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxmutablespan/size.json": {
+      "file_path": "documentation/Cxx/cxxmutablespan/size.md",
+      "hash": "a80243d4aba093e7593310599e902363bbc87fd21c0bf0e75456a70a7d21e16c"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxoptional.json": {
+      "file_path": "documentation/Cxx/cxxoptional.md",
+      "hash": "2c86592a16a745370442d4a0dc11aaad8655f449ebbf92d1c66729071548fc87"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxoptional/expressiblebynilliteral-implementations.json": {
+      "file_path": "documentation/Cxx/cxxoptional/expressiblebynilliteral-implementations.md",
+      "hash": "c2f4891e1edc6fdd954aa73617952069f63e4aa5be2943b422d71f5397d93228"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxoptional/hasvalue.json": {
+      "file_path": "documentation/Cxx/cxxoptional/hasvalue.md",
+      "hash": "e0e6a536b1b6ba08b2145ce0040593632d1c0ea593acc5f6cd4601dc16053acf"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxoptional/init().json": {
+      "file_path": "documentation/Cxx/cxxoptional/init().md",
+      "hash": "9dae79b742cf8f4a8cb55f3d09f57d5077227aff5a9d38e6c8f8b39b3fbff321"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxoptional/init(_:).json": {
+      "file_path": "documentation/Cxx/cxxoptional/init(_).md",
+      "hash": "c6d41104ae96c3e4b0e106c60ac3831927404e7aee2871b087926f426babf356"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxoptional/init(nilliteral:).json": {
+      "file_path": "documentation/Cxx/cxxoptional/init(nilliteral).md",
+      "hash": "004222a02dfa9ed540a450e566f563c643ed6b16cc5be45316fd1c2fef71d5f0"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxoptional/pointee.json": {
+      "file_path": "documentation/Cxx/cxxoptional/pointee.md",
+      "hash": "c93f19d78ea1916cfa06616d2e1fa4977f3a80032e78eb7498324a71e577c235"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxoptional/value.json": {
+      "file_path": "documentation/Cxx/cxxoptional/value.md",
+      "hash": "f5b30e6190e86092debd67aff42ae8059e1d765a3fb11407407786f6fa5db2ac"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxoptional/wrapped.json": {
+      "file_path": "documentation/Cxx/cxxoptional/wrapped.md",
+      "hash": "80ae66005f5e23bdb25b007276d3d74640a1fc8ed95fa8d0310ea49ae5548a82"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxpair.json": {
+      "file_path": "documentation/Cxx/cxxpair.md",
+      "hash": "469c315fed65333f02ac8eb1fbe7e21c254cc5b1d9b2628af91f60b5b5f913d4"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxpair/first-swift.associatedtype.json": {
+      "file_path": "documentation/Cxx/cxxpair/first-swift.associatedtype.md",
+      "hash": "59c9cd33b0b9535f6dcfaf8c4eda755825458201f3a5ec47e547415a3559eaa3"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxpair/first-swift.property.json": {
+      "file_path": "documentation/Cxx/cxxpair/first-swift.property.md",
+      "hash": "28e99c4bb4be2eebd8463f2eb3549cc8e3b1efedf9457e553a25bfdfa6423450"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxpair/init(first:second:).json": {
+      "file_path": "documentation/Cxx/cxxpair/init(first,second).md",
+      "hash": "2b8c59e301881742dec1ced6f4fa4755299f7d0d3046ca022fd720f30a412c5a"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxpair/second-swift.associatedtype.json": {
+      "file_path": "documentation/Cxx/cxxpair/second-swift.associatedtype.md",
+      "hash": "14c17ea896299b0bdc954f1dcacb2053f7ec158646b5a76b1a2999366b6a80a3"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxpair/second-swift.property.json": {
+      "file_path": "documentation/Cxx/cxxpair/second-swift.property.md",
+      "hash": "c2f5640a35fb88425884351d5c6b7910e8e710c8b622d5daa114b6a6276f5f55"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxrandomaccesscollection.json": {
+      "file_path": "documentation/Cxx/cxxrandomaccesscollection.md",
+      "hash": "9afc58bb5526b5183db6db7772c6d93fbc9c37e09083ed1ca18a888f347f030a"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxrandomaccesscollection/count.json": {
+      "file_path": "documentation/Cxx/cxxrandomaccesscollection/count.md",
+      "hash": "da7ef7e55474541604f223881ff21e7faede07c298751ddd11095ebbab0af87e"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxrandomaccesscollection/element.json": {
+      "file_path": "documentation/Cxx/cxxrandomaccesscollection/element.md",
+      "hash": "b2a59ac4a4ef4fd6168217e78af629bf1eb240f95d9fe330b0220d2a588e385a"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxrandomaccesscollection/endindex.json": {
+      "file_path": "documentation/Cxx/cxxrandomaccesscollection/endindex.md",
+      "hash": "a8fa53707b8436340b7c293b3262bc9161363bd47d2b1baab7975874aee4741f"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxrandomaccesscollection/index.json": {
+      "file_path": "documentation/Cxx/cxxrandomaccesscollection/index.md",
+      "hash": "bfd40cbaedf696c7218498a0651e5f2db6367e4b3e6fe5153628aa8c1a089bde"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxrandomaccesscollection/indices.json": {
+      "file_path": "documentation/Cxx/cxxrandomaccesscollection/indices.md",
+      "hash": "9fe433ef025a25a1b087c0e7ff1b79eaa5366bf411bb67caaaaf18a4e6ffff4f"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxrandomaccesscollection/iterator.json": {
+      "file_path": "documentation/Cxx/cxxrandomaccesscollection/iterator.md",
+      "hash": "889cff3df023980e2024ddce2889e596c29a445f8f9059925295b8e7756d2298"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxrandomaccesscollection/rawiterator.json": {
+      "file_path": "documentation/Cxx/cxxrandomaccesscollection/rawiterator.md",
+      "hash": "fb8fdbc78ba823d7654d2a7d1c4b9230035e248c4b11354b6ce6f4ed447adaa1"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxrandomaccesscollection/startindex.json": {
+      "file_path": "documentation/Cxx/cxxrandomaccesscollection/startindex.md",
+      "hash": "b07f62162d1fdf1b457aea3c658a495de1ebaa41bb2517652b53f922393336ab"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxrandomaccesscollection/subscript(_:).json": {
+      "file_path": "documentation/Cxx/cxxrandomaccesscollection/subscript(_).md",
+      "hash": "d766396e40707c08b1e4500de5cc174016d0ed2d2718f3280defe7fe5da78aa6"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxrandomaccesscollection/subsequence.json": {
+      "file_path": "documentation/Cxx/cxxrandomaccesscollection/subsequence.md",
+      "hash": "91954627afcd6b252a7fcb620a249da834e2acb13e1347aaa3a170baa337420f"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxsequence.json": {
+      "file_path": "documentation/Cxx/cxxsequence.md",
+      "hash": "27c4d37b78c16fdd22bdc6f51924ab63a9bce930a384d9fac77aa33343c39d32"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxsequence/element.json": {
+      "file_path": "documentation/Cxx/cxxsequence/element.md",
+      "hash": "28b51f8c0b3f1568db4c75d1644bc7781add687b082630a2107fb1b83c90c1db"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxsequence/iterator.json": {
+      "file_path": "documentation/Cxx/cxxsequence/iterator.md",
+      "hash": "46c8d1353cea5151a3f37400120e7409c328ebb6f3dd01740500e3c107a24d14"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxsequence/makeiterator().json": {
+      "file_path": "documentation/Cxx/cxxsequence/makeiterator().md",
+      "hash": "afa006a82a9821e52496625a28958fbc7be54889e554006e54f53dbb32491648"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxsequence/rawiterator.json": {
+      "file_path": "documentation/Cxx/cxxsequence/rawiterator.md",
+      "hash": "5c55077fe6d0893d00acb8c05ed4337cc4fd27c1e5b8ce72d0521536eeb84370"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxset.json": {
+      "file_path": "documentation/Cxx/cxxset.md",
+      "hash": "3b93a57e13793155914ed9332cd88c66a146b4ff6d1543f37282ef5ecb1e4829"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxset/contains(_:).json": {
+      "file_path": "documentation/Cxx/cxxset/contains(_).md",
+      "hash": "3b4c231572bf92ccc7de2008f814293c40062124c432431a53417265e8d5668c"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxset/count(_:).json": {
+      "file_path": "documentation/Cxx/cxxset/count(_).md",
+      "hash": "475c1dd3419427b2f15405f1e4e0def77a5989322ddca867c2dfc50388017bf9"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxset/element.json": {
+      "file_path": "documentation/Cxx/cxxset/element.md",
+      "hash": "245ace37df3f0655fb7e5bb2d7f2bd7a2c185bc71ebff5b4fbfeb9309ebe9219"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxset/init().json": {
+      "file_path": "documentation/Cxx/cxxset/init().md",
+      "hash": "d80b06e50ae7d332b7d6f9721d084e83caad625f0a030b6fc4f851967f7b8184"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxset/init(_:).json": {
+      "file_path": "documentation/Cxx/cxxset/init(_).md",
+      "hash": "604975e7ee8a22852e8af0fcd0d8474970645a11ee68ee060c9bf2c55af33304"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxset/init(arrayliteral:).json": {
+      "file_path": "documentation/Cxx/cxxset/init(arrayliteral).md",
+      "hash": "eef085c06a32956c4a7d936fd48b4f90967262d559962494fa587564c88e9960"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxset/insertionresult.json": {
+      "file_path": "documentation/Cxx/cxxset/insertionresult.md",
+      "hash": "9386f55b5ae6d5553fd614f12456afc639eaeeea5e0e8010975ff6efdf9e2e7a"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxset/rawiterator.json": {
+      "file_path": "documentation/Cxx/cxxset/rawiterator.md",
+      "hash": "6134bb28f227d5d0cf3d67ba3800588b1b01af9f18b885789def0aa5bf5845db"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxset/rawmutableiterator.json": {
+      "file_path": "documentation/Cxx/cxxset/rawmutableiterator.md",
+      "hash": "0360756090ba5e0cc9c8e8bc9ed657bc83d8f16aeb9c6c1c94079c45b40af7fd"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxset/size.json": {
+      "file_path": "documentation/Cxx/cxxset/size.md",
+      "hash": "524cc2f09c00298dff0338fa79b7ecb511024e504848bafdf3f71cf1b0410dbd"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxspan.json": {
+      "file_path": "documentation/Cxx/cxxspan.md",
+      "hash": "181c2bf2e5490af3b51753ad461456bbec0e1897edff624f192b6ee5afd17b3e"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxspan/element.json": {
+      "file_path": "documentation/Cxx/cxxspan/element.md",
+      "hash": "46c534add1fb282a97cccded101e9f7b00b322b7ce427363cd5731c14524ae98"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxspan/init().json": {
+      "file_path": "documentation/Cxx/cxxspan/init().md",
+      "hash": "76800cd51ca24c0c3cf5cc9a3db6171df1a9d594ec7b220dfe4d43873d33a45c"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxspan/init(_:)-1orx7.json": {
+      "file_path": "documentation/Cxx/cxxspan/init(_)-1orx7.md",
+      "hash": "8bb4bbe50cad2b4c23decb377b27f41450f60cb49e025b66701bf8c4748d3af4"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxspan/init(_:)-73hp6.json": {
+      "file_path": "documentation/Cxx/cxxspan/init(_)-73hp6.md",
+      "hash": "242b9aa8f82bc60370bbcce15ace725c0b57db5ac4dbebba9fd4f640ef7d5b9a"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxspan/init(_:)-749nt.json": {
+      "file_path": "documentation/Cxx/cxxspan/init(_)-749nt.md",
+      "hash": "e8b33c3f74b9a43b1efe0e1fc9d81a849f07f3a3fb6b07afbb676187b1e890e4"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxspan/init(_:_:).json": {
+      "file_path": "documentation/Cxx/cxxspan/init(_,_).md",
+      "hash": "c17ae7c23f278fab18ec37f046a8e1fbb56ebc57888feb85bbd695611f53f932"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxspan/size().json": {
+      "file_path": "documentation/Cxx/cxxspan/size().md",
+      "hash": "a77fae67cbbd69cf1f2c5af9327c0e1eebc157b584374ec6dcb9174bca4ed0c9"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxspan/size.json": {
+      "file_path": "documentation/Cxx/cxxspan/size.md",
+      "hash": "a83fc6a61e7bdf97e6b815362746bc57fa0a1c3367d6faf18692c980bb8f3726"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxuniqueset.json": {
+      "file_path": "documentation/Cxx/cxxuniqueset.md",
+      "hash": "0e48e29fcd5ed07dfe4e3ab38284cd3e890ab4e15ee60c0baf2371bab65a7bf5"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxuniqueset/insert(_:).json": {
+      "file_path": "documentation/Cxx/cxxuniqueset/insert(_).md",
+      "hash": "f0fc85c88ddac6ed4eb9266d2a79ea0f49fde4db237e989c0a2710b9697527e1"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxuniqueset/insertionresult.json": {
+      "file_path": "documentation/Cxx/cxxuniqueset/insertionresult.md",
+      "hash": "66465d230e5e464297880210d9b6e39ddc0b5ef6a7be5794da316c285cda178d"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxuniqueset/remove(_:).json": {
+      "file_path": "documentation/Cxx/cxxuniqueset/remove(_).md",
+      "hash": "84a48a7c193d8021bb588d462326c0d702b98ca7365597dc12977284a413d49e"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxvector.json": {
+      "file_path": "documentation/Cxx/cxxvector.md",
+      "hash": "c3a334e2e64137af0c77429cf11ebc4c626a483955ba7b44ea138db76db814c8"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxvector/element.json": {
+      "file_path": "documentation/Cxx/cxxvector/element.md",
+      "hash": "9da6f05173669816032a65222d1abe1d381cf102d21a53420fc0f0377e3f8ccc"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxvector/init().json": {
+      "file_path": "documentation/Cxx/cxxvector/init().md",
+      "hash": "8460c6430d14bf9649d074a405d0368c4aacc61ba74e076a291c264913034956"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxvector/init(_:).json": {
+      "file_path": "documentation/Cxx/cxxvector/init(_).md",
+      "hash": "e7d9e63e82017e69138355c6a8180a3798776f6c1dcfbfd6b463df40359f1e62"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxvector/init(arrayliteral:).json": {
+      "file_path": "documentation/Cxx/cxxvector/init(arrayliteral).md",
+      "hash": "76431a6453bf063a54dd01c0abf9219efafc810adea40b16a4bb6b88a24d558d"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxvector/push_back(_:).json": {
+      "file_path": "documentation/Cxx/cxxvector/push_back(_).md",
+      "hash": "6ea55bb2e34607cb3223f848b06fe8b8194fc29f6b8fbdee8cbdda6978d25036"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxvector/rawiterator.json": {
+      "file_path": "documentation/Cxx/cxxvector/rawiterator.md",
+      "hash": "893f4add4a57a7cf886f20ea7762012cf9f305e404b548e99714313e7db820ce"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxvector/size().json": {
+      "file_path": "documentation/Cxx/cxxvector/size().md",
+      "hash": "2efb381f86dfc05498f59c3b2cc616737cb852da379793822f92eed6d6e63a9c"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxvector/size.json": {
+      "file_path": "documentation/Cxx/cxxvector/size.md",
+      "hash": "a30acc65c1458e773036a9d11e1cef5bc0b9fd5c04d50471caf40c91481ce9c7"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/cxxvector/span.json": {
+      "file_path": "documentation/Cxx/cxxvector/span.md",
+      "hash": "f303892d2606c3a021fa74fa3a3b2814c6174e9e53b81cc25cd7c179b66e9fa2"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/unsafecxxcontiguousiterator.json": {
+      "file_path": "documentation/Cxx/unsafecxxcontiguousiterator.md",
+      "hash": "85d89d45ef8d86697da834eb351eb585860bdc2654097d722f6bbfbb51691798"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/unsafecxxinputiterator.json": {
+      "file_path": "documentation/Cxx/unsafecxxinputiterator.md",
+      "hash": "6dfa4efca88c471fa0668c0a49e7405bc29278ba3f162a0b29a543bef2233ed8"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/unsafecxxinputiterator/dereferenceresult.json": {
+      "file_path": "documentation/Cxx/unsafecxxinputiterator/dereferenceresult.md",
+      "hash": "0c8a69987e43927d537d17d4a5eefd2767ba0030f330283b2a364583a514dc3e"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/unsafecxxinputiterator/pointee-swift.associatedtype.json": {
+      "file_path": "documentation/Cxx/unsafecxxinputiterator/pointee-swift.associatedtype.md",
+      "hash": "458ca5dca00a7364dede27d45e11d901e5ff60ebb6862999b5cc6ad145c68ae8"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/unsafecxxinputiterator/pointee-swift.property.json": {
+      "file_path": "documentation/Cxx/unsafecxxinputiterator/pointee-swift.property.md",
+      "hash": "0e92dcbd9821b656e0987150405f9c045d70f194716055f36a0c28a511e3aa23"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/unsafecxxinputiterator/successor().json": {
+      "file_path": "documentation/Cxx/unsafecxxinputiterator/successor().md",
+      "hash": "869831e768a3dde116ba837d3617a2cd3663c937f8edef2c0923f1dc98cdc9ca"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/unsafecxxmutablecontiguousiterator.json": {
+      "file_path": "documentation/Cxx/unsafecxxmutablecontiguousiterator.md",
+      "hash": "85fce245f24b6a08a24cce69519974df669d840792f55895c8a45eedaa5e4d37"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/unsafecxxmutableinputiterator.json": {
+      "file_path": "documentation/Cxx/unsafecxxmutableinputiterator.md",
+      "hash": "12501536e78382660409d4d13a65f463e035eae4d193a55848e1bbae7adeab28"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/unsafecxxmutableinputiterator/pointee.json": {
+      "file_path": "documentation/Cxx/unsafecxxmutableinputiterator/pointee.md",
+      "hash": "bbe832575532a5a2bc22ddc8ffc5495f4dff6b3872df535c7fe0d1e39d597b1a"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/unsafecxxmutablerandomaccessiterator.json": {
+      "file_path": "documentation/Cxx/unsafecxxmutablerandomaccessiterator.md",
+      "hash": "0daa47a8c9984064aaef647e9b022ff8ae7b128befab3bf90622316c298706f0"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/unsafecxxrandomaccessiterator.json": {
+      "file_path": "documentation/Cxx/unsafecxxrandomaccessiterator.md",
+      "hash": "5976674516bf07cb3ece9bd0f4636500f70eb7b9d7cf4acfe523775b1b317c84"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/unsafecxxrandomaccessiterator/+=(_:_:).json": {
+      "file_path": "documentation/Cxx/unsafecxxrandomaccessiterator/pluseq(_,_).md",
+      "hash": "ab1d6484d860213de8928e20b43881729dafb35c68da998f5eb083d024936bd1"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/unsafecxxrandomaccessiterator/-(_:_:).json": {
+      "file_path": "documentation/Cxx/unsafecxxrandomaccessiterator/minus(_,_).md",
+      "hash": "7493525fc4ab09006c290729b813cf36148ce88f7c4270dba97db3549ca1b52a"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/cxx/unsafecxxrandomaccessiterator/distance.json": {
+      "file_path": "documentation/Cxx/unsafecxxrandomaccessiterator/distance.md",
+      "hash": "858439db5fe8495f55828deeaed3f6aed9a3cf4dd4508f6ad1f8af81b68833e6"
+    }
+  },
+  "metadata": {
+    "module": {
+      "bundle": "com.apple.swift",
+      "parents": {
+        "swift": {
+          "unlinked_clean_runs": 0
+        }
+      }
+    },
+    "render": {
+      "version": 4
+    },
+    "total_pages": 272
+  }
+}

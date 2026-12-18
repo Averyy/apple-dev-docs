@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Adds the server endpoint to a particular group.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -26,6 +28,11 @@ func addGroup(with params: MTRGroupsClusterAddGroupParams) async throws -> MTRGr
 ```objc
 - (void) addGroupWithParams:(MTRGroupsClusterAddGroupParams *) params completion:(void (^)(MTRGroupsClusterAddGroupResponseParams *data, NSError *error)) completion;
 ```
+
+## Parameters
+
+- `params`: An [`MTRGroupsClusterAddGroupParams`](../mtrgroupsclusteraddgroupparams.md) object that contains the command’s parameters, including the group ID and name.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the handler receives a response, an [`MTRGroupsClusterAddGroupResponseParams`](../mtrgroupsclusteraddgroupresponseparams.md) parameter.
 
 
 ---

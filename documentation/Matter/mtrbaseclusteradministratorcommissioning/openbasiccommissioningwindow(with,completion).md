@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Instructs a node to enter commissioning mode using the basic commissioning method.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -26,6 +28,15 @@ func openBasicCommissioningWindow(with params: MTRAdministratorCommissioningClus
 ```objc
 - (void) openBasicCommissioningWindowWithParams:(MTRAdministratorCommissioningClusterOpenBasicCommissioningWindowParams *) params completion:(MTRStatusCompletion) completion;
 ```
+
+## Discussion
+
+A current administrator can use this command to instruct a node to enter commissioning mode, if the node supports the basic commissioning method.
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTRAdministratorCommissioningClusterOpenBasicCommissioningWindowParams`](../mtradministratorcommissioningclusteropenbasiccommissioningwindowparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

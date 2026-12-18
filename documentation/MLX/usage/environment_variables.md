@@ -28,6 +28,11 @@ setting it to `0` also disables compilation. Calling
 on supported hardware. The default is `1`. Set it to `0` to keep these
 operations in full `float32` precision. See [Numerical Precision](precision.md).
 
+**MLX_ENABLE_INT8_QMM**
+: Allow [mlx.core.quantized_matmul()](../python/_autosummary/mlx.core.quantized_matmul.md#mlx.core.quantized_matmul) to quantize the input to 8-bit
+integers on supported hardware. The default is `0`. Set it to `1` to
+use that lower precision path. See [Numerical Precision](precision.md).
+
 ## Distributed
 
 The variables required to initialize a distributed process depend on the
@@ -161,6 +166,10 @@ directory.
 : Allow the CUDA backend to use cuDNN scaled dot-product attention when the
 inputs and device are supported. The default is `1`.
 
+**MLX_CUDA_CACHE_CUSTOM_KERNELS**
+: Cache custom CUDA kernels on disk (default `0`). Clear the cache when an
+external header changes.
+
 **MLX_CUDA_CONV_CACHE_SIZE**
 : Set the CUDA convolution cache capacity. The default is `128`.
 
@@ -190,5 +199,5 @@ kernel compilation when they cannot be found in the Python environment.
 
 **MLX_CPU_CACHE_DIR**
 : Override the directory used to cache runtime-compiled CPU kernels. An unset
-or empty value uses `mlx/<version>/cpu` under the system temporary
+or empty value uses `mlx/<version>/cpu/<arch>` under the system temporary
 directory, which is the default.

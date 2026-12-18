@@ -4,7 +4,7 @@
 **Kind**: method  
 **Role**: Instance Method
 
-Command SetAliroReaderConfig
+Sends an Aliro reader configuration to the lock.
 
 **Availability**:
 - iOS 18.4+
@@ -29,9 +29,10 @@ func setAliroReaderConfigWith(_ params: MTRDoorLockClusterSetAliroReaderConfigPa
 - (void) setAliroReaderConfigWithParams:(MTRDoorLockClusterSetAliroReaderConfigParams *) params completion:(MTRStatusCompletion) completion;
 ```
 
-## Discussion
+## Parameters
 
-This command allows communicating an Aliro Reader configuration, as defined in Aliro, to the lock.
+- `params`: The parameters of the command, as an [`MTRDoorLockClusterSetAliroReaderConfigParams`](../mtrdoorlockclustersetaliroreaderconfigparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

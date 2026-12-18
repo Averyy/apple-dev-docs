@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Stops an ongoing level change.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -26,6 +28,15 @@ func stop(with params: MTRLevelControlClusterStopParams) async throws
 ```objc
 - (void) stopWithParams:(MTRLevelControlClusterStopParams *) params completion:(MTRStatusCompletion) completion;
 ```
+
+## Discussion
+
+The command stops any level change that a move, move-to, or step command starts.
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTRLevelControlClusterStopParams`](../mtrlevelcontrolclusterstopparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

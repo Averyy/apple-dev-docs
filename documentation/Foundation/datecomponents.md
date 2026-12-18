@@ -21,6 +21,10 @@ A date or time specified in terms of units (such as year, month, day, hour, and 
 struct DateComponents
 ```
 
+## Mentions
+
+- [Using calendars and date components](./using-calendars-and-date-components.md)
+
 ## Overview
 
 `DateComponents` encapsulates the components of a date in an extendable, structured manner.

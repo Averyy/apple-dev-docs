@@ -4,7 +4,7 @@
 **Kind**: class  
 **Role**: Class
 
-Cluster Oven Cavity Operational State
+An interface for remotely monitoring and, where supported, changing the operational state of an oven.
 
 **Availability**:
 - iOS 18.4+
@@ -25,10 +25,6 @@ class MTRBaseClusterOvenCavityOperationalState
 @interface MTRBaseClusterOvenCavityOperationalState : MTRGenericBaseCluster
 ```
 
-## Overview
-
-This cluster supports remotely monitoring and, where supported, changing the operational state of an Oven.
-
 ## Topics
 
 ### Initializers
@@ -48,10 +44,10 @@ This cluster supports remotely monitoring and, where supported, changing the ope
 - [func readAttributePhaseList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterovencavityoperationalstate/readattributephaselist%28completion%29.md)
 - [func start(completion: (MTROvenCavityOperationalStateClusterOperationalCommandResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterovencavityoperationalstate/start%28completion%29.md)
 - [func start(with: MTROvenCavityOperationalStateClusterStartParams?, completion: (MTROvenCavityOperationalStateClusterOperationalCommandResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterovencavityoperationalstate/start%28with,completion%29.md)
-  Command Start
+  Starts the operation.
 - [func stop(completion: (MTROvenCavityOperationalStateClusterOperationalCommandResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterovencavityoperationalstate/stop%28completion%29.md)
 - [func stop(with: MTROvenCavityOperationalStateClusterStopParams?, completion: (MTROvenCavityOperationalStateClusterOperationalCommandResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterovencavityoperationalstate/stop%28with,completion%29.md)
-  Command Stop
+  Stops the operation.
 - [func subscribeAttributeAcceptedCommandList(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterovencavityoperationalstate/subscribeattributeacceptedcommandlist%28with,subscriptionestablished,reporthandler%29.md)
 - [func subscribeAttributeAttributeList(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterovencavityoperationalstate/subscribeattributeattributelist%28with,subscriptionestablished,reporthandler%29.md)
 - [func subscribeAttributeClusterRevision(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusterovencavityoperationalstate/subscribeattributeclusterrevision%28with,subscriptionestablished,reporthandler%29.md)

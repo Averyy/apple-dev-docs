@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+An interface for monitoring activated carbon filters in a device.
+
 **Availability**:
 - iOS 17.6+
 - iPadOS 17.6+
@@ -22,6 +24,10 @@ class MTRBaseClusterActivatedCarbonFilterMonitoring
 ```objc
 @interface MTRBaseClusterActivatedCarbonFilterMonitoring : MTRGenericBaseCluster
 ```
+
+## Overview
+
+Use this class to read and write the attributes of this cluster and send its commands to one endpoint of a node. Create an instance with [`init(device:endpointID:queue:)`](./mtrbaseclusteractivatedcarbonfiltermonitoring/init%28device,endpointid,queue%29.md), passing the [`MTRBaseDevice`](./mtrbasedevice.md) that represents the node, the ID of the endpoint, and the queue on which the framework calls your completion handlers.
 
 ## Topics
 
@@ -42,6 +48,7 @@ class MTRBaseClusterActivatedCarbonFilterMonitoring
 - [func readAttributeReplacementProductList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusteractivatedcarbonfiltermonitoring/readattributereplacementproductlist%28completion%29.md)
 - [func resetCondition(completion: ((any Error)?) -> Void)](./mtrbaseclusteractivatedcarbonfiltermonitoring/resetcondition%28completion%29.md)
 - [func resetCondition(with: MTRActivatedCarbonFilterMonitoringClusterResetConditionParams?, completion: ((any Error)?) -> Void)](./mtrbaseclusteractivatedcarbonfiltermonitoring/resetcondition%28with,completion%29.md)
+  Resets the filter condition and change indicator to full resource availability.
 - [func subscribeAttributeAcceptedCommandList(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusteractivatedcarbonfiltermonitoring/subscribeattributeacceptedcommandlist%28with,subscriptionestablished,reporthandler%29.md)
 - [func subscribeAttributeAttributeList(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusteractivatedcarbonfiltermonitoring/subscribeattributeattributelist%28with,subscriptionestablished,reporthandler%29.md)
 - [func subscribeAttributeChangeIndication(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusteractivatedcarbonfiltermonitoring/subscribeattributechangeindication%28with,subscriptionestablished,reporthandler%29.md)

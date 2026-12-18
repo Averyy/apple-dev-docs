@@ -1,6 +1,6 @@
 # nationalIDCardRawData(region:retaining:notRetaining:)
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Kind**: method  
 **Role**: Type Method
 

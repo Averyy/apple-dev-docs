@@ -4,7 +4,7 @@
 **Kind**: method  
 **Role**: Instance Method
 
-Command ModifyForecastRequest
+Modifies a forecast within the limits the energy smart appliance allows.
 
 **Availability**:
 - iOS 18.4+
@@ -29,9 +29,10 @@ func modifyForecastRequest(with params: MTRDeviceEnergyManagementClusterModifyFo
 - (void) modifyForecastRequestWithParams:(MTRDeviceEnergyManagementClusterModifyForecastRequestParams *) params completion:(MTRStatusCompletion) completion;
 ```
 
-## Discussion
+## Parameters
 
-Allows a client to modify a Forecast within the limits allowed by the ESA.
+- `params`: The parameters of the command, as an [`MTRDeviceEnergyManagementClusterModifyForecastRequestParams`](../mtrdeviceenergymanagementclustermodifyforecastrequestparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

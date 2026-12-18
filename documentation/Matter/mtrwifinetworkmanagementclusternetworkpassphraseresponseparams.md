@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The response that the Network Passphrase Request command in the Wi-Fi Network Management cluster returns, which carries the passphrase.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+
@@ -27,7 +29,7 @@ class MTRWiFiNetworkManagementClusterNetworkPassphraseResponseParams
 
 ### Initializers
 - [init(responseValue: [String : Any]) throws](./mtrwifinetworkmanagementclusternetworkpassphraseresponseparams/init%28responsevalue%29.md)
-  Initialize an MTRWiFiNetworkManagementClusterNetworkPassphraseResponseParams with a response-value dictionary of the sort that MTRDeviceResponseHandler would receive.
+  Creates an instance from a response-value dictionary.
 ### Instance Properties
 - [var passphrase: Data](./mtrwifinetworkmanagementclusternetworkpassphraseresponseparams/passphrase.md)
 

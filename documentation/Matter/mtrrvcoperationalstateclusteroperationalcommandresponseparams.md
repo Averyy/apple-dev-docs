@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The response that the Robotic Vacuum Cleaner (RVC) Operational State cluster returns to commands such as Pause or Go Home, with an error state.
+
 **Availability**:
 - iOS 17.4+
 - iPadOS 17.4+
@@ -27,6 +29,7 @@ class MTRRVCOperationalStateClusterOperationalCommandResponseParams
 
 ### Initializers
 - [init(responseValue: [String : Any]) throws](./mtrrvcoperationalstateclusteroperationalcommandresponseparams/init%28responsevalue%29.md)
+  Creates an instance from a response-value dictionary.
 ### Instance Properties
 - [var commandResponseState: MTRRVCOperationalStateClusterErrorStateStruct](./mtrrvcoperationalstateclusteroperationalcommandresponseparams/commandresponsestate.md)
 

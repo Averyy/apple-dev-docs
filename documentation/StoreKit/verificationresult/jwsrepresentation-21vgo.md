@@ -28,6 +28,7 @@ Available when `SignedType` is `Transaction`.
 - [Hosting group invitations in your app](../hosting-group-invitations-in-your-app.md)
 - [Supporting offer codes in your app](../supporting-offer-codes-in-your-app.md)
 - [Supporting subscription offer codes in your app](../supporting-subscription-offer-codes-in-your-app.md)
+- [Testing Apple In-App Purchases with StoreKit Testing in Xcode](../testing-in-app-purchases-with-storekit-testing-in-xcode.md)
 
 ## Discussion
 

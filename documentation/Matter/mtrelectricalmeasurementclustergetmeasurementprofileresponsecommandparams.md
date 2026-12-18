@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The response that the Get Measurement Profile command in the Electrical Measurement cluster returns, which carries an attribute’s profile intervals.
+
 **Availability**:
 - iOS 16.1+ - Deprecated in 18.2
 - iPadOS 16.1+ - Deprecated in 18.2
@@ -29,6 +31,7 @@ class MTRElectricalMeasurementClusterGetMeasurementProfileResponseCommandParams
 
 ### Initializers
 - [init(responseValue: [String : Any]) throws](./mtrelectricalmeasurementclustergetmeasurementprofileresponsecommandparams/init%28responsevalue%29.md)
+  Creates an instance from a response-value dictionary.
 ### Instance Properties
 - [var attributeId: NSNumber](./mtrelectricalmeasurementclustergetmeasurementprofileresponsecommandparams/attributeid.md)
 - [var intervals: [Any]](./mtrelectricalmeasurementclustergetmeasurementprofileresponsecommandparams/intervals.md)

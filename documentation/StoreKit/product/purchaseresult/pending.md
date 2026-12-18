@@ -25,6 +25,7 @@ case pending
 
 - [Testing Ask to Buy in the sandbox environment](../../testing-ask-to-buy-in-the-sandbox-environment.md)
 - [Testing Ask to Buy in Xcode](../../testing-ask-to-buy-in-xcode.md)
+- [Testing an interrupted purchase in Xcode](../../testing-an-interrupted-purchase-in-xcode.md)
 
 ## Discussion
 

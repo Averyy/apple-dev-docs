@@ -6798,7 +6798,7 @@
     },
     "https://developer.apple.com/documentation/swift/bidirectionalcollection": {
       "file_path": "documentation/Swift/bidirectionalcollection.md",
-      "hash": "42acc3ee12ab527679344ff198a8c4222b8a55d7218fbb15f943d11d4f9f8ea6"
+      "hash": "4e913feebf1dc4bbf5e34111fae2c26c66cd83acc6d599cb9570fb6b1314960d"
     },
     "https://developer.apple.com/documentation/swift/bidirectionalcollection/contains(_:)-1l08t": {
       "file_path": "documentation/Swift/bidirectionalcollection/contains(_)-1l08t.md",
@@ -6838,7 +6838,7 @@
     },
     "https://developer.apple.com/documentation/swift/bidirectionalcollection/endindex": {
       "file_path": "documentation/Swift/bidirectionalcollection/endindex.md",
-      "hash": "7185dc02b4c56643d2afff04981dee24570ffdaeeb08e5e6505771da6ec9d3a5"
+      "hash": "59966f566114dcee5dcc9b66e9706d49e45e0effac77f645dc40481387293525"
     },
     "https://developer.apple.com/documentation/swift/bidirectionalcollection/firstmatch(of:)-6v8ci": {
       "file_path": "documentation/Swift/bidirectionalcollection/firstmatch(of)-6v8ci.md",
@@ -6998,7 +6998,7 @@
     },
     "https://developer.apple.com/documentation/swift/bidirectionalcollection/startindex": {
       "file_path": "documentation/Swift/bidirectionalcollection/startindex.md",
-      "hash": "931de8dfa76d65ea2cad54360022a2a8e73c4fa919050522f9f28c300f97858a"
+      "hash": "2664eec2dc2af1181d40877b37b1b33169338bf4def4dd3997ed48cd1b3710f8"
     },
     "https://developer.apple.com/documentation/swift/bidirectionalcollection/starts(with:)-4972u": {
       "file_path": "documentation/Swift/bidirectionalcollection/starts(with)-4972u.md",
@@ -7010,11 +7010,11 @@
     },
     "https://developer.apple.com/documentation/swift/bidirectionalcollection/subscript(_:)-5tj5": {
       "file_path": "documentation/Swift/bidirectionalcollection/subscript(_)-5tj5.md",
-      "hash": "8f6907e47992f022cdb83b2fd96c7cd15d774f4866e7bc7f0274c174e2c75613"
+      "hash": "f0bb9096ed7059f366571e1c0504fc35a06f1f8e508b92c52804c3f6ca8f856a"
     },
     "https://developer.apple.com/documentation/swift/bidirectionalcollection/subscript(_:)-7tzd8": {
       "file_path": "documentation/Swift/bidirectionalcollection/subscript(_)-7tzd8.md",
-      "hash": "a74d53b2a1950dde116cc676848c368102a2b0337cb4b763c20f922cdc80217e"
+      "hash": "3c46b72bfd5e830628fdc031dcc6de3a017ee8b422fe62b300936765122dfa64"
     },
     "https://developer.apple.com/documentation/swift/bidirectionalcollection/subsequence": {
       "file_path": "documentation/Swift/bidirectionalcollection/subsequence.md",
@@ -7602,7 +7602,7 @@
     },
     "https://developer.apple.com/documentation/swift/bool/init(fromcxx:)": {
       "file_path": "documentation/Swift/bool/init(fromcxx).md",
-      "hash": "a6c5b83ec374a3494a7974d8f32115a06708e7e84eb62faaaf741b1c10c421a8"
+      "hash": "a5c1488964d90d8620577565613de5d37bfeaed49879854a8c9f15a019a9ad3d"
     },
     "https://developer.apple.com/documentation/swift/bool/init(truncating:)": {
       "file_path": "documentation/Swift/bool/init(truncating).md",
@@ -7694,7 +7694,7 @@
     },
     "https://developer.apple.com/documentation/swift/borrowingiteratorprotocol": {
       "file_path": "documentation/Swift/borrowingiteratorprotocol.md",
-      "hash": "e92bb853e17feb1d17fbeb3ac5d8522995f94ad1b9816f8f40d0b96bde7cbb3d"
+      "hash": "e3d399f270ae03c016f0830ad0bedf7dfe979c029c6d0447ca3018b1ea0e94a0"
     },
     "https://developer.apple.com/documentation/swift/borrowingiteratorprotocol/element": {
       "file_path": "documentation/Swift/borrowingiteratorprotocol/element.md",
@@ -8534,7 +8534,7 @@
     },
     "https://developer.apple.com/documentation/swift/collection": {
       "file_path": "documentation/Swift/collection.md",
-      "hash": "d3606260f7cbb7d8f616c9e55a857e3f041e8d8ded207cd9a1f4bdb2d2f00202"
+      "hash": "466e437cbad0fb6adcb291aab3dffcac9f6adc93b7a3bf6265294afca780f406"
     },
     "https://developer.apple.com/documentation/swift/collection/contains(_:)": {
       "file_path": "documentation/Swift/collection/contains(_).md",
@@ -8542,7 +8542,7 @@
     },
     "https://developer.apple.com/documentation/swift/collection/count": {
       "file_path": "documentation/Swift/collection/count.md",
-      "hash": "b57f4ba7ab55f53f848e77acc33dd34d059fd647d89c91d5b22e028a3aa4281e"
+      "hash": "3108dd0fa97e3f867429dc3462748a63726b4958d62fc97a990cb3010702419c"
     },
     "https://developer.apple.com/documentation/swift/collection/count-34z72": {
       "file_path": "documentation/Swift/collection/count-34z72.md",
@@ -8578,7 +8578,7 @@
     },
     "https://developer.apple.com/documentation/swift/collection/endindex": {
       "file_path": "documentation/Swift/collection/endindex.md",
-      "hash": "64ccb84b4eabebd0abf5a6186029ced1635f196d00afffc3f70e6efa4f742c54"
+      "hash": "a0bb47dc48526f3e23e5fcc6fdd447b8d45b6bdca1bebefc16eccae02c7e43d0"
     },
     "https://developer.apple.com/documentation/swift/collection/first": {
       "file_path": "documentation/Swift/collection/first.md",
@@ -8602,7 +8602,7 @@
     },
     "https://developer.apple.com/documentation/swift/collection/formindex(_:offsetby:)-393pr": {
       "file_path": "documentation/Swift/collection/formindex(_,offsetby)-393pr.md",
-      "hash": "ff9f40bd44f6cd6d491f4b6ac83b581b9d6e30fc78ef8fe462ec0f7a428b39a7"
+      "hash": "eb95c0d1e0bbd31a404b3dbd133bf1158084bba1b70d4f837af1b1407fefa276"
     },
     "https://developer.apple.com/documentation/swift/collection/formindex(_:offsetby:)-9q9sx": {
       "file_path": "documentation/Swift/collection/formindex(_,offsetby)-9q9sx.md",
@@ -8610,7 +8610,7 @@
     },
     "https://developer.apple.com/documentation/swift/collection/formindex(_:offsetby:limitedby:)-6jwra": {
       "file_path": "documentation/Swift/collection/formindex(_,offsetby,limitedby)-6jwra.md",
-      "hash": "3862db73e5537319f86c78d48d0899a9b0430ac1ca95d71c5d468df3a2e67795"
+      "hash": "e9f2dabb0ecf88cd729c88bba430d0515c32af48eae17068dbc6b6970011aa55"
     },
     "https://developer.apple.com/documentation/swift/collection/formindex(_:offsetby:limitedby:)-6ovn": {
       "file_path": "documentation/Swift/collection/formindex(_,offsetby,limitedby)-6ovn.md",
@@ -8654,7 +8654,7 @@
     },
     "https://developer.apple.com/documentation/swift/collection/index(after:)": {
       "file_path": "documentation/Swift/collection/index(after).md",
-      "hash": "324077ed55289f490f230e6d1023b50ed447f2ed9629b35a52b911390623ecd5"
+      "hash": "480acedca10f2a08c4fadffcc8d0cb5214c4083bbd99bd48ed97ebf480216afe"
     },
     "https://developer.apple.com/documentation/swift/collection/index(of:)": {
       "file_path": "documentation/Swift/collection/index(of).md",
@@ -8674,7 +8674,7 @@
     },
     "https://developer.apple.com/documentation/swift/collection/indices-9kkbf": {
       "file_path": "documentation/Swift/collection/indices-9kkbf.md",
-      "hash": "639d09f8aa445096ab5325018b7193c8ef1148bb9f60e9e22e16a3cda7e1c287"
+      "hash": "ea3a9215a57c953b5c534ae7662646b282108fcf5548a63bd78b2be236cd4ae6"
     },
     "https://developer.apple.com/documentation/swift/collection/indices-swift.associatedtype": {
       "file_path": "documentation/Swift/collection/indices-swift.associatedtype.md",
@@ -8766,11 +8766,11 @@
     },
     "https://developer.apple.com/documentation/swift/collection/startindex": {
       "file_path": "documentation/Swift/collection/startindex.md",
-      "hash": "e720b531b43b815a66886d7c74f5eb1065d943e955e305f7c1d52c0dca056986"
+      "hash": "426a98ca1732a28f0db42cce26a5ba732582bdc63dd895eb4064084c55e2ec85"
     },
     "https://developer.apple.com/documentation/swift/collection/subscript(_:)-1jxub": {
       "file_path": "documentation/Swift/collection/subscript(_)-1jxub.md",
-      "hash": "d1d2abb36cddd12ebcde20c105d22674c9fa8619e0f1f519d3bf1b3cb0ed690e"
+      "hash": "f010152bfc0b56c8107d643d4a44c71360bc7e568746651056b827a5a66d2ee8"
     },
     "https://developer.apple.com/documentation/swift/collection/subscript(_:)-2ew5d": {
       "file_path": "documentation/Swift/collection/subscript(_)-2ew5d.md",
@@ -8790,7 +8790,7 @@
     },
     "https://developer.apple.com/documentation/swift/collection/subscript(_:)-887tm": {
       "file_path": "documentation/Swift/collection/subscript(_)-887tm.md",
-      "hash": "dc1a262629b0fd833824fb239b1d9eccc7a0050aaf53632297bd34ead85a4f1c"
+      "hash": "27b989f60e294420c162b944e5dc37223ed1a3099c9c54bda715777ba05272f8"
     },
     "https://developer.apple.com/documentation/swift/collection/subsequence": {
       "file_path": "documentation/Swift/collection/subsequence.md",
@@ -11902,7 +11902,7 @@
     },
     "https://developer.apple.com/documentation/swift/dictionary/init(_:)-8t80j": {
       "file_path": "documentation/Swift/dictionary/init(_)-8t80j.md",
-      "hash": "99df7dc6f6f1a2ce134f3140eb3013a3fc203148b6819972e096d5883a608a34"
+      "hash": "c97045f9375763a5f8417c6eddc3b185072e8cbc52efd42585fbf23b347f70f3"
     },
     "https://developer.apple.com/documentation/swift/dictionary/init(_:including:)-7afz2": {
       "file_path": "documentation/Swift/dictionary/init(_,including)-7afz2.md",
@@ -16526,7 +16526,7 @@
     },
     "https://developer.apple.com/documentation/swift/equatable": {
       "file_path": "documentation/Swift/equatable.md",
-      "hash": "8ab30e1bcef6af54111650795ae2c0baaf4a22bb76acc82ad489924949963c02"
+      "hash": "c709a52bf9f396e4b2ec077a90449be166ca673d6aa677a52b5243141aa912c5"
     },
     "https://developer.apple.com/documentation/swift/equatable/!=(_:_:)": {
       "file_path": "documentation/Swift/equatable/noteq(_,_).md",
@@ -16638,7 +16638,7 @@
     },
     "https://developer.apple.com/documentation/swift/expressiblebyarrayliteral": {
       "file_path": "documentation/Swift/expressiblebyarrayliteral.md",
-      "hash": "9db49b2d81e02a6ec71b41a3888a31844fd4e4436a36c11bd4b5558d2655e345"
+      "hash": "1c96feaacdf33ab52dc413888cd2cc7a9f22443a6ee6fdafc5b5ccb661905608"
     },
     "https://developer.apple.com/documentation/swift/expressiblebyarrayliteral/arrayliteralelement": {
       "file_path": "documentation/Swift/expressiblebyarrayliteral/arrayliteralelement.md",
@@ -16646,7 +16646,7 @@
     },
     "https://developer.apple.com/documentation/swift/expressiblebyarrayliteral/init(arrayliteral:)": {
       "file_path": "documentation/Swift/expressiblebyarrayliteral/init(arrayliteral).md",
-      "hash": "d81ece3acc3d1852a0051c02de58f201a5eef6f1e76c55fba4f279e6e9a939e8"
+      "hash": "e1fc37b7c06b2430efc97dd66d3c25e7ca091fe8dd30a677105d2b230491c85f"
     },
     "https://developer.apple.com/documentation/swift/expressiblebyarrayliteral/init(arrayliteral:)-9x660": {
       "file_path": "documentation/Swift/expressiblebyarrayliteral/init(arrayliteral)-9x660.md",
@@ -16670,11 +16670,11 @@
     },
     "https://developer.apple.com/documentation/swift/expressiblebydictionaryliteral": {
       "file_path": "documentation/Swift/expressiblebydictionaryliteral.md",
-      "hash": "3be05f7f18156833ab8e7ac2796e53a1404316ad73b93182ed1f1eb44ce638b0"
+      "hash": "a289862a9e9312017686bed3df1f6f838836ae4f2497337c882bda75e7d116ff"
     },
     "https://developer.apple.com/documentation/swift/expressiblebydictionaryliteral/init(dictionaryliteral:)": {
       "file_path": "documentation/Swift/expressiblebydictionaryliteral/init(dictionaryliteral).md",
-      "hash": "a814aee69fa96c6acdd2739bc28a628b6046ab15b472db73fe2ef5fc3e5ef6df"
+      "hash": "3982e4ae75c9ae9165c1f8ce251c5516c7486c3615e87bfd4fffad34d3706c95"
     },
     "https://developer.apple.com/documentation/swift/expressiblebydictionaryliteral/key": {
       "file_path": "documentation/Swift/expressiblebydictionaryliteral/key.md",
@@ -16730,11 +16730,11 @@
     },
     "https://developer.apple.com/documentation/swift/expressiblebynilliteral": {
       "file_path": "documentation/Swift/expressiblebynilliteral.md",
-      "hash": "031d4b6b7801df4a671d97ff72e715509b547f5460a12f459923ef0450e3e4b1"
+      "hash": "8b60962f9f50981a9a6247f4347fda15f0856d2dcdd174edeea0711dc2ac209c"
     },
     "https://developer.apple.com/documentation/swift/expressiblebynilliteral/init(nilliteral:)": {
       "file_path": "documentation/Swift/expressiblebynilliteral/init(nilliteral).md",
-      "hash": "e3d511c6582ddf480766f7ff46f232ea4eb579827a23a172401f420cba44eacc"
+      "hash": "7151ac6f884c71e2cba9914375760a0dc4bc9ab1b55a45abe6de5f3fe7f9c833"
     },
     "https://developer.apple.com/documentation/swift/expressiblebystringinterpolation": {
       "file_path": "documentation/Swift/expressiblebystringinterpolation.md",
@@ -26862,7 +26862,7 @@
     },
     "https://developer.apple.com/documentation/swift/iterable": {
       "file_path": "documentation/Swift/iterable.md",
-      "hash": "a4bbf1a94b9a7a74803c4e065fac898ba4127e8fcbaaccd2b263052452a46097"
+      "hash": "814fd63d0484678f3c982e3c95afd263d7c3e4a3f574c4d4643f9fd557218ee6"
     },
     "https://developer.apple.com/documentation/swift/iterable/borrowingiterator": {
       "file_path": "documentation/Swift/iterable/borrowingiterator.md",
@@ -26878,7 +26878,7 @@
     },
     "https://developer.apple.com/documentation/swift/iterable/makeborrowingiterator()": {
       "file_path": "documentation/Swift/iterable/makeborrowingiterator().md",
-      "hash": "8a581471e0570742d36c209a1f5b2bfe1b1fc76b7b3217b5a93ac40d0521538c"
+      "hash": "0c7f2962762c9dae1ea8de9d631827b1e02107d334ffe69ad15ab03f2a962ce8"
     },
     "https://developer.apple.com/documentation/swift/iterable/makeborrowingiterator()-37ib": {
       "file_path": "documentation/Swift/iterable/makeborrowingiterator()-37ib.md",
@@ -26898,7 +26898,7 @@
     },
     "https://developer.apple.com/documentation/swift/iteratorprotocol": {
       "file_path": "documentation/Swift/iteratorprotocol.md",
-      "hash": "6fe17437cf005618ced8b39a4cc39e917439276eef5e0ce2f08b94d4fa5949a1"
+      "hash": "7b6bad922586d8b21ee7754622fb383194a0b41abad1510a50659f3da188af53"
     },
     "https://developer.apple.com/documentation/swift/iteratorprotocol/element": {
       "file_path": "documentation/Swift/iteratorprotocol/element.md",
@@ -32190,7 +32190,7 @@
     },
     "https://developer.apple.com/documentation/swift/mutablecollection": {
       "file_path": "documentation/Swift/mutablecollection.md",
-      "hash": "16d930110e38fb116a3e7d4f1251bf1c0f9adf2c2362c4eeef39c88ff61dd543"
+      "hash": "3d02b6662af0faaf7276fafa7b8840294fc9f48f9d9e57320f69b4aee4d4d293"
     },
     "https://developer.apple.com/documentation/swift/mutablecollection/element": {
       "file_path": "documentation/Swift/mutablecollection/element.md",
@@ -32262,7 +32262,7 @@
     },
     "https://developer.apple.com/documentation/swift/mutablecollection/subscript(_:)-31dgt": {
       "file_path": "documentation/Swift/mutablecollection/subscript(_)-31dgt.md",
-      "hash": "a41d4187bf4960c8e9c8b5396214fa9100914b93952e793976d4645d413ba305"
+      "hash": "a083e148eba924063cf96e71fb4d1bfc5591c967b2db3b31262d71d81ed1b1e6"
     },
     "https://developer.apple.com/documentation/swift/mutablecollection/subscript(_:)-37d4d": {
       "file_path": "documentation/Swift/mutablecollection/subscript(_)-37d4d.md",
@@ -32270,7 +32270,7 @@
     },
     "https://developer.apple.com/documentation/swift/mutablecollection/subscript(_:)-7tq68": {
       "file_path": "documentation/Swift/mutablecollection/subscript(_)-7tq68.md",
-      "hash": "b7116bb87c682b31203c5354c6aea99b73e14541349967dd7f753674dc3bf340"
+      "hash": "6bf33f02427eaa6cc4986163df25cdaf45b94f233636c62396fb0cdf625c1503"
     },
     "https://developer.apple.com/documentation/swift/mutablecollection/subsequence": {
       "file_path": "documentation/Swift/mutablecollection/subsequence.md",
@@ -33090,7 +33090,7 @@
     },
     "https://developer.apple.com/documentation/swift/optional": {
       "file_path": "documentation/Swift/optional.md",
-      "hash": "008edef0fc3cf6cd5950330c536b3709d4385e9b5666dccf5ecca23033d37773"
+      "hash": "e0a2dff38519f03635660f0c9a8615b16d10bc34f5051c456e294ab215c51dc9"
     },
     "https://developer.apple.com/documentation/swift/optional/!=(_:_:)-6y4t6": {
       "file_path": "documentation/Swift/optional/noteq(_,_)-6y4t6.md",
@@ -33198,7 +33198,7 @@
     },
     "https://developer.apple.com/documentation/swift/optional/init(fromcxx:)": {
       "file_path": "documentation/Swift/optional/init(fromcxx).md",
-      "hash": "6f733157c62849b0dd15c06035fc7cd9da37f8faf11af388f7fb57eb417333f3"
+      "hash": "8080cc98ac5cd3c1fdfc465fc7b8134fd33380575ee8f95b828cd9ab534908e9"
     },
     "https://developer.apple.com/documentation/swift/optional/init(nilliteral:)": {
       "file_path": "documentation/Swift/optional/init(nilliteral).md",
@@ -34146,7 +34146,7 @@
     },
     "https://developer.apple.com/documentation/swift/randomaccesscollection": {
       "file_path": "documentation/Swift/randomaccesscollection.md",
-      "hash": "64713251f62cefdefc3ad0fdff56e8f0ec84cfe80a008ac20c69b81193577399"
+      "hash": "f61990b6cd7d3ccd21e2d50a1f30432e66df4a9ff70880cc2e93b630ccf7f7a5"
     },
     "https://developer.apple.com/documentation/swift/randomaccesscollection/distance(from:to:)": {
       "file_path": "documentation/Swift/randomaccesscollection/distance(from,to).md",
@@ -34158,7 +34158,7 @@
     },
     "https://developer.apple.com/documentation/swift/randomaccesscollection/endindex": {
       "file_path": "documentation/Swift/randomaccesscollection/endindex.md",
-      "hash": "0ee837dfbcd5ed308cdfac071ab0e88c67139286059deea7a6351bbec47fa57e"
+      "hash": "5f26342648a6ecd66394779eaa54aa5e550731f944b1a881c36dc15b82d43102"
     },
     "https://developer.apple.com/documentation/swift/randomaccesscollection/formindex(after:)": {
       "file_path": "documentation/Swift/randomaccesscollection/formindex(after).md",
@@ -34198,15 +34198,15 @@
     },
     "https://developer.apple.com/documentation/swift/randomaccesscollection/startindex": {
       "file_path": "documentation/Swift/randomaccesscollection/startindex.md",
-      "hash": "4a3e2b1d0fd2282aa4842ee22ec021b69dd3396aa358aa87c819a6738edfd278"
+      "hash": "7114129cdf340ae6e9c7cd01126fa7b9cbad1599963e30934daea693251eb0e2"
     },
     "https://developer.apple.com/documentation/swift/randomaccesscollection/subscript(_:)-2mluu": {
       "file_path": "documentation/Swift/randomaccesscollection/subscript(_)-2mluu.md",
-      "hash": "094723b97631c1b2c8c64183a018c3e5575f6b21cc0d6794bd1fc478fc5d850d"
+      "hash": "e66753b499568262c76d85726fee61fa2efd9df9fc8aabdc7b5f7b514d709ca2"
     },
     "https://developer.apple.com/documentation/swift/randomaccesscollection/subscript(_:)-3fc50": {
       "file_path": "documentation/Swift/randomaccesscollection/subscript(_)-3fc50.md",
-      "hash": "261003985698710c20fbe42ee399ea8559c8b586910e140b13bf0fb5c11de102"
+      "hash": "086836e3daad01c53c4be7e66d15f9aff12bec23a838143282564a7e0d5f5621"
     },
     "https://developer.apple.com/documentation/swift/randomaccesscollection/subsequence": {
       "file_path": "documentation/Swift/randomaccesscollection/subsequence.md",
@@ -34582,7 +34582,7 @@
     },
     "https://developer.apple.com/documentation/swift/rangereplaceablecollection/init(_:)-22529": {
       "file_path": "documentation/Swift/rangereplaceablecollection/init(_)-22529.md",
-      "hash": "0faffe08eb8ee9120d317250e8fe922ff4595f2387621cdc33a42f1159614e06"
+      "hash": "ee043b0acb55ff1e4705cdddc281a0d3049b743e602a686ba5922017986710f9"
     },
     "https://developer.apple.com/documentation/swift/rangereplaceablecollection/init(_:)-2c3y1": {
       "file_path": "documentation/Swift/rangereplaceablecollection/init(_)-2c3y1.md",
@@ -37318,7 +37318,7 @@
     },
     "https://developer.apple.com/documentation/swift/sequence": {
       "file_path": "documentation/Swift/sequence.md",
-      "hash": "a1d682d47c6a014a297042ed5a4708118e9f9825f09b14e9ad6fcc56fc236a11"
+      "hash": "2c1234c78bb3fe0d0c08f7b4e6b903b895663fc33d19ba1026ca08bffe8f67ec"
     },
     "https://developer.apple.com/documentation/swift/sequence(first:next:)": {
       "file_path": "documentation/Swift/sequence(first,next).md",
@@ -37378,7 +37378,7 @@
     },
     "https://developer.apple.com/documentation/swift/sequence/element": {
       "file_path": "documentation/Swift/sequence/element.md",
-      "hash": "e37b7a5ced72ab8764206fac0110c2d57abe3db85724bce20f44046d29ec7b80"
+      "hash": "8a20e0ce04fbd96f267e91a377f0f617c9e3d1cad4e42aeec2a1ab594402a3b5"
     },
     "https://developer.apple.com/documentation/swift/sequence/elementsequal(_:)": {
       "file_path": "documentation/Swift/sequence/elementsequal(_).md",
@@ -37446,7 +37446,7 @@
     },
     "https://developer.apple.com/documentation/swift/sequence/iterator": {
       "file_path": "documentation/Swift/sequence/iterator.md",
-      "hash": "4149e48e6ce80964fb5641f5ecf4f3a1fd6f2994489d4e2f66cbf3a6efbf7e1f"
+      "hash": "611bd0b5c449222770b6a84b56b2d5daab2586511bd9e45cce08fd3be13898e6"
     },
     "https://developer.apple.com/documentation/swift/sequence/joined()": {
       "file_path": "documentation/Swift/sequence/joined().md",
@@ -37482,7 +37482,7 @@
     },
     "https://developer.apple.com/documentation/swift/sequence/makeiterator()": {
       "file_path": "documentation/Swift/sequence/makeiterator().md",
-      "hash": "0fca7db37847201b4ad8f462311c7e314897dd1e996fbcd656cc196eda15a92e"
+      "hash": "1351e130b90936cf0c555b0cc1a538db168780d895a9f043826bc06357307f13"
     },
     "https://developer.apple.com/documentation/swift/sequence/makeiterator()-85cyw": {
       "file_path": "documentation/Swift/sequence/makeiterator()-85cyw.md",
@@ -38442,7 +38442,7 @@
     },
     "https://developer.apple.com/documentation/swift/setalgebra/init(_:)-5untc": {
       "file_path": "documentation/Swift/setalgebra/init(_)-5untc.md",
-      "hash": "560c15bd199d3711f273814db63b332266184b22755766d7b953f3ae5b6410ba"
+      "hash": "7db3105153c2fb2697466160ca90d4b22d0a932082254e36eda1bd29db495bd5"
     },
     "https://developer.apple.com/documentation/swift/setalgebra/insert(_:)": {
       "file_path": "documentation/Swift/setalgebra/insert(_).md",
@@ -70786,7 +70786,7 @@
     },
     "https://developer.apple.com/documentation/swift/unsafemutablepointer": {
       "file_path": "documentation/Swift/unsafemutablepointer.md",
-      "hash": "b74d95b6b4a44550a254f013178aea341d24a030f1164e002b44a9d1bed93475"
+      "hash": "aedada6e751fe3133a2eb67b6b8081eaa1fb8cb1457a1f43e3b578f5de442335"
     },
     "https://developer.apple.com/documentation/swift/unsafemutablepointer/!=(_:_:)-9vqn2": {
       "file_path": "documentation/Swift/unsafemutablepointer/noteq(_,_)-9vqn2.md",
@@ -71874,7 +71874,7 @@
     },
     "https://developer.apple.com/documentation/swift/unsafepointer": {
       "file_path": "documentation/Swift/unsafepointer.md",
-      "hash": "e45e6b766959c5c3fd5c173e985df14e18ffe76ea7bd35f3f532f334bd8083b7"
+      "hash": "8e6cdc83eba6056115f67b83001e5cb0965dd46c26367d77ad5a45ece3850498"
     },
     "https://developer.apple.com/documentation/swift/unsafepointer/!=(_:_:)-9vqny": {
       "file_path": "documentation/Swift/unsafepointer/noteq(_,_)-9vqny.md",
@@ -80382,7 +80382,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/bidirectionalcollection.json": {
       "file_path": "documentation/Swift/bidirectionalcollection.md",
-      "hash": "42acc3ee12ab527679344ff198a8c4222b8a55d7218fbb15f943d11d4f9f8ea6"
+      "hash": "4e913feebf1dc4bbf5e34111fae2c26c66cd83acc6d599cb9570fb6b1314960d"
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/bidirectionalcollection/contains(_:)-1l08t.json": {
       "file_path": "documentation/Swift/bidirectionalcollection/contains(_)-1l08t.md",
@@ -80422,7 +80422,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/bidirectionalcollection/endindex.json": {
       "file_path": "documentation/Swift/bidirectionalcollection/endindex.md",
-      "hash": "7185dc02b4c56643d2afff04981dee24570ffdaeeb08e5e6505771da6ec9d3a5"
+      "hash": "59966f566114dcee5dcc9b66e9706d49e45e0effac77f645dc40481387293525"
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/bidirectionalcollection/firstmatch(of:)-6v8ci.json": {
       "file_path": "documentation/Swift/bidirectionalcollection/firstmatch(of)-6v8ci.md",
@@ -80582,7 +80582,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/bidirectionalcollection/startindex.json": {
       "file_path": "documentation/Swift/bidirectionalcollection/startindex.md",
-      "hash": "931de8dfa76d65ea2cad54360022a2a8e73c4fa919050522f9f28c300f97858a"
+      "hash": "2664eec2dc2af1181d40877b37b1b33169338bf4def4dd3997ed48cd1b3710f8"
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/bidirectionalcollection/starts(with:)-4972u.json": {
       "file_path": "documentation/Swift/bidirectionalcollection/starts(with)-4972u.md",
@@ -80594,11 +80594,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/bidirectionalcollection/subscript(_:)-5tj5.json": {
       "file_path": "documentation/Swift/bidirectionalcollection/subscript(_)-5tj5.md",
-      "hash": "8f6907e47992f022cdb83b2fd96c7cd15d774f4866e7bc7f0274c174e2c75613"
+      "hash": "f0bb9096ed7059f366571e1c0504fc35a06f1f8e508b92c52804c3f6ca8f856a"
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/bidirectionalcollection/subscript(_:)-7tzd8.json": {
       "file_path": "documentation/Swift/bidirectionalcollection/subscript(_)-7tzd8.md",
-      "hash": "a74d53b2a1950dde116cc676848c368102a2b0337cb4b763c20f922cdc80217e"
+      "hash": "3c46b72bfd5e830628fdc031dcc6de3a017ee8b422fe62b300936765122dfa64"
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/bidirectionalcollection/subsequence.json": {
       "file_path": "documentation/Swift/bidirectionalcollection/subsequence.md",
@@ -81186,7 +81186,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/bool/init(fromcxx:).json": {
       "file_path": "documentation/Swift/bool/init(fromcxx).md",
-      "hash": "a6c5b83ec374a3494a7974d8f32115a06708e7e84eb62faaaf741b1c10c421a8"
+      "hash": "a5c1488964d90d8620577565613de5d37bfeaed49879854a8c9f15a019a9ad3d"
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/bool/init(truncating:).json": {
       "file_path": "documentation/Swift/bool/init(truncating).md",
@@ -81278,7 +81278,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/borrowingiteratorprotocol.json": {
       "file_path": "documentation/Swift/borrowingiteratorprotocol.md",
-      "hash": "e92bb853e17feb1d17fbeb3ac5d8522995f94ad1b9816f8f40d0b96bde7cbb3d"
+      "hash": "e3d399f270ae03c016f0830ad0bedf7dfe979c029c6d0447ca3018b1ea0e94a0"
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/borrowingiteratorprotocol/element.json": {
       "file_path": "documentation/Swift/borrowingiteratorprotocol/element.md",
@@ -82118,7 +82118,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/collection.json": {
       "file_path": "documentation/Swift/collection.md",
-      "hash": "d3606260f7cbb7d8f616c9e55a857e3f041e8d8ded207cd9a1f4bdb2d2f00202"
+      "hash": "466e437cbad0fb6adcb291aab3dffcac9f6adc93b7a3bf6265294afca780f406"
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/collection/contains(_:).json": {
       "file_path": "documentation/Swift/collection/contains(_).md",
@@ -82130,7 +82130,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/collection/count.json": {
       "file_path": "documentation/Swift/collection/count.md",
-      "hash": "b57f4ba7ab55f53f848e77acc33dd34d059fd647d89c91d5b22e028a3aa4281e"
+      "hash": "3108dd0fa97e3f867429dc3462748a63726b4958d62fc97a990cb3010702419c"
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/collection/distance(from:to:)-2rytr.json": {
       "file_path": "documentation/Swift/collection/distance(from,to)-2rytr.md",
@@ -82162,7 +82162,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/collection/endindex.json": {
       "file_path": "documentation/Swift/collection/endindex.md",
-      "hash": "64ccb84b4eabebd0abf5a6186029ced1635f196d00afffc3f70e6efa4f742c54"
+      "hash": "a0bb47dc48526f3e23e5fcc6fdd447b8d45b6bdca1bebefc16eccae02c7e43d0"
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/collection/first.json": {
       "file_path": "documentation/Swift/collection/first.md",
@@ -82186,7 +82186,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/collection/formindex(_:offsetby:)-393pr.json": {
       "file_path": "documentation/Swift/collection/formindex(_,offsetby)-393pr.md",
-      "hash": "ff9f40bd44f6cd6d491f4b6ac83b581b9d6e30fc78ef8fe462ec0f7a428b39a7"
+      "hash": "eb95c0d1e0bbd31a404b3dbd133bf1158084bba1b70d4f837af1b1407fefa276"
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/collection/formindex(_:offsetby:)-9q9sx.json": {
       "file_path": "documentation/Swift/collection/formindex(_,offsetby)-9q9sx.md",
@@ -82194,7 +82194,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/collection/formindex(_:offsetby:limitedby:)-6jwra.json": {
       "file_path": "documentation/Swift/collection/formindex(_,offsetby,limitedby)-6jwra.md",
-      "hash": "3862db73e5537319f86c78d48d0899a9b0430ac1ca95d71c5d468df3a2e67795"
+      "hash": "e9f2dabb0ecf88cd729c88bba430d0515c32af48eae17068dbc6b6970011aa55"
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/collection/formindex(_:offsetby:limitedby:)-6ovn.json": {
       "file_path": "documentation/Swift/collection/formindex(_,offsetby,limitedby)-6ovn.md",
@@ -82234,7 +82234,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/collection/index(after:).json": {
       "file_path": "documentation/Swift/collection/index(after).md",
-      "hash": "324077ed55289f490f230e6d1023b50ed447f2ed9629b35a52b911390623ecd5"
+      "hash": "480acedca10f2a08c4fadffcc8d0cb5214c4083bbd99bd48ed97ebf480216afe"
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/collection/index(of:).json": {
       "file_path": "documentation/Swift/collection/index(of).md",
@@ -82258,7 +82258,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/collection/indices-9kkbf.json": {
       "file_path": "documentation/Swift/collection/indices-9kkbf.md",
-      "hash": "639d09f8aa445096ab5325018b7193c8ef1148bb9f60e9e22e16a3cda7e1c287"
+      "hash": "ea3a9215a57c953b5c534ae7662646b282108fcf5548a63bd78b2be236cd4ae6"
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/collection/indices-swift.associatedtype.json": {
       "file_path": "documentation/Swift/collection/indices-swift.associatedtype.md",
@@ -82350,11 +82350,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/collection/startindex.json": {
       "file_path": "documentation/Swift/collection/startindex.md",
-      "hash": "e720b531b43b815a66886d7c74f5eb1065d943e955e305f7c1d52c0dca056986"
+      "hash": "426a98ca1732a28f0db42cce26a5ba732582bdc63dd895eb4064084c55e2ec85"
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/collection/subscript(_:)-1jxub.json": {
       "file_path": "documentation/Swift/collection/subscript(_)-1jxub.md",
-      "hash": "d1d2abb36cddd12ebcde20c105d22674c9fa8619e0f1f519d3bf1b3cb0ed690e"
+      "hash": "f010152bfc0b56c8107d643d4a44c71360bc7e568746651056b827a5a66d2ee8"
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/collection/subscript(_:)-2ew5d.json": {
       "file_path": "documentation/Swift/collection/subscript(_)-2ew5d.md",
@@ -82374,7 +82374,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/collection/subscript(_:)-887tm.json": {
       "file_path": "documentation/Swift/collection/subscript(_)-887tm.md",
-      "hash": "dc1a262629b0fd833824fb239b1d9eccc7a0050aaf53632297bd34ead85a4f1c"
+      "hash": "27b989f60e294420c162b944e5dc37223ed1a3099c9c54bda715777ba05272f8"
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/collection/subsequence.json": {
       "file_path": "documentation/Swift/collection/subsequence.md",
@@ -85506,7 +85506,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/dictionary/init(_:)-8t80j.json": {
       "file_path": "documentation/Swift/dictionary/init(_)-8t80j.md",
-      "hash": "99df7dc6f6f1a2ce134f3140eb3013a3fc203148b6819972e096d5883a608a34"
+      "hash": "c97045f9375763a5f8417c6eddc3b185072e8cbc52efd42585fbf23b347f70f3"
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/dictionary/init(_:including:)-7afz2.json": {
       "file_path": "documentation/Swift/dictionary/init(_,including)-7afz2.md",
@@ -90166,7 +90166,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/equatable.json": {
       "file_path": "documentation/Swift/equatable.md",
-      "hash": "8ab30e1bcef6af54111650795ae2c0baaf4a22bb76acc82ad489924949963c02"
+      "hash": "c709a52bf9f396e4b2ec077a90449be166ca673d6aa677a52b5243141aa912c5"
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/equatable/!=(_:_:).json": {
       "file_path": "documentation/Swift/equatable/noteq(_,_).md",
@@ -90278,7 +90278,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/expressiblebyarrayliteral.json": {
       "file_path": "documentation/Swift/expressiblebyarrayliteral.md",
-      "hash": "9db49b2d81e02a6ec71b41a3888a31844fd4e4436a36c11bd4b5558d2655e345"
+      "hash": "1c96feaacdf33ab52dc413888cd2cc7a9f22443a6ee6fdafc5b5ccb661905608"
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/expressiblebyarrayliteral/arrayliteralelement.json": {
       "file_path": "documentation/Swift/expressiblebyarrayliteral/arrayliteralelement.md",
@@ -90294,7 +90294,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/expressiblebyarrayliteral/init(arrayliteral:).json": {
       "file_path": "documentation/Swift/expressiblebyarrayliteral/init(arrayliteral).md",
-      "hash": "d81ece3acc3d1852a0051c02de58f201a5eef6f1e76c55fba4f279e6e9a939e8"
+      "hash": "e1fc37b7c06b2430efc97dd66d3c25e7ca091fe8dd30a677105d2b230491c85f"
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/expressiblebybooleanliteral.json": {
       "file_path": "documentation/Swift/expressiblebybooleanliteral.md",
@@ -90310,11 +90310,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/expressiblebydictionaryliteral.json": {
       "file_path": "documentation/Swift/expressiblebydictionaryliteral.md",
-      "hash": "3be05f7f18156833ab8e7ac2796e53a1404316ad73b93182ed1f1eb44ce638b0"
+      "hash": "a289862a9e9312017686bed3df1f6f838836ae4f2497337c882bda75e7d116ff"
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/expressiblebydictionaryliteral/init(dictionaryliteral:).json": {
       "file_path": "documentation/Swift/expressiblebydictionaryliteral/init(dictionaryliteral).md",
-      "hash": "a814aee69fa96c6acdd2739bc28a628b6046ab15b472db73fe2ef5fc3e5ef6df"
+      "hash": "3982e4ae75c9ae9165c1f8ce251c5516c7486c3615e87bfd4fffad34d3706c95"
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/expressiblebydictionaryliteral/key.json": {
       "file_path": "documentation/Swift/expressiblebydictionaryliteral/key.md",
@@ -90370,11 +90370,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/expressiblebynilliteral.json": {
       "file_path": "documentation/Swift/expressiblebynilliteral.md",
-      "hash": "031d4b6b7801df4a671d97ff72e715509b547f5460a12f459923ef0450e3e4b1"
+      "hash": "8b60962f9f50981a9a6247f4347fda15f0856d2dcdd174edeea0711dc2ac209c"
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/expressiblebynilliteral/init(nilliteral:).json": {
       "file_path": "documentation/Swift/expressiblebynilliteral/init(nilliteral).md",
-      "hash": "e3d511c6582ddf480766f7ff46f232ea4eb579827a23a172401f420cba44eacc"
+      "hash": "7151ac6f884c71e2cba9914375760a0dc4bc9ab1b55a45abe6de5f3fe7f9c833"
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/expressiblebystringinterpolation.json": {
       "file_path": "documentation/Swift/expressiblebystringinterpolation.md",
@@ -100534,7 +100534,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/iterable.json": {
       "file_path": "documentation/Swift/iterable.md",
-      "hash": "a4bbf1a94b9a7a74803c4e065fac898ba4127e8fcbaaccd2b263052452a46097"
+      "hash": "814fd63d0484678f3c982e3c95afd263d7c3e4a3f574c4d4643f9fd557218ee6"
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/iterable/borrowingiterator.json": {
       "file_path": "documentation/Swift/iterable/borrowingiterator.md",
@@ -100554,7 +100554,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/iterable/makeborrowingiterator().json": {
       "file_path": "documentation/Swift/iterable/makeborrowingiterator().md",
-      "hash": "8a581471e0570742d36c209a1f5b2bfe1b1fc76b7b3217b5a93ac40d0521538c"
+      "hash": "0c7f2962762c9dae1ea8de9d631827b1e02107d334ffe69ad15ab03f2a962ce8"
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/iterable/underestimatedcount-83ybl.json": {
       "file_path": "documentation/Swift/iterable/underestimatedcount-83ybl.md",
@@ -100570,7 +100570,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/iteratorprotocol.json": {
       "file_path": "documentation/Swift/iteratorprotocol.md",
-      "hash": "6fe17437cf005618ced8b39a4cc39e917439276eef5e0ce2f08b94d4fa5949a1"
+      "hash": "7b6bad922586d8b21ee7754622fb383194a0b41abad1510a50659f3da188af53"
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/iteratorprotocol/element.json": {
       "file_path": "documentation/Swift/iteratorprotocol/element.md",
@@ -105906,7 +105906,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/mutablecollection.json": {
       "file_path": "documentation/Swift/mutablecollection.md",
-      "hash": "16d930110e38fb116a3e7d4f1251bf1c0f9adf2c2362c4eeef39c88ff61dd543"
+      "hash": "3d02b6662af0faaf7276fafa7b8840294fc9f48f9d9e57320f69b4aee4d4d293"
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/mutablecollection/element.json": {
       "file_path": "documentation/Swift/mutablecollection/element.md",
@@ -105978,7 +105978,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/mutablecollection/subscript(_:)-31dgt.json": {
       "file_path": "documentation/Swift/mutablecollection/subscript(_)-31dgt.md",
-      "hash": "a41d4187bf4960c8e9c8b5396214fa9100914b93952e793976d4645d413ba305"
+      "hash": "a083e148eba924063cf96e71fb4d1bfc5591c967b2db3b31262d71d81ed1b1e6"
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/mutablecollection/subscript(_:)-37d4d.json": {
       "file_path": "documentation/Swift/mutablecollection/subscript(_)-37d4d.md",
@@ -105986,7 +105986,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/mutablecollection/subscript(_:)-7tq68.json": {
       "file_path": "documentation/Swift/mutablecollection/subscript(_)-7tq68.md",
-      "hash": "b7116bb87c682b31203c5354c6aea99b73e14541349967dd7f753674dc3bf340"
+      "hash": "6bf33f02427eaa6cc4986163df25cdaf45b94f233636c62396fb0cdf625c1503"
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/mutablecollection/subsequence.json": {
       "file_path": "documentation/Swift/mutablecollection/subsequence.md",
@@ -106806,7 +106806,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/optional.json": {
       "file_path": "documentation/Swift/optional.md",
-      "hash": "008edef0fc3cf6cd5950330c536b3709d4385e9b5666dccf5ecca23033d37773"
+      "hash": "e0a2dff38519f03635660f0c9a8615b16d10bc34f5051c456e294ab215c51dc9"
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/optional/!=(_:_:)-6y4t6.json": {
       "file_path": "documentation/Swift/optional/noteq(_,_)-6y4t6.md",
@@ -106914,7 +106914,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/optional/init(fromcxx:).json": {
       "file_path": "documentation/Swift/optional/init(fromcxx).md",
-      "hash": "6f733157c62849b0dd15c06035fc7cd9da37f8faf11af388f7fb57eb417333f3"
+      "hash": "8080cc98ac5cd3c1fdfc465fc7b8134fd33380575ee8f95b828cd9ab534908e9"
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/optional/init(nilliteral:).json": {
       "file_path": "documentation/Swift/optional/init(nilliteral).md",
@@ -107866,7 +107866,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/randomaccesscollection.json": {
       "file_path": "documentation/Swift/randomaccesscollection.md",
-      "hash": "64713251f62cefdefc3ad0fdff56e8f0ec84cfe80a008ac20c69b81193577399"
+      "hash": "f61990b6cd7d3ccd21e2d50a1f30432e66df4a9ff70880cc2e93b630ccf7f7a5"
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/randomaccesscollection/distance(from:to:).json": {
       "file_path": "documentation/Swift/randomaccesscollection/distance(from,to).md",
@@ -107878,7 +107878,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/randomaccesscollection/endindex.json": {
       "file_path": "documentation/Swift/randomaccesscollection/endindex.md",
-      "hash": "0ee837dfbcd5ed308cdfac071ab0e88c67139286059deea7a6351bbec47fa57e"
+      "hash": "5f26342648a6ecd66394779eaa54aa5e550731f944b1a881c36dc15b82d43102"
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/randomaccesscollection/formindex(after:).json": {
       "file_path": "documentation/Swift/randomaccesscollection/formindex(after).md",
@@ -107918,15 +107918,15 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/randomaccesscollection/startindex.json": {
       "file_path": "documentation/Swift/randomaccesscollection/startindex.md",
-      "hash": "4a3e2b1d0fd2282aa4842ee22ec021b69dd3396aa358aa87c819a6738edfd278"
+      "hash": "7114129cdf340ae6e9c7cd01126fa7b9cbad1599963e30934daea693251eb0e2"
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/randomaccesscollection/subscript(_:)-2mluu.json": {
       "file_path": "documentation/Swift/randomaccesscollection/subscript(_)-2mluu.md",
-      "hash": "094723b97631c1b2c8c64183a018c3e5575f6b21cc0d6794bd1fc478fc5d850d"
+      "hash": "e66753b499568262c76d85726fee61fa2efd9df9fc8aabdc7b5f7b514d709ca2"
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/randomaccesscollection/subscript(_:)-3fc50.json": {
       "file_path": "documentation/Swift/randomaccesscollection/subscript(_)-3fc50.md",
-      "hash": "261003985698710c20fbe42ee399ea8559c8b586910e140b13bf0fb5c11de102"
+      "hash": "086836e3daad01c53c4be7e66d15f9aff12bec23a838143282564a7e0d5f5621"
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/randomaccesscollection/subsequence.json": {
       "file_path": "documentation/Swift/randomaccesscollection/subsequence.md",
@@ -108298,7 +108298,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/rangereplaceablecollection/init(_:)-22529.json": {
       "file_path": "documentation/Swift/rangereplaceablecollection/init(_)-22529.md",
-      "hash": "0faffe08eb8ee9120d317250e8fe922ff4595f2387621cdc33a42f1159614e06"
+      "hash": "ee043b0acb55ff1e4705cdddc281a0d3049b743e602a686ba5922017986710f9"
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/rangereplaceablecollection/init(_:)-2c3y1.json": {
       "file_path": "documentation/Swift/rangereplaceablecollection/init(_)-2c3y1.md",
@@ -111066,7 +111066,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/sequence.json": {
       "file_path": "documentation/Swift/sequence.md",
-      "hash": "a1d682d47c6a014a297042ed5a4708118e9f9825f09b14e9ad6fcc56fc236a11"
+      "hash": "2c1234c78bb3fe0d0c08f7b4e6b903b895663fc33d19ba1026ca08bffe8f67ec"
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/sequence/allsatisfy(_:).json": {
       "file_path": "documentation/Swift/sequence/allsatisfy(_).md",
@@ -111114,7 +111114,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/sequence/element.json": {
       "file_path": "documentation/Swift/sequence/element.md",
-      "hash": "e37b7a5ced72ab8764206fac0110c2d57abe3db85724bce20f44046d29ec7b80"
+      "hash": "8a20e0ce04fbd96f267e91a377f0f617c9e3d1cad4e42aeec2a1ab594402a3b5"
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/sequence/elementsequal(_:).json": {
       "file_path": "documentation/Swift/sequence/elementsequal(_).md",
@@ -111186,7 +111186,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/sequence/iterator.json": {
       "file_path": "documentation/Swift/sequence/iterator.md",
-      "hash": "4149e48e6ce80964fb5641f5ecf4f3a1fd6f2994489d4e2f66cbf3a6efbf7e1f"
+      "hash": "611bd0b5c449222770b6a84b56b2d5daab2586511bd9e45cce08fd3be13898e6"
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/sequence/joined().json": {
       "file_path": "documentation/Swift/sequence/joined().md",
@@ -111230,7 +111230,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/sequence/makeiterator().json": {
       "file_path": "documentation/Swift/sequence/makeiterator().md",
-      "hash": "0fca7db37847201b4ad8f462311c7e314897dd1e996fbcd656cc196eda15a92e"
+      "hash": "1351e130b90936cf0c555b0cc1a538db168780d895a9f043826bc06357307f13"
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/sequence/map(_:).json": {
       "file_path": "documentation/Swift/sequence/map(_).md",
@@ -112182,7 +112182,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/setalgebra/init(_:)-5untc.json": {
       "file_path": "documentation/Swift/setalgebra/init(_)-5untc.md",
-      "hash": "560c15bd199d3711f273814db63b332266184b22755766d7b953f3ae5b6410ba"
+      "hash": "7db3105153c2fb2697466160ca90d4b22d0a932082254e36eda1bd29db495bd5"
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/setalgebra/init(_:).json": {
       "file_path": "documentation/Swift/setalgebra/init(_).md",
@@ -144618,7 +144618,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/unsafemutablepointer.json": {
       "file_path": "documentation/Swift/unsafemutablepointer.md",
-      "hash": "b74d95b6b4a44550a254f013178aea341d24a030f1164e002b44a9d1bed93475"
+      "hash": "aedada6e751fe3133a2eb67b6b8081eaa1fb8cb1457a1f43e3b578f5de442335"
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/unsafemutablepointer/!=(_:_:)-9vqn2.json": {
       "file_path": "documentation/Swift/unsafemutablepointer/noteq(_,_)-9vqn2.md",
@@ -145710,7 +145710,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/unsafepointer.json": {
       "file_path": "documentation/Swift/unsafepointer.md",
-      "hash": "e45e6b766959c5c3fd5c173e985df14e18ffe76ea7bd35f3f532f334bd8083b7"
+      "hash": "8e6cdc83eba6056115f67b83001e5cb0965dd46c26367d77ad5a45ece3850498"
     },
     "https://developer.apple.com/tutorials/data/documentation/swift/unsafepointer/!=(_:_:)-9vqny.json": {
       "file_path": "documentation/Swift/unsafepointer/noteq(_,_)-9vqny.md",
@@ -147402,6 +147402,9 @@
     }
   },
   "metadata": {
+    "child_modules": {
+      "cxx": {}
+    },
     "handoff_from": {
       "coreservices": {},
       "distributed": {},

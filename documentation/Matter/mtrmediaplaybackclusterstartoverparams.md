@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Start Over command in the Media Playback cluster, which starts the current media item over.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -22,6 +24,10 @@ class MTRMediaPlaybackClusterStartOverParams
 ```objc
 @interface MTRMediaPlaybackClusterStartOverParams : NSObject
 ```
+
+## Overview
+
+Pass an instance of this type to the [`startOver(with:completion:)`](./mtrbaseclustermediaplayback/startover%28with,completion%29.md) method.
 
 ## Topics
 

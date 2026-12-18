@@ -21,6 +21,10 @@ A type-erased immutable view over the memory owned by a tensor.
 struct RawView
 ```
 
+## Mentions
+
+- [Accessing multidimensional array data](../accessing-multidimensional-array-data.md)
+
 ## Topics
 
 ### Creating a raw view

@@ -13,10 +13,10 @@ A Digital ID is a way for people to securely create an ID in Wallet using inform
 
 - Your iOS app accepts mdocs using the Verify with Wallet API. For more information, see [Requesting identity data from a Wallet pass](../PassKit/requesting-identity-data-from-a-wallet-pass.md).
 - Your website accepts Verify with Wallet on the Web. For more information, see [Requesting a mobile document on the web](./requesting-a-mobile-document-on-the-web.md) and [Implementing as an identity document provider](./implementing-as-an-identity-document-provider.md).
-- Your iOS app reads the mdoc’s response using [ProximityReader](../ProximityReader/ProximityReader.md)’s  [`MobilePhotoIDRawDataRequest`](../ProximityReader/mobilephotoidrawdatarequest.md).
+- Your iOS app reads the mdoc’s response using [Proximity Reader](../ProximityReader/ProximityReader.md)’s  [`MobilePhotoIDRawDataRequest`](../ProximityReader/mobilephotoidrawdatarequest.md).
 - Your ISO 18013-5 capable terminal wants to accept mdoc responses.
 
-> **Note**: Using the [`MobileDocumentDisplayRequest`](../ProximityReader/mobiledocumentdisplayrequest.md) or [`MobilePhotoIDDataRequest`](../ProximityReader/mobilephotoiddatarequest.md) API in the [ProximityReader](../ProximityReader/ProximityReader.md) framework automatically verifies Digital IDs.
+> **Note**: Using the [`MobileDocumentDisplayRequest`](../ProximityReader/mobiledocumentdisplayrequest.md) or [`MobilePhotoIDDataRequest`](../ProximityReader/mobilephotoiddatarequest.md) API in the [Proximity Reader](../ProximityReader/ProximityReader.md) framework automatically verifies Digital IDs.
 
 ## Verify the passport mobile document response
 

@@ -21,6 +21,10 @@ Creates a new date value by adding a time interval to this date.
 func addingTimeInterval(_ timeInterval: TimeInterval) -> Date
 ```
 
+## Mentions
+
+- [Comparing points in time and time spans](../comparing-points-in-time-and-time-spans.md)
+
 ## Return Value
 
 A new date value calculated by adding a time interval to this date.

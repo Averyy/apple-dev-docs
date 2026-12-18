@@ -253,6 +253,10 @@ No matter which way you call `printInt(atAddress:)`, Swift’s type safety guara
 - [Escapable](./escapable.md)
 - [Hashable](./hashable.md)
 - [Strideable](./strideable.md)
+- [UnsafeCxxInputIterator](../Cxx/unsafecxxinputiterator.md)
+- [UnsafeCxxMutableInputIterator](../Cxx/unsafecxxmutableinputiterator.md)
+- [UnsafeCxxMutableRandomAccessIterator](../Cxx/unsafecxxmutablerandomaccessiterator.md)
+- [UnsafeCxxRandomAccessIterator](../Cxx/unsafecxxrandomaccessiterator.md)
 
 ## See Also
 

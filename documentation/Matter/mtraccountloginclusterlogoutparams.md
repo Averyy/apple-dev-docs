@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Logout command in the Account Login cluster, which tells a content app to clear the current user account.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

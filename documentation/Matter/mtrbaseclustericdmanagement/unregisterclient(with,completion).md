@@ -4,7 +4,7 @@
 **Kind**: method  
 **Role**: Instance Method
 
-Command UnregisterClient
+Unregisters a client from the device.
 
 **Availability**:
 - iOS 18.4+
@@ -29,9 +29,10 @@ func unregisterClient(with params: MTRICDManagementClusterUnregisterClientParams
 - (void) unregisterClientWithParams:(MTRICDManagementClusterUnregisterClientParams *) params completion:(MTRStatusCompletion) completion;
 ```
 
-## Discussion
+## Parameters
 
-This command allows a client to unregister itself with the ICD.
+- `params`: The parameters of the command, as an [`MTRICDManagementClusterUnregisterClientParams`](../mtricdmanagementclusterunregisterclientparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

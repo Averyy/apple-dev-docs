@@ -21,6 +21,10 @@ Identifier for the weekday unit.
 case weekday
 ```
 
+## Mentions
+
+- [Using calendars and date components](../../using-calendars-and-date-components.md)
+
 ## Discussion
 
 The weekday units are the numbers `1` through `N` (where for the Gregorian calendar `N`=`7` and `1` is Sunday).

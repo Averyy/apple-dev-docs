@@ -1,6 +1,6 @@
 # CustomerEngagement.Address
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Kind**: struct  
 **Role**: Structure
 
@@ -37,13 +37,11 @@ struct Address
 
 ## See Also
 
-### Getting customer information
+### Shared customer information structures
 - [CustomerEngagement.CustomerInfo](./customerinfo.md)
   A response structure that describes customer information.
 - [CustomerEngagement.SignUp](./signup.md)
   Contact information and marketing consent selections a customer provides during a sign-up request.
-- [CustomerEngagement.ShoppingCart](./shoppingcart.md)
-  A structure that describes the shopping cart content.
 
 
 ---

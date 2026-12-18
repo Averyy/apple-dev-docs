@@ -1,6 +1,6 @@
 # VASReadResult.ReadEntry.Status
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Kind**: enum  
 **Role**: Enumeration
 

@@ -1,6 +1,6 @@
 # CustomerEngagement.ShoppingCart.Summary.LineItem.Value.string(_:)
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Kind**: case  
 **Role**: Case
 

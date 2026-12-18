@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Set Temperature command in the Temperature Control cluster, which sets a target temperature or temperature level.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+

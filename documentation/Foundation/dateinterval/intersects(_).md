@@ -21,6 +21,10 @@ Indicates whether this interval intersects the specified interval.
 func intersects(_ dateInterval: DateInterval) -> Bool
 ```
 
+## Mentions
+
+- [Representing spans of time with date intervals](../representing-spans-of-time-with-date-intervals.md)
+
 ## See Also
 
 ### Determining Intersections

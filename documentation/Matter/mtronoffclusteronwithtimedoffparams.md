@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the On With Timed Off command in the On/Off cluster, which turns a device on for a specific duration.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -22,6 +24,10 @@ class MTROnOffClusterOnWithTimedOffParams
 ```objc
 @interface MTROnOffClusterOnWithTimedOffParams : NSObject
 ```
+
+## Overview
+
+Pass an instance of this type to the [`onWithTimedOff(with:completion:)`](./mtrbaseclusteronoff/onwithtimedoff%28with,completion%29.md) method.
 
 ## Topics
 

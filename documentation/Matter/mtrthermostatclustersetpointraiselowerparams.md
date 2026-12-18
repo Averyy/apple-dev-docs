@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Setpoint Raise Lower command in the Thermostat cluster, which adjusts the heating setpoint, cooling setpoint, or both.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -22,6 +24,10 @@ class MTRThermostatClusterSetpointRaiseLowerParams
 ```objc
 @interface MTRThermostatClusterSetpointRaiseLowerParams : NSObject
 ```
+
+## Overview
+
+Pass an instance of this type to the [`setpointRaiseLower(with:completion:)`](./mtrbaseclusterthermostat/setpointraiselower%28with,completion%29.md) method.
 
 ## Topics
 

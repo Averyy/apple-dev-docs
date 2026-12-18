@@ -25,8 +25,6 @@ object SubscriptionCreateItem
 
 ### Sell a subscription as a multiseat purchase
 
-> ❗ **Important**: Multiseat purchases are only available in the sandbox environment.
-
 To sell a subscription item as a multiseat purchase, provide one to five [`SeatPriceTier`](./seatpricetier.md) objects in `seatPriceTiers`, and the number of seats in `finalQuantity`, instead of a `price`. A multiseat subscription contains a single item; the item can’t include `bundleItems`, so you can’t sell a bundle or a suite as a multiseat purchase. For more information, see [Creating multiseat purchases](./creating-multiseat-purchases.md).
 
 ## Properties
@@ -43,11 +41,11 @@ To sell a subscription item as a multiseat purchase, provide one to five [`SeatP
 - `isUnbundleable` (boolean)
 - `offer` (Offer)
 - `partners` ([Partner])
-- `period` (period)
+- `period` (period): The renewal period of the item. Provide it here or in the request’s `period`; the item’s value takes precedence.
 - `previousTransactionId` (transactionId)
 - `price` (price): The price of the item. Provide either `price` or `seatPriceTiers`.
 - `seatPriceTiers` ([SeatPriceTier]): The volume price tiers for an item that a customer buys as a multiseat purchase, from the most expensive tier to the least expensive. Provide either `price` or `seatPriceTiers`.
-- `taxCode` (taxCode)
+- `taxCode` (taxCode): The tax code for the item. Provide it here or in the request’s `taxCode`; the item’s value takes precedence.
 
 ## See Also
 

@@ -4,7 +4,7 @@
 **Kind**: class  
 **Role**: Class
 
-Cluster Time Synchronization
+An interface for synchronizing a node’s time.
 
 **Availability**:
 - iOS 18.4+
@@ -27,7 +27,7 @@ class MTRBaseClusterTimeSynchronization
 
 ## Overview
 
-Accurate time is required for a number of reasons, including scheduling, display and validating security materials.
+A node needs accurate time for several purposes, including scheduling, display, and validating security materials.
 
 ## Topics
 
@@ -54,15 +54,15 @@ Accurate time is required for a number of reasons, including scheduling, display
 - [func readAttributeTrustedTimeSource(completion: (MTRTimeSynchronizationClusterTrustedTimeSourceStruct?, (any Error)?) -> Void)](./mtrbaseclustertimesynchronization/readattributetrustedtimesource%28completion%29.md)
 - [func readAttributeUTCTime(completion: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclustertimesynchronization/readattributeutctime%28completion%29.md)
 - [func setDSTOffsetWith(MTRTimeSynchronizationClusterSetDSTOffsetParams, completion: ((any Error)?) -> Void)](./mtrbaseclustertimesynchronization/setdstoffsetwith%28_,completion%29.md)
-  Command SetDSTOffset
+  Sets the daylight saving time offsets for the node.
 - [func setDefaultNTPWith(MTRTimeSynchronizationClusterSetDefaultNTPParams, completion: ((any Error)?) -> Void)](./mtrbaseclustertimesynchronization/setdefaultntpwith%28_,completion%29.md)
-  Command SetDefaultNTP
+  Sets the default Network Time Protocol (NTP) server for the node.
 - [func setTimeZoneWith(MTRTimeSynchronizationClusterSetTimeZoneParams, completion: (MTRTimeSynchronizationClusterSetTimeZoneResponseParams?, (any Error)?) -> Void)](./mtrbaseclustertimesynchronization/settimezonewith%28_,completion%29.md)
-  Command SetTimeZone
+  Sets the time zone of the node.
 - [func setTrustedTimeSourceWith(MTRTimeSynchronizationClusterSetTrustedTimeSourceParams, completion: ((any Error)?) -> Void)](./mtrbaseclustertimesynchronization/settrustedtimesourcewith%28_,completion%29.md)
-  Command SetTrustedTimeSource
+  Sets the node’s trusted time source.
 - [func setUTCTimeWith(MTRTimeSynchronizationClusterSetUTCTimeParams, completion: ((any Error)?) -> Void)](./mtrbaseclustertimesynchronization/setutctimewith%28_,completion%29.md)
-  Command SetUTCTime
+  Sets the UTC time of the node.
 - [func subscribeAttributeAcceptedCommandList(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclustertimesynchronization/subscribeattributeacceptedcommandlist%28with,subscriptionestablished,reporthandler%29.md)
 - [func subscribeAttributeAttributeList(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclustertimesynchronization/subscribeattributeattributelist%28with,subscriptionestablished,reporthandler%29.md)
 - [func subscribeAttributeClusterRevision(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclustertimesynchronization/subscribeattributeclusterrevision%28with,subscriptionestablished,reporthandler%29.md)

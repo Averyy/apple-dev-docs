@@ -4,7 +4,7 @@
 **Kind**: method  
 **Role**: Instance Method
 
-Command CancelPowerAdjustRequest
+Cancels an ongoing power adjustment operation.
 
 **Availability**:
 - iOS 18.4+
@@ -31,7 +31,12 @@ func cancelPowerAdjustRequest(with params: MTRDeviceEnergyManagementClusterCance
 
 ## Discussion
 
-Allows a client to cancel an ongoing PowerAdjustmentRequest operation.
+The command cancels a power adjustment that you start with [`powerAdjustRequest(with:completion:)`](./poweradjustrequest%28with,completion%29.md).
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTRDeviceEnergyManagementClusterCancelPowerAdjustRequestParams`](../mtrdeviceenergymanagementclustercancelpoweradjustrequestparams.md) object. Pass `nil` if the command doesn’t require any properties from the parameter type.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

@@ -35,6 +35,8 @@ In Swift the methods returns an attachment object; in Objective-C the methods re
   Initialize the attachment from a local file URL.
 - [init(url: URL, readOnly: Bool, cachingMode: VZDiskImageCachingMode, synchronizationMode: VZDiskImageSynchronizationMode) throws](./init%28url,readonly,cachingmode,synchronizationmode%29-36gc5.md)
   Initialize the attachment from a local file URL.
+- [convenience init(diskImage: DiskImage, cachingMode: VZDiskImageCachingMode, synchronizationMode: VZDiskImageSynchronizationMode) throws](./init%28diskimage,cachingmode,synchronizationmode%29.md)
+  Initializes the attachment from a disk image.
 
 
 ---

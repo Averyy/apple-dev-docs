@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Reorder Network command in the Network Commissioning cluster, which changes the position of a network in the list.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

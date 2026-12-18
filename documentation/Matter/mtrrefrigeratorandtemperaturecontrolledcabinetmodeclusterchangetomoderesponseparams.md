@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The response that the Change To Mode command in the Refrigerator And Temperature Controlled Cabinet Mode cluster returns, with a status.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+
@@ -27,7 +29,7 @@ class MTRRefrigeratorAndTemperatureControlledCabinetModeClusterChangeToModeRespo
 
 ### Initializers
 - [init(responseValue: [String : Any]) throws](./mtrrefrigeratorandtemperaturecontrolledcabinetmodeclusterchangetomoderesponseparams/init%28responsevalue%29.md)
-  Initialize an MTRRefrigeratorAndTemperatureControlledCabinetModeClusterChangeToModeResponseParams with a response-value dictionary of the sort that MTRDeviceResponseHandler would receive.
+  Creates an instance from a response-value dictionary.
 ### Instance Properties
 - [var status: NSNumber](./mtrrefrigeratorandtemperaturecontrolledcabinetmodeclusterchangetomoderesponseparams/status.md)
 - [var statusText: String?](./mtrrefrigeratorandtemperaturecontrolledcabinetmodeclusterchangetomoderesponseparams/statustext.md)

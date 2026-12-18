@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+An interface for controlling a fan in a heating and cooling system.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -22,6 +24,10 @@ class MTRBaseClusterFanControl
 ```objc
 @interface MTRBaseClusterFanControl : MTRGenericBaseCluster
 ```
+
+## Overview
+
+Use this class to read and write the attributes of this cluster and send its commands to one endpoint of a node. Create an instance with [`init(device:endpointID:queue:)`](./mtrbaseclusterfancontrol/init%28device,endpointid,queue%29.md), passing the [`MTRBaseDevice`](./mtrbasedevice.md) that represents the node, the ID of the endpoint, and the queue on which the framework calls your completion handlers.
 
 ## Topics
 
@@ -64,6 +70,7 @@ class MTRBaseClusterFanControl
 - [func readAttributeWindSupport(completion: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusterfancontrol/readattributewindsupport%28completion%29.md)
 - [func readAttributeWindSupport(completionHandler: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusterfancontrol/readattributewindsupport%28completionhandler%29.md)
 - [func step(with: MTRFanControlClusterStepParams, completion: ((any Error)?) -> Void)](./mtrbaseclusterfancontrol/step%28with,completion%29.md)
+  Speeds up or slows down the fan in steps, without requiring the client to know the fan speed.
 - [func subscribeAttributeAcceptedCommandList(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterfancontrol/subscribeattributeacceptedcommandlist%28with,subscriptionestablished,reporthandler%29.md)
 - [func subscribeAttributeAcceptedCommandList(withMinInterval: NSNumber, maxInterval: NSNumber, params: MTRSubscribeParams?, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterfancontrol/subscribeattributeacceptedcommandlist%28withmininterval,maxinterval,params,subscriptionestablished,reporthandler%29.md)
 - [func subscribeAttributeAirflowDirection(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusterfancontrol/subscribeattributeairflowdirection%28with,subscriptionestablished,reporthandler%29.md)

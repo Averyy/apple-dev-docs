@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Removes the server endpoint’s membership, if any, in a particular group.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -26,6 +28,11 @@ func removeGroup(with params: MTRGroupsClusterRemoveGroupParams) async throws ->
 ```objc
 - (void) removeGroupWithParams:(MTRGroupsClusterRemoveGroupParams *) params completion:(void (^)(MTRGroupsClusterRemoveGroupResponseParams *data, NSError *error)) completion;
 ```
+
+## Parameters
+
+- `params`: An [`MTRGroupsClusterRemoveGroupParams`](../mtrgroupsclusterremovegroupparams.md) object that contains the command’s parameters, including the group ID.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the handler receives a response, an [`MTRGroupsClusterRemoveGroupResponseParams`](../mtrgroupsclusterremovegroupresponseparams.md) parameter.
 
 
 ---

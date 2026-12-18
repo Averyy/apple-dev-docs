@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The response that the Get Holiday Schedule command in the Door Lock cluster returns, which carries a holiday schedule’s times and operating mode.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -27,6 +29,7 @@ class MTRDoorLockClusterGetHolidayScheduleResponseParams
 
 ### Initializers
 - [init(responseValue: [String : Any]) throws](./mtrdoorlockclustergetholidayscheduleresponseparams/init%28responsevalue%29.md)
+  Creates an instance from a response-value dictionary.
 ### Instance Properties
 - [var holidayIndex: NSNumber](./mtrdoorlockclustergetholidayscheduleresponseparams/holidayindex.md)
 - [var localEndTime: NSNumber?](./mtrdoorlockclustergetholidayscheduleresponseparams/localendtime.md)

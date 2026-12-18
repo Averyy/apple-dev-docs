@@ -38,6 +38,7 @@ protocol BorrowingIteratorProtocol<Element, Failure> : ~Copyable, ~Escapable
 
 ### Conforming Types
 - [BorrowingIteratorAdapter](./borrowingiteratoradapter.md)
+- [CxxBorrowingIterator](../Cxx/cxxborrowingiterator.md)
 - [Span.BorrowingIterator](./span/borrowingiterator.md)
 
 ## See Also

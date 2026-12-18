@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Enable Charging command in the Energy EVSE cluster, which enables charging.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+

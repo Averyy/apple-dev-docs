@@ -21,6 +21,10 @@ A description of an array’s shape, scalar type, and memory layout expectations
 struct NDArrayDescriptor
 ```
 
+## Mentions
+
+- [Accessing multidimensional array data](./accessing-multidimensional-array-data.md)
+
 ## Overview
 
 You obtain an `NDArrayDescriptor` from an [`InferenceFunctionDescriptor`](./inferencefunctiondescriptor.md) by querying the descriptor of a specific input or output:
@@ -64,6 +68,8 @@ The descriptor contains the expectations for an array value that you provide to 
 ## See Also
 
 ### Multidimensional arrays
+- [Accessing multidimensional array data](./accessing-multidimensional-array-data.md)
+  Read and write model inputs and outputs through views that match your memory layout.
 - [struct NDArray](./ndarray.md)
   A multidimensional array of scalar values used for model inference.
 

@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Asks the electrical measurement server to send its power profiling information.
+
 **Availability**:
 - iOS 16.4+ - Deprecated in 18.2
 - iPadOS 16.4+ - Deprecated in 18.2
@@ -28,6 +30,11 @@ func profileInfoCommand(with params: MTRElectricalMeasurementClusterGetProfileIn
 ```objc
 - (void) getProfileInfoCommandWithParams:(MTRElectricalMeasurementClusterGetProfileInfoCommandParams *) params completion:(MTRStatusCompletion) completion;
 ```
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTRElectricalMeasurementClusterGetProfileInfoCommandParams`](../mtrelectricalmeasurementclustergetprofileinfocommandparams.md) object. Pass `nil` if the command doesn’t require any properties from the parameter type.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

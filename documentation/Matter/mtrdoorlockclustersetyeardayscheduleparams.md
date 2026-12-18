@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Set Year Day Schedule command in the Door Lock cluster, which sets a schedule with local start and end times for a user.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

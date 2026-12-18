@@ -48,6 +48,9 @@ print(streets[index!])
 
 ## Default Implementations
 
+### CxxMutableRandomAccessCollection Implementations
+- [subscript(Int) -> Self.Element](../../Cxx/cxxmutablerandomaccesscollection/subscript%28_%29.md)
+  A C++ implementation of the subscript might be more performant. This overload should only be used if the C++ type does not define `operator[]`.
 ### MutableCollection Implementations
 - [subscript<R>(R) -> Self.SubSequence](./subscript%28_%29-1wd4v.md)
 - [subscript(Range<Self.Index>) -> Slice<Self>](./subscript%28_%29-2qem1.md)

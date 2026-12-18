@@ -149,6 +149,8 @@ Valid indices are exactly those indices that are reachable from the collectionâ€
 - [Collection](./collection.md)
 - [Sequence](./sequence.md)
 ### Inherited By
+- [CxxMutableRandomAccessCollection](../Cxx/cxxmutablerandomaccesscollection.md)
+- [CxxRandomAccessCollection](../Cxx/cxxrandomaccesscollection.md)
 - [RandomAccessCollection](./randomaccesscollection.md)
 - [StringProtocol](./stringprotocol.md)
 ### Conforming Types

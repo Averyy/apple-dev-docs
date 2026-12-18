@@ -21,6 +21,10 @@ StoreKit Apple In-App Purchase error codes.
 enum StoreKitError
 ```
 
+## Mentions
+
+- [Testing an interrupted purchase in Xcode](./testing-an-interrupted-purchase-in-xcode.md)
+
 ## Topics
 
 ### StoreKit Error Codes

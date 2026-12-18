@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Cancel Record Program command in the Channel cluster, which cancels the recording of a program or series.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+

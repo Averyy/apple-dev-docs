@@ -15,8 +15,6 @@ Claim a seat for a customer in a group subscription that uses developer-hosted i
 
 ## Discussion
 
-> ❗ **Important**:  This endpoint is only available in the sandbox environment.
-
 Call this endpoint only for an active group subscription that uses developer-hosted invitations, where the [`invitationManagement`](./invitationmanagement.md) value in the purchaser’s transaction is `DEVELOPER`. Members of these groups don’t receive transactions, so your server keeps the record of who has access. Claim a seat for each member other than the purchaser to tell the App Store that the seat is occupied.
 
 When a customer accepts an invitation to join a group in your app, call this endpoint with a [`ClaimSeatRequest`](./claimseatrequest.md). The response, [`ClaimSeatResponse`](./claimseatresponse.md), contains a [`seatClaimId`](./seatclaimid.md) that identifies the seat claim. Store the `seatClaimId` with your record of the member. You need it to unclaim or associate the seat, and the App Store uses it to identify seats that it unclaims.

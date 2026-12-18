@@ -21,6 +21,10 @@ Compares another date to this one.
 func compare(_ other: Date) -> ComparisonResult
 ```
 
+## Mentions
+
+- [Comparing points in time and time spans](../comparing-points-in-time-and-time-spans.md)
+
 ## Parameters
 
 - `other`: Another date.

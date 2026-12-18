@@ -47,76 +47,83 @@ To access a Matter accessory on a network, you must commission it. Commissionin
 - [class MTRAccessControlClusterCommissioningAccessRestrictionEntryStruct](./mtraccesscontrolclustercommissioningaccessrestrictionentrystruct.md)
 - [class MTRAccessControlClusterFabricRestrictionReviewUpdateEvent](./mtraccesscontrolclusterfabricrestrictionreviewupdateevent.md)
 - [class MTRAccessControlClusterReviewFabricRestrictionsParams](./mtraccesscontrolclusterreviewfabricrestrictionsparams.md)
+  The parameters of the Review Fabric Restrictions command in the Access Control cluster, which requests a review of the fabric’s access restrictions.
 - [class MTRAccessControlClusterReviewFabricRestrictionsResponseParams](./mtraccesscontrolclusterreviewfabricrestrictionsresponseparams.md)
+  The response that the Review Fabric Restrictions command in the Access Control cluster returns, which carries a token for tracking the review.
 - [class MTRAccountLoginClusterLoggedOutEvent](./mtraccountloginclusterloggedoutevent.md)
 - [class MTRAttributeValueWaiter](./mtrattributevaluewaiter.md)
 - [class MTRBaseClusterCommissionerControl](./mtrbaseclustercommissionercontrol.md)
-  Cluster Commissioner Control
+  An interface that lets a client request the commissioning of itself or other nodes onto a fabric that the cluster server can commission onto.
 - [class MTRBaseClusterContentAppObserver](./mtrbaseclustercontentappobserver.md)
-  Cluster Content App Observer
+  An interface for sending targeted commands to an observer of a content app on a video player device.
 - [class MTRBaseClusterDeviceEnergyManagement](./mtrbaseclusterdeviceenergymanagement.md)
-  Cluster Device Energy Management
+  An interface for managing the power draw of a device.
 - [class MTRBaseClusterDeviceEnergyManagementMode](./mtrbaseclusterdeviceenergymanagementmode.md)
-  Cluster Device Energy Management Mode
+  An interface for selecting a device energy management mode from a list of supported options.
 - [class MTRBaseClusterDishwasherAlarm](./mtrbaseclusterdishwasheralarm.md)
-  Cluster Dishwasher Alarm
+  An interface for configuring the alarms of a dishwasher.
 - [class MTRBaseClusterDishwasherMode](./mtrbaseclusterdishwashermode.md)
-  Cluster Dishwasher Mode
+  An interface for selecting a dishwasher mode from a list of supported options.
 - [class MTRBaseClusterEnergyEVSE](./mtrbaseclusterenergyevse.md)
-  Cluster Energy EVSE
+  An interface for managing electric vehicle supply equipment (EVSE).
 - [class MTRBaseClusterEnergyEVSEMode](./mtrbaseclusterenergyevsemode.md)
-  Cluster Energy EVSE Mode
+  An interface for selecting an electric vehicle supply equipment (EVSE) mode from a list of supported options.
 - [class MTRBaseClusterICDManagement](./mtrbaseclustericdmanagement.md)
-  Cluster ICD Management
+  An interface that ensures listed clients receive a notification when an intermittently connected device (ICD) is available for communication.
 - [class MTRBaseClusterLaundryDryerControls](./mtrbaseclusterlaundrydryercontrols.md)
-  Cluster Laundry Dryer Controls
+  An interface for accessing the options that apply to the operation of a laundry dryer.
 - [class MTRBaseClusterLaundryWasherControls](./mtrbaseclusterlaundrywashercontrols.md)
-  Cluster Laundry Washer Controls
+  An interface for remotely monitoring and controlling the functionality of a washing device, such as a washing machine.
 - [class MTRBaseClusterLaundryWasherMode](./mtrbaseclusterlaundrywashermode.md)
-  Cluster Laundry Washer Mode
+  An interface for selecting a laundry washer mode from a list of supported options.
 - [class MTRBaseClusterMessages](./mtrbaseclustermessages.md)
-  Cluster Messages
+  An interface for sending messages for a device to present.
 - [class MTRBaseClusterMicrowaveOvenControl](./mtrbaseclustermicrowaveovencontrol.md)
-  Cluster Microwave Oven Control
+  An interface for configuring the controls of a microwave oven and reading its cooking statistics.
 - [class MTRBaseClusterMicrowaveOvenMode](./mtrbaseclustermicrowaveovenmode.md)
-  Cluster Microwave Oven Mode
+  An interface for selecting a microwave oven mode from a list of supported options.
 - [class MTRBaseClusterOvenCavityOperationalState](./mtrbaseclusterovencavityoperationalstate.md)
-  Cluster Oven Cavity Operational State
+  An interface for remotely monitoring and, where supported, changing the operational state of an oven.
 - [class MTRBaseClusterOvenMode](./mtrbaseclusterovenmode.md)
-  Cluster Oven Mode
+  An interface for selecting an oven mode from a list of supported options.
 - [class MTRBaseClusterPowerTopology](./mtrbaseclusterpowertopology.md)
-  Cluster Power Topology
+  An interface for expressing how power flows between endpoints.
 - [class MTRBaseClusterRefrigeratorAlarm](./mtrbaseclusterrefrigeratoralarm.md)
-  Cluster Refrigerator Alarm
+  An interface for configuring the alarms of a refrigerator.
 - [class MTRBaseClusterRefrigeratorAndTemperatureControlledCabinetMode](./mtrbaseclusterrefrigeratorandtemperaturecontrolledcabinetmode.md)
-  Cluster Refrigerator And Temperature Controlled Cabinet Mode
+  An interface for selecting a refrigerator or temperature-controlled cabinet mode from a list of supported options.
 - [class MTRBaseClusterServiceArea](./mtrbaseclusterservicearea.md)
-  Cluster Service Area
+  An interface for controlling the areas where a device operates and for querying the area that it’s servicing.
 - [class MTRBaseClusterTemperatureControl](./mtrbaseclustertemperaturecontrol.md)
-  Cluster Temperature Control
+  An interface for configuring temperature control and reading temperature.
 - [class MTRBaseClusterThreadBorderRouterManagement](./mtrbaseclusterthreadborderroutermanagement.md)
-  Cluster Thread Border Router Management
+  An interface for managing the Thread network of a Thread border router.
 - [class MTRBaseClusterThreadNetworkDirectory](./mtrbaseclusterthreadnetworkdirectory.md)
-  Cluster Thread Network Directory
+  An interface for managing the names and credentials of Thread networks visible to the user.
 - [class MTRBaseClusterTimeSynchronization](./mtrbaseclustertimesynchronization.md)
-  Cluster Time Synchronization
+  An interface for synchronizing a node’s time.
 - [class MTRBaseClusterWaterHeaterManagement](./mtrbaseclusterwaterheatermanagement.md)
-  Cluster Water Heater Management
+  An interface for controlling the operation of a hot water heating appliance to support energy management.
 - [class MTRBaseClusterWaterHeaterMode](./mtrbaseclusterwaterheatermode.md)
-  Cluster Water Heater Mode
+  An interface for selecting a water heater mode from a list of supported options.
 - [class MTRBaseClusterWiFiNetworkManagement](./mtrbaseclusterwifinetworkmanagement.md)
-  Cluster Wi-Fi Network Management
+  An interface for retrieving operational information about a managed Wi-Fi network.
 - [class MTRBridgedDeviceBasicInformationClusterActiveChangedEvent](./mtrbridgeddevicebasicinformationclusteractivechangedevent.md)
 - [class MTRBridgedDeviceBasicInformationClusterKeepActiveParams](./mtrbridgeddevicebasicinformationclusterkeepactiveparams.md)
+  The parameters of the Keep Active command in the Bridged Device Basic Information cluster, which keeps a bridged device active for a duration.
 - [class MTRChannelClusterCancelRecordProgramParams](./mtrchannelclustercancelrecordprogramparams.md)
+  The parameters of the Cancel Record Program command in the Channel cluster, which cancels the recording of a program or series.
 - [class MTRChannelClusterChannelPagingStruct](./mtrchannelclusterchannelpagingstruct.md)
 - [class MTRChannelClusterGetProgramGuideParams](./mtrchannelclustergetprogramguideparams.md)
+  The parameters of the Get Program Guide command in the Channel cluster, which retrieves program guide entries that match filter criteria.
 - [class MTRChannelClusterPageTokenStruct](./mtrchannelclusterpagetokenstruct.md)
 - [class MTRChannelClusterProgramCastStruct](./mtrchannelclusterprogramcaststruct.md)
 - [class MTRChannelClusterProgramCategoryStruct](./mtrchannelclusterprogramcategorystruct.md)
 - [class MTRChannelClusterProgramGuideResponseParams](./mtrchannelclusterprogramguideresponseparams.md)
+  The response that the Get Program Guide command in the Channel cluster returns, which carries a list of programs and paging tokens.
 - [class MTRChannelClusterProgramStruct](./mtrchannelclusterprogramstruct.md)
 - [class MTRChannelClusterRecordProgramParams](./mtrchannelclusterrecordprogramparams.md)
+  The parameters of the Record Program command in the Channel cluster, which records a program or series when it goes live.
 - [class MTRChannelClusterSeriesInfoStruct](./mtrchannelclusterseriesinfostruct.md)
 - [class MTRClusterCommissionerControl](./mtrclustercommissionercontrol.md)
   Cluster Commissioner Control Supports the ability for clients to request the commissioning of themselves or other nodes onto a fabric which the cluster server can commission onto.
@@ -179,98 +186,147 @@ To access a Matter accessory on a network, you must commission it. Commissionin
 - [class MTRCommissioneeInfo](./mtrcommissioneeinfo.md)
   Information read from the commissionee device during commissioning.
 - [class MTRCommissionerControlClusterCommissionNodeParams](./mtrcommissionercontrolclustercommissionnodeparams.md)
+  The parameters of the Commission Node command in the Commissioner Control cluster, which asks the server to commission an approved request.
 - [class MTRCommissionerControlClusterCommissioningRequestResultEvent](./mtrcommissionercontrolclustercommissioningrequestresultevent.md)
 - [class MTRCommissionerControlClusterRequestCommissioningApprovalParams](./mtrcommissionercontrolclusterrequestcommissioningapprovalparams.md)
+  The parameters of the Request Commissioning Approval command in the Commissioner Control cluster, which requests approval to commission a node.
 - [class MTRCommissionerControlClusterReverseOpenCommissioningWindowParams](./mtrcommissionercontrolclusterreverseopencommissioningwindowparams.md)
+  The response that the Commission Node command in the Commissioner Control cluster returns, with values for opening a commissioning window.
 - [class MTRCommissioningOperation](./mtrcommissioningoperation.md)
 - [class MTRContentAppObserverClusterContentAppMessageParams](./mtrcontentappobserverclustercontentappmessageparams.md)
+  The parameters of the Content App Message command in the Content App Observer cluster, which sends a message from a content app to an observer.
 - [class MTRContentAppObserverClusterContentAppMessageResponseParams](./mtrcontentappobserverclustercontentappmessageresponseparams.md)
+  The response that the Content App Message command in the Content App Observer cluster returns, with a status and optional data.
 - [class MTRDataTypeAtomicAttributeStatusStruct](./mtrdatatypeatomicattributestatusstruct.md)
 - [class MTRDataTypeLocationDescriptorStruct](./mtrdatatypelocationdescriptorstruct.md)
 - [class MTRDeviceEnergyManagementClusterCancelPowerAdjustRequestParams](./mtrdeviceenergymanagementclustercancelpoweradjustrequestparams.md)
+  The parameters of the Cancel Power Adjust Request command in the Device Energy Management cluster, which cancels a power adjustment.
 - [class MTRDeviceEnergyManagementClusterCancelRequestParams](./mtrdeviceenergymanagementclustercancelrequestparams.md)
+  The parameters of the Cancel Request command in the Device Energy Management cluster, which cancels a previous adjustment request.
 - [class MTRDeviceEnergyManagementClusterConstraintsStruct](./mtrdeviceenergymanagementclusterconstraintsstruct.md)
 - [class MTRDeviceEnergyManagementClusterCostStruct](./mtrdeviceenergymanagementclustercoststruct.md)
 - [class MTRDeviceEnergyManagementClusterForecastStruct](./mtrdeviceenergymanagementclusterforecaststruct.md)
 - [class MTRDeviceEnergyManagementClusterModifyForecastRequestParams](./mtrdeviceenergymanagementclustermodifyforecastrequestparams.md)
+  The parameters of the Modify Forecast Request command in the Device Energy Management cluster, which adjusts the slots of a forecast.
 - [class MTRDeviceEnergyManagementClusterPauseRequestParams](./mtrdeviceenergymanagementclusterpauserequestparams.md)
+  The parameters of the Pause Request command in the Device Energy Management cluster, which temporarily pauses a device’s operation.
 - [class MTRDeviceEnergyManagementClusterPausedEvent](./mtrdeviceenergymanagementclusterpausedevent.md)
 - [class MTRDeviceEnergyManagementClusterPowerAdjustCapabilityStruct](./mtrdeviceenergymanagementclusterpoweradjustcapabilitystruct.md)
 - [class MTRDeviceEnergyManagementClusterPowerAdjustEndEvent](./mtrdeviceenergymanagementclusterpoweradjustendevent.md)
 - [class MTRDeviceEnergyManagementClusterPowerAdjustRequestParams](./mtrdeviceenergymanagementclusterpoweradjustrequestparams.md)
+  The parameters of the Power Adjust Request command in the Device Energy Management cluster, which adjusts a device’s power for a duration.
 - [class MTRDeviceEnergyManagementClusterPowerAdjustStartEvent](./mtrdeviceenergymanagementclusterpoweradjuststartevent.md)
 - [class MTRDeviceEnergyManagementClusterPowerAdjustStruct](./mtrdeviceenergymanagementclusterpoweradjuststruct.md)
 - [class MTRDeviceEnergyManagementClusterRequestConstraintBasedForecastParams](./mtrdeviceenergymanagementclusterrequestconstraintbasedforecastparams.md)
+  The parameters of the Request Constraint Based Forecast command in the Device Energy Management cluster, which requests a new forecast.
 - [class MTRDeviceEnergyManagementClusterResumeRequestParams](./mtrdeviceenergymanagementclusterresumerequestparams.md)
+  The parameters of the Resume Request command in the Device Energy Management cluster, which ends a pause early.
 - [class MTRDeviceEnergyManagementClusterResumedEvent](./mtrdeviceenergymanagementclusterresumedevent.md)
 - [class MTRDeviceEnergyManagementClusterSlotAdjustmentStruct](./mtrdeviceenergymanagementclusterslotadjustmentstruct.md)
 - [class MTRDeviceEnergyManagementClusterSlotStruct](./mtrdeviceenergymanagementclusterslotstruct.md)
 - [class MTRDeviceEnergyManagementClusterStartTimeAdjustRequestParams](./mtrdeviceenergymanagementclusterstarttimeadjustrequestparams.md)
+  The parameters of the Start Time Adjust Request command in the Device Energy Management cluster, which changes when a forecast starts.
 - [class MTRDeviceEnergyManagementModeClusterChangeToModeParams](./mtrdeviceenergymanagementmodeclusterchangetomodeparams.md)
+  The parameters of the Change To Mode command in the Device Energy Management Mode cluster, which changes the device’s mode.
 - [class MTRDeviceEnergyManagementModeClusterChangeToModeResponseParams](./mtrdeviceenergymanagementmodeclusterchangetomoderesponseparams.md)
+  The response that the Change To Mode command in the Device Energy Management Mode cluster returns, with a status and optional text.
 - [class MTRDeviceEnergyManagementModeClusterModeOptionStruct](./mtrdeviceenergymanagementmodeclustermodeoptionstruct.md)
 - [class MTRDeviceEnergyManagementModeClusterModeTagStruct](./mtrdeviceenergymanagementmodeclustermodetagstruct.md)
 - [class MTRDeviceType](./mtrdevicetype.md)
   Meta-data about a device type defined in the Matter specification.
 - [class MTRDishwasherAlarmClusterModifyEnabledAlarmsParams](./mtrdishwasheralarmclustermodifyenabledalarmsparams.md)
+  The parameters of the Modify Enabled Alarms command in the Dishwasher Alarm cluster, which enables or suppresses alarms.
 - [class MTRDishwasherAlarmClusterNotifyEvent](./mtrdishwasheralarmclusternotifyevent.md)
 - [class MTRDishwasherAlarmClusterResetParams](./mtrdishwasheralarmclusterresetparams.md)
+  The parameters of the Reset command in the Dishwasher Alarm cluster, which resets active and latched alarms.
 - [class MTRDishwasherModeClusterChangeToModeParams](./mtrdishwashermodeclusterchangetomodeparams.md)
+  The parameters of the Change To Mode command in the Dishwasher Mode cluster, which changes the dishwasher’s mode.
 - [class MTRDishwasherModeClusterChangeToModeResponseParams](./mtrdishwashermodeclusterchangetomoderesponseparams.md)
+  The response that the Change To Mode command in the Dishwasher Mode cluster returns, with a status and optional text.
 - [class MTRDishwasherModeClusterModeOptionStruct](./mtrdishwashermodeclustermodeoptionstruct.md)
 - [class MTRDishwasherModeClusterModeTagStruct](./mtrdishwashermodeclustermodetagstruct.md)
 - [class MTRDoorLockClusterClearAliroReaderConfigParams](./mtrdoorlockclusterclearaliroreaderconfigparams.md)
+  The parameters of the Clear Aliro Reader Config command in the Door Lock cluster, which clears the lock’s Aliro reader configuration.
 - [class MTRDoorLockClusterSetAliroReaderConfigParams](./mtrdoorlockclustersetaliroreaderconfigparams.md)
+  The parameters of the Set Aliro Reader Config command in the Door Lock cluster, which sends an Aliro reader configuration to the lock.
 - [class MTRDoorLockClusterUnboltDoorParams](./mtrdoorlockclusterunboltdoorparams.md)
+  The parameters of the Unbolt Door command in the Door Lock cluster, which unlocks the door without pulling the latch.
 - [class MTRElectricalEnergyMeasurementClusterMeasurementAccuracyRangeStruct](./mtrelectricalenergymeasurementclustermeasurementaccuracyrangestruct.md)
 - [class MTREndpointInfo](./mtrendpointinfo.md)
   Meta-data about an endpoint of a Matter node.
 - [class MTREnergyEVSEClusterChargingTargetScheduleStruct](./mtrenergyevseclusterchargingtargetschedulestruct.md)
 - [class MTREnergyEVSEClusterChargingTargetStruct](./mtrenergyevseclusterchargingtargetstruct.md)
 - [class MTREnergyEVSEClusterClearTargetsParams](./mtrenergyevseclustercleartargetsparams.md)
+  The parameters of the Clear Targets command in the Energy EVSE cluster, which clears all charging targets.
 - [class MTREnergyEVSEClusterDisableParams](./mtrenergyevseclusterdisableparams.md)
+  The parameters of the Disable command in the Energy EVSE cluster, which disables charging and discharging.
 - [class MTREnergyEVSEClusterEVConnectedEvent](./mtrenergyevseclusterevconnectedevent.md)
 - [class MTREnergyEVSEClusterEVNotDetectedEvent](./mtrenergyevseclusterevnotdetectedevent.md)
 - [class MTREnergyEVSEClusterEnableChargingParams](./mtrenergyevseclusterenablechargingparams.md)
+  The parameters of the Enable Charging command in the Energy EVSE cluster, which enables charging.
 - [class MTREnergyEVSEClusterEnergyTransferStartedEvent](./mtrenergyevseclusterenergytransferstartedevent.md)
 - [class MTREnergyEVSEClusterEnergyTransferStoppedEvent](./mtrenergyevseclusterenergytransferstoppedevent.md)
 - [class MTREnergyEVSEClusterFaultEvent](./mtrenergyevseclusterfaultevent.md)
 - [class MTREnergyEVSEClusterGetTargetsParams](./mtrenergyevseclustergettargetsparams.md)
+  The parameters of the Get Targets command in the Energy EVSE cluster, which retrieves the charging targets.
 - [class MTREnergyEVSEClusterGetTargetsResponseParams](./mtrenergyevseclustergettargetsresponseparams.md)
+  The response that the Get Targets command in the Energy EVSE cluster returns, with the charging targets.
 - [class MTREnergyEVSEClusterRFIDEvent](./mtrenergyevseclusterrfidevent.md)
 - [class MTREnergyEVSEClusterSetTargetsParams](./mtrenergyevseclustersettargetsparams.md)
+  The parameters of the Set Targets command in the Energy EVSE cluster, which sets charging targets.
 - [class MTREnergyEVSEClusterStartDiagnosticsParams](./mtrenergyevseclusterstartdiagnosticsparams.md)
+  The parameters of the Start Diagnostics command in the Energy EVSE cluster, which starts self-diagnostics.
 - [class MTREnergyEVSEModeClusterChangeToModeParams](./mtrenergyevsemodeclusterchangetomodeparams.md)
+  The parameters of the Change To Mode command in the Energy EVSE Mode cluster, which changes the mode of electric vehicle supply equipment.
 - [class MTREnergyEVSEModeClusterChangeToModeResponseParams](./mtrenergyevsemodeclusterchangetomoderesponseparams.md)
+  The response that the Change To Mode command in the Energy EVSE Mode cluster returns, which carries a status and optional status text.
 - [class MTREnergyEVSEModeClusterModeOptionStruct](./mtrenergyevsemodeclustermodeoptionstruct.md)
 - [class MTREnergyEVSEModeClusterModeTagStruct](./mtrenergyevsemodeclustermodetagstruct.md)
 - [class MTRGeneralDiagnosticsClusterPayloadTestRequestParams](./mtrgeneraldiagnosticsclusterpayloadtestrequestparams.md)
+  The parameters of the Payload Test Request command in the General Diagnostics cluster, which requests a response with a variable-length payload.
 - [class MTRGeneralDiagnosticsClusterPayloadTestResponseParams](./mtrgeneraldiagnosticsclusterpayloadtestresponseparams.md)
+  The response that the Payload Test Request command in the General Diagnostics cluster returns, which carries a variable-length payload.
 - [class MTRGeneralDiagnosticsClusterTimeSnapshotParams](./mtrgeneraldiagnosticsclustertimesnapshotparams.md)
+  The parameters of the Time Snapshot command in the General Diagnostics cluster, which takes a snapshot of the system time and the epoch time.
 - [class MTRGeneralDiagnosticsClusterTimeSnapshotResponseParams](./mtrgeneraldiagnosticsclustertimesnapshotresponseparams.md)
+  The response that the Time Snapshot command in the General Diagnostics cluster returns, which carries the system time and the POSIX time.
 - [class MTRICDManagementClusterMonitoringRegistrationStruct](./mtricdmanagementclustermonitoringregistrationstruct.md)
 - [class MTRICDManagementClusterRegisterClientParams](./mtricdmanagementclusterregisterclientparams.md)
+  The parameters of the Register Client command in the Intermittently Connected Device (ICD) Management cluster, which registers a client.
 - [class MTRICDManagementClusterRegisterClientResponseParams](./mtricdmanagementclusterregisterclientresponseparams.md)
+  The response that the Register Client command in the ICD Management cluster returns, which carries the ICD counter value.
 - [class MTRICDManagementClusterStayActiveRequestParams](./mtricdmanagementclusterstayactiverequestparams.md)
+  The parameters of the Stay Active Request command in the ICD Management cluster, which asks the device to stay in active mode longer.
 - [class MTRICDManagementClusterStayActiveResponseParams](./mtricdmanagementclusterstayactiveresponseparams.md)
+  The response that the Stay Active Request command in the ICD Management cluster returns, which carries the promised active duration.
 - [class MTRICDManagementClusterUnregisterClientParams](./mtricdmanagementclusterunregisterclientparams.md)
+  The parameters of the Unregister Client command in the ICD Management cluster, which unregisters a client from the device.
 - [class MTRLaundryWasherModeClusterChangeToModeParams](./mtrlaundrywashermodeclusterchangetomodeparams.md)
+  The parameters of the Change To Mode command in the Laundry Washer Mode cluster, which changes the current mode of a laundry washer.
 - [class MTRLaundryWasherModeClusterChangeToModeResponseParams](./mtrlaundrywashermodeclusterchangetomoderesponseparams.md)
+  The response that the Change To Mode command in the Laundry Washer Mode cluster returns, which carries a status and optional status text.
 - [class MTRLaundryWasherModeClusterModeOptionStruct](./mtrlaundrywashermodeclustermodeoptionstruct.md)
 - [class MTRLaundryWasherModeClusterModeTagStruct](./mtrlaundrywashermodeclustermodetagstruct.md)
 - [class MTRMediaPlaybackClusterActivateAudioTrackParams](./mtrmediaplaybackclusteractivateaudiotrackparams.md)
+  The parameters of the Activate Audio Track command in the Media Playback cluster, which sets the active audio track of the streaming media.
 - [class MTRMediaPlaybackClusterActivateTextTrackParams](./mtrmediaplaybackclusteractivatetexttrackparams.md)
+  The parameters of the Activate Text Track command in the Media Playback cluster, which sets the active text track of the streaming media.
 - [class MTRMediaPlaybackClusterDeactivateTextTrackParams](./mtrmediaplaybackclusterdeactivatetexttrackparams.md)
+  The parameters of the Deactivate Text Track command in the Media Playback cluster, which stops displaying the active text track.
 - [class MTRMediaPlaybackClusterStateChangedEvent](./mtrmediaplaybackclusterstatechangedevent.md)
 - [class MTRMessagesClusterCancelMessagesRequestParams](./mtrmessagesclustercancelmessagesrequestparams.md)
+  The parameters of the Cancel Messages Request command in the Messages cluster, which cancels requests to present messages.
 - [class MTRMessagesClusterMessageCompleteEvent](./mtrmessagesclustermessagecompleteevent.md)
 - [class MTRMessagesClusterMessagePresentedEvent](./mtrmessagesclustermessagepresentedevent.md)
 - [class MTRMessagesClusterMessageQueuedEvent](./mtrmessagesclustermessagequeuedevent.md)
 - [class MTRMessagesClusterMessageResponseOptionStruct](./mtrmessagesclustermessageresponseoptionstruct.md)
 - [class MTRMessagesClusterMessageStruct](./mtrmessagesclustermessagestruct.md)
 - [class MTRMessagesClusterPresentMessagesRequestParams](./mtrmessagesclusterpresentmessagesrequestparams.md)
+  The parameters of the Present Messages Request command in the Messages cluster, which requests that a device present a message.
 - [class MTRMicrowaveOvenControlClusterAddMoreTimeParams](./mtrmicrowaveovencontrolclusteraddmoretimeparams.md)
+  The parameters of the Add More Time command in the Microwave Oven Control cluster, which adds time to the current cooking time.
 - [class MTRMicrowaveOvenControlClusterSetCookingParametersParams](./mtrmicrowaveovencontrolclustersetcookingparametersparams.md)
+  The parameters of the Set Cooking Parameters command in the Microwave Oven Control cluster, which sets values such as the cook time and power.
 - [class MTRMicrowaveOvenModeClusterModeOptionStruct](./mtrmicrowaveovenmodeclustermodeoptionstruct.md)
 - [class MTRMicrowaveOvenModeClusterModeTagStruct](./mtrmicrowaveovenmodeclustermodetagstruct.md)
 - [class MTROccupancySensingClusterHoldTimeLimitsStruct](./mtroccupancysensingclusterholdtimelimitsstruct.md)
@@ -278,18 +334,26 @@ To access a Matter accessory on a network, you must commission it. Commissionin
 - [class MTROvenCavityOperationalStateClusterErrorStateStruct](./mtrovencavityoperationalstateclustererrorstatestruct.md)
 - [class MTROvenCavityOperationalStateClusterOperationCompletionEvent](./mtrovencavityoperationalstateclusteroperationcompletionevent.md)
 - [class MTROvenCavityOperationalStateClusterOperationalCommandResponseParams](./mtrovencavityoperationalstateclusteroperationalcommandresponseparams.md)
+  The response that the Pause, Stop, Start, and Resume commands in the Oven Cavity Operational State cluster return, with the resulting error state.
 - [class MTROvenCavityOperationalStateClusterOperationalErrorEvent](./mtrovencavityoperationalstateclusteroperationalerrorevent.md)
 - [class MTROvenCavityOperationalStateClusterOperationalStateStruct](./mtrovencavityoperationalstateclusteroperationalstatestruct.md)
 - [class MTROvenCavityOperationalStateClusterStartParams](./mtrovencavityoperationalstateclusterstartparams.md)
+  The parameters of the Start command in the Oven Cavity Operational State cluster, which starts the oven’s operation.
 - [class MTROvenCavityOperationalStateClusterStopParams](./mtrovencavityoperationalstateclusterstopparams.md)
+  The parameters of the Stop command in the Oven Cavity Operational State cluster, which stops the oven’s operation.
 - [class MTROvenModeClusterChangeToModeParams](./mtrovenmodeclusterchangetomodeparams.md)
+  The parameters of the Change To Mode command in the Oven Mode cluster, which changes the oven’s mode.
 - [class MTROvenModeClusterChangeToModeResponseParams](./mtrovenmodeclusterchangetomoderesponseparams.md)
+  The response that the Change To Mode command in the Oven Mode cluster returns, with a status and optional status text.
 - [class MTROvenModeClusterModeOptionStruct](./mtrovenmodeclustermodeoptionstruct.md)
 - [class MTROvenModeClusterModeTagStruct](./mtrovenmodeclustermodetagstruct.md)
 - [class MTRRVCOperationalStateClusterGoHomeParams](./mtrrvcoperationalstateclustergohomeparams.md)
+  The parameters of the Go Home command in the Robotic Vacuum Cleaner (RVC) Operational State cluster, which seeks the charging dock.
 - [class MTRRefrigeratorAlarmClusterNotifyEvent](./mtrrefrigeratoralarmclusternotifyevent.md)
 - [class MTRRefrigeratorAndTemperatureControlledCabinetModeClusterChangeToModeParams](./mtrrefrigeratorandtemperaturecontrolledcabinetmodeclusterchangetomodeparams.md)
+  The parameters of the Change To Mode command in the Refrigerator And Temperature Controlled Cabinet Mode cluster, which changes the device’s mode.
 - [class MTRRefrigeratorAndTemperatureControlledCabinetModeClusterChangeToModeResponseParams](./mtrrefrigeratorandtemperaturecontrolledcabinetmodeclusterchangetomoderesponseparams.md)
+  The response that the Change To Mode command in the Refrigerator And Temperature Controlled Cabinet Mode cluster returns, with a status.
 - [class MTRRefrigeratorAndTemperatureControlledCabinetModeClusterModeOptionStruct](./mtrrefrigeratorandtemperaturecontrolledcabinetmodeclustermodeoptionstruct.md)
 - [class MTRRefrigeratorAndTemperatureControlledCabinetModeClusterModeTagStruct](./mtrrefrigeratorandtemperaturecontrolledcabinetmodeclustermodetagstruct.md)
 - [class MTRServiceAreaClusterAreaInfoStruct](./mtrserviceareaclusterareainfostruct.md)
@@ -298,53 +362,82 @@ To access a Matter accessory on a network, you must commission it. Commissionin
 - [class MTRServiceAreaClusterMapStruct](./mtrserviceareaclustermapstruct.md)
 - [class MTRServiceAreaClusterProgressStruct](./mtrserviceareaclusterprogressstruct.md)
 - [class MTRServiceAreaClusterSelectAreasParams](./mtrserviceareaclusterselectareasparams.md)
+  The parameters of the Select Areas command in the Service Area cluster, which selects the areas where a device operates.
 - [class MTRServiceAreaClusterSelectAreasResponseParams](./mtrserviceareaclusterselectareasresponseparams.md)
+  The response that the Select Areas command in the Service Area cluster returns, with a status and status text.
 - [class MTRServiceAreaClusterSkipAreaParams](./mtrserviceareaclusterskipareaparams.md)
+  The parameters of the Skip Area command in the Service Area cluster, which skips an area so the device can operate at other areas.
 - [class MTRServiceAreaClusterSkipAreaResponseParams](./mtrserviceareaclusterskiparearesponseparams.md)
+  The response that the Skip Area command in the Service Area cluster returns, with a status and status text.
 - [class MTRTargetNavigatorClusterTargetUpdatedEvent](./mtrtargetnavigatorclustertargetupdatedevent.md)
 - [class MTRTemperatureControlClusterSetTemperatureParams](./mtrtemperaturecontrolclustersettemperatureparams.md)
+  The parameters of the Set Temperature command in the Temperature Control cluster, which sets a target temperature or temperature level.
 - [class MTRThermostatClusterAtomicRequestParams](./mtrthermostatclusteratomicrequestparams.md)
+  The parameters of the Atomic Request command in the Thermostat cluster, which begins, commits, or cancels an atomic write.
 - [class MTRThermostatClusterAtomicResponseParams](./mtrthermostatclusteratomicresponseparams.md)
+  The response that the Atomic Request command in the Thermostat cluster returns, which carries the status of an atomic write.
 - [class MTRThermostatClusterPresetStruct](./mtrthermostatclusterpresetstruct.md)
 - [class MTRThermostatClusterPresetTypeStruct](./mtrthermostatclusterpresettypestruct.md)
 - [class MTRThermostatClusterScheduleStruct](./mtrthermostatclusterschedulestruct.md)
 - [class MTRThermostatClusterScheduleTransitionStruct](./mtrthermostatclusterscheduletransitionstruct.md)
 - [class MTRThermostatClusterScheduleTypeStruct](./mtrthermostatclusterscheduletypestruct.md)
 - [class MTRThermostatClusterSetActivePresetRequestParams](./mtrthermostatclustersetactivepresetrequestparams.md)
+  The parameters of the Set Active Preset Request command in the Thermostat cluster, which sets the active preset.
 - [class MTRThermostatClusterSetActiveScheduleRequestParams](./mtrthermostatclustersetactiveschedulerequestparams.md)
+  The parameters of the Set Active Schedule Request command in the Thermostat cluster, which sets the active schedule.
 - [class MTRThreadBorderRouterManagementClusterDatasetResponseParams](./mtrthreadborderroutermanagementclusterdatasetresponseparams.md)
+  The response to a dataset request in the Thread Border Router Management cluster, which carries the requested operational dataset.
 - [class MTRThreadBorderRouterManagementClusterGetActiveDatasetRequestParams](./mtrthreadborderroutermanagementclustergetactivedatasetrequestparams.md)
+  The parameters of the Get Active Dataset Request command in the Thread Border Router Management cluster, which requests the active dataset.
 - [class MTRThreadBorderRouterManagementClusterGetPendingDatasetRequestParams](./mtrthreadborderroutermanagementclustergetpendingdatasetrequestparams.md)
+  The parameters of the Get Pending Dataset Request command in the Thread Border Router Management cluster, which requests the pending dataset.
 - [class MTRThreadBorderRouterManagementClusterSetActiveDatasetRequestParams](./mtrthreadborderroutermanagementclustersetactivedatasetrequestparams.md)
+  The parameters of the Set Active Dataset Request command in the Thread Border Router Management cluster, which sets the active dataset.
 - [class MTRThreadBorderRouterManagementClusterSetPendingDatasetRequestParams](./mtrthreadborderroutermanagementclustersetpendingdatasetrequestparams.md)
+  The parameters of the Set Pending Dataset Request command in the Thread Border Router Management cluster, which sets the pending dataset.
 - [class MTRThreadNetworkDirectoryClusterAddNetworkParams](./mtrthreadnetworkdirectoryclusteraddnetworkparams.md)
+  The parameters of the Add Network command in the Thread Network Directory cluster, which adds a network with an operational dataset.
 - [class MTRThreadNetworkDirectoryClusterGetOperationalDatasetParams](./mtrthreadnetworkdirectoryclustergetoperationaldatasetparams.md)
+  The parameters of the Get Operational Dataset command in the Thread Network Directory cluster, which retrieves a network’s dataset.
 - [class MTRThreadNetworkDirectoryClusterOperationalDatasetResponseParams](./mtrthreadnetworkdirectoryclusteroperationaldatasetresponseparams.md)
+  The response that the Get Operational Dataset command in the Thread Network Directory cluster returns, which carries the dataset.
 - [class MTRThreadNetworkDirectoryClusterRemoveNetworkParams](./mtrthreadnetworkdirectoryclusterremovenetworkparams.md)
+  The parameters of the Remove Network command in the Thread Network Directory cluster, which removes a network from the directory.
 - [class MTRThreadNetworkDirectoryClusterThreadNetworkStruct](./mtrthreadnetworkdirectoryclusterthreadnetworkstruct.md)
 - [class MTRTimeSynchronizationClusterDSTStatusEvent](./mtrtimesynchronizationclusterdststatusevent.md)
 - [class MTRTimeSynchronizationClusterDSTTableEmptyEvent](./mtrtimesynchronizationclusterdsttableemptyevent.md)
 - [class MTRTimeSynchronizationClusterFabricScopedTrustedTimeSourceStruct](./mtrtimesynchronizationclusterfabricscopedtrustedtimesourcestruct.md)
 - [class MTRTimeSynchronizationClusterMissingTrustedTimeSourceEvent](./mtrtimesynchronizationclustermissingtrustedtimesourceevent.md)
 - [class MTRTimeSynchronizationClusterSetDSTOffsetParams](./mtrtimesynchronizationclustersetdstoffsetparams.md)
+  The parameters of the Set DST Offset command in the Time Synchronization cluster, which sets the daylight saving time offsets.
 - [class MTRTimeSynchronizationClusterSetDefaultNTPParams](./mtrtimesynchronizationclustersetdefaultntpparams.md)
+  The parameters of the Set Default NTP command in the Time Synchronization cluster, which sets the default Network Time Protocol (NTP) server.
 - [class MTRTimeSynchronizationClusterSetTimeZoneParams](./mtrtimesynchronizationclustersettimezoneparams.md)
+  The parameters of the Set Time Zone command in the Time Synchronization cluster, which sets the node’s time zone list.
 - [class MTRTimeSynchronizationClusterSetTimeZoneResponseParams](./mtrtimesynchronizationclustersettimezoneresponseparams.md)
+  The response that the Set Time Zone command in the Time Synchronization cluster returns, which indicates whether the node needs a DST offset.
 - [class MTRTimeSynchronizationClusterSetTrustedTimeSourceParams](./mtrtimesynchronizationclustersettrustedtimesourceparams.md)
+  The parameters of the Set Trusted Time Source command in the Time Synchronization cluster, which sets the node’s trusted time source.
 - [class MTRTimeSynchronizationClusterTimeFailureEvent](./mtrtimesynchronizationclustertimefailureevent.md)
 - [class MTRTimeSynchronizationClusterTimeZoneStatusEvent](./mtrtimesynchronizationclustertimezonestatusevent.md)
 - [class MTRTimeSynchronizationClusterTrustedTimeSourceStruct](./mtrtimesynchronizationclustertrustedtimesourcestruct.md)
 - [class MTRWaterHeaterManagementClusterBoostEndedEvent](./mtrwaterheatermanagementclusterboostendedevent.md)
 - [class MTRWaterHeaterManagementClusterBoostParams](./mtrwaterheatermanagementclusterboostparams.md)
+  The parameters of the Boost command in the Water Heater Management cluster, which requests that the water heater enter a boost state.
 - [class MTRWaterHeaterManagementClusterBoostStartedEvent](./mtrwaterheatermanagementclusterbooststartedevent.md)
 - [class MTRWaterHeaterManagementClusterCancelBoostParams](./mtrwaterheatermanagementclustercancelboostparams.md)
+  The parameters of the Cancel Boost command in the Water Heater Management cluster, which cancels an ongoing boost.
 - [class MTRWaterHeaterManagementClusterWaterHeaterBoostInfoStruct](./mtrwaterheatermanagementclusterwaterheaterboostinfostruct.md)
 - [class MTRWaterHeaterModeClusterChangeToModeParams](./mtrwaterheatermodeclusterchangetomodeparams.md)
+  The parameters of the Change To Mode command in the Water Heater Mode cluster, which changes the device’s mode.
 - [class MTRWaterHeaterModeClusterChangeToModeResponseParams](./mtrwaterheatermodeclusterchangetomoderesponseparams.md)
+  The response that the Change To Mode command in the Water Heater Mode cluster returns, which carries a status and optional status text.
 - [class MTRWaterHeaterModeClusterModeOptionStruct](./mtrwaterheatermodeclustermodeoptionstruct.md)
 - [class MTRWaterHeaterModeClusterModeTagStruct](./mtrwaterheatermodeclustermodetagstruct.md)
 - [class MTRWiFiNetworkManagementClusterNetworkPassphraseRequestParams](./mtrwifinetworkmanagementclusternetworkpassphraserequestparams.md)
+  The parameters of the Network Passphrase Request command in the Wi-Fi Network Management cluster, which requests the network passphrase.
 - [class MTRWiFiNetworkManagementClusterNetworkPassphraseResponseParams](./mtrwifinetworkmanagementclusternetworkpassphraseresponseparams.md)
+  The response that the Network Passphrase Request command in the Wi-Fi Network Management cluster returns, which carries the passphrase.
 - [class MTRXPCDeviceControllerParameters](./mtrxpcdevicecontrollerparameters.md)
 ### Protocols
 - [protocol MTRCommissioningDelegate](./mtrcommissioningdelegate.md)

@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Change To Mode command in the Water Heater Mode cluster, which changes the device’s mode.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+

@@ -2,7 +2,7 @@
   "hashes": {
     "https://developer.apple.com/documentation/Updates": {
       "file_path": "documentation/Updates/Updates.md",
-      "hash": "5014b7ba1be0b5306caf1c73664152de88513e867d4aecce4d01ddd5249f7d6b"
+      "hash": "c65a7af417d7ec4ba06c1e1f33ae9f10804455d35eaee199422d6b3c9ce6949d"
     },
     "https://developer.apple.com/documentation/updates/accelerate": {
       "file_path": "documentation/Updates/accelerate.md",
@@ -218,7 +218,7 @@
     },
     "https://developer.apple.com/documentation/updates/proximityreader": {
       "file_path": "documentation/Updates/proximityreader.md",
-      "hash": "5da3e55a856b2335c5244690c78ff9ee19d0ee55ead001ba1ead69d8576469bb"
+      "hash": "0e375f443f8f015a872916100ba2e065b2698f2261c9392a3c726d79ec5832d0"
     },
     "https://developer.apple.com/documentation/updates/realitykit": {
       "file_path": "documentation/Updates/realitykit.md",
@@ -338,7 +338,7 @@
     },
     "https://developer.apple.com/documentation/updates/wwdc2023": {
       "file_path": "documentation/Updates/wwdc2023.md",
-      "hash": "fcd65b96c8dfdf66046c53a9cb680bedebd0df0fd26cd63613966c17d13d45c7"
+      "hash": "746c24c9a00ff48327c3aa0b3157bfeb512050955b6980096232ea097c6f2116"
     },
     "https://developer.apple.com/documentation/updates/wwdc2024": {
       "file_path": "documentation/Updates/wwdc2024.md",
@@ -362,7 +362,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/Updates.json": {
       "file_path": "documentation/Updates/Updates.md",
-      "hash": "5014b7ba1be0b5306caf1c73664152de88513e867d4aecce4d01ddd5249f7d6b"
+      "hash": "c65a7af417d7ec4ba06c1e1f33ae9f10804455d35eaee199422d6b3c9ce6949d"
     },
     "https://developer.apple.com/tutorials/data/documentation/updates/accelerate.json": {
       "file_path": "documentation/Updates/accelerate.md",
@@ -578,7 +578,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/updates/proximityreader.json": {
       "file_path": "documentation/Updates/proximityreader.md",
-      "hash": "5da3e55a856b2335c5244690c78ff9ee19d0ee55ead001ba1ead69d8576469bb"
+      "hash": "0e375f443f8f015a872916100ba2e065b2698f2261c9392a3c726d79ec5832d0"
     },
     "https://developer.apple.com/tutorials/data/documentation/updates/realitykit.json": {
       "file_path": "documentation/Updates/realitykit.md",
@@ -698,7 +698,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/updates/wwdc2023.json": {
       "file_path": "documentation/Updates/wwdc2023.md",
-      "hash": "fcd65b96c8dfdf66046c53a9cb680bedebd0df0fd26cd63613966c17d13d45c7"
+      "hash": "746c24c9a00ff48327c3aa0b3157bfeb512050955b6980096232ea097c6f2116"
     },
     "https://developer.apple.com/tutorials/data/documentation/updates/wwdc2024.json": {
       "file_path": "documentation/Updates/wwdc2024.md",

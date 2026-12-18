@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Triggers a test-plan-specific event for certification testing.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -26,6 +28,15 @@ func testEventTrigger(with params: MTRGeneralDiagnosticsClusterTestEventTriggerP
 ```objc
 - (void) testEventTriggerWithParams:(MTRGeneralDiagnosticsClusterTestEventTriggerParams *) params completion:(MTRStatusCompletion) completion;
 ```
+
+## Discussion
+
+Devices support this command so that certification tests can trigger test-plan-specific events, which helps automate device interactions for some certification test cases.
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTRGeneralDiagnosticsClusterTestEventTriggerParams`](../mtrgeneraldiagnosticsclustertesteventtriggerparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

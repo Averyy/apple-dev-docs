@@ -26,6 +26,11 @@ var startIndex: Self.Index { get }
 
 If the collection is empty, `startIndex` is equal to `endIndex`.
 
+## Default Implementations
+
+### CxxRandomAccessCollection Implementations
+- [var startIndex: Int](../../Cxx/cxxrandomaccesscollection/startindex.md)
+
 ## See Also
 
 ### Manipulating Indices

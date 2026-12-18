@@ -24,6 +24,7 @@ let revocationDate: Date?
 ## Mentions
 
 - [Managing the life cycle of monthly subscriptions with a 12-month commitment](../managing-lifecycle-of-monthly-subscriptions-with-a-12-month-commitment.md)
+- [Merchandising subscription bundles in your app](../merchandising-bundles.md)
 - [Testing refund requests](../testing-refund-requests.md)
 - [Supporting monthly subscriptions with a 12-month commitment](../supporting-monthly-subscriptions-with-a-12-month-commitment.md)
 - [Testing Family Sharing](../testing-family-sharing.md)

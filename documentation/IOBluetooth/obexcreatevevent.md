@@ -17,7 +17,7 @@ CFDataRefOBEXCreateVEvent(const char *inCharset, uint32_t inCharsetLength, const
 
 ## Return Value
 
-A valid CFDataRef - nil if we failed.
+A valid `CFDataRef` - `nil` if we failed.
 
 ## Discussion
 
@@ -30,13 +30,21 @@ All parameters are optional. The CFDataRef returned to you is NOT retained. Reta
 - `inCharset`: The Charset the passed data is in. Pass in a #defined charset for ease of use.
 - `inCharsetLength`: The length of the Charset passed data.
 - `inEncoding`: The encoding of the summary and location fields.
+- `inEncodingLength`: The length of `inEncoding`.
 - `inEventStartDate`: Start of event date, in the (ISO8601) format: YYYYMMDDTHHMMSS. e.g. 19960415T083000 = 8:30 am on April 15, 1996. All time values should be in LOCAL time.
+- `inEventStartDateLength`: The length of `inEventStartDate`.
 - `inEventEndDate`: End of event date.
+- `inEventEndDateLength`: The length of `inEventEndDate`.
 - `inAlarmDate`: Date of Alarm for event, in the format: YYYYMMDDTHHMMSS.
+- `inAlarmDateLength`: The length of `inAlarmDate`.
 - `inCategory`: Category of event, such as “MEETING” or “PHONE CALL”.
+- `inCategoryLength`: The length of `inCategory`.
 - `inSummary`: Summary of event. Max length is 36 bytes. Longer will result in a bad argument error.
-- `inLocation`: Summary of event. Max length is 20 bytes. Longer will result in a bad argument error.
+- `inSummaryLength`: The length of `inSummary`.
+- `inLocation`: Location of event. Max length is 20 bytes. Longer will result in a bad argument error.
+- `inLocationLength`: The length of `inLocation`.
 - `inXIRMCLUID`: The IRMC Local Unique Identifier Label, max length 12 bytes. Longer will result in a bad argument error.
+- `inXIRMCLUIDLength`: The length of `inXIRMCLUID`.
 
 ## See Also
 

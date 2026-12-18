@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Move To Hue command in the Color Control cluster, which changes the hue of a device to a target value over a transition time.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -22,6 +24,10 @@ class MTRColorControlClusterMoveToHueParams
 ```objc
 @interface MTRColorControlClusterMoveToHueParams : NSObject
 ```
+
+## Overview
+
+Pass an instance of this type to the [`moveToHue(with:completion:)`](./mtrbaseclustercolorcontrol/movetohue%28with,completion%29.md) method.
 
 ## Topics
 

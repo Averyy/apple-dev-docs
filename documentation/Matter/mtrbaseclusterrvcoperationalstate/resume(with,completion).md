@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Resumes the operation.
+
 **Availability**:
 - iOS 17.4+
 - iPadOS 17.4+
@@ -26,6 +28,15 @@ func resume(with params: MTRRVCOperationalStateClusterResumeParams?) async throw
 ```objc
 - (void) resumeWithParams:(MTRRVCOperationalStateClusterResumeParams *) params completion:(void (^)(MTRRVCOperationalStateClusterOperationalCommandResponseParams *data, NSError *error)) completion;
 ```
+
+## Discussion
+
+Devices that support resuming the operation remotely support this command.
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTRRVCOperationalStateClusterResumeParams`](../mtrrvcoperationalstateclusterresumeparams.md) object. Pass `nil` if the command doesn’t require any properties from the parameter type.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the handler receives a response, an [`MTRRVCOperationalStateClusterOperationalCommandResponseParams`](../mtrrvcoperationalstateclusteroperationalcommandresponseparams.md) parameter.
 
 
 ---

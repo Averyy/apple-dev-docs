@@ -1,0 +1,66 @@
+{
+  "hashes": {
+    "https://developer.apple.com/documentation/linksecurity": {
+      "file_path": "documentation/linksecurity/linksecurity.md",
+      "hash": "19e70a38e2abce4ac5e254f34fb49ddade607e7a4cef735b1ca037704d076ec9"
+    },
+    "https://developer.apple.com/documentation/linksecurity/lslinksecuritymanager": {
+      "file_path": "documentation/linksecurity/lslinksecuritymanager.md",
+      "hash": "9e0b73f29c742d000e54c23d5a874c1795469d6ba2a910a5015f33160f518576"
+    },
+    "https://developer.apple.com/documentation/linksecurity/lslinksecuritymanager/addflaggedurl(_:)": {
+      "file_path": "documentation/linksecurity/lslinksecuritymanager/addflaggedurl(_).md",
+      "hash": "35b00e6c92c2a1f31e9c9205ccdaec1307f3649c447a26fc6b29dedc3dd4d689"
+    },
+    "https://developer.apple.com/documentation/linksecurity/lslinksecuritymanager/addflaggedurls(_:)": {
+      "file_path": "documentation/linksecurity/lslinksecuritymanager/addflaggedurls(_).md",
+      "hash": "0bb3926df5ffaf117fc55be5da4f63844fe6fe28f5c921013f37263f55d56bd8"
+    },
+    "https://developer.apple.com/documentation/linksecurity/lslinksecuritymanager/checkisflaggedurl(_:completion:)": {
+      "file_path": "documentation/linksecurity/lslinksecuritymanager/checkisflaggedurl(_,completion).md",
+      "hash": "a7062c2e0f187f2e5cea84d9f703a69a8129d69ba0ac7467a9f914b83ebde47a"
+    },
+    "https://developer.apple.com/documentation/linksecurity/lslinksecuritymanager/hasflaggedurls": {
+      "file_path": "documentation/linksecurity/lslinksecuritymanager/hasflaggedurls.md",
+      "hash": "cc8c39de83b349a228bd9af50da35a75460272fa0b0afd60d2cbc6f8b0ba55ce"
+    },
+    "https://developer.apple.com/documentation/linksecurity/lslinksecuritymanager/shared": {
+      "file_path": "documentation/linksecurity/lslinksecuritymanager/shared.md",
+      "hash": "aeff07a85a4c5704ce03dd1c4a9a53c583ecf83aff048106ffc2a7d09a718314"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/linksecurity.json": {
+      "file_path": "documentation/linksecurity/linksecurity.md",
+      "hash": "19e70a38e2abce4ac5e254f34fb49ddade607e7a4cef735b1ca037704d076ec9"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/linksecurity/lslinksecuritymanager.json": {
+      "file_path": "documentation/linksecurity/lslinksecuritymanager.md",
+      "hash": "9e0b73f29c742d000e54c23d5a874c1795469d6ba2a910a5015f33160f518576"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/linksecurity/lslinksecuritymanager/addflaggedurl(_:).json": {
+      "file_path": "documentation/linksecurity/lslinksecuritymanager/addflaggedurl(_).md",
+      "hash": "35b00e6c92c2a1f31e9c9205ccdaec1307f3649c447a26fc6b29dedc3dd4d689"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/linksecurity/lslinksecuritymanager/addflaggedurls(_:).json": {
+      "file_path": "documentation/linksecurity/lslinksecuritymanager/addflaggedurls(_).md",
+      "hash": "0bb3926df5ffaf117fc55be5da4f63844fe6fe28f5c921013f37263f55d56bd8"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/linksecurity/lslinksecuritymanager/checkisflaggedurl(_:completion:).json": {
+      "file_path": "documentation/linksecurity/lslinksecuritymanager/checkisflaggedurl(_,completion).md",
+      "hash": "a7062c2e0f187f2e5cea84d9f703a69a8129d69ba0ac7467a9f914b83ebde47a"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/linksecurity/lslinksecuritymanager/hasflaggedurls.json": {
+      "file_path": "documentation/linksecurity/lslinksecuritymanager/hasflaggedurls.md",
+      "hash": "cc8c39de83b349a228bd9af50da35a75460272fa0b0afd60d2cbc6f8b0ba55ce"
+    },
+    "https://developer.apple.com/tutorials/data/documentation/linksecurity/lslinksecuritymanager/shared.json": {
+      "file_path": "documentation/linksecurity/lslinksecuritymanager/shared.md",
+      "hash": "aeff07a85a4c5704ce03dd1c4a9a53c583ecf83aff048106ffc2a7d09a718314"
+    }
+  },
+  "metadata": {
+    "render": {
+      "version": 4
+    },
+    "total_pages": 14
+  }
+}

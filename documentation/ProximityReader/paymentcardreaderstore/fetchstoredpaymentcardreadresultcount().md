@@ -1,6 +1,6 @@
 # fetchStoredPaymentCardReadResultCount()
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Kind**: method  
 **Role**: Instance Method
 

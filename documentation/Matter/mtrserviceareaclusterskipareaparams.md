@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Skip Area command in the Service Area cluster, which skips an area so the device can operate at other areas.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+

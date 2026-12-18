@@ -41,7 +41,7 @@ Follow these steps to apply the Rosetta patch:
 
 To allow Linux apps to take advantage of the TSO memory model, the app needs to call the `prctl` API on each thread that needs TSO support by calling `prctl(PR_SET_MEM_MODEL, PR_SET_MEM_MODEL_TSO)`in order to set the `tso` bit on that thread.
 
-For basic information on Rosetta and running x86_64 binaries on Apple silicon under Linux, see doc:running-intel-binaries-in-linux-vms-with-rosetta.
+For basic information on Rosetta and running x86_64 binaries on Apple silicon under Linux, see [Running Intel Binaries in Linux VMs](./running-intel-binaries-in-linux-vms.md).
 
 ### Provide enhanced Linux kernels or distributions
 

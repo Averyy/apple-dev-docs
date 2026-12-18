@@ -4,7 +4,7 @@
 **Kind**: method  
 **Role**: Instance Method
 
-Command AddMoreTime
+Adds more time to the current cooking time.
 
 **Availability**:
 - iOS 18.4+
@@ -31,7 +31,12 @@ func addMoreTime(with params: MTRMicrowaveOvenControlClusterAddMoreTimeParams) a
 
 ## Discussion
 
-This command is used to add more time to the CookTime attribute of the server.
+Adds time to the `CookTime` attribute of the server.
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTRMicrowaveOvenControlClusterAddMoreTimeParams`](../mtrmicrowaveovencontrolclusteraddmoretimeparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Activate Text Track command in the Media Playback cluster, which sets the active text track of the streaming media.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+
@@ -22,6 +24,10 @@ class MTRMediaPlaybackClusterActivateTextTrackParams
 ```objc
 @interface MTRMediaPlaybackClusterActivateTextTrackParams : NSObject
 ```
+
+## Overview
+
+Pass an instance of this type to the [`activateTextTrack(with:completion:)`](./mtrbaseclustermediaplayback/activatetexttrack%28with,completion%29.md) method.
 
 ## Topics
 

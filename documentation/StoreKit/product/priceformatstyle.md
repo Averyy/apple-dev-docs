@@ -24,6 +24,7 @@ var priceFormatStyle: Decimal.FormatStyle.Currency { get }
 
 ## Mentions
 
+- [Merchandising subscription bundles in your app](../merchandising-bundles.md)
 - [Supporting multiseat purchases in your app](../supporting-multiseat-purchases-in-your-app.md)
 
 ## Discussion

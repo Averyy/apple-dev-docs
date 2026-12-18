@@ -21,6 +21,10 @@ A Boolean value that indicates whether the shape has any dynamic dimensions.
 var hasDynamicShape: Bool { get }
 ```
 
+## Mentions
+
+- [Accessing multidimensional array data](../accessing-multidimensional-array-data.md)
+
 ## See Also
 
 ### Inspecting descriptor properties

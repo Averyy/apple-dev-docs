@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Adjusts the saturation of the device.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -26,6 +28,15 @@ func stepSaturation(with params: MTRColorControlClusterStepSaturationParams) asy
 ```objc
 - (void) stepSaturationWithParams:(MTRColorControlClusterStepSaturationParams *) params completion:(MTRStatusCompletion) completion;
 ```
+
+## Discussion
+
+The command changes the saturation by a relative step over a transition time.
+
+## Parameters
+
+- `params`: An [`MTRColorControlClusterStepSaturationParams`](../mtrcolorcontrolclusterstepsaturationparams.md) object that contains the command’s parameters, including the step size and the transition time.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

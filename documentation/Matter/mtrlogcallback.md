@@ -4,6 +4,8 @@
 **Kind**: typealias  
 **Role**: Type Alias
 
+A handler that the Matter framework calls to deliver a log message, along with its log type and module name.
+
 **Availability**:
 - iOS 16.0+
 - iPadOS 16.0+

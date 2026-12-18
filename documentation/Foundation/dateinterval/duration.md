@@ -21,6 +21,10 @@ The duration.
 var duration: TimeInterval { get set }
 ```
 
+## Mentions
+
+- [Representing spans of time with date intervals](../representing-spans-of-time-with-date-intervals.md)
+
 ## Discussion
 
 Precondition: `duration >= 0`

@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+An interface for configuring a Boolean sensor.
+
 **Availability**:
 - iOS 17.6+
 - iPadOS 17.6+
@@ -23,6 +25,10 @@ class MTRBaseClusterBooleanStateConfiguration
 @interface MTRBaseClusterBooleanStateConfiguration : MTRGenericBaseCluster
 ```
 
+## Overview
+
+Use this class to read and write the attributes of this cluster and send its commands to one endpoint of a node. Create an instance with [`init(device:endpointID:queue:)`](./mtrbaseclusterbooleanstateconfiguration/init%28device,endpointid,queue%29.md), passing the [`MTRBaseDevice`](./mtrbasedevice.md) that represents the node, the ID of the endpoint, and the queue on which the framework calls your completion handlers.
+
 ## Topics
 
 ### Initializers
@@ -30,6 +36,7 @@ class MTRBaseClusterBooleanStateConfiguration
   For all instance methods (reads, writes, commands) that take a completion, the completion will be called on the provided queue.
 ### Instance Methods
 - [func enableDisableAlarm(with: MTRBooleanStateConfigurationClusterEnableDisableAlarmParams, completion: ((any Error)?) -> Void)](./mtrbaseclusterbooleanstateconfiguration/enabledisablealarm%28with,completion%29.md)
+  Enables or disables the specified alarm modes.
 - [func readAttributeAcceptedCommandList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterbooleanstateconfiguration/readattributeacceptedcommandlist%28completion%29.md)
 - [func readAttributeAlarmsActive(completion: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusterbooleanstateconfiguration/readattributealarmsactive%28completion%29.md)
 - [func readAttributeAlarmsEnabled(completion: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusterbooleanstateconfiguration/readattributealarmsenabled%28completion%29.md)
@@ -57,6 +64,7 @@ class MTRBaseClusterBooleanStateConfiguration
 - [func subscribeAttributeSensorFault(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusterbooleanstateconfiguration/subscribeattributesensorfault%28with,subscriptionestablished,reporthandler%29.md)
 - [func subscribeAttributeSupportedSensitivityLevels(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusterbooleanstateconfiguration/subscribeattributesupportedsensitivitylevels%28with,subscriptionestablished,reporthandler%29.md)
 - [func suppressAlarm(with: MTRBooleanStateConfigurationClusterSuppressAlarmParams, completion: ((any Error)?) -> Void)](./mtrbaseclusterbooleanstateconfiguration/suppressalarm%28with,completion%29.md)
+  Suppresses the specified alarm modes.
 - [func writeAttributeCurrentSensitivityLevel(withValue: NSNumber, completion: ((any Error)?) -> Void)](./mtrbaseclusterbooleanstateconfiguration/writeattributecurrentsensitivitylevel%28withvalue,completion%29.md)
 - [func writeAttributeCurrentSensitivityLevel(withValue: NSNumber, params: MTRWriteParams?, completion: ((any Error)?) -> Void)](./mtrbaseclusterbooleanstateconfiguration/writeattributecurrentsensitivitylevel%28withvalue,params,completion%29.md)
 ### Type Methods

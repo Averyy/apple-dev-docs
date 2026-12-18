@@ -4,7 +4,7 @@
 **Kind**: method  
 **Role**: Instance Method
 
-Command RemoveNetwork
+Removes the Thread network with a given extended personal area network (PAN) ID from the directory.
 
 **Availability**:
 - iOS 18.4+
@@ -31,7 +31,12 @@ func removeNetwork(with params: MTRThreadNetworkDirectoryClusterRemoveNetworkPar
 
 ## Discussion
 
-Removes the network with the given Extended PAN ID from the ThreadNetworks attribute.
+Removes the entry from the `ThreadNetworks` attribute.
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTRThreadNetworkDirectoryClusterRemoveNetworkParams`](../mtrthreadnetworkdirectoryclusterremovenetworkparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

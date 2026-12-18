@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Changes the hue of the device continuously.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -26,6 +28,15 @@ func moveHue(with params: MTRColorControlClusterMoveHueParams) async throws
 ```objc
 - (void) moveHueWithParams:(MTRColorControlClusterMoveHueParams *) params completion:(MTRStatusCompletion) completion;
 ```
+
+## Discussion
+
+The command changes the hue at a set rate until it receives a stop command.
+
+## Parameters
+
+- `params`: An [`MTRColorControlClusterMoveHueParams`](../mtrcolorcontrolclustermovehueparams.md) object that contains the command’s parameters, including the move mode that sets the direction and the rate of change.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

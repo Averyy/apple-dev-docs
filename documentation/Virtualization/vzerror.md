@@ -74,6 +74,7 @@ The domain for these errors is [`VZErrorDomain`](./vzerrordomain.md). When an er
 - [VZError.Code](./vzerror/code.md)
   Errors you might encounter when configuring or using a virtual machine.
 - [static var errorDomain: String](./vzerror/errordomain.md)
+  The error domain for the Virtualization framework.
 ### Accessing the error information
 - [static var virtualMachineLimitExceeded: VZError.Code](./vzerror/virtualmachinelimitexceeded.md)
   Returns an error code that indicates whether the system exceeded the limit on the number of running virtual machines.

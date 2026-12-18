@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+An interface to a generic way to secure a door.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -23,6 +25,10 @@ class MTRBaseClusterDoorLock
 @interface MTRBaseClusterDoorLock : MTRGenericBaseCluster
 ```
 
+## Overview
+
+Use this class to read and write the attributes of this cluster and send its commands to one endpoint of a node. Create an instance with [`init(device:endpointID:queue:)`](./mtrbaseclusterdoorlock/init%28device,endpointid,queue%29.md), passing the [`MTRBaseDevice`](./mtrbasedevice.md) that represents the node, the ID of the endpoint, and the queue on which the framework calls your completion handlers.
+
 ## Topics
 
 ### Initializers
@@ -31,27 +37,38 @@ class MTRBaseClusterDoorLock
   For all instance methods (reads, writes, commands) that take a completion, the completion will be called on the provided queue.
 ### Instance Methods
 - [func clearCredential(with: MTRDoorLockClusterClearCredentialParams, completion: ((any Error)?) -> Void)](./mtrbaseclusterdoorlock/clearcredential%28with,completion%29.md)
+  Clears one credential, all credentials of one type, or all credentials except the programming PIN credential.
 - [func clearCredential(with: MTRDoorLockClusterClearCredentialParams, completionHandler: ((any Error)?) -> Void)](./mtrbaseclusterdoorlock/clearcredential%28with,completionhandler%29.md)
 - [func clearHolidaySchedule(with: MTRDoorLockClusterClearHolidayScheduleParams, completion: ((any Error)?) -> Void)](./mtrbaseclusterdoorlock/clearholidayschedule%28with,completion%29.md)
+  Clears the holiday schedule or all holiday schedules.
 - [func clearHolidaySchedule(with: MTRDoorLockClusterClearHolidayScheduleParams, completionHandler: ((any Error)?) -> Void)](./mtrbaseclusterdoorlock/clearholidayschedule%28with,completionhandler%29.md)
 - [func clearUser(with: MTRDoorLockClusterClearUserParams, completion: ((any Error)?) -> Void)](./mtrbaseclusterdoorlock/clearuser%28with,completion%29.md)
+  Clears a user or all users.
 - [func clearUser(with: MTRDoorLockClusterClearUserParams, completionHandler: ((any Error)?) -> Void)](./mtrbaseclusterdoorlock/clearuser%28with,completionhandler%29.md)
 - [func clearWeekDaySchedule(with: MTRDoorLockClusterClearWeekDayScheduleParams, completion: ((any Error)?) -> Void)](./mtrbaseclusterdoorlock/clearweekdayschedule%28with,completion%29.md)
+  Clears a specific weekly schedule or all weekly schedules for a specific user.
 - [func clearWeekDaySchedule(with: MTRDoorLockClusterClearWeekDayScheduleParams, completionHandler: ((any Error)?) -> Void)](./mtrbaseclusterdoorlock/clearweekdayschedule%28with,completionhandler%29.md)
 - [func clearYearDaySchedule(with: MTRDoorLockClusterClearYearDayScheduleParams, completion: ((any Error)?) -> Void)](./mtrbaseclusterdoorlock/clearyeardayschedule%28with,completion%29.md)
+  Clears the specific year day schedule or all year day schedules for the specific user.
 - [func clearYearDaySchedule(with: MTRDoorLockClusterClearYearDayScheduleParams, completionHandler: ((any Error)?) -> Void)](./mtrbaseclusterdoorlock/clearyeardayschedule%28with,completionhandler%29.md)
 - [func getCredentialStatus(with: MTRDoorLockClusterGetCredentialStatusParams, completion: (MTRDoorLockClusterGetCredentialStatusResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterdoorlock/getcredentialstatus%28with,completion%29.md)
+  Retrieves the status of a credential, such as a PIN, a radio-frequency identification (RFID) tag, or a fingerprint, by index.
 - [func getCredentialStatus(with: MTRDoorLockClusterGetCredentialStatusParams, completionHandler: (MTRDoorLockClusterGetCredentialStatusResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterdoorlock/getcredentialstatus%28with,completionhandler%29.md)
 - [func getHolidaySchedule(with: MTRDoorLockClusterGetHolidayScheduleParams, completion: (MTRDoorLockClusterGetHolidayScheduleResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterdoorlock/getholidayschedule%28with,completion%29.md)
+  Gets the holiday schedule at the specified index.
 - [func getHolidaySchedule(with: MTRDoorLockClusterGetHolidayScheduleParams, completionHandler: (MTRDoorLockClusterGetHolidayScheduleResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterdoorlock/getholidayschedule%28with,completionhandler%29.md)
 - [func getUserWith(MTRDoorLockClusterGetUserParams, completion: (MTRDoorLockClusterGetUserResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterdoorlock/getuserwith%28_,completion%29.md)
+  Retrieves a user from the lock.
 - [func getUserWith(MTRDoorLockClusterGetUserParams, completionHandler: (MTRDoorLockClusterGetUserResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterdoorlock/getuserwith%28_,completionhandler%29.md)
 - [func getWeekDaySchedule(with: MTRDoorLockClusterGetWeekDayScheduleParams, completion: (MTRDoorLockClusterGetWeekDayScheduleResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterdoorlock/getweekdayschedule%28with,completion%29.md)
+  Retrieves a specific weekly schedule for a specific user.
 - [func getWeekDaySchedule(with: MTRDoorLockClusterGetWeekDayScheduleParams, completionHandler: (MTRDoorLockClusterGetWeekDayScheduleResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterdoorlock/getweekdayschedule%28with,completionhandler%29.md)
 - [func getYearDaySchedule(with: MTRDoorLockClusterGetYearDayScheduleParams, completion: (MTRDoorLockClusterGetYearDayScheduleResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterdoorlock/getyeardayschedule%28with,completion%29.md)
+  Retrieves the year day schedule for the specified schedule and user indexes.
 - [func getYearDaySchedule(with: MTRDoorLockClusterGetYearDayScheduleParams, completionHandler: (MTRDoorLockClusterGetYearDayScheduleResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterdoorlock/getyeardayschedule%28with,completionhandler%29.md)
 - [func lockDoor(completion: ((any Error)?) -> Void)](./mtrbaseclusterdoorlock/lockdoor%28completion%29.md)
 - [func lockDoor(with: MTRDoorLockClusterLockDoorParams?, completion: ((any Error)?) -> Void)](./mtrbaseclusterdoorlock/lockdoor%28with,completion%29.md)
+  Locks the door.
 - [func lockDoor(with: MTRDoorLockClusterLockDoorParams?, completionHandler: ((any Error)?) -> Void)](./mtrbaseclusterdoorlock/lockdoor%28with,completionhandler%29.md)
 - [func readAttributeAcceptedCommandList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterdoorlock/readattributeacceptedcommandlist%28completion%29.md)
 - [func readAttributeAcceptedCommandList(completionHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterdoorlock/readattributeacceptedcommandlist%28completionhandler%29.md)
@@ -136,14 +153,19 @@ class MTRBaseClusterDoorLock
 - [func readAttributeWrongCodeEntryLimit(completion: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusterdoorlock/readattributewrongcodeentrylimit%28completion%29.md)
 - [func readAttributeWrongCodeEntryLimit(completionHandler: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusterdoorlock/readattributewrongcodeentrylimit%28completionhandler%29.md)
 - [func setCredentialWith(MTRDoorLockClusterSetCredentialParams, completion: (MTRDoorLockClusterSetCredentialResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterdoorlock/setcredentialwith%28_,completion%29.md)
+  Sets a credential in the lock for a new user, an existing user, or the programming user.
 - [func setCredentialWith(MTRDoorLockClusterSetCredentialParams, completionHandler: (MTRDoorLockClusterSetCredentialResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterdoorlock/setcredentialwith%28_,completionhandler%29.md)
 - [func setHolidayScheduleWith(MTRDoorLockClusterSetHolidayScheduleParams, completion: ((any Error)?) -> Void)](./mtrbaseclusterdoorlock/setholidayschedulewith%28_,completion%29.md)
+  Sets a holiday schedule with a local start time, a local end time, and the operating mode that the lock uses during that period.
 - [func setHolidayScheduleWith(MTRDoorLockClusterSetHolidayScheduleParams, completionHandler: ((any Error)?) -> Void)](./mtrbaseclusterdoorlock/setholidayschedulewith%28_,completionhandler%29.md)
 - [func setUserWith(MTRDoorLockClusterSetUserParams, completion: ((any Error)?) -> Void)](./mtrbaseclusterdoorlock/setuserwith%28_,completion%29.md)
+  Sets a user in the lock.
 - [func setUserWith(MTRDoorLockClusterSetUserParams, completionHandler: ((any Error)?) -> Void)](./mtrbaseclusterdoorlock/setuserwith%28_,completionhandler%29.md)
 - [func setWeekDayScheduleWith(MTRDoorLockClusterSetWeekDayScheduleParams, completion: ((any Error)?) -> Void)](./mtrbaseclusterdoorlock/setweekdayschedulewith%28_,completion%29.md)
+  Sets a weekly repeating schedule for a specified user.
 - [func setWeekDayScheduleWith(MTRDoorLockClusterSetWeekDayScheduleParams, completionHandler: ((any Error)?) -> Void)](./mtrbaseclusterdoorlock/setweekdayschedulewith%28_,completionhandler%29.md)
 - [func setYearDayScheduleWith(MTRDoorLockClusterSetYearDayScheduleParams, completion: ((any Error)?) -> Void)](./mtrbaseclusterdoorlock/setyeardayschedulewith%28_,completion%29.md)
+  Sets a year day schedule that gives a specified user access between a local start time and a local end time.
 - [func setYearDayScheduleWith(MTRDoorLockClusterSetYearDayScheduleParams, completionHandler: ((any Error)?) -> Void)](./mtrbaseclusterdoorlock/setyeardayschedulewith%28_,completionhandler%29.md)
 - [func subscribeAttributeAcceptedCommandList(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterdoorlock/subscribeattributeacceptedcommandlist%28with,subscriptionestablished,reporthandler%29.md)
 - [func subscribeAttributeAcceptedCommandList(withMinInterval: NSNumber, maxInterval: NSNumber, params: MTRSubscribeParams?, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterdoorlock/subscribeattributeacceptedcommandlist%28withmininterval,maxinterval,params,subscriptionestablished,reporthandler%29.md)
@@ -229,8 +251,10 @@ class MTRBaseClusterDoorLock
 - [func subscribeAttributeWrongCodeEntryLimit(withMinInterval: NSNumber, maxInterval: NSNumber, params: MTRSubscribeParams?, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusterdoorlock/subscribeattributewrongcodeentrylimit%28withmininterval,maxinterval,params,subscriptionestablished,reporthandler%29.md)
 - [func unlockDoor(completion: ((any Error)?) -> Void)](./mtrbaseclusterdoorlock/unlockdoor%28completion%29.md)
 - [func unlockDoor(with: MTRDoorLockClusterUnlockDoorParams?, completion: ((any Error)?) -> Void)](./mtrbaseclusterdoorlock/unlockdoor%28with,completion%29.md)
+  Unlocks the door.
 - [func unlockDoor(with: MTRDoorLockClusterUnlockDoorParams?, completionHandler: ((any Error)?) -> Void)](./mtrbaseclusterdoorlock/unlockdoor%28with,completionhandler%29.md)
 - [func unlockWithTimeout(with: MTRDoorLockClusterUnlockWithTimeoutParams, completion: ((any Error)?) -> Void)](./mtrbaseclusterdoorlock/unlockwithtimeout%28with,completion%29.md)
+  Unlocks the door, then relocks it automatically after the time in the timeout field elapses.
 - [func unlockWithTimeout(with: MTRDoorLockClusterUnlockWithTimeoutParams, completionHandler: ((any Error)?) -> Void)](./mtrbaseclusterdoorlock/unlockwithtimeout%28with,completionhandler%29.md)
 - [func writeAttributeAutoRelockTime(withValue: NSNumber, completion: ((any Error)?) -> Void)](./mtrbaseclusterdoorlock/writeattributeautorelocktime%28withvalue,completion%29.md)
 - [func writeAttributeAutoRelockTime(withValue: NSNumber, completionHandler: ((any Error)?) -> Void)](./mtrbaseclusterdoorlock/writeattributeautorelocktime%28withvalue,completionhandler%29.md)
@@ -306,7 +330,7 @@ class MTRBaseClusterDoorLock
 - [func writeAttributeWrongCodeEntryLimit(withValue: NSNumber, params: MTRWriteParams?, completionHandler: ((any Error)?) -> Void)](./mtrbaseclusterdoorlock/writeattributewrongcodeentrylimit%28withvalue,params,completionhandler%29.md)
 - [func clearAliroReaderConfig(completion: ((any Error)?) -> Void)](./mtrbaseclusterdoorlock/clearaliroreaderconfig%28completion%29.md)
 - [func clearAliroReaderConfig(with: MTRDoorLockClusterClearAliroReaderConfigParams?, completion: ((any Error)?) -> Void)](./mtrbaseclusterdoorlock/clearaliroreaderconfig%28with,completion%29.md)
-  Command ClearAliroReaderConfig
+  Clears an existing Aliro reader configuration from the lock.
 - [func readAttributeAliroBLEAdvertisingVersion(completion: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusterdoorlock/readattributealirobleadvertisingversion%28completion%29.md)
 - [func readAttributeAliroExpeditedTransactionSupportedProtocolVersions(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterdoorlock/readattributealiroexpeditedtransactionsupportedprotocolversions%28completion%29.md)
 - [func readAttributeAliroGroupResolvingKey(completion: (Data?, (any Error)?) -> Void)](./mtrbaseclusterdoorlock/readattributealirogroupresolvingkey%28completion%29.md)
@@ -317,7 +341,7 @@ class MTRBaseClusterDoorLock
 - [func readAttributeNumberOfAliroCredentialIssuerKeysSupported(completion: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusterdoorlock/readattributenumberofalirocredentialissuerkeyssupported%28completion%29.md)
 - [func readAttributeNumberOfAliroEndpointKeysSupported(completion: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusterdoorlock/readattributenumberofaliroendpointkeyssupported%28completion%29.md)
 - [func setAliroReaderConfigWith(MTRDoorLockClusterSetAliroReaderConfigParams, completion: ((any Error)?) -> Void)](./mtrbaseclusterdoorlock/setaliroreaderconfigwith%28_,completion%29.md)
-  Command SetAliroReaderConfig
+  Sends an Aliro reader configuration to the lock.
 - [func subscribeAttributeAliroBLEAdvertisingVersion(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusterdoorlock/subscribeattributealirobleadvertisingversion%28with,subscriptionestablished,reporthandler%29.md)
 - [func subscribeAttributeAliroExpeditedTransactionSupportedProtocolVersions(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterdoorlock/subscribeattributealiroexpeditedtransactionsupportedprotocolversions%28with,subscriptionestablished,reporthandler%29.md)
 - [func subscribeAttributeAliroGroupResolvingKey(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: (Data?, (any Error)?) -> Void)](./mtrbaseclusterdoorlock/subscribeattributealirogroupresolvingkey%28with,subscriptionestablished,reporthandler%29.md)
@@ -329,7 +353,7 @@ class MTRBaseClusterDoorLock
 - [func subscribeAttributeNumberOfAliroEndpointKeysSupported(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusterdoorlock/subscribeattributenumberofaliroendpointkeyssupported%28with,subscriptionestablished,reporthandler%29.md)
 - [func unboltDoor(completion: ((any Error)?) -> Void)](./mtrbaseclusterdoorlock/unboltdoor%28completion%29.md)
 - [func unboltDoor(with: MTRDoorLockClusterUnboltDoorParams?, completion: ((any Error)?) -> Void)](./mtrbaseclusterdoorlock/unboltdoor%28with,completion%29.md)
-  Command UnboltDoor
+  Unlocks the door without pulling the latch.
 ### Type Methods
 - [class func readAttributeAcceptedCommandList(withAttributeCache: MTRAttributeCacheContainer, endpoint: NSNumber, queue: dispatch_queue_t, completionHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterdoorlock/readattributeacceptedcommandlist%28withattributecache,endpoint,queue,completionhandler%29.md)
 - [class func readAttributeAcceptedCommandList(withClusterStateCache: MTRClusterStateCacheContainer, endpoint: NSNumber, queue: dispatch_queue_t, completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterdoorlock/readattributeacceptedcommandlist%28withclusterstatecache,endpoint,queue,completion%29.md)

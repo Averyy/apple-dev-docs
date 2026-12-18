@@ -31,7 +31,7 @@ The system supports user channel installation in macOS 11 and later.
 
 |  |  |
 | --- | --- |
-| Device channel | iOS, macOS, visionOS |
+| Device channel | iOS, macOS, Shared iPad, visionOS |
 | User channel | macOS, Shared iPad |
 | Allow manual install | N/A |
 | Requires supervision | N/A |

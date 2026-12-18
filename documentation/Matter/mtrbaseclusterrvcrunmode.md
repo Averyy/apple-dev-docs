@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+An interface for selecting a robotic vacuum cleaner’s run mode from a list of supported options.
+
 **Availability**:
 - iOS 17.4+
 - iPadOS 17.4+
@@ -23,6 +25,10 @@ class MTRBaseClusterRVCRunMode
 @interface MTRBaseClusterRVCRunMode : MTRGenericBaseCluster
 ```
 
+## Overview
+
+Use this class to read the attributes of this cluster and send its commands to one endpoint of a node. Create an instance with [`init(device:endpointID:queue:)`](./mtrbaseclusterrvcrunmode/init%28device,endpointid,queue%29.md), passing the [`MTRBaseDevice`](./mtrbasedevice.md) that represents the node, the ID of the endpoint, and the queue on which the framework calls your completion handlers.
+
 ## Topics
 
 ### Initializers
@@ -30,6 +36,7 @@ class MTRBaseClusterRVCRunMode
   For all instance methods (reads, writes, commands) that take a completion, the completion will be called on the provided queue.
 ### Instance Methods
 - [func changeToMode(with: MTRRVCRunModeClusterChangeToModeParams, completion: (MTRRVCRunModeClusterChangeToModeResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterrvcrunmode/changetomode%28with,completion%29.md)
+  Changes device modes.
 - [func readAttributeAcceptedCommandList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterrvcrunmode/readattributeacceptedcommandlist%28completion%29.md)
 - [func readAttributeAttributeList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterrvcrunmode/readattributeattributelist%28completion%29.md)
 - [func readAttributeClusterRevision(completion: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusterrvcrunmode/readattributeclusterrevision%28completion%29.md)

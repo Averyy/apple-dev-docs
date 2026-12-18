@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Change To Mode command in the Mode Select cluster, which sets the current mode to one of the supported modes.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

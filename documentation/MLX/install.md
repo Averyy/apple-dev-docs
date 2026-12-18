@@ -18,8 +18,8 @@ pip install mlx
 To install from PyPI your system must meet the following requirements:
 
 - Using [Apple silicon](https://support.apple.com/en-us/116943)
-- Using a native Python >= 3.10
-- macOS >= 14.0
+- Using a native Python >= 3.11
+- macOS >= 15.0
 
 Note
 
@@ -39,8 +39,8 @@ requirements:
 - Nvidia architecture >= SM 7.5
 - Nvidia driver >= 550.54.14
 - CUDA toolkit >= 12.0
-- Linux distribution with glibc >= 2.35
-- Python >= 3.10
+- Linux distribution with glibc >= 2.39
+- Python >= 3.11
 
 For CUDA 13 use `pip install mlx[cuda13]`. The CUDA 13 package requires
 an Nvidia driver >= 580 or an appropriate CUDA compatibility package.
@@ -56,8 +56,8 @@ pip install mlx[cpu]
 To install the CPU-only package from PyPi your system must meet the following
 requirements:
 
-- Linux distribution with glibc >= 2.35
-- Python >= 3.10
+- Linux distribution with glibc >= 2.39
+- Python >= 3.11
 
 ### Troubleshooting
 

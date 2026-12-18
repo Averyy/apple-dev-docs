@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Play command in the Media Playback cluster, which plays media.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -22,6 +24,10 @@ class MTRMediaPlaybackClusterPlayParams
 ```objc
 @interface MTRMediaPlaybackClusterPlayParams : NSObject
 ```
+
+## Overview
+
+Pass an instance of this type to the [`play(with:completion:)`](./mtrbaseclustermediaplayback/play%28with,completion%29.md) method.
 
 ## Topics
 

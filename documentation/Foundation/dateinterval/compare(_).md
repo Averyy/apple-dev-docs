@@ -21,6 +21,10 @@ Compares two intervals.
 func compare(_ dateInterval: DateInterval) -> ComparisonResult
 ```
 
+## Mentions
+
+- [Representing spans of time with date intervals](../representing-spans-of-time-with-date-intervals.md)
+
 ## Discussion
 
 This method prioritizes ordering by start date. If the start dates are equal, then it will order by duration. e.g. Given intervals a and b

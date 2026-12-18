@@ -21,6 +21,10 @@ Indicates whether this interval contains the given date.
 func contains(_ date: Date) -> Bool
 ```
 
+## Mentions
+
+- [Representing spans of time with date intervals](../representing-spans-of-time-with-date-intervals.md)
+
 
 ---
 

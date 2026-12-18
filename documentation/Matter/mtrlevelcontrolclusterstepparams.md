@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Step command in the Level Control cluster, which changes the level of a device up or down by a specified step size.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

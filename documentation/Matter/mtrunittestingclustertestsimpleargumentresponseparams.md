@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The response that the Test Simple Argument Request command in the Unit Testing cluster returns, which carries a Boolean value.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -27,6 +29,7 @@ class MTRUnitTestingClusterTestSimpleArgumentResponseParams
 
 ### Initializers
 - [init(responseValue: [String : Any]) throws](./mtrunittestingclustertestsimpleargumentresponseparams/init%28responsevalue%29.md)
+  Creates an instance from a response-value dictionary.
 ### Instance Properties
 - [var returnValue: NSNumber](./mtrunittestingclustertestsimpleargumentresponseparams/returnvalue.md)
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrunittestingclustertestsimpleargumentresponseparams/timedinvoketimeoutms.md)

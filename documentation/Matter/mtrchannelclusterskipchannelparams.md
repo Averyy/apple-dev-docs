@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Skip Channel command in the Channel cluster, which moves up or down the channel list by a number of channels.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

@@ -21,8 +21,11 @@ static func showManageSubscriptions(in scene: UIWindowScene) async throws
 
 ## Mentions
 
+- [Merchandising subscription bundles in your app](../merchandising-bundles.md)
 - [Testing Apple In-App Purchases in Xcode](../testing-in-app-purchases-in-xcode.md)
+- [Testing the manage subscriptions sheet in Xcode](../testing-managing-subscriptions-in-xcode.md)
 - [Managing the life cycle of multiseat subscriptions](../managing-the-life-cycle-of-multiseat-subscriptions.md)
+- [Merchandising subscription suites in your app](../merchandising-suites.md)
 - [Supporting monthly subscriptions with a 12-month commitment](../supporting-monthly-subscriptions-with-a-12-month-commitment.md)
 - [Testing at all stages of development with Xcode and the sandbox](../testing-at-all-stages-of-development-with-xcode-and-the-sandbox.md)
 - [Testing failing subscription renewals and Apple In-App Purchases](../testing-failing-subscription-renewals-and-in-app-purchases.md)

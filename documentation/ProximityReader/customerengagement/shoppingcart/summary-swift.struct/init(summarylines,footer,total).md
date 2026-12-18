@@ -1,6 +1,6 @@
 # init(summaryLines:footer:total:)
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Kind**: init  
 **Role**: Initializer
 

@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+An interface to basic information about a node, such as its vendor ID, product ID, and serial number.
+
 **Availability**:
 - iOS 16.1+ - Deprecated in 16.4
 - iPadOS 16.1+ - Deprecated in 16.4

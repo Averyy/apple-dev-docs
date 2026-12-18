@@ -286,7 +286,7 @@
     },
     "https://developer.apple.com/documentation/technotes/tn3192-migrating-your-app-from-the-deprecated-uirequiresfullscreen-key": {
       "file_path": "documentation/Technotes/tn3192-migrating-your-app-from-the-deprecated-uirequiresfullscreen-key.md",
-      "hash": "651d244ed2b0697ada8e043cea1374786e3410a5c7d622048d2fc7b85419aae3"
+      "hash": "831c09f8e91efb9b31edd4dfbcfc6d3e318342db7ad79217d42f03532b0453ab"
     },
     "https://developer.apple.com/documentation/technotes/tn3193-managing-the-on-device-foundation-model-s-context-window": {
       "file_path": "documentation/Technotes/tn3193-managing-the-on-device-foundation-model-s-context-window.md",
@@ -310,11 +310,11 @@
     },
     "https://developer.apple.com/documentation/technotes/tn3210-optimizing-your-app-for-iphone-mirroring": {
       "file_path": "documentation/Technotes/tn3210-optimizing-your-app-for-iphone-mirroring.md",
-      "hash": "6189c904ed15b107bfd3e33c091bb0edc39ba2db8908b4190600c845b71cb631"
+      "hash": "931e04fd9c39c54138ec6bd0fdb716500e5aff3e17bc4498be7f745620401f37"
     },
     "https://developer.apple.com/documentation/technotes/tn3211-resolving-swiftui-source-incompatibilities-for-state-and-contentbuilder": {
       "file_path": "documentation/Technotes/tn3211-resolving-swiftui-source-incompatibilities-for-state-and-contentbuilder.md",
-      "hash": "6b44249c52b926ef4253a4cbb16fbc92071a1a671b6942f9cfdb887239be7ba9"
+      "hash": "b095f2d1559f300530b65b86b4f39945063aa55a2d9ee4083c7dcc8b67c1fb92"
     },
     "https://developer.apple.com/documentation/technotes/tn3212-adopting-gesture-recognizers-for-sidecar-touch-support": {
       "file_path": "documentation/Technotes/tn3212-adopting-gesture-recognizers-for-sidecar-touch-support.md",
@@ -622,7 +622,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/technotes/tn3192-migrating-your-app-from-the-deprecated-uirequiresfullscreen-key.json": {
       "file_path": "documentation/Technotes/tn3192-migrating-your-app-from-the-deprecated-uirequiresfullscreen-key.md",
-      "hash": "651d244ed2b0697ada8e043cea1374786e3410a5c7d622048d2fc7b85419aae3"
+      "hash": "831c09f8e91efb9b31edd4dfbcfc6d3e318342db7ad79217d42f03532b0453ab"
     },
     "https://developer.apple.com/tutorials/data/documentation/technotes/tn3193-managing-the-on-device-foundation-model-s-context-window.json": {
       "file_path": "documentation/Technotes/tn3193-managing-the-on-device-foundation-model-s-context-window.md",
@@ -646,11 +646,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/technotes/tn3210-optimizing-your-app-for-iphone-mirroring.json": {
       "file_path": "documentation/Technotes/tn3210-optimizing-your-app-for-iphone-mirroring.md",
-      "hash": "6189c904ed15b107bfd3e33c091bb0edc39ba2db8908b4190600c845b71cb631"
+      "hash": "931e04fd9c39c54138ec6bd0fdb716500e5aff3e17bc4498be7f745620401f37"
     },
     "https://developer.apple.com/tutorials/data/documentation/technotes/tn3211-resolving-swiftui-source-incompatibilities-for-state-and-contentbuilder.json": {
       "file_path": "documentation/Technotes/tn3211-resolving-swiftui-source-incompatibilities-for-state-and-contentbuilder.md",
-      "hash": "6b44249c52b926ef4253a4cbb16fbc92071a1a671b6942f9cfdb887239be7ba9"
+      "hash": "b095f2d1559f300530b65b86b4f39945063aa55a2d9ee4083c7dcc8b67c1fb92"
     },
     "https://developer.apple.com/tutorials/data/documentation/technotes/tn3212-adopting-gesture-recognizers-for-sidecar-touch-support.json": {
       "file_path": "documentation/Technotes/tn3212-adopting-gesture-recognizers-for-sidecar-touch-support.md",

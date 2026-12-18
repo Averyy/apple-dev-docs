@@ -4,7 +4,7 @@
 **Kind**: method  
 **Role**: Instance Method
 
-Command Start
+Starts the operation.
 
 **Availability**:
 - iOS 18.4+
@@ -31,7 +31,12 @@ func start(with params: MTROvenCavityOperationalStateClusterStartParams?) async 
 
 ## Discussion
 
-This command SHALL be supported if the device supports remotely starting the operation.
+Devices that support starting the operation remotely support this command.
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTROvenCavityOperationalStateClusterStartParams`](../mtrovencavityoperationalstateclusterstartparams.md) object. Pass `nil` if the command doesn’t require any properties from the parameter type.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the handler receives a response, an [`MTROvenCavityOperationalStateClusterOperationalCommandResponseParams`](../mtrovencavityoperationalstateclusteroperationalcommandresponseparams.md) parameter.
 
 
 ---

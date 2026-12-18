@@ -40,7 +40,7 @@ A `revocationType` of `ASSIGNMENT_REVOKE` indicates that the customer no longer 
 - [type revocationPercentage](./revocationpercentage.md)
   The percentage, in milliunits, of the transaction that the App Store has refunded or revoked.
 - [type revocationReason](./revocationreason.md)
-  The reason for a revoked or refunded transaction.
+  The reason that the App Store refunded the transaction or revoked it from Family Sharing.
 
 
 ---

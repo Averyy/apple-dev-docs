@@ -4,7 +4,7 @@
 **Kind**: method  
 **Role**: Instance Method
 
-Command SkipArea
+Skips the given area and attempts to operate in the remaining selected areas.
 
 **Availability**:
 - iOS 18.4+
@@ -31,7 +31,12 @@ func skip(with params: MTRServiceAreaClusterSkipAreaParams) async throws -> MTRS
 
 ## Discussion
 
-This command is used to skip the given area, and to attempt operating at other areas on the SupportedAreas attribute list.
+The device attempts to operate in the areas in the `SelectedAreas` attribute list that it has not skipped or completed. When it has skipped or completed all of them, it stops operating.
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTRServiceAreaClusterSkipAreaParams`](../mtrserviceareaclusterskipareaparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the handler receives a response, an [`MTRServiceAreaClusterSkipAreaResponseParams`](../mtrserviceareaclusterskiparearesponseparams.md) parameter.
 
 
 ---

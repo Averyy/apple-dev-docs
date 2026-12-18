@@ -28,8 +28,6 @@ Refer to the Advanced Commerce API Addendum to learn the use cases for the [`Can
 
 ### Revoke seats from a multiseat purchase
 
-> ❗ **Important**: Multiseat purchases are only available in the sandbox environment.
-
 For a subscription that a customer buys as a multiseat purchase, you can revoke some of its unclaimed seats instead of the entire subscription. Provide the number of seats to revoke in the [`revokeSeatQuantity`](./revokeseatquantity.md) field of the [`SubscriptionRevokeRequest`](./subscriptionrevokerequest.md). You can revoke only unclaimed seats, which are seats that no member occupies, and the App Store revokes them from the least expensive tier first.
 
 The subscription’s transaction remains valid for its remaining seats, its automatic renewal status doesn’t change, and the refund information in the transaction reports the number of seats it revoked. The App Store Server Notifications sends a `REFUND` [`notificationType`](../AppStoreServerNotifications/notificationtype.md) with a `SEATS` [`subtype`](../AppStoreServerNotifications/subtype.md) to your server. Omit `revokeSeatQuantity` to revoke the entire subscription, including claimed seats. For more information, see [Creating multiseat purchases](./creating-multiseat-purchases.md).

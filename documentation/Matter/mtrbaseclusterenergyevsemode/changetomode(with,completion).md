@@ -4,7 +4,7 @@
 **Kind**: method  
 **Role**: Instance Method
 
-Command ChangeToMode
+Changes the electric vehicle supply equipment (EVSE) to a different mode.
 
 **Availability**:
 - iOS 18.4+
@@ -29,9 +29,10 @@ func changeToMode(with params: MTREnergyEVSEModeClusterChangeToModeParams) async
 - (void) changeToModeWithParams:(MTREnergyEVSEModeClusterChangeToModeParams *) params completion:(void (^)(MTREnergyEVSEModeClusterChangeToModeResponseParams *data, NSError *error)) completion;
 ```
 
-## Discussion
+## Parameters
 
-This command is used to change device modes.
+- `params`: The parameters of the command, as an [`MTREnergyEVSEModeClusterChangeToModeParams`](../mtrenergyevsemodeclusterchangetomodeparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the handler receives a response, an [`MTREnergyEVSEModeClusterChangeToModeResponseParams`](../mtrenergyevsemodeclusterchangetomoderesponseparams.md) parameter.
 
 
 ---

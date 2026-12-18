@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Remove Network command in the Network Commissioning cluster, which removes a network and its credentials.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

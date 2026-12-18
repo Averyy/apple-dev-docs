@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+Parameters that start a device controller with either a certificate-signing keypair or an existing operational certificate chain.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -31,7 +33,9 @@ class MTRDeviceControllerStartupParams
 
 ### Initializers
 - [init(ipk: Data, fabricID: NSNumber, nocSigner: any MTRKeypair)](./mtrdevicecontrollerstartupparams/init%28ipk,fabricid,nocsigner%29-810ix.md)
+  Creates startup parameters for a controller that signs operational certificates with the specified keypair.
 - [init(ipk: Data, operationalKeypair: any MTRKeypair, operationalCertificate: Data, intermediateCertificate: Data?, rootCertificate: Data)](./mtrdevicecontrollerstartupparams/init%28ipk,operationalkeypair,operationalcertificate,intermediatecertificate,rootcertificate%29-3l4qp.md)
+  Creates parameters for a controller that has no local certificate-signing keys.
 - [init(operationalKeypair: any MTRKeypair, operationalCertificate: Data, intermediateCertificate: Data?, rootCertificate: Data, ipk: Data)](./mtrdevicecontrollerstartupparams/init%28operationalkeypair,operationalcertificate,intermediatecertificate,rootcertificate,ipk%29.md)
 - [init(signingKeypair: any MTRKeypair, fabricId: UInt64, ipk: Data)](./mtrdevicecontrollerstartupparams/init%28signingkeypair,fabricid,ipk%29.md)
 - [init(IPK: Data, fabricID: NSNumber, nocSigner: any MTRKeypair)](./mtrdevicecontrollerstartupparams/init%28ipk,fabricid,nocsigner%29-6tfo5.md)
@@ -46,6 +50,7 @@ class MTRDeviceControllerStartupParams
 - [var intermediateCertificate: Data?](./mtrdevicecontrollerstartupparams/intermediatecertificate.md)
   Intermediate certificate, in X.509 DER form, to use.
 - [var ipk: Data](./mtrdevicecontrollerstartupparams/ipk.md)
+  The identity protection key (IPK) to use for the controller’s fabric.
 - [var nocSigner: (any MTRKeypair)?](./mtrdevicecontrollerstartupparams/nocsigner.md)
   Keypair used to sign operational certificates.  This is the root CA keypair if not using an intermediate CA, the intermediate CA’s keypair otherwise.
 - [var nodeID: NSNumber?](./mtrdevicecontrollerstartupparams/nodeid-9iwwv.md)
@@ -54,6 +59,7 @@ class MTRDeviceControllerStartupParams
 - [var operationalCertificate: Data?](./mtrdevicecontrollerstartupparams/operationalcertificate.md)
   Operational certificate, in X.509 DER form, to use.
 - [var operationalCertificateIssuer: (any MTROperationalCertificateIssuer)?](./mtrdevicecontrollerstartupparams/operationalcertificateissuer.md)
+  The certificate issuer delegate to use for issuing operational certificates when commissioning devices.
 - [var operationalCertificateIssuerQueue: dispatch_queue_t?](./mtrdevicecontrollerstartupparams/operationalcertificateissuerqueue.md)
   The dispatch queue on which operationalCertificateIssuer should be called. Allowed to be nil if and only if operationalCertificateIssuer is nil.
 - [var operationalKeypair: (any MTRKeypair)?](./mtrdevicecontrollerstartupparams/operationalkeypair.md)

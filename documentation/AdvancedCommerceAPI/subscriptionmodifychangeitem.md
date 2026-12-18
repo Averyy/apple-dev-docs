@@ -24,8 +24,6 @@ object SubscriptionModifyChangeItem
 
 ### Add seats to a multiseat purchase
 
-> ❗ **Important**: Multiseat purchases are only available in the sandbox environment.
-
 To add seats to a subscription item that a customer buys as a multiseat purchase, send a [`SubscriptionModifyInAppRequest`](./subscriptionmodifyinapprequest.md) that meets these conditions:
 
 - The request’s [`effective`](./effective.md) value is `IMMEDIATELY`, because seats you add take effect immediately.
@@ -56,7 +54,7 @@ A change item can’t reduce the number of seats, and it can’t replace the ite
 - `price` (price): The price of the item. Provide either `price` or `seatPriceTiers`.
 - `seatPriceTiers` ([SeatPriceTier]): The volume price tiers for an item that a customer buys as a multiseat purchase, from the most expensive tier to the least expensive. Provide either `price` or `seatPriceTiers`.
 - `taxCode` (taxCode) *(required)*
-- `transactionId` (transactionId)
+- `transactionId` (transactionId): The transaction identifier of the subscription to change. When you provide it, it needs to match the request’s `transactionId`.
 
 ## See Also
 

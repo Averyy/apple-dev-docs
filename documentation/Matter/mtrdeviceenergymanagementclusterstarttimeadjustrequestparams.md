@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Start Time Adjust Request command in the Device Energy Management cluster, which changes when a forecast starts.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+

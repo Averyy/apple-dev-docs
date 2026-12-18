@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Get Group Membership command in the Groups cluster, which retrieves the groups that an endpoint belongs to.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -22,6 +24,10 @@ class MTRGroupsClusterGetGroupMembershipParams
 ```objc
 @interface MTRGroupsClusterGetGroupMembershipParams : NSObject
 ```
+
+## Overview
+
+Pass an instance of this type to the [`getGroupMembership(with:completion:)`](./mtrbaseclustergroups/getgroupmembership%28with,completion%29.md) method.
 
 ## Topics
 

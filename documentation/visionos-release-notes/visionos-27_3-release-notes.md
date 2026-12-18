@@ -36,6 +36,13 @@ The visionOS 27.3 SDK provides support to develop apps for Apple Vision Pro devi
 
   For more information, see [Siri AI Developer Preview](../AppIntents/siri-ai-developer-preview.md). (193355863)
 
+### Spatial Accessories
+
+#### New Features
+
+- Spatial accessory tracking quality improvements. To get these improvements, retrain your accessories and regenerate their reference accessory bundles using macOS 27.3 or later and Xcode 27.3 or later. (195357383)
+- Spatial accessory tracking can now track two accessories at the same time, including two of the same accessory. (195394953)
+
 ### StoreKit Testing in Xcode
 
 #### Resolved Issues
@@ -46,6 +53,8 @@ The visionOS 27.3 SDK provides support to develop apps for Apple Vision Pro devi
 ## See Also
 
 ### visionOS 27
+- [visionOS 27.4 Beta Release Notes](./visionos-27_4-release-notes.md)
+  Update your apps to use new features, and test your apps against API changes.
 - [visionOS 27.2 Release Notes](./visionos-27_2-release-notes.md)
   Update your apps to use new features, and test your apps against API changes.
 - [visionOS 27 Release Notes](./visionos-27-release-notes.md)

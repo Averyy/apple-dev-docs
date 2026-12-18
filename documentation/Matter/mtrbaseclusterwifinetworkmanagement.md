@@ -4,7 +4,7 @@
 **Kind**: class  
 **Role**: Class
 
-Cluster Wi-Fi Network Management
+An interface for retrieving operational information about a managed Wi-Fi network.
 
 **Availability**:
 - iOS 18.4+
@@ -25,10 +25,6 @@ class MTRBaseClusterWiFiNetworkManagement
 @interface MTRBaseClusterWiFiNetworkManagement : MTRGenericBaseCluster
 ```
 
-## Overview
-
-Functionality to retrieve operational information about a managed Wi-Fi network.
-
 ## Topics
 
 ### Initializers
@@ -37,7 +33,7 @@ Functionality to retrieve operational information about a managed Wi-Fi network.
 ### Instance Methods
 - [func networkPassphraseRequest(completion: (MTRWiFiNetworkManagementClusterNetworkPassphraseResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterwifinetworkmanagement/networkpassphraserequest%28completion%29.md)
 - [func networkPassphraseRequest(with: MTRWiFiNetworkManagementClusterNetworkPassphraseRequestParams?, completion: (MTRWiFiNetworkManagementClusterNetworkPassphraseResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterwifinetworkmanagement/networkpassphraserequest%28with,completion%29.md)
-  Command NetworkPassphraseRequest
+  Requests the passphrase or pre-shared key (PSK) for the Wi-Fi network this device provides.
 - [func readAttributeAcceptedCommandList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterwifinetworkmanagement/readattributeacceptedcommandlist%28completion%29.md)
 - [func readAttributeAttributeList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterwifinetworkmanagement/readattributeattributelist%28completion%29.md)
 - [func readAttributeClusterRevision(completion: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusterwifinetworkmanagement/readattributeclusterrevision%28completion%29.md)

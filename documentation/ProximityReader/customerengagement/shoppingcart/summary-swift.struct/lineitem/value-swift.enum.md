@@ -1,6 +1,6 @@
 # CustomerEngagement.ShoppingCart.Summary.LineItem.Value
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Kind**: enum  
 **Role**: Enumeration
 

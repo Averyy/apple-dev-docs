@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Stop App command in the Application Launcher cluster, which stops an app if it’s running.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

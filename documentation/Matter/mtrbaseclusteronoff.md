@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+An interface for switching devices between on and off states.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -23,6 +25,10 @@ class MTRBaseClusterOnOff
 @interface MTRBaseClusterOnOff : MTRGenericBaseCluster
 ```
 
+## Overview
+
+Use this class to read and write the attributes of this cluster and send its commands to one endpoint of a node. Create an instance with [`init(device:endpointID:queue:)`](./mtrbaseclusteronoff/init%28device,endpointid,queue%29.md), passing the [`MTRBaseDevice`](./mtrbasedevice.md) that represents the node, the ID of the endpoint, and the queue on which the framework calls your completion handlers.
+
 ## Topics
 
 ### Initializers
@@ -33,18 +39,23 @@ class MTRBaseClusterOnOff
 - [func off(completion: ((any Error)?) -> Void)](./mtrbaseclusteronoff/off%28completion%29.md)
 - [func off(completionHandler: ((any Error)?) -> Void)](./mtrbaseclusteronoff/off%28completionhandler%29.md)
 - [func off(with: MTROnOffClusterOffParams?, completion: ((any Error)?) -> Void)](./mtrbaseclusteronoff/off%28with,completion%29.md)
+  Turns the device off.
 - [func off(with: MTROnOffClusterOffParams?, completionHandler: ((any Error)?) -> Void)](./mtrbaseclusteronoff/off%28with,completionhandler%29.md)
 - [func offWithEffect(with: MTROnOffClusterOffWithEffectParams, completion: ((any Error)?) -> Void)](./mtrbaseclusteronoff/offwitheffect%28with,completion%29.md)
+  Turns the device off with a fading effect.
 - [func offWithEffect(with: MTROnOffClusterOffWithEffectParams, completionHandler: ((any Error)?) -> Void)](./mtrbaseclusteronoff/offwitheffect%28with,completionhandler%29.md)
 - [func on(completion: ((any Error)?) -> Void)](./mtrbaseclusteronoff/on%28completion%29.md)
 - [func on(completionHandler: ((any Error)?) -> Void)](./mtrbaseclusteronoff/on%28completionhandler%29.md)
 - [func on(with: MTROnOffClusterOnParams?, completion: ((any Error)?) -> Void)](./mtrbaseclusteronoff/on%28with,completion%29.md)
+  Turns the device on.
 - [func on(with: MTROnOffClusterOnParams?, completionHandler: ((any Error)?) -> Void)](./mtrbaseclusteronoff/on%28with,completionhandler%29.md)
 - [func onWithRecallGlobalScene(completion: ((any Error)?) -> Void)](./mtrbaseclusteronoff/onwithrecallglobalscene%28completion%29.md)
 - [func onWithRecallGlobalScene(completionHandler: ((any Error)?) -> Void)](./mtrbaseclusteronoff/onwithrecallglobalscene%28completionhandler%29.md)
 - [func onWithRecallGlobalScene(with: MTROnOffClusterOnWithRecallGlobalSceneParams?, completion: ((any Error)?) -> Void)](./mtrbaseclusteronoff/onwithrecallglobalscene%28with,completion%29.md)
+  Turns the device on and restores the settings from when it last turned off.
 - [func onWithRecallGlobalScene(with: MTROnOffClusterOnWithRecallGlobalSceneParams?, completionHandler: ((any Error)?) -> Void)](./mtrbaseclusteronoff/onwithrecallglobalscene%28with,completionhandler%29.md)
 - [func onWithTimedOff(with: MTROnOffClusterOnWithTimedOffParams, completion: ((any Error)?) -> Void)](./mtrbaseclusteronoff/onwithtimedoff%28with,completion%29.md)
+  Turns the device on for a set length of time.
 - [func onWithTimedOff(with: MTROnOffClusterOnWithTimedOffParams, completionHandler: ((any Error)?) -> Void)](./mtrbaseclusteronoff/onwithtimedoff%28with,completionhandler%29.md)
 - [func readAttributeAcceptedCommandList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusteronoff/readattributeacceptedcommandlist%28completion%29.md)
 - [func readAttributeAcceptedCommandList(completionHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusteronoff/readattributeacceptedcommandlist%28completionhandler%29.md)
@@ -89,6 +100,7 @@ class MTRBaseClusterOnOff
 - [func toggle(completion: ((any Error)?) -> Void)](./mtrbaseclusteronoff/toggle%28completion%29.md)
 - [func toggle(completionHandler: ((any Error)?) -> Void)](./mtrbaseclusteronoff/toggle%28completionhandler%29.md)
 - [func toggle(with: MTROnOffClusterToggleParams?, completion: ((any Error)?) -> Void)](./mtrbaseclusteronoff/toggle%28with,completion%29.md)
+  Switches the device between its on and off states.
 - [func toggle(with: MTROnOffClusterToggleParams?, completionHandler: ((any Error)?) -> Void)](./mtrbaseclusteronoff/toggle%28with,completionhandler%29.md)
 - [func writeAttributeOffWaitTime(withValue: NSNumber, completion: ((any Error)?) -> Void)](./mtrbaseclusteronoff/writeattributeoffwaittime%28withvalue,completion%29.md)
 - [func writeAttributeOffWaitTime(withValue: NSNumber, completionHandler: ((any Error)?) -> Void)](./mtrbaseclusteronoff/writeattributeoffwaittime%28withvalue,completionhandler%29.md)

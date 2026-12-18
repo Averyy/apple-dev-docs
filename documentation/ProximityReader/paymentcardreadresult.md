@@ -1,6 +1,6 @@
 # PaymentCardReadResult
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Kind**: struct  
 **Role**: Structure
 
@@ -71,7 +71,7 @@ For information about how to read a payment card, see [`PaymentCardReaderSession
 
 ## See Also
 
-### Payment requests
+### Requesting payments
 - [struct PaymentCardTransactionRequest](./paymentcardtransactionrequest.md)
   A request for a contactless purchase or refund that includes the purchase amount and currency information.
 - [struct PaymentCardVerificationRequest](./paymentcardverificationrequest.md)

@@ -23,6 +23,7 @@ let ownershipType: Transaction.OwnershipType
 
 ## Mentions
 
+- [Testing a volume purchase in Xcode](../testing-a-volume-purchase-in-xcode.md)
 - [Supporting multiseat purchases in your app](../supporting-multiseat-purchases-in-your-app.md)
 
 ## See Also

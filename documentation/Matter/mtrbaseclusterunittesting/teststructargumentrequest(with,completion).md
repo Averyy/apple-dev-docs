@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Sends a command with a structure argument and receives a response that echoes the argument’s b property.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -26,6 +28,11 @@ func testStructArgumentRequest(with params: MTRUnitTestingClusterTestStructArgum
 ```objc
 - (void) testStructArgumentRequestWithParams:(MTRUnitTestingClusterTestStructArgumentRequestParams *) params completion:(void (^)(MTRUnitTestingClusterBooleanResponseParams *data, NSError *error)) completion;
 ```
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTRUnitTestingClusterTestStructArgumentRequestParams`](../mtrunittestingclusterteststructargumentrequestparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the handler receives a response, an [`MTRUnitTestingClusterBooleanResponseParams`](../mtrunittestingclusterbooleanresponseparams.md) parameter.
 
 
 ---

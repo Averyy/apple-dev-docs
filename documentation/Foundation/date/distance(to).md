@@ -21,6 +21,10 @@ Returns the distance from this date to another date, specified as a time interva
 func distance(to other: Date) -> TimeInterval
 ```
 
+## Mentions
+
+- [Comparing points in time and time spans](../comparing-points-in-time-and-time-spans.md)
+
 ## Return Value
 
 The distance from this date to the other date, as a [`TimeInterval`](../timeinterval.md).

@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+An interface for managing group keys.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -23,6 +25,10 @@ class MTRBaseClusterGroupKeyManagement
 @interface MTRBaseClusterGroupKeyManagement : MTRGenericBaseCluster
 ```
 
+## Overview
+
+Use this class to read and write the attributes of this cluster and send its commands to one endpoint of a node. Create an instance with [`init(device:endpointID:queue:)`](./mtrbaseclustergroupkeymanagement/init%28device,endpointid,queue%29.md), passing the [`MTRBaseDevice`](./mtrbasedevice.md) that represents the node, the ID of the endpoint, and the queue on which the framework calls your completion handlers.
+
 ## Topics
 
 ### Initializers
@@ -31,13 +37,17 @@ class MTRBaseClusterGroupKeyManagement
   For all instance methods (reads, writes, commands) that take a completion, the completion will be called on the provided queue.
 ### Instance Methods
 - [func keySetRead(with: MTRGroupKeyManagementClusterKeySetReadParams, completion: (MTRGroupKeyManagementClusterKeySetReadResponseParams?, (any Error)?) -> Void)](./mtrbaseclustergroupkeymanagement/keysetread%28with,completion%29.md)
+  Lets an administrator read the state of the specified group key set.
 - [func keySetRead(with: MTRGroupKeyManagementClusterKeySetReadParams, completionHandler: (MTRGroupKeyManagementClusterKeySetReadResponseParams?, (any Error)?) -> Void)](./mtrbaseclustergroupkeymanagement/keysetread%28with,completionhandler%29.md)
 - [func keySetReadAllIndices(completion: (MTRGroupKeyManagementClusterKeySetReadAllIndicesResponseParams?, (any Error)?) -> Void)](./mtrbaseclustergroupkeymanagement/keysetreadallindices%28completion%29.md)
 - [func keySetReadAllIndices(with: MTRGroupKeyManagementClusterKeySetReadAllIndicesParams?, completion: (MTRGroupKeyManagementClusterKeySetReadAllIndicesResponseParams?, (any Error)?) -> Void)](./mtrbaseclustergroupkeymanagement/keysetreadallindices%28with,completion%29.md)
+  Lets an administrator query the list of all group key sets associated with the accessing fabric.
 - [func keySetReadAllIndices(with: MTRGroupKeyManagementClusterKeySetReadAllIndicesParams?, completionHandler: (MTRGroupKeyManagementClusterKeySetReadAllIndicesResponseParams?, (any Error)?) -> Void)](./mtrbaseclustergroupkeymanagement/keysetreadallindices%28with,completionhandler%29.md)
 - [func keySetRemove(with: MTRGroupKeyManagementClusterKeySetRemoveParams, completion: ((any Error)?) -> Void)](./mtrbaseclustergroupkeymanagement/keysetremove%28with,completion%29.md)
+  Lets an administrator remove all state of the specified group key set.
 - [func keySetRemove(with: MTRGroupKeyManagementClusterKeySetRemoveParams, completionHandler: ((any Error)?) -> Void)](./mtrbaseclustergroupkeymanagement/keysetremove%28with,completionhandler%29.md)
 - [func keySetWrite(with: MTRGroupKeyManagementClusterKeySetWriteParams, completion: ((any Error)?) -> Void)](./mtrbaseclustergroupkeymanagement/keysetwrite%28with,completion%29.md)
+  Lets an administrator set the state of the specified group key set, including atomically updating the state of all epoch keys.
 - [func keySetWrite(with: MTRGroupKeyManagementClusterKeySetWriteParams, completionHandler: ((any Error)?) -> Void)](./mtrbaseclustergroupkeymanagement/keysetwrite%28with,completionhandler%29.md)
 - [func readAttributeAcceptedCommandList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclustergroupkeymanagement/readattributeacceptedcommandlist%28completion%29.md)
 - [func readAttributeAcceptedCommandList(completionHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclustergroupkeymanagement/readattributeacceptedcommandlist%28completionhandler%29.md)

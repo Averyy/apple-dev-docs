@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Tests a list of structures and reports whether every entry’s b property is true.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -26,6 +28,15 @@ func testListStructArgumentRequest(with params: MTRUnitTestingClusterTestListStr
 ```objc
 - (void) testListStructArgumentRequestWithParams:(MTRUnitTestingClusterTestListStructArgumentRequestParams *) params completion:(void (^)(MTRUnitTestingClusterBooleanResponseParams *data, NSError *error)) completion;
 ```
+
+## Discussion
+
+The command takes an argument that is a list of structures. The response returns `false` if any structure in the list has a `b` property that is `false`; otherwise, `true`, including if the list is empty.
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTRUnitTestingClusterTestListStructArgumentRequestParams`](../mtrunittestingclustertestliststructargumentrequestparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the handler receives a response, an [`MTRUnitTestingClusterBooleanResponseParams`](../mtrunittestingclusterbooleanresponseparams.md) parameter.
 
 
 ---

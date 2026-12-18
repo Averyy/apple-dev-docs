@@ -7,13 +7,13 @@ url: https://ml-explore.github.io/mlx/build/html/python/_autosummary/mlx.core.re
 # mlx.core.real
 
 ```python
-real(a: array, /, *, stream: StreamOrDevice = None) → array
+real(a: scalar | array, /, *, stream: StreamOrDevice = None) → array
 ```
 
 Returns the real part of a complex array.
 
 **Parameters:**
-: **a** ([array](mlx.core.array.md#mlx.core.array)) – Input array.
+: **a** ([array](mlx.core.array.md#mlx.core.array) *or* *scalar*) – Input array or scalar.
 
 **Returns:**
 : The real part of `a`.

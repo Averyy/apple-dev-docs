@@ -4,6 +4,8 @@
 **Kind**: typealias  
 **Role**: Type Alias
 
+A handler that returns a connection to an XPC listener that serves shared device controllers.
+
 **Availability**:
 - iOS 16.0+
 - iPadOS 16.0+

@@ -4,7 +4,7 @@
 **Kind**: class  
 **Role**: Class
 
-Cluster Messages
+An interface for sending messages for a device to present.
 
 **Availability**:
 - iOS 18.4+
@@ -27,7 +27,7 @@ class MTRBaseClusterMessages
 
 ## Overview
 
-This cluster provides an interface for passing messages to be presented by a device.
+Use this class to read the attributes of this cluster and send its commands to one endpoint of a node. Create an instance with [`init(device:endpointID:queue:)`](./mtrbaseclustermessages/init%28device,endpointid,queue%29.md), passing the [`MTRBaseDevice`](./mtrbasedevice.md) that represents the node, the ID of the endpoint, and the queue on which the framework calls your completion handlers.
 
 ## Topics
 
@@ -36,9 +36,9 @@ This cluster provides an interface for passing messages to be presented by a dev
   For all instance methods (reads, writes, commands) that take a completion, the completion will be called on the provided queue.
 ### Instance Methods
 - [func cancelRequest(with: MTRMessagesClusterCancelMessagesRequestParams, completion: ((any Error)?) -> Void)](./mtrbaseclustermessages/cancelrequest%28with,completion%29.md)
-  Command CancelMessagesRequest
+  Cancels the specified messages.
 - [func presentRequest(with: MTRMessagesClusterPresentMessagesRequestParams, completion: ((any Error)?) -> Void)](./mtrbaseclustermessages/presentrequest%28with,completion%29.md)
-  Command PresentMessagesRequest
+  Appends a message to the list of messages the device presents.
 - [func readAttributeAcceptedCommandList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclustermessages/readattributeacceptedcommandlist%28completion%29.md)
 - [func readAttributeActiveMessageIDs(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclustermessages/readattributeactivemessageids%28completion%29.md)
 - [func readAttributeAttributeList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclustermessages/readattributeattributelist%28completion%29.md)

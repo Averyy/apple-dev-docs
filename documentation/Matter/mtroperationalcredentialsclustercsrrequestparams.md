@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the CSR Request command in the Operational Credentials cluster, which requests a certificate signing request.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

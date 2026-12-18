@@ -4,6 +4,8 @@
 **Kind**: typealias  
 **Role**: Type Alias
 
+A handler that an asynchronous callback work queue calls when a work item is ready to run, passing the queue’s context and the retry count.
+
 **Availability**:
 - iOS 16.0+
 - iPadOS 16.0+

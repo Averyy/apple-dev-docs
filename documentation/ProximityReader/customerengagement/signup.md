@@ -1,6 +1,6 @@
 # CustomerEngagement.SignUp
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Kind**: struct  
 **Role**: Structure
 
@@ -43,13 +43,11 @@ You receive a `SignUp` value when [`requestSignup(for:fields:message:emailConsen
 
 ## See Also
 
-### Getting customer information
-- [CustomerEngagement.Address](./address.md)
-  A customer’s address collected during a customer engagement session.
+### Shared customer information structures
 - [CustomerEngagement.CustomerInfo](./customerinfo.md)
   A response structure that describes customer information.
-- [CustomerEngagement.ShoppingCart](./shoppingcart.md)
-  A structure that describes the shopping cart content.
+- [CustomerEngagement.Address](./address.md)
+  A customer’s address collected during a customer engagement session.
 
 
 ---

@@ -4,7 +4,7 @@
 **Kind**: method  
 **Role**: Instance Method
 
-Command SetTemperature
+Sets the target temperature or temperature level.
 
 **Availability**:
 - iOS 18.4+
@@ -29,9 +29,10 @@ func setTemperatureWith(_ params: MTRTemperatureControlClusterSetTemperaturePara
 - (void) setTemperatureWithParams:(MTRTemperatureControlClusterSetTemperatureParams *) params completion:(MTRStatusCompletion) completion;
 ```
 
-## Discussion
+## Parameters
 
-The SetTemperature command SHALL have the following data fields:
+- `params`: The parameters of the command, as an [`MTRTemperatureControlClusterSetTemperatureParams`](../mtrtemperaturecontrolclustersettemperatureparams.md) object. Pass `nil` if the command doesn’t require any properties from the parameter type.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

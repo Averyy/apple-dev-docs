@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+An interface to the Thread network diagnostic metrics that a node provides for diagnosing problems.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -22,6 +24,12 @@ class MTRBaseClusterThreadNetworkDiagnostics
 ```objc
 @interface MTRBaseClusterThreadNetworkDiagnostics : MTRGenericBaseCluster
 ```
+
+## Overview
+
+A node can use these standardized metrics to help a user or an administrative node diagnose potential problems.
+
+Use this class to read the attributes of this cluster and send its commands to one endpoint of a node. Create an instance with [`init(device:endpointID:queue:)`](./mtrbaseclusterthreadnetworkdiagnostics/init%28device,endpointid,queue%29.md), passing the [`MTRBaseDevice`](./mtrbasedevice.md) that represents the node, the ID of the endpoint, and the queue on which the framework calls your completion handlers.
 
 ## Topics
 
@@ -169,6 +177,7 @@ class MTRBaseClusterThreadNetworkDiagnostics
 - [func resetCounts(completion: ((any Error)?) -> Void)](./mtrbaseclusterthreadnetworkdiagnostics/resetcounts%28completion%29.md)
 - [func resetCounts(completionHandler: ((any Error)?) -> Void)](./mtrbaseclusterthreadnetworkdiagnostics/resetcounts%28completionhandler%29.md)
 - [func resetCounts(with: MTRThreadNetworkDiagnosticsClusterResetCountsParams?, completion: ((any Error)?) -> Void)](./mtrbaseclusterthreadnetworkdiagnostics/resetcounts%28with,completion%29.md)
+  Resets the Thread network diagnostic counter attributes to zero.
 - [func resetCounts(with: MTRThreadNetworkDiagnosticsClusterResetCountsParams?, completionHandler: ((any Error)?) -> Void)](./mtrbaseclusterthreadnetworkdiagnostics/resetcounts%28with,completionhandler%29.md)
 - [func subscribeAttributeAcceptedCommandList(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterthreadnetworkdiagnostics/subscribeattributeacceptedcommandlist%28with,subscriptionestablished,reporthandler%29.md)
 - [func subscribeAttributeAcceptedCommandList(withMinInterval: NSNumber, maxInterval: NSNumber, params: MTRSubscribeParams?, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterthreadnetworkdiagnostics/subscribeattributeacceptedcommandlist%28withmininterval,maxinterval,params,subscriptionestablished,reporthandler%29.md)

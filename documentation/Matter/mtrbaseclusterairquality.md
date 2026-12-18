@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+An interface to air quality classification using distinct levels with human-readable labels.
+
 **Availability**:
 - iOS 17.6+
 - iPadOS 17.6+
@@ -22,6 +24,10 @@ class MTRBaseClusterAirQuality
 ```objc
 @interface MTRBaseClusterAirQuality : MTRGenericBaseCluster
 ```
+
+## Overview
+
+Use this class to read the attributes of this cluster on one endpoint of a node. Create an instance with [`init(device:endpointID:queue:)`](./mtrbaseclusterairquality/init%28device,endpointid,queue%29.md), passing the [`MTRBaseDevice`](./mtrbasedevice.md) that represents the node, the ID of the endpoint, and the queue on which the framework calls your completion handlers.
 
 ## Topics
 

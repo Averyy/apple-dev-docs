@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Test Add Arguments command in the Unit Testing cluster, which sends two integers for the server to add.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+

@@ -23,13 +23,19 @@ func purchase(options: Set<Product.PurchaseOption> = []) async throws -> Product
 
 ## Mentions
 
+- [Merchandising subscription bundles in your app](../merchandising-bundles.md)
 - [Testing Ask to Buy in the sandbox environment](../testing-ask-to-buy-in-the-sandbox-environment.md)
+- [Merchandising subscription suites in your app](../merchandising-suites.md)
 - [Supporting promoted Apple In-App Purchases in your app](../supporting-promoted-in-app-purchases-in-your-app.md)
+- [Testing an interrupted purchase in Xcode](../testing-an-interrupted-purchase-in-xcode.md)
+- [Testing Apple In-App Purchases with StoreKit Testing in Xcode](../testing-in-app-purchases-with-storekit-testing-in-xcode.md)
 - [Managing the life cycle of multiseat subscriptions](../managing-the-life-cycle-of-multiseat-subscriptions.md)
 - [Merchandising win-back offers in your app](../merchandising-win-back-offers-in-your-app.md)
 - [Sending Advanced Commerce API requests from your app](../sending-advanced-commerce-api-requests-from-your-app.md)
 - [Supporting multiseat purchases in your app](../supporting-multiseat-purchases-in-your-app.md)
 - [Supporting win-back offers in your app](../supporting-win-back-offers-in-your-app.md)
+- [Testing a promotional offer in Xcode](../testing-a-promotional-offer-in-xcode.md)
+- [Testing a subscription bundle or suite in Xcode](../testing-a-subscription-bundle-or-suite-in-xcode.md)
 
 ## Return Value
 

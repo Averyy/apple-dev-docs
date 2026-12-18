@@ -4,7 +4,7 @@
 **Kind**: method  
 **Role**: Instance Method
 
-Command Disable
+Disables charging and discharging.
 
 **Availability**:
 - iOS 18.4+
@@ -29,9 +29,10 @@ func disable(with params: MTREnergyEVSEClusterDisableParams?) async throws
 - (void) disableWithParams:(MTREnergyEVSEClusterDisableParams *) params completion:(MTRStatusCompletion) completion;
 ```
 
-## Discussion
+## Parameters
 
-Allows a client to disable the EVSE from charging and discharging.
+- `params`: The parameters of the command, as an [`MTREnergyEVSEClusterDisableParams`](../mtrenergyevseclusterdisableparams.md) object. Pass `nil` if the command doesn’t require any properties from the parameter type.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

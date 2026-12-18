@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Change To Mode command in the Robotic Vacuum Cleaner (RVC) Run Mode cluster, which changes the run mode.
+
 **Availability**:
 - iOS 17.4+
 - iPadOS 17.4+

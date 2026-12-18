@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Adds or updates a Wi-Fi network configuration.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -26,6 +28,11 @@ func addOrUpdateWiFiNetwork(with params: MTRNetworkCommissioningClusterAddOrUpda
 ```objc
 - (void) addOrUpdateWiFiNetworkWithParams:(MTRNetworkCommissioningClusterAddOrUpdateWiFiNetworkParams *) params completion:(void (^)(MTRNetworkCommissioningClusterNetworkConfigResponseParams *data, NSError *error)) completion;
 ```
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTRNetworkCommissioningClusterAddOrUpdateWiFiNetworkParams`](../mtrnetworkcommissioningclusteraddorupdatewifinetworkparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the handler receives a response, an [`MTRNetworkCommissioningClusterNetworkConfigResponseParams`](../mtrnetworkcommissioningclusternetworkconfigresponseparams.md) parameter.
 
 
 ---

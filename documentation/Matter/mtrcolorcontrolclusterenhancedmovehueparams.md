@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Enhanced Move Hue command in the Color Control cluster, which starts a continuous transition from a light’s current hue.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

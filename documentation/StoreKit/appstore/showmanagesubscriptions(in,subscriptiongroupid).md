@@ -23,7 +23,10 @@ static func showManageSubscriptions(in scene: UIWindowScene, subscriptionGroupID
 
 - [Supporting multiseat purchases in your app](../supporting-multiseat-purchases-in-your-app.md)
 - [Choosing a StoreKit API for Apple In-App Purchases](../choosing-a-storekit-api-for-in-app-purchases.md)
+- [Merchandising subscription bundles in your app](../merchandising-bundles.md)
+- [Merchandising subscription suites in your app](../merchandising-suites.md)
 - [Supporting monthly subscriptions with a 12-month commitment](../supporting-monthly-subscriptions-with-a-12-month-commitment.md)
+- [Testing the manage subscriptions sheet in Xcode](../testing-managing-subscriptions-in-xcode.md)
 
 ## Discussion
 

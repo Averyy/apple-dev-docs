@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Renames the input at a specified index.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -26,6 +28,11 @@ func renameInput(with params: MTRMediaInputClusterRenameInputParams) async throw
 ```objc
 - (void) renameInputWithParams:(MTRMediaInputClusterRenameInputParams *) params completion:(MTRStatusCompletion) completion;
 ```
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTRMediaInputClusterRenameInputParams`](../mtrmediainputclusterrenameinputparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

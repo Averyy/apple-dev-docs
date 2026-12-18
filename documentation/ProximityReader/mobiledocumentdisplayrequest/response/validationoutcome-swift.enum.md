@@ -1,6 +1,6 @@
 # MobileDocumentDisplayRequest.Response.ValidationOutcome
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Kind**: enum  
 **Role**: Enumeration
 

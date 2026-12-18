@@ -1,6 +1,6 @@
 # StoreAndForwardPaymentCardReaderSession
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Kind**: class  
 **Role**: Class
 
@@ -41,15 +41,19 @@ Maintain a strong reference to a session object for the duration of the card-rea
 
 ## See Also
 
-### Store and Forward mode
+### Accepting payments offline
+- [func prepareStoreAndForward() async throws -> StoreAndForwardPaymentCardReaderSession](./paymentcardreader/preparestoreandforward%28%29.md)
+  Configures the pipeline for reading payment or loyalty cards in Store and Forward mode.
+- [struct PaymentCardReaderStore](./paymentcardreaderstore.md)
+  A structure that manages the store that contains all the Store and Forward reads.
 - [struct StoreAndForwardBatch](./storeandforwardbatch.md)
   A structure that stores the data to send to the payment service provider to process.
+- [StoreAndForwardBatch.StoredPaymentCardReadResult](./storeandforwardbatch/storedpaymentcardreadresult.md)
+  A result structure that represents each payment the framework read using a Store and Forward session.
 - [struct StoreAndForwardBatchDeletionToken](./storeandforwardbatchdeletiontoken.md)
   A secure token that you use to delete a Store and Forward batch.
 - [struct StoreAndForwardStatus](./storeandforwardstatus.md)
   A structure that describes the Store and Forward session status.
-- [struct PaymentCardReaderStore](./paymentcardreaderstore.md)
-  A structure that manages the store that contains all the Store and Forward reads.
 
 
 ---

@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The response that the Get Week Day Schedule command in the Door Lock cluster returns, which carries a user’s weekly repeating schedule.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -27,6 +29,7 @@ class MTRDoorLockClusterGetWeekDayScheduleResponseParams
 
 ### Initializers
 - [init(responseValue: [String : Any]) throws](./mtrdoorlockclustergetweekdayscheduleresponseparams/init%28responsevalue%29.md)
+  Creates an instance from a response-value dictionary.
 ### Instance Properties
 - [var daysMask: NSNumber?](./mtrdoorlockclustergetweekdayscheduleresponseparams/daysmask.md)
 - [var endHour: NSNumber?](./mtrdoorlockclustergetweekdayscheduleresponseparams/endhour.md)

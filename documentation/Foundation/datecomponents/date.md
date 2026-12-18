@@ -21,6 +21,10 @@ The date calculated from the current components using the stored calendar.
 var date: Date? { get }
 ```
 
+## Mentions
+
+- [Using calendars and date components](../using-calendars-and-date-components.md)
+
 ## See Also
 
 ### Validating a Date

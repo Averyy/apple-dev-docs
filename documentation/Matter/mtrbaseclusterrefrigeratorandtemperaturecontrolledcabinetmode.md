@@ -4,7 +4,7 @@
 **Kind**: class  
 **Role**: Class
 
-Cluster Refrigerator And Temperature Controlled Cabinet Mode
+An interface for selecting a refrigerator or temperature-controlled cabinet mode from a list of supported options.
 
 **Availability**:
 - iOS 18.4+
@@ -25,10 +25,6 @@ class MTRBaseClusterRefrigeratorAndTemperatureControlledCabinetMode
 @interface MTRBaseClusterRefrigeratorAndTemperatureControlledCabinetMode : MTRGenericBaseCluster
 ```
 
-## Overview
-
-Attributes and commands for selecting a mode from a list of supported options.
-
 ## Topics
 
 ### Initializers
@@ -36,7 +32,7 @@ Attributes and commands for selecting a mode from a list of supported options.
   For all instance methods (reads, writes, commands) that take a completion, the completion will be called on the provided queue.
 ### Instance Methods
 - [func changeToMode(with: MTRRefrigeratorAndTemperatureControlledCabinetModeClusterChangeToModeParams, completion: (MTRRefrigeratorAndTemperatureControlledCabinetModeClusterChangeToModeResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterrefrigeratorandtemperaturecontrolledcabinetmode/changetomode%28with,completion%29.md)
-  Command ChangeToMode
+  Changes the refrigerator or temperature-controlled cabinet to a different mode.
 - [func readAttributeAcceptedCommandList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterrefrigeratorandtemperaturecontrolledcabinetmode/readattributeacceptedcommandlist%28completion%29.md)
 - [func readAttributeAttributeList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterrefrigeratorandtemperaturecontrolledcabinetmode/readattributeattributelist%28completion%29.md)
 - [func readAttributeClusterRevision(completion: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusterrefrigeratorandtemperaturecontrolledcabinetmode/readattributeclusterrevision%28completion%29.md)

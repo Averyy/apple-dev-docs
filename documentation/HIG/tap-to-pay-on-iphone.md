@@ -19,7 +19,7 @@ When you support Tap to Pay on iPhone in your iOS payment app, you help merchant
 
 > **Note:** Tap to Pay on iPhone works alongside your existing payment-acceptance hardware and accessories.
 
-Before you can integrate Tap to Pay on iPhone into your iOS app, you need to work with a supported payment service provider (PSP), request the Tap to Pay on iPhone entitlement, and use [ProximityReader](../ProximityReader/ProximityReader.md) APIs, either through the PSP’s SDK or by adopting the framework. For high-level guidance — including marketing recommendations for letting people know about your app’s new capabilities — see [Tap to Pay on iPhone](https://developer.apple.com/tap-to-pay/); for developer guidance, see [Setting up Tap to Pay on iPhone](../ProximityReader/setting-up-the-entitlement-for-tap-to-pay-on-iphone.md).
+Before you can integrate Tap to Pay on iPhone into your iOS app, you need to work with a supported payment service provider (PSP), request the Tap to Pay on iPhone entitlement, and use [Proximity Reader](../ProximityReader/ProximityReader.md) APIs, either through the PSP’s SDK or by adopting the framework. For high-level guidance — including marketing recommendations for letting people know about your app’s new capabilities — see [Tap to Pay on iPhone](https://developer.apple.com/tap-to-pay/); for developer guidance, see [Setting up Tap to Pay on iPhone](../ProximityReader/setting-up-the-entitlement-for-tap-to-pay-on-iphone.md).
 
 > **Note:** If your PSP offers an SDK that supplies user interfaces for experiences like showing a tap result, see the documentation the PSP provides.
 

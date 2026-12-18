@@ -4,7 +4,7 @@
 **Kind**: class  
 **Role**: Class
 
-Cluster Water Heater Management
+An interface for controlling the operation of a hot water heating appliance to support energy management.
 
 **Availability**:
 - iOS 18.4+
@@ -25,10 +25,6 @@ class MTRBaseClusterWaterHeaterManagement
 @interface MTRBaseClusterWaterHeaterManagement : MTRGenericBaseCluster
 ```
 
-## Overview
-
-This cluster is used to allow clients to control the operation of a hot water heating appliance so that it can be used with energy management.
-
 ## Topics
 
 ### Initializers
@@ -36,10 +32,10 @@ This cluster is used to allow clients to control the operation of a hot water he
   For all instance methods (reads, writes, commands) that take a completion, the completion will be called on the provided queue.
 ### Instance Methods
 - [func boost(with: MTRWaterHeaterManagementClusterBoostParams, completion: ((any Error)?) -> Void)](./mtrbaseclusterwaterheatermanagement/boost%28with,completion%29.md)
-  Command Boost
+  Requests that the water heater enter a boost state.
 - [func cancelBoost(completion: ((any Error)?) -> Void)](./mtrbaseclusterwaterheatermanagement/cancelboost%28completion%29.md)
 - [func cancelBoost(with: MTRWaterHeaterManagementClusterCancelBoostParams?, completion: ((any Error)?) -> Void)](./mtrbaseclusterwaterheatermanagement/cancelboost%28with,completion%29.md)
-  Command CancelBoost
+  Cancels an ongoing boost operation.
 - [func readAttributeAcceptedCommandList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterwaterheatermanagement/readattributeacceptedcommandlist%28completion%29.md)
 - [func readAttributeAttributeList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterwaterheatermanagement/readattributeattributelist%28completion%29.md)
 - [func readAttributeBoostState(completion: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusterwaterheatermanagement/readattributebooststate%28completion%29.md)

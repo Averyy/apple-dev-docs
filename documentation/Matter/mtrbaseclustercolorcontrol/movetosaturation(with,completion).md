@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Sets the saturation of the device.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -26,6 +28,15 @@ func moveToSaturation(with params: MTRColorControlClusterMoveToSaturationParams)
 ```objc
 - (void) moveToSaturationWithParams:(MTRColorControlClusterMoveToSaturationParams *) params completion:(MTRStatusCompletion) completion;
 ```
+
+## Discussion
+
+The command moves the saturation to a target value over a transition time.
+
+## Parameters
+
+- `params`: An [`MTRColorControlClusterMoveToSaturationParams`](../mtrcolorcontrolclustermovetosaturationparams.md) object that contains the command’s parameters, including the target saturation and the transition time.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

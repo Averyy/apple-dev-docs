@@ -29,8 +29,10 @@ Safari 27.1 is available for iOS 27.1.
 ## See Also
 
 ### Version 27
+- [Safari 27.4 Beta Release Notes](./safari-27_4-release-notes.md)
+  Released December 15, 2026 — 27.4 beta (20626.2.3)
 - [Safari 27.3 Release Notes](./safari-27_3-release-notes.md)
-  Released December 14, 2026 — 27.3 (20626.1.29)
+  Released December 14, 2026 — 27.3 (20626.1.17)
 - [Safari 27.2 Release Notes](./safari-27_2-release-notes.md)
   Released October 26, 2026 — 27.2 (20625.2.8)
 - [Safari 27 Release Notes](./safari-27-release-notes.md)

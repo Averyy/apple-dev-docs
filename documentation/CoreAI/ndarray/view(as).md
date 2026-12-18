@@ -21,6 +21,10 @@ Returns a read-only, typed view of this array’s elements.
 func view<T>(as type: T.Type = T.self) -> NDArray.View<T> where T : BitwiseCopyable
 ```
 
+## Mentions
+
+- [Accessing multidimensional array data](../accessing-multidimensional-array-data.md)
+
 ## Return Value
 
 A read-only view of the array’s elements.

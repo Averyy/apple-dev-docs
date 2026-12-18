@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+An interface for controlling the input selector on a media device such as a TV.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -23,6 +25,10 @@ class MTRBaseClusterMediaInput
 @interface MTRBaseClusterMediaInput : MTRGenericBaseCluster
 ```
 
+## Overview
+
+Use this class to read the attributes of this cluster and send its commands to one endpoint of a node. Create an instance with [`init(device:endpointID:queue:)`](./mtrbaseclustermediainput/init%28device,endpointid,queue%29.md), passing the [`MTRBaseDevice`](./mtrbasedevice.md) that represents the node, the ID of the endpoint, and the queue on which the framework calls your completion handlers.
+
 ## Topics
 
 ### Initializers
@@ -33,6 +39,7 @@ class MTRBaseClusterMediaInput
 - [func hideStatus(completion: ((any Error)?) -> Void)](./mtrbaseclustermediainput/hidestatus%28completion%29.md)
 - [func hideStatus(completionHandler: ((any Error)?) -> Void)](./mtrbaseclustermediainput/hidestatus%28completionhandler%29.md)
 - [func hideStatus(with: MTRMediaInputClusterHideInputStatusParams?, completion: ((any Error)?) -> Void)](./mtrbaseclustermediainput/hidestatus%28with,completion%29.md)
+  Hides the input list from the screen.
 - [func hideStatus(with: MTRMediaInputClusterHideInputStatusParams?, completionHandler: ((any Error)?) -> Void)](./mtrbaseclustermediainput/hidestatus%28with,completionhandler%29.md)
 - [func readAttributeAcceptedCommandList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclustermediainput/readattributeacceptedcommandlist%28completion%29.md)
 - [func readAttributeAcceptedCommandList(completionHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclustermediainput/readattributeacceptedcommandlist%28completionhandler%29.md)
@@ -49,12 +56,15 @@ class MTRBaseClusterMediaInput
 - [func readAttributeInputList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclustermediainput/readattributeinputlist%28completion%29.md)
 - [func readAttributeInputList(completionHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclustermediainput/readattributeinputlist%28completionhandler%29.md)
 - [func renameInput(with: MTRMediaInputClusterRenameInputParams, completion: ((any Error)?) -> Void)](./mtrbaseclustermediainput/renameinput%28with,completion%29.md)
+  Renames the input at a specified index.
 - [func renameInput(with: MTRMediaInputClusterRenameInputParams, completionHandler: ((any Error)?) -> Void)](./mtrbaseclustermediainput/renameinput%28with,completionhandler%29.md)
 - [func select(with: MTRMediaInputClusterSelectInputParams, completion: ((any Error)?) -> Void)](./mtrbaseclustermediainput/select%28with,completion%29.md)
+  Changes the device’s media input to the one at a specified index.
 - [func select(with: MTRMediaInputClusterSelectInputParams, completionHandler: ((any Error)?) -> Void)](./mtrbaseclustermediainput/select%28with,completionhandler%29.md)
 - [func showStatus(completion: ((any Error)?) -> Void)](./mtrbaseclustermediainput/showstatus%28completion%29.md)
 - [func showStatus(completionHandler: ((any Error)?) -> Void)](./mtrbaseclustermediainput/showstatus%28completionhandler%29.md)
 - [func showStatus(with: MTRMediaInputClusterShowInputStatusParams?, completion: ((any Error)?) -> Void)](./mtrbaseclustermediainput/showstatus%28with,completion%29.md)
+  Displays the active status of the input list on screen.
 - [func showStatus(with: MTRMediaInputClusterShowInputStatusParams?, completionHandler: ((any Error)?) -> Void)](./mtrbaseclustermediainput/showstatus%28with,completionhandler%29.md)
 - [func subscribeAttributeAcceptedCommandList(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclustermediainput/subscribeattributeacceptedcommandlist%28with,subscriptionestablished,reporthandler%29.md)
 - [func subscribeAttributeAcceptedCommandList(withMinInterval: NSNumber, maxInterval: NSNumber, params: MTRSubscribeParams?, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclustermediainput/subscribeattributeacceptedcommandlist%28withmininterval,maxinterval,params,subscriptionestablished,reporthandler%29.md)

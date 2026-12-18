@@ -1,6 +1,6 @@
 # PaymentCardTransactionRequest.TransactionAmountDescription.installment(_:amount:payments:)
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Kind**: case  
 **Role**: Case
 

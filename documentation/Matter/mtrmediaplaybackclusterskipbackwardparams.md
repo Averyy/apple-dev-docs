@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Skip Backward command in the Media Playback cluster, which skips backward in the media by a set amount of time.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -22,6 +24,10 @@ class MTRMediaPlaybackClusterSkipBackwardParams
 ```objc
 @interface MTRMediaPlaybackClusterSkipBackwardParams : NSObject
 ```
+
+## Overview
+
+Pass an instance of this type to the [`skipBackward(with:completion:)`](./mtrbaseclustermediaplayback/skipbackward%28with,completion%29.md) method.
 
 ## Topics
 

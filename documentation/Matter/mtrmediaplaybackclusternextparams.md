@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Next command in the Media Playback cluster, which typically moves to the next media item.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -22,6 +24,10 @@ class MTRMediaPlaybackClusterNextParams
 ```objc
 @interface MTRMediaPlaybackClusterNextParams : NSObject
 ```
+
+## Overview
+
+Pass an instance of this type to the [`next(with:completion:)`](./mtrbaseclustermediaplayback/next%28with,completion%29.md) method.
 
 ## Topics
 

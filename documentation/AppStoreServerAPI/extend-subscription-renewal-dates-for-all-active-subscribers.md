@@ -23,6 +23,8 @@ To call this endpoint, provide the subscription product identifier that experien
 
 A successful response with an `HTTP 200` status code contains the [`MassExtendRenewalDateResponse`](./massextendrenewaldateresponse.md) object, which includes the same unique `requestIdentifier` you provide in the request. This endpoint is an asynchronous request. A successful response indicates that the App Store server is processing the request. Status codes other than `HTTP 200` indicate that the request failed.
 
+Renewal date extensions aren’t available for a subscription bundle or suite that a customer purchases. The App Store skips them when it processes your request.
+
 > **Note**:  After the subscription renewal extension goes into effect, there’s no way to reverse it. The extension period doesn’t count toward the one year of paid service when the App Store calculates the developer’s commission rate.
 
 After a successful renewal date extension, Apple sends an email to notify the customer of their updated subscription renewal date.

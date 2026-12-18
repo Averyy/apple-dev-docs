@@ -36,6 +36,11 @@ if let index = numbers.firstIndex(of: 30) {
 
 If the collection is empty, `endIndex` is equal to `startIndex`.
 
+## Default Implementations
+
+### CxxRandomAccessCollection Implementations
+- [var endIndex: Int](../../Cxx/cxxrandomaccesscollection/endindex.md)
+
 ## See Also
 
 ### Manipulating Indices

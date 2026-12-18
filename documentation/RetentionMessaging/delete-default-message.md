@@ -11,6 +11,7 @@ Deletes a default message for a product in a locale.
 
 ## Mentions
 
+- [Retention Messaging API changelog](./retention-messaging-changelog.md)
 - [Identifying rate limits](./identifying-rate-limits.md)
 
 ## Discussion
@@ -18,6 +19,8 @@ Deletes a default message for a product in a locale.
 Call this endpoint to delete a default message configuration. After a successful deletion, `productId` in `locale` has no default message.
 
 This endpoint is idempotent. If the product has no configured default message for the locale, the endpoint still responds with a `200` status code.
+
+> **Note**: If the `productId` is for a subscription bundle or suite, the request fails with a [`ForbiddenAppNotBundlePrincipalAppError`](./forbiddenappnotbundleprincipalapperror.md) if the requesting app isn’t the principal app, or if there’s no configured principal app.
 
 ## Endpoint
 
@@ -28,13 +31,14 @@ This endpoint is idempotent. If the product has no configured default message fo
 ### Path Parameters
 
 - `locale` (locale) *(required)*: The locale of the default message configuration.
-- `productId` (productId) *(required)*: The product ID of the default message configuration.
+- `productId` (productId) *(required)*: The product ID of the default message configuration. The product can also be a subscription bundle or suite.
 
 ## Responses
 
 - `200` OK: Request succeeded.
 - `400` Bad Request (`(InvalidProductIdError | InvalidLocaleError)`, `application/json`): The request is invalid and unacceptable.
 - `401` Unauthorized: The JSON Web Token (JWT) in the authorization header is invalid. For more information, see [Generating JSON Web Tokens for API requests](../AppStoreServerAPI/generating-json-web-tokens-for-api-requests.md).
+- `403` Forbidden (`ForbiddenAppNotBundlePrincipalAppError`, `application/json`): The requesting app isn’t the principal app of the subscription bundle or suite.
 - `429` (`RateLimitExceededError`, `application/json`): The request exceeded the rate limit. For more information, see [Identifying rate limits](./identifying-rate-limits.md).
 - `500` Internal Server Error (`GeneralInternalError`, `application/json`): Server error. Try again later.
 

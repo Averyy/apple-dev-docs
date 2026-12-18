@@ -35,6 +35,10 @@ object JWSTransactionDecodedPayload
 - `appAccountToken` (appAccountToken): A UUID you create at the time of purchase that associates the transaction with a customer on your own service. If your app doesn’t provide an `appAccountToken`, this field is omitted. For more information, see [`appAccountToken(_:)`](../StoreKit/product/purchaseoption/appaccounttoken%28_%29.md).
 - `appTransactionId` (appTransactionId): The unique identifier of the app download transaction.
 - `bundleId` (bundleId): The bundle identifier of the app.
+- `bundleOriginalTransactionId` (bundleOriginalTransactionId): The transaction identifier of the original purchase of the bundle that includes this product.
+- `bundleProductId` (bundleProductId): The product identifier of the bundle that includes this product.
+- `bundleSubscriptionGroupIdentifier` (bundleSubscriptionGroupIdentifier): The subscription group identifier of the bundle that includes this product.
+- `bundleTransactionId` (bundleTransactionId): The unique identifier of the transaction for the bundle that includes this product.
 - `billingPlanType` (billingPlanType): The billing plan of the subscription purchase, either billed up front or billed monthly with a 12-month commitment.
 - `currency` (currency): The three-letter ISO 4217 currency code associated with the `price` parameter. This value is present only if `price` is present.
 - `commitmentInfo` (TransactionCommitmentInfo): Information about the commitment, such as the current billing period and when the commitment expires, for a monthly subscription with a 12-month commitment.
@@ -49,7 +53,7 @@ object JWSTransactionDecodedPayload
 - `offerType` (offerType): A value that represents the type of offer on an In-App Purchase.
 - `originalPurchaseDate` (originalPurchaseDate): The UNIX time, in milliseconds, that represents the purchase date of the original transaction identifier.
 - `originalTransactionId` (originalTransactionId): The transaction identifier of the original purchase.
-- `previousOriginalTransactionId` (previousOriginalTransactionId): The subscription’s original transaction identifier, before you migrated the subscription.
+- `previousOriginalTransactionId` (previousOriginalTransactionId): The original transaction identifier of the subscription that this subscription replaces.
 - `price` (price): An integer value that represents the price multiplied by 1000 of the in-app purchase or subscription offer you configured in App Store Connect and that the system records at the time of the purchase. For more information, see `price`. The `currency` parameter indicates the currency of this price.
 - `productId` (productId): The product identifier of the in-app purchase.
 - `purchaseDate` (purchaseDate): The UNIX time, in milliseconds, that the App Store charged the user’s account for a purchase, restored product, subscription, or subscription renewal after a lapse.
@@ -58,7 +62,7 @@ object JWSTransactionDecodedPayload
 - `revocationPercentage` (revocationPercentage): The percentage, in milliunits, of the transaction that the App Store has refunded or revoked.
 
   **Minimum**: `0`; **Maximum**: `100000`
-- `revocationReason` (revocationReason): The reason that the App Store refunded the transaction or revoked it from Family Sharing.
+- `revocationReason` (revocationReason): The reason for a revoked transaction.
 - `revocationType` (revocationType): The type of the refund or revocation that applies to the transaction.
 - `signedDate` (signedDate): The UNIX time, in milliseconds, that the App Store signed the JSON Web Signature (JWS) data.
 - `storefront` (storefront): The three-letter code that represents the country or region associated with the App Store storefront for the purchase.

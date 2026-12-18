@@ -24,6 +24,7 @@ struct NDArray
 ## Mentions
 
 - [Integrating on-device AI models in your app with Core AI](./integrating-on-device-ai-models-in-your-app-with-core-ai.md)
+- [Accessing multidimensional array data](./accessing-multidimensional-array-data.md)
 
 ## Overview
 
@@ -90,6 +91,8 @@ An `NDArray` stores data in a layout defined by its [`shape`](./ndarray/shape.md
 ## See Also
 
 ### Multidimensional arrays
+- [Accessing multidimensional array data](./accessing-multidimensional-array-data.md)
+  Read and write model inputs and outputs through views that match your memory layout.
 - [struct NDArrayDescriptor](./ndarraydescriptor.md)
   A description of an array’s shape, scalar type, and memory layout expectations.
 

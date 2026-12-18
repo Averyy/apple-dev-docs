@@ -21,6 +21,11 @@ The localized description of the product.
 let description: String
 ```
 
+## Mentions
+
+- [Merchandising subscription suites in your app](../merchandising-suites.md)
+- [Merchandising subscription bundles in your app](../merchandising-bundles.md)
+
 ## Discussion
 
 The storefront of the device determines the language of the [`description`](./description.md), not the preferred language set on the device. For more information, see [`Storefront`](../storefront.md).

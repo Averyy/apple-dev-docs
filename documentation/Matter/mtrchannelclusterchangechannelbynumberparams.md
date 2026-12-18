@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Change Channel By Number command in the Channel cluster, which changes to the channel with a major and minor number.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Creates subscribe parameters with placeholder intervals for backward compatibility.
+
 **Availability**:
 - iOS 16.1+ - Deprecated in 16.4
 - iPadOS 16.1+ - Deprecated in 16.4
@@ -18,6 +20,10 @@
 ```objc
 - (instancetype) init;
 ```
+
+## Discussion
+
+The `init` and `new` methods exist for now, for backward compatibility, and initialize with `minInterval` set to 1 and `maxInterval` set to 0, which does not work on its own. If you create `MTRSubscribeParams` through `init`, use only the (deprecated) APIs that take a separate `minInterval` and `maxInterval`.
 
 
 ---

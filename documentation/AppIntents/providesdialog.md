@@ -21,6 +21,10 @@ The result of performing an action that delivers a dialog back to the initiator 
 protocol ProvidesDialog : IntentResult where Self.Dialog == IntentDialog
 ```
 
+## Mentions
+
+- [Returning results and dialogues from an app intent](./returning-results-and-dialogues-from-an-app-intent.md)
+
 ## Relationships
 
 ### Inherits From
@@ -33,6 +37,8 @@ protocol ProvidesDialog : IntentResult where Self.Dialog == IntentDialog
 ## See Also
 
 ### Results
+- [Returning results and dialogues from an app intent](./returning-results-and-dialogues-from-an-app-intent.md)
+  Provide a result that tells people what your app intent did and shares its output with other actions.
 - [protocol IntentResult](./intentresult.md)
   A type that contains the result of performing an action, and includes optional information to deliver back to the initiator.
 - [struct IntentDialog](./intentdialog.md)

@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Reset command in the Dishwasher Alarm cluster, which resets active and latched alarms.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+

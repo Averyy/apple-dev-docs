@@ -186,6 +186,8 @@ Clearing the purchase history for Sandbox Apple Accounts with a high number of p
 ### Apple In-App Purchase Testing
 - [Testing at all stages of development with Xcode and the sandbox](./testing-at-all-stages-of-development-with-xcode-and-the-sandbox.md)
   Verify your implementation of Apple In-App Purchases by testing your code throughout its development.
+- [Testing Apple In-App Purchases with StoreKit Testing in Xcode](./testing-in-app-purchases-with-storekit-testing-in-xcode.md)
+  Verify your implementation of Apple In-App Purchases against product data you configure locally and transactions that Xcode signs.
 - [Testing refund requests](./testing-refund-requests.md)
   Test your app’s implementation of refund requests, and your app’s and server’s handling of approved and declined refunds.
 - [Testing win-back offers in Xcode](./testing-win-back-offers-in-xcode.md)

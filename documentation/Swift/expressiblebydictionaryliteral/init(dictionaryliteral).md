@@ -22,6 +22,12 @@ Creates an instance initialized with the given key-value pairs.
 init(dictionaryLiteral elements: (Self.Key, Self.Value)...)
 ```
 
+## Default Implementations
+
+### CxxDictionary Implementations
+- [init(dictionaryLiteral: (Self.Key, Self.Value)...)](../../Cxx/cxxdictionary/init%28dictionaryliteral%29.md)
+  Creates an instance initialized with the given key-value pairs.
+
 
 ---
 

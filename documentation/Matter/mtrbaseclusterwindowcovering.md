@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+An interface for controlling and adjusting automatic window coverings.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -23,6 +25,10 @@ class MTRBaseClusterWindowCovering
 @interface MTRBaseClusterWindowCovering : MTRGenericBaseCluster
 ```
 
+## Overview
+
+Use this class to read and write the attributes of this cluster and send its commands to one endpoint of a node. Create an instance with [`init(device:endpointID:queue:)`](./mtrbaseclusterwindowcovering/init%28device,endpointid,queue%29.md), passing the [`MTRBaseDevice`](./mtrbasedevice.md) that represents the node, the ID of the endpoint, and the queue on which the framework calls your completion handlers.
+
 ## Topics
 
 ### Initializers
@@ -33,14 +39,19 @@ class MTRBaseClusterWindowCovering
 - [func downOrClose(completion: ((any Error)?) -> Void)](./mtrbaseclusterwindowcovering/downorclose%28completion%29.md)
 - [func downOrClose(completionHandler: ((any Error)?) -> Void)](./mtrbaseclusterwindowcovering/downorclose%28completionhandler%29.md)
 - [func downOrClose(with: MTRWindowCoveringClusterDownOrCloseParams?, completion: ((any Error)?) -> Void)](./mtrbaseclusterwindowcovering/downorclose%28with,completion%29.md)
+  Closes the covering to its fully closed position.
 - [func downOrClose(with: MTRWindowCoveringClusterDownOrCloseParams?, completionHandler: ((any Error)?) -> Void)](./mtrbaseclusterwindowcovering/downorclose%28with,completionhandler%29.md)
 - [func goToLiftPercentage(with: MTRWindowCoveringClusterGoToLiftPercentageParams, completion: ((any Error)?) -> Void)](./mtrbaseclusterwindowcovering/gotoliftpercentage%28with,completion%29.md)
+  Sets the lift position of the covering to a percentage.
 - [func goToLiftPercentage(with: MTRWindowCoveringClusterGoToLiftPercentageParams, completionHandler: ((any Error)?) -> Void)](./mtrbaseclusterwindowcovering/gotoliftpercentage%28with,completionhandler%29.md)
 - [func goToLiftValue(with: MTRWindowCoveringClusterGoToLiftValueParams, completion: ((any Error)?) -> Void)](./mtrbaseclusterwindowcovering/gotoliftvalue%28with,completion%29.md)
+  Sets the lift position of the covering to an absolute value.
 - [func goToLiftValue(with: MTRWindowCoveringClusterGoToLiftValueParams, completionHandler: ((any Error)?) -> Void)](./mtrbaseclusterwindowcovering/gotoliftvalue%28with,completionhandler%29.md)
 - [func goToTiltPercentage(with: MTRWindowCoveringClusterGoToTiltPercentageParams, completion: ((any Error)?) -> Void)](./mtrbaseclusterwindowcovering/gototiltpercentage%28with,completion%29.md)
+  Sets the tilt position of the covering to a percentage.
 - [func goToTiltPercentage(with: MTRWindowCoveringClusterGoToTiltPercentageParams, completionHandler: ((any Error)?) -> Void)](./mtrbaseclusterwindowcovering/gototiltpercentage%28with,completionhandler%29.md)
 - [func goToTiltValue(with: MTRWindowCoveringClusterGoToTiltValueParams, completion: ((any Error)?) -> Void)](./mtrbaseclusterwindowcovering/gototiltvalue%28with,completion%29.md)
+  Sets the tilt position of the covering to an absolute value.
 - [func goToTiltValue(with: MTRWindowCoveringClusterGoToTiltValueParams, completionHandler: ((any Error)?) -> Void)](./mtrbaseclusterwindowcovering/gototiltvalue%28with,completionhandler%29.md)
 - [func readAttributeAcceptedCommandList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterwindowcovering/readattributeacceptedcommandlist%28completion%29.md)
 - [func readAttributeAcceptedCommandList(completionHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterwindowcovering/readattributeacceptedcommandlist%28completionhandler%29.md)
@@ -99,6 +110,7 @@ class MTRBaseClusterWindowCovering
 - [func stopMotion(completion: ((any Error)?) -> Void)](./mtrbaseclusterwindowcovering/stopmotion%28completion%29.md)
 - [func stopMotion(completionHandler: ((any Error)?) -> Void)](./mtrbaseclusterwindowcovering/stopmotion%28completionhandler%29.md)
 - [func stopMotion(with: MTRWindowCoveringClusterStopMotionParams?, completion: ((any Error)?) -> Void)](./mtrbaseclusterwindowcovering/stopmotion%28with,completion%29.md)
+  Stops any lift or tilt movement in progress.
 - [func stopMotion(with: MTRWindowCoveringClusterStopMotionParams?, completionHandler: ((any Error)?) -> Void)](./mtrbaseclusterwindowcovering/stopmotion%28with,completionhandler%29.md)
 - [func subscribeAttributeAcceptedCommandList(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterwindowcovering/subscribeattributeacceptedcommandlist%28with,subscriptionestablished,reporthandler%29.md)
 - [func subscribeAttributeAcceptedCommandList(withMinInterval: NSNumber, maxInterval: NSNumber, params: MTRSubscribeParams?, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterwindowcovering/subscribeattributeacceptedcommandlist%28withmininterval,maxinterval,params,subscriptionestablished,reporthandler%29.md)
@@ -157,6 +169,7 @@ class MTRBaseClusterWindowCovering
 - [func upOrOpen(completion: ((any Error)?) -> Void)](./mtrbaseclusterwindowcovering/uporopen%28completion%29.md)
 - [func upOrOpen(completionHandler: ((any Error)?) -> Void)](./mtrbaseclusterwindowcovering/uporopen%28completionhandler%29.md)
 - [func upOrOpen(with: MTRWindowCoveringClusterUpOrOpenParams?, completion: ((any Error)?) -> Void)](./mtrbaseclusterwindowcovering/uporopen%28with,completion%29.md)
+  Opens the covering to its fully open position.
 - [func upOrOpen(with: MTRWindowCoveringClusterUpOrOpenParams?, completionHandler: ((any Error)?) -> Void)](./mtrbaseclusterwindowcovering/uporopen%28with,completionhandler%29.md)
 - [func writeAttributeMode(withValue: NSNumber, completion: ((any Error)?) -> Void)](./mtrbaseclusterwindowcovering/writeattributemode%28withvalue,completion%29.md)
 - [func writeAttributeMode(withValue: NSNumber, completionHandler: ((any Error)?) -> Void)](./mtrbaseclusterwindowcovering/writeattributemode%28withvalue,completionhandler%29.md)

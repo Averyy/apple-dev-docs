@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The response that the Pause, Stop, Start, and Resume commands in the Oven Cavity Operational State cluster return, with the resulting error state.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+
@@ -27,7 +29,7 @@ class MTROvenCavityOperationalStateClusterOperationalCommandResponseParams
 
 ### Initializers
 - [init(responseValue: [String : Any]) throws](./mtrovencavityoperationalstateclusteroperationalcommandresponseparams/init%28responsevalue%29.md)
-  Initialize an MTROvenCavityOperationalStateClusterOperationalCommandResponseParams with a response-value dictionary of the sort that MTRDeviceResponseHandler would receive.
+  Creates an instance from a response-value dictionary.
 ### Instance Properties
 - [var commandResponseState: MTROvenCavityOperationalStateClusterErrorStateStruct](./mtrovencavityoperationalstateclusteroperationalcommandresponseparams/commandresponsestate.md)
 

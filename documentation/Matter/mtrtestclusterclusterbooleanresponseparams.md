@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The response that several argument test commands in the Unit Testing cluster return, with a single Boolean value.
+
 **Availability**:
 - iOS 16.1+ - Deprecated in 16.4
 - iPadOS 16.1+ - Deprecated in 16.4

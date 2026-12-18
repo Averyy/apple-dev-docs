@@ -10,11 +10,11 @@
     },
     "https://developer.apple.com/documentation/technologyoverviews/adjusting-bar-behavior-on-iphone-duo": {
       "file_path": "documentation/TechnologyOverviews/adjusting-bar-behavior-on-iphone-duo.md",
-      "hash": "38b59e49951db72ffa5ea387fb23e579f0fac9fdb91aa2404d9c9b8b36e833f6"
+      "hash": "e2b7f32c45b5075dc203f75e87c553d33db5cec81d5f657daa66b09f6fa1db2d"
     },
     "https://developer.apple.com/documentation/technologyoverviews/adopting-liquid-glass": {
       "file_path": "documentation/TechnologyOverviews/adopting-liquid-glass.md",
-      "hash": "6ebae3d6b1486d33757ab6c7bff3c170df0874416287b08bc1576e44449d0909"
+      "hash": "d2779829d82bba6f7390614f59b4b38bbe1a632e1327f61288754d4cc1adf2a3"
     },
     "https://developer.apple.com/documentation/technologyoverviews/ai-machine-learning": {
       "file_path": "documentation/TechnologyOverviews/ai-machine-learning.md",
@@ -42,7 +42,7 @@
     },
     "https://developer.apple.com/documentation/technologyoverviews/apps": {
       "file_path": "documentation/TechnologyOverviews/apps.md",
-      "hash": "701256b5593822ef3177ed54d664e4f218c6eea274b623bf44c8813ae1d43daa"
+      "hash": "6d5cedc0d448c43c448e0fcdc349b7f351a0a814470ea190bdd59aec61aec5d5"
     },
     "https://developer.apple.com/documentation/technologyoverviews/apps-and-content": {
       "file_path": "documentation/TechnologyOverviews/apps-and-content.md",
@@ -58,7 +58,7 @@
     },
     "https://developer.apple.com/documentation/technologyoverviews/building-your-apps-content-with-swiftui": {
       "file_path": "documentation/TechnologyOverviews/building-your-apps-content-with-swiftui.md",
-      "hash": "c07a95e4ffa8bf8eded56570f1bafc0e4bbee6a98eaf99ad76302cacd2e118b8"
+      "hash": "7f3194e2c55c2d8d457c2f412bbaaae782a2eb0eda3c2b83fe1fdb37cb281dbc"
     },
     "https://developer.apple.com/documentation/technologyoverviews/building-your-apps-content-with-uikit-appkit": {
       "file_path": "documentation/TechnologyOverviews/building-your-apps-content-with-uikit-appkit.md",
@@ -94,7 +94,7 @@
     },
     "https://developer.apple.com/documentation/technologyoverviews/device-sensors": {
       "file_path": "documentation/TechnologyOverviews/device-sensors.md",
-      "hash": "d2d175d0290982fd4447d54b23841ec6fa044dd09ece4dad7fdac2d2c94e2f15"
+      "hash": "54086396a4681e7019775e9617d870f0a5fcab5b6064af0b2a48db5bdf43acfa"
     },
     "https://developer.apple.com/documentation/technologyoverviews/distribution": {
       "file_path": "documentation/TechnologyOverviews/distribution.md",
@@ -162,11 +162,11 @@
     },
     "https://developer.apple.com/documentation/technologyoverviews/personal-data": {
       "file_path": "documentation/TechnologyOverviews/personal-data.md",
-      "hash": "972742342b61b91ead245ff705003fbaead0577a4763f5ac7c9f978b20b670c4"
+      "hash": "4f349fe8265214375d3a9368ce6cc26af16b82fbb9fb2c8520bfda5b01146a6d"
     },
     "https://developer.apple.com/documentation/technologyoverviews/preparing-your-app-for-iphone-duo": {
       "file_path": "documentation/TechnologyOverviews/preparing-your-app-for-iphone-duo.md",
-      "hash": "90e05b74fb952d73d86b27e4588c9b303b2b242ec2289c9578e10f1ce74c52af"
+      "hash": "9f0b8c1d317eaa142237918d5773ac7d6ff3c52a44999abad5c8bcf5298b8560"
     },
     "https://developer.apple.com/documentation/technologyoverviews/shared-data": {
       "file_path": "documentation/TechnologyOverviews/shared-data.md",
@@ -214,11 +214,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/technologyoverviews/adjusting-bar-behavior-on-iphone-duo.json": {
       "file_path": "documentation/TechnologyOverviews/adjusting-bar-behavior-on-iphone-duo.md",
-      "hash": "38b59e49951db72ffa5ea387fb23e579f0fac9fdb91aa2404d9c9b8b36e833f6"
+      "hash": "e2b7f32c45b5075dc203f75e87c553d33db5cec81d5f657daa66b09f6fa1db2d"
     },
     "https://developer.apple.com/tutorials/data/documentation/technologyoverviews/adopting-liquid-glass.json": {
       "file_path": "documentation/TechnologyOverviews/adopting-liquid-glass.md",
-      "hash": "6ebae3d6b1486d33757ab6c7bff3c170df0874416287b08bc1576e44449d0909"
+      "hash": "d2779829d82bba6f7390614f59b4b38bbe1a632e1327f61288754d4cc1adf2a3"
     },
     "https://developer.apple.com/tutorials/data/documentation/technologyoverviews/ai-machine-learning.json": {
       "file_path": "documentation/TechnologyOverviews/ai-machine-learning.md",
@@ -250,7 +250,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/technologyoverviews/apps.json": {
       "file_path": "documentation/TechnologyOverviews/apps.md",
-      "hash": "701256b5593822ef3177ed54d664e4f218c6eea274b623bf44c8813ae1d43daa"
+      "hash": "6d5cedc0d448c43c448e0fcdc349b7f351a0a814470ea190bdd59aec61aec5d5"
     },
     "https://developer.apple.com/tutorials/data/documentation/technologyoverviews/audio-and-music.json": {
       "file_path": "documentation/TechnologyOverviews/audio-and-music.md",
@@ -262,7 +262,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/technologyoverviews/building-your-apps-content-with-swiftui.json": {
       "file_path": "documentation/TechnologyOverviews/building-your-apps-content-with-swiftui.md",
-      "hash": "c07a95e4ffa8bf8eded56570f1bafc0e4bbee6a98eaf99ad76302cacd2e118b8"
+      "hash": "7f3194e2c55c2d8d457c2f412bbaaae782a2eb0eda3c2b83fe1fdb37cb281dbc"
     },
     "https://developer.apple.com/tutorials/data/documentation/technologyoverviews/building-your-apps-content-with-uikit-appkit.json": {
       "file_path": "documentation/TechnologyOverviews/building-your-apps-content-with-uikit-appkit.md",
@@ -298,7 +298,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/technologyoverviews/device-sensors.json": {
       "file_path": "documentation/TechnologyOverviews/device-sensors.md",
-      "hash": "d2d175d0290982fd4447d54b23841ec6fa044dd09ece4dad7fdac2d2c94e2f15"
+      "hash": "54086396a4681e7019775e9617d870f0a5fcab5b6064af0b2a48db5bdf43acfa"
     },
     "https://developer.apple.com/tutorials/data/documentation/technologyoverviews/distribution.json": {
       "file_path": "documentation/TechnologyOverviews/distribution.md",
@@ -366,11 +366,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/technologyoverviews/personal-data.json": {
       "file_path": "documentation/TechnologyOverviews/personal-data.md",
-      "hash": "972742342b61b91ead245ff705003fbaead0577a4763f5ac7c9f978b20b670c4"
+      "hash": "4f349fe8265214375d3a9368ce6cc26af16b82fbb9fb2c8520bfda5b01146a6d"
     },
     "https://developer.apple.com/tutorials/data/documentation/technologyoverviews/preparing-your-app-for-iphone-duo.json": {
       "file_path": "documentation/TechnologyOverviews/preparing-your-app-for-iphone-duo.md",
-      "hash": "90e05b74fb952d73d86b27e4588c9b303b2b242ec2289c9578e10f1ce74c52af"
+      "hash": "9f0b8c1d317eaa142237918d5773ac7d6ff3c52a44999abad5c8bcf5298b8560"
     },
     "https://developer.apple.com/tutorials/data/documentation/technologyoverviews/shared-data.json": {
       "file_path": "documentation/TechnologyOverviews/shared-data.md",

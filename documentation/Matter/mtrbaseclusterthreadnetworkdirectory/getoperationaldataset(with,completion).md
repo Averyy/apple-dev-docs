@@ -4,7 +4,7 @@
 **Kind**: method  
 **Role**: Instance Method
 
-Command GetOperationalDataset
+Retrieves the Thread operational dataset with a given extended personal area network (PAN) ID.
 
 **Availability**:
 - iOS 18.4+
@@ -29,9 +29,10 @@ func operationalDataset(with params: MTRThreadNetworkDirectoryClusterGetOperatio
 - (void) getOperationalDatasetWithParams:(MTRThreadNetworkDirectoryClusterGetOperationalDatasetParams *) params completion:(void (^)(MTRThreadNetworkDirectoryClusterOperationalDatasetResponseParams *data, NSError *error)) completion;
 ```
 
-## Discussion
+## Parameters
 
-Retrieves the Thread Operational Dataset with the given Extended PAN ID.
+- `params`: The parameters of the command, as an [`MTRThreadNetworkDirectoryClusterGetOperationalDatasetParams`](../mtrthreadnetworkdirectoryclustergetoperationaldatasetparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the handler receives a response, an [`MTRThreadNetworkDirectoryClusterOperationalDatasetResponseParams`](../mtrthreadnetworkdirectoryclusteroperationaldatasetresponseparams.md) parameter.
 
 
 ---

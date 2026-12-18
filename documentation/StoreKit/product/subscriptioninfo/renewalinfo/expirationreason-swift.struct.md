@@ -32,14 +32,13 @@ struct ExpirationReason
   The subscription expired because the customer didn’t consent to a price increase that requires customer consent.
 - [static let productUnavailable: Product.SubscriptionInfo.RenewalInfo.ExpirationReason](./expirationreason-swift.struct/productunavailable.md)
   The auto-renewable subscription expired because the product was unavailable for purchase at the time of the renewal.
+- [static var unbundled: Product.SubscriptionInfo.RenewalInfo.ExpirationReason](./expirationreason-swift.struct/unbundled.md)
+  The subscription expired because the customer left the subscription bundle.
 - [static let unknown: Product.SubscriptionInfo.RenewalInfo.ExpirationReason](./expirationreason-swift.struct/unknown.md)
   The auto-renewable subscription expired for an unknown reason.
 ### Getting a localized description
 - [var localizedDescription: String](./expirationreason-swift.struct/localizeddescription.md)
   The localized text that describes the expiration reason.
-### Type Properties
-- [static var unbundled: Product.SubscriptionInfo.RenewalInfo.ExpirationReason](./expirationreason-swift.struct/unbundled.md)
-  The subscription expired because the customer left the Subscription Bundle.
 
 ## Relationships
 

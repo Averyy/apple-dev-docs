@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Sets the color temperature of the device.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -26,6 +28,15 @@ func moveToColorTemperature(with params: MTRColorControlClusterMoveToColorTemper
 ```objc
 - (void) moveToColorTemperatureWithParams:(MTRColorControlClusterMoveToColorTemperatureParams *) params completion:(MTRStatusCompletion) completion;
 ```
+
+## Discussion
+
+The command moves the color temperature to a target value over a transition time.
+
+## Parameters
+
+- `params`: An [`MTRColorControlClusterMoveToColorTemperatureParams`](../mtrcolorcontrolclustermovetocolortemperatureparams.md) object that contains the command’s parameters, including the target color temperature and the transition time.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

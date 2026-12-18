@@ -4,7 +4,7 @@
 **Kind**: method  
 **Role**: Instance Method
 
-Command Boost
+Requests that the water heater enter a boost state.
 
 **Availability**:
 - iOS 18.4+
@@ -29,9 +29,10 @@ func boost(with params: MTRWaterHeaterManagementClusterBoostParams) async throws
 - (void) boostWithParams:(MTRWaterHeaterManagementClusterBoostParams *) params completion:(MTRStatusCompletion) completion;
 ```
 
-## Discussion
+## Parameters
 
-Allows a client to request that the water heater is put into a Boost state.
+- `params`: The parameters of the command, as an [`MTRWaterHeaterManagementClusterBoostParams`](../mtrwaterheatermanagementclusterboostparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

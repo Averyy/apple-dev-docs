@@ -1,6 +1,6 @@
 # verificationReason
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Kind**: property  
 **Role**: Instance Property
 

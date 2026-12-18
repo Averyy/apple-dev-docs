@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Self Test Request command in the Smoke CO Alarm cluster, which starts a device self-test.
+
 **Availability**:
 - iOS 17.6+
 - iPadOS 17.6+

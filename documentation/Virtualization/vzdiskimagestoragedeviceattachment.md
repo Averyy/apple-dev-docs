@@ -149,6 +149,8 @@ VZVirtioBlockDeviceConfiguration *disk = [[VZVirtioBlockDeviceConfiguration allo
   Initialize the attachment from a local file URL.
 - [init(url: URL, readOnly: Bool, cachingMode: VZDiskImageCachingMode, synchronizationMode: VZDiskImageSynchronizationMode) throws](./vzdiskimagestoragedeviceattachment/init%28url,readonly,cachingmode,synchronizationmode%29-36gc5.md)
   Initialize the attachment from a local file URL.
+- [convenience init(diskImage: DiskImage, cachingMode: VZDiskImageCachingMode, synchronizationMode: VZDiskImageSynchronizationMode) throws](./vzdiskimagestoragedeviceattachment/init%28diskimage,cachingmode,synchronizationmode%29.md)
+  Initializes the attachment from a disk image.
 ### Getting the disk image details
 - [var url: URL](./vzdiskimagestoragedeviceattachment/url.md)
   The URL of the underlying disk image.
@@ -161,8 +163,6 @@ VZVirtioBlockDeviceConfiguration *disk = [[VZVirtioBlockDeviceConfiguration allo
 ### Initializers
 - [init(URL: URL, readOnly: Bool) throws](./vzdiskimagestoragedeviceattachment/init%28url,readonly%29-498l.md)
 - [init(URL: URL, readOnly: Bool, cachingMode: VZDiskImageCachingMode, synchronizationMode: VZDiskImageSynchronizationMode) throws](./vzdiskimagestoragedeviceattachment/init%28url,readonly,cachingmode,synchronizationmode%29-3wk02.md)
-- [convenience init(diskImage: DiskImage, cachingMode: VZDiskImageCachingMode, synchronizationMode: VZDiskImageSynchronizationMode) throws](./vzdiskimagestoragedeviceattachment/init%28diskimage,cachingmode,synchronizationmode%29.md)
-  Initializes the attachment from a disk image.
 
 ## Relationships
 

@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Test Emit Test Event Request command in the Unit Testing cluster, which logs a Test Event with the given values.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+

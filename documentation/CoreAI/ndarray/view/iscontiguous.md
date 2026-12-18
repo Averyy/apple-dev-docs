@@ -23,6 +23,10 @@ var isContiguous: Bool { get }
 
 Available when `Element` conforms to `BitwiseCopyable`.
 
+## Mentions
+
+- [Accessing multidimensional array data](../../accessing-multidimensional-array-data.md)
+
 ## Discussion
 
 > **Note**: If this returns `false`, then `contiguousElements` will return `nil`.

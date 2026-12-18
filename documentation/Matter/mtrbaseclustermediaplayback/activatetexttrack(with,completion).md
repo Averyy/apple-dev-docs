@@ -4,7 +4,7 @@
 **Kind**: method  
 **Role**: Instance Method
 
-Command ActivateTextTrack
+Activates a specific text track for the media that is playing.
 
 **Availability**:
 - iOS 18.4+
@@ -29,9 +29,10 @@ func activateTextTrack(with params: MTRMediaPlaybackClusterActivateTextTrackPara
 - (void) activateTextTrackWithParams:(MTRMediaPlaybackClusterActivateTextTrackParams *) params completion:(MTRStatusCompletion) completion;
 ```
 
-## Discussion
+## Parameters
 
-This command is used to activate a specific Text Track for the media being played.
+- `params`: An [`MTRMediaPlaybackClusterActivateTextTrackParams`](../mtrmediaplaybackclusteractivatetexttrackparams.md) object that contains the command’s parameters, including the text track to activate.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

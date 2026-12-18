@@ -4,7 +4,7 @@
 **Kind**: method  
 **Role**: Instance Method
 
-Command CancelMessagesRequest
+Cancels the specified messages.
 
 **Availability**:
 - iOS 18.4+
@@ -29,9 +29,10 @@ func cancelRequest(with params: MTRMessagesClusterCancelMessagesRequestParams) a
 - (void) cancelMessagesRequestWithParams:(MTRMessagesClusterCancelMessagesRequestParams *) params completion:(MTRStatusCompletion) completion;
 ```
 
-## Discussion
+## Parameters
 
-This command will cancel the message IDs specified.
+- `params`: The parameters of the command, as an [`MTRMessagesClusterCancelMessagesRequestParams`](../mtrmessagesclustercancelmessagesrequestparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

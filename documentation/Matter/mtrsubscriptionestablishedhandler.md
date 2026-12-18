@@ -4,6 +4,8 @@
 **Kind**: typealias  
 **Role**: Type Alias
 
+A handler that the framework calls after it establishes a subscription.
+
 **Availability**:
 - iOS 16.0+
 - iPadOS 16.0+

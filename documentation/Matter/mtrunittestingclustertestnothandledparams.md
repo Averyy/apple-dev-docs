@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Test Not Handled command in the Unit Testing cluster, a command without arguments that the server doesn’t handle.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+

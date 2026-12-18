@@ -1,6 +1,6 @@
 # init(retainedElements:nonRetainedElements:issuerIdentifiers:)
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Kind**: init  
 **Role**: Initializer
 

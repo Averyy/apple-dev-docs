@@ -4,7 +4,7 @@
 **Kind**: struct  
 **Role**: Structure
 
-Properties and functionality specific to auto-renewable subscriptions included in a subscription bundle.
+Information about an individual auto-renewable subscription that a subscription bundle contains.
 
 **Availability**:
 - iOS 27.0+
@@ -21,27 +21,43 @@ Properties and functionality specific to auto-renewable subscriptions included i
 struct BundledSubscription
 ```
 
+## Mentions
+
+- [Merchandising subscription bundles in your app](../../merchandising-bundles.md)
+- [Testing a subscription bundle or suite in Xcode](../../testing-a-subscription-bundle-or-suite-in-xcode.md)
+
+## Discussion
+
+The [`bundledSubscriptions`](./bundledsubscriptions.md) array contains one value of this type for each subscription in a bundle product. Each value describes that subscription — its product identifier, localized name and description, standalone price, Family Sharing eligibility, and subscription group — and not the bundle that contains it. The bundle’s own metadata comes from the [`Product`](../../product.md) you request for the bundle.
+
+This type doesn’t include the subscription’s duration or product type. All of the subscriptions in a bundle share the bundle’s duration, which you read from [`subscriptionPeriod`](./subscriptionperiod.md) on the bundle product. If you need an individual subscription’s duration or product type, request it as a [`Product`](../../product.md) of its own with [`products(for:)`](../products%28for%29.md), then read [`subscription`](../subscription.md) and [`type`](../type.md).
+
+For more information about merchandising a bundle in your app, see [Merchandising subscription bundles in your app](../../merchandising-bundles.md).
+
 ## Topics
 
-### Instance Properties
-- [let description: String](./bundledsubscription/description.md)
-  A localized description of the product.
-- [let displayName: String](./bundledsubscription/displayname.md)
-  A localized display name of the product.
-- [let displayPrice: String](./bundledsubscription/displayprice.md)
-  A localized string representation of `price`.
+### Identifying the subscription
 - [let id: Product.ID](./bundledsubscription/id.md)
-  The unique product identifier.
-- [let isFamilyShareable: Bool](./bundledsubscription/isfamilyshareable.md)
-  Whether the product is available for family sharing.
+  The unique product identifier of the subscription that the bundle contains.
+- [let displayName: String](./bundledsubscription/displayname.md)
+  The localized display name of the subscription that the bundle contains.
+- [let description: String](./bundledsubscription/description.md)
+  The localized description of the subscription that the bundle contains.
+### Getting the price
 - [let price: Decimal](./bundledsubscription/price.md)
-  The price of the product in local currency.
-- [let subscriptionGroupDisplayName: String](./bundledsubscription/subscriptiongroupdisplayname.md)
-  A localized display name of the subscription’s group.
+  The price, in local currency, of the subscription that the bundle contains when a customer purchases it on its own.
+- [let displayPrice: String](./bundledsubscription/displayprice.md)
+  The localized string representation of [`price`](./bundledsubscription/price.md), suitable for display.
+### Identifying the subscription group
 - [let subscriptionGroupID: String](./bundledsubscription/subscriptiongroupid.md)
-  The group identifier for this subscription.
+  The subscription group identifier of the subscription that the bundle contains.
+- [let subscriptionGroupDisplayName: String](./bundledsubscription/subscriptiongroupdisplayname.md)
+  The localized display name of the subscription group to which the bundled subscription belongs.
 - [let subscriptionGroupLevel: Int](./bundledsubscription/subscriptiongrouplevel.md)
-  The level of this subscription relative to other subscriptions in the same group.
+  The level of the subscription that the bundle contains within its own app’s subscription group.
+### Determining Family Sharing eligibility
+- [let isFamilyShareable: Bool](./bundledsubscription/isfamilyshareable.md)
+  A Boolean value that indicates whether the subscription that the bundle contains is available for Family Sharing.
 
 ## Relationships
 
@@ -50,6 +66,12 @@ struct BundledSubscription
 - [Hashable](../../../Swift/hashable.md)
 - [Sendable](../../../Swift/sendable.md)
 - [SendableMetatype](../../../Swift/sendablemetatype.md)
+
+## See Also
+
+### Getting the subscriptions in a bundle
+- [let bundledSubscriptions: [Product.SubscriptionInfo.BundledSubscription]](./bundledsubscriptions.md)
+  The auto-renewable subscriptions that a subscription bundle contains.
 
 
 ---

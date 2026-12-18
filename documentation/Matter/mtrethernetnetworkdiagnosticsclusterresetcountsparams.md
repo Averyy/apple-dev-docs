@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Reset Counts command in the Ethernet Network Diagnostics cluster, which resets the packet, error, and collision counts.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

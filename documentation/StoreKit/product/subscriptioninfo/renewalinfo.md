@@ -23,14 +23,19 @@ struct RenewalInfo
 
 ## Mentions
 
+- [Merchandising subscription bundles in your app](../../merchandising-bundles.md)
+- [Merchandising subscription suites in your app](../../merchandising-suites.md)
 - [Merchandising win-back offers in your app](../../merchandising-win-back-offers-in-your-app.md)
 - [Supporting offer codes in your app](../../supporting-offer-codes-in-your-app.md)
 - [Supporting subscription offer codes in your app](../../supporting-subscription-offer-codes-in-your-app.md)
+- [Testing billing retry and the billing grace period in Xcode](../../testing-billing-retry-and-grace-periods-in-xcode.md)
 - [Testing failing subscription renewals and Apple In-App Purchases](../../testing-failing-subscription-renewals-and-in-app-purchases.md)
 
 ## Overview
 
 `Product.SubscriptionInfo.RenewalInfo` provides information about the next subscription renewal period. Check the [`state`](./status-swift.struct/state.md) to determine whether the subscription will be active (subscribed), expired, or in another state at the next renewal period.
+
+> **Note**:  Renewal information describes the *upcoming* renewal, not the current subscription period; [`Transaction`](../../transaction.md) describes the current period. If you’re moving from the original In-App Purchase API, renewal information is the equivalent of that API’s pending renewal information.
 
 ## Topics
 
@@ -64,6 +69,15 @@ struct RenewalInfo
   The reason the auto-renewable subscription expired.
 - [Product.SubscriptionInfo.RenewalInfo.ExpirationReason](./renewalinfo/expirationreason-swift.struct.md)
   The reasons for auto-renewable subscription expirations.
+### Identifying a subscription bundle
+- [var bundleProductID: String?](./renewalinfo/bundleproductid.md)
+  The product identifier of the subscription bundle that the next renewal is part of.
+- [var bundleSubscriptionGroupID: String?](./renewalinfo/bundlesubscriptiongroupid.md)
+  The subscription group identifier of the subscription bundle that the next renewal is part of.
+- [var bundleOriginalTransactionID: String?](./renewalinfo/bundleoriginaltransactionid.md)
+  The original transaction identifier of the bundle purchase that the next renewal is part of.
+- [var willUnbundle: Bool](./renewalinfo/willunbundle.md)
+  A Boolean value that indicates whether the subscription leaves the bundle at the next renewal and renews as a standalone product.
 ### Getting offers
 - [let offer: Transaction.Offer?](./renewalinfo/offer.md)
   A subscription offer that applies to the transaction at the next renewal period.
@@ -125,15 +139,8 @@ struct RenewalInfo
 ### Structures
 - [Product.SubscriptionInfo.RenewalInfo.CommitmentInfo](./renewalinfo/commitmentinfo-swift.struct.md)
 ### Instance Properties
-- [var bundleOriginalTransactionID: String?](./renewalinfo/bundleoriginaltransactionid.md)
-- [var bundleProductID: String?](./renewalinfo/bundleproductid.md)
-  Identifies the bundle product the next renewal is for. If the next renewal is created as part of a subscription bundle, this field will be populated with the product ID of the bundle.
-- [var bundleSubscriptionGroupID: String?](./renewalinfo/bundlesubscriptiongroupid.md)
-  Identifies the subscription bundle group the next renewal is for.
 - [let commitmentInfo: Product.SubscriptionInfo.RenewalInfo.CommitmentInfo?](./renewalinfo/commitmentinfo-swift.property.md)
 - [let renewalBillingPlanType: SubscriptionInfo.BillingPlanType?](./renewalinfo/renewalbillingplantype.md)
-- [var willUnbundle: Bool](./renewalinfo/willunbundle.md)
-  Whether the subscription will leave the bundle at the next renewal and renew as a standalone product.
 
 ## Relationships
 

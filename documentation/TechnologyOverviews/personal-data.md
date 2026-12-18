@@ -50,7 +50,7 @@ If you create an app that requires an identity verification element, you can req
 
 If your app manages digital documents using the Digital Credentials API from the W3C, register as a document provider using the [IdentityDocumentServices](../IdentityDocumentServices/IdentityDocumentServices.md) framework. When someone chooses to verify a person’s name, age, or other identity-related details using the documents your app manages, the system forwards the request to your [identity document provider app extension](../IdentityDocumentServicesUI/IdentityDocumentServicesUI.md), which processes the request and delivers the response.
 
-If you need to verify identity information on someone else’s iPhone, use the [ProximityReader](../ProximityReader/ProximityReader.md) framework to read that data in a secure and private manner. For example, an app that provides an age verification service for patrons entering a bar might use this approach. Before entering the bar, the host would ask people to present their iPhone, which the host would then scan using the app. The host only receives confirmation that the person is the required age, and doesn’t receive any other personal information.
+If you need to verify identity information on someone else’s iPhone, use the [Proximity Reader](../ProximityReader/ProximityReader.md) framework to read that data in a secure and private manner. For example, an app that provides an age verification service for patrons entering a bar might use this approach. Before entering the bar, the host would ask people to present their iPhone, which the host would then scan using the app. The host only receives confirmation that the person is the required age, and doesn’t receive any other personal information.
 
 
 ---

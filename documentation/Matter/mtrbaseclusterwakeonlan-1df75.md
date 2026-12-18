@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+An interface for reading the MAC address of a device that supports the Wake-on-LAN protocol.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -22,6 +24,10 @@ class MTRBaseClusterWakeOnLAN
 ```objc
 @interface MTRBaseClusterWakeOnLAN : MTRGenericBaseCluster
 ```
+
+## Overview
+
+Use this class to read the attributes of this cluster on one endpoint of a node. Create an instance with [`init(device:endpointID:queue:)`](./mtrbaseclusterwakeonlan-1df75/init%28device,endpointid,queue%29.md), passing the [`MTRBaseDevice`](./mtrbasedevice.md) that represents the node, the ID of the endpoint, and the queue on which the framework calls your completion handlers.
 
 ## Topics
 

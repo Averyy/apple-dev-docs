@@ -1,6 +1,6 @@
 # MobileDocumentAnyOfDataRequest
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Kind**: struct  
 **Role**: Structure
 
@@ -42,31 +42,15 @@ struct MobileDocumentAnyOfDataRequest
 
 ## See Also
 
-### Mobile document requests
-- [struct MobileDriversLicenseDisplayRequest](./mobiledriverslicensedisplayrequest.md)
-  A mobile driver’s license request that retrieves elements from the holder and displays the results onscreen for visual inspection.
-- [struct MobileDriversLicenseDataRequest](./mobiledriverslicensedatarequest.md)
-  A mobile driver’s license request that retrieves elements from the holder and returns the validated document elements.
-- [struct MobileDriversLicenseRawDataRequest](./mobiledriverslicenserawdatarequest.md)
-  A mobile driver’s license request which retrieves elements from the holder and returns the raw response data for processing.
-- [struct MobileNationalIDCardDisplayRequest](./mobilenationalidcarddisplayrequest.md)
-  A mobile national ID card request that retrieves elements from the holder and displays the results onscreen for visual inspection.
-- [struct MobileNationalIDCardDataRequest](./mobilenationalidcarddatarequest.md)
-  A mobile national ID card request that retrieves elements from the holder and returns the validated document elements.
-- [struct MobileNationalIDCardRawDataRequest](./mobilenationalidcardrawdatarequest.md)
-  A mobile national ID card request which retrieves elements from the holder and returns the raw response data for processing.
-- [struct MobileDocumentDisplayRequest](./mobiledocumentdisplayrequest.md)
-  A mobile document request that retrieves elements from the holder and displays the results onscreen for visual inspection.
+### Requesting any document type
 - [protocol MobileDocumentRequest](./mobiledocumentrequest.md)
   A type that represents a mobile document request.
+- [struct MobileDocumentDisplayRequest](./mobiledocumentdisplayrequest.md)
+  A mobile document request that retrieves elements from the holder and displays the results onscreen for visual inspection.
 - [protocol MobileDocumentDataRequest](./mobiledocumentdatarequest.md)
   A type that represents a mobile document data request.
 - [protocol MobileDocumentRawDataRequest](./mobiledocumentrawdatarequest.md)
   A type that represents a mobile document raw data request.
-- [struct MobilePhotoIDDataRequest](./mobilephotoiddatarequest.md)
-  A photo ID request that retrieves elements from the holder and returns the validated document elements.
-- [struct MobilePhotoIDRawDataRequest](./mobilephotoidrawdatarequest.md)
-  A photo ID request which retrieves elements from the holder and returns the raw response data for processing.
 - [struct MobileDocumentAnyOfRawDataRequest](./mobiledocumentanyofrawdatarequest.md)
   A type that describes a raw data request for any mobile document from a group of requests.
 

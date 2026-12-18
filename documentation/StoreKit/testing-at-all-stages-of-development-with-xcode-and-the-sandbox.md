@@ -94,6 +94,8 @@ For more information, see [Approve what kids buy with Ask to Buy](https://suppor
 ## See Also
 
 ### Apple In-App Purchase Testing
+- [Testing Apple In-App Purchases with StoreKit Testing in Xcode](./testing-in-app-purchases-with-storekit-testing-in-xcode.md)
+  Verify your implementation of Apple In-App Purchases against product data you configure locally and transactions that Xcode signs.
 - [Testing Apple In-App Purchases with sandbox](./testing-in-app-purchases-with-sandbox.md)
   Test your implementation of Apple In-App Purchases using real product information and server-to-server transactions in the sandbox environment.
 - [Testing refund requests](./testing-refund-requests.md)

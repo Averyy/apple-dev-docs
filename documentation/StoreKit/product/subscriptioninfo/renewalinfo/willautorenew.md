@@ -24,7 +24,11 @@ let willAutoRenew: Bool
 ## Mentions
 
 - [Managing the life cycle of monthly subscriptions with a 12-month commitment](../../../managing-lifecycle-of-monthly-subscriptions-with-a-12-month-commitment.md)
+- [Merchandising subscription bundles in your app](../../../merchandising-bundles.md)
+- [Merchandising subscription suites in your app](../../../merchandising-suites.md)
 - [Supporting win-back offers in your app](../../../supporting-win-back-offers-in-your-app.md)
+- [Testing a subscription bundle or suite in Xcode](../../../testing-a-subscription-bundle-or-suite-in-xcode.md)
+- [Testing the manage subscriptions sheet in Xcode](../../../testing-managing-subscriptions-in-xcode.md)
 
 ## See Also
 

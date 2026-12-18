@@ -1,6 +1,6 @@
 # fetchPaymentCardReaderStore()
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Kind**: method  
 **Role**: Instance Method
 
@@ -24,6 +24,12 @@ func fetchPaymentCardReaderStore() throws -> PaymentCardReaderStore
 ## Discussion
 
 > **Throws**: [`PaymentCardReaderError`](../paymentcardreadererror.md) if the method fails to retrieve the store.
+
+## See Also
+
+### Using Store and Forward mode
+- [func prepareStoreAndForward() async throws -> StoreAndForwardPaymentCardReaderSession](./preparestoreandforward%28%29.md)
+  Configures the pipeline for reading payment or loyalty cards in Store and Forward mode.
 
 
 ---

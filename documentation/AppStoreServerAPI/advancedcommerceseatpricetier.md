@@ -21,8 +21,6 @@ object advancedCommerceSeatPriceTier
 
 ## Discussion
 
-> ❗ **Important**:  Multiseat purchases with the Advanced Commerce API are only available in the sandbox environment.
-
 The [`advancedCommerceSeatPriceTiers`](./advancedcommerceseatpricetiers.md) array contains these tiers.
 
 ## Properties

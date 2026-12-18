@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Rename Output command in the Audio Output cluster, which renames the output at a specific index.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

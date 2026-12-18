@@ -22,6 +22,10 @@ Apply a promotional offer to a purchase.
 static func promotionalOffer(_ offerID: String, compactJWS: String) -> [Product.PurchaseOption]
 ```
 
+## Mentions
+
+- [Testing a promotional offer in Xcode](../../testing-a-promotional-offer-in-xcode.md)
+
 ## Parameters
 
 - `offerID`: The `id` property of the `SubscriptionOffer` to apply.

@@ -26,6 +26,7 @@ var displayRepresentation: DisplayRepresentation { get }
 
 - [Defining app entities for your custom data types](../defining-app-entities-for-your-custom-data-types.md)
 - [Making app entities available in Spotlight](../making-app-entities-available-in-spotlight.md)
+- [Returning results and dialogues from an app intent](../returning-results-and-dialogues-from-an-app-intent.md)
 
 ## Default Implementations
 

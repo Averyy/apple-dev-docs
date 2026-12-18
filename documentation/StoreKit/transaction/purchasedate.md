@@ -21,6 +21,11 @@ The date that the App Store charged the user’s account for a purchased or rest
 let purchaseDate: Date
 ```
 
+## Mentions
+
+- [Merchandising subscription bundles in your app](../merchandising-bundles.md)
+- [Merchandising subscription suites in your app](../merchandising-suites.md)
+
 ## See Also
 
 ### Getting purchase and expiration dates

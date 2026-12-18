@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+An interface for configuring and manipulating groups.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -23,6 +25,10 @@ class MTRBaseClusterGroups
 @interface MTRBaseClusterGroups : MTRGenericBaseCluster
 ```
 
+## Overview
+
+Use this class to read the attributes of this cluster and send its commands to one endpoint of a node. Create an instance with [`init(device:endpointID:queue:)`](./mtrbaseclustergroups/init%28device,endpointid,queue%29.md), passing the [`MTRBaseDevice`](./mtrbasedevice.md) that represents the node, the ID of the endpoint, and the queue on which the framework calls your completion handlers.
+
 ## Topics
 
 ### Initializers
@@ -31,10 +37,13 @@ class MTRBaseClusterGroups
   For all instance methods (reads, writes, commands) that take a completion, the completion will be called on the provided queue.
 ### Instance Methods
 - [func addGroup(with: MTRGroupsClusterAddGroupParams, completion: (MTRGroupsClusterAddGroupResponseParams?, (any Error)?) -> Void)](./mtrbaseclustergroups/addgroup%28with,completion%29.md)
+  Adds the server endpoint to a particular group.
 - [func addGroup(with: MTRGroupsClusterAddGroupParams, completionHandler: (MTRGroupsClusterAddGroupResponseParams?, (any Error)?) -> Void)](./mtrbaseclustergroups/addgroup%28with,completionhandler%29.md)
 - [func addGroupIfIdentifying(with: MTRGroupsClusterAddGroupIfIdentifyingParams, completion: ((any Error)?) -> Void)](./mtrbaseclustergroups/addgroupifidentifying%28with,completion%29.md)
+  Adds the endpoint to a group, if the endpoint is currently identifying itself.
 - [func addGroupIfIdentifying(with: MTRGroupsClusterAddGroupIfIdentifyingParams, completionHandler: ((any Error)?) -> Void)](./mtrbaseclustergroups/addgroupifidentifying%28with,completionhandler%29.md)
 - [func getGroupMembership(with: MTRGroupsClusterGetGroupMembershipParams, completion: (MTRGroupsClusterGetGroupMembershipResponseParams?, (any Error)?) -> Void)](./mtrbaseclustergroups/getgroupmembership%28with,completion%29.md)
+  Queries the group membership of the server endpoint.
 - [func getGroupMembership(with: MTRGroupsClusterGetGroupMembershipParams, completionHandler: (MTRGroupsClusterGetGroupMembershipResponseParams?, (any Error)?) -> Void)](./mtrbaseclustergroups/getgroupmembership%28with,completionhandler%29.md)
 - [func readAttributeAcceptedCommandList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclustergroups/readattributeacceptedcommandlist%28completion%29.md)
 - [func readAttributeAcceptedCommandList(completionHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclustergroups/readattributeacceptedcommandlist%28completionhandler%29.md)
@@ -51,8 +60,10 @@ class MTRBaseClusterGroups
 - [func removeAllGroups(completion: ((any Error)?) -> Void)](./mtrbaseclustergroups/removeallgroups%28completion%29.md)
 - [func removeAllGroups(completionHandler: ((any Error)?) -> Void)](./mtrbaseclustergroups/removeallgroups%28completionhandler%29.md)
 - [func removeAllGroups(with: MTRGroupsClusterRemoveAllGroupsParams?, completion: ((any Error)?) -> Void)](./mtrbaseclustergroups/removeallgroups%28with,completion%29.md)
+  Removes all group associations for the server endpoint.
 - [func removeAllGroups(with: MTRGroupsClusterRemoveAllGroupsParams?, completionHandler: ((any Error)?) -> Void)](./mtrbaseclustergroups/removeallgroups%28with,completionhandler%29.md)
 - [func removeGroup(with: MTRGroupsClusterRemoveGroupParams, completion: (MTRGroupsClusterRemoveGroupResponseParams?, (any Error)?) -> Void)](./mtrbaseclustergroups/removegroup%28with,completion%29.md)
+  Removes the server endpoint’s membership, if any, in a particular group.
 - [func removeGroup(with: MTRGroupsClusterRemoveGroupParams, completionHandler: (MTRGroupsClusterRemoveGroupResponseParams?, (any Error)?) -> Void)](./mtrbaseclustergroups/removegroup%28with,completionhandler%29.md)
 - [func subscribeAttributeAcceptedCommandList(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclustergroups/subscribeattributeacceptedcommandlist%28with,subscriptionestablished,reporthandler%29.md)
 - [func subscribeAttributeAcceptedCommandList(withMinInterval: NSNumber, maxInterval: NSNumber, params: MTRSubscribeParams?, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclustergroups/subscribeattributeacceptedcommandlist%28withmininterval,maxinterval,params,subscriptionestablished,reporthandler%29.md)
@@ -67,6 +78,7 @@ class MTRBaseClusterGroups
 - [func subscribeAttributeNameSupport(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclustergroups/subscribeattributenamesupport%28with,subscriptionestablished,reporthandler%29.md)
 - [func subscribeAttributeNameSupport(withMinInterval: NSNumber, maxInterval: NSNumber, params: MTRSubscribeParams?, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclustergroups/subscribeattributenamesupport%28withmininterval,maxinterval,params,subscriptionestablished,reporthandler%29.md)
 - [func viewGroup(with: MTRGroupsClusterViewGroupParams, completion: (MTRGroupsClusterViewGroupResponseParams?, (any Error)?) -> Void)](./mtrbaseclustergroups/viewgroup%28with,completion%29.md)
+  Requests the name string for a particular group.
 - [func viewGroup(with: MTRGroupsClusterViewGroupParams, completionHandler: (MTRGroupsClusterViewGroupResponseParams?, (any Error)?) -> Void)](./mtrbaseclustergroups/viewgroup%28with,completionhandler%29.md)
 ### Type Methods
 - [class func readAttributeAcceptedCommandList(withAttributeCache: MTRAttributeCacheContainer, endpoint: NSNumber, queue: dispatch_queue_t, completionHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclustergroups/readattributeacceptedcommandlist%28withattributecache,endpoint,queue,completionhandler%29.md)

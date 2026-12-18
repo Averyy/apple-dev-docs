@@ -4,6 +4,8 @@
 **Kind**: property  
 **Role**: Instance Property
 
+The suggested maximum time, in seconds, during which the server can send no reports at all for this subscription.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -23,6 +25,10 @@ var maxInterval: NSNumber { get set }
 ```objc
 @property (nonatomic, copy) NSNumber * maxInterval;
 ```
+
+## Discussion
+
+The value must be at least as large as `minInterval`. The server can select a larger `maxInterval` than this if it needs to (for example, to meet its power budget).
 
 
 ---

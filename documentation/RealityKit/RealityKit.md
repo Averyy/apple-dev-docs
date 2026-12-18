@@ -145,6 +145,17 @@ Use the rich functionality of RealityKit to create compelling augmented reality 
   Build a system that creates and passes Metal command objects to entities dispatching Metal compute shaders.
 - [Low-level rendering](./low-level-rendering.md)
   Drive the renderer directly to build custom drawing pipelines, meshes, buffers, and textures when higher-level rendering does not give you the control you need.
+### Articles
+- [Creating a low-level mesh for star data](./creating-a-low-level-mesh-for-star-data.md)
+  Define a custom vertex layout and populate a low-level mesh so RealityKit renders each data point as an individual GPU primitive.
+- [Downloading and processing the Gaia dataset](./downloading-and-processing-the-gaia-dataset.md)
+  Prepare a scientific dataset for GPU rendering by staging a long download and a fast, local optimization pass.
+- [Implementing shader graph materials for star data](./implementing-shader-graph-materials-for-star-data.md)
+  Compute per-frame color, dimming, and motion effects on the GPU by driving a shader graph material from custom vertex data.
+- [Rendering Gaia data of the Milky Way with a low-level mesh](./rendering-gaia-data-of-the-milky-way-with-low-level-mesh.md)
+  Render millions of data points efficiently using a low-level mesh to create an interactive flyby of star systems for iOS, macOS, tvOS, and visionOS.
+- [Supporting multiple platforms](./supporting-multiple-platforms.md)
+  Share a single RealityKit visualization across Apple platforms by adapting gestures, input, and data loading to each platform’s strengths.
 
 
 ---

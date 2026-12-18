@@ -1,6 +1,6 @@
 # ageAtLeast(_:)
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Kind**: method  
 **Role**: Type Method
 

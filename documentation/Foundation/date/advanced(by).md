@@ -21,6 +21,10 @@ Returns a date offset the specified time interval from this date.
 func advanced(by n: TimeInterval) -> Date
 ```
 
+## Mentions
+
+- [Comparing points in time and time spans](../comparing-points-in-time-and-time-spans.md)
+
 ## Return Value
 
 A date offset the specified time interval from this date.

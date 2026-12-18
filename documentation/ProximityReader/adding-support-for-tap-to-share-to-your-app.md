@@ -1,13 +1,13 @@
 # Adding support for Tap to Share to your app
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Role**: Article
 
 Request and share customer information on device.
 
 ## Overview
 
-With Tap to Share, merchants can use an iPhone to connect to a customer’s iPhone or device and exchange information. Your app can request information from customers for membership sign-up or ship-to-home purchases, share a customer’s shopping cart information, and allow them to check out with Apple Pay on their own iPhone. Your app uses the [ProximityReader](./ProximityReader.md) framework to open a [`CustomerEngagementSession`](./customerengagementsession.md) that allows the customer to connect. From that session you can request or share information with the customer.
+With Tap to Share, merchants can use an iPhone to connect to a customer’s iPhone or device and exchange information. Your app can request information from customers for membership sign-up or ship-to-home purchases, share a customer’s shopping cart information, and allow them to check out with Apple Pay on their own iPhone. Your app uses the [Proximity Reader](./ProximityReader.md) framework to open a [`CustomerEngagementSession`](./customerengagementsession.md) that allows the customer to connect. From that session you can request or share information with the customer.
 
 > ❗ **Important**: Tap to Share is supported on iPhone 12 and later. Your app needs a Tap to Pay on iPhone entitlement and the ability to open a session by [Adding support for Tap to Pay on iPhone to your app](./adding-support-for-tap-to-pay-on-iphone-to-your-app.md), or retrieve and use a [`PaymentCardReader.Token`](./paymentcardreader/token.md) to initialize a [`CustomerEngagementSession`](./customerengagementsession.md) and connect to a customer’s device. For more information on the Tap to Pay on iPhone entitlement, see [Setting up Tap to Pay on iPhone](./setting-up-the-entitlement-for-tap-to-pay-on-iphone.md) and the Building support for your app section in [Tap to Pay on iPhone](https://developer.apple.com/tap-to-pay/).
 
@@ -232,14 +232,6 @@ If the merchant supports loyalty or membership Wallet Passes, you can use the [`
 ## End a session with a customer
 
 To provide the best customer experience,  programmatically end the connection when your workflow completes. For example, when a customer finishes a payment, use the [`close()`](./customerengagementsession/close%28%29.md) method to end the session.
-
-## See Also
-
-### Tap to Share
-- [enum CustomerEngagement](./customerengagement.md)
-  An enumeration of the shared data between the merchant and customer.
-- [class CustomerEngagementSession](./customerengagementsession.md)
-  The object you use to share and request customer information.
 
 
 ---

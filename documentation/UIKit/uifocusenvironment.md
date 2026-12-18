@@ -54,6 +54,10 @@ The [`UIFocusEnvironment`](./uifocusenvironment.md) protocol provides a common i
 - [struct UIFocusSoundIdentifier](./uifocussoundidentifier.md)
   An identifier for a focus-related sound.
 ### Checking the ancestry of the environment
+- [func contains(any UIFocusEnvironment) -> Bool](./uifocusenvironment/contains%28_%29-4budh.md)
+  Returns a Boolean value that indicates whether the focus environment contains the specified environment.
+- [func contains(any UIFocusEnvironment) -> Bool](./uifocusenvironment/contains%28_%29-8yqav.md)
+  Returns a Boolean value that indicates whether the focus environment contains the specified environment.
 - [var parentFocusEnvironment: (any UIFocusEnvironment)?](./uifocusenvironment/parentfocusenvironment.md)
   The parent focus environment for this environment.
 - [var focusItemContainer: (any UIFocusItemContainer)?](./uifocusenvironment/focusitemcontainer.md)
@@ -61,9 +65,6 @@ The [`UIFocusEnvironment`](./uifocusenvironment.md) protocol provides a common i
 ### Identifying the focus group
 - [var focusGroupIdentifier: String?](./uifocusenvironment/focusgroupidentifier.md)
   The identifier of the focus group that the environment belongs to.
-### Instance Methods
-- [func contains(any UIFocusEnvironment) -> Bool](./uifocusenvironment/contains%28_%29-4budh.md)
-- [func contains(any UIFocusEnvironment) -> Bool](./uifocusenvironment/contains%28_%29-8yqav.md)
 
 ## Relationships
 

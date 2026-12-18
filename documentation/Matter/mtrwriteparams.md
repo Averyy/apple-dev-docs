@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+An object that controls the behavior of cluster writes.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -22,6 +24,10 @@ class MTRWriteParams
 ```objc
 @interface MTRWriteParams : NSObject
 ```
+
+## Overview
+
+This object controls the behavior of cluster writes. If you do not provide one (that is, you pass `nil` for the `MTRWriteParams` argument), the framework treats it as a default-initialized object.
 
 ## Topics
 

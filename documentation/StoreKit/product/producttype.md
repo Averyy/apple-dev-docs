@@ -21,6 +21,10 @@ The types of Apple In-App Purchases.
 struct ProductType
 ```
 
+## Mentions
+
+- [Merchandising subscription suites in your app](../merchandising-suites.md)
+
 ## Topics
 
 ### Getting the Product Type
@@ -32,11 +36,12 @@ struct ProductType
   A non-renewing subscription.
 - [static let autoRenewable: Product.ProductType](./producttype/autorenewable.md)
   An auto-renewable subscription.
+- [static let subscriptionBundle: Product.ProductType](./producttype/subscriptionbundle.md)
+  A single product that groups auto-renewable subscriptions from one or more apps.
+- [static let subscriptionSuite: Product.ProductType](./producttype/subscriptionsuite.md)
+  A subscription that a customer can use across several of your apps.
 ### Getting a Localized Description
 - [var localizedDescription: String](./producttype/localizeddescription.md)
-### Type Properties
-- [static let subscriptionBundle: Product.ProductType](./producttype/subscriptionbundle.md)
-- [static let subscriptionSuite: Product.ProductType](./producttype/subscriptionsuite.md)
 
 ## Relationships
 

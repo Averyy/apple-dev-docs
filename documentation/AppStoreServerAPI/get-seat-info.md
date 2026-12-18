@@ -15,8 +15,6 @@ Get the seat counts and the seat claims of a group subscription that uses develo
 
 ## Discussion
 
-> ❗ **Important**:  This endpoint is only available in the sandbox environment.
-
 Call this endpoint only for an active group subscription that uses developer-hosted invitations, where the [`invitationManagement`](./invitationmanagement.md) value in the purchaser’s transaction is `DEVELOPER`. Your app hosts the invitations to these subscriptions, and you claim a seat for each member by calling the [`Claim Seat`](./claim-seat.md) endpoint.
 
 The response, [`GetSeatInfoResponse`](./getseatinforesponse.md), contains:

@@ -21,6 +21,10 @@ Returns the first moment of a given Date, as a Date.
 func startOfDay(for date: Date) -> Date
 ```
 
+## Mentions
+
+- [Using calendars and date components](../using-calendars-and-date-components.md)
+
 ## Return Value
 
 The first moment of the given date.

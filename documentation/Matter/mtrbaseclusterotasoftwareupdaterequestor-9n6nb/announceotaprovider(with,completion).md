@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Announces the presence of a particular over-the-air (OTA) provider.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -26,6 +28,15 @@ func announceOTAProvider(with params: MTROTASoftwareUpdateRequestorClusterAnnoun
 ```objc
 - (void) announceOTAProviderWithParams:(MTROTASoftwareUpdateRequestorClusterAnnounceOTAProviderParams *) params completion:(MTRStatusCompletion) completion;
 ```
+
+## Discussion
+
+Administrators can invoke this command.
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTROTASoftwareUpdateRequestorClusterAnnounceOTAProviderParams`](../mtrotasoftwareupdaterequestorclusterannounceotaproviderparams-8dobu.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Get Program Guide command in the Channel cluster, which retrieves program guide entries that match filter criteria.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+

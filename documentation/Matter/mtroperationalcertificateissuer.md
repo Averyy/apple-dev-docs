@@ -33,6 +33,7 @@ protocol MTROperationalCertificateIssuer
 - [var shouldSkipAttestationCertificateValidation: Bool](./mtroperationalcertificateissuer/shouldskipattestationcertificatevalidation.md)
 ### Instance Methods
 - [func issueOperationalCertificate(forRequest: MTROperationalCSRInfo, attestationInfo: MTRDeviceAttestationInfo, controller: MTRDeviceController, completion: (MTROperationalCertificateChain?, (any Error)?) -> Void)](./mtroperationalcertificateissuer/issueoperationalcertificate%28forrequest,attestationinfo,controller,completion%29.md)
+  Issues an operational certificate for the device that the controller is commissioning.
 
 
 ---

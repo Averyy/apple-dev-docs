@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Modify Enabled Alarms command in the Dishwasher Alarm cluster, which enables or suppresses alarms.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+

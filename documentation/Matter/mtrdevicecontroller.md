@@ -70,6 +70,7 @@ class MTRDeviceController
 - [func pairDevice(UInt64, onboardingPayload: String) throws](./mtrdevicecontroller/pairdevice%28_,onboardingpayload%29.md)
 - [func preWarmCommissioningSession()](./mtrdevicecontroller/prewarmcommissioningsession%28%29.md)
 - [func remove(MTRServerEndpoint, queue: dispatch_queue_t, completion: () -> Void)](./mtrdevicecontroller/remove%28_,queue,completion%29.md)
+  Removes the specified server endpoint from this controller.
 - [func setDeviceControllerDelegate(any MTRDeviceControllerDelegate, queue: dispatch_queue_t)](./mtrdevicecontroller/setdevicecontrollerdelegate%28_,queue%29.md)
 - [func setNocChainIssuer(any MTRNOCChainIssuer, queue: dispatch_queue_t)](./mtrdevicecontroller/setnocchainissuer%28_,queue%29.md)
 - [func setPairingDelegate(any MTRDevicePairingDelegate, queue: dispatch_queue_t)](./mtrdevicecontroller/setpairingdelegate%28_,queue%29.md)
@@ -108,6 +109,7 @@ class MTRDeviceController
 - [class func encodeXPCSubscribeParams(MTRSubscribeParams?) -> [String : Any]?](./mtrdevicecontroller/encodexpcsubscribeparams%28_%29.md)
   Returns a serialized subscribe parameter object to send over XPC
 - [class func sharedController(withID: (any NSCopying)?, xpcConnect: MTRXPCConnectBlock) -> MTRDeviceController](./mtrdevicecontroller/sharedcontroller%28withid,xpcconnect%29-5yhq4.md)
+  Returns a shared device controller proxy for the controller object over an XPC connection.
 - [class func sharedController(withId: (any NSCopying)?, xpcConnect: MTRXPCConnectBlock) -> MTRDeviceController](./mtrdevicecontroller/sharedcontroller%28withid,xpcconnect%29-6rg64.md)
 - [class func xpcInterfaceForClientProtocol() -> NSXPCInterface](./mtrdevicecontroller/xpcinterfaceforclientprotocol%28%29.md)
   Returns an NSXPCInterface configured for MTRDeviceControllerClientProtocol.

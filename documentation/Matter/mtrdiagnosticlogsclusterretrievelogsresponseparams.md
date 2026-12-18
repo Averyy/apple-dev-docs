@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The response that the Retrieve Logs Request command in the Diagnostic Logs cluster returns, which carries a status and log content.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -27,6 +29,7 @@ class MTRDiagnosticLogsClusterRetrieveLogsResponseParams
 
 ### Initializers
 - [init(responseValue: [String : Any]) throws](./mtrdiagnosticlogsclusterretrievelogsresponseparams/init%28responsevalue%29.md)
+  Creates an instance from a response-value dictionary.
 ### Instance Properties
 - [var content: Data](./mtrdiagnosticlogsclusterretrievelogsresponseparams/content.md)
 - [var logContent: Data](./mtrdiagnosticlogsclusterretrievelogsresponseparams/logcontent.md)

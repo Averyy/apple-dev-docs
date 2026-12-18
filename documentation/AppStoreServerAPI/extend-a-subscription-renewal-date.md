@@ -23,6 +23,8 @@ To call this endpoint, provide the original transaction identifier of the subscr
 
 When this endpoint extends eligible purchased subscriptions that support Family Sharing, it automatically extends the family members’ subscriptions as well. However, the endpoint doesn’t support requests to extend a family member’s subscription directly.
 
+> **Note**:  Renewal date extensions aren’t available for a subscription bundle or suite that a customer purchases.
+
 A successful response with an `HTTP` `200` status code contains the [`ExtendRenewalDateResponse`](./extendrenewaldateresponse.md) object. The response object includes the same unique request identifier you provide in the request, and information you need to determine whether the extension succeeds. For successful extensions, the new subscription expiration date is the [`effectiveDate`](./effectivedate.md). All status codes other than `HTTP` `200` indicate that the request failed.
 
 > **Note**:  After the subscription renewal extension goes into effect, there’s no way to reverse it. The extension period doesn’t count toward the one year of paid service when the App Store calculates the developer’s commission rate.

@@ -70,7 +70,12 @@ Use these static functions and variables to perform tasks like showing the manag
 - [static func sync() async throws](./appstore/sync%28%29.md)
   Synchronizes your app’s transaction information and subscription status with information from the App Store.
 ### Merchandising
+- [static func presentMerchandising(AppStoreMerchandisingKind, from: UIViewController) async throws -> AppStoreMerchandisingKind.PresentationResult](./appstore/presentmerchandising%28_,from%29-hkrd.md)
+  Displays a sheet that merchandises your subscription bundles, using the specified view controller.
+- [static func presentMerchandising(AppStoreMerchandisingKind, from: NSWindow) async throws -> AppStoreMerchandisingKind.PresentationResult](./appstore/presentmerchandising%28_,from%29-8bblo.md)
+  Displays a sheet that merchandises your subscription bundles, using the specified window.
 - [struct AppStoreMerchandisingKind](./appstoremerchandisingkind.md)
+  A type that specifies which subscription offerings the App Store displays in a merchandising sheet.
 ### Deprecated
 - [static func presentOfferCodeRedeemSheet(in: UIWindowScene) async throws](./appstore/presentoffercoderedeemsheet%28in%29.md)
   Displays a sheet in the window scene that enables customers to redeem an offer code that you configure in App Store Connect.
@@ -79,10 +84,6 @@ Use these static functions and variables to perform tasks like showing the manag
 - [static func presentOfferCodeRedeemSheet(from: NSViewController) async throws](./appstore/presentoffercoderedeemsheet%28from%29.md)
   Displays a sheet in the view that enables customers to redeem an offer code that you configure in App Store Connect.
 ### Type Methods
-- [static func presentMerchandising(AppStoreMerchandisingKind, from: NSWindow) async throws -> AppStoreMerchandisingKind.PresentationResult](./appstore/presentmerchandising%28_,from%29-8bblo.md)
-  Display a merchandising view.
-- [static func presentMerchandising(AppStoreMerchandisingKind, from: UIViewController) async throws -> AppStoreMerchandisingKind.PresentationResult](./appstore/presentmerchandising%28_,from%29-hkrd.md)
-  Display a merchandising view.
 - [static func presentMultiSeatDataSharingConsentSheet(from: NSWindow, originalTransactionID: UInt64) async throws](./appstore/presentmultiseatdatasharingconsentsheet%28from,originaltransactionid%29-4cvx8.md)
   Presents the data sharing consent sheet from a window, where a subscriber decides whether to share account-level data with you.
 - [static func presentMultiSeatDataSharingConsentSheet(from: UIViewController, originalTransactionID: UInt64) async throws](./appstore/presentmultiseatdatasharingconsentsheet%28from,originaltransactionid%29-8pwjw.md)

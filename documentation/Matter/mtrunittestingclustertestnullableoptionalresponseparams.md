@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The response that the Test Nullable Optional Request command in the Unit Testing cluster returns, describing the argument it received.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -27,6 +29,7 @@ class MTRUnitTestingClusterTestNullableOptionalResponseParams
 
 ### Initializers
 - [init(responseValue: [String : Any]) throws](./mtrunittestingclustertestnullableoptionalresponseparams/init%28responsevalue%29.md)
+  Creates an instance from a response-value dictionary.
 ### Instance Properties
 - [var originalValue: NSNumber?](./mtrunittestingclustertestnullableoptionalresponseparams/originalvalue.md)
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrunittestingclustertestnullableoptionalresponseparams/timedinvoketimeoutms.md)

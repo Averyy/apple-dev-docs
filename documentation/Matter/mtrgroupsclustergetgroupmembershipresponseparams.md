@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The response that the Get Group Membership command in the Groups cluster returns, which carries the remaining capacity and a list of group IDs.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -27,6 +29,7 @@ class MTRGroupsClusterGetGroupMembershipResponseParams
 
 ### Initializers
 - [init(responseValue: [String : Any]) throws](./mtrgroupsclustergetgroupmembershipresponseparams/init%28responsevalue%29.md)
+  Creates an instance from a response-value dictionary.
 ### Instance Properties
 - [var capacity: NSNumber?](./mtrgroupsclustergetgroupmembershipresponseparams/capacity.md)
 - [var groupList: [Any]](./mtrgroupsclustergetgroupmembershipresponseparams/grouplist.md)

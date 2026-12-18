@@ -21,6 +21,10 @@ The time zone of the calendar.
 var timeZone: TimeZone { get set }
 ```
 
+## Mentions
+
+- [Using calendars and date components](../using-calendars-and-date-components.md)
+
 ## See Also
 
 ### Getting Calendar Information

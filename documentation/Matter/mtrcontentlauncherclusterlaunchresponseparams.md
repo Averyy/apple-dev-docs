@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The response that the Launch Content and Launch URL commands in the Content Launcher cluster return, which carries a status and optional data.
+
 **Availability**:
 - iOS 16.1+ - Deprecated in 16.4
 - iPadOS 16.1+ - Deprecated in 16.4

@@ -15,6 +15,10 @@ The product identifier of the In-App Purchase.
 string productId
 ```
 
+## Mentions
+
+- [App Store Server Notifications changelog](./app-store-server-notifications-changelog.md)
+
 ## Discussion
 
 You create product identifiers for in-app purchases in App Store Connect.

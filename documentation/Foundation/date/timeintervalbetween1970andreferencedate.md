@@ -21,6 +21,10 @@ The number of seconds from 1 January 1970 to the reference date, 1 January 2001.
 static let timeIntervalBetween1970AndReferenceDate: Double
 ```
 
+## Mentions
+
+- [Comparing points in time and time spans](../comparing-points-in-time-and-time-spans.md)
+
 ## See Also
 
 ### Getting Time Intervals

@@ -150,6 +150,8 @@ func perform() async throws -> some ReturnsValue<Int> & OpensAppIntent {
 ## See Also
 
 ### Results
+- [Returning results and dialogues from an app intent](./returning-results-and-dialogues-from-an-app-intent.md)
+  Provide a result that tells people what your app intent did and shares its output with other actions.
 - [struct IntentDialog](./intentdialog.md)
   The text you want the system to display, or speak, when requesting a value, asking for disambiguation, or confirming an action.
 - [struct IntentResultContainer](./intentresultcontainer.md)

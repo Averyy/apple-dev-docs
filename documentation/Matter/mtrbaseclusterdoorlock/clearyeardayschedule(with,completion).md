@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Clears the specific year day schedule or all year day schedules for the specific user.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -26,6 +28,11 @@ func clearYearDaySchedule(with params: MTRDoorLockClusterClearYearDaySchedulePar
 ```objc
 - (void) clearYearDayScheduleWithParams:(MTRDoorLockClusterClearYearDayScheduleParams *) params completion:(MTRStatusCompletion) completion;
 ```
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTRDoorLockClusterClearYearDayScheduleParams`](../mtrdoorlockclusterclearyeardayscheduleparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

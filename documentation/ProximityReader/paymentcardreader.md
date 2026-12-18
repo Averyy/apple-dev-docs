@@ -1,6 +1,6 @@
 # PaymentCardReader
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Kind**: class  
 **Role**: Class
 
@@ -23,12 +23,17 @@ class PaymentCardReader
 
 ## Overview
 
-A `PaymentCardReader` object coordinates the reading of payment and loyalty cards using existing iPhone hardware. Use it to read cards that might otherwise require specialized hardware. For example, use it to collect contactless payment information from another iPhone or from NFC-enabled hardware, such as NFC-enabled plastic cards.
+Use a `PaymentCardReader` object to prepare the device to accept contactless payments and loyalty cards with Tap to Pay on iPhone. Check [`isSupported`](./paymentcardreader/issupported.md), then call [`prepare(using:)`](./paymentcardreader/prepare%28using%29.md) to configure the device and obtain a [`PaymentCardReaderSession`](./paymentcardreadersession.md). Use the session to read cards.
 
-After you create the `PaymentCardReader` object, call [`prepare(using:)`](./paymentcardreader/prepare%28using%29.md) to validate the payment pipeline and receive a new [`PaymentCardReaderSession`](./paymentcardreadersession.md). Use the session object to read card information related to payments and refunds, or to verify card information.
+Tap to Pay on iPhone requires the Tap to Pay on iPhone entitlement and a participating payment service provider that’s Level 3 certified. It follows the PCI MPoC Standard, which uses Level 2 certified payment kernels and a user interface for reading contactless payment cards. To request the entitlement, see [Setting up Tap to Pay on iPhone](./setting-up-the-entitlement-for-tap-to-pay-on-iphone.md).
 
 ## Topics
 
+### Using Store and Forward mode
+- [func prepareStoreAndForward() async throws -> StoreAndForwardPaymentCardReaderSession](./paymentcardreader/preparestoreandforward%28%29.md)
+  Configures the pipeline for reading payment or loyalty cards in Store and Forward mode.
+- [func fetchPaymentCardReaderStore() throws -> PaymentCardReaderStore](./paymentcardreader/fetchpaymentcardreaderstore%28%29.md)
+  Returns a store containing the read results the framework obtained using a Store and Forward session.
 ### Creating a payment reader
 - [init(options: PaymentCardReader.Options)](./paymentcardreader/init%28options%29.md)
   Creates a payment card reader with the specified options.
@@ -66,11 +71,6 @@ After you create the `PaymentCardReader` object, call [`prepare(using:)`](./paym
   Configures the pipeline for reading payment or loyalty cards.
 - [PaymentCardReader.UpdateEvent](./paymentcardreader/updateevent.md)
   An event you receive during the configuration of the payment system.
-### Instance Methods
-- [func fetchPaymentCardReaderStore() throws -> PaymentCardReaderStore](./paymentcardreader/fetchpaymentcardreaderstore%28%29.md)
-  Returns a store containing the read results the framework obtained using a Store and Forward session.
-- [func prepareStoreAndForward() async throws -> StoreAndForwardPaymentCardReaderSession](./paymentcardreader/preparestoreandforward%28%29.md)
-  Configures the pipeline for reading payment or loyalty cards in Store and Forward mode.
 
 ## Relationships
 
@@ -80,11 +80,9 @@ After you create the `PaymentCardReader` object, call [`prepare(using:)`](./paym
 
 ## See Also
 
-### Payment card reader
-- [Setting up Tap to Pay on iPhone](./setting-up-the-entitlement-for-tap-to-pay-on-iphone.md)
-  Request and configure the required entitlement to support Tap to Pay on iPhone.
-- [Adding support for Tap to Pay on iPhone to your app](./adding-support-for-tap-to-pay-on-iphone-to-your-app.md)
-  Configure your app to use Tap to Pay on iPhone to read contactless payment cards.
+### Payment cards
+- [Payment cards](./payment-cards.md)
+  Accept contactless payments and read loyalty passes with Tap to Pay on iPhone.
 - [class PaymentCardReaderSession](./paymentcardreadersession.md)
   The object you use to start reading a contactless payment or loyalty card.
 

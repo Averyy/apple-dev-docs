@@ -4,7 +4,7 @@
 **Kind**: method  
 **Role**: Instance Method
 
-Command CancelRecordProgram
+Cancels recording for a specific program or series.
 
 **Availability**:
 - iOS 18.4+
@@ -29,9 +29,10 @@ func cancelRecordProgram(with params: MTRChannelClusterCancelRecordProgramParams
 - (void) cancelRecordProgramWithParams:(MTRChannelClusterCancelRecordProgramParams *) params completion:(MTRStatusCompletion) completion;
 ```
 
-## Discussion
+## Parameters
 
-Cancel recording for a specific program or series.
+- `params`: The parameters of the command, as an [`MTRChannelClusterCancelRecordProgramParams`](../mtrchannelclustercancelrecordprogramparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

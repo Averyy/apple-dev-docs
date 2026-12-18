@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The response that the Review Fabric Restrictions command in the Access Control cluster returns, which carries a token for tracking the review.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+
@@ -27,7 +29,7 @@ class MTRAccessControlClusterReviewFabricRestrictionsResponseParams
 
 ### Initializers
 - [init(responseValue: [String : Any]) throws](./mtraccesscontrolclusterreviewfabricrestrictionsresponseparams/init%28responsevalue%29.md)
-  Initialize an MTRAccessControlClusterReviewFabricRestrictionsResponseParams with a response-value dictionary of the sort that MTRDeviceResponseHandler would receive.
+  Creates an instance from a response-value dictionary.
 ### Instance Properties
 - [var token: NSNumber](./mtraccesscontrolclusterreviewfabricrestrictionsresponseparams/token.md)
 

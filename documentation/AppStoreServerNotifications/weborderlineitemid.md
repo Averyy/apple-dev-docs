@@ -27,7 +27,11 @@ This value applies only to auto-renewable subscriptions.
 - [type transactionId](./transactionid.md)
   The unique identifier for a transaction, such as an In-App Purchase, restored purchase, or subscription renewal.
 - [type previousOriginalTransactionId](./previousoriginaltransactionid.md)
-  The original transaction identifier of a subscription before migration.
+  The original transaction identifier of the subscription that this subscription replaces.
+- [type bundleTransactionId](./bundletransactionid.md)
+  The unique identifier of the transaction for the bundle that includes this product.
+- [type bundleOriginalTransactionId](./bundleoriginaltransactionid.md)
+  The transaction identifier of the original purchase of the bundle that includes this product.
 
 
 ---

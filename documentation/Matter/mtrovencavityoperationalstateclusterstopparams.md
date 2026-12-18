@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Stop command in the Oven Cavity Operational State cluster, which stops the oven’s operation.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+

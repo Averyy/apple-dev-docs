@@ -276,7 +276,7 @@ When designing a semantic pass, be sure to also provide text fields to ensure ba
 
 ![A screenshot of the text field component in Pass Designer.](https://developer.apple.com/tutorials/images/com.apple.walletpasses/pass-designer-text-fields-overview@2x.png)
 
-Semantic boarding passes and event passes are backward-compatible and fall back to using text fields. For more information, see [Ensure backward compatibility](./creating-an-airline-boarding-pass-using-semantic-tags.md#Ensure-backward-compatibility) and [Provide content for your pass fields](./defining-the-metadata-of-your-wallet-pass.md#Provide-content-for-your-pass-fields).
+Semantic boarding passes and event passes are backward-compatible and fall back to using text fields. For more information, see [Support devices without semantic tags](./creating-dynamic-airline-boarding-passes-by-using-semantic-tags.md#Support-devices-without-semantic-tags) and [Provide content for your pass fields](./defining-the-metadata-of-your-wallet-pass.md#Provide-content-for-your-pass-fields).
 
 ## Upload your pass bundle to Pass Builder
 

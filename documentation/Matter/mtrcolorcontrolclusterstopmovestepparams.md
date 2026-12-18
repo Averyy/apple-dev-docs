@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Stop Move Step command in the Color Control cluster, which stops move and step transitions in progress.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

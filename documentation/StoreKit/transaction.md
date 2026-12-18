@@ -25,6 +25,8 @@ struct Transaction
 
 - [Supporting offer codes in your app](./supporting-offer-codes-in-your-app.md)
 - [Supporting subscription offer codes in your app](./supporting-subscription-offer-codes-in-your-app.md)
+- [Merchandising subscription bundles in your app](./merchandising-bundles.md)
+- [Merchandising subscription suites in your app](./merchandising-suites.md)
 - [Supporting monthly subscriptions with a 12-month commitment](./supporting-monthly-subscriptions-with-a-12-month-commitment.md)
 - [Supporting win-back offers in your app](./supporting-win-back-offers-in-your-app.md)
 - [Managing the life cycle of monthly subscriptions with a 12-month commitment](./managing-lifecycle-of-monthly-subscriptions-with-a-12-month-commitment.md)
@@ -34,6 +36,7 @@ struct Transaction
 - [Choosing a receipt validation technique](./choosing-a-receipt-validation-technique.md)
 - [Choosing a StoreKit API for Apple In-App Purchases](./choosing-a-storekit-api-for-in-app-purchases.md)
 - [Implementing offer codes in your app](./implementing-offer-codes-in-your-app.md)
+- [Testing a volume purchase in Xcode](./testing-a-volume-purchase-in-xcode.md)
 - [Testing Ask to Buy in the sandbox environment](./testing-ask-to-buy-in-the-sandbox-environment.md)
 - [Validating receipts with the App Store](./validating-receipts-with-the-app-store.md)
 
@@ -160,12 +163,6 @@ All Apple In-App Purchases that customers make are equally available to your app
 - [Transaction.CommitmentInfo](./transaction/commitmentinfo-swift.struct.md)
 ### Instance Properties
 - [let billingPlanType: SubscriptionInfo.BillingPlanType?](./transaction/billingplantype.md)
-- [var bundleOriginalTransactionID: String?](./transaction/bundleoriginaltransactionid.md)
-- [var bundleProductID: String?](./transaction/bundleproductid.md)
-  Identifies the bundle product the transaction is for. If this transaction is created as a result of a subscription bundle purchase or renewal, this field will be populated with the product ID of the bundle.
-- [var bundleSubscriptionGroupID: String?](./transaction/bundlesubscriptiongroupid.md)
-  Identifies the subscription bundle group the transaction is for.
-- [var bundleTransactionID: String?](./transaction/bundletransactionid.md)
 - [let commitmentInfo: Transaction.CommitmentInfo?](./transaction/commitmentinfo-swift.property.md)
 - [var previousOriginalTransactionID: UInt64?](./transaction/previousoriginaltransactionid.md)
   The original transaction ID of the subscription this one replaced when a customer switched between a standalone auto-renewable subscription and a subscription bundle (in either direction).

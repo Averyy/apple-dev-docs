@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The response that the Stay Active Request command in the ICD Management cluster returns, which carries the promised active duration.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+
@@ -27,7 +29,7 @@ class MTRICDManagementClusterStayActiveResponseParams
 
 ### Initializers
 - [init(responseValue: [String : Any]) throws](./mtricdmanagementclusterstayactiveresponseparams/init%28responsevalue%29.md)
-  Initialize an MTRICDManagementClusterStayActiveResponseParams with a response-value dictionary of the sort that MTRDeviceResponseHandler would receive.
+  Creates an instance from a response-value dictionary.
 ### Instance Properties
 - [var promisedActiveDuration: NSNumber](./mtricdmanagementclusterstayactiveresponseparams/promisedactiveduration.md)
 

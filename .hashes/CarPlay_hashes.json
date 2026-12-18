@@ -4444,6 +4444,10 @@
       "file_path": "documentation/CarPlay/integrating-your-audio-app-with-carplay.md",
       "hash": "4e6e307e63c06c0e4e590b7c075cddaa5dce7b98579abf5b7e529c20d63c3421"
     },
+    "https://developer.apple.com/documentation/carplay/integrating-your-video-app-with-carplay": {
+      "file_path": "documentation/CarPlay/integrating-your-video-app-with-carplay.md",
+      "hash": "ca384fff0a5ae40ef7133d221bae4c2d7749e7247b80a46a54a788a9cc03857b"
+    },
     "https://developer.apple.com/documentation/carplay/list-content": {
       "file_path": "documentation/CarPlay/list-content.md",
       "hash": "99d2d5a351df95de35e33a89ebacd96f23c1f708e5b0602466ebfc698b7dbab9"
@@ -4498,7 +4502,7 @@
     },
     "https://developer.apple.com/documentation/carplay/video": {
       "file_path": "documentation/CarPlay/video.md",
-      "hash": "aceec218d9532ec0512b1c92eaa3eb567f99632b8a10ba9a0d0d1ceba56654ca"
+      "hash": "52447d6ea21174a6829cb6bb2d83982ae8d0410d0fc5e8563aad1f181430021b"
     },
     "https://developer.apple.com/documentation/carplay/voice-based-conversation": {
       "file_path": "documentation/CarPlay/voice-based-conversation.md",
@@ -8948,6 +8952,10 @@
       "file_path": "documentation/CarPlay/integrating-your-audio-app-with-carplay.md",
       "hash": "4e6e307e63c06c0e4e590b7c075cddaa5dce7b98579abf5b7e529c20d63c3421"
     },
+    "https://developer.apple.com/tutorials/data/documentation/carplay/integrating-your-video-app-with-carplay.json": {
+      "file_path": "documentation/CarPlay/integrating-your-video-app-with-carplay.md",
+      "hash": "ca384fff0a5ae40ef7133d221bae4c2d7749e7247b80a46a54a788a9cc03857b"
+    },
     "https://developer.apple.com/tutorials/data/documentation/carplay/list-content.json": {
       "file_path": "documentation/CarPlay/list-content.md",
       "hash": "99d2d5a351df95de35e33a89ebacd96f23c1f708e5b0602466ebfc698b7dbab9"
@@ -9002,7 +9010,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/video.json": {
       "file_path": "documentation/CarPlay/video.md",
-      "hash": "aceec218d9532ec0512b1c92eaa3eb567f99632b8a10ba9a0d0d1ceba56654ca"
+      "hash": "52447d6ea21174a6829cb6bb2d83982ae8d0410d0fc5e8563aad1f181430021b"
     },
     "https://developer.apple.com/tutorials/data/documentation/carplay/voice-based-conversation.json": {
       "file_path": "documentation/CarPlay/voice-based-conversation.md",
@@ -9013,6 +9021,6 @@
     "render": {
       "version": 4
     },
-    "total_pages": 2252
+    "total_pages": 2254
   }
 }

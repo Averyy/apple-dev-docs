@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The response that commands such as Add NOC and Remove Fabric in the Operational Credentials cluster return, with a status code and fabric index.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -27,6 +29,7 @@ class MTROperationalCredentialsClusterNOCResponseParams
 
 ### Initializers
 - [init(responseValue: [String : Any]) throws](./mtroperationalcredentialsclusternocresponseparams/init%28responsevalue%29.md)
+  Creates an instance from a response-value dictionary.
 ### Instance Properties
 - [var debugText: String?](./mtroperationalcredentialsclusternocresponseparams/debugtext.md)
 - [var fabricIndex: NSNumber?](./mtroperationalcredentialsclusternocresponseparams/fabricindex.md)

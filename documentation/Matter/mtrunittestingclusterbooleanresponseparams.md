@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The response that several structure and list argument commands in the Unit Testing cluster return, which carries a single Boolean value.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -27,6 +29,7 @@ class MTRUnitTestingClusterBooleanResponseParams
 
 ### Initializers
 - [init(responseValue: [String : Any]) throws](./mtrunittestingclusterbooleanresponseparams/init%28responsevalue%29.md)
+  Creates an instance from a response-value dictionary.
 ### Instance Properties
 - [var timedInvokeTimeoutMs: NSNumber?](./mtrunittestingclusterbooleanresponseparams/timedinvoketimeoutms.md)
   Controls whether the command is a timed command (using Timed Invoke).

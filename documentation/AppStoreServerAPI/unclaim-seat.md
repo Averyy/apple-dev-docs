@@ -15,8 +15,6 @@ Release a claimed seat in a group subscription that uses developer-hosted invita
 
 ## Discussion
 
-> ❗ **Important**:  This endpoint is only available in the sandbox environment.
-
 Call this endpoint only for an active group subscription that uses developer-hosted invitations, where the [`invitationManagement`](./invitationmanagement.md) value in the purchaser’s transaction is `DEVELOPER`. Unclaim a seat when a member leaves the group or the group purchaser removes them, and revoke that member’s access in your system. If the number of claimed seats is then lower than the [`totalSeatCount`](./totalseatcount.md), a seat becomes available to claim.
 
 When the group purchaser reduces the number of seats, the change takes effect at the next renewal date. Outside of a refund, the number of seats doesn’t go down during a subscription period. The App Store doesn’t unclaim any seats when the subscription renews. If the number of claimed seats exceeds the number of seats in the subscription after it renews, call this endpoint to release the excess seats.

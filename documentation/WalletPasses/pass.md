@@ -23,6 +23,7 @@ object Pass
 - [Showing a Pass on the Lock Screen](./showing-a-pass-on-the-lock-screen.md)
 - [Adding a Web Service to Update Passes](./adding-a-web-service-to-update-passes.md)
 - [Building a Pass](./building-a-pass.md)
+- [Creating dynamic airline boarding passes by using semantic tags](./creating-dynamic-airline-boarding-passes-by-using-semantic-tags.md)
 - [Creating the Source for a Pass](./creating-the-source-for-a-pass.md)
 - [Distributing and updating a pass](./distributing-and-updating-a-pass.md)
 

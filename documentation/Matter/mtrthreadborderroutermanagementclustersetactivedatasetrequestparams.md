@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Set Active Dataset Request command in the Thread Border Router Management cluster, which sets the active dataset.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+

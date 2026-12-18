@@ -21,6 +21,10 @@ Gets the customer’s most recent transaction for an Apple In-App Purchase.
 static func latest(for productID: String) async -> VerificationResult<Transaction>?
 ```
 
+## Mentions
+
+- [Testing restoring purchases in Xcode](../testing-restoring-purchases-in-xcode.md)
+
 ## Return Value
 
 A [`VerificationResult`](../verificationresult.md) with a single [`Transaction`](../transaction.md), or `nil` if the customer hasn’t purchased the product.

@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+An interface to information about a content app running on a video player device.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -22,6 +24,12 @@ class MTRBaseClusterApplicationBasic
 ```objc
 @interface MTRBaseClusterApplicationBasic : MTRGenericBaseCluster
 ```
+
+## Overview
+
+This cluster provides information about a content app running on a video player device that appears as an endpoint.
+
+Use this class to read the attributes of this cluster on one endpoint of a node. Create an instance with [`init(device:endpointID:queue:)`](./mtrbaseclusterapplicationbasic/init%28device,endpointid,queue%29.md), passing the [`MTRBaseDevice`](./mtrbasedevice.md) that represents the node, the ID of the endpoint, and the queue on which the framework calls your completion handlers.
 
 ## Topics
 

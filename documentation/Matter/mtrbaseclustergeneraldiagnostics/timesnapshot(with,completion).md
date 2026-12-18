@@ -4,7 +4,7 @@
 **Kind**: method  
 **Role**: Instance Method
 
-Command TimeSnapshot
+Obtains a correlated view of the server’s system time and wall-clock time.
 
 **Availability**:
 - iOS 18.4+
@@ -31,7 +31,12 @@ func timeSnapshot(with params: MTRGeneralDiagnosticsClusterTimeSnapshotParams?) 
 
 ## Discussion
 
-This command MAY be used by a client to obtain a correlated view of both System Time, and, if currently synchronized and supported, “wall clock time” of the server.
+The response contains the server’s system time and, if the server has a synchronized wall clock, its wall-clock time.
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTRGeneralDiagnosticsClusterTimeSnapshotParams`](../mtrgeneraldiagnosticsclustertimesnapshotparams.md) object. Pass `nil` if the command doesn’t require any properties from the parameter type.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the handler receives a response, an [`MTRGeneralDiagnosticsClusterTimeSnapshotResponseParams`](../mtrgeneraldiagnosticsclustertimesnapshotresponseparams.md) parameter.
 
 
 ---

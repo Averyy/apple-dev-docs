@@ -55,6 +55,11 @@ Browse the topics below to find samples relevant to a concept you want to learn 
   Apply MSAA to enhance the rendering of edges with custom resolve options and immediate and tile-based resolve paths.
 - [Achieving smooth frame rates with a Metal display link](./achieving-smooth-frame-rates-with-a-metal-display-link.md)
   Pace rendering with minimal input latency while providing essential information to the operating system for power-efficient rendering, thermal mitigation, and the scheduling of sustainable workloads.
+### MetalFX
+- [Applying temporal antialiasing and upscaling using MetalFX](../MetalFX/applying-temporal-antialiasing-and-upscaling-using-metalfx.md)
+  Reduce render workloads while increasing image detail with MetalFX.
+- [Interpolating frames with MetalFX](../MetalFX/interpolating-frames-with-metalfx.md)
+  Increase your app’s visual frame rate by generating extra frames between the ones it renders.
 ### Textures
 - [Combining blit and compute operations in a single pass](./combining-blit-and-compute-operations-in-a-single-pass.md)
   Run concurrent blit commands and then a compute dispatch in a single pass with a unified compute encoder.

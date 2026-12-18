@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Start Diagnostics command in the Energy EVSE cluster, which starts self-diagnostics.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+

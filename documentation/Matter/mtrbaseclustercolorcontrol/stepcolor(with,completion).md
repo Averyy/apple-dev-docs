@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Adjusts the color of the device.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -26,6 +28,15 @@ func stepColor(with params: MTRColorControlClusterStepColorParams) async throws
 ```objc
 - (void) stepColorWithParams:(MTRColorControlClusterStepColorParams *) params completion:(MTRStatusCompletion) completion;
 ```
+
+## Discussion
+
+The command changes the color by a relative step over a transition time.
+
+## Parameters
+
+- `params`: An [`MTRColorControlClusterStepColorParams`](../mtrcolorcontrolclusterstepcolorparams.md) object that contains the command’s parameters, including the step for each color coordinate and the transition time.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

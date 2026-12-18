@@ -4,6 +4,8 @@
 **Kind**: typealias  
 **Role**: Type Alias
 
+A handler that receives the resulting values or an error from a device controller request over XPC.
+
 **Availability**:
 - iOS 16.0+
 - iPadOS 16.0+

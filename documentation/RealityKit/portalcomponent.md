@@ -147,7 +147,7 @@ Different lighting environments light the portal crossing entities based on whic
 ### Defining the portal volume
 - [PortalComponent.Volume](./portalcomponent/volume.md)
   A box-shaped region in portal-local space that defines a volumetric portal boundary.
-### Configuring lighting blend
+### Configuring a lighting blend
 - [var lightingBlendDistance: Float](./portalcomponent/lightingblenddistance.md)
   The distance over which crossing-entity lighting blends between the host scene and the portal world.
 ### Configuring clipping and crossing

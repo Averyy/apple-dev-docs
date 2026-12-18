@@ -21,8 +21,6 @@ The price tiers that your app provides for the seats of an Advanced Commerce sub
 
 ## Discussion
 
-> ❗ **Important**:  Multiseat purchases with the Advanced Commerce API are only available in the sandbox environment.
-
 This array contains the price tiers from your app’s request for a subscription item that a customer buys as a multiseat purchase. The tiers appear in order, from the most expensive tier to the least expensive, and the array contains up to five tiers.
 
 The `seatPriceTiers` field of [`advancedCommerceTransactionItem`](./advancedcommercetransactionitem.md) and the `seatRenewalPriceTiers` field of [`advancedCommerceRenewalItem`](./advancedcommercerenewalitem.md) use this type. To find the number of seats the transaction includes at each price, see the `priceTiers` array of [`TransactionMultiSeatInfo`](./transactionmultiseatinfo.md).

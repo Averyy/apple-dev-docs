@@ -13,8 +13,6 @@ With the Advanced Commerce API, you sell multiseat subscriptions through Group P
 
 Multiseat purchases require version 2 of the in-app requests and server endpoints. Set the `version` of each in-app request to `2`. A version 1 request for a multiseat subscription fails with [`SubsForGroupsRequiresLatestVersionError`](./subsforgroupsrequireslatestversionerror.md).
 
-> ❗ **Important**: Multiseat purchases are only available in the sandbox environment.
-
 ## Turn on multiseat purchasing
 
 Before you offer group subscriptions, turn on multiseat purchasing for your generic product ID for subscriptions in App Store Connect. For more information, see [Manage purchase options for an auto-renewable subscription](https://developer.apple.com/help/app-store-connect/manage-subscriptions/manage-purchase-options-for-auto-renewable-subscriptions).

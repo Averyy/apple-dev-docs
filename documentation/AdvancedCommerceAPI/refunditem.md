@@ -17,8 +17,6 @@ object RefundItem
 
 ## Discussion
 
-> ❗ **Important**: Multiseat purchases are only available in the sandbox environment.
-
 For a subscription that a customer buys as a multiseat purchase, you can’t combine a `refundType` of `CUSTOM` with a `revoke` value of `true`; the request fails with [`CustomRefundWithRevokeNotAllowedForMultiSeatSubscriptionError`](./customrefundwithrevokenotallowedformultiseatsubscriptionerror.md). Use a `refundType` of `FULL` or `PRORATED` to revoke a multiseat subscription. To revoke only some of its unclaimed seats, call the [`Revoke Subscription`](./revoke-subscription.md) endpoint with a [`revokeSeatQuantity`](./revokeseatquantity.md) instead.
 
 ## Properties

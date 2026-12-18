@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Unlock With Timeout command in the Door Lock cluster, which unlocks the door with a timeout.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

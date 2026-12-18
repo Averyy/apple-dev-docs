@@ -29,6 +29,7 @@ protocol OpenIntent : SystemIntent
 - [Getting started with the App Intents framework](./getting-started-with-the-app-intents-framework.md)
 - [Making app entities available in Spotlight](./making-app-entities-available-in-spotlight.md)
 - [Presenting an entity as a card snippet](./presenting-an-entity-as-a-card-snippet.md)
+- [Returning results and dialogues from an app intent](./returning-results-and-dialogues-from-an-app-intent.md)
 
 ## Overview
 

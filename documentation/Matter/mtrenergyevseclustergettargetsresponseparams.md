@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The response that the Get Targets command in the Energy EVSE cluster returns, with the charging targets.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+
@@ -27,7 +29,7 @@ class MTREnergyEVSEClusterGetTargetsResponseParams
 
 ### Initializers
 - [init(responseValue: [String : Any]) throws](./mtrenergyevseclustergettargetsresponseparams/init%28responsevalue%29.md)
-  Initialize an MTREnergyEVSEClusterGetTargetsResponseParams with a response-value dictionary of the sort that MTRDeviceResponseHandler would receive.
+  Creates an instance from a response-value dictionary.
 ### Instance Properties
 - [var chargingTargetSchedules: [Any]](./mtrenergyevseclustergettargetsresponseparams/chargingtargetschedules.md)
 

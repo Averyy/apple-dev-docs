@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+An interface for configuring a valve.
+
 **Availability**:
 - iOS 17.6+
 - iPadOS 17.6+
@@ -23,6 +25,10 @@ class MTRBaseClusterValveConfigurationAndControl
 @interface MTRBaseClusterValveConfigurationAndControl : MTRGenericBaseCluster
 ```
 
+## Overview
+
+Use this class to read and write the attributes of this cluster and send its commands to one endpoint of a node. Create an instance with [`init(device:endpointID:queue:)`](./mtrbaseclustervalveconfigurationandcontrol/init%28device,endpointid,queue%29.md), passing the [`MTRBaseDevice`](./mtrbasedevice.md) that represents the node, the ID of the endpoint, and the queue on which the framework calls your completion handlers.
+
 ## Topics
 
 ### Initializers
@@ -31,8 +37,10 @@ class MTRBaseClusterValveConfigurationAndControl
 ### Instance Methods
 - [func close(completion: ((any Error)?) -> Void)](./mtrbaseclustervalveconfigurationandcontrol/close%28completion%29.md)
 - [func close(with: MTRValveConfigurationAndControlClusterCloseParams?, completion: ((any Error)?) -> Void)](./mtrbaseclustervalveconfigurationandcontrol/close%28with,completion%29.md)
+  Sets the valve to its closed position.
 - [func open(completion: ((any Error)?) -> Void)](./mtrbaseclustervalveconfigurationandcontrol/open%28completion%29.md)
 - [func open(with: MTRValveConfigurationAndControlClusterOpenParams?, completion: ((any Error)?) -> Void)](./mtrbaseclustervalveconfigurationandcontrol/open%28with,completion%29.md)
+  Sets the valve to its open position.
 - [func readAttributeAcceptedCommandList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclustervalveconfigurationandcontrol/readattributeacceptedcommandlist%28completion%29.md)
 - [func readAttributeAttributeList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclustervalveconfigurationandcontrol/readattributeattributelist%28completion%29.md)
 - [func readAttributeAutoCloseTime(completion: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclustervalveconfigurationandcontrol/readattributeautoclosetime%28completion%29.md)

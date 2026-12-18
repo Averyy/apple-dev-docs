@@ -20,6 +20,7 @@ static var messages: Message.Messages { get }
 
 ## Mentions
 
+- [Testing price increase consent in Xcode](../testing-price-increase-consent-in-xcode.md)
 - [Testing failing subscription renewals and Apple In-App Purchases](../testing-failing-subscription-renewals-and-in-app-purchases.md)
 - [Merchandising win-back offers in your app](../merchandising-win-back-offers-in-your-app.md)
 

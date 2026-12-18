@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The response that the Time Snapshot command in the General Diagnostics cluster returns, which carries the system time and the POSIX time.
+
 **Availability**:
 - iOS 18.4+
 - iPadOS 18.4+
@@ -27,7 +29,7 @@ class MTRGeneralDiagnosticsClusterTimeSnapshotResponseParams
 
 ### Initializers
 - [init(responseValue: [String : Any]) throws](./mtrgeneraldiagnosticsclustertimesnapshotresponseparams/init%28responsevalue%29.md)
-  Initialize an MTRGeneralDiagnosticsClusterTimeSnapshotResponseParams with a response-value dictionary of the sort that MTRDeviceResponseHandler would receive.
+  Creates an instance from a response-value dictionary.
 ### Instance Properties
 - [var posixTimeMs: NSNumber?](./mtrgeneraldiagnosticsclustertimesnapshotresponseparams/posixtimems.md)
 - [var systemTimeMs: NSNumber](./mtrgeneraldiagnosticsclustertimesnapshotresponseparams/systemtimems.md)

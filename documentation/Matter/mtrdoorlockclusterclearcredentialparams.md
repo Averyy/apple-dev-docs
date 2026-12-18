@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Clear Credential command in the Door Lock cluster, which clears one credential, all of one type, or all credentials.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

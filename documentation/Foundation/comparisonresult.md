@@ -26,6 +26,11 @@ enum ComparisonResult
 enum NSComparisonResult : NSInteger;
 ```
 
+## Mentions
+
+- [Comparing points in time and time spans](./comparing-points-in-time-and-time-spans.md)
+- [Representing spans of time with date intervals](./representing-spans-of-time-with-date-intervals.md)
+
 ## Overview
 
 These constants are used to indicate how items in a request are ordered, from the first one given in a method invocation or function call to the last (that is, left to right in code).

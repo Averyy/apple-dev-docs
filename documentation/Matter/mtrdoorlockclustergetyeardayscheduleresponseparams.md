@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The response that the Get Year Day Schedule command in the Door Lock cluster returns, which carries a schedule’s local start and end times.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -27,6 +29,7 @@ class MTRDoorLockClusterGetYearDayScheduleResponseParams
 
 ### Initializers
 - [init(responseValue: [String : Any]) throws](./mtrdoorlockclustergetyeardayscheduleresponseparams/init%28responsevalue%29.md)
+  Creates an instance from a response-value dictionary.
 ### Instance Properties
 - [var localEndTime: NSNumber?](./mtrdoorlockclustergetyeardayscheduleresponseparams/localendtime.md)
 - [var localStartTime: NSNumber?](./mtrdoorlockclustergetyeardayscheduleresponseparams/localstarttime.md)

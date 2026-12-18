@@ -24,6 +24,8 @@ struct Status
 ## Mentions
 
 - [Choosing a StoreKit API for Apple In-App Purchases](../../choosing-a-storekit-api-for-in-app-purchases.md)
+- [Merchandising subscription bundles in your app](../../merchandising-bundles.md)
+- [Merchandising subscription suites in your app](../../merchandising-suites.md)
 
 ## Overview
 

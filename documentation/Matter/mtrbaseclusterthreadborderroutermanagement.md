@@ -4,7 +4,7 @@
 **Kind**: class  
 **Role**: Class
 
-Cluster Thread Border Router Management
+An interface for managing the Thread network of a Thread border router.
 
 **Availability**:
 - iOS 18.4+
@@ -25,10 +25,6 @@ class MTRBaseClusterThreadBorderRouterManagement
 @interface MTRBaseClusterThreadBorderRouterManagement : MTRGenericBaseCluster
 ```
 
-## Overview
-
-Manage the Thread network of Thread Border Router
-
 ## Topics
 
 ### Initializers
@@ -37,10 +33,10 @@ Manage the Thread network of Thread Border Router
 ### Instance Methods
 - [func getActiveDatasetRequest(completion: (MTRThreadBorderRouterManagementClusterDatasetResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterthreadborderroutermanagement/getactivedatasetrequest%28completion%29.md)
 - [func getActiveDatasetRequest(with: MTRThreadBorderRouterManagementClusterGetActiveDatasetRequestParams?, completion: (MTRThreadBorderRouterManagementClusterDatasetResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterthreadborderroutermanagement/getactivedatasetrequest%28with,completion%29.md)
-  Command GetActiveDatasetRequest
+  Requests the active operational dataset of the border router’s Thread network.
 - [func getPendingDatasetRequest(completion: (MTRThreadBorderRouterManagementClusterDatasetResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterthreadborderroutermanagement/getpendingdatasetrequest%28completion%29.md)
 - [func getPendingDatasetRequest(with: MTRThreadBorderRouterManagementClusterGetPendingDatasetRequestParams?, completion: (MTRThreadBorderRouterManagementClusterDatasetResponseParams?, (any Error)?) -> Void)](./mtrbaseclusterthreadborderroutermanagement/getpendingdatasetrequest%28with,completion%29.md)
-  Command GetPendingDatasetRequest
+  Requests the pending dataset of the border router’s Thread network.
 - [func readAttributeAcceptedCommandList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterthreadborderroutermanagement/readattributeacceptedcommandlist%28completion%29.md)
 - [func readAttributeActiveDatasetTimestamp(completion: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusterthreadborderroutermanagement/readattributeactivedatasettimestamp%28completion%29.md)
 - [func readAttributeAttributeList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterthreadborderroutermanagement/readattributeattributelist%28completion%29.md)
@@ -53,9 +49,9 @@ Manage the Thread network of Thread Border Router
 - [func readAttributePendingDatasetTimestamp(completion: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusterthreadborderroutermanagement/readattributependingdatasettimestamp%28completion%29.md)
 - [func readAttributeThreadVersion(completion: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusterthreadborderroutermanagement/readattributethreadversion%28completion%29.md)
 - [func setActiveDatasetRequestWith(MTRThreadBorderRouterManagementClusterSetActiveDatasetRequestParams, completion: ((any Error)?) -> Void)](./mtrbaseclusterthreadborderroutermanagement/setactivedatasetrequestwith%28_,completion%29.md)
-  Command SetActiveDatasetRequest
+  Sets the active dataset of the border router’s Thread network.
 - [func setPendingDatasetRequestWith(MTRThreadBorderRouterManagementClusterSetPendingDatasetRequestParams, completion: ((any Error)?) -> Void)](./mtrbaseclusterthreadborderroutermanagement/setpendingdatasetrequestwith%28_,completion%29.md)
-  Command SetPendingDatasetRequest
+  Sets or updates the pending dataset of the border router’s Thread network.
 - [func subscribeAttributeAcceptedCommandList(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterthreadborderroutermanagement/subscribeattributeacceptedcommandlist%28with,subscriptionestablished,reporthandler%29.md)
 - [func subscribeAttributeActiveDatasetTimestamp(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusterthreadborderroutermanagement/subscribeattributeactivedatasettimestamp%28with,subscriptionestablished,reporthandler%29.md)
 - [func subscribeAttributeAttributeList(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterthreadborderroutermanagement/subscribeattributeattributelist%28with,subscriptionestablished,reporthandler%29.md)

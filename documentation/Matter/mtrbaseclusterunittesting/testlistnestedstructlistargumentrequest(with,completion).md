@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Tests a list of nested structure lists and reports whether every nested structure’s b property is true.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -26,6 +28,15 @@ func testListNestedStructListArgumentRequest(with params: MTRUnitTestingClusterT
 ```objc
 - (void) testListNestedStructListArgumentRequestWithParams:(MTRUnitTestingClusterTestListNestedStructListArgumentRequestParams *) params completion:(void (^)(MTRUnitTestingClusterBooleanResponseParams *data, NSError *error)) completion;
 ```
+
+## Discussion
+
+The command takes an argument that is a list of nested structure lists. The response returns `false` if there is some structure in `arg1` (either directly as the `c` property of an entry or in the `d` list of an entry) whose `b` property is `false`; otherwise, `true` including if the list is empty.
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTRUnitTestingClusterTestListNestedStructListArgumentRequestParams`](../mtrunittestingclustertestlistnestedstructlistargumentrequestparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the handler receives a response, an [`MTRUnitTestingClusterBooleanResponseParams`](../mtrunittestingclusterbooleanresponseparams.md) parameter.
 
 
 ---

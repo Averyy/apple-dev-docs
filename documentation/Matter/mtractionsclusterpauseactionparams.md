@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Pause Action command in the Actions cluster, which pauses an action.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

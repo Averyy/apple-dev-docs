@@ -21,6 +21,11 @@ The localized string representation of the product price, suitable for display.
 let displayPrice: String
 ```
 
+## Mentions
+
+- [Merchandising subscription suites in your app](../merchandising-suites.md)
+- [Merchandising subscription bundles in your app](../merchandising-bundles.md)
+
 ## Discussion
 
 Use this string to display the price, formatted for the locale. The storefront that the user’s device is connected to determines the locale. For more information, see [`Storefront`](../storefront.md).

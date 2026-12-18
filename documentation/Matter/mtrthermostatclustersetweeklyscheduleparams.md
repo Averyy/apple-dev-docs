@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Set Weekly Schedule command in the Thermostat cluster, which updates the weekly setpoint schedule.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

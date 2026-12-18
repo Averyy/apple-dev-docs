@@ -45,13 +45,13 @@ object OneTimeChargeCreateRequest
 ## Properties
 
 - `currency` (currency) *(required)*: The currency of the price of the product.
-- `items` ([OneTimeChargeItem]) *(required)*
+- `items` ([OneTimeChargeItem]) *(required)*: The details of the products for purchase.
 - `operation` (string) *(required)*: The constant that represents the operation of this request.
 
   **Allowed Values**: `CREATE_ONE_TIME_CHARGE`
 - `requestInfo` (RequestInfo) *(required)*: The metadata of the request.
 - `storefront` (storefront): The storefront for the transaction.
-- `taxCode` (taxCode): The tax code for this product.
+- `taxCode` (taxCode): The tax code for the products. Provide it here or in each item’s `taxCode`.
 - `version` (version) *(required)*: The version number of the API.
 
 ## See Also

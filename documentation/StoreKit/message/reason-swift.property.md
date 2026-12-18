@@ -18,6 +18,10 @@ The reason that the App Store sends the message.
 let reason: Message.Reason
 ```
 
+## Mentions
+
+- [Testing price increase consent in Xcode](../testing-price-increase-consent-in-xcode.md)
+
 ## See Also
 
 ### Getting messages and message reasons

@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Enables an action with a duration.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -26,6 +28,11 @@ func enableActionWithDuration(with params: MTRActionsClusterEnableActionWithDura
 ```objc
 - (void) enableActionWithDurationWithParams:(MTRActionsClusterEnableActionWithDurationParams *) params completion:(MTRStatusCompletion) completion;
 ```
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTRActionsClusterEnableActionWithDurationParams`](../mtractionsclusterenableactionwithdurationparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+An interface for user experience (UX) navigation within a set of targets on a device or endpoint.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -23,6 +25,10 @@ class MTRBaseClusterTargetNavigator
 @interface MTRBaseClusterTargetNavigator : MTRGenericBaseCluster
 ```
 
+## Overview
+
+Use this class to read the attributes of this cluster and send its commands to one endpoint of a node. Create an instance with [`init(device:endpointID:queue:)`](./mtrbaseclustertargetnavigator/init%28device,endpointid,queue%29.md), passing the [`MTRBaseDevice`](./mtrbasedevice.md) that represents the node, the ID of the endpoint, and the queue on which the framework calls your completion handlers.
+
 ## Topics
 
 ### Initializers
@@ -31,6 +37,7 @@ class MTRBaseClusterTargetNavigator
   For all instance methods (reads, writes, commands) that take a completion, the completion will be called on the provided queue.
 ### Instance Methods
 - [func navigateTarget(with: MTRTargetNavigatorClusterNavigateTargetParams, completion: (MTRTargetNavigatorClusterNavigateTargetResponseParams?, (any Error)?) -> Void)](./mtrbaseclustertargetnavigator/navigatetarget%28with,completion%29.md)
+  Navigates the user interface to the identified target.
 - [func navigateTarget(with: MTRTargetNavigatorClusterNavigateTargetParams, completionHandler: (MTRTargetNavigatorClusterNavigateTargetResponseParams?, (any Error)?) -> Void)](./mtrbaseclustertargetnavigator/navigatetarget%28with,completionhandler%29.md)
 - [func readAttributeAcceptedCommandList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclustertargetnavigator/readattributeacceptedcommandlist%28completion%29.md)
 - [func readAttributeAcceptedCommandList(completionHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclustertargetnavigator/readattributeacceptedcommandlist%28completionhandler%29.md)

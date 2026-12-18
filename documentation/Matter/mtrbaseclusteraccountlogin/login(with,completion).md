@@ -4,6 +4,8 @@
 **Kind**: method  
 **Role**: Instance Method
 
+Signs the content app in to the user account of a commissionee, using the setup PIN.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -26,6 +28,15 @@ func login(with params: MTRAccountLoginClusterLoginParams) async throws
 ```objc
 - (void) loginWithParams:(MTRAccountLoginClusterLoginParams *) params completion:(MTRStatusCompletion) completion;
 ```
+
+## Discussion
+
+The command lets the content app assume the user account of a given commissionee by using the setup PIN that the user enters during the commissioning process.
+
+## Parameters
+
+- `params`: The parameters of the command, as an [`MTRAccountLoginClusterLoginParams`](../mtraccountloginclusterloginparams.md) object.
+- `completion`: A handler that the framework calls when the command finishes. If the command fails, the handler receives an error; otherwise, the error is `nil`.
 
 
 ---

@@ -21,6 +21,10 @@ A calendar that tracks changes to user’s preferred calendar.
 static var autoupdatingCurrent: Calendar { get }
 ```
 
+## Mentions
+
+- [Using calendars and date components](../using-calendars-and-date-components.md)
+
 ## Discussion
 
 If mutated, this calendar will no longer track the user’s preferred calendar.

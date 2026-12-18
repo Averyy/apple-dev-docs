@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Pause command in the Media Playback cluster, which pauses media.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -22,6 +24,10 @@ class MTRMediaPlaybackClusterPauseParams
 ```objc
 @interface MTRMediaPlaybackClusterPauseParams : NSObject
 ```
+
+## Overview
+
+Pass an instance of this type to the [`pause(with:completion:)`](./mtrbaseclustermediaplayback/pause%28with,completion%29.md) method.
 
 ## Topics
 

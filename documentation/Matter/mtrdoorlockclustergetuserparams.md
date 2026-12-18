@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Get User command in the Door Lock cluster, which retrieves a user from the lock.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

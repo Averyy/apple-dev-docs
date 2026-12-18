@@ -29,6 +29,7 @@ protocol AppEntity : AppValue, DisplayRepresentable, Identifiable where Self == 
 - [Responding to the Action button on Apple Watch Ultra](./actionbuttonarticle.md)
 - [Getting started with the App Intents framework](./getting-started-with-the-app-intents-framework.md)
 - [Providing contextual cues to Apple Intelligence and Siri](./providing-contextual-cues-to-apple-intelligence-and-siri.md)
+- [Returning results and dialogues from an app intent](./returning-results-and-dialogues-from-an-app-intent.md)
 
 ## Overview
 

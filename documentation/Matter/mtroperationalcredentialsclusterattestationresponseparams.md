@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The response that the Attestation Request command in the Operational Credentials cluster returns, with attestation elements and a signature.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
@@ -27,6 +29,7 @@ class MTROperationalCredentialsClusterAttestationResponseParams
 
 ### Initializers
 - [init(responseValue: [String : Any]) throws](./mtroperationalcredentialsclusterattestationresponseparams/init%28responsevalue%29.md)
+  Creates an instance from a response-value dictionary.
 ### Instance Properties
 - [var attestationElements: Data](./mtroperationalcredentialsclusterattestationresponseparams/attestationelements.md)
 - [var attestationSignature: Data](./mtroperationalcredentialsclusterattestationresponseparams/attestationsignature.md)

@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Set Regulatory Config command in the General Commissioning cluster, which sets the indoor or outdoor location and country code.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+

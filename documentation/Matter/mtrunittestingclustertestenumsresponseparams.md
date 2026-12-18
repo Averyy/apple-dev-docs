@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The response that the Test Enums Request command in the Unit Testing cluster returns, which echoes the vendor ID and enumeration value.
+
 **Availability**:
 - iOS 16.4+
 - iPadOS 16.4+
@@ -27,6 +29,7 @@ class MTRUnitTestingClusterTestEnumsResponseParams
 
 ### Initializers
 - [init(responseValue: [String : Any]) throws](./mtrunittestingclustertestenumsresponseparams/init%28responsevalue%29.md)
+  Creates an instance from a response-value dictionary.
 ### Instance Properties
 - [var arg1: NSNumber](./mtrunittestingclustertestenumsresponseparams/arg1.md)
 - [var arg2: NSNumber](./mtrunittestingclustertestenumsresponseparams/arg2.md)

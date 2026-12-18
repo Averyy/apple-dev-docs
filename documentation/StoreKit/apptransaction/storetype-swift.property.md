@@ -24,6 +24,7 @@ let storeType: AppTransaction.StoreType
 ## Mentions
 
 - [Supporting multiseat purchases in your app](../supporting-multiseat-purchases-in-your-app.md)
+- [Testing a volume purchase in Xcode](../testing-a-volume-purchase-in-xcode.md)
 
 ## Discussion
 

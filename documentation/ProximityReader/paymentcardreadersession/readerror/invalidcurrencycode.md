@@ -1,6 +1,6 @@
 # PaymentCardReaderSession.ReadError.invalidCurrencyCode
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Kind**: case  
 **Role**: Case
 

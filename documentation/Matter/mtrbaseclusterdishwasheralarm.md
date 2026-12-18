@@ -4,7 +4,7 @@
 **Kind**: class  
 **Role**: Class
 
-Cluster Dishwasher Alarm
+An interface for configuring the alarms of a dishwasher.
 
 **Availability**:
 - iOS 18.4+
@@ -25,10 +25,6 @@ class MTRBaseClusterDishwasherAlarm
 @interface MTRBaseClusterDishwasherAlarm : MTRGenericBaseCluster
 ```
 
-## Overview
-
-Attributes and commands for configuring the Dishwasher alarm.
-
 ## Topics
 
 ### Initializers
@@ -36,7 +32,7 @@ Attributes and commands for configuring the Dishwasher alarm.
   For all instance methods (reads, writes, commands) that take a completion, the completion will be called on the provided queue.
 ### Instance Methods
 - [func modifyEnabledAlarms(with: MTRDishwasherAlarmClusterModifyEnabledAlarmsParams, completion: ((any Error)?) -> Void)](./mtrbaseclusterdishwasheralarm/modifyenabledalarms%28with,completion%29.md)
-  Command ModifyEnabledAlarms
+  Enables or suppresses the specified alarms.
 - [func readAttributeAcceptedCommandList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterdishwasheralarm/readattributeacceptedcommandlist%28completion%29.md)
 - [func readAttributeAttributeList(completion: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterdishwasheralarm/readattributeattributelist%28completion%29.md)
 - [func readAttributeClusterRevision(completion: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusterdishwasheralarm/readattributeclusterrevision%28completion%29.md)
@@ -47,7 +43,7 @@ Attributes and commands for configuring the Dishwasher alarm.
 - [func readAttributeState(completion: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusterdishwasheralarm/readattributestate%28completion%29.md)
 - [func readAttributeSupported(completion: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusterdishwasheralarm/readattributesupported%28completion%29.md)
 - [func reset(with: MTRDishwasherAlarmClusterResetParams, completion: ((any Error)?) -> Void)](./mtrbaseclusterdishwasheralarm/reset%28with,completion%29.md)
-  Command Reset
+  Resets active and latched alarms, where possible.
 - [func subscribeAttributeAcceptedCommandList(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterdishwasheralarm/subscribeattributeacceptedcommandlist%28with,subscriptionestablished,reporthandler%29.md)
 - [func subscribeAttributeAttributeList(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: ([Any]?, (any Error)?) -> Void)](./mtrbaseclusterdishwasheralarm/subscribeattributeattributelist%28with,subscriptionestablished,reporthandler%29.md)
 - [func subscribeAttributeClusterRevision(with: MTRSubscribeParams, subscriptionEstablished: MTRSubscriptionEstablishedHandler?, reportHandler: (NSNumber?, (any Error)?) -> Void)](./mtrbaseclusterdishwasheralarm/subscribeattributeclusterrevision%28with,subscriptionestablished,reporthandler%29.md)

@@ -114,7 +114,7 @@ Insufficient contrast between an image background and label text
 You can choose from a variety of pass styles. Each one defines the appearance and layout of your pass.
 
 ### Boarding passes
-The boarding pass style is for travel tickets: airline boarding passes, train tickets, bus tickets, boat tickets, and generic transit passes. Typically, each pass corresponds to a single trip with a specific starting and ending point. Use semantic tags for airline boarding passes; use pass fields for all other transit types. For developer guidance, see [Creating an airline boarding pass using semantic tags](../WalletPasses/creating-an-airline-boarding-pass-using-semantic-tags.md).
+The boarding pass style is for travel tickets: airline boarding passes, train tickets, bus tickets, boat tickets, and generic transit passes. Typically, each pass corresponds to a single trip with a specific starting and ending point. Use semantic tags for airline boarding passes; use pass fields for all other transit types. For developer guidance, see [Creating dynamic airline boarding passes by using semantic tags](../WalletPasses/creating-dynamic-airline-boarding-passes-by-using-semantic-tags.md).
 
 ![An airline boarding pass on a blue background for a flight from San Francisco (SFO) to Tokyo (NRT), displaying passenger details, boarding information, and a QR code.](https://developer.apple.com/tutorials/images/com.apple.HIG/wallet-passes-types-airline-boarding@2x.png)
 

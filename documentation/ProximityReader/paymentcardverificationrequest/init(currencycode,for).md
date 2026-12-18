@@ -1,6 +1,6 @@
 # init(currencyCode:for:)
 
-**Framework**: ProximityReader  
+**Framework**: Proximity Reader  
 **Kind**: init  
 **Role**: Initializer
 

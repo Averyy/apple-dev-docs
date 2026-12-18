@@ -4,6 +4,8 @@
 **Kind**: class  
 **Role**: Class
 
+The parameters of the Arm Fail Safe command in the General Commissioning cluster, which starts the fail-safe timer for a given duration.
+
 **Availability**:
 - iOS 16.1+
 - iPadOS 16.1+
