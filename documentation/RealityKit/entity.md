@@ -49,8 +49,8 @@ All entities inherit a few common components from the [`Entity`](./entity.md) ba
   Creates a new entity.
 - [convenience init(components: [any Component])](./entity/init%28components%29-1lmhe.md)
   Creates an entity with multiple components.
-- [convenience init(components: [any Component])](./entity/init%28components%29-1lmhe.md)
-  Creates an entity with multiple components.
+- [convenience init<each T>(components: repeat each T)](./entity/init%28components%29-5cxxk.md)
+  Creates an entity with one or multiple components.
 - [func clone(recursive: Bool) -> Self](./entity/clone%28recursive%29.md)
   Duplicates an entity to create a new entity.
 - [func didClone(from: Entity)](./entity/didclone%28from%29.md)

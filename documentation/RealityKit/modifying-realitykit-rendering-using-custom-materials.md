@@ -135,7 +135,9 @@ guard let device = MTLCreateSystemDefaultDevice() else {
 }
 
 // Get a reference to the Metal library.
-let library = device.makeDefaultLibrary()
+guard let library = device.makeDefaultLibrary() else {
+    fatalError("Error creating default metal library.")
+}
 
 // Load a geometry modifier function named myGeometryModifier.
 let geometryModifier = CustomMaterial.GeometryModifier(named: "myGeometryModifier", 

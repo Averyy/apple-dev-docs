@@ -21,7 +21,9 @@ Used with App Store campaigns. Uses the [`TargetingData`](../targetingdata.md) `
 
 ```json
 "gender": {
-  "include": ["M"]
+  "include": [
+    "M"
+  ]
 }
 ```
 

@@ -25,6 +25,10 @@ let buffer: Buffer
 ### Accessing buffer data
 - [let stride: Int](./stride.md)
   The stride of the vertex data.
+- [let format: MTLVertexFormat](./format.md)
+  The format of the vertices.
+- [let offset: Int](./offset.md)
+  The offset of the vertex data.
 
 
 ---

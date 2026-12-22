@@ -67,9 +67,9 @@ The `BrandsReportingRequest` object is the request body for all `brands` entity-
 ## Properties
 
 - `pagination` (RequestPagination): Pagination settings for the report results. See [`RequestPagination`](./requestpagination.md) for details.
-- `sorting` ([Sorting]): Sort entities in ascending or descending order. The default behavior is to sort by ID, ascending. See [`Sorting`](./sorting.md) for details.
+- `sorting` ([Sorting]): Sort entities in ascending or descending order. The default behavior is to sort by `creationTime`, descending. See [`Sorting`](./sorting.md) for details.
 - `filters` ([Filter]): Filter field conditions for the report. See [`Filter`](./filter.md) for details.
-- `fields` ([string]): A list of field names to return in the response. If omitted, all fields are returned.
+- `fields` ([string]): Names of the response properties to include in each returned object. If omitted, null, or empty, all properties are returned. Some properties are returned by default, whether or not they are listed.
 - `groupBy` ([string]): Groups responses by selected dimensions. Supported values for `brands` campaign, ad group, and ad entities: `deviceClass`, `locationId`, `supplyPlacement`. Note: `KEYWORD` and `SEARCHTERM` entities exclude both `supplyPlacement` and `locationId`.
 
   **Allowed Values**: `deviceClass`, `locationId`, `supplyPlacement`

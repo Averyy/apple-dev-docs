@@ -24,6 +24,12 @@ init(arrayLiteral elements: LowLevelRenderTarget.Descriptor...)
 
 - `elements`: The render target descriptors to include in the set.
 
+## See Also
+
+### Creating a descriptor set
+- [init([LowLevelRenderTarget.Descriptor])](./init%28_%29.md)
+  Creates a descriptor set from an array of render target descriptors.
+
 
 ---
 

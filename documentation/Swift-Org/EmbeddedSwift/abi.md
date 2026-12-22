@@ -60,6 +60,12 @@ Heap objects have the following layout in Embedded Swift:
 - The **refcount** is stored inline at **offset 1**.
 - Normal stored properties follow.
 
+## See Also
+
+### Compiler development and details
+- [Tracking implementation status](./status.md)
+  Compare compiler and language feature support in Embedded Swift to standard Swift.
+
 
 ---
 

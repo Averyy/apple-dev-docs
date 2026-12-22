@@ -25,6 +25,8 @@ static func model(name: String, part: String? = nil) -> MeshScope
 ### Creating a mesh scope
 - [static func instance(name: String, part: String?) -> MeshScope](./instance%28name,part%29.md)
   Apply to instance by `name`, all parts if `part` is nil, otherwise only to the specific `part`.
+- [static var all: MeshScope](./all.md)
+  Apply to all models and instances.
 
 
 ---

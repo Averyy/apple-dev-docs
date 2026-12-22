@@ -20,6 +20,16 @@ Buffer of tangents, if any.
 var tangents: MeshBuffers.Tangents? { get set }
 ```
 
+## See Also
+
+### Accessing geometry buffers
+- [var positions: MeshBuffers.Positions](./positions.md)
+  Positions of all the points.
+- [var normals: MeshBuffers.Normals?](./normals.md)
+  Buffer of normals, if any.
+- [var bitangents: MeshBuffers.Tangents?](./bitangents.md)
+  Buffer of bitangents, if any.
+
 
 ---
 

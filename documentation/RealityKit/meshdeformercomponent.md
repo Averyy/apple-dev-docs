@@ -22,12 +22,12 @@ struct MeshDeformerComponent
 
 ## Topics
 
+### Creating a deformer component
+- [init(from: [MeshDeformationStack]) throws](./meshdeformercomponent/init%28from%29.md)
+  Validates the deformation and throws errors if a configuration problem is detected.
 ### Configuring deformations
 - [var deformations: [MeshDeformationStack]](./meshdeformercomponent/deformations.md)
   the deformations applied the entity
-### Initializers
-- [init(from: [MeshDeformationStack]) throws](./meshdeformercomponent/init%28from%29.md)
-  Validates the deformation and throws errors if a configuration problem is detected.
 
 ## Relationships
 

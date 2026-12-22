@@ -24,6 +24,22 @@ var width: Int { get set }
 
 Corresponds to `MTLTextureDescriptor.width`.
 
+## See Also
+
+### Describing the texture
+- [var textureType: MTLTextureType](./texturetype.md)
+  The dimension and arrangement of texture image data.
+- [var pixelFormat: MTLPixelFormat](./pixelformat.md)
+  The size and bit layout of all pixels in the texture.
+- [var height: Int](./height.md)
+  The height of the texture image for the base mipmap level, in pixels.
+- [var depth: Int](./depth.md)
+  The depth of the texture image for the base mipmap level, in pixels.
+- [var mipmapLevelCount: Int](./mipmaplevelcount.md)
+  The number of mipmap levels for the texture.
+- [var arrayLength: Int](./arraylength.md)
+  The number of array elements for this texture.
+
 
 ---
 

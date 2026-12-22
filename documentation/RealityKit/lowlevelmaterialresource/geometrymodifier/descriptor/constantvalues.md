@@ -25,6 +25,8 @@ var constantValues: MTLFunctionConstantValues { get set }
 ### Inspecting the configuration
 - [var library: any MTLLibrary](./library.md)
   The Metal library that contains the function.
+- [var name: String](./name.md)
+  The name of the Metal function in the library.
 
 
 ---

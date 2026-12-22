@@ -31,18 +31,17 @@ Cookie lights or projective lights in RealityKit are essentially a light mask ad
   Creates a new instance with the specified texture and coordinate transform for scale and rotation
 - [init(texture: TextureResource, scale: SIMD2<Float>)](./projectivetexture/init%28texture,scale%29.md)
   Creates a new instance with the specified texture and scale
+- [init(texture: TextureResource)](./projectivetexture/init%28texture%29.md)
+  Creates a new instance with the specified texture
 ### Transforming texture coordinates
 - [var coordinateTransform: SpotLightComponent.ProjectiveTexture.TextureCoordinateTransform](./projectivetexture/coordinatetransform.md)
   The coordinate transform for the projective texture
 - [SpotLightComponent.ProjectiveTexture.TextureCoordinateTransform](./projectivetexture/texturecoordinatetransform.md)
-### Comparing projective textures
-- [static func == (SpotLightComponent.ProjectiveTexture, SpotLightComponent.ProjectiveTexture) -> Bool](./projectivetexture/eqeq%28_,_%29.md)
-### Initializers
-- [init(texture: TextureResource)](./projectivetexture/init%28texture%29.md)
-  Creates a new instance with the specified texture
-### Instance Properties
+### Accessing the texture
 - [var texture: TextureResource](./projectivetexture/texture.md)
   The texture for the projective texture
+### Comparing projective textures
+- [static func == (SpotLightComponent.ProjectiveTexture, SpotLightComponent.ProjectiveTexture) -> Bool](./projectivetexture/eqeq%28_,_%29.md)
 
 ## Relationships
 

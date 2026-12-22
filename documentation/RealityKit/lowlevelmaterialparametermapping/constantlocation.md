@@ -25,7 +25,6 @@ struct ConstantLocation
 ### Accessing the constant index
 - [var constantIndex: Int](./constantlocation/constantindex.md)
   The index of the constant within the buffer slot’s constant array.
-### Instance Properties
 - [var bufferIndex: Int](./constantlocation/bufferindex.md)
   The buffer slot index within the argument table.
 

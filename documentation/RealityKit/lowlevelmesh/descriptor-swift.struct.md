@@ -47,7 +47,7 @@ struct Descriptor
 ### Configuring instancing
 - [var instanceCapacity: Int](./descriptor-swift.struct/instancecapacity.md)
   The maximum number of instances the mesh supports.
-### Instance Properties
+### Configuring primitive restart
 - [var allowsPrimitiveRestart: Bool](./descriptor-swift.struct/allowsprimitiverestart.md)
   When true, primitive-restart index values (0xFFFF for .uint16, 0xFFFFFFFF for .uint32) are permitted in the index buffer. Every part must then use a strip topology (.triangleStrip or .lineStrip); any other topology is rejected.
 

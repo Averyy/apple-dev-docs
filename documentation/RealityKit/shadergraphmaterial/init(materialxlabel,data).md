@@ -29,6 +29,18 @@ A ShaderGraphMaterial object from the data with the label specified.
 - `materialXLabel`: The name of the ShaderGraphMaterial in the MaterialX data.
 - `data`: The data containing the MaterialX file contents.
 
+## See Also
+
+### Creating a material
+- [init(named: String, from: URL) async throws](./init%28named,from%29-52t12.md)
+  Loads a ShaderGraphMaterial from a url.
+- [init(named: String, from: Data) async throws](./init%28named,from%29-9qt59.md)
+  Loads a ShaderGraphMaterial from a named material within a USD file.
+- [init(named: String, from: String, in: Bundle?) async throws](./init%28named,from,in%29.md)
+  Loads a ShaderGraphMaterial from a bundle.
+- [init(program: ShaderGraphMaterial.Program)](./init%28program%29.md)
+  Create a ShaderGraphMaterial with an already initialized Program. Use this method when you want to preload a library of shaders and create instances of them quickly and synchronously via ShaderGraphMaterials at runtime.
+
 
 ---
 

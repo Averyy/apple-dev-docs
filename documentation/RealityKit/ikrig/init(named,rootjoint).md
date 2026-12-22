@@ -29,6 +29,12 @@ init(named name: String, rootJoint: SkeletonResource.Joint) throws
 - `name`: The name to associate with the rig.
 - `rootJoint`: The root joint of the skeleton hierarchy to derive the rig from.
 
+## See Also
+
+### Creating a rig
+- [init(for: MeshResource.Skeleton) throws](./init%28for%29.md)
+  Creates an inverse kinematics rig definition for the provided skeleton.
+
 
 ---
 

@@ -6266,7 +6266,7 @@
     },
     "https://developer.apple.com/documentation/foundation/continuing-user-activities-with-handoff": {
       "file_path": "documentation/Foundation/continuing-user-activities-with-handoff.md",
-      "hash": "1db5d5fe22d05488474fb364c9005c294ce9d584171cd31c8b219fc367aa2bde"
+      "hash": "89427871b307a458401f8071c4c40fbb897d37e31880184936468c17d3d8bdf4"
     },
     "https://developer.apple.com/documentation/foundation/creating-a-user-activity-object": {
       "file_path": "documentation/Foundation/creating-a-user-activity-object.md",
@@ -12388,6 +12388,10 @@
       "file_path": "documentation/Foundation/httpcookiestorage/removecookies(since).md",
       "hash": "39d99f1caae8540b2817df2ac8faf98d04d10ca925736c2af389282b89eee497"
     },
+    "https://developer.apple.com/documentation/foundation/httpcookiestorage/setcookie(_:)": {
+      "file_path": "documentation/Foundation/httpcookiestorage/setcookie(_).md",
+      "hash": "6191b57d8f1d794fc2c9624842bc860af33950e3c10833bb5f28ccd67dc60e1d"
+    },
     "https://developer.apple.com/documentation/foundation/httpcookiestorage/setcookies(_:for:maindocumenturl:)": {
       "file_path": "documentation/Foundation/httpcookiestorage/setcookies(_,for,maindocumenturl).md",
       "hash": "cb36ceaa920c61ceaead5ba4dff321dd52b038ca7a664e3069ea823c873183bd"
@@ -12482,7 +12486,7 @@
     },
     "https://developer.apple.com/documentation/foundation/increasing-app-usage-with-suggestions-based-on-user-activities": {
       "file_path": "documentation/Foundation/increasing-app-usage-with-suggestions-based-on-user-activities.md",
-      "hash": "5080d6f48531c7b7245c826188e2344223e2d1f112e759279bfae5feb2a0b4da"
+      "hash": "410a79de27995259778260584df808cdc3e4db93fdcafb84502c36df9a3e81f0"
     },
     "https://developer.apple.com/documentation/foundation/indexpath": {
       "file_path": "documentation/Foundation/indexpath.md",
@@ -48850,7 +48854,7 @@
     },
     "https://developer.apple.com/documentation/foundation/synchronizing-app-preferences-with-icloud": {
       "file_path": "documentation/Foundation/synchronizing-app-preferences-with-icloud.md",
-      "hash": "4077d62235de8373969be03f07ef4af90e7f5bae648ca2211c740595d02ad9ef"
+      "hash": "8cd3912c1686fb33a3d822838933b168f2f3514cd5a5836c15d3a7ae634e8a6e"
     },
     "https://developer.apple.com/documentation/foundation/task-management": {
       "file_path": "documentation/Foundation/task-management.md",
@@ -62810,7 +62814,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/continuing-user-activities-with-handoff.json": {
       "file_path": "documentation/Foundation/continuing-user-activities-with-handoff.md",
-      "hash": "1db5d5fe22d05488474fb364c9005c294ce9d584171cd31c8b219fc367aa2bde"
+      "hash": "89427871b307a458401f8071c4c40fbb897d37e31880184936468c17d3d8bdf4"
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/creating-a-user-activity-object.json": {
       "file_path": "documentation/Foundation/creating-a-user-activity-object.md",
@@ -68933,8 +68937,8 @@
       "hash": "39d99f1caae8540b2817df2ac8faf98d04d10ca925736c2af389282b89eee497"
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/httpcookiestorage/setcookie(_:).json": {
-      "error": "HTTP 403",
-      "status": "error"
+      "file_path": "documentation/Foundation/httpcookiestorage/setcookie(_).md",
+      "hash": "6191b57d8f1d794fc2c9624842bc860af33950e3c10833bb5f28ccd67dc60e1d"
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/httpcookiestorage/setcookies(_:for:maindocumenturl:).json": {
       "file_path": "documentation/Foundation/httpcookiestorage/setcookies(_,for,maindocumenturl).md",
@@ -69030,7 +69034,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/increasing-app-usage-with-suggestions-based-on-user-activities.json": {
       "file_path": "documentation/Foundation/increasing-app-usage-with-suggestions-based-on-user-activities.md",
-      "hash": "5080d6f48531c7b7245c826188e2344223e2d1f112e759279bfae5feb2a0b4da"
+      "hash": "410a79de27995259778260584df808cdc3e4db93fdcafb84502c36df9a3e81f0"
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/indexpath.json": {
       "file_path": "documentation/Foundation/indexpath.md",
@@ -105398,7 +105402,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/synchronizing-app-preferences-with-icloud.json": {
       "file_path": "documentation/Foundation/synchronizing-app-preferences-with-icloud.md",
-      "hash": "4077d62235de8373969be03f07ef4af90e7f5bae648ca2211c740595d02ad9ef"
+      "hash": "8cd3912c1686fb33a3d822838933b168f2f3514cd5a5836c15d3a7ae634e8a6e"
     },
     "https://developer.apple.com/tutorials/data/documentation/foundation/task-management.json": {
       "file_path": "documentation/Foundation/task-management.md",
@@ -113102,6 +113106,6 @@
         "https://developer.apple.com/documentation/foundation/date/formatstyle/3798884-datetime"
       ]
     },
-    "total_pages": 28273
+    "total_pages": 28274
   }
 }

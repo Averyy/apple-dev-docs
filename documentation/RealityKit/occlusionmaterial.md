@@ -50,10 +50,9 @@ For example, on the left is a case of two cubes, the larger red cube is slightly
 ### Setting depth testing properties
 - [var readsDepth: Bool](./occlusionmaterial/readsdepth.md)
   A boolean value that determines whether this material performs the depth test by reading RealityKit’s depth buffer.
-### Instance Properties
+### Culling unnecessary polygons
 - [var faceCulling: OcclusionMaterial.FaceCulling](./occlusionmaterial/faceculling-swift.property.md)
   A process in which the system specifies polygons to remove before rendering a mesh using this material.
-### Type Aliases
 - [OcclusionMaterial.FaceCulling](./occlusionmaterial/faceculling-swift.typealias.md)
   An alias for the cull mode object that’s appropriate for this material class.
 

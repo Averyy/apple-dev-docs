@@ -62,6 +62,8 @@ struct Configuration
 ### Creating a renderer
 - [convenience init(configuration: LowLevelRenderer.Configuration, renderContext: any LowLevelRenderContext) async throws](./init%28configuration,rendercontext%29.md)
   Creates a renderer, asynchronously compiling all required GPU resources.
+- [init(resources: LowLevelRenderer.Resources) throws(LowLevelRendererError)](./init%28resources%29.md)
+  Creates a renderer using pre-compiled GPU resources.
 
 
 ---

@@ -27,6 +27,8 @@ GET /v1/assets/770e8400-e29b-41d4-a716-446655440002
 
 ### Response
 
+The `assetDetails` object omits `previewImageUrl` because the API returns it only for some assets. See [`AssetImage`](./assetimage.md).
+
 ```json
 {
  "result": {

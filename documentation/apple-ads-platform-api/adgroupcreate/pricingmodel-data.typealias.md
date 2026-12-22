@@ -17,7 +17,7 @@ string AdGroupCreate.PricingModel
 
 ## Possible Values
 
-- `CPA`: Cost-per-action.
+- `CPA`: Cost-per-action. Rejected on ad group create with `INVALID_PRICING_MODEL`.
 - `CPM`: Cost-per-thousand-impressions. Pairs with `billingEvent: IMPRESSIONS`.
 - `CPT`: Cost-per-tap. Pairs with `billingEvent: TAPS`.
 

@@ -25,7 +25,10 @@ The `Rule` object defines a filter for a `DYNAMIC` `LocationGroup`, specifying h
 {
   "field": "adminArea",
   "operator": "IN",
-  "value": ["California", "New York"]
+  "value": [
+    "California",
+    "New York"
+  ]
 }
 ```
 

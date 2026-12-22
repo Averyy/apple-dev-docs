@@ -35,17 +35,17 @@ extension RenderLayer {
 
 ## Topics
 
+### Creating a render layer
+- [init(StaticString)](./renderlayer/init%28_%29.md)
+  Creates a custom render layer with the specified compile-time constant name.
+- [init?(rawValue: String)](./renderlayer/init%28rawvalue%29.md)
+  Creates a custom render layer with the specified runtime name.
 ### Accessing default layers
 - [static var defaultLayer: RenderLayer](./renderlayer/defaultlayer.md)
   The default layer.
 ### Grouping render layers
 - [RenderLayer.Set](./renderlayer/set.md)
   An unordered collection of unique render layers.
-### Initializers
-- [init(StaticString)](./renderlayer/init%28_%29.md)
-  Creates a custom render layer with the specified compile-time constant name.
-- [init?(rawValue: String)](./renderlayer/init%28rawvalue%29.md)
-  Creates a custom render layer with the specified runtime name.
 
 ## Relationships
 

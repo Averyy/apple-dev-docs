@@ -18,6 +18,12 @@
 static var none: ClippingComponent.FeatheredEdge { get }
 ```
 
+## See Also
+
+### Creating a feathered edge
+- [init(symmetricEdgeInset: SIMD3<Float>, falloff: ClippingComponent.FeatheredEdge.Falloff)](./init%28symmetricedgeinset,falloff%29.md)
+  Initializes both [`positiveEdgeInset`](./positiveedgeinset.md) and [`negativeEdgeInset`](./negativeedgeinset.md) with the same symmetric value.
+
 
 ---
 

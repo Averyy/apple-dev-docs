@@ -34,6 +34,11 @@ enum Error
 - [Sendable](../../Swift/sendable.md)
 - [SendableMetatype](../../Swift/sendablemetatype.md)
 
+## See Also
+
+### Handling errors
+- [ShaderGraphMaterial.LoadError](./loaderror.md)
+
 
 ---
 

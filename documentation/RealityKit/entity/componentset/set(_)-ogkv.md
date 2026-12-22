@@ -31,6 +31,18 @@
 @preconcurrency func set<T>(_ component: T) where T : Component
 ```
 
+## See Also
+
+### Updating the set
+- [func set<T>(T)](./set%28_%29-8sii2.md)
+  Adds a new component to the set, or overrides an existing one.
+- [func set([any Component])](./set%28_%29-2qzsc.md)
+  Adds multiple components to the set, overriding any existing components of the same type.
+- [func remove(any Component.Type)](./remove%28_%29.md)
+  Removes the component of the specified type from the collection.
+- [func removeAll()](./removeall%28%29.md)
+  Removes all components from the collection.
+
 
 ---
 

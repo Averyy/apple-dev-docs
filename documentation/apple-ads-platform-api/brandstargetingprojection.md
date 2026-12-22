@@ -24,19 +24,31 @@ The `BrandsTargetingProjection` appears in `brands` report rows, capturing the t
 ```json
 {
   "supplyPlacement": {
-    "include": ["MAPS_SEARCH_RESULTS", "MAPS_SEARCH_HOME"]
+    "include": [
+      "MAPS_SEARCH_RESULTS",
+      "MAPS_SEARCH_HOME"
+    ]
   },
   "lifetimeStorefronts": {
-    "include": ["US", "CA"]
+    "include": [
+      "US",
+      "CA"
+    ]
   },
   "supplySource": {
-    "include": ["MAPS"]
+    "include": [
+      "MAPS"
+    ]
   },
   "promotedLocationGroup": {
-    "include": ["555666777"]
+    "include": [
+      "555666777"
+    ]
   },
   "promotedLocation": {
-    "include": ["123456789"]
+    "include": [
+      "123456789"
+    ]
   }
 }
 ```

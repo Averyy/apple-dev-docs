@@ -21,6 +21,12 @@ Removes the given layer from the set if it exists.
 mutating func remove(_ layer: RenderLayer) -> RenderLayer?
 ```
 
+## See Also
+
+### Modifying the set
+- [func insert(RenderLayer) -> (inserted: Bool, memberAfterInsert: RenderLayer)](./insert%28_%29.md)
+  Inserts the given layer into the set.
+
 
 ---
 

@@ -40,6 +40,8 @@ While an animation plays, you can receive notification of particular playback st
   Resumes a paused animation.
 - [func stop()](./animationplaybackcontroller/stop%28%29.md)
   Stops an animation.
+- [func stop(blendOutDuration: TimeInterval)](./animationplaybackcontroller/stop%28blendoutduration%29.md)
+  Stops an animation with a fade-out time.
 - [var isPlaying: Bool](./animationplaybackcontroller/isplaying.md)
   A Boolean value that indicates whether the animation plays.
 - [var isStopped: Bool](./animationplaybackcontroller/isstopped.md)
@@ -71,8 +73,6 @@ While an animation plays, you can receive notification of particular playback st
 ### Instance Methods
 - [func hash(into: inout Hasher)](./animationplaybackcontroller/hash%28into%29.md)
   Hashes the essential components of the controller by feeding them into the given hash function.
-- [func stop(blendOutDuration: TimeInterval)](./animationplaybackcontroller/stop%28blendoutduration%29.md)
-  Stops an animation with a fade-out time.
 
 ## Relationships
 

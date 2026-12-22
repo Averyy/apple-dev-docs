@@ -93,6 +93,12 @@ For developers coming from embedded C/C++ backgrounds or those integrating Swift
 - [Conditionalizing compilation for Embedded Swift](./conditionalcompilation.md) - How to share code between Embedded Swift and standard Swift
 - [Using libraries and modules in Embedded Swift](./libraries.md) - Learn how libraries and modules work in Embedded Swift.
 
+## See Also
+
+### Essentials
+- [Learning the basics of Embedded Swift](./basics.md)
+  Get basic information for using Embedded Swift in typical embedded projects.
+
 
 ---
 

@@ -58,6 +58,10 @@ params.surface().set_opacity(opacity);
 ### Controlling opacity
 - [var blending: CustomMaterial.Blending](./blending-swift.property.md)
   The transparency of an entity.
+- [CustomMaterial.Blending](./blending-swift.enum.md)
+  An object that specifies the transparency of an entity.
+- [CustomMaterial.Opacity](./opacity.md)
+  An object that defines the transparency options for a custom material.
 
 
 ---

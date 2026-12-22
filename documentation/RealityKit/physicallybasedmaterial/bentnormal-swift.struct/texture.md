@@ -18,6 +18,11 @@
 var texture: PhysicallyBasedMaterial.Texture?
 ```
 
+## See Also
+
+### Accessing texture data
+- [static let textureSemantic: TextureResource.Semantic](./texturesemantic.md)
+
 
 ---
 

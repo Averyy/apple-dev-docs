@@ -90,20 +90,21 @@ To gain more control over the loading process, use the [`init(url:transaction:co
   Loads and displays a modifiable model from the specified URL using a custom placeholder until the model loads.
 - [init(url: URL, transaction: Transaction, content: (Model3DPhase) -> Content)](./model3d/init%28url,transaction,content%29.md)
   Loads and displays a modifiable model from the specified URL in phases.
-### Accessing content
-- [init<Model, Placeholder>(named: String, bundle: Bundle?, content: (ResolvedModel3D) -> Model, placeholder: () -> Placeholder)](./model3d/init%28named,bundle,content,placeholder%29.md)
-  Loads and displays a modifiable model by name, by searching through the specified [`Bundle`](../Foundation/bundle.md), using a custom placeholder until the model loads.
-- [init<Model, Placeholder>(url: URL, content: (ResolvedModel3D) -> Model, placeholder: () -> Placeholder)](./model3d/init%28url,content,placeholder%29.md)
-  Loads and displays a modifiable model from the specified URL using a custom placeholder until the model loads.
-### Initializers
+### Loading a model asset
 - [init(asset: Model3DAsset)](./model3d/init%28asset%29.md)
 - [init<Model>(asset: Model3DAsset, content: (ResolvedModel3D) -> Model)](./model3d/init%28asset,content%29.md)
+### Loading from a catalog
 - [init(from: Entity.ConfigurationCatalog, configurations: [String : String]?)](./model3d/init%28from,configurations%29.md)
   Loads and displays a model using the provided `ConfigurationCatalog` and configuration choices.
 - [init<Model, Placeholder>(from: Entity.ConfigurationCatalog, configurations: [String : String]?, content: (ResolvedModel3D) -> Model, placeholder: () -> Placeholder)](./model3d/init%28from,configurations,content,placeholder%29.md)
   Loads and displays a modifiable model using the provided `ConfigurationCatalog` and configuration choices using a custom placeholder until the model loads.
 - [init(from: Entity.ConfigurationCatalog, configurations: [String : String]?, transaction: Transaction, content: (Model3DPhase) -> Content)](./model3d/init%28from,configurations,transaction,content%29.md)
   Loads and displays a modifiable model using the provided `ConfigurationCatalog` and configuration choices in phases.
+### Accessing content
+- [init<Model, Placeholder>(named: String, bundle: Bundle?, content: (ResolvedModel3D) -> Model, placeholder: () -> Placeholder)](./model3d/init%28named,bundle,content,placeholder%29.md)
+  Loads and displays a modifiable model by name, by searching through the specified [`Bundle`](../Foundation/bundle.md), using a custom placeholder until the model loads.
+- [init<Model, Placeholder>(url: URL, content: (ResolvedModel3D) -> Model, placeholder: () -> Placeholder)](./model3d/init%28url,content,placeholder%29.md)
+  Loads and displays a modifiable model from the specified URL using a custom placeholder until the model loads.
 
 ## Relationships
 

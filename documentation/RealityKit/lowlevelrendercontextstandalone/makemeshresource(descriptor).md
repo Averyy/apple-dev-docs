@@ -32,6 +32,18 @@ A newly created [`LowLevelMeshResource`](../lowlevelmeshresource.md).
 
 - `descriptor`: The vertex and index buffer layout to allocate.
 
+## See Also
+
+### Creating resources
+- [func makeBufferResource(descriptor: LowLevelBufferResource.Descriptor) throws -> LowLevelBufferResource](./makebufferresource%28descriptor%29.md)
+  Creates a GPU-managed buffer resource from the given descriptor.
+- [func makeTextureResource(descriptor: LowLevelTextureResource.Descriptor) throws -> LowLevelTextureResource](./maketextureresource%28descriptor%29.md)
+  Creates a texture resource from the given descriptor.
+- [func makeInstanceTransformResource(instanceCapacity: Int) throws -> LowLevelInstanceTransformResource](./makeinstancetransformresource%28instancecapacity%29.md)
+  Creates a transform buffer resource for GPU instancing.
+- [func makeArgumentTable(descriptor: LowLevelArgumentTable.Descriptor, buffers: [LowLevelBufferSlice], textures: [LowLevelTextureResource]) throws -> LowLevelArgumentTable](./makeargumenttable%28descriptor,buffers,textures%29.md)
+  Creates an argument table that binds the provided buffer slices and textures.
+
 
 ---
 

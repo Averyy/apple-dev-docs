@@ -20,6 +20,12 @@ The collision mode.
 var mode: CollisionComponent.Mode
 ```
 
+## See Also
+
+### Setting the collision mode
+- [var isStatic: Bool](./isstatic.md)
+  A Boolean value that indicates whether the collider is static.
+
 
 ---
 

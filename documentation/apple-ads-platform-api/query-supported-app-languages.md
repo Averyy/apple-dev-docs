@@ -208,7 +208,12 @@ POST /v1/metadata/apps/supported-languages/query
    {
      "field": "countryCode",
      "operator": "IN",
-     "value": ["US", "GB", "CA", "AU"]
+     "value": [
+       "US",
+       "GB",
+       "CA",
+       "AU"
+     ]
    }
  ],
  "sorting": [

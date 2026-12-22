@@ -25,11 +25,10 @@ struct Frustum
 ### Creating a frustum
 - [init(cullingPlanes: [LowLevelRenderer.CullConfiguration.Plane])](./frustum-swift.struct/init%28cullingplanes%29.md)
   Creates a frustum with the given culling planes.
-- [var cullingPlanes: [LowLevelRenderer.CullConfiguration.Plane]](./frustum-swift.struct/cullingplanes.md)
-  The planes that define the culling volume.
-### Initializers
 - [init(from: LowLevelRenderer.Camera)](./frustum-swift.struct/init%28from%29.md)
   Creates a frustum by computing the culling planes for the given camera.
+- [var cullingPlanes: [LowLevelRenderer.CullConfiguration.Plane]](./frustum-swift.struct/cullingplanes.md)
+  The planes that define the culling volume.
 
 ## See Also
 

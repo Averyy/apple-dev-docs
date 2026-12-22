@@ -25,7 +25,9 @@ Note that `EMPTY_METRICS` (which is available for some other promoted object typ
 
 ```json
 {
-  "includeRows": ["GRAND_TOTAL"]
+  "includeRows": [
+    "GRAND_TOTAL"
+  ]
 }
 ```
 

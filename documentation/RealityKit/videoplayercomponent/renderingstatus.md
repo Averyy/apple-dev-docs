@@ -34,6 +34,11 @@ enum RenderingStatus
 - [Sendable](../../Swift/sendable.md)
 - [SendableMetatype](../../Swift/sendablemetatype.md)
 
+## See Also
+
+### Checking rendering status
+- [var currentRenderingStatus: VideoPlayerComponent.RenderingStatus](./currentrenderingstatus.md)
+
 
 ---
 

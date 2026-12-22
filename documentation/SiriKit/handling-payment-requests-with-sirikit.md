@@ -2,15 +2,15 @@
 
 **Framework**: SiriKit  
 **Role**: Sample Code  
-**Download**: [HandlingPaymentRequestsWithSiriKit.zip](https://docs-assets.developer.apple.com/published/5460339aebf0/HandlingPaymentRequestsWithSiriKit.zip)
+**Download**: [HandlingPaymentRequestsWithSiriKit.zip](https://docs-assets.developer.apple.com/published/0dbff1ec688c/HandlingPaymentRequestsWithSiriKit.zip)
 
 Add an Intent Extension to your app to handle money transfer requests with Siri.
 
 **Availability**:
-- iOS 10.0+
-- iPadOS 10.0+
-- Mac Catalyst 10.0+
-- Xcode 17.0+
+- iOS 17.0+
+- iPadOS 17.0+
+- Mac Catalyst 17.0+
+- Xcode 27.0+
 
 ## Overview
 

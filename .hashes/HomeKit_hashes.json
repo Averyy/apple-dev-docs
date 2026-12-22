@@ -46,7 +46,7 @@
     },
     "https://developer.apple.com/documentation/homekit/configuring-a-home-automation-device": {
       "file_path": "documentation/HomeKit/configuring-a-home-automation-device.md",
-      "hash": "160904839cdd34f5382265967924fb65783e622f958b2b59a888030019a02896"
+      "hash": "8717cfcfa2a9962bb397a847616ed762afc10514fe92bf9f36595a941a321350"
     },
     "https://developer.apple.com/documentation/homekit/enabling-homekit-in-your-app": {
       "file_path": "documentation/HomeKit/enabling-homekit-in-your-app.md",
@@ -5398,7 +5398,7 @@
     },
     "https://developer.apple.com/documentation/homekit/interacting-with-a-home-automation-network": {
       "file_path": "documentation/HomeKit/interacting-with-a-home-automation-network.md",
-      "hash": "e1023671da1b757e264fce72d7288768f5adf99a6945b5a585b8eae26b17f40a"
+      "hash": "c26871d51cb880228fdee99f534e77729355d51ec53ac19b28571438bc996420"
     },
     "https://developer.apple.com/documentation/homekit/location-events": {
       "file_path": "documentation/HomeKit/location-events.md",
@@ -5462,7 +5462,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/homekit/configuring-a-home-automation-device.json": {
       "file_path": "documentation/HomeKit/configuring-a-home-automation-device.md",
-      "hash": "160904839cdd34f5382265967924fb65783e622f958b2b59a888030019a02896"
+      "hash": "8717cfcfa2a9962bb397a847616ed762afc10514fe92bf9f36595a941a321350"
     },
     "https://developer.apple.com/tutorials/data/documentation/homekit/enabling-homekit-in-your-app.json": {
       "file_path": "documentation/HomeKit/enabling-homekit-in-your-app.md",
@@ -10814,7 +10814,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/homekit/interacting-with-a-home-automation-network.json": {
       "file_path": "documentation/HomeKit/interacting-with-a-home-automation-network.md",
-      "hash": "e1023671da1b757e264fce72d7288768f5adf99a6945b5a585b8eae26b17f40a"
+      "hash": "c26871d51cb880228fdee99f534e77729355d51ec53ac19b28571438bc996420"
     },
     "https://developer.apple.com/tutorials/data/documentation/homekit/location-events.json": {
       "file_path": "documentation/HomeKit/location-events.md",

@@ -102,6 +102,7 @@ Note that with [`ARView`](./arview.md), a [`ModelEntity`](./modelentity.md) cast
 - [func installGestures(ARView.EntityGestures, for: any HasCollision) -> [any EntityGestureRecognizer]](./arview/installgestures%28_,for%29.md)
   Installs standard gestures onto the given entity, configured to be recognized simultaneously.
 - [func gestureRecognizer(UIGestureRecognizer, shouldRecognizeSimultaneouslyWith: UIGestureRecognizer) -> Bool](./arview/gesturerecognizer%28_,shouldrecognizesimultaneouslywith%29.md)
+- [func gestureRecognizer(UIGestureRecognizer, shouldReceive: UITouch) -> Bool](./arview/gesturerecognizer%28_,shouldreceive%29.md)
 ### Mapping between coordinate spaces
 - [func project(SIMD3<Float>) -> CGPoint?](./arview/project%28_%29.md)
   Projects a point from the 3D world coordinate system of the scene to the 2D pixel coordinate system of the view.
@@ -197,7 +198,6 @@ Note that with [`ARView`](./arview.md), a [`ModelEntity`](./modelentity.md) cast
 - [ARView.RenderOptions](./arview/renderoptions-swift.struct.md)
   The available rendering options that you use to selectively disable certain rendering effects.
 ### Instance Methods
-- [func gestureRecognizer(UIGestureRecognizer, shouldReceive: UITouch) -> Bool](./arview/gesturerecognizer%28_,shouldreceive%29.md)
 - [func snapshot(saveToHDR:completion:)](./arview/snapshot%28savetohdr,completion%29.md)
   Takes a screenshot.
 ### Enumerations

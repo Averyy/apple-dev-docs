@@ -35,6 +35,14 @@ material.textureCoordinateTransform = .init(offset: SIMD2<Float>(x:0.5, y: 0.5),
 
 Some entities imported from USDZ files have more than one set of UV coordinates. This property affects the primary UV set (sometimes called “UV1”). To transform the secondary UV coordinates (”UV2”), use [`secondaryTextureCoordinateTransform`](./secondarytexturecoordinatetransform.md).
 
+## See Also
+
+### Modifying texture coordinates
+- [var secondaryTextureCoordinateTransform: UnlitMaterial.TextureCoordinateTransform](./secondarytexturecoordinatetransform.md)
+  A two-dimensional transformation to apply to the entity’s secondary texture coordinates.
+- [UnlitMaterial.TextureCoordinateTransform](./texturecoordinatetransform-swift.typealias.md)
+  An alias for the texture coordinate transform that’s appropriate for this material class.
+
 
 ---
 

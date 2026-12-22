@@ -20,6 +20,14 @@ Combines all joints declared in the closure body into the parent’s `children`.
 static func buildBlock(_ children: [SkeletonResource.Joint]...) -> [SkeletonResource.Joint]
 ```
 
+## See Also
+
+### Building joints
+- [static func buildExpression([SkeletonResource.Joint]) -> [SkeletonResource.Joint]](./buildexpression%28_%29-10xi7.md)
+  Treats a `[Joint]` value in the closure body as a list of children of the parent. All elements become children, in array order; they are siblings of any other joints declared in the same closure body.
+- [static func buildExpression(SkeletonResource.Joint) -> [SkeletonResource.Joint]](./buildexpression%28_%29-14dgc.md)
+  Treats a single `Joint` value in the closure body as one child of the parent.
+
 
 ---
 

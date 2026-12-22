@@ -2,16 +2,16 @@
 
 **Framework**: AVKit  
 **Role**: Sample Code  
-**Download**: [AdoptingPictureInPicturePlaybackInTvOS.zip](https://docs-assets.developer.apple.com/published/5ddfebe4f792/AdoptingPictureInPicturePlaybackInTvOS.zip)
+**Download**: [AdoptingPictureInPicturePlaybackInTvOS.zip](https://docs-assets.developer.apple.com/published/51534ac36672/AdoptingPictureInPicturePlaybackInTvOS.zip)
 
 Add advanced multitasking capabilities to your video apps by using Picture in Picture playback in tvOS.
 
 **Availability**:
-- iOS 14.0+
-- iPadOS 14.0+
-- Mac Catalyst 14.0+
-- tvOS 14.0+
-- Xcode 12.5+
+- iOS 17.0+
+- iPadOS 17.0+
+- Mac Catalyst 17.0+
+- tvOS 17.0+
+- Xcode 27.0+
 
 ## Overview
 

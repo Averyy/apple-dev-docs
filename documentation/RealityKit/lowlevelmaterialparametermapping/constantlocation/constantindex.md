@@ -20,6 +20,12 @@ The index of the constant within the buffer slot’s constant array.
 var constantIndex: Int { get set }
 ```
 
+## See Also
+
+### Accessing the constant index
+- [var bufferIndex: Int](./bufferindex.md)
+  The buffer slot index within the argument table.
+
 
 ---
 

@@ -33,6 +33,8 @@ init(sharedTextureHandle: MTLSharedTextureHandle) throws
 ### Creating a device resource
 - [init(textureDescriptor: MTLTextureDescriptor, iosurface: IOSurfaceRef, plane: Int) throws](./init%28texturedescriptor,iosurface,plane%29.md)
   Creates a new [`LowLevelDeviceResource`](../lowleveldeviceresource.md) from the specified `IOSurface`.
+- [init(texture: any MTLTexture)](./init%28texture%29.md)
+  Creates a new [`LowLevelDeviceResource`](../lowleveldeviceresource.md) from the specified Metal texture. This is not available on visionOS; device resources on this platform must be initialized from a shared texture using `init(sharedTextureHandle:)` instead.
 
 
 ---

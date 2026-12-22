@@ -21,6 +21,12 @@ The mode that controls how the physics system interprets the outputs from a user
 var forceMode: ForceMode { get }
 ```
 
+## See Also
+
+### Configuring the force effect
+- [var parameterTypes: PhysicsBodyParameterTypes](./parametertypes.md)
+  The input types to user’s custom force computation.
+
 
 ---
 

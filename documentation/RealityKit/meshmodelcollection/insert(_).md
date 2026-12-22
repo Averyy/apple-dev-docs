@@ -32,6 +32,10 @@ mutating func insert(_ model: MeshResource.Model) -> Bool
   Update an existing model. The old model is returned.
 - [subscript(String) -> MeshResource.Model?](./subscript%28_%29.md)
   Read a model given its id.
+- [var count: Int](./count.md)
+  Number of models.
+- [var isEmpty: Bool](./isempty.md)
+  True if there are no models.
 
 
 ---

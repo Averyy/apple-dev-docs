@@ -50,7 +50,9 @@ Unlike [`Campaign.SystemStatusReasons`](./systemstatusreasons-data.typealias.md)
 
 ```json
 {
-  "systemStatusLimitingReasons": ["AD_GROUPS_LIMITED"]
+  "systemStatusLimitingReasons": [
+    "AD_GROUPS_LIMITED"
+  ]
 }
 ```
 

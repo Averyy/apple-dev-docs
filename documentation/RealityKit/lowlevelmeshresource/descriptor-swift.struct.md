@@ -29,25 +29,25 @@ The descriptor is analogous to `MTLVertexDescriptor`, with additional semantics 
 ### Creating a descriptor
 - [init(vertexCapacity: Int, vertexAttributes: [LowLevelMeshResource.Attribute], vertexLayouts: [LowLevelMeshResource.Layout], indexCapacity: Int, indexType: MTLIndexType, instanceCapacity: Int)](./descriptor-swift.struct/init%28vertexcapacity,vertexattributes,vertexlayouts,indexcapacity,indextype,instancecapacity%29.md)
   Creates a mesh descriptor with the given vertex capacity, attributes, layouts, index capacity, index type, and instance capacity.
-### Configuring instancing
-- [var instanceCapacity: Int](./descriptor-swift.struct/instancecapacity.md)
-  The maximum number of instances the mesh supports when using per-instance vertex data.
-### Instance Properties
-- [var indexCapacity: Int](./descriptor-swift.struct/indexcapacity.md)
-  The maximum number of indices to allocate space for.
+### Describing the buffers
 - [var indexType: MTLIndexType](./descriptor-swift.struct/indextype.md)
   The data type of the values stored in the index buffer.
 - [var vertexAttributes: [LowLevelMeshResource.Attribute]](./descriptor-swift.struct/vertexattributes.md)
   The vertex input attributes.
-- [var vertexBufferCount: Int](./descriptor-swift.struct/vertexbuffercount.md)
-  The number of buffers this descriptor uses.
-- [var vertexCapacity: Int](./descriptor-swift.struct/vertexcapacity.md)
-  The maximum number of vertices to allocate space for.
 - [var vertexLayouts: [LowLevelMeshResource.Layout]](./descriptor-swift.struct/vertexlayouts.md)
   The vertex buffer layouts.
-### Type Properties
+- [var vertexBufferCount: Int](./descriptor-swift.struct/vertexbuffercount.md)
+  The number of buffers this descriptor uses.
+### Setting capacity limits
+- [var vertexCapacity: Int](./descriptor-swift.struct/vertexcapacity.md)
+  The maximum number of vertices to allocate space for.
+- [var indexCapacity: Int](./descriptor-swift.struct/indexcapacity.md)
+  The maximum number of indices to allocate space for.
 - [static let maxVertexBufferCount: Int](./descriptor-swift.struct/maxvertexbuffercount.md)
   The maximum number of separate vertex buffers the renderer supports.
+### Configuring instancing
+- [var instanceCapacity: Int](./descriptor-swift.struct/instancecapacity.md)
+  The maximum number of instances the mesh supports when using per-instance vertex data.
 
 ## Relationships
 

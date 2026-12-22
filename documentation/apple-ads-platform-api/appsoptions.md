@@ -23,7 +23,9 @@ The `AppsOptions` configures optional row behavior for apps report responses. Om
 
 ```json
 {
-  "includeRows": ["GRAND_TOTAL"]
+  "includeRows": [
+    "GRAND_TOTAL"
+  ]
 }
 ```
 

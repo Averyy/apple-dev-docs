@@ -29,6 +29,7 @@ Feathering is defined separately for positive and negative edges of each axis, p
 ### Creating a feathered edge
 - [init(symmetricEdgeInset: SIMD3<Float>, falloff: ClippingComponent.FeatheredEdge.Falloff)](./featherededge-swift.struct/init%28symmetricedgeinset,falloff%29.md)
   Initializes both [`positiveEdgeInset`](./featherededge-swift.struct/positiveedgeinset.md) and [`negativeEdgeInset`](./featherededge-swift.struct/negativeedgeinset.md) with the same symmetric value.
+- [static var none: ClippingComponent.FeatheredEdge](./featherededge-swift.struct/none.md)
 ### Configuring edge insets
 - [var positiveEdgeInset: SIMD3<Float>](./featherededge-swift.struct/positiveedgeinset.md)
   The distance from each positive edge (+X, +Y, +Z) of the clip bounds over which opacity fades to 0, expressed in local coordinate space units.
@@ -38,8 +39,6 @@ Feathering is defined separately for positive and negative edges of each axis, p
 - [var falloff: ClippingComponent.FeatheredEdge.Falloff](./featherededge-swift.struct/falloff-swift.property.md)
   The falloff function used for the feathered edge computation.
 - [ClippingComponent.FeatheredEdge.Falloff](./featherededge-swift.struct/falloff-swift.enum.md)
-### Type Properties
-- [static var none: ClippingComponent.FeatheredEdge](./featherededge-swift.struct/none.md)
 
 ## Relationships
 

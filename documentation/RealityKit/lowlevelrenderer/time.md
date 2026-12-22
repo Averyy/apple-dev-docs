@@ -20,6 +20,16 @@ The scene time, in seconds, that the renderer passes to shaders as a uniform.
 final var time: Float { get set }
 ```
 
+## See Also
+
+### Rendering a frame
+- [func render(using: any MTLCommandBuffer, (inout LowLevelRenderer.RenderState) -> ())](./render%28using,_%29.md)
+  Encodes draw calls for the frame into the given command buffer using a caller-controlled render callback.
+- [LowLevelRenderer.RenderState](./renderstate.md)
+  The per-frame render state passed to the `render(using:_:)` callback.
+- [LowLevelRenderer.Resources](./resources.md)
+  Prepared GPU resources for a renderer.
+
 
 ---
 

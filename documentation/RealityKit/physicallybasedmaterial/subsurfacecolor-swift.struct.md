@@ -25,10 +25,9 @@ struct SubsurfaceColor
 ### Accessing material keys
 - [static let colorKey: String](./subsurfacecolor-swift.struct/colorkey.md)
 - [static let textureKey: String](./subsurfacecolor-swift.struct/texturekey.md)
-### Instance Properties
+### Accessing color and texture data
 - [var color: CGColor](./subsurfacecolor-swift.struct/color.md)
 - [var texture: PhysicallyBasedMaterial.Texture?](./subsurfacecolor-swift.struct/texture.md)
-### Type Properties
 - [static let textureSemantic: TextureResource.Semantic](./subsurfacecolor-swift.struct/texturesemantic.md)
 
 ## See Also

@@ -21,6 +21,8 @@ The [`Get Asset`](./get-asset-by-id.md) and [`Upload Asset`](./upload-asset.md) 
 
 ### Example
 
+The `assetDetails` object omits `previewImageUrl` because the API returns it only for some assets. See [`AssetImage`](./assetimage.md).
+
 ```json
 {
   "result": {

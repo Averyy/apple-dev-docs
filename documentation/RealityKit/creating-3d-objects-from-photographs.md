@@ -32,8 +32,7 @@ let inputFolderUrl = URL(fileURLWithPath: "/tmp/MyInputImages/")
 let url = URL(fileURLWithPath: "MyObject.usdz")
 var request = PhotogrammetrySession.Request.modelFile(url: url, 
                                                       detail: .full)
-guard let session = try PhotogrammetrySession(input: inputFolderUrl) else {
-    return } 
+let session = try PhotogrammetrySession(input: inputFolderUrl)
 ```
 
 ### Listen for updates and begin creation
@@ -41,7 +40,7 @@ guard let session = try PhotogrammetrySession(input: inputFolderUrl) else {
 RealityKit uses an [`AsyncSequence`](../Swift/asyncsequence.md) of [`PhotogrammetrySession.Output`](./photogrammetrysession/output.md) objects to deliver status updates about the object-creation process in the background. To update your app’s UI or to take other actions as a result of these status updates, create an `async` task and use a `for`-`try`-`await` loop on [`outputs`](./photogrammetrysession/outputs-swift.property.md).
 
 ```swift
-let waiter = async {
+let waiter = Task {
     do {
         for try await output in session.outputs {
             switch output {
@@ -62,7 +61,7 @@ let waiter = async {
                 case .automaticDownsampling:
                     // RealityKit downsampled the input images because of
                     // resource constraints.
-                case .processingCancelled
+                case .processingCancelled:
                     // Processing was canceled.
                 @unknown default:
                     // Unrecognized output.
@@ -78,7 +77,7 @@ let waiter = async {
 Once you’ve created a session and registered to receive status updates, start the object-creation process by calling [`process(requests:)`](./photogrammetrysession/process%28requests%29.md). RealityKit processes the photographs in the background and notifies your app when the process completes or fails.
 
 ```swift
-session.process(requests: [request])
+try session.process(requests: [request])
 ```
 
 ### Compensate for challenging images
@@ -88,7 +87,7 @@ The default photogrammetry settings in RealityKit work for the vast majority of 
 To simplify the object-creation process, you can use a custom configuration to provide images to the [`PhotogrammetrySession`](./photogrammetrysession.md) in sequence by listing adjacent images together, or to control support for object masking, which blocks out portions of an image around an object.
 
 ```swift
-let config = Configuration()
+var config = PhotogrammetrySession.Configuration()
 
 // Use slower, more sensitive landmark detection.
 config.featureSensitivity = .high

@@ -24,6 +24,16 @@ var vertexBufferCount: Int { get }
 
 The value derives from the maximum `bufferIndex` specified across `vertexLayouts`.
 
+## See Also
+
+### Describing the buffers
+- [var indexType: MTLIndexType](./indextype.md)
+  The data type of the values stored in the index buffer.
+- [var vertexAttributes: [LowLevelMeshResource.Attribute]](./vertexattributes.md)
+  The vertex input attributes.
+- [var vertexLayouts: [LowLevelMeshResource.Layout]](./vertexlayouts.md)
+  The vertex buffer layouts.
+
 
 ---
 

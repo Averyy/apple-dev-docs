@@ -5718,7 +5718,7 @@
     },
     "https://developer.apple.com/documentation/authenticationservices/implementing-user-authentication-with-sign-in-with-apple": {
       "file_path": "documentation/AuthenticationServices/implementing-user-authentication-with-sign-in-with-apple.md",
-      "hash": "0b0268ff6b736a0b501059974426f8756ad6f1cabb0f278a2f3a49319c1b5623"
+      "hash": "2a8a79504b24a52815fcbebc3c9eaf7353f282e6f34e9d7347a68ea35a840381"
     },
     "https://developer.apple.com/documentation/authenticationservices/implementing-web-based-authentication": {
       "file_path": "documentation/AuthenticationServices/implementing-web-based-authentication.md",
@@ -11594,7 +11594,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/authenticationservices/implementing-user-authentication-with-sign-in-with-apple.json": {
       "file_path": "documentation/AuthenticationServices/implementing-user-authentication-with-sign-in-with-apple.md",
-      "hash": "0b0268ff6b736a0b501059974426f8756ad6f1cabb0f278a2f3a49319c1b5623"
+      "hash": "2a8a79504b24a52815fcbebc3c9eaf7353f282e6f34e9d7347a68ea35a840381"
     },
     "https://developer.apple.com/tutorials/data/documentation/authenticationservices/implementing-web-based-authentication.json": {
       "file_path": "documentation/AuthenticationServices/implementing-web-based-authentication.md",

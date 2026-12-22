@@ -31,11 +31,12 @@ An interface that provides meshes and materials to define the visual appearance 
   The names of all the joints in the model entity.
 - [var jointTransforms: [Transform]](./hasmodel/jointtransforms.md)
   The relative joint transforms of the model entity.
-### Instance Properties
-- [var blendWeightNames: [[String]]](./hasmodel/blendweightnames.md)
-  The names of the weights on each blend shape in the model entity.
+### Animating blend shapes
 - [var blendWeights: [[Float]]](./hasmodel/blendweights.md)
   The blend shape weights in the model entity.
+- [var blendWeightNames: [[String]]](./hasmodel/blendweightnames.md)
+  The names of the weights on each blend shape in the model entity.
+### Debugging a model
 - [var modelDebugOptions: ModelDebugOptionsComponent?](./hasmodel/modeldebugoptions.md)
   Configures the debug visualization of this model.
 

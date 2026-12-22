@@ -36,45 +36,85 @@ For a full request that embeds `targeting` alongside the other ad group fields, 
 ```json
 {
   "country": {
-    "include": ["1125", "1107"]
+    "include": [
+      "1125",
+      "1107"
+    ]
   },
   "adminArea": {
-    "include": ["9070", "12683"]
+    "include": [
+      "9070",
+      "12683"
+    ]
   },
   "locality": {
-    "include": ["11390462"]
+    "include": [
+      "11390462"
+    ]
   },
   "postalCode": {
-    "include": ["11412181", "11412183"]
+    "include": [
+      "11412181",
+      "11412183"
+    ]
   },
   "radius": {
-    "include": ["MEDIUM"]
+    "include": [
+      "MEDIUM"
+    ]
   },
   "deviceClass": {
-    "include": ["IPHONE", "IPAD"]
+    "include": [
+      "IPHONE",
+      "IPAD"
+    ]
   },
   "minAge": {
-    "include": ["25"]
+    "include": [
+      "25"
+    ]
   },
   "maxAge": {
-    "include": ["54"]
+    "include": [
+      "54"
+    ]
   },
   "gender": {
-    "include": ["M", "F"]
+    "include": [
+      "M",
+      "F"
+    ]
   },
   "appCategory": {
-    "include": ["100"],
-    "exclude": ["100"]
+    "include": [
+      "100"
+    ],
+    "exclude": [
+      "100"
+    ]
   },
   "appDownloader": {
-    "include": ["987654321"],
-    "exclude": ["555666777"]
+    "include": [
+      "987654321"
+    ],
+    "exclude": [
+      "555666777"
+    ]
   },
   "daypart": {
-    "include": ["8", "9", "10", "32", "33", "34"]
+    "include": [
+      "8",
+      "9",
+      "10",
+      "32",
+      "33",
+      "34"
+    ]
   },
   "locationGroup": {
-    "include": ["123456789"]
+    "include": [
+      "123456789"
+    ]
   }
 }
 ```

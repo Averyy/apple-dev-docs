@@ -25,10 +25,9 @@ struct SubsurfaceRadiusScale
 ### Accessing material keys
 - [static let colorKey: String](./subsurfaceradiusscale-swift.struct/colorkey.md)
 - [static let textureKey: String](./subsurfaceradiusscale-swift.struct/texturekey.md)
-### Instance Properties
+### Accessing color and texture data
 - [var color: CGColor](./subsurfaceradiusscale-swift.struct/color.md)
 - [var texture: PhysicallyBasedMaterial.Texture?](./subsurfaceradiusscale-swift.struct/texture.md)
-### Type Properties
 - [static let textureSemantic: TextureResource.Semantic](./subsurfaceradiusscale-swift.struct/texturesemantic.md)
 
 ## See Also

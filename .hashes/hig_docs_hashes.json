@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-18T08:07:50.865321",
+    "last_updated": "2026-12-22T07:59:38.146837",
     "total_files": 173,
     "source": "scrape_hig_docs.py",
     "render": {
@@ -389,9 +389,9 @@
       "last_updated": "2026-10-20T17:45:14.419627"
     },
     "https://developer.apple.com/tutorials/data/design/human-interface-guidelines/game-controls.json": {
-      "hash": "ec949b88248a5abbeb667de0999577543f73facc8c49aaa54ca579f8d2fc5f98",
+      "hash": "3c1ba8431049e77e7eec64deb0d6446306994a8ea90b26b177c21da00a973277",
       "file_path": "/home/runner/work/apple-dev-docs/apple-dev-docs/documentation/HIG/game-controls.md",
-      "last_updated": "2026-12-15T08:05:21.973960"
+      "last_updated": "2026-12-22T07:59:23.488134"
     },
     "https://developer.apple.com/tutorials/data/design/human-interface-guidelines/gestures.json": {
       "hash": "d97138154e3224313e3bd4eb8be81abe57605528c01fa2c987021b93fa6bb886",

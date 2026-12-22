@@ -21,6 +21,12 @@ The names of the weights on each blend shape in the model entity.
 @preconcurrency var blendWeightNames: [[String]] { get }
 ```
 
+## See Also
+
+### Animating blend shapes
+- [var blendWeights: [[Float]]](./blendweights.md)
+  The blend shape weights in the model entity.
+
 
 ---
 

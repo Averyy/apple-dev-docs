@@ -22,14 +22,14 @@ struct Program
 
 ## Topics
 
+### Creating a program
+- [init(descriptor: PortalMaterial.Program.Descriptor) async throws](./program-swift.struct/init%28descriptor%29.md)
+  Compiles a program from the given descriptor.
 ### Configuring the program
 - [var descriptor: PortalMaterial.Program.Descriptor](./program-swift.struct/descriptor-swift.property.md)
   The descriptor that produced this program.
 - [PortalMaterial.Program.Descriptor](./program-swift.struct/descriptor-swift.struct.md)
   Configuration used to compile a [`PortalMaterial.Program`](./program-swift.struct.md).
-### Initializers
-- [init(descriptor: PortalMaterial.Program.Descriptor) async throws](./program-swift.struct/init%28descriptor%29.md)
-  Compiles a program from the given descriptor.
 
 ## Relationships
 

@@ -37,6 +37,9 @@ Instances are placed by index via `setMeshInstance(_:index:)`. Create arrays usi
 ### Iterating over instances
 - [LowLevelMeshInstanceArray.Iterator](./lowlevelmeshinstancearray/iterator.md)
   An iterator over the mesh instance slots.
+### Accessing instances
+- [subscript(Int) -> LowLevelMeshInstance?](./lowlevelmeshinstancearray/subscript%28_%29.md)
+  Returns the mesh instance at the given index, or `nil` if the slot is unoccupied.
 ### Default Implementations
 - [Collection Implementations](./lowlevelmeshinstancearray/collection-implementations.md)
 - [Sequence Implementations](./lowlevelmeshinstancearray/sequence-implementations.md)

@@ -20,6 +20,22 @@ The mesh resource whose index and vertex buffers this part draws from.
 final var resource: LowLevelMeshResource { get }
 ```
 
+## See Also
+
+### Configuring the geometry
+- [var primitive: MTLPrimitiveType](./primitive.md)
+  The geometric primitive to use when rendering this part.
+- [var windingOrder: MTLWinding](./windingorder.md)
+  The winding order of front-facing polygons.
+- [func setIndexRange(indexOffset: Int, indexCount: Int) throws(LowLevelRenderContextError)](./setindexrange%28indexoffset,indexcount%29.md)
+  Updates the first index and index count for this mesh part.
+- [var indexOffset: Int](./indexoffset.md)
+  The byte offset of the first index.
+- [var indexCount: Int](./indexcount.md)
+  The number of indices to use for this part.
+- [var bounds: BoundingSphereBox](./bounds.md)
+  The bounding volume of this mesh part, in model space.
+
 
 ---
 

@@ -28,6 +28,8 @@ Use this resource as the mesh for a [`mesh`](./clothbodycomponent/mesh.md) or a 
 ### Creating a cloth mesh
 - [convenience init(positions: [SIMD3<Float>], triangleIndices: [UInt32]) throws](./clothmeshresource/init%28positions,triangleindices%29.md)
   Creates a cloth mesh resource from the given vertex positions and triangle indices.
+- [convenience init(from: MeshResource) throws](./clothmeshresource/init%28from%29.md)
+  Creates a cloth mesh resource from a rendering mesh resource.
 - [static func patch(size: SIMD2<Float>, targetEdgeLength: Float) throws -> Self](./clothmeshresource/patch%28size,targetedgelength%29.md)
   Creates a rectangular patch mesh with a topology suitable for cloth simulation.
 - [static func box(size: SIMD3<Float>, targetEdgeLength: Float) throws -> Self](./clothmeshresource/box%28size,targetedgelength%29.md)
@@ -60,9 +62,6 @@ Use this resource as the mesh for a [`mesh`](./clothbodycomponent/mesh.md) or a 
   Indicates whether the mesh is “watertight”.
 - [var volume: Float?](./clothmeshresource/volume.md)
   The volume of the mesh, or `nil` if the mesh is not watertight.
-### Initializers
-- [convenience init(from: MeshResource) throws](./clothmeshresource/init%28from%29.md)
-  Creates a cloth mesh resource from a rendering mesh resource.
 
 ## Relationships
 

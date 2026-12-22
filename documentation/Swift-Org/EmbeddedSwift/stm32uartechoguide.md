@@ -85,6 +85,18 @@ $ st-flash --reset write .build/armv7em-apple-none-macho/release/Application.bin
 
 The terminal shows a “Hello Swift!” message. Typing into the terminal echoes each character back, since the board replies over the same UART connection.
 
+## See Also
+
+### STM32 examples
+- [Blinking an LED on the STM32F746G-DISCO](./stm32blinkguide.md)
+  Run a baremetal Swift MMIO program that blinks an LED on the STM32F746G-DISCO board, with no vendor SDKs or external toolchains.
+- [Driving a NeoPixel LED strip on the STM32F746G-DISCO](./stm32neopixelguide.md)
+  Run a baremetal Swift program that drives a NeoPixel WS2812 LED strip from the STM32F746G-DISCO board’s SPI peripheral, using DMA.
+- [Animating a Swift logo on the STM32F746G-DISCO’s LCD](./stm32lcdlogoguide.md)
+  Run a baremetal Swift program that drives the STM32F746G-DISCO’s onboard LCD panel, animating a bouncing Swift logo on a fading background.
+- [Running LVGL on the STM32F746G-DISCO](./stm32lvglguide.md)
+  Run a full graphical Swift firmware on the STM32F746G-DISCO board, driving an LVGL user interface on the onboard LCD with touch input.
+
 
 ---
 

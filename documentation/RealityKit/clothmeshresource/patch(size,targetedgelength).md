@@ -36,6 +36,8 @@ The generated patch will be a rectangular mesh in the XZ plane, with the face no
 ### Creating a cloth mesh
 - [convenience init(positions: [SIMD3<Float>], triangleIndices: [UInt32]) throws](./init%28positions,triangleindices%29.md)
   Creates a cloth mesh resource from the given vertex positions and triangle indices.
+- [convenience init(from: MeshResource) throws](./init%28from%29.md)
+  Creates a cloth mesh resource from a rendering mesh resource.
 - [static func box(size: SIMD3<Float>, targetEdgeLength: Float) throws -> Self](./box%28size,targetedgelength%29.md)
   Creates a box mesh with a topology suitable for cloth simulation.
 - [static func sphere(radius: Float, targetEdgeLength: Float) throws -> Self](./sphere%28radius,targetedgelength%29.md)

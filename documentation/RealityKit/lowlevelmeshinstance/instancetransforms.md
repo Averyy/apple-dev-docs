@@ -29,6 +29,10 @@ When non-`nil`, the renderer issues a single instanced draw call with `instanceT
 ### Positioning instances
 - [func setInstanceTransforms(LowLevelInstanceTransformResource?) throws(LowLevelRenderContextError)](./setinstancetransforms%28_%29.md)
   Assigns or clears the transform buffer for GPU instancing.
+- [var transform: simd_float4x4](./transform.md)
+  The local-to-world transform applied to this mesh instance.
+- [var bounds: BoundingSphereBox?](./bounds.md)
+  The bounds of this mesh instance, in model space, or `nil` to derive bounds from the mesh part.
 
 
 ---

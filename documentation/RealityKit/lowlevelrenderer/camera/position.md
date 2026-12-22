@@ -20,6 +20,12 @@ The position of the camera in world space.
 var position: SIMD3<Float> { get set }
 ```
 
+## See Also
+
+### Positioning the camera
+- [var rotation: simd_quatf](./rotation.md)
+  The orientation of the camera, expressed as a unit quaternion.
+
 
 ---
 

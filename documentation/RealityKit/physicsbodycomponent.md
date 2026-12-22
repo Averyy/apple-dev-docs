@@ -62,16 +62,17 @@ Note the following when considering applying a non-uniform scale to an entity:
 ### Setting mass properties
 - [var massProperties: PhysicsMassProperties](./physicsbodycomponent/massproperties.md)
   The physics body’s mass properties, like inertia and center of mass.
+### Damping motion
+- [var linearDamping: Float](./physicsbodycomponent/lineardamping.md)
+  The value that controls how fast a dynamic rigid body’s translation motion approaches the zero rest state.
+- [var angularDamping: Float](./physicsbodycomponent/angulardamping.md)
+  The value that controls how fast a dynamic rigid body’s rotational motion approaches the zero rest state.
+### Applying gravity
+- [var isAffectedByGravity: Bool](./physicsbodycomponent/isaffectedbygravity.md)
+  A Boolean value that indicates whether gravity acts on dynamic rigid bodies.
 ### Operators
 - [static func == (PhysicsBodyComponent, PhysicsBodyComponent) -> Bool](./physicsbodycomponent/eqeq%28_,_%29.md)
   Indicates whether two physics body components are equal.
-### Instance Properties
-- [var angularDamping: Float](./physicsbodycomponent/angulardamping.md)
-  The value that controls how fast a dynamic rigid body’s rotational motion approaches the zero rest state.
-- [var isAffectedByGravity: Bool](./physicsbodycomponent/isaffectedbygravity.md)
-  A Boolean value that indicates whether gravity acts on dynamic rigid bodies.
-- [var linearDamping: Float](./physicsbodycomponent/lineardamping.md)
-  The value that controls how fast a dynamic rigid body’s translation motion approaches the zero rest state.
 
 ## Relationships
 

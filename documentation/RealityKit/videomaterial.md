@@ -56,28 +56,29 @@ To see an example of using a video texture in RealityKit, see [Creating a game w
 ### Creating a video material
 - [init(avPlayer: AVPlayer)](./videomaterial/init%28avplayer%29.md)
   Creates a new video material.
+- [init(videoRenderer: AVSampleBufferVideoRenderer)](./videomaterial/init%28videorenderer%29.md)
+  Creates and initializes a video material for a sample buffer video renderer object.
 ### Controlling playback
 - [var avPlayer: AVPlayer?](./videomaterial/avplayer.md)
   The material’s video playback controller.
 - [var controller: VideoPlaybackController](./videomaterial/controller.md)
   An object that configures framework-specific video options.
-### Initializers
-- [init(videoRenderer: AVSampleBufferVideoRenderer)](./videomaterial/init%28videorenderer%29.md)
-  Creates and initializes a video material for a sample buffer video renderer object.
-### Instance Properties
-- [var faceCulling: VideoMaterial.FaceCulling](./videomaterial/faceculling-swift.property.md)
-  A process in which the system specifies polygons to remove before rendering a mesh using this material.
-- [var readsDepth: Bool](./videomaterial/readsdepth.md)
-  A boolean value that determines whether this material performs the depth test by reading RealityKit’s depth buffer.
-- [var triangleFillMode: VideoMaterial.TriangleFillMode](./videomaterial/trianglefillmode-swift.property.md)
-  The object that controls how RealityKit draws triangles.
+### Accessing the video renderer
 - [var videoRenderer: AVSampleBufferVideoRenderer?](./videomaterial/videorenderer.md)
   The material’s video renderer.
-- [var writesDepth: Bool](./videomaterial/writesdepth.md)
-  A boolean value that determines whether this material writes its depth into RealityKit’s depth buffer.
-### Type Aliases
+### Culling unnecessary polygons
+- [var faceCulling: VideoMaterial.FaceCulling](./videomaterial/faceculling-swift.property.md)
+  A process in which the system specifies polygons to remove before rendering a mesh using this material.
 - [VideoMaterial.FaceCulling](./videomaterial/faceculling-swift.typealias.md)
   An alias for the cull mode object that’s appropriate for this material class.
+### Setting depth testing properties
+- [var readsDepth: Bool](./videomaterial/readsdepth.md)
+  A boolean value that determines whether this material performs the depth test by reading RealityKit’s depth buffer.
+- [var writesDepth: Bool](./videomaterial/writesdepth.md)
+  A boolean value that determines whether this material writes its depth into RealityKit’s depth buffer.
+### Rasterizing triangles
+- [var triangleFillMode: VideoMaterial.TriangleFillMode](./videomaterial/trianglefillmode-swift.property.md)
+  The object that controls how RealityKit draws triangles.
 - [VideoMaterial.TriangleFillMode](./videomaterial/trianglefillmode-swift.typealias.md)
 
 ## Relationships

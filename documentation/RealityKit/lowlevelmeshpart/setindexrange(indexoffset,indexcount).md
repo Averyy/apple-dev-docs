@@ -36,6 +36,14 @@ final func setIndexRange(indexOffset: Int, indexCount: Int) throws(LowLevelRende
   The geometric primitive to use when rendering this part.
 - [var windingOrder: MTLWinding](./windingorder.md)
   The winding order of front-facing polygons.
+- [var resource: LowLevelMeshResource](./resource.md)
+  The mesh resource whose index and vertex buffers this part draws from.
+- [var indexOffset: Int](./indexoffset.md)
+  The byte offset of the first index.
+- [var indexCount: Int](./indexcount.md)
+  The number of indices to use for this part.
+- [var bounds: BoundingSphereBox](./bounds.md)
+  The bounding volume of this mesh part, in model space.
 
 
 ---

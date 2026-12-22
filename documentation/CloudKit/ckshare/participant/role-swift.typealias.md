@@ -26,7 +26,7 @@ typealias Role = CKShare.ParticipantRole
 
 ## See Also
 
-### Managing the Participant’s Capabilites
+### Managing the Participant’s Capabilities
 - [var permission: CKShare.ParticipantPermission](./permission-swift.property.md)
   The participant’s permission level for the share.
 - [CKShare.Participant.Permission](./permission-swift.typealias.md)

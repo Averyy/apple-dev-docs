@@ -45,6 +45,20 @@ An animation resource to play the given action.
 - `delay`: An amount of time that lapses before the animation plays.
 - `speed`: A factor that changes the animation’s rate of playback.
 
+## See Also
+
+### Creating an animation resource
+- [static func generate(with: any AnimationDefinition) throws -> AnimationResource](./generate%28with%29.md)
+  Creates an animation resource from a definition.
+- [static func sequence(with: [AnimationResource]) throws -> AnimationResource](./sequence%28with%29.md)
+  Creates an animation resource that plays a collection of animations in a specified sequence.
+- [static func group(with: [AnimationResource]) throws -> AnimationResource](./group%28with%29.md)
+  Creates an animation resource that simultaneously plays back a collection of animations.
+- [func `repeat`(count: Int) -> AnimationResource](./repeat%28count%29.md)
+  Creates an animation that repeats the specified number of times.
+- [func `repeat`(duration: TimeInterval) -> AnimationResource](./repeat%28duration%29.md)
+  Repeats an animation for the specified amount of time.
+
 
 ---
 

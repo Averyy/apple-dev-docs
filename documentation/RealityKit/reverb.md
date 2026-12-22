@@ -35,15 +35,14 @@ cinema.components.set(ReverbComponent(reverb: reverb))
 ### Creating a reverb
 - [static func simulated(mesh: ReverbMeshResource, materials: [Audio.Material]) -> Reverb](./reverb/simulated%28mesh,materials%29.md)
   A reverb that is simulated from a reverb mesh and materials.
+### Using preset reverbs
+- [static let anechoic: Reverb](./reverb/anechoic.md)
+  A reverb instance that applies no reverberation to spatial audio sources.
+- [static func preset(Reverb.Preset) -> Reverb](./reverb/preset%28_%29.md)
+  Returns a reverb instance that you can set on a reverb component.
 ### Structures
 - [Reverb.Preset](./reverb/preset.md)
   Reverbs defined by a preset environment.
-### Type Properties
-- [static let anechoic: Reverb](./reverb/anechoic.md)
-  A reverb instance that applies no reverberation to spatial audio sources.
-### Type Methods
-- [static func preset(Reverb.Preset) -> Reverb](./reverb/preset%28_%29.md)
-  Returns a reverb instance that you can set on a reverb component.
 
 ## Relationships
 

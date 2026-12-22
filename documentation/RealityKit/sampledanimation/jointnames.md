@@ -31,6 +31,8 @@ Available when `Value` is `JointTransforms`.
   A textual name that identifies the particular property that animates.
 - [var blendLayer: Int32](./blendlayer.md)
   The order in which the framework composites the animation.
+- [var weightNames: [String]](./weightnames.md)
+  The names of the weights to animate.
 - [var isRotationAnimated: Bool](./isrotationanimated.md)
   A Boolean value that indicates whether the animation observes rotational changes in the entity’s transform.
 - [var isScaleAnimated: Bool](./isscaleanimated.md)

@@ -115,6 +115,8 @@ let retargeted = try sourceAnimation.processAndCreateAnimation(retargeting: conf
 ### Creating a skeleton resource
 - [convenience init(named: String, rootJoint: SkeletonResource.Joint, animationEvaluation: SkeletonResource.AnimationEvaluation) throws](./skeletonresource/init%28named,rootjoint,animationevaluation%29.md)
   Creates a skeleton resource with the specified name, joint hierarchy, and animation-evaluation data.
+- [convenience init(from: MeshResource.Skeleton) throws](./skeletonresource/init%28from%29.md)
+  Creates a skeleton resource from a mesh resource skeleton.
 ### Defining the joint hierarchy
 - [var rootJoint: SkeletonResource.Joint](./skeletonresource/rootjoint.md)
   The root joint of the skeleton hierarchy.
@@ -129,10 +131,7 @@ let retargeted = try sourceAnimation.processAndCreateAnimation(retargeting: conf
   A bundle of additional animation-related skeletal data the runtime consumes when evaluating animations against this skeleton.
 - [SkeletonResource.BlendMask](./skeletonresource/blendmask.md)
   Describes a single blend mask for selective animation control.
-### Initializers
-- [convenience init(from: MeshResource.Skeleton) throws](./skeletonresource/init%28from%29.md)
-  Creates a skeleton resource from a mesh resource skeleton.
-### Instance Properties
+### Identifying a skeleton
 - [let name: String](./skeletonresource/name.md)
   Fast access to the name of the skeleton.
 

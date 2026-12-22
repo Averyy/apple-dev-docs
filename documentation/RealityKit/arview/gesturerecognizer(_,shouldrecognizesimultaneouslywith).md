@@ -21,6 +21,7 @@
 ### Adding gesture recognizers to entities
 - [func installGestures(ARView.EntityGestures, for: any HasCollision) -> [any EntityGestureRecognizer]](./installgestures%28_,for%29.md)
   Installs standard gestures onto the given entity, configured to be recognized simultaneously.
+- [func gestureRecognizer(UIGestureRecognizer, shouldReceive: UITouch) -> Bool](./gesturerecognizer%28_,shouldreceive%29.md)
 
 
 ---

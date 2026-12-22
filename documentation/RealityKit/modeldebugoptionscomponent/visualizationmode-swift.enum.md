@@ -33,6 +33,8 @@ enum VisualizationMode
   A mode that displays the surface bitangent vectors as a color.
 - [ModelDebugOptionsComponent.VisualizationMode.baseColor](./visualizationmode-swift.enum/basecolor.md)
   A mode that displays the entity’s base color with no lighting or material properties applied.
+- [ModelDebugOptionsComponent.VisualizationMode.baseColorTexture](./visualizationmode-swift.enum/basecolortexture.md)
+  Displays the entity’s base color texture for standard materials.
 - [ModelDebugOptionsComponent.VisualizationMode.textureCoordinates](./visualizationmode-swift.enum/texturecoordinates.md)
   A mode that displays the texture coordinates as a color.
 - [ModelDebugOptionsComponent.VisualizationMode.finalColor](./visualizationmode-swift.enum/finalcolor.md)
@@ -59,9 +61,6 @@ enum VisualizationMode
   A mode that displays the intensity of indirect light hitting the entity as its surface color.
 - [ModelDebugOptionsComponent.VisualizationMode.lightingSpecular](./visualizationmode-swift.enum/lightingspecular.md)
   A mode that displays the intensity of direct light hitting the entity as its surface color.
-### Enumeration Cases
-- [ModelDebugOptionsComponent.VisualizationMode.baseColorTexture](./visualizationmode-swift.enum/basecolortexture.md)
-  Displays the entity’s base color texture for standard materials.
 
 ## Relationships
 

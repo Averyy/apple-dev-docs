@@ -180,7 +180,7 @@ func update(context: SceneUpdateContext) {
         // Start with a force back to the center.
         let centerForceStrength = Float(0.05)
         let position = sphere.position(relativeTo: nil)
-        let distance = length_squared(position)
+        let distanceSquared = length_squared(position)
 
         // Set the initial force with the inverse-square law.
         aggregateForce = normalize(position) / distanceSquared

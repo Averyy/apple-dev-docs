@@ -113,6 +113,18 @@ swift_getPlatformLayerVersion(&major, &minor)
 precondition(major == EMBEDDED_SWIFT_PLATFORM_VERSION_MAJOR)
 ```
 
+## See Also
+
+### SDK support
+- [Integrating with embedded platforms](./integratingwithplatforms.md)
+  Learn the common patterns and approaches for integrating Swift with existing embedded systems.
+- [Using Embedded Swift in baremetal mode](./baremetal.md)
+  Program without an SDK for maximum control and minimal size.
+- [Integrating with the Raspberry Pi Pico SDK](./integratewithpico.md)
+  Set up a project that can seamlessly use C APIs from the Pico SDK.
+- [Integrating with the Zephyr RTOS SDK](./integratewithzephyr.md)
+  Integrate Swift with Zephyr RTOS for embedded systems development.
+
 
 ---
 

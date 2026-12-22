@@ -22,6 +22,20 @@ protocol MeshBufferContainer
 
 ## Topics
 
+### Accessing geometry buffers
+- [var positions: MeshBuffers.Positions](./meshbuffercontainer/positions.md)
+  Positions of all the points.
+- [var normals: MeshBuffers.Normals?](./meshbuffercontainer/normals.md)
+  Buffer of normals, if any.
+- [var tangents: MeshBuffers.Tangents?](./meshbuffercontainer/tangents.md)
+  Buffer of tangents, if any.
+- [var bitangents: MeshBuffers.Tangents?](./meshbuffercontainer/bitangents.md)
+  Buffer of bitangents, if any.
+### Accessing all buffers
+- [var buffers: [MeshBuffers.Identifier : AnyMeshBuffer]](./meshbuffercontainer/buffers.md)
+  Descriptors for the buffers.
+- [subscript<S>(S) -> MeshBuffer<S.Element>?](./meshbuffercontainer/subscript%28_%29.md)
+  The buffer for a given semantic. There can only be one buffer for any given ID.
 ### Accessing texture coordinates
 - [var textureCoordinates1: MeshBuffers.TextureCoordinates?](./meshbuffercontainer/texturecoordinates1.md)
   Buffer of texture coordinates set 1, if any.
@@ -37,19 +51,6 @@ protocol MeshBufferContainer
   Buffer of texture coordinates set 6, if any.
 - [var textureCoordinates7: MeshBuffers.TextureCoordinates?](./meshbuffercontainer/texturecoordinates7.md)
   Buffer of texture coordinates set 7, if any.
-### Instance Properties
-- [var bitangents: MeshBuffers.Tangents?](./meshbuffercontainer/bitangents.md)
-  Buffer of bitangents, if any.
-- [var blendShapeNames: [String]](./meshbuffercontainer/blendshapenames.md)
-  An array of blendShape names that exist in MeshBufferContainer
-- [var buffers: [MeshBuffers.Identifier : AnyMeshBuffer]](./meshbuffercontainer/buffers.md)
-  Descriptors for the buffers.
-- [var normals: MeshBuffers.Normals?](./meshbuffercontainer/normals.md)
-  Buffer of normals, if any.
-- [var positions: MeshBuffers.Positions](./meshbuffercontainer/positions.md)
-  Positions of all the points.
-- [var tangents: MeshBuffers.Tangents?](./meshbuffercontainer/tangents.md)
-  Buffer of tangents, if any.
 - [var textureCoordinates: MeshBuffers.TextureCoordinates?](./meshbuffercontainer/texturecoordinates.md)
   Buffer of texture coordinates, if any.
 - [var uv2: MeshBuffers.UVs?](./meshbuffercontainer/uv2.md)
@@ -64,12 +65,11 @@ protocol MeshBufferContainer
   Buffer of UV data set 6, if any.
 - [var uv7: MeshBuffers.UVs?](./meshbuffercontainer/uv7.md)
   Buffer of UV data set 7, if any.
-### Instance Methods
+### Working with blend shapes
+- [var blendShapeNames: [String]](./meshbuffercontainer/blendshapenames.md)
+  An array of blendShape names that exist in MeshBufferContainer
 - [func blendShapeOffsets(named: String) -> MeshBuffers.BlendShapeOffsets?](./meshbuffercontainer/blendshapeoffsets%28named%29.md)
 - [func setBlendShapeOffsets(named: String, buffer: MeshBuffers.BlendShapeOffsets?)](./meshbuffercontainer/setblendshapeoffsets%28named,buffer%29.md)
-### Subscripts
-- [subscript<S>(S) -> MeshBuffer<S.Element>?](./meshbuffercontainer/subscript%28_%29.md)
-  The buffer for a given semantic. There can only be one buffer for any given ID.
 
 ## Relationships
 

@@ -29,7 +29,6 @@ class Drawable
   A Metal texture object that contains the drawable’s contents.
 - [func present()](./drawable/present%28%29.md)
   Presents the updated texture to the renderer as soon as possible.
-### Instance Methods
 - [func presentOnSceneUpdate()](./drawable/presentonsceneupdate%28%29.md)
   Presents the updated texture to the renderer atomically with the current scene update.
 

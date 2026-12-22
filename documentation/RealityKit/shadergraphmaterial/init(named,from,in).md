@@ -34,6 +34,18 @@ Supported file formats are USD (.usd, .usda, .usdc, .usdz) and Reality File (.re
 - `file`: The name of the file within the bundle.
 - `bundle`: The bundle containing the resource. Specify nil to search the app’s main bundle.
 
+## See Also
+
+### Creating a material
+- [init(materialXLabel: String, data: Data) async throws](./init%28materialxlabel,data%29.md)
+  Loads a ShaderGraphMaterial from MaterialX data.
+- [init(named: String, from: URL) async throws](./init%28named,from%29-52t12.md)
+  Loads a ShaderGraphMaterial from a url.
+- [init(named: String, from: Data) async throws](./init%28named,from%29-9qt59.md)
+  Loads a ShaderGraphMaterial from a named material within a USD file.
+- [init(program: ShaderGraphMaterial.Program)](./init%28program%29.md)
+  Create a ShaderGraphMaterial with an already initialized Program. Use this method when you want to preload a library of shaders and create instances of them quickly and synchronously via ShaderGraphMaterials at runtime.
+
 
 ---
 

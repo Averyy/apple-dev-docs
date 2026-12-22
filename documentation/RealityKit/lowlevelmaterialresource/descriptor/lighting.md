@@ -20,6 +20,14 @@ The lighting evaluation function.
 var lighting: LowLevelMaterialResource.LightingFunction { get set }
 ```
 
+## See Also
+
+### Configuring the shaders
+- [var surface: LowLevelMaterialResource.SurfaceShader](./surface.md)
+  The fragment-stage surface shader.
+- [var geometry: LowLevelMaterialResource.GeometryModifier](./geometry.md)
+  The vertex-stage geometry modifier.
+
 
 ---
 

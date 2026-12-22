@@ -40,6 +40,8 @@ Prefer this overload when sharing the same resources across multiple render cont
   Configuration for creating a standalone render context backed by a Metal device.
 - [LowLevelRenderContextStandalone.Resources](./resources.md)
   Resources needed for a render context
+- [var device: any MTLDevice](./device.md)
+  The Metal device that backs this render context.
 
 
 ---

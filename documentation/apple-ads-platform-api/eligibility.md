@@ -28,14 +28,25 @@ Geo and brand eligibility lookup responses typically include this object, so you
   "status": "LIMITED",
   "blockedGroups": [
     {
-      "supplyPlacement": ["SEARCH_TAB", "TODAY_TAB"],
-      "countryOrRegion": ["CN"]
+      "supplyPlacement": [
+        "SEARCH_TAB",
+        "TODAY_TAB"
+      ],
+      "countryOrRegion": [
+        "CN"
+      ]
     }
   ],
   "allowedGroups": [
     {
-      "supplyPlacement": ["SEARCH_TAB", "SEARCH_RESULTS"],
-      "countryOrRegion": ["US", "GB"]
+      "supplyPlacement": [
+        "SEARCH_TAB",
+        "SEARCH_RESULTS"
+      ],
+      "countryOrRegion": [
+        "US",
+        "GB"
+      ]
     }
   ],
   "modificationTime": "2025-01-10T08:00:00.000"

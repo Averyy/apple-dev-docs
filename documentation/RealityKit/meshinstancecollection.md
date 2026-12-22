@@ -36,7 +36,6 @@ struct MeshInstanceCollection
   Update an existing instance. The old instance is returned.
 - [subscript(String) -> MeshResource.Instance?](./meshinstancecollection/subscript%28_%29.md)
   Read an instance given its name.
-### Instance Properties
 - [var count: Int](./meshinstancecollection/count.md)
   Number of instances.
 - [var isEmpty: Bool](./meshinstancecollection/isempty.md)

@@ -25,6 +25,8 @@ var surface: LowLevelMaterialResource.SurfaceShader { get set }
 ### Configuring the shaders
 - [var geometry: LowLevelMaterialResource.GeometryModifier](./geometry.md)
   The vertex-stage geometry modifier.
+- [var lighting: LowLevelMaterialResource.LightingFunction](./lighting.md)
+  The lighting evaluation function.
 
 
 ---

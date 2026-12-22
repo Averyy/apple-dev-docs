@@ -20,6 +20,13 @@ A textual representation of this instance.
 var description: String { get }
 ```
 
+## See Also
+
+### Inspecting the scope
+- [var isAll: Bool](./isall.md)
+- [var isModel: Bool](./ismodel.md)
+- [var isInstance: Bool](./isinstance.md)
+
 
 ---
 

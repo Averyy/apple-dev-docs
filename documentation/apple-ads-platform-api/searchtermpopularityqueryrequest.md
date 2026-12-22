@@ -15,6 +15,24 @@ Request body for the search term popularity query endpoint.
 object SearchTermPopularityQueryRequest
 ```
 
+## Fields
+
+Use `fields` to choose which properties each returned object includes. If `fields` is omitted, null, or empty, all properties are returned. Mandatory fields are always returned, even if you don’t list them. Optional fields are returned only when requested.
+
+| Field | Returned | Description |
+| --- | --- | --- |
+| `week` | Always for `WEEKLY_SUN_SAT` | The date immediately following the completed weekly range. |
+| `month` | Always for `MONTHLY` | Calendar month of the report snapshot in `YYYY-MM` format. |
+| `countryOrRegion` | Always | Country or region code. |
+| `genre` | Always | App Store genre classification. |
+| `searchTerm` | Always | The search term. |
+| `rankInGenre` | When requested | Rank of the search term by search volume within its country or region and genre. |
+| `searchPopularityInGenre` | When requested | Popularity within country or region and genre on a 1 to 100 scale. |
+| `searchPopularity1to100` | When requested | Popularity across all genres within the country or region on a 1 to 100 scale. |
+| `searchPopularity1to5` | When requested | Popularity across all genres within the country or region on a 1 to 5 scale. |
+
+See [`SearchTermPopularityRow`](./searchtermpopularityrow.md) for full field descriptions.
+
 ## Example
 
 ```json
@@ -57,6 +75,9 @@ object SearchTermPopularityQueryRequest
 
 ## Properties
 
+- `fields` ([string]) *(required)*: Names of the response properties to include in each returned object. If omitted, null, or empty, all properties are returned. Mandatory fields are always returned. See the Fields table below this list for the allowed values and behavior.
+
+  **Allowed Values**: `countryOrRegion`, `genre`, `searchTerm`, `rankInGenre`, `searchPopularityInGenre`, `searchPopularity1to100`, `searchPopularity1to5`
 - `filters` ([Filter]): Filter conditions to scope results to specific countries or genres. See [Filterable Fields](./query-app-search-term-popularity-data.md#Filterable-Fields) for `genre` values matching App Store genre names.
 - `sorting` ([Sorting]): Sort criteria. Maximum two sort fields. Default genre ASC, `rankInGenre` ASC.
 - `timeRange` (SearchTermPopularityTimeRange) *(required)*: timeRange is required and specifies the date window to query. Timezone is fixed to UTC. See [`SearchTermPopularityTimeRange`](./searchtermpopularitytimerange.md) for granularity rules.

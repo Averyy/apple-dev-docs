@@ -31,6 +31,8 @@ You can set this property to values greater than `1.0`.
 ### Adding light emission
 - [var emissiveColor: PhysicallyBasedMaterial.EmissiveColor](./emissivecolor-swift.property.md)
   The color of the light the entity emits.
+- [PhysicallyBasedMaterial.EmissiveColor](./emissivecolor-swift.struct.md)
+  An object that defines the color of the light an entity emits.
 
 
 ---

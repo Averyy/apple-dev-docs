@@ -32,6 +32,18 @@ A newly created [`LowLevelTextureResource`](../lowleveltextureresource.md).
 
 - `descriptor`: The texture type, pixel format, dimensions, and usage flags.
 
+## See Also
+
+### Creating resources
+- [func makeBufferResource(descriptor: LowLevelBufferResource.Descriptor) throws -> LowLevelBufferResource](./makebufferresource%28descriptor%29.md)
+  Creates a GPU-managed buffer resource from the given descriptor.
+- [func makeMeshResource(descriptor: LowLevelMeshResource.Descriptor) throws -> LowLevelMeshResource](./makemeshresource%28descriptor%29.md)
+  Creates a mesh resource from the given descriptor.
+- [func makeInstanceTransformResource(instanceCapacity: Int) throws -> LowLevelInstanceTransformResource](./makeinstancetransformresource%28instancecapacity%29.md)
+  Creates a transform buffer resource for GPU instancing.
+- [func makeArgumentTable(descriptor: LowLevelArgumentTable.Descriptor, buffers: [LowLevelBufferSlice], textures: [LowLevelTextureResource]) throws -> LowLevelArgumentTable](./makeargumenttable%28descriptor,buffers,textures%29.md)
+  Creates an argument table that binds the provided buffer slices and textures.
+
 
 ---
 

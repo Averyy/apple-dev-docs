@@ -33,6 +33,16 @@ init(color: SpotLightComponent.Color = .white, intensity: Float = 6740.94, inner
 - `outerAngleInDegrees`: The angle of the cone beyond which the spotlight’s intensity is zero.
 - `attenuationRadius`: The distance from the light source where its intensity reaches zero. Any objects at or beyond this distance do not receive illumination.
 
+## See Also
+
+### Creating a spotlight
+- [init(color: SpotLightComponent.Color, intensity: Float, innerAngleInDegrees: Float, outerAngleInDegrees: Float, attenuationRadius: Float)](./init%28color,intensity,innerangleindegrees,outerangleindegrees,attenuationradius%29-5lat6.md)
+  Creates a spotlight with the given parameters.
+- [init(color: SpotLightComponent.Color, intensity: Float, innerAngleInDegrees: Float, outerAngleInDegrees: Float, attenuationRadius: Float, attenuationFalloffExponent: Float)](./init%28color,intensity,innerangleindegrees,outerangleindegrees,attenuationradius,attenuationfalloffexponent%29-9is8b.md)
+  Creates a spotlight with the given parameters.
+- [init(color: SpotLightComponent.Color, intensity: Float, innerAngleInDegrees: Float, outerAngleInDegrees: Float, attenuationRadius: Float, attenuationFalloffExponent: Float)](./init%28color,intensity,innerangleindegrees,outerangleindegrees,attenuationradius,attenuationfalloffexponent%29-f6oe.md)
+  Creates a spotlight with the given parameters.
+
 
 ---
 

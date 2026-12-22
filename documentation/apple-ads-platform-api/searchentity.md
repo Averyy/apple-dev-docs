@@ -40,8 +40,12 @@ The `eligibility` field indicates whether you can use the location for ads on th
   "eligibility": {
     "blockedGroups": [
       {
-        "supplySource": ["MAPS"],
-        "reasons": ["POSTAL_CODE_SPARSE"]
+        "supplySource": [
+          "MAPS"
+        ],
+        "reasons": [
+          "POSTAL_CODE_SPARSE"
+        ]
       }
     ]
   }

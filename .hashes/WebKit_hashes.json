@@ -5786,7 +5786,7 @@
     },
     "https://developer.apple.com/documentation/webkit/viewing-desktop-or-mobile-web-content-using-a-web-view": {
       "file_path": "documentation/WebKit/viewing-desktop-or-mobile-web-content-using-a-web-view.md",
-      "hash": "624611ad57dce9ed89897d5b1fe65772949d990a52adbc2640f921dd721a7702"
+      "hash": "c70e6b8e7194cd938a37501565f8566a5b6e68b5ddd8b9b282ae601edad08c03"
     },
     "https://developer.apple.com/documentation/webkit/web-history-dictionary-keys": {
       "file_path": "documentation/WebKit/web-history-dictionary-keys.md",
@@ -9355,6 +9355,10 @@
     "https://developer.apple.com/documentation/webkit/wkhttpcookiestore/remove(_:)": {
       "file_path": "documentation/WebKit/wkhttpcookiestore/remove(_).md",
       "hash": "6c63c420cdafca4426386220f9ae877241b86ab95b72ff38c298ac98ab2002ce"
+    },
+    "https://developer.apple.com/documentation/webkit/wkhttpcookiestore/setcookie(_:completionhandler:)": {
+      "file_path": "documentation/WebKit/wkhttpcookiestore/setcookie(_,completionhandler).md",
+      "hash": "c747fc0458d9a224131091100e2a581f339e90acb3abddb990df92d1a7659027"
     },
     "https://developer.apple.com/documentation/webkit/wkhttpcookiestore/setcookiepolicy(_:completionhandler:)": {
       "file_path": "documentation/WebKit/wkhttpcookiestore/setcookiepolicy(_,completionhandler).md",
@@ -18550,7 +18554,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/webkit/viewing-desktop-or-mobile-web-content-using-a-web-view.json": {
       "file_path": "documentation/WebKit/viewing-desktop-or-mobile-web-content-using-a-web-view.md",
-      "hash": "624611ad57dce9ed89897d5b1fe65772949d990a52adbc2640f921dd721a7702"
+      "hash": "c70e6b8e7194cd938a37501565f8566a5b6e68b5ddd8b9b282ae601edad08c03"
     },
     "https://developer.apple.com/tutorials/data/documentation/webkit/web-history-dictionary-keys.json": {
       "file_path": "documentation/WebKit/web-history-dictionary-keys.md",
@@ -22121,8 +22125,8 @@
       "hash": "6c63c420cdafca4426386220f9ae877241b86ab95b72ff38c298ac98ab2002ce"
     },
     "https://developer.apple.com/tutorials/data/documentation/webkit/wkhttpcookiestore/setcookie(_:completionhandler:).json": {
-      "error": "HTTP 403",
-      "status": "error"
+      "file_path": "documentation/WebKit/wkhttpcookiestore/setcookie(_,completionhandler).md",
+      "hash": "c747fc0458d9a224131091100e2a581f339e90acb3abddb990df92d1a7659027"
     },
     "https://developer.apple.com/tutorials/data/documentation/webkit/wkhttpcookiestore/setcookiepolicy(_:completionhandler:).json": {
       "file_path": "documentation/WebKit/wkhttpcookiestore/setcookiepolicy(_,completionhandler).md",
@@ -25537,6 +25541,6 @@
     "render": {
       "version": 4
     },
-    "total_pages": 6383
+    "total_pages": 6384
   }
 }

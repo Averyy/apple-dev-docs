@@ -20,6 +20,14 @@ The unit for measuring intensity of sound on a logarithmic scale.
 typealias Decibel = Double
 ```
 
+## See Also
+
+### Setting the volume
+- [var gain: AudioPlaybackController.Decibel](./gain.md)
+  The individual gain in decibels of the audio playback controller output.
+- [func fade(to: AudioPlaybackController.Decibel, duration: TimeInterval)](./fade%28to,duration%29.md)
+  Transitions the gain to the given value over a time interval using a linear curve.
+
 
 ---
 

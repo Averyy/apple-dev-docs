@@ -45,6 +45,11 @@ let thickCarpet: Audio.Material = .carpet.scalingAbsorption { frequency in
 ### Creating a material
 - [init(name: String?, absorption: Audio.Absorption, scattering: Audio.Scattering)](./material/init%28name,absorption,scattering%29.md)
   Creates an audio material from absorption and scattering data.
+- [static let `default`: Audio.Material](./material/default.md)
+  Default audio material.
+### Identifying the material
+- [var name: String?](./material/name.md)
+  The name of the audio material.
 ### Using hard surface materials
 - [static let concrete: Audio.Material](./material/concrete.md)
   A material that simulates the acoustic properties of concrete.
@@ -97,17 +102,10 @@ let thickCarpet: Audio.Material = .carpet.scalingAbsorption { frequency in
   Scale the absorption data by a frequency-dependent scalar value between -1 and 1.
 - [func scalingScattering(by: (Float) -> Float) -> Audio.Material](./material/scalingscattering%28by%29.md)
   Scale the scattering data by a frequency-dependent scalar value between -1 and 1.
-### Instance Properties
-- [var name: String?](./material/name.md)
-  The name of the audio material.
-### Instance Methods
 - [func absorption(Audio.Absorption) -> Audio.Material](./material/absorption%28_%29.md)
   Creates a new audio material with the provided absorption data.
 - [func scattering(Audio.Scattering) -> Audio.Material](./material/scattering%28_%29.md)
   Creates a new audio material with the provided scattering data.
-### Type Properties
-- [static let `default`: Audio.Material](./material/default.md)
-  Default audio material.
 
 ## Relationships
 

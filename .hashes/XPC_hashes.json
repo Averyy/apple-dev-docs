@@ -2288,6 +2288,14 @@
       "file_path": "documentation/XPC/xpcarray/count.md",
       "hash": "c9d3db6c0c2945ea553d75653af714024d135c2a39de43c337acfb913bf7d65b"
     },
+    "https://developer.apple.com/documentation/xpc/xpcarray/foreach(_:)-2ib8a": {
+      "file_path": "documentation/XPC/xpcarray/foreach(_)-2ib8a.md",
+      "hash": "9e26017558d66a999c285d33f49effb410d1b6e070683490f9162c1df2c8545f"
+    },
+    "https://developer.apple.com/documentation/xpc/xpcarray/foreach(_:)-6obs3": {
+      "file_path": "documentation/XPC/xpcarray/foreach(_)-6obs3.md",
+      "hash": "056d7b8c308225940ad857aa3d6ef6fc70fe41b861870b4b1c8e96fb0bae1964"
+    },
     "https://developer.apple.com/documentation/xpc/xpcarray/indexvaluepair": {
       "file_path": "documentation/XPC/xpcarray/indexvaluepair.md",
       "hash": "ae5ddcff14e5b92b9c352ecc4010dd1736b1135bf0ae7f1a687a2b332cb39ac8"
@@ -2447,6 +2455,14 @@
     "https://developer.apple.com/documentation/xpc/xpcdictionary/expressiblebydictionaryliteral-implementations": {
       "file_path": "documentation/XPC/xpcdictionary/expressiblebydictionaryliteral-implementations.md",
       "hash": "d85945dbf0d27bc6a50a3015261df89a5d76c9e4a21bd5c0795a5dcddb0dc8b8"
+    },
+    "https://developer.apple.com/documentation/xpc/xpcdictionary/foreach(_:)-6riqn": {
+      "file_path": "documentation/XPC/xpcdictionary/foreach(_)-6riqn.md",
+      "hash": "ae47624c50f5241bccb80be79ff8f25fc7624392f98d12a6a1cb23085aed6713"
+    },
+    "https://developer.apple.com/documentation/xpc/xpcdictionary/foreach(_:)-9hufx": {
+      "file_path": "documentation/XPC/xpcdictionary/foreach(_)-9hufx.md",
+      "hash": "1a43d34a663449b2dc9aba329f73dc383ec11428ed2554e5d0d8de01d3e73361"
     },
     "https://developer.apple.com/documentation/xpc/xpcdictionary/init()": {
       "file_path": "documentation/XPC/xpcdictionary/init().md",
@@ -5285,12 +5301,12 @@
       "hash": "c9d3db6c0c2945ea553d75653af714024d135c2a39de43c337acfb913bf7d65b"
     },
     "https://developer.apple.com/tutorials/data/documentation/xpc/xpcarray/foreach(_:)-2ib8a.json": {
-      "error": "HTTP 403",
-      "status": "error"
+      "file_path": "documentation/XPC/xpcarray/foreach(_)-2ib8a.md",
+      "hash": "9e26017558d66a999c285d33f49effb410d1b6e070683490f9162c1df2c8545f"
     },
     "https://developer.apple.com/tutorials/data/documentation/xpc/xpcarray/foreach(_:)-6obs3.json": {
-      "error": "HTTP 403",
-      "status": "error"
+      "file_path": "documentation/XPC/xpcarray/foreach(_)-6obs3.md",
+      "hash": "056d7b8c308225940ad857aa3d6ef6fc70fe41b861870b4b1c8e96fb0bae1964"
     },
     "https://developer.apple.com/tutorials/data/documentation/xpc/xpcarray/indexvaluepair.json": {
       "file_path": "documentation/XPC/xpcarray/indexvaluepair.md",
@@ -5453,12 +5469,12 @@
       "hash": "d85945dbf0d27bc6a50a3015261df89a5d76c9e4a21bd5c0795a5dcddb0dc8b8"
     },
     "https://developer.apple.com/tutorials/data/documentation/xpc/xpcdictionary/foreach(_:)-6riqn.json": {
-      "error": "HTTP 403",
-      "status": "error"
+      "file_path": "documentation/XPC/xpcdictionary/foreach(_)-6riqn.md",
+      "hash": "ae47624c50f5241bccb80be79ff8f25fc7624392f98d12a6a1cb23085aed6713"
     },
     "https://developer.apple.com/tutorials/data/documentation/xpc/xpcdictionary/foreach(_:)-9hufx.json": {
-      "error": "HTTP 403",
-      "status": "error"
+      "file_path": "documentation/XPC/xpcdictionary/foreach(_)-9hufx.md",
+      "hash": "1a43d34a663449b2dc9aba329f73dc383ec11428ed2554e5d0d8de01d3e73361"
     },
     "https://developer.apple.com/tutorials/data/documentation/xpc/xpcdictionary/init().json": {
       "file_path": "documentation/XPC/xpcdictionary/init().md",
@@ -6013,6 +6029,6 @@
     "render": {
       "version": 4
     },
-    "total_pages": 1502
+    "total_pages": 1506
   }
 }

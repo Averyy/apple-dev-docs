@@ -27,6 +27,12 @@ The gain must be zero or negative, where zero is nominal loudness and negative i
 
 Use the [`fade(to:duration:)`](./fade%28to,duration%29.md) method to change the gain gradually and create smooth transitions.
 
+## See Also
+
+### Adjusting volume and speed
+- [var speed: Double](./speed.md)
+  The rate of playback for all audio resources in the group, with a range of `[.25, 4]`
+
 
 ---
 

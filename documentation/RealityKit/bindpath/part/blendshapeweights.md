@@ -20,6 +20,12 @@ An option the entity’s blend shape weights animate. Requires that the entity h
 case blendShapeWeights
 ```
 
+## See Also
+
+### Animating blend shapes
+- [BindPath.Part.blendShapeWeightsAtIndex(_:)](./blendshapeweightsatindex%28_%29.md)
+- [case blendShapeWeightsWithID(BlendShapeWeightsData.ID)](./blendshapeweightswithid%28_%29.md)
+
 
 ---
 

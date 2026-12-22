@@ -25,6 +25,8 @@ var jointWeights: [String : Float]
 ### Accessing mask values
 - [var id: String](./id.md)
   The identifier of the blend mask, derived from its name.
+- [let name: String](./name.md)
+  The name of the blend mask. Must be unique within the skeleton. Used to identify and reference specific masks within animation systems.
 
 
 ---

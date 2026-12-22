@@ -23,13 +23,23 @@ To filter on fields marked **Filterable** in each entity’s dictionary keys, us
 
 ### Example
 
+The `fields` entry in the example below.
+
 ```json
 {
+  "fields": [
+    "id",
+    "name",
+    "status"
+  ],
   "filters": [
     {
       "field": "name",
       "operator": "CONTAINS_ANY",
-      "value": ["AwayFinder", "AwayFinder Promo"],
+      "value": [
+        "AwayFinder",
+        "AwayFinder Promo"
+      ],
       "ignoreCase": true
     }
   ],
@@ -49,8 +59,9 @@ To filter on fields marked **Filterable** in each entity’s dictionary keys, us
 
 ## Properties
 
+- `fields` ([string]): Names of the response properties to include in each returned object. If omitted, null, or empty, all properties are returned. Some properties are returned by default, whether or not they are listed. Valid names depend on the endpoint, and an unknown name returns a 400 error.
 - `filters` ([QueryFilter]): Filter field conditions. If no filters are in the request, all non-deleted entities within the current ad account scope are returned. Deleted entities aren’t returned unless specified to be included. See [`QueryFilter`](./queryfilter.md).
-- `sorting` ([QuerySort]): Sort entities in ascending or descending order. The default behavior is to sort by ID, ascending. See [`QuerySort`](./querysort.md).
+- `sorting` ([QuerySort]): Sort entities in ascending or descending order. The default behavior is to sort by ID, descending. See [`QuerySort`](./querysort.md).
 - `pagination` (QueryPagination): Controls pagination settings for results using offset and size. See [`QueryPagination`](./querypagination.md).
 
 ## See Also

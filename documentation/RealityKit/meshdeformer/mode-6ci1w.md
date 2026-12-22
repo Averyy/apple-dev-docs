@@ -29,6 +29,12 @@ var mode: MeshDeformerExecutionMode { get }
 - [var mode: MeshDeformerExecutionMode](./mode-99czy.md)
   defaults to returning static mode
 
+## See Also
+
+### Specifying the execution mode
+- [static var mode: MeshDeformerExecutionMode](./mode-v9mj.md)
+  specify which `deform` function will be called, default implementation is provided
+
 
 ---
 

@@ -20,6 +20,12 @@ Default audio material.
 static let `default`: Audio.Material
 ```
 
+## See Also
+
+### Creating a material
+- [init(name: String?, absorption: Audio.Absorption, scattering: Audio.Scattering)](./init%28name,absorption,scattering%29.md)
+  Creates an audio material from absorption and scattering data.
+
 
 ---
 

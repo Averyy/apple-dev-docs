@@ -29,7 +29,6 @@ To understand why an ad creative’s `systemStatus` is `INVALID` and which speci
     {
       "id": 555666777,
       "adamId": 123456789,
-      "creativeId": 666777888,
       "productPageId": "987654321",
       "assetId": null,
       "supplySource": "APPSTORE",
@@ -39,9 +38,7 @@ To understand why an ad creative’s `systemStatus` is `INVALID` and which speci
       "reasonType": "REJECTION_REASON",
       "reasonCode": "SCREENSHOT_NOT_REPRESENTATIVE",
       "comment": "Screenshot does not accurately represent the AwayFinder app experience.",
-      "reasonLevel": "CUSTOM_PRODUCT_PAGE_LOCALE",
-      "creationTime": "2025-01-10T08:00:00.000",
-      "modificationTime": "2025-01-10T08:00:00.000"
+      "reasonLevel": "CUSTOM_PRODUCT_PAGE_LOCALE"
     }
   ],
   "pagination": {

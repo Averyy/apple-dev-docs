@@ -51,7 +51,7 @@ enum CKShareParticipantPermission : NSInteger;
 
 ## See Also
 
-### Managing the Participant’s Capabilites
+### Managing the Participant’s Capabilities
 - [var permission: CKShare.ParticipantPermission](./participant/permission-swift.property.md)
   The participant’s permission level for the share.
 - [CKShare.Participant.Permission](./participant/permission-swift.typealias.md)

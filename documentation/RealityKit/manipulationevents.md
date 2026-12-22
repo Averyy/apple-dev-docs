@@ -41,7 +41,7 @@ _ = content.subscribe(to: ManipulationEvents.WillEnd.self)  { event in
   The event that occurs just as someone releases an entity during a manipulation gesture.
 - [ManipulationEvents.WillEnd](./manipulationevents/willend.md)
   The event that occurs at the end of a manipulation gesture, when the entity has reached its resting position, destination and the system no longer updates it.
-### Type Aliases
+### Supporting types
 - [ManipulationEvents.InputDeviceSet](./manipulationevents/inputdeviceset.md)
 
 ## See Also

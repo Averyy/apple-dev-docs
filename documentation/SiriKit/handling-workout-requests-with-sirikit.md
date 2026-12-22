@@ -2,15 +2,15 @@
 
 **Framework**: SiriKit  
 **Role**: Sample Code  
-**Download**: [HandlingWorkoutRequestsWithSiriKit.zip](https://docs-assets.developer.apple.com/published/0403d3e99e08/HandlingWorkoutRequestsWithSiriKit.zip)
+**Download**: [HandlingWorkoutRequestsWithSiriKit.zip](https://docs-assets.developer.apple.com/published/01ae64eeff23/HandlingWorkoutRequestsWithSiriKit.zip)
 
 Add an Intent Extension to your app that handles requests to control workouts with Siri.
 
 **Availability**:
-- iOS 14.1+
-- iPadOS 14.1+
-- Mac Catalyst 14.1+
-- Xcode 17.0+
+- iOS 17.0+
+- iPadOS 17.0+
+- Mac Catalyst 17.0+
+- Xcode 27.0+
 
 ## Overview
 

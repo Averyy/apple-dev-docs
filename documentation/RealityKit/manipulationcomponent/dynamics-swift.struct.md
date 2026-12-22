@@ -46,6 +46,18 @@ struct Dynamics
 - [Sendable](../../Swift/sendable.md)
 - [SendableMetatype](../../Swift/sendablemetatype.md)
 
+## See Also
+
+### Supporting types
+- [ManipulationComponent.AudioConfiguration](./audioconfiguration-swift.struct.md)
+  A configuration for audio playback during an interaction.
+- [ManipulationComponent.HitTarget](./hittarget.md)
+  A component that redirects input to a different entity with a `ManipulationComponent`.
+- [ManipulationComponent.InputDevice](./inputdevice.md)
+  Describes an input device like a hand or a trackpad.
+- [ManipulationComponent.ReleaseBehavior](./releasebehavior-swift.struct.md)
+  A behavior describing the path the object takes when it’s released after an interaction.
+
 
 ---
 

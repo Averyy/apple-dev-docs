@@ -23,6 +23,12 @@ init(_ vector: SIMD3<Float>)
 
 - `vector`: The force vector, in Newtons.
 
+## See Also
+
+### Creating an external force
+- [init()](./init%28%29.md)
+  Creates an external force with zero magnitude.
+
 
 ---
 

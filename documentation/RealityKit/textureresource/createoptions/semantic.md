@@ -25,6 +25,7 @@ var semantic: TextureResource.Semantic?
 ### Texture resource creation options
 - [var mipmapsMode: TextureResource.MipmapsMode](./mipmapsmode.md)
   Whether the texture resource automatically generates mipmaps.
+- [var compression: TextureResource.Compression](./compression.md)
 
 
 ---

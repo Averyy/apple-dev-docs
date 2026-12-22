@@ -31,6 +31,8 @@ Available when `Value` is `JointTransforms`.
   A textual name that identifies the particular property that animates.
 - [var blendLayer: Int32](./blendlayer.md)
   The order in which the framework composites the animation.
+- [var weightNames: [String]](./weightnames.md)
+  Weight names that define the weights for the blend shape.
 - [var isScaleAnimated: Bool](./isscaleanimated.md)
   A Boolean value that indicates whether that animation interpolates changes to the target’s size.
 - [var isRotationAnimated: Bool](./isrotationanimated.md)

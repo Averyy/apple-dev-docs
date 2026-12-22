@@ -41,6 +41,8 @@ struct Resources
   Creates a standalone render context, asynchronously preparing required resources.
 - [LowLevelRenderContextStandalone.Configuration](./configuration.md)
   Configuration for creating a standalone render context backed by a Metal device.
+- [var device: any MTLDevice](./device.md)
+  The Metal device that backs this render context.
 
 
 ---

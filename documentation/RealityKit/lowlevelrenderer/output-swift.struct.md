@@ -27,6 +27,11 @@ struct Output
   Creates an output configuration with the given color and depth texture targets.
 - [LowLevelRenderer.Output.Texture](./output-swift.struct/texture.md)
   A reference to a specific mip level, slice, and depth plane within a Metal texture.
+### Accessing the output textures
+- [var color: LowLevelRenderer.Output.Texture?](./output-swift.struct/color.md)
+  The color output texture. Corresponds to `MTLRenderPassColorAttachmentDescriptor.texture`.
+- [var depth: LowLevelRenderer.Output.Texture?](./output-swift.struct/depth.md)
+  The depth output texture. Corresponds to `MTLRenderPassDepthAttachmentDescriptor.texture`.
 ### Configuring render targets
 - [var renderTargetWidth: Int](./output-swift.struct/rendertargetwidth.md)
   The width of the render target, in pixels.
@@ -50,11 +55,6 @@ struct Output
   The depth value to use when clearing the depth attachment at the start of a render pass.
 - [var depthResolveFilter: MTLMultisampleDepthResolveFilter](./output-swift.struct/depthresolvefilter.md)
   The filter to use when resolving the depth attachment at the end of a multisampled render pass.
-### Instance Properties
-- [var color: LowLevelRenderer.Output.Texture?](./output-swift.struct/color.md)
-  The color output texture. Corresponds to `MTLRenderPassColorAttachmentDescriptor.texture`.
-- [var depth: LowLevelRenderer.Output.Texture?](./output-swift.struct/depth.md)
-  The depth output texture. Corresponds to `MTLRenderPassDepthAttachmentDescriptor.texture`.
 
 ## See Also
 

@@ -22,6 +22,9 @@ final class LowLevelDeformationContext
 
 ## Topics
 
+### Creating a deformation context
+- [init(any MTLDevice) throws](./lowleveldeformationcontext/init%28_%29.md)
+  Creates a context targeting the specified Metal device.
 ### Creating deformation pipelines
 - [func makeDeformation(pipeline: LowLevelDeformation.Pipeline, descriptor: LowLevelDeformation.Descriptor) throws -> LowLevelDeformation](./lowleveldeformationcontext/makedeformation%28pipeline,descriptor%29.md)
   Creates a deformation bound to a compiled pipeline.
@@ -32,9 +35,6 @@ final class LowLevelDeformationContext
 ### Accessing the device
 - [let device: any MTLDevice](./lowleveldeformationcontext/device.md)
   The Metal device this context targets.
-### Initializers
-- [init(any MTLDevice) throws](./lowleveldeformationcontext/init%28_%29.md)
-  Creates a context targeting the specified Metal device.
 ### Instance Methods
 - [func makePipeline(_:)](./lowleveldeformationcontext/makepipeline%28_%29.md)
   Creates a compute pipeline synchronously.

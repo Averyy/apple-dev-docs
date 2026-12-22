@@ -94,6 +94,12 @@ if let url = Bundle.main.url(forResource: "MyMovie", withExtension: "mp4") {
 
 - `videoRenderer`: The sample buffer video renderer whose visual contents the material presents.
 
+## See Also
+
+### Creating a video material
+- [init(avPlayer: AVPlayer)](./init%28avplayer%29.md)
+  Creates a new video material.
+
 
 ---
 

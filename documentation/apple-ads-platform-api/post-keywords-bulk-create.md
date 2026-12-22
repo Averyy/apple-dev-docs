@@ -11,7 +11,7 @@ Creates multiple keywords in a single request.
 
 ## Discussion
 
-This endpoint creates multiple keywords in a single request. Each item in the `items` array contains a `correlationId` and a `data` object with the keyword fields. The `adGroupId` and `text` fields are required per item. You can optionally set `bid` to override the ad group’s default bid.
+This endpoint creates multiple keywords in a single request. Each item in the `items` array must contain a `correlationId` and a `data` object with the keyword fields. An item without `correlationId` rejects the whole request with a 400 error. The `adGroupId` and `text` fields are required per item. You can optionally set `bid` to override the ad group’s default bid.
 
 A single request can create keywords across different ad groups. This makes the endpoint well-suited for seeding a new campaign structure with a full keyword list in one call, rather than creating keywords one ad group at a time.
 
@@ -87,6 +87,7 @@ POST /v1/keywords/bulk-create
          "currency": "USD"
        },
        "status": "ENABLED",
+       "displayStatus": "RUNNING",
        "deleted": false,
        "creationTime": "2025-06-01T10:00:00.000",
        "modificationTime": "2025-06-01T10:00:00.000"
@@ -108,6 +109,7 @@ POST /v1/keywords/bulk-create
          "currency": "USD"
        },
        "status": "ENABLED",
+       "displayStatus": "RUNNING",
        "deleted": false,
        "creationTime": "2025-06-01T10:00:00.000",
        "modificationTime": "2025-06-01T10:00:00.000"
@@ -129,6 +131,7 @@ POST /v1/keywords/bulk-create
          "currency": "USD"
        },
        "status": "ENABLED",
+       "displayStatus": "RUNNING",
        "deleted": false,
        "creationTime": "2025-06-01T10:00:00.000",
        "modificationTime": "2025-06-01T10:00:00.000"

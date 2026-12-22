@@ -56,6 +56,12 @@ Task {
 - `resourceName`: A unique name for syncing the texture resource across the network. The name is empty if you don’t include one.
 - `options`: A configuration for generating the texture.
 
+## See Also
+
+### Creating a 2D array texture resource
+- [TextureResource.Dimensions2DArray](./dimensions2darray.md)
+  The dimensions of the 2D array texture.
+
 
 ---
 

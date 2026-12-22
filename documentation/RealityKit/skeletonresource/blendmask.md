@@ -49,7 +49,6 @@ let handOnlyMask = BlendMask(
   Dictionary of joint weights keyed by joint name. Each weight corresponds to a joint in the skeleton, controlling how much that joint is affected by animations using this mask. Values range from 0.0 (no effect) to 1.0 (full effect). Joints not present in the dictionary are treated as having weight 1.0 (full animation effect).
 - [var id: String](./blendmask/id.md)
   The identifier of the blend mask, derived from its name.
-### Instance Properties
 - [let name: String](./blendmask/name.md)
   The name of the blend mask. Must be unique within the skeleton. Used to identify and reference specific masks within animation systems.
 

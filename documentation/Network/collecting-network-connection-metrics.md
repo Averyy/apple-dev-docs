@@ -2,15 +2,15 @@
 
 **Framework**: Network  
 **Role**: Sample Code  
-**Download**: [CollectingNetworkConnectionMetrics.zip](https://docs-assets.developer.apple.com/published/017625187506/CollectingNetworkConnectionMetrics.zip)
+**Download**: [CollectingNetworkConnectionMetrics.zip](https://docs-assets.developer.apple.com/published/dfe731538af8/CollectingNetworkConnectionMetrics.zip)
 
 Use reports to understand how DNS and protocol handshakes impact connection establishment.
 
 **Availability**:
-- iOS 13.0+
-- iPadOS 13.0+
-- Mac Catalyst 13.0+
-- Xcode 13.0+
+- iOS 17.0+
+- iPadOS 17.0+
+- Mac Catalyst 17.0+
+- Xcode 27.0+
 
 ## Overview
 

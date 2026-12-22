@@ -61,10 +61,14 @@ This configuration restricts Siri features.
 
 - `AllowAutomaticNotes` (boolean): If `false`, disables Siri Automatic Notes on any Apple Watch paired with an iPhone.
 
+  > **Note**:  The feature this restriction controls is only available in beta releases. The feature isn’t available in the public 27.3 release.
+
   Available: iOS 27.3+ | iPadOS 27.3+
 
   **Default**: `true`
 - `AllowLiveRewind` (boolean): If `false`, disables Siri Live Rewind on any Apple Watch paired with an iPhone.
+
+  > **Note**:  The feature this restriction controls is only available in beta releases. The feature isn’t available in the public 27.3 release.
 
   Available: iOS 27.3+ | iPadOS 27.3+
 

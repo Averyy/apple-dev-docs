@@ -20,6 +20,12 @@ The elapsed time since the last update, in seconds.
 let deltaTime: TimeInterval
 ```
 
+## See Also
+
+### Inspecting the update
+- [let entity: Entity](./entity.md)
+  The entity the root motion delta was produced for.
+
 
 ---
 

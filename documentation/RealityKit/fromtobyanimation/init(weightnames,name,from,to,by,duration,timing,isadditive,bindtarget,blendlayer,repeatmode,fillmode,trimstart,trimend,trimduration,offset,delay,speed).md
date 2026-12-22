@@ -43,6 +43,14 @@ Available when `Value` is `BlendShapeWeights`.
 - `delay`: An amount of time that elapses before the animation plays.
 - `speed`: A factor that increases or decreases the animation’s rate of playback.
 
+## See Also
+
+### Creating an animation
+- [init(name: String, from: Value?, to: Value?, by: Value?, duration: TimeInterval, timing: AnimationTimingFunction, isAdditive: Bool, bindTarget: BindTarget?, blendLayer: Int32, repeatMode: AnimationRepeatMode, fillMode: AnimationFillMode, trimStart: TimeInterval?, trimEnd: TimeInterval?, trimDuration: TimeInterval?, offset: TimeInterval, delay: TimeInterval, speed: Float)](./init%28name,from,to,by,duration,timing,isadditive,bindtarget,blendlayer,repeatmode,fillmode,trimstart,trimend,trimduration,offset,delay,speed%29.md)
+  Creates an animation that interpolates between two values for a property of the target entity.
+- [init(jointNames: [String], name: String, isScaleAnimated: Bool, isRotationAnimated: Bool, isTranslationAnimated: Bool, from: Value?, to: Value?, by: Value?, duration: TimeInterval, timing: AnimationTimingFunction, isAdditive: Bool, bindTarget: BindTarget?, blendLayer: Int32, repeatMode: AnimationRepeatMode, fillMode: AnimationFillMode, trimStart: TimeInterval?, trimEnd: TimeInterval?, trimDuration: TimeInterval?, offset: TimeInterval, delay: TimeInterval, speed: Float)](./init%28jointnames,name,isscaleanimated,isrotationanimated,istranslationanimated,from,to,by,duration,timing,isadditive,bindtarget,blendlayer,repeatmode,fillmode,trimstart,trimend,trimduration,offset,delay,speed%29.md)
+  Creates an animation that interpolates between two configurations of the given joints.
+
 
 ---
 

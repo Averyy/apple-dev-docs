@@ -45,6 +45,10 @@ An API Account Manager assigns roles through the Apple Ads UI, and you can’t s
 | `API Account Read Only` | Read-only access to all resources |
 | `Limited Access: API Read & Write` | Read and write access to a limited resource set |
 | `Limited Access: API Read Only` | Read-only access to a limited resource set |
+| `API Campaign Manager` | Create, edit, pause, or delete campaigns, ad groups, and keywords, and pull reporting data |
+| `API Read Only` | Read-only access restricted to specific campaign groups |
+
+`GET /v1/acls` can also return the roles `API Campaign Manager` and `API Read Only`.
 
 ## Properties
 

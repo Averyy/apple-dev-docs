@@ -58,6 +58,11 @@ let material = UnlitMaterial(program: program)
 - [Sendable](../../Swift/sendable.md)
 - [SendableMetatype](../../Swift/sendablemetatype.md)
 
+## See Also
+
+### Setting shader properties
+- [var program: UnlitMaterial.Program](./program-swift.property.md)
+
 
 ---
 

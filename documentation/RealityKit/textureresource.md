@@ -40,18 +40,36 @@ Assign texture resources to material parameters to provide color and fine surfac
   The pixel format and encoding of a texture.
 - [TextureResource.Compression](./textureresource/compression.md)
   The compression to apply when importing an image as a texture.
+- [TextureResource.CreateOptions](./textureresource/createoptions.md)
+  An object that holds texture resource creation options.
+- [TextureResource.MipmapsMode](./textureresource/mipmapsmode.md)
+  An enumeration for specifying how to allocate and generate mipmaps for a texture.
+- [TextureResource.SamplingQuality](./textureresource/samplingquality.md)
+  An object for controlling the texture-sampling quality.
 ### Creating a 2D texture resource
 - [TextureResource.Dimensions2D](./textureresource/dimensions2d.md)
   The dimensions of a 2D texture.
+- [convenience(dimensions:format:contents:)](./textureresource/init%28dimensions,format,contents%29.md)
+  Asynchronously creates a 2D texture resource from a pixel Metal buffer, or data.
 ### Creating a cube texture resource
 - [TextureResource.DimensionsCube](./textureresource/dimensionscube.md)
   The dimensions of the cube texture.
+- [convenience(cubeFromEquirectangular:named:quality:faceSize:options:)](./textureresource/init%28cubefromequirectangular,named,quality,facesize,options%29.md)
+  Asynchronously creates a cube texture resource from an equirectangular image.
+- [convenience(cubeFromImage:named:options:)](./textureresource/init%28cubefromimage,named,options%29.md)
+  Asynchronously creates a cube texture resource from a 2D image of cube faces.
+- [static cube(slices:named:options:)](./textureresource/cube%28slices,named,options%29.md)
+  Asynchronously creates a cube texture resource from face images.
 ### Creating a 2D array texture resource
 - [TextureResource.Dimensions2DArray](./textureresource/dimensions2darray.md)
   The dimensions of the 2D array texture.
+- [static texture2DArray(slices:named:options:)](./textureresource/texture2darray%28slices,named,options%29.md)
+  Asynchronously creates a 2D texture array by generating it from images.
 ### Creating a 3D texture resource
 - [TextureResource.Dimensions3D](./textureresource/dimensions3d.md)
   The dimensions of the 3D texture.
+- [static texture3D(slices:named:options:)](./textureresource/texture3d%28slices,named,options%29.md)
+  Asynchronously creates a 3D texture by generating it from images.
 ### Loading a texture
 - [convenience init(named: String, in: Bundle?) async throws](./textureresource/init%28named,in%29.md)
   Asynchronously loads a texture resource from a bundle.
@@ -92,9 +110,15 @@ Assign texture resources to material parameters to provide color and fine surfac
   The number of mipmaps for the texture.
 - [var semantic: TextureResource.Semantic?](./textureresource/semantic-swift.property.md)
   The intended usage of the texture resource.
+- [TextureResource.Semantic](./textureresource/semantic-swift.enum.md)
+  An object for specifying the intended use of a texture.
 ### Drawing the texture
 - [var drawableQueue: TextureResource.DrawableQueue?](./textureresource/drawablequeue-swift.property.md)
   The drawable queue that replaces the texture.
+- [TextureResource.DrawableQueue](./textureresource/drawablequeue-swift.class.md)
+  A drawable queue that may be used to update a texture resource dynamically
+- [TextureResource.Drawable](./textureresource/drawable.md)
+  A drawable associated with a drawable queue
 ### Copying the texture
 - [func copy(to: any MTLTexture) throws](./textureresource/copy%28to%29-jfbi.md)
   Copies texture data to another texture.
@@ -120,21 +144,7 @@ Assign texture resources to material parameters to provide color and fine surfac
   Asynchronously generates a texture resource from an in-memory Core Graphics image.
 - [static func loadAsync(contentsOf: URL, withName: String?, options: TextureResource.CreateOptions) -> LoadRequest<TextureResource>](./textureresource/loadasync%28contentsof,withname,options%29.md)
   Asynchronously loads a texture resource from a URL with options.
-### Classes
-- [TextureResource.Drawable](./textureresource/drawable.md)
-  A drawable associated with a drawable queue
-- [TextureResource.DrawableQueue](./textureresource/drawablequeue-swift.class.md)
-  A drawable queue that may be used to update a texture resource dynamically
-### Structures
-- [TextureResource.CreateOptions](./textureresource/createoptions.md)
-  An object that holds texture resource creation options.
 ### Initializers
-- [convenience(cubeFromEquirectangular:named:quality:faceSize:options:)](./textureresource/init%28cubefromequirectangular,named,quality,facesize,options%29.md)
-  Asynchronously creates a cube texture resource from an equirectangular image.
-- [convenience(cubeFromImage:named:options:)](./textureresource/init%28cubefromimage,named,options%29.md)
-  Asynchronously creates a cube texture resource from a 2D image of cube faces.
-- [convenience(dimensions:format:contents:)](./textureresource/init%28dimensions,format,contents%29.md)
-  Asynchronously creates a 2D texture resource from a pixel Metal buffer, or data.
 - [convenience(from:)](./textureresource/init%28from%29.md)
   Asynchronously creates a texture resource from a low-level texture.
 - [convenience(image:withName:options:)](./textureresource/init%28image,withname,options%29.md)
@@ -142,21 +152,6 @@ Assign texture resources to material parameters to provide color and fine surfac
 ### Instance Methods
 - [func copy(to:)](./textureresource/copy%28to%29.md)
   Asynchronously copies texture data to another texture.
-### Type Aliases
-- [TextureResource.SamplingQuality](./textureresource/samplingquality.md)
-  An object for controlling the texture-sampling quality.
-### Type Methods
-- [static cube(slices:named:options:)](./textureresource/cube%28slices,named,options%29.md)
-  Asynchronously creates a cube texture resource from face images.
-- [static texture2DArray(slices:named:options:)](./textureresource/texture2darray%28slices,named,options%29.md)
-  Asynchronously creates a 2D texture array by generating it from images.
-- [static texture3D(slices:named:options:)](./textureresource/texture3d%28slices,named,options%29.md)
-  Asynchronously creates a 3D texture by generating it from images.
-### Enumerations
-- [TextureResource.MipmapsMode](./textureresource/mipmapsmode.md)
-  An enumeration for specifying how to allocate and generate mipmaps for a texture.
-- [TextureResource.Semantic](./textureresource/semantic-swift.enum.md)
-  An object for specifying the intended use of a texture.
 ### Default Implementations
 - [Equatable Implementations](./textureresource/equatable-implementations.md)
 

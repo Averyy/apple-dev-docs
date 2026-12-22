@@ -24,6 +24,11 @@ init(source: VirtualEnvironmentProbeComponent.Source = .none)
 
 - `source`: An enumeration describing the source of environment lighting.
 
+## See Also
+
+### Creating a probe component
+- [init(source: VirtualEnvironmentProbeComponent.Source, influence: VirtualEnvironmentProbeComponent.Influence)](./init%28source,influence%29.md)
+
 
 ---
 

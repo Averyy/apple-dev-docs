@@ -23,6 +23,8 @@ var id: String { get }
 ## See Also
 
 ### Inspecting a joint
+- [let name: String](./name.md)
+  The unique name of the joint. Names should be unique within a skeleton.
 - [var restPoseTransform: Transform](./restposetransform.md)
   The rest pose transform of the joint. Defines position, rotation, and scale relative to the parent joint in local space. Used as the reference pose for all animations and deformations.
 - [let children: [SkeletonResource.Joint]](./children.md)

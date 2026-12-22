@@ -27,7 +27,6 @@ final class LowLevelDeviceResource
   Creates a new [`LowLevelDeviceResource`](./lowleveldeviceresource.md) from the specified `IOSurface`.
 - [init(sharedTextureHandle: MTLSharedTextureHandle) throws](./lowleveldeviceresource/init%28sharedtexturehandle%29.md)
   Creates a new [`LowLevelDeviceResource`](./lowleveldeviceresource.md) from the specified Metal shared texture handle. Throws if an MTLTexture cannot be created from the specified handle.
-### Initializers
 - [init(texture: any MTLTexture)](./lowleveldeviceresource/init%28texture%29.md)
   Creates a new [`LowLevelDeviceResource`](./lowleveldeviceresource.md) from the specified Metal texture. This is not available on visionOS; device resources on this platform must be initialized from a shared texture using `init(sharedTextureHandle:)` instead.
 

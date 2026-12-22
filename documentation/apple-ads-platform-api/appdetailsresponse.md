@@ -65,7 +65,9 @@ The `AppDetailsResponse` object is a thin wrapper. All substantive app metadata 
       "DE",
       "JP",
       "AU"
-    ]
+    ],
+    "creationTime": "2026-07-16T23:16:45.774",
+    "modificationTime": "2026-11-18T05:11:00.560"
   }
 }
 ```

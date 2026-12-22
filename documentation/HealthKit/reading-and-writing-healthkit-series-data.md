@@ -2,15 +2,15 @@
 
 **Framework**: HealthKit  
 **Role**: Sample Code  
-**Download**: [ReadingAndWritingHealthKitSeriesData.zip](https://docs-assets.developer.apple.com/published/0658a642bca4/ReadingAndWritingHealthKitSeriesData.zip)
+**Download**: [ReadingAndWritingHealthKitSeriesData.zip](https://docs-assets.developer.apple.com/published/f6e1019ae239/ReadingAndWritingHealthKitSeriesData.zip)
 
 Share and read heartbeat and quantity series data using series builders and queries.
 
 **Availability**:
-- iOS 13.0+
-- iPadOS 13.0+
-- Mac Catalyst 13.0+
-- Xcode 11.0+
+- iOS 17.0+
+- iPadOS 17.0+
+- Mac Catalyst 17.0+
+- Xcode 27.0+
 
 ## Overview
 

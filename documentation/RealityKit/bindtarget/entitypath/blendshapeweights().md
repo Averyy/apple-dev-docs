@@ -20,6 +20,12 @@ A bind target for the entity’s blend shape weights.
 func blendShapeWeights() -> BindTarget
 ```
 
+## See Also
+
+### Animating blend shapes
+- [func blendShapeWeightsAtIndex(Int) -> BindTarget](./blendshapeweightsatindex%28_%29.md)
+- [func blendShapeWeightsWithID(BlendShapeWeightsData.ID) -> BindTarget](./blendshapeweightswithid%28_%29.md)
+
 
 ---
 

@@ -40,6 +40,10 @@ To draw multiple copies of the mesh in a single draw call, assign a [`LowLevelIn
   The transform buffer for GPU instancing, or `nil` for single-instance rendering.
 - [func setInstanceTransforms(LowLevelInstanceTransformResource?) throws(LowLevelRenderContextError)](./lowlevelmeshinstance/setinstancetransforms%28_%29.md)
   Assigns or clears the transform buffer for GPU instancing.
+- [var transform: simd_float4x4](./lowlevelmeshinstance/transform.md)
+  The local-to-world transform applied to this mesh instance.
+- [var bounds: BoundingSphereBox?](./lowlevelmeshinstance/bounds.md)
+  The bounds of this mesh instance, in model space, or `nil` to derive bounds from the mesh part.
 ### Providing shader arguments
 - [var surfaceArguments: LowLevelArgumentTable?](./lowlevelmeshinstance/surfacearguments.md)
   The optional argument table for the surface shader stage.
@@ -47,18 +51,14 @@ To draw multiple copies of the mesh in a single draw call, assign a [`LowLevelIn
   The optional argument table for the geometry modifier stage.
 - [var lightingArguments: LowLevelArgumentTable?](./lowlevelmeshinstance/lightingarguments.md)
   The optional argument table for the lighting function stage.
+### Rasterizing instances
+- [var triangleFillMode: MTLTriangleFillMode](./lowlevelmeshinstance/trianglefillmode.md)
+  The fill mode used when rasterizing this mesh instance’s triangles.
 ### Sorting instances
 - [var sortCategory: LowLevelMeshInstance.SortCategory](./lowlevelmeshinstance/sortcategory-swift.property.md)
   The sort category of this mesh instance.
 - [LowLevelMeshInstance.SortCategory](./lowlevelmeshinstance/sortcategory-swift.enum.md)
   The sort category of this mesh instance.
-### Instance Properties
-- [var bounds: BoundingSphereBox?](./lowlevelmeshinstance/bounds.md)
-  The bounds of this mesh instance, in model space, or `nil` to derive bounds from the mesh part.
-- [var transform: simd_float4x4](./lowlevelmeshinstance/transform.md)
-  The local-to-world transform applied to this mesh instance.
-- [var triangleFillMode: MTLTriangleFillMode](./lowlevelmeshinstance/trianglefillmode.md)
-  The fill mode used when rasterizing this mesh instance’s triangles.
 
 ## See Also
 

@@ -36,6 +36,12 @@ A configuration set containing the configurations.
 - `configurations`: A dictionary of configurations you can choose from. Each key needs to match the ID of the configuration value it maps to.
 - `defaultConfigurationId`: The ID of one of the configuration elements in the `configurations` parameter, which is the default configuration the entity initializer applies if you don’t choose a configuration from the set.
 
+## See Also
+
+### Creating a configuration set
+- [init(id: String, configurations: [Entity.ConfigurationCatalog.Configuration], defaultConfigurationId: String?) throws](./init%28id,configurations,defaultconfigurationid%29-5erwz.md)
+  Creates a configuration set from an ID, an array of configurations, and a default configuration ID.
+
 
 ---
 

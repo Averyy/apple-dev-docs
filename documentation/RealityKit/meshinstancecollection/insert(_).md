@@ -32,6 +32,10 @@ mutating func insert(_ instance: MeshResource.Instance) -> Bool
   Update an existing instance. The old instance is returned.
 - [subscript(String) -> MeshResource.Instance?](./subscript%28_%29.md)
   Read an instance given its name.
+- [var count: Int](./count.md)
+  Number of instances.
+- [var isEmpty: Bool](./isempty.md)
+  True if there are no instances.
 
 
 ---

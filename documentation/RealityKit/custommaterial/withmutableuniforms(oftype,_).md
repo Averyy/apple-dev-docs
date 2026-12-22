@@ -35,6 +35,18 @@ When using this form, ensure that the custom uniforms arguments passed to each s
   The lighting model that the material uses.
 - [func withMutableUniforms<UniformsType>(ofType: UniformsType.Type, stage: CustomShaderStage, (inout UniformsType, inout CustomMaterial.ResourceStorage<UniformsType>) -> Void)](./withmutableuniforms%28oftype,stage,_%29.md)
   Calls the given closure with an inout reference to the underlying storage bound to the custom uniforms argument of a surface shader or geometry modifier.
+- [CustomMaterial.Program](./program-swift.class.md)
+  An object that represents the backing shader compilation required for custom materials.
+- [CustomMaterial.GeometryModifier](./geometrymodifier.md)
+  The custom material’s optional shader function that can manipulate an entity’s vertex data.
+- [CustomMaterial.SurfaceShader](./surfaceshader.md)
+  The custom material’s surface shader function.
+- [CustomMaterial.LightingModel](./lightingmodel-swift.enum.md)
+  An object that defines how the framework renders a custom material.
+- [CustomMaterial.ResourceStorage](./resourcestorage.md)
+  A container for resources that will be encoded into a CustomMaterial’s custom uniforms argument buffer.
+- [static var supportsMutableUniformsResources: Bool](./supportsmutableuniformsresources.md)
+  Whether the current device supports resource storage within the WithMutableUniforms API.
 
 
 ---

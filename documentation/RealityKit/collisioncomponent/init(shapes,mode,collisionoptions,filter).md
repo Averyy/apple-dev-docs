@@ -18,6 +18,14 @@
 init(shapes: [ShapeResource], mode: CollisionComponent.Mode = .default, collisionOptions: CollisionComponent.CollisionOptions, filter: CollisionFilter = .default)
 ```
 
+## See Also
+
+### Creating the collision component
+- [init(shapes: [ShapeResource], mode: CollisionComponent.Mode, filter: CollisionFilter)](./init%28shapes,mode,filter%29.md)
+  Creates a collision component with the given collision shape, mode, and filter parameters.
+- [init(shapes: [ShapeResource], isStatic: Bool, filter: CollisionFilter)](./init%28shapes,isstatic,filter%29.md)
+  Creates a collision component.
+
 
 ---
 

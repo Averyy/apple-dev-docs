@@ -2,17 +2,17 @@
 
 **Framework**: Metal  
 **Role**: Sample Code  
-**Download**: [UsingMetalToDrawAViewsContents.zip](https://docs-assets.developer.apple.com/published/107fc85eb937/UsingMetalToDrawAViewsContents.zip)
+**Download**: [UsingMetalToDrawAViewsContents.zip](https://docs-assets.developer.apple.com/published/927b45703862/UsingMetalToDrawAViewsContents.zip)
 
 Create a MetalKit view and a render pass to draw the view’s contents.
 
 **Availability**:
-- iOS 12.0+
-- iPadOS 12.0+
-- Mac Catalyst 12.0+
-- macOS 10.14+
-- tvOS 12.1+
-- Xcode 11.0+
+- iOS 17.0+
+- iPadOS 17.0+
+- Mac Catalyst 17.0+
+- macOS 14.0+
+- tvOS 17.0+
+- Xcode 27.0+
 
 ## Overview
 

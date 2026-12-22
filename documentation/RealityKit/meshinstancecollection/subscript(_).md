@@ -31,6 +31,10 @@ subscript(id: String) -> MeshResource.Instance? { get }
   Remove all the instances.
 - [func update(MeshResource.Instance) -> MeshResource.Instance?](./update%28_%29.md)
   Update an existing instance. The old instance is returned.
+- [var count: Int](./count.md)
+  Number of instances.
+- [var isEmpty: Bool](./isempty.md)
+  True if there are no instances.
 
 
 ---

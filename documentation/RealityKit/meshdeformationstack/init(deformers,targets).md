@@ -20,6 +20,12 @@ Initializer deformers, and target configurations.
 init(deformers: [any MeshDeformer], targets: [MeshScope])
 ```
 
+## See Also
+
+### Creating a deformation stack
+- [init()](./init%28%29.md)
+  Default empty initializer
+
 
 ---
 

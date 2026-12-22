@@ -29,21 +29,20 @@ If you interleave your data (that is, represent it with a structure), use one `L
 ### Creating a layout
 - [init(bufferIndex: Int, bufferOffset: Int, bufferStride: Int, stepFunction: MTLVertexStepFunction, stepRate: Int)](./layout/init%28bufferindex,bufferoffset,bufferstride,stepfunction,steprate%29.md)
   Creates a layout with the given buffer index, offset, stride, step function, and step rate.
-### Configuring vertex stepping
-- [var stepFunction: MTLVertexStepFunction](./layout/stepfunction.md)
-  Determines how the vertex shader steps through the data in this layout.
-- [var stepRate: Int](./layout/steprate.md)
-  The number of instances that share the same per-instance vertex data.
-### Initializers
 - [init()](./layout/init%28%29.md)
   Creates a layout with all fields set to their zero/default values.
-### Instance Properties
+### Locating vertex data
 - [var bufferIndex: Int](./layout/bufferindex.md)
   The index of the buffer to use for this layout.
 - [var bufferOffset: Int](./layout/bufferoffset.md)
   The byte offset into the buffer for the first byte of this layout.
 - [var bufferStride: Int](./layout/bufferstride.md)
   The distance, in bytes, between consecutive vertices for attributes using this layout.
+### Configuring vertex stepping
+- [var stepFunction: MTLVertexStepFunction](./layout/stepfunction.md)
+  Determines how the vertex shader steps through the data in this layout.
+- [var stepRate: Int](./layout/steprate.md)
+  The number of instances that share the same per-instance vertex data.
 
 ## Relationships
 

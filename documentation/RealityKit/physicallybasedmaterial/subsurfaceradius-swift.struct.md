@@ -20,15 +20,14 @@ struct SubsurfaceRadius
 
 ## Topics
 
+### Creating a subsurface radius
+- [init(scale: Float, texture: PhysicallyBasedMaterial.Texture?)](./subsurfaceradius-swift.struct/init%28scale,texture%29.md)
 ### Accessing parameter keys
 - [static let textureKey: String](./subsurfaceradius-swift.struct/texturekey.md)
 - [static let scaleKey: String](./subsurfaceradius-swift.struct/scalekey.md)
-### Initializers
-- [init(scale: Float, texture: PhysicallyBasedMaterial.Texture?)](./subsurfaceradius-swift.struct/init%28scale,texture%29.md)
-### Instance Properties
+### Accessing scale and texture data
 - [var scale: Float](./subsurfaceradius-swift.struct/scale.md)
 - [var texture: PhysicallyBasedMaterial.Texture?](./subsurfaceradius-swift.struct/texture.md)
-### Type Properties
 - [static let textureSemantic: TextureResource.Semantic](./subsurfaceradius-swift.struct/texturesemantic.md)
 
 ## Relationships

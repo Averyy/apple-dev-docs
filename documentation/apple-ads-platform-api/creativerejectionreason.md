@@ -27,7 +27,6 @@ The endpoints that query and fetch `CreativeRejectionReason` records, `POST /v1/
 {
   "id": 555666777,
   "adamId": 123456789,
-  "creativeId": 666777888,
   "productPageId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
   "assetId": null,
   "supplySource": "APPSTORE",
@@ -37,9 +36,7 @@ The endpoints that query and fetch `CreativeRejectionReason` records, `POST /v1/
   "reasonType": "REJECTION_REASON",
   "reasonCode": "SCREENSHOT_NOT_REPRESENTATIVE",
   "comment": "Screenshot does not accurately represent the AwayFinder app experience.",
-  "reasonLevel": "CUSTOM_PRODUCT_PAGE_LOCALE",
-  "creationTime": "2025-01-10T08:00:00.000",
-  "modificationTime": "2025-01-10T08:00:00.000"
+  "reasonLevel": "CUSTOM_PRODUCT_PAGE_LOCALE"
 }
 ```
 

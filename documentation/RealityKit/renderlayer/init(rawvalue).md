@@ -34,6 +34,12 @@ Use descriptive names with namespace prefixes such as `"com.myapp.hero"` or `"co
 
 - `rawValue`: A unique name for this layer.
 
+## See Also
+
+### Creating a render layer
+- [init(StaticString)](./init%28_%29.md)
+  Creates a custom render layer with the specified compile-time constant name.
+
 
 ---
 

@@ -25,14 +25,14 @@ struct VertexAttribute
 ### Creating a vertex attribute
 - [init(semantic: LowLevelDeformation.VertexSemantic, format: MTLVertexFormat, stride: Int)](./vertexattribute/init%28semantic,format,stride%29.md)
   Creates a vertex attribute.
+### Describing the attribute
+- [var semantic: LowLevelDeformation.VertexSemantic](./vertexattribute/semantic.md)
+  The semantic of the vertex attribute.
+- [var format: MTLVertexFormat](./vertexattribute/format.md)
+  The format of the vertex attribute.
 ### Accessing layout information
 - [var stride: Int](./vertexattribute/stride.md)
   The distance, in bytes, between consecutive vertices for this attribute.
-### Instance Properties
-- [var format: MTLVertexFormat](./vertexattribute/format.md)
-  The format of the vertex attribute.
-- [var semantic: LowLevelDeformation.VertexSemantic](./vertexattribute/semantic.md)
-  The semantic of the vertex attribute.
 
 ## Relationships
 

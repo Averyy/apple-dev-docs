@@ -18,6 +18,16 @@
 typealias TextureCoordinates = MeshBuffer<SIMD2<Float>>
 ```
 
+## See Also
+
+### Naming buffer types
+- [MeshBuffers.Positions](./positions-swift.typealias.md)
+- [MeshBuffers.Normals](./normals-swift.typealias.md)
+- [MeshBuffers.Tangents](./tangents-swift.typealias.md)
+- [MeshBuffers.JointInfluences](./jointinfluences-swift.typealias.md)
+- [MeshBuffers.TriangleIndices](./triangleindices-swift.typealias.md)
+- [MeshBuffers.BlendShapeOffsets](./blendshapeoffsets.md)
+
 
 ---
 

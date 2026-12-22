@@ -2,15 +2,15 @@
 
 **Framework**: WebKit  
 **Role**: Sample Code  
-**Download**: [ViewingDesktopOrMobileWebContentUsingAWebView.zip](https://docs-assets.developer.apple.com/published/b7ea913b4ac1/ViewingDesktopOrMobileWebContentUsingAWebView.zip)
+**Download**: [ViewingDesktopOrMobileWebContentUsingAWebView.zip](https://docs-assets.developer.apple.com/published/96c0a546b34a/ViewingDesktopOrMobileWebContentUsingAWebView.zip)
 
 Implement a simple iPad web browser that can view either the desktop or mobile version of a website.
 
 **Availability**:
-- iOS 13.0+
-- iPadOS 13.0+
-- Mac Catalyst 13.0+
-- Xcode 11.0+
+- iOS 17.0+
+- iPadOS 17.0+
+- Mac Catalyst 17.0+
+- Xcode 27.0+
 
 ## Overview
 

@@ -21,14 +21,14 @@ struct ExternalForce
 
 ## Topics
 
-### Accessing the force vector
-- [var vector: SIMD3<Float>](./externalforce/vector.md)
-  The force vector applied to the particle, in Newtons.
-### Initializers
+### Creating an external force
 - [init()](./externalforce/init%28%29.md)
   Creates an external force with zero magnitude.
 - [init(SIMD3<Float>)](./externalforce/init%28_%29.md)
   Creates an external force with the given force vector.
+### Accessing the force vector
+- [var vector: SIMD3<Float>](./externalforce/vector.md)
+  The force vector applied to the particle, in Newtons.
 
 ## Relationships
 

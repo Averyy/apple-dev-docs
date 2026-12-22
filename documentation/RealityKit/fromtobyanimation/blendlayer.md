@@ -33,6 +33,8 @@ The framework applies multiple animations on the same target in ascending order 
   A textual name that identifies the particular property that animates.
 - [var jointNames: [String]](./jointnames.md)
   Joint names that define the joints in the skeletal pose.
+- [var weightNames: [String]](./weightnames.md)
+  Weight names that define the weights for the blend shape.
 - [var isScaleAnimated: Bool](./isscaleanimated.md)
   A Boolean value that indicates whether that animation interpolates changes to the target’s size.
 - [var isRotationAnimated: Bool](./isrotationanimated.md)

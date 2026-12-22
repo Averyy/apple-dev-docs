@@ -20,6 +20,16 @@ The data type of the values stored in the index buffer.
 var indexType: MTLIndexType { get set }
 ```
 
+## See Also
+
+### Describing the buffers
+- [var vertexAttributes: [LowLevelMeshResource.Attribute]](./vertexattributes.md)
+  The vertex input attributes.
+- [var vertexLayouts: [LowLevelMeshResource.Layout]](./vertexlayouts.md)
+  The vertex buffer layouts.
+- [var vertexBufferCount: Int](./vertexbuffercount.md)
+  The number of buffers this descriptor uses.
+
 
 ---
 

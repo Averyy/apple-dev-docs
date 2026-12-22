@@ -22,6 +22,7 @@ static var medium: SpotLightComponent.Shadow.QualityMode { get }
 
 ### Choosing a quality level
 - [static var low: SpotLightComponent.Shadow.QualityMode](./low.md)
+- [static var high: SpotLightComponent.Shadow.QualityMode](./high.md)
 
 
 ---

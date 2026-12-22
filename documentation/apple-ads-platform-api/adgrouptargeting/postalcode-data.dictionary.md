@@ -21,7 +21,9 @@ Postal code IDs are returned by [`Search Geo Locations`](../searches-for-a-list-
 
 ```json
 "postalCode": {
-  "include": ["11412181"]
+  "include": [
+    "11412181"
+  ]
 }
 ```
 

@@ -38,6 +38,8 @@ The intended usage of the texture resource.
   The number of slices in the texture array.
 - [var mipmapLevelCount: Int](./mipmaplevelcount.md)
   The number of mipmaps for the texture.
+- [TextureResource.Semantic](./semantic-swift.enum.md)
+  An object for specifying the intended use of a texture.
 
 
 ---

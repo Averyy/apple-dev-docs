@@ -24,6 +24,8 @@ var tintColor: NSColor { get set }
   The base color of the material.
 - [SimpleMaterial.BaseColor](./basecolor-swift.typealias.md)
   The type used to represent base color.
+- [var tintColor: UIColor](./tintcolor-74a0x.md)
+  A tint color applied to the base color in macOS.
 - [SimpleMaterial.Texture](./texture.md)
   The type used to represent textures.
 - [var metallic: MaterialScalarParameter](./metallic.md)

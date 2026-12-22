@@ -24,6 +24,16 @@ var radius: Float { get set }
 
 Setting a smaller radius shrinks `halfExtents` to fit within the sphere when necessary.
 
+## See Also
+
+### Accessing the dimensions
+- [var center: SIMD3<Float>](./center.md)
+  The center of the bounding volume in model space.
+- [var halfExtents: SIMD3<Float>?](./halfextents.md)
+  The half-extents of the optional axis-aligned bounding box.
+- [var fullExtents: SIMD3<Float>?](./fullextents.md)
+  The full extents of the optional axis-aligned bounding box.
+
 
 ---
 

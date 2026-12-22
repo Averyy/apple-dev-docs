@@ -36,6 +36,8 @@ Equivalent to calling [`init(named:in:constantValues:uniformsSize:)`](./init%28n
 ### Creating a descriptor
 - [init(named: String, in: any MTLLibrary, constantValues: MTLFunctionConstantValues)](./init%28named,in,constantvalues%29.md)
   Creates a descriptor referencing the named function in the given library, with the provided function constant values.
+- [init(named: String, in: any MTLLibrary)](./init%28named,in%29.md)
+  Creates a descriptor referencing the named function in the given library.
 - [init(named: String, in: any MTLLibrary, constantValues: MTLFunctionConstantValues, uniformsSize: Int)](./init%28named,in,constantvalues,uniformssize%29.md)
   Creates a descriptor for a surface shader that accepts a custom uniforms argument buffer.
 

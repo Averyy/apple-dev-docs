@@ -27,6 +27,8 @@ var center: SIMD3<Float> { get set }
   The half-extents of the optional axis-aligned bounding box.
 - [var fullExtents: SIMD3<Float>?](./fullextents.md)
   The full extents of the optional axis-aligned bounding box.
+- [var radius: Float](./radius.md)
+  The bounding sphere radius.
 
 
 ---

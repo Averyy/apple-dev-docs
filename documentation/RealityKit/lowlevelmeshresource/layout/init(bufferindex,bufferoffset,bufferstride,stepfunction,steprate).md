@@ -28,6 +28,12 @@ init(bufferIndex: Int, bufferOffset: Int = 0, bufferStride: Int, stepFunction: M
 - `stepFunction`: How the vertex shader steps through this layout’s data. Defaults to `.perVertex`.
 - `stepRate`: The number of instances that share the same per-instance data. Defaults to `1`.
 
+## See Also
+
+### Creating a layout
+- [init()](./init%28%29.md)
+  Creates a layout with all fields set to their zero/default values.
+
 
 ---
 

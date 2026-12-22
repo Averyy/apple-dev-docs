@@ -18,6 +18,12 @@
 var program: PhysicallyBasedMaterial.Program { get set }
 ```
 
+## See Also
+
+### Setting shader properties
+- [PhysicallyBasedMaterial.Program](./program-swift.class.md)
+  An object that represents the backing shader compilation required for physically based materials.
+
 
 ---
 

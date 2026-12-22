@@ -33,6 +33,9 @@ Use this struct to specify an entity’s base color, which defines the entity’
   Creates a base color object from a color or texture on macOS.
 - [init(CustomMaterial.BaseColor)](./basecolor-swift.struct/init%28_%29.md)
   Creates a base color object from a custom material’s base color property.
+### Accessing the tint color
+- [var tint: UIColor](./basecolor-swift.struct/tint-2znu0.md)
+- [var tint: NSColor](./basecolor-swift.struct/tint-6heih.md)
 ### Accessing texture data
 - [var texture: PhysicallyBasedMaterial.Texture?](./basecolor-swift.struct/texture.md)
   The base color as a UV Image map.
@@ -41,9 +44,6 @@ Use this struct to specify an entity’s base color, which defines the entity’
 ### Initializers
 - [init(tint:texture:)](./basecolor-swift.struct/init%28tint,texture%29.md)
   Creates a base color object from a color or texture on macOS.
-### Instance Properties
-- [var tint: UIColor](./basecolor-swift.struct/tint-2znu0.md)
-- [var tint: NSColor](./basecolor-swift.struct/tint-6heih.md)
 
 ## See Also
 

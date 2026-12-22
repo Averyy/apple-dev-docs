@@ -45,8 +45,12 @@ The `CreativeResponse` object is the single-item response envelope returned by a
       "status": "ELIGIBLE",
       "allowedGroups": [
         {
-          "supplyPlacement": ["APPSTORE_SEARCH_RESULTS"],
-          "countryOrRegion": ["US"]
+          "supplyPlacement": [
+            "APPSTORE_SEARCH_RESULTS"
+          ],
+          "countryOrRegion": [
+            "US"
+          ]
         }
       ],
       "blockedGroups": []

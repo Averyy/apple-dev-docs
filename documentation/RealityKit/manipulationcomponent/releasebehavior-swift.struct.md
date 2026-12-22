@@ -30,6 +30,18 @@ struct ReleaseBehavior
 - [Sendable](../../Swift/sendable.md)
 - [SendableMetatype](../../Swift/sendablemetatype.md)
 
+## See Also
+
+### Supporting types
+- [ManipulationComponent.AudioConfiguration](./audioconfiguration-swift.struct.md)
+  A configuration for audio playback during an interaction.
+- [ManipulationComponent.Dynamics](./dynamics-swift.struct.md)
+  Settings that allow customization of the interaction behavior per target.
+- [ManipulationComponent.HitTarget](./hittarget.md)
+  A component that redirects input to a different entity with a `ManipulationComponent`.
+- [ManipulationComponent.InputDevice](./inputdevice.md)
+  Describes an input device like a hand or a trackpad.
+
 
 ---
 

@@ -75,6 +75,12 @@ let myShapeTask = Task(priority: .low) {
 
 - `mesh`: The mesh resource for generating the collision shape.
 
+## See Also
+
+### Generating static meshes
+- [static func generateStaticMesh(positions: [SIMD3<Float>], faceIndices: [UInt16]) async throws -> ShapeResource](./generatestaticmesh%28positions,faceindices%29.md)
+  Creates a static collision mesh from an array of vertex positions and face indices.
+
 
 ---
 

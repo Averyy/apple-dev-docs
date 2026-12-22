@@ -25,6 +25,12 @@ Initializes an AudioFileResource asynchronously.
 
 > ❗ **Important**: The name provided **must** be unique.
 
+## See Also
+
+### Loading audio from a URL
+- [static func load(contentsOf: URL, withName: String?, configuration: AudioFileResource.Configuration) throws -> AudioFileResource](./load%28contentsof,withname,configuration%29.md)
+  Loads an AudioFileResource synchronously.
+
 
 ---
 

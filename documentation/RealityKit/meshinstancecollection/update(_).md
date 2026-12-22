@@ -32,6 +32,10 @@ mutating func update(_ instance: MeshResource.Instance) -> MeshResource.Instance
   Remove all the instances.
 - [subscript(String) -> MeshResource.Instance?](./subscript%28_%29.md)
   Read an instance given its name.
+- [var count: Int](./count.md)
+  Number of instances.
+- [var isEmpty: Bool](./isempty.md)
+  True if there are no instances.
 
 
 ---

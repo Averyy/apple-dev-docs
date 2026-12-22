@@ -70,6 +70,20 @@ Check [`expectedMaterialCount`](./meshresource/expectedmaterialcount.md) to dete
 ### Accessing resource data
 - [var contents: MeshResource.Contents](./meshresource/contents-swift.property.md)
   Get the contents of the mesh asset.
+- [MeshResource.Contents](./meshresource/contents-swift.struct.md)
+  Value of the contents of the resource.
+- [MeshResource.Model](./meshresource/model.md)
+  A model consists of a list of parts.
+- [MeshResource.Part](./meshresource/part.md)
+  A part of a model consisting of a single material.
+- [MeshResource.Instance](./meshresource/instance.md)
+  An object that transforms a model to a location.
+- [MeshResource.Skeleton](./meshresource/skeleton.md)
+  A skeleton consists of a hierarchy of joints. Each joint defines a coordinate space. Portions of a model may be thought of as having a position in a joint’s local space.
+- [MeshResource.JointInfluences](./meshresource/jointinfluences.md)
+  A buffer of vertex-joint influences which bind the mesh part’s vertices to a skeleton via a skinning deformation.
+- [func meshPartIndex(modelID: String, partID: String) -> Int?](./meshresource/meshpartindex%28modelid,partid%29.md)
+  Get the mesh part index for a given model and part identifier.
 ### Getting a bounding box
 - [var bounds: BoundingBox](./meshresource/bounds.md)
   A box that bounds the mesh in local coordinate space.
@@ -108,28 +122,18 @@ Check [`expectedMaterialCount`](./meshresource/expectedmaterialcount.md) to dete
   Synchronously generates a 3D mesh by extruding a 2D path.
 - [convenience init(extruding: Path, extrusionOptions: MeshResource.ShapeExtrusionOptions) throws](./meshresource/init%28extruding,extrusionoptions%29-6640v.md)
   Synchronously generates a 3D mesh by extruding a 2D path.
+### Configuring text and extrusion options
+- [MeshResource.GenerateTextOptions](./meshresource/generatetextoptions.md)
+  A type that determines the configuration for rendering text in 2D, before it is extruded.
+- [MeshResource.ShapeExtrusionOptions](./meshresource/shapeextrusionoptions.md)
+  A type that determines the extrusion, chamfering, and material assignment of an extruded shape.
+- [MeshResource.Font](./meshresource/font.md)
+  A platform-specific type that represents a font for use in generating a text mesh.
 ### Creating a mesh from an anchor
 - [convenience init(from: LowLevelMesh) async throws](./meshresource/init%28from%29-1i7c9.md)
   Asynchronously creates a mesh resource from a low-level mesh.
 - [convenience init(from: LowLevelMesh) async throws](./meshresource/init%28from%29-1i7c9.md)
   Asynchronously creates a mesh resource from a low-level mesh.
-### Structures
-- [MeshResource.Contents](./meshresource/contents-swift.struct.md)
-  Value of the contents of the resource.
-- [MeshResource.GenerateTextOptions](./meshresource/generatetextoptions.md)
-  A type that determines the configuration for rendering text in 2D, before it is extruded.
-- [MeshResource.Instance](./meshresource/instance.md)
-  An object that transforms a model to a location.
-- [MeshResource.JointInfluences](./meshresource/jointinfluences.md)
-  A buffer of vertex-joint influences which bind the mesh part’s vertices to a skeleton via a skinning deformation.
-- [MeshResource.Model](./meshresource/model.md)
-  A model consists of a list of parts.
-- [MeshResource.Part](./meshresource/part.md)
-  A part of a model consisting of a single material.
-- [MeshResource.ShapeExtrusionOptions](./meshresource/shapeextrusionoptions.md)
-  A type that determines the extrusion, chamfering, and material assignment of an extruded shape.
-- [MeshResource.Skeleton](./meshresource/skeleton.md)
-  A skeleton consists of a hierarchy of joints. Each joint defines a coordinate space. Portions of a model may be thought of as having a position in a joint’s local space.
 ### Initializers
 - [convenience(extruding:extrusionOptions:)](./meshresource/init%28extruding,extrusionoptions%29.md)
   Synchronously generates a 3D mesh by extruding a 2D path.
@@ -140,13 +144,8 @@ Check [`expectedMaterialCount`](./meshresource/expectedmaterialcount.md) to dete
 - [convenience(shape:)](./meshresource/init%28shape%29.md)
   Generates a MeshResource from a ShapeResource.
 ### Instance Methods
-- [func meshPartIndex(modelID: String, partID: String) -> Int?](./meshresource/meshpartindex%28modelid,partid%29.md)
-  Get the mesh part index for a given model and part identifier.
 - [func replace(with:)](./meshresource/replace%28with%29.md)
   Replace the contents of this mesh resource.
-### Type Aliases
-- [MeshResource.Font](./meshresource/font.md)
-  A platform-specific type that represents a font for use in generating a text mesh.
 ### Type Methods
 - [static generate(from:)](./meshresource/generate%28from%29.md)
   Create a mesh resource from contents.

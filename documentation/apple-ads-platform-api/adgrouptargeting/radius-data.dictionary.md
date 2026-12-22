@@ -21,7 +21,9 @@ In practice, radius targeting is applied on `MAPS_SEARCH_RESULTS` campaigns and 
 
 ```json
 "radius": {
-  "include": ["CLOSE"]
+  "include": [
+    "CLOSE"
+  ]
 }
 ```
 

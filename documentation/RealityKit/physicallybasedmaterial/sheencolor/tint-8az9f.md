@@ -13,6 +13,11 @@
 var tint: NSColor { get set }
 ```
 
+## See Also
+
+### Accessing the tint color
+- [var tint: UIColor](./tint-20njd.md)
+
 
 ---
 

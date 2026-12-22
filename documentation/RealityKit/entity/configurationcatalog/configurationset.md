@@ -29,8 +29,8 @@ For example, a configuration set might contain configurations named `small`, `me
 ### Creating a configuration set
 - [init(id: String, configurations: [Entity.ConfigurationCatalog.Configuration], defaultConfigurationId: String?) throws](./configurationset/init%28id,configurations,defaultconfigurationid%29-5erwz.md)
   Creates a configuration set from an ID, an array of configurations, and a default configuration ID.
-- [init(id: String, configurations: [Entity.ConfigurationCatalog.Configuration], defaultConfigurationId: String?) throws](./configurationset/init%28id,configurations,defaultconfigurationid%29-5erwz.md)
-  Creates a configuration set from an ID, an array of configurations, and a default configuration ID.
+- [init(id: String, configurations: [String : Entity.ConfigurationCatalog.Configuration], defaultConfigurationId: String?) throws](./configurationset/init%28id,configurations,defaultconfigurationid%29-6p8p1.md)
+  Creates a configuration set from an ID, a dictionary of configurations, and a default configuration ID.
 ### Accessing a configuration set’s name
 - [var id: String](./configurationset/id.md)
   A name that identifies the configuration set.

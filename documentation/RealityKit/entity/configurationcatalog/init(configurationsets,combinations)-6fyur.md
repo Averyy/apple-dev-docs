@@ -35,6 +35,12 @@ A configuration catalog that maintains the provided entities in memory.
 - `configurationSets`: The configuration choices that the configuration catalog presents. Each key needs to match the ID of the configuration set value it maps to.
 - `combinations`: The combinations of in-memory entities and configurations that can address them. The keys you use in [`configurationSpecifications`](./configurationcombination/configurationspecifications.md) need to match IDs of configuration sets from the `configurationSets` argument. The values you use in [`configurationSpecifications`](./configurationcombination/configurationspecifications.md) need to match IDs of configurations from the `configurationSets` argument. There needs to be one [`Entity.ConfigurationCatalog.ConfigurationCombination`](./configurationcombination.md) for each possible combination of configurations.
 
+## See Also
+
+### Creating a configuration catalog from entities
+- [init(configurationSets: [Entity.ConfigurationCatalog.ConfigurationSet], combinations: [Entity.ConfigurationCatalog.ConfigurationCombination]) throws](./init%28configurationsets,combinations%29-1difa.md)
+  Creates a configuration catalog from in-memory entities and an array of configuration sets.
+
 
 ---
 

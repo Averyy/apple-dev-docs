@@ -18,6 +18,16 @@
 typealias Positions = MeshBuffer<SIMD3<Float>>
 ```
 
+## See Also
+
+### Naming buffer types
+- [MeshBuffers.Normals](./normals-swift.typealias.md)
+- [MeshBuffers.Tangents](./tangents-swift.typealias.md)
+- [MeshBuffers.TextureCoordinates](./texturecoordinates-swift.typealias.md)
+- [MeshBuffers.JointInfluences](./jointinfluences-swift.typealias.md)
+- [MeshBuffers.TriangleIndices](./triangleindices-swift.typealias.md)
+- [MeshBuffers.BlendShapeOffsets](./blendshapeoffsets.md)
+
 
 ---
 

@@ -20,6 +20,12 @@ The number of animations in the collection.
 var count: Int { get }
 ```
 
+## See Also
+
+### Inspecting an animation collection
+- [var isEmpty: Bool](./isempty.md)
+  A Boolean value that indicates whether the collection is empty.
+
 
 ---
 

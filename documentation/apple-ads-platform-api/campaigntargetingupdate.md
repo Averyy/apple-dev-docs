@@ -26,11 +26,17 @@ The `CampaignTargetingUpdate` object is the update-time counterpart to [`Campaig
 ```json
 {
   "supplyPlacement": {
-    "include": ["APPSTORE_SEARCH_RESULTS", "APPSTORE_TODAY_TAB"],
+    "include": [
+      "APPSTORE_SEARCH_RESULTS",
+      "APPSTORE_TODAY_TAB"
+    ],
     "exclude": null
   },
   "countryOrRegion": {
-    "include": ["US", "CA"]
+    "include": [
+      "US",
+      "CA"
+    ]
   }
 }
 ```

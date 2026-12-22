@@ -34,6 +34,8 @@ init(_ texture: MaterialParameters.Texture)
 ### Creating a custom texture
 - [init(MaterialParameters.Texture)](./init%28_%29-71hfh.md)
   Creates a custom texture by copying values from a material parameters texture.
+- [init(TextureResource, MTLTextureSwizzleChannels)](./init%28_,_%29.md)
+  Creates a custom texture from a texture resource.
 
 
 ---

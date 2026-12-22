@@ -16100,6 +16100,10 @@
       "file_path": "documentation/SwiftUI/path/element/quadcurve(to,control).md",
       "hash": "781307d3c4da30a83c564e4777af665461d0fb3be3fd6477144ff4815e84edd0"
     },
+    "https://developer.apple.com/documentation/swiftui/path/foreach(_:)": {
+      "file_path": "documentation/SwiftUI/path/foreach(_).md",
+      "hash": "b00277f6bdf80e94c3ee03e4ee7ae58dc0e40db536b066656dee642d794bc492"
+    },
     "https://developer.apple.com/documentation/swiftui/path/init()": {
       "file_path": "documentation/SwiftUI/path/init().md",
       "hash": "8e4d239b1bfb13df0e200cae9219c857f18ae307f93ddd0832d457df06a97b77"
@@ -50417,8 +50421,8 @@
       "hash": "781307d3c4da30a83c564e4777af665461d0fb3be3fd6477144ff4815e84edd0"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/path/foreach(_:).json": {
-      "error": "HTTP 403",
-      "status": "error"
+      "file_path": "documentation/SwiftUI/path/foreach(_).md",
+      "hash": "b00277f6bdf80e94c3ee03e4ee7ae58dc0e40db536b066656dee642d794bc492"
     },
     "https://developer.apple.com/tutorials/data/documentation/swiftui/path/init().json": {
       "file_path": "documentation/SwiftUI/path/init().md",
@@ -68649,6 +68653,6 @@
         "https://developer.apple.com/documentation/foundation/progressreporter/complete(count:)"
       ]
     },
-    "total_pages": 17159
+    "total_pages": 17160
   }
 }

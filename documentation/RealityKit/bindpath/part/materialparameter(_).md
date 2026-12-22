@@ -24,6 +24,15 @@ case materialParameter(String)
 
 This path component terminates an array of paths, and at the same time specifies the material parameter to be animated
 
+## See Also
+
+### Animating entity appearance
+- [BindPath.Part.billboardBlendFactor](./billboardblendfactor.md)
+- [BindPath.Part.opacity](./opacity.md)
+  An path component to animate an opacity. Requires that the entity has an OpacityComponent
+- [BindPath.Part.material(_:)](./material%28_%29.md)
+  A path component to animate a material property.
+
 
 ---
 

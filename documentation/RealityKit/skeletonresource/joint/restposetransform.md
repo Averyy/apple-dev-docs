@@ -25,6 +25,8 @@ var restPoseTransform: Transform
 ### Inspecting a joint
 - [var id: String](./id.md)
   The identifier of the joint, automatically derived from the joint name.
+- [let name: String](./name.md)
+  The unique name of the joint. Names should be unique within a skeleton.
 - [let children: [SkeletonResource.Joint]](./children.md)
   The child joints of this joint. All children must have unique names within the same parent. `JointBuilder` preserves the order children are declared in the closure body, so iteration over `children` is deterministic.
 

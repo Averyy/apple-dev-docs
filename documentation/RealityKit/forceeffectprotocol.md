@@ -63,11 +63,18 @@ MyCustomForceClosure.register { event in
 
 ## Topics
 
+### Configuring the force effect
+- [var forceMode: ForceMode](./forceeffectprotocol/forcemode.md)
+  The mode that controls how the physics system interprets the outputs from a user’s custom force computation.
+- [var parameterTypes: PhysicsBodyParameterTypes](./forceeffectprotocol/parametertypes.md)
+  The input types to user’s custom force computation.
 ### Updating effects
 - [func update(parameters: inout ForceEffectParameters)](./forceeffectprotocol/update%28parameters%29.md)
   Defines how the custom force effect computes forces at each physics simulation step.
 - [static func register(((inout ForceEffectEvent<Self>) -> Void)?)](./forceeffectprotocol/register%28_%29-1zt9t.md)
   Registers the custom effect.
+- [static func register(((inout ForceEffectEvent<Self>) -> Void)?)](./forceeffectprotocol/register%28_%29-96fsp.md)
+  Register the codable custom effect. If a handler is specified, the closure is used to update the effect.
 - [struct PhysicsBodyParameterTypes](./physicsbodyparametertypes.md)
   Defines which rigid body inputs are required by a force effect’s update handler.
 - [struct ForceEffectParameters](./forceeffectparameters.md)
@@ -76,11 +83,6 @@ MyCustomForceClosure.register { event in
   A struct that defines the arguments to the custom force effect update closure.
 - [struct UnsafeForceEffectBuffer](./unsafeforceeffectbuffer.md)
   Provides access to physics body parameters from the effect’s update function or event handler.
-### Instance Properties
-- [var forceMode: ForceMode](./forceeffectprotocol/forcemode.md)
-  The mode that controls how the physics system interprets the outputs from a user’s custom force computation.
-- [var parameterTypes: PhysicsBodyParameterTypes](./forceeffectprotocol/parametertypes.md)
-  The input types to user’s custom force computation.
 ### Type Methods
 - [static register(_:)](./forceeffectprotocol/register%28_%29.md)
   Registers the custom effect.

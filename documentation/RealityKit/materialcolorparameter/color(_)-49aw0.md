@@ -19,6 +19,14 @@ A color value in macOS.
 case color(UIColor)
 ```
 
+## See Also
+
+### Selecting color parameters
+- [MaterialColorParameter.color(_:)](./color%28_%29-7gx04.md)
+  A color value in macOS.
+- [MaterialColorParameter.texture(_:)](./texture%28_%29.md)
+  A texture resource.
+
 
 ---
 

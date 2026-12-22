@@ -28,14 +28,13 @@ struct LowLevelBufferSlice
 ### Accessing the buffer region
 - [var buffer: LowLevelBufferResource](./lowlevelbufferslice/buffer.md)
   The buffer this slice references.
+- [var offset: Int](./lowlevelbufferslice/offset.md)
+  The byte offset into `buffer` at which this slice begins.
 - [var size: Int](./lowlevelbufferslice/size.md)
   The size of this slice, in bytes.
 ### Adjusting the offset
 - [func setOffset(Int) throws(LowLevelRenderContextError)](./lowlevelbufferslice/setoffset%28_%29.md)
   Updates the byte offset of this slice.
-### Instance Properties
-- [var offset: Int](./lowlevelbufferslice/offset.md)
-  The byte offset into `buffer` at which this slice begins.
 
 ## Relationships
 

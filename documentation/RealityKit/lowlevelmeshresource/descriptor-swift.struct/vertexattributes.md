@@ -20,6 +20,16 @@ The vertex input attributes.
 var vertexAttributes: [LowLevelMeshResource.Attribute] { get set }
 ```
 
+## See Also
+
+### Describing the buffers
+- [var indexType: MTLIndexType](./indextype.md)
+  The data type of the values stored in the index buffer.
+- [var vertexLayouts: [LowLevelMeshResource.Layout]](./vertexlayouts.md)
+  The vertex buffer layouts.
+- [var vertexBufferCount: Int](./vertexbuffercount.md)
+  The number of buffers this descriptor uses.
+
 
 ---
 

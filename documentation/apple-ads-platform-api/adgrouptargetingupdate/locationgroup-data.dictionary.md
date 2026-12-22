@@ -21,7 +21,9 @@ Applies to Apple Maps campaigns. For creating and managing groups, see [Managing
 
 ```json
 "locationGroup": {
-  "include": ["123456789"]
+  "include": [
+    "123456789"
+  ]
 }
 ```
 

@@ -25,6 +25,8 @@ var geometry: LowLevelMaterialResource.GeometryModifier { get set }
 ### Configuring the shaders
 - [var surface: LowLevelMaterialResource.SurfaceShader](./surface.md)
   The fragment-stage surface shader.
+- [var lighting: LowLevelMaterialResource.LightingFunction](./lighting.md)
+  The lighting evaluation function.
 
 
 ---

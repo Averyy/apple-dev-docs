@@ -2,7 +2,7 @@
 
 **Framework**: StoreKit  
 **Role**: Sample Code  
-**Download**: [OfferingCompletingAndRestoringInAppPurchases.zip](https://docs-assets.developer.apple.com/published/bf990e030bb6/OfferingCompletingAndRestoringInAppPurchases.zip)
+**Download**: [OfferingCompletingAndRestoringInAppPurchases.zip](https://docs-assets.developer.apple.com/published/d2abbaf898d8/OfferingCompletingAndRestoringInAppPurchases.zip)
 
 Fetch, display, purchase, validate, and finish transactions in your app.
 
@@ -12,7 +12,7 @@ Fetch, display, purchase, validate, and finish transactions in your app.
 - Mac Catalyst 16.0+
 - macOS 13.0+
 - tvOS 16.0+
-- Xcode 15.0+
+- Xcode 27.0+
 
 ## Overview
 

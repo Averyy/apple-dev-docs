@@ -2,15 +2,15 @@
 
 **Framework**: MapKit  
 **Role**: Sample Code  
-**Download**: [DisplayingAnIndoorMap.zip](https://docs-assets.developer.apple.com/published/bd14bb210dcb/DisplayingAnIndoorMap.zip)
+**Download**: [DisplayingAnIndoorMap.zip](https://docs-assets.developer.apple.com/published/81c580b3c01b/DisplayingAnIndoorMap.zip)
 
 Use the Indoor Mapping Data Format (IMDF) to show an indoor map with custom overlays and points of interest.
 
 **Availability**:
-- iOS 17.6+
-- iPadOS 17.6+
-- Mac Catalyst 17.6+
-- Xcode 16.0+
+- iOS 17.0+
+- iPadOS 17.0+
+- Mac Catalyst 17.0+
+- Xcode 27.0+
 
 ## Overview
 

@@ -30,6 +30,7 @@ Available when `Value` is `SIMD3<Float>`.
 - [var toValue: simd_quatf?](./tovalue-4wi6r.md)
 - [var toValue: SIMD2<Float>?](./tovalue-6a1uy.md)
 - [var toValue: SIMD4<Float>?](./tovalue-5ki8u.md)
+- [var toValue: BlendShapeWeights?](./tovalue-5zgql.md)
 
 
 ---

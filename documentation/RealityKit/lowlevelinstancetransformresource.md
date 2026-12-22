@@ -45,7 +45,7 @@ Create a `LowLevelInstanceTransformResource` using [`makeInstanceTransformResour
   Replaces all transform data synchronously on the CPU.
 - [func replace(commandBuffer: (any MTLCommandBuffer)?) -> any MTLBuffer](./lowlevelinstancetransformresource/replace%28commandbuffer%29.md)
   Returns a Metal buffer you populate on the GPU with the new transform data.
-### Instance Methods
+### Updating transform data
 - [func update<R, E>((inout MutableSpan<float4x4>) throws(E) -> R) throws(E) -> R](./lowlevelinstancetransformresource/update%28_%29.md)
   Updates the transform data in place synchronously on the CPU.
 

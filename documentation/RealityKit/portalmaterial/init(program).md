@@ -30,6 +30,11 @@ After creating the material, bind its shader inputs by calling [`setParameter(na
 
 - `program`: A compiled portal program. The resulting material shares the program’s compiled shader artifact.
 
+## See Also
+
+### Creating a portal material
+- [init()](./init%28%29.md)
+
 
 ---
 

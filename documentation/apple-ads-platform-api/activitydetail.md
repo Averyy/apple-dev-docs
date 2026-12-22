@@ -57,13 +57,21 @@ The `field` values are API field names on the entity named by the parent recordâ
   "changes": [
     {
       "field": "status",
-      "oldValues": ["PAUSED"],
-      "newValues": ["ENABLED"]
+      "oldValues": [
+        "PAUSED"
+      ],
+      "newValues": [
+        "ENABLED"
+      ]
     },
     {
       "field": "dailyBudget",
-      "oldValues": ["50.00"],
-      "newValues": ["100.00"]
+      "oldValues": [
+        "50.00"
+      ],
+      "newValues": [
+        "100.00"
+      ]
     }
   ]
 }

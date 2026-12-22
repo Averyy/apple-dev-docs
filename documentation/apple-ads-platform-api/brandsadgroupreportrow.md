@@ -164,7 +164,9 @@ The `BrandsAdGroupReportRow` object is the `brands` counterpart to [`AppsAdGroup
     "status": "ENABLED",
     "deleted": false,
     "systemStatus": "RUNNING",
-    "systemStatusReasons": ["PROCESSING"],
+    "systemStatusReasons": [
+      "PROCESSING"
+    ],
     "systemStatusLimitingReasons": [],
     "automatedKeywordsOptIn": false,
     "automatedKeywordsRequired": false,
@@ -184,19 +186,31 @@ The `BrandsAdGroupReportRow` object is the `brands` counterpart to [`AppsAdGroup
     },
     "targeting": {
       "supplyPlacement": {
-        "include": ["MAPS_SEARCH_RESULTS", "MAPS_SEARCH_HOME"]
+        "include": [
+          "MAPS_SEARCH_RESULTS",
+          "MAPS_SEARCH_HOME"
+        ]
       },
       "lifetimeStorefronts": {
-        "include": ["US", "CA"]
+        "include": [
+          "US",
+          "CA"
+        ]
       },
       "supplySource": {
-        "include": ["MAPS"]
+        "include": [
+          "MAPS"
+        ]
       },
       "promotedLocationGroup": {
-        "include": ["555666777"]
+        "include": [
+          "555666777"
+        ]
       },
       "promotedLocation": {
-        "include": ["123456789"]
+        "include": [
+          "123456789"
+        ]
       }
     },
     "deviceClass": "IPHONE",

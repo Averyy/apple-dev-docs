@@ -28,6 +28,12 @@ Reverb that can be set on a [`ReverbComponent`](../reverbcomponent.md).
 
 - `preset`: A reverberation preset.
 
+## See Also
+
+### Using preset reverbs
+- [static let anechoic: Reverb](./anechoic.md)
+  A reverb instance that applies no reverberation to spatial audio sources.
+
 
 ---
 

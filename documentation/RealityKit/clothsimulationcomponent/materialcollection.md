@@ -26,11 +26,11 @@ struct MaterialCollection
   Accesses a body material by name, returning `nil` if the name is absent or the material is not a body material.
 - [subscript(String, ClothColliderMaterial.Type) -> ClothColliderMaterial?](./materialcollection/subscript%28_,_%29-8ncq4.md)
   Accesses a collider material by name, returning `nil` if the name is absent or the material is not a collider material.
+- [subscript(String) -> ClothSimulationComponent.Material?](./materialcollection/subscript%28_%29.md)
+  Accesses the material with the given name, returning `nil` if no material with that name exists.
 ### Removing materials
 - [func remove(name: String)](./materialcollection/remove%28name%29.md)
 ### Subscripts
-- [subscript(String) -> ClothSimulationComponent.Material?](./materialcollection/subscript%28_%29.md)
-  Accesses the material with the given name, returning `nil` if no material with that name exists.
 - [subscript(_:_:)](./materialcollection/subscript%28_,_%29.md)
   Accesses a body material by name, returning `nil` if the name is absent or the material is not a body material.
 

@@ -43,18 +43,20 @@ To access the animated properties of one of the entity’s children, call [`enti
 ### Accessing root motion
 - [var rootMotion: BindTarget](./entitypath/rootmotion.md)
   The root motion bind target for this entity.
-### Instance Properties
+### Animating entity appearance
 - [var billboardBlendFactor: BindTarget](./entitypath/billboardblendfactor.md)
 - [var opacity: BindTarget](./entitypath/opacity.md)
   A bind target for the entity’s opacity.. Requires that the entity has an OpacityComponent
-### Instance Methods
+- [func material(Int) -> BindTarget.MaterialPath](./entitypath/material%28_%29.md)
+  Provides a specified material’s path.
+### Animating blend shapes
 - [func blendShapeWeights() -> BindTarget](./entitypath/blendshapeweights%28%29.md)
   A bind target for the entity’s blend shape weights.
 - [func blendShapeWeightsAtIndex(Int) -> BindTarget](./entitypath/blendshapeweightsatindex%28_%29.md)
 - [func blendShapeWeightsWithID(BlendShapeWeightsData.ID) -> BindTarget](./entitypath/blendshapeweightswithid%28_%29.md)
+### Animating inverse kinematics
 - [func ikSolver(IKComponent.Solver.ID?) -> BindTarget.IkSolverPath](./entitypath/iksolver%28_%29.md)
-- [func material(Int) -> BindTarget.MaterialPath](./entitypath/material%28_%29.md)
-  Provides a specified material’s path.
+### Animating skeletal poses
 - [func skeletalPose(SkeletalPose.ID) -> BindTarget](./entitypath/skeletalpose%28_%29.md)
 
 ## See Also

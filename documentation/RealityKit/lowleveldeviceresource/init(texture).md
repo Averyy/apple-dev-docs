@@ -23,6 +23,14 @@ init(texture: any MTLTexture)
 
 - `texture`: The underlying texture for this memory resource.
 
+## See Also
+
+### Creating a device resource
+- [init(textureDescriptor: MTLTextureDescriptor, iosurface: IOSurfaceRef, plane: Int) throws](./init%28texturedescriptor,iosurface,plane%29.md)
+  Creates a new [`LowLevelDeviceResource`](../lowleveldeviceresource.md) from the specified `IOSurface`.
+- [init(sharedTextureHandle: MTLSharedTextureHandle) throws](./init%28sharedtexturehandle%29.md)
+  Creates a new [`LowLevelDeviceResource`](../lowleveldeviceresource.md) from the specified Metal shared texture handle. Throws if an MTLTexture cannot be created from the specified handle.
+
 
 ---
 

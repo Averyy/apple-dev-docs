@@ -1538,11 +1538,11 @@
     },
     "https://developer.apple.com/documentation/corebluetooth/transferring-data-between-bluetooth-low-energy-devices": {
       "file_path": "documentation/CoreBluetooth/transferring-data-between-bluetooth-low-energy-devices.md",
-      "hash": "8658e2bc71b722e58126b59a29b28e57937e411665ab3e9b8866788cd3f3f426"
+      "hash": "30bfb8fb222847e5690bcd12eb031e5b722b5f62d148cbfcaba462ee5f0711ed"
     },
     "https://developer.apple.com/documentation/corebluetooth/using-core-bluetooth-classic": {
       "file_path": "documentation/CoreBluetooth/using-core-bluetooth-classic.md",
-      "hash": "503cfd1ecf411cf71a166a89c6c56e056049079bbedb79e3cebbcdbfcea9f21b"
+      "hash": "2a6a3ae7f330650250623971640e356d1111be2a88a70f0494a50e710bdff37a"
     },
     "https://developer.apple.com/tutorials/data/documentation/CoreBluetooth.json": {
       "file_path": "documentation/CoreBluetooth/CoreBluetooth.md",
@@ -3082,11 +3082,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/corebluetooth/transferring-data-between-bluetooth-low-energy-devices.json": {
       "file_path": "documentation/CoreBluetooth/transferring-data-between-bluetooth-low-energy-devices.md",
-      "hash": "8658e2bc71b722e58126b59a29b28e57937e411665ab3e9b8866788cd3f3f426"
+      "hash": "30bfb8fb222847e5690bcd12eb031e5b722b5f62d148cbfcaba462ee5f0711ed"
     },
     "https://developer.apple.com/tutorials/data/documentation/corebluetooth/using-core-bluetooth-classic.json": {
       "file_path": "documentation/CoreBluetooth/using-core-bluetooth-classic.md",
-      "hash": "503cfd1ecf411cf71a166a89c6c56e056049079bbedb79e3cebbcdbfcea9f21b"
+      "hash": "2a6a3ae7f330650250623971640e356d1111be2a88a70f0494a50e710bdff37a"
     }
   },
   "metadata": {

@@ -25,6 +25,16 @@ init(named name: String, in library: any MTLLibrary)
 - `name`: The name of the Metal function in the library.
 - `library`: The Metal library that contains the function.
 
+## See Also
+
+### Creating a descriptor
+- [init(named: String, in: any MTLLibrary, constantValues: MTLFunctionConstantValues)](./init%28named,in,constantvalues%29.md)
+  Creates a descriptor referencing the named function in the given library, with the provided function constant values.
+- [init(named: String, in: any MTLLibrary, constantValues: MTLFunctionConstantValues, uniformsSize: Int)](./init%28named,in,constantvalues,uniformssize%29.md)
+  Creates a descriptor for a geometry modifier that accepts a custom uniforms argument buffer.
+- [init<UniformsType>(named: String, in: any MTLLibrary, constantValues: MTLFunctionConstantValues, uniformsType: UniformsType.Type)](./init%28named,in,constantvalues,uniformstype%29.md)
+  Creates a descriptor for a geometry modifier that accepts a custom uniforms argument buffer, deriving the buffer size from `uniformsType`.
+
 
 ---
 

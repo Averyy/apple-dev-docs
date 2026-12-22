@@ -57,7 +57,7 @@ When changing velocities or applying forces or impulses to simulated objects, ap
 
 ```swift
 // Apply impulse to shoot the object up.
-let impulseStrength = 10
+let impulseStrength: Float = 10
 let impulseDirection = SIMD3<Float>(0, 1, 0)
 model.applyLinearImpulse(impulseStrength * impulseDirection, relativeTo: arView.physicsOrigin)
 ```

@@ -24,6 +24,16 @@ var vertexLayouts: [LowLevelMeshResource.Layout] { get set }
 
 You assign a layout to each vertex attribute with [`layoutIndex`](../attribute/layoutindex.md).
 
+## See Also
+
+### Describing the buffers
+- [var indexType: MTLIndexType](./indextype.md)
+  The data type of the values stored in the index buffer.
+- [var vertexAttributes: [LowLevelMeshResource.Attribute]](./vertexattributes.md)
+  The vertex input attributes.
+- [var vertexBufferCount: Int](./vertexbuffercount.md)
+  The number of buffers this descriptor uses.
+
 
 ---
 

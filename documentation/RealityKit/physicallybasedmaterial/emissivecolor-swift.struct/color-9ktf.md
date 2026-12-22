@@ -13,6 +13,11 @@
 var color: NSColor { get set }
 ```
 
+## See Also
+
+### Accessing the color
+- [var color: UIColor](./color-6l8ly.md)
+
 
 ---
 

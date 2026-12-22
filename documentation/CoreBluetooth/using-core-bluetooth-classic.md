@@ -2,15 +2,15 @@
 
 **Framework**: Core Bluetooth  
 **Role**: Sample Code  
-**Download**: [UsingCoreBluetoothClassic.zip](https://docs-assets.developer.apple.com/published/887ceff61b84/UsingCoreBluetoothClassic.zip)
+**Download**: [UsingCoreBluetoothClassic.zip](https://docs-assets.developer.apple.com/published/65ea811969fc/UsingCoreBluetoothClassic.zip)
 
 Discover and communicate with a Bluetooth Classic device by using the Core Bluetooth APIs.
 
 **Availability**:
-- iOS 13.0+
-- iPadOS 13.0+
-- Mac Catalyst 13.0+
-- Xcode 11.0+
+- iOS 17.0+
+- iPadOS 17.0+
+- Mac Catalyst 17.0+
+- Xcode 27.0+
 
 ## Overview
 

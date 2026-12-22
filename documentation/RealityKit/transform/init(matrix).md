@@ -37,6 +37,11 @@ A [`Transform`](../transform.md) component can’t represent every transform tha
   Creates a new transformation using the given values.
 - [init(pitch: Float, yaw: Float, roll: Float)](./init%28pitch,yaw,roll%29.md)
   Creates a new transform from the specified Euler angles.
+- [init(AffineTransform3D)](./init%28_%29.md)
+- [init(projectiveTransform: ProjectiveTransform3D)](./init%28projectivetransform%29-2mch1.md)
+  A convenience initializer for the Transform Component that takes a `ProjectiveTransform3D`
+- [init(projectiveTransform: ProjectiveTransform3DFloat)](./init%28projectivetransform%29-6cp20.md)
+  A convenience initializer for the Transform Component that takes a `ProjectiveTransform3DFloat`
 
 
 ---

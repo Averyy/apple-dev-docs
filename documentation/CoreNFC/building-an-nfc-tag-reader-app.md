@@ -2,15 +2,15 @@
 
 **Framework**: Core NFC  
 **Role**: Sample Code  
-**Download**: [BuildingAnNFCTagReaderApp.zip](https://docs-assets.developer.apple.com/published/14275bb79e91/BuildingAnNFCTagReaderApp.zip)
+**Download**: [BuildingAnNFCTagReaderApp.zip](https://docs-assets.developer.apple.com/published/a16e557b9c12/BuildingAnNFCTagReaderApp.zip)
 
 Read NFC tags with NDEF messages in your app.
 
 **Availability**:
-- iOS 13.0+
-- iPadOS 13.0+
-- Mac Catalyst 13.0+
-- Xcode 11.0+
+- iOS 17.0+
+- iPadOS 17.0+
+- Mac Catalyst 17.0+
+- Xcode 27.0+
 
 ## Overview
 

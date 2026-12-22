@@ -73,6 +73,20 @@ $ cp .build/armv7em-apple-none-macho/release/Application.uf2 /Volumes/RP2350
 
 The RGB LED animates through the color wheel.
 
+## See Also
+
+### Raspberry Pi examples
+- [Blinking an LED on the Raspberry Pi 4B](./rpi4bblinkguide.md)
+  Run a baremetal Swift MMIO program that blinks the Raspberry Pi 4B’s status LED, with no SDK or operating system.
+- [Blinking an LED on the Raspberry Pi 5](./rpi5blinkguide.md)
+  Run a baremetal Swift MMIO program that blinks the Raspberry Pi 5’s status LED, with no SDK or operating system.
+- [Blinking an LED in Morse code on the Raspberry Pi Pico W with the Pico SDK](./rpipicowblinkguide.md)
+  Run a Swift program on a Raspberry Pi Pico W or Pico 2 W that signals “SOS” in Morse code using the Pico SDK’s Wi-Fi chip driver.
+- [Blinking an LED in Morse code on the Raspberry Pi Pico](./rpipicoblinkguide.md)
+  Run a baremetal Swift program on a Raspberry Pi Pico that spells “Hello Swift!” in Morse code on the onboard LED, with no SDK or operating system.
+- [Building Harmony, a Bluetooth speaker and ferrofluid visualizer](./harmonyguide.md)
+  Build and flash Harmony, a Raspberry Pi Pico W firmware in Swift that streams Bluetooth audio and drives a ferrofluid visualizer.
+
 
 ---
 

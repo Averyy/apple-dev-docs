@@ -186,7 +186,7 @@ GET /v1/search/apps?query=AwayFinder&storeFronts=US&storeFronts=GB&storeFronts=C
 - `offset` (int32): Pagination offset for results. Defaults to `0`.
 
   **Default**: `0`
-- `limit` (int32): Maximum number of results to return. Defaults to `20`, capped at the service-side maximum (`MAXLIMIT`).
+- `limit` (int32): Maximum number of results to return. Defaults to `20`. The maximum is `1000`, and larger values return `EXCEEDED_MAX_LIMIT`.
 
   **Default**: `20`
 

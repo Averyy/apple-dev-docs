@@ -39,6 +39,11 @@ struct CollisionOptions
 - [RawRepresentable](../../Swift/rawrepresentable.md)
 - [SetAlgebra](../../Swift/setalgebra.md)
 
+## See Also
+
+### Configuring collision reporting
+- [var collisionOptions: CollisionComponent.CollisionOptions](./collisionoptions-swift.property.md)
+
 
 ---
 

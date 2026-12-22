@@ -31,6 +31,14 @@ enum SpatialVideoMode
 - [Sendable](../../Swift/sendable.md)
 - [SendableMetatype](../../Swift/sendablemetatype.md)
 
+## See Also
+
+### Rendering spatial video
+- [var desiredSpatialVideoMode: VideoPlayerComponent.SpatialVideoMode](./desiredspatialvideomode.md)
+  The viewer’s selected spatial video rendering mode.
+- [var spatialVideoMode: VideoPlayerComponent.SpatialVideoMode](./spatialvideomode-swift.property.md)
+  The currently active spatial video rendering mode.
+
 
 ---
 

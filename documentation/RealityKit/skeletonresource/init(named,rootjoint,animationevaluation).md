@@ -30,6 +30,12 @@ convenience init(named name: String, rootJoint: SkeletonResource.Joint, animatio
 - `rootJoint`: The root joint of the skeleton hierarchy.
 - `animationEvaluation`: Additional animation-related skeletal data to bake into the resource. Defaults to empty.
 
+## See Also
+
+### Creating a skeleton resource
+- [convenience init(from: MeshResource.Skeleton) throws](./init%28from%29.md)
+  Creates a skeleton resource from a mesh resource skeleton.
+
 
 ---
 

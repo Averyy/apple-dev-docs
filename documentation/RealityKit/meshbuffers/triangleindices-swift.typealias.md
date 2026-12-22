@@ -18,6 +18,16 @@
 typealias TriangleIndices = MeshBuffer<UInt32>
 ```
 
+## See Also
+
+### Naming buffer types
+- [MeshBuffers.Positions](./positions-swift.typealias.md)
+- [MeshBuffers.Normals](./normals-swift.typealias.md)
+- [MeshBuffers.Tangents](./tangents-swift.typealias.md)
+- [MeshBuffers.TextureCoordinates](./texturecoordinates-swift.typealias.md)
+- [MeshBuffers.JointInfluences](./jointinfluences-swift.typealias.md)
+- [MeshBuffers.BlendShapeOffsets](./blendshapeoffsets.md)
+
 
 ---
 

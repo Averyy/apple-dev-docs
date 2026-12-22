@@ -24,6 +24,8 @@ struct DirectionalSwitchingResolutions
 
 ### Creating switching resolutions
 - [init(positiveX: Float, negativeX: Float, positiveY: Float, negativeY: Float, positiveZ: Float, negativeZ: Float)](./directionalswitchingresolutions/init%28positivex,negativex,positivey,negativey,positivez,negativez%29.md)
+- [init()](./directionalswitchingresolutions/init%28%29.md)
+  Creates an empty `DirectionalSwitchingResolutions` for the base level.
 ### Setting axis resolutions
 - [var positiveX: Float](./directionalswitchingresolutions/positivex.md)
 - [var negativeX: Float](./directionalswitchingresolutions/negativex.md)
@@ -31,9 +33,6 @@ struct DirectionalSwitchingResolutions
 - [var negativeY: Float](./directionalswitchingresolutions/negativey.md)
 - [var positiveZ: Float](./directionalswitchingresolutions/positivez.md)
 - [var negativeZ: Float](./directionalswitchingresolutions/negativez.md)
-### Initializers
-- [init()](./directionalswitchingresolutions/init%28%29.md)
-  Creates an empty `DirectionalSwitchingResolutions` for the base level.
 
 ## See Also
 

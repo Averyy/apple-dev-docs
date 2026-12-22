@@ -24,6 +24,14 @@ static let maxVertexBufferCount: Int
 
 For optimal performance, most apps use one buffer.
 
+## See Also
+
+### Setting capacity limits
+- [var vertexCapacity: Int](./vertexcapacity.md)
+  The maximum number of vertices to allocate space for.
+- [var indexCapacity: Int](./indexcapacity.md)
+  The maximum number of indices to allocate space for.
+
 
 ---
 

@@ -19,6 +19,12 @@ A color for the point light.
 var color: PointLightComponent.Color { get set }
 ```
 
+## See Also
+
+### Setting the color
+- [var color: PointLightComponent.Color](./color-8gecu.md)
+  A color for the point light.
+
 
 ---
 

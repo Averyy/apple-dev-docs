@@ -230,11 +230,11 @@
     },
     "https://developer.apple.com/documentation/cloudkit/ckcontainer/applicationpermissions": {
       "file_path": "documentation/CloudKit/ckcontainer/applicationpermissions.md",
-      "hash": "4db9d8ba50a6b2444a9ef67310c3a90bdc5d92e202abed63279318c91983cd89"
+      "hash": "2a53c60abf08fda03a05a8f4d27b482a52eb1ba6e294e82a7597ebb6b797e751"
     },
     "https://developer.apple.com/documentation/cloudkit/ckcontainer/applicationpermissions/init(rawvalue:)": {
       "file_path": "documentation/CloudKit/ckcontainer/applicationpermissions/init(rawvalue).md",
-      "hash": "0dd3c965c147cf5d26c60ac17cab90bbab39fbd790e56d759ac1bef6720596a4"
+      "hash": "0c76205dd3f205c6b672c45c7c2616e9f9c223dffa4053b809f77041a963a493"
     },
     "https://developer.apple.com/documentation/cloudkit/ckcontainer/applicationpermissions/userdiscoverability": {
       "file_path": "documentation/CloudKit/ckcontainer/applicationpermissions/userdiscoverability.md",
@@ -866,7 +866,7 @@
     },
     "https://developer.apple.com/documentation/cloudkit/ckerror": {
       "file_path": "documentation/CloudKit/ckerror.md",
-      "hash": "b3f531fc76cd179741f7cf7e330f9f9f14f621e4e0b4ff199c9465275529ebaf"
+      "hash": "54f54945817faa027412cd4b994d754dba21916c4a5abb99536fc43edad4848c"
     },
     "https://developer.apple.com/documentation/cloudkit/ckerror/accounttemporarilyunavailable": {
       "file_path": "documentation/CloudKit/ckerror/accounttemporarilyunavailable.md",
@@ -3126,7 +3126,7 @@
     },
     "https://developer.apple.com/documentation/cloudkit/ckshare/participant": {
       "file_path": "documentation/CloudKit/ckshare/participant.md",
-      "hash": "6334ecfe0b449fd1fe216483e5526ede97d33de57918ef95eee495ae9a0f753f"
+      "hash": "d47546ed50e33b3a9b70dbd5b8396de56cd11128ee3e8aa74a105b6dfde7ece6"
     },
     "https://developer.apple.com/documentation/cloudkit/ckshare/participant/acceptancestatus-swift.property": {
       "file_path": "documentation/CloudKit/ckshare/participant/acceptancestatus-swift.property.md",
@@ -3166,19 +3166,19 @@
     },
     "https://developer.apple.com/documentation/cloudkit/ckshare/participant/permission-swift.property": {
       "file_path": "documentation/CloudKit/ckshare/participant/permission-swift.property.md",
-      "hash": "18e0fb5041a88bdcb105fb56923ad9a9dab994ffd7476dcf490a4250821c7bc3"
+      "hash": "8480e5c1fa3e442d2b3db01ea9add88d5480442e0aa943695098b2350b870b13"
     },
     "https://developer.apple.com/documentation/cloudkit/ckshare/participant/permission-swift.typealias": {
       "file_path": "documentation/CloudKit/ckshare/participant/permission-swift.typealias.md",
-      "hash": "a1a34cd9cf10f07fb74d8cd54cfb1ed9c525418fc9d95e3fcb4c7c95a371eeba"
+      "hash": "4949420289a01313a71159ca62214f72a140a5a8f88c7fc02398a65e53570e89"
     },
     "https://developer.apple.com/documentation/cloudkit/ckshare/participant/role-swift.property": {
       "file_path": "documentation/CloudKit/ckshare/participant/role-swift.property.md",
-      "hash": "a00eb7f6ea2e9d67d0ee1ad0bed5c42383dfcaaf53dd167711bb7c1d7c3dd1be"
+      "hash": "ea68f20b9d30fe1634a6b38c564c63f5ea962a587672cca9538b386480b01e5d"
     },
     "https://developer.apple.com/documentation/cloudkit/ckshare/participant/role-swift.typealias": {
       "file_path": "documentation/CloudKit/ckshare/participant/role-swift.typealias.md",
-      "hash": "2a55100cab13d805f49c078513695388c8339041a7df5995200c7be6aa909d97"
+      "hash": "1286c2809ead8ce71b68bb64594fcb28e625eb9c80357844564e9b3c1d1b5eab"
     },
     "https://developer.apple.com/documentation/cloudkit/ckshare/participant/useridentity": {
       "file_path": "documentation/CloudKit/ckshare/participant/useridentity.md",
@@ -3210,7 +3210,7 @@
     },
     "https://developer.apple.com/documentation/cloudkit/ckshare/participantpermission": {
       "file_path": "documentation/CloudKit/ckshare/participantpermission.md",
-      "hash": "f3e0925583fe5d463430b807917928f9cc277f02ef45481e291c84dc84860e6b"
+      "hash": "51da8447ab02769af463501212699b45fd938ff0b4bc50a358e88b0c59f4595c"
     },
     "https://developer.apple.com/documentation/cloudkit/ckshare/participantpermission/init(rawvalue:)": {
       "file_path": "documentation/CloudKit/ckshare/participantpermission/init(rawvalue).md",
@@ -3234,7 +3234,7 @@
     },
     "https://developer.apple.com/documentation/cloudkit/ckshare/participantrole": {
       "file_path": "documentation/CloudKit/ckshare/participantrole.md",
-      "hash": "297171c677c3be243fae7c583fbf2d4ab60fd1666cfe5c1e10e08aa8b7741db7"
+      "hash": "d90f94fecb9de5709cb71b51364bd9329592db2f0d06cca7e9bd46cde7182b36"
     },
     "https://developer.apple.com/documentation/cloudkit/ckshare/participantrole/administrator": {
       "file_path": "documentation/CloudKit/ckshare/participantrole/administrator.md",
@@ -5172,10 +5172,6 @@
       "file_path": "documentation/CloudKit/obtaining-an-api-token-for-an-icloud-container.md",
       "hash": "0c51f8e3a79edfab017ee8b0aab0a874b77f157177905435bb0dcefbb6c97bd3"
     },
-    "https://developer.apple.com/documentation/cloudkit/participant-deprecated-symbols": {
-      "file_path": "documentation/CloudKit/participant-deprecated-symbols.md",
-      "hash": "dac4d1d74e145fcfa1ceba08ee4bc0a659a8fee4c816db26f9686a3ce6f70618"
-    },
     "https://developer.apple.com/documentation/cloudkit/providing-user-access-to-cloudkit-data": {
       "file_path": "documentation/CloudKit/providing-user-access-to-cloudkit-data.md",
       "hash": "23062b840aee043f6571ea566c74949e8a6e160ef0ebde25713fb3dcb6920cf1"
@@ -5430,11 +5426,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/cloudkit/ckcontainer/applicationpermissions.json": {
       "file_path": "documentation/CloudKit/ckcontainer/applicationpermissions.md",
-      "hash": "4db9d8ba50a6b2444a9ef67310c3a90bdc5d92e202abed63279318c91983cd89"
+      "hash": "2a53c60abf08fda03a05a8f4d27b482a52eb1ba6e294e82a7597ebb6b797e751"
     },
     "https://developer.apple.com/tutorials/data/documentation/cloudkit/ckcontainer/applicationpermissions/init(rawvalue:).json": {
       "file_path": "documentation/CloudKit/ckcontainer/applicationpermissions/init(rawvalue).md",
-      "hash": "0dd3c965c147cf5d26c60ac17cab90bbab39fbd790e56d759ac1bef6720596a4"
+      "hash": "0c76205dd3f205c6b672c45c7c2616e9f9c223dffa4053b809f77041a963a493"
     },
     "https://developer.apple.com/tutorials/data/documentation/cloudkit/ckcontainer/applicationpermissions/userdiscoverability.json": {
       "file_path": "documentation/CloudKit/ckcontainer/applicationpermissions/userdiscoverability.md",
@@ -6066,7 +6062,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/cloudkit/ckerror.json": {
       "file_path": "documentation/CloudKit/ckerror.md",
-      "hash": "b3f531fc76cd179741f7cf7e330f9f9f14f621e4e0b4ff199c9465275529ebaf"
+      "hash": "54f54945817faa027412cd4b994d754dba21916c4a5abb99536fc43edad4848c"
     },
     "https://developer.apple.com/tutorials/data/documentation/cloudkit/ckerror/accounttemporarilyunavailable.json": {
       "file_path": "documentation/CloudKit/ckerror/accounttemporarilyunavailable.md",
@@ -8326,7 +8322,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/cloudkit/ckshare/participant.json": {
       "file_path": "documentation/CloudKit/ckshare/participant.md",
-      "hash": "6334ecfe0b449fd1fe216483e5526ede97d33de57918ef95eee495ae9a0f753f"
+      "hash": "d47546ed50e33b3a9b70dbd5b8396de56cd11128ee3e8aa74a105b6dfde7ece6"
     },
     "https://developer.apple.com/tutorials/data/documentation/cloudkit/ckshare/participant/acceptancestatus-swift.property.json": {
       "file_path": "documentation/CloudKit/ckshare/participant/acceptancestatus-swift.property.md",
@@ -8366,19 +8362,19 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/cloudkit/ckshare/participant/permission-swift.property.json": {
       "file_path": "documentation/CloudKit/ckshare/participant/permission-swift.property.md",
-      "hash": "18e0fb5041a88bdcb105fb56923ad9a9dab994ffd7476dcf490a4250821c7bc3"
+      "hash": "8480e5c1fa3e442d2b3db01ea9add88d5480442e0aa943695098b2350b870b13"
     },
     "https://developer.apple.com/tutorials/data/documentation/cloudkit/ckshare/participant/permission-swift.typealias.json": {
       "file_path": "documentation/CloudKit/ckshare/participant/permission-swift.typealias.md",
-      "hash": "a1a34cd9cf10f07fb74d8cd54cfb1ed9c525418fc9d95e3fcb4c7c95a371eeba"
+      "hash": "4949420289a01313a71159ca62214f72a140a5a8f88c7fc02398a65e53570e89"
     },
     "https://developer.apple.com/tutorials/data/documentation/cloudkit/ckshare/participant/role-swift.property.json": {
       "file_path": "documentation/CloudKit/ckshare/participant/role-swift.property.md",
-      "hash": "a00eb7f6ea2e9d67d0ee1ad0bed5c42383dfcaaf53dd167711bb7c1d7c3dd1be"
+      "hash": "ea68f20b9d30fe1634a6b38c564c63f5ea962a587672cca9538b386480b01e5d"
     },
     "https://developer.apple.com/tutorials/data/documentation/cloudkit/ckshare/participant/role-swift.typealias.json": {
       "file_path": "documentation/CloudKit/ckshare/participant/role-swift.typealias.md",
-      "hash": "2a55100cab13d805f49c078513695388c8339041a7df5995200c7be6aa909d97"
+      "hash": "1286c2809ead8ce71b68bb64594fcb28e625eb9c80357844564e9b3c1d1b5eab"
     },
     "https://developer.apple.com/tutorials/data/documentation/cloudkit/ckshare/participant/useridentity.json": {
       "file_path": "documentation/CloudKit/ckshare/participant/useridentity.md",
@@ -8410,7 +8406,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/cloudkit/ckshare/participantpermission.json": {
       "file_path": "documentation/CloudKit/ckshare/participantpermission.md",
-      "hash": "f3e0925583fe5d463430b807917928f9cc277f02ef45481e291c84dc84860e6b"
+      "hash": "51da8447ab02769af463501212699b45fd938ff0b4bc50a358e88b0c59f4595c"
     },
     "https://developer.apple.com/tutorials/data/documentation/cloudkit/ckshare/participantpermission/init(rawvalue:).json": {
       "file_path": "documentation/CloudKit/ckshare/participantpermission/init(rawvalue).md",
@@ -8434,7 +8430,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/cloudkit/ckshare/participantrole.json": {
       "file_path": "documentation/CloudKit/ckshare/participantrole.md",
-      "hash": "297171c677c3be243fae7c583fbf2d4ab60fd1666cfe5c1e10e08aa8b7741db7"
+      "hash": "d90f94fecb9de5709cb71b51364bd9329592db2f0d06cca7e9bd46cde7182b36"
     },
     "https://developer.apple.com/tutorials/data/documentation/cloudkit/ckshare/participantrole/administrator.json": {
       "file_path": "documentation/CloudKit/ckshare/participantrole/administrator.md",
@@ -10372,10 +10368,6 @@
       "file_path": "documentation/CloudKit/obtaining-an-api-token-for-an-icloud-container.md",
       "hash": "0c51f8e3a79edfab017ee8b0aab0a874b77f157177905435bb0dcefbb6c97bd3"
     },
-    "https://developer.apple.com/tutorials/data/documentation/cloudkit/participant-deprecated-symbols.json": {
-      "file_path": "documentation/CloudKit/participant-deprecated-symbols.md",
-      "hash": "dac4d1d74e145fcfa1ceba08ee4bc0a659a8fee4c816db26f9686a3ce6f70618"
-    },
     "https://developer.apple.com/tutorials/data/documentation/cloudkit/providing-user-access-to-cloudkit-data.json": {
       "file_path": "documentation/CloudKit/providing-user-access-to-cloudkit-data.md",
       "hash": "23062b840aee043f6571ea566c74949e8a6e160ef0ebde25713fb3dcb6920cf1"
@@ -10405,6 +10397,6 @@
     "render": {
       "version": 4
     },
-    "total_pages": 2600
+    "total_pages": 2598
   }
 }

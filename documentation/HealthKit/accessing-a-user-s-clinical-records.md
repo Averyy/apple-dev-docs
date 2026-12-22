@@ -2,15 +2,15 @@
 
 **Framework**: HealthKit  
 **Role**: Sample Code  
-**Download**: [AccessingAUsersClinicalRecords.zip](https://docs-assets.developer.apple.com/published/ab45cb934896/AccessingAUsersClinicalRecords.zip)
+**Download**: [AccessingAUsersClinicalRecords.zip](https://docs-assets.developer.apple.com/published/9ea01a357a60/AccessingAUsersClinicalRecords.zip)
 
 Request authorization to query HealthKit for a user’s clinical records and display them in your app.
 
 **Availability**:
-- iOS 12.0+
-- iPadOS 12.0+
-- Mac Catalyst 12.0+
-- Xcode 13.2+
+- iOS 17.0+
+- iPadOS 17.0+
+- Mac Catalyst 17.0+
+- Xcode 27.0+
 
 ## Overview
 

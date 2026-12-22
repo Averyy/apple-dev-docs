@@ -43,7 +43,7 @@ Create a `LowLevelBufferResource` using [`makeBufferResource(descriptor:)`](./lo
   Returns a Metal buffer you populate on the GPU with the new contents of the buffer resource.
 - [func replace<R, E>((inout MutableRawSpan) throws(E) -> R) throws(E) -> R](./lowlevelbufferresource/replace%28_%29.md)
   Replaces the entire contents of the buffer resource synchronously on the CPU.
-### Instance Methods
+### Updating buffer contents
 - [func update<R, E>((inout MutableRawSpan) throws(E) -> R) throws(E) -> R](./lowlevelbufferresource/update%28_%29.md)
   Updates the buffer resource in place synchronously on the CPU.
 

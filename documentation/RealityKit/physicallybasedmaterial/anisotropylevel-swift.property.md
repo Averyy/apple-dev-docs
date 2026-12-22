@@ -53,6 +53,10 @@ if let anisoLevelResource = try? TextureResource.load(named:
 ### Adding anisotropy
 - [var anisotropyAngle: PhysicallyBasedMaterial.AnisotropyAngle](./anisotropyangle-swift.property.md)
   The angle at which the anisotropic direction of the material is oriented, influencing the reflection and appearance of surface highlights.
+- [PhysicallyBasedMaterial.AnisotropyLevel](./anisotropylevel-swift.struct.md)
+  An object that defines the degree to which an entity reflects light to create stretched or oblong highlights.
+- [PhysicallyBasedMaterial.AnisotropyAngle](./anisotropyangle-swift.struct.md)
+  An object used to define a material’s anisotropy angle.
 
 
 ---

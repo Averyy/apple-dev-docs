@@ -42,15 +42,15 @@ let data: Audio.Scattering = [500: 0.3, 1000: 0.4, 4000: 0.5]
 ### Creating a scattering value
 - [static func uniform(Float) -> Audio.Scattering](./scattering/uniform%28_%29.md)
   Creates a scattering data set with the coefficient applied uniformly for every frequency.
+- [init(_:)](./scattering/init%28_%29.md)
+  Creates a scattering data set from a sequence of pairs of center frequency and scattering coefficient.
+- [init(dictionaryLiteral: (Float, Float)...)](./scattering/init%28dictionaryliteral%29.md)
+  Creates a scattering data set from a sequence of pairs of center frequency and scattering coefficient.
+- [static let `default`: Audio.Scattering](./scattering/default.md)
+  The default set of scattering data.
 ### Scaling scattering
 - [func scaled(by: (Float) -> Float) -> Audio.Scattering](./scattering/scaled%28by%29.md)
   Scale the scattering data by a frequency-dependent scalar value between -1 and 1.
-### Initializers
-- [init(_:)](./scattering/init%28_%29.md)
-  Creates a scattering data set from a sequence of pairs of center frequency and scattering coefficient.
-### Type Properties
-- [static let `default`: Audio.Scattering](./scattering/default.md)
-  The default set of scattering data.
 ### Default Implementations
 - [ExpressibleByDictionaryLiteral Implementations](./scattering/expressiblebydictionaryliteral-implementations.md)
 

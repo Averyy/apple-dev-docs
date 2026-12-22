@@ -38,7 +38,7 @@
     },
     "https://developer.apple.com/documentation/declaredagerange/agerangeservice/agerangedeclaration/confirmed": {
       "file_path": "documentation/DeclaredAgeRange/agerangeservice/agerangedeclaration/confirmed.md",
-      "hash": "cfeab81b813ded41ab488f03a73fce7352910ce43412cf5f66ee939848dacb99"
+      "hash": "7802844086cf93653fa4f01f2d1175f5707ab8862f1a8f49ffe1f737f75d75e4"
     },
     "https://developer.apple.com/documentation/declaredagerange/agerangeservice/agerangedeclaration/governmentidchecked": {
       "file_path": "documentation/DeclaredAgeRange/agerangeservice/agerangedeclaration/governmentidchecked.md",
@@ -182,7 +182,7 @@
     },
     "https://developer.apple.com/documentation/declaredagerange/requesting-people-share-their-age-range-with-your-app": {
       "file_path": "documentation/DeclaredAgeRange/requesting-people-share-their-age-range-with-your-app.md",
-      "hash": "ff77411ed9028b6ac0312123b7b00d13f896c3bcb41441644c089fdcd116d718"
+      "hash": "0fa64385a4c8918f911fedcee02984c3e242fe2df8dc9f86936a08b59fd47f42"
     },
     "https://developer.apple.com/documentation/declaredagerange/significantupdateaction": {
       "file_path": "documentation/DeclaredAgeRange/significantupdateaction.md",
@@ -230,7 +230,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/declaredagerange/agerangeservice/agerangedeclaration/confirmed.json": {
       "file_path": "documentation/DeclaredAgeRange/agerangeservice/agerangedeclaration/confirmed.md",
-      "hash": "cfeab81b813ded41ab488f03a73fce7352910ce43412cf5f66ee939848dacb99"
+      "hash": "7802844086cf93653fa4f01f2d1175f5707ab8862f1a8f49ffe1f737f75d75e4"
     },
     "https://developer.apple.com/tutorials/data/documentation/declaredagerange/agerangeservice/agerangedeclaration/governmentidchecked.json": {
       "file_path": "documentation/DeclaredAgeRange/agerangeservice/agerangedeclaration/governmentidchecked.md",
@@ -374,7 +374,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/declaredagerange/requesting-people-share-their-age-range-with-your-app.json": {
       "file_path": "documentation/DeclaredAgeRange/requesting-people-share-their-age-range-with-your-app.md",
-      "hash": "ff77411ed9028b6ac0312123b7b00d13f896c3bcb41441644c089fdcd116d718"
+      "hash": "0fa64385a4c8918f911fedcee02984c3e242fe2df8dc9f86936a08b59fd47f42"
     },
     "https://developer.apple.com/tutorials/data/documentation/declaredagerange/significantupdateaction.json": {
       "file_path": "documentation/DeclaredAgeRange/significantupdateaction.md",

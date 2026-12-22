@@ -24,6 +24,16 @@ static func uniform(_ coefficient: Float) -> Audio.Absorption
 
 - `coefficient`: The absorption coefficient to apply across all frequency bands.
 
+## See Also
+
+### Creating an absorption value
+- [init(_:)](./init%28_%29.md)
+  Creates an absorption data set from a sequence of pairs of center frequency and Sabine absorption coefficient.
+- [init(dictionaryLiteral: (Float, Float)...)](./init%28dictionaryliteral%29.md)
+  Creates an absorption data set from a sequence of pairs of center frequency and Sabine absorption coefficient.
+- [static let `default`: Audio.Absorption](./default.md)
+  The default set of absorption data.
+
 
 ---
 

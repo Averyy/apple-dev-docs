@@ -23,6 +23,8 @@ var library: any MTLLibrary { get set }
 ## See Also
 
 ### Configuring the shader function
+- [var name: String](./name.md)
+  The name of the Metal function in the library.
 - [var constantValues: MTLFunctionConstantValues](./constantvalues.md)
   The constant values to use when creating the function. These correspond to constants defined in your Metal code.
 

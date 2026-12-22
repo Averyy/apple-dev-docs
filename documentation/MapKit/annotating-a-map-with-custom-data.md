@@ -2,7 +2,7 @@
 
 **Framework**: MapKit  
 **Role**: Sample Code  
-**Download**: [AnnotatingAMapWithCustomData.zip](https://docs-assets.developer.apple.com/published/a4bb22946fae/AnnotatingAMapWithCustomData.zip)
+**Download**: [AnnotatingAMapWithCustomData.zip](https://docs-assets.developer.apple.com/published/71038cf976f2/AnnotatingAMapWithCustomData.zip)
 
 Annotate a map with location-specific data using default and customized annotation views and callouts.
 
@@ -10,7 +10,7 @@ Annotate a map with location-specific data using default and customized annotati
 - iOS 18.0+
 - iPadOS 18.0+
 - Mac Catalyst 18.0+
-- Xcode 16.1+
+- Xcode 27.0+
 
 ## Overview
 

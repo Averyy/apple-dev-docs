@@ -32,6 +32,8 @@ Use the [`fade(to:duration:)`](./fade%28to,duration%29.md) method to change the 
 ### Setting the volume
 - [func fade(to: AudioPlaybackController.Decibel, duration: TimeInterval)](./fade%28to,duration%29.md)
   Transitions the gain to the given value over a time interval using a linear curve.
+- [AudioPlaybackController.Decibel](./decibel.md)
+  The unit for measuring intensity of sound on a logarithmic scale.
 
 
 ---

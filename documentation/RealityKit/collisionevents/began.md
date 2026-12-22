@@ -32,7 +32,6 @@ struct Began
   The total impulse in this collision pair obtained by adding up all the individual impulses applied at each contact point.
 - [let position: SIMD3<Float>](./began/position.md)
   A position representing the estimated point of contact.
-### Instance Properties
 - [var contacts: [Contact]](./began/contacts.md)
   All contacts between the collision pair. Empty if all contact information is not requested.
 - [var impulseDirection: SIMD3<Float>](./began/impulsedirection.md)

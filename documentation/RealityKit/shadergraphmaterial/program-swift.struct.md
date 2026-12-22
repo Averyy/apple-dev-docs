@@ -20,13 +20,13 @@ struct Program
 
 ## Topics
 
+### Creating a program
+- [init(descriptor: ShaderGraphMaterial.Program.Descriptor) async throws](./program-swift.struct/init%28descriptor%29.md)
+  Creates a program by compiling the shader node graph in the given descriptor.
 ### Accessing the descriptor
 - [var descriptor: ShaderGraphMaterial.Program.Descriptor](./program-swift.struct/descriptor-swift.property.md)
   The descriptor used to create this program.
 - [ShaderGraphMaterial.Program.Descriptor](./program-swift.struct/descriptor-swift.struct.md)
-### Initializers
-- [init(descriptor: ShaderGraphMaterial.Program.Descriptor) async throws](./program-swift.struct/init%28descriptor%29.md)
-  Creates a program by compiling the shader node graph in the given descriptor.
 
 ## Relationships
 

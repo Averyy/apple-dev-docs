@@ -33,14 +33,13 @@ Entities without a [`RenderLayerComponent`](./renderlayercomponent.md) are treat
   Creates a layer component with a single layer.
 - [init(layers: RenderLayer.Set)](./renderlayercomponent/init%28layers%29.md)
   Creates a layer component with the specified layers.
+- [init(RenderLayer...)](./renderlayercomponent/init%28_%29.md)
+  Creates a layer component with the specified layers.
 ### Accessing render layers
 - [var layers: RenderLayer.Set](./renderlayercomponent/layers.md)
   The layers this entity participates in.
 - [static let defaultLayer: RenderLayerComponent](./renderlayercomponent/defaultlayer.md)
   A render layer component that contains only [`defaultLayer`](./renderlayer/defaultlayer.md).
-### Initializers
-- [init(RenderLayer...)](./renderlayercomponent/init%28_%29.md)
-  Creates a layer component with the specified layers.
 
 ## Relationships
 

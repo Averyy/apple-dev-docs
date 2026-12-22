@@ -2,15 +2,15 @@
 
 **Framework**: SiriKit  
 **Role**: Sample Code  
-**Download**: [IntegratingYourAppWithSiriEventSuggestions.zip](https://docs-assets.developer.apple.com/published/61ff9b4fed64/IntegratingYourAppWithSiriEventSuggestions.zip)
+**Download**: [IntegratingYourAppWithSiriEventSuggestions.zip](https://docs-assets.developer.apple.com/published/626a96b139e9/IntegratingYourAppWithSiriEventSuggestions.zip)
 
 Donate reservations and provide quick access to event details throughout the system.
 
 **Availability**:
-- iOS 14.0+
-- iPadOS 14.0+
-- Mac Catalyst 14.0+
-- Xcode 17.0+
+- iOS 17.0+
+- iPadOS 17.0+
+- Mac Catalyst 17.0+
+- Xcode 27.0+
 
 ## Overview
 
@@ -18,7 +18,7 @@ Donate reservations and provide quick access to event details throughout the sys
 
 ### Configure the Sample Code Project
 
-To build this project, use Xcode 12.0 with the iOS 14.0 SDK. The runtime requirement is iOS 14.0 or later, or macOS 10.16 or later.
+To build this project, use Xcode 27 or later. The runtime requirement is iOS 17 or later, or macOS 14 or later.
 
 ## See Also
 

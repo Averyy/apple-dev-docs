@@ -19,6 +19,14 @@ Accesses the material with the given name, returning `nil` if no material with t
 subscript(name: String) -> ClothSimulationComponent.Material? { get set }
 ```
 
+## See Also
+
+### Accessing materials
+- [subscript(String, ClothBodyMaterial.Type) -> ClothBodyMaterial?](./subscript%28_,_%29-49wu.md)
+  Accesses a body material by name, returning `nil` if the name is absent or the material is not a body material.
+- [subscript(String, ClothColliderMaterial.Type) -> ClothColliderMaterial?](./subscript%28_,_%29-8ncq4.md)
+  Accesses a collider material by name, returning `nil` if the name is absent or the material is not a collider material.
+
 
 ---
 

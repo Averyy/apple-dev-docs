@@ -31,10 +31,10 @@ See [`QueryFilterOperator`](./queryfilteroperator.md) for the full set of suppor
 | `id` | integer | `EQUALS`, `IN` | Yes (default) | The unique identifier for the negative keyword. |
 | `adGroupId` | integer | `EQUALS`, `IN`, `NOT_EQUALS`, `IS_NULL`, `IS_NOT_NULL` | Yes | The ad group this negative keyword belongs to. Null if defined at campaign level. |
 | `campaignId` | integer | `EQUALS` | Yes | The campaign ID. Negative keywords can be defined at campaign or ad group level. |
-| `text` | string | `EQUALS`, `STARTS_WITH` |  | The original advertiser-given keyword text. |
-| `matchType` | string (enum) | `EQUALS`, `IN` |  | Match type for this negative keyword. See [`KeywordMatchType`](./keywordmatchtype.md). |
-| `status` | string (enum) | `EQUALS`, `IN` |  | Whether the negative keyword is active or paused. See [`NegativeKeywordStatus`](./negativekeywordstatus.md). |
-| `deleted` | boolean | `EQUALS` |  | Whether the negative keyword has been deleted. Deleted negative keywords are not returned. |
+| `text` | string | `EQUALS`, `IN`, `STARTS_WITH`, `ENDS_WITH` | Yes | The original advertiser-given keyword text. |
+| `matchType` | string (enum) | `EQUALS`, `IN` | Yes | Match type for this negative keyword. See [`KeywordMatchType`](./keywordmatchtype.md). |
+| `status` | string (enum) | `EQUALS`, `IN` | Yes | Whether the negative keyword is active or paused. See [`NegativeKeywordStatus`](./negativekeywordstatus.md). |
+| `deleted` | boolean | `EQUALS`, `IN` | No | Whether the negative keyword has been deleted. Deleted negative keywords are not returned. |
 
 The request body is a [`QueryRequest`](./queryrequest.md) composed of [`QueryFilter`](./queryfilter.md) conditions and [`QuerySort`](./querysort.md) directives ([`QuerySortOrder`](./querysortorder.md)), controlled by [`QueryPagination`](./querypagination.md).
 
@@ -54,7 +54,10 @@ POST /v1/negative-keywords/query
    {
      "field": "adGroupId",
      "operator": "IN",
-     "value": [555666777, 555666778]
+     "value": [
+       555666777,
+       555666778
+     ]
    }
  ],
  "pagination": {

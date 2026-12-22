@@ -24,6 +24,13 @@ func material(_ index: Int) -> BindTarget.MaterialPath
 
 - `index`: The index of the material.
 
+## See Also
+
+### Animating entity appearance
+- [var billboardBlendFactor: BindTarget](./billboardblendfactor.md)
+- [var opacity: BindTarget](./opacity.md)
+  A bind target for the entity’s opacity.. Requires that the entity has an OpacityComponent
+
 
 ---
 

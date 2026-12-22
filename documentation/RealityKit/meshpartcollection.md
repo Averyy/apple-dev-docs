@@ -34,12 +34,10 @@ struct MeshPartCollection
   Remove all the parts.
 - [func update(MeshResource.Part) -> MeshResource.Part?](./meshpartcollection/update%28_%29.md)
   Update an existing part. The old part is returned.
-### Instance Properties
 - [var count: Int](./meshpartcollection/count.md)
   Number of parts.
 - [var isEmpty: Bool](./meshpartcollection/isempty.md)
   True if there are no parts.
-### Subscripts
 - [subscript(String) -> MeshResource.Part?](./meshpartcollection/subscript%28_%29.md)
   Read a part given its id.
 

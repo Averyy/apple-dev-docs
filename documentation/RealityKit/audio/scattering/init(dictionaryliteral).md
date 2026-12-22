@@ -30,6 +30,16 @@ The values will be interpolated and/or extrapolated to cover the audible frequen
 let data: Audio.Scattering = [500: 0.3, 1000: 0.4, 4000: 0.5]
 ```
 
+## See Also
+
+### Creating a scattering value
+- [static func uniform(Float) -> Audio.Scattering](./uniform%28_%29.md)
+  Creates a scattering data set with the coefficient applied uniformly for every frequency.
+- [init(_:)](./init%28_%29.md)
+  Creates a scattering data set from a sequence of pairs of center frequency and scattering coefficient.
+- [static let `default`: Audio.Scattering](./default.md)
+  The default set of scattering data.
+
 
 ---
 

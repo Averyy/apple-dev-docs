@@ -179,9 +179,6 @@ object SkipKeys
 - `TVRoom` (string): The key to skip the “Where is this Apple TV?” screen.
 
   Available: tvOS 11.4+
-- `UnlockWithWatch` (string): The key to skip the “Unlock with Apple Watch” screen.
-
-  Available: macOS 15+
 - `UpdateCompleted` (string): The key to skip the Software Update Complete pane.
 
   Available: iOS 14+ | iPadOS 14+ | macOS 26.1+

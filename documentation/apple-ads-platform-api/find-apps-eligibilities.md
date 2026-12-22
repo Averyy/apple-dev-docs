@@ -29,6 +29,8 @@ See [`QueryFilterOperator`](./queryfilteroperator.md) for the full set of suppor
 | `countryOrRegion` | string | `EQUALS`, `IN` | Yes | The country or region evaluated |
 | `deviceClass` | string | `EQUALS`, `IN` | Yes | The device class evaluated |
 
+The request must include an `adamId` filter with the `EQUALS` operator. Requests without it, including an empty body, an empty `filters` array, a filter on other fields only, or `adamId` with `IN`, return an error.
+
 See [`EligibilityQueryRequest`](./eligibilityqueryrequest.md) for the full field list. The request body is a [`QueryRequest`](./queryrequest.md)-shaped object composed of [`QueryFilter`](./queryfilter.md) conditions and [`QuerySort`](./querysort.md) directives ([`QuerySortOrder`](./querysortorder.md)), controlled by [`QueryPagination`](./querypagination.md).
 
 ## Request Body
@@ -53,8 +55,6 @@ Each item in `result` is a flat `EligibilityResponse` row for a specific combina
 | `state` | string | Eligibility state: `ELIGIBLE` or `INELIGIBLE` (default `ELIGIBLE`) |
 | `countryOrRegion` | string | The country or region evaluated |
 | `deviceClass` | string | The device class evaluated |
-| `creationTime` | string (ISO 8601) | When this eligibility record was created |
-| `modificationTime` | string (ISO 8601) | When this eligibility record was last modified |
 
 An app that is eligible in some placements and ineligible in others appears as multiple rows, one per combination.
 

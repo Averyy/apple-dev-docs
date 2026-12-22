@@ -37,6 +37,14 @@ A newly created [`LowLevelMeshPart`](../lowlevelmeshpart.md).
 - `windingOrder`: The winding order that identifies front-facing polygons.
 - `bounds`: The model-space bounding volume for this part.
 
+## See Also
+
+### Creating meshes
+- [func makeMeshInstance(meshPart: LowLevelMeshPart, pipeline: LowLevelRenderPipelineState, geometryArguments: LowLevelArgumentTable?, surfaceArguments: LowLevelArgumentTable?, lightingArguments: LowLevelArgumentTable?, transform: simd_float4x4, sortCategory: LowLevelMeshInstance.SortCategory) throws -> LowLevelMeshInstance](./makemeshinstance%28meshpart,pipeline,geometryarguments,surfacearguments,lightingarguments,transform,sortcategory%29.md)
+  Creates a drawable mesh instance pairing a mesh part with a compiled pipeline state and optional per-draw argument tables.
+- [func makeMeshInstanceArray(renderTargets: LowLevelRenderTarget.DescriptorSet, count: Int) throws -> LowLevelMeshInstanceArray](./makemeshinstancearray%28rendertargets,count%29.md)
+  Creates a fixed-capacity ordered collection of mesh instances for the given render targets.
+
 
 ---
 

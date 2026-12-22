@@ -20,6 +20,12 @@ Creates a layout with all fields set to their zero/default values.
 init()
 ```
 
+## See Also
+
+### Creating a layout
+- [init(bufferIndex: Int, bufferOffset: Int, bufferStride: Int, stepFunction: MTLVertexStepFunction, stepRate: Int)](./init%28bufferindex,bufferoffset,bufferstride,stepfunction,steprate%29.md)
+  Creates a layout with the given buffer index, offset, stride, step function, and step rate.
+
 
 ---
 

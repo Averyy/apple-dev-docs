@@ -41,6 +41,14 @@ Available when `Value` is `BlendShapeWeights`.
 - `delay`: An amount of time that elapses before the animation plays.
 - `speed`: A factor that changes the animation’s rate of playback.
 
+## See Also
+
+### Creating an animation
+- [init(frames: [Value], name: String, tweenMode: TweenMode, frameInterval: Float, isAdditive: Bool, bindTarget: BindTarget?, blendLayer: Int32, repeatMode: AnimationRepeatMode, fillMode: AnimationFillMode, trimStart: TimeInterval?, trimEnd: TimeInterval?, trimDuration: TimeInterval?, offset: TimeInterval, delay: TimeInterval, speed: Float)](./init%28frames,name,tweenmode,frameinterval,isadditive,bindtarget,blendlayer,repeatmode,fillmode,trimstart,trimend,trimduration,offset,delay,speed%29.md)
+  Creates an animation with a collection of frames that represent incremental steps in the overall timeline.
+- [init(jointNames: [String], frames: [Value], name: String, tweenMode: TweenMode, frameInterval: Float, isAdditive: Bool, isScaleAnimated: Bool, isRotationAnimated: Bool, isTranslationAnimated: Bool, bindTarget: BindTarget?, blendLayer: Int32, repeatMode: AnimationRepeatMode, fillMode: AnimationFillMode, trimStart: TimeInterval?, trimEnd: TimeInterval?, trimDuration: TimeInterval?, offset: TimeInterval, delay: TimeInterval, speed: Float)](./init%28jointnames,frames,name,tweenmode,frameinterval,isadditive,isscaleanimated,isrotationanimated,istranslationanimated,bindtarget,blendlayer,repeatmode,fillmode,trimstart,trimend,trimduration,offset,delay,speed%29.md)
+  Creates an animation that interpolates between two configurations of the given joints.
+
 
 ---
 

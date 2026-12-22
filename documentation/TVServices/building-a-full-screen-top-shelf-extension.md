@@ -2,13 +2,13 @@
 
 **Framework**: TV Services  
 **Role**: Sample Code  
-**Download**: [BuildingAFullScreenTopShelfExtension.zip](https://docs-assets.developer.apple.com/published/0d8c2394f814/BuildingAFullScreenTopShelfExtension.zip)
+**Download**: [BuildingAFullScreenTopShelfExtension.zip](https://docs-assets.developer.apple.com/published/751a5bfb0822/BuildingAFullScreenTopShelfExtension.zip)
 
 Highlight content from your Apple TV application by building a full screen Top Shelf extension.
 
 **Availability**:
-- tvOS 13.0+
-- Xcode 11.0+
+- tvOS 17.0+
+- Xcode 27.0+
 
 ## Overview
 

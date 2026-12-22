@@ -30,6 +30,12 @@ While it’s valid to replace a LowLevelTexture with an externally-managed textu
 - `deviceResource`: The underlying texture this object should refer to.
 - `commandBuffer`: The [`MTLCommandBuffer`](../../Metal/mtlcommandbuffer.md) you intend to use for texture modifications. RealityKit waits for the command buffer to complete before utilizing the texture for rendering.
 
+## See Also
+
+### Replacing texture contents
+- [func replace(using: any MTLCommandBuffer) -> any MTLTexture](./replace%28using%29.md)
+  Retrieves a Metal texture that your app’s shaders can write to when they run on a GPU.
+
 
 ---
 

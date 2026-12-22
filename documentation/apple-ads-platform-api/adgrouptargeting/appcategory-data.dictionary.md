@@ -21,13 +21,17 @@ The `appCategory` field is one of only two `AdGroupTargeting` dimensions that su
 
 ```json
 "appCategory": {
-  "include": ["100"]
+  "include": [
+    "100"
+  ]
 }
 ```
 
 ```json
 "appCategory": {
-  "exclude": ["100"]
+  "exclude": [
+    "100"
+  ]
 }
 ```
 

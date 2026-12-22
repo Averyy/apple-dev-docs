@@ -164,21 +164,19 @@ The [`TextureResource`](./textureresource.md) retains a reference to the `LowLev
 ### Creating a texture
 - [convenience init(deviceResource: LowLevelDeviceResource, using: (any MTLCommandBuffer)?) throws](./lowleveltexture/init%28deviceresource,using%29.md)
   Creates a low-level texture from an existing [`LowLevelDeviceResource`](./lowleveldeviceresource.md) created and managed by the application.
+- [init(descriptor: LowLevelTexture.Descriptor) throws](./lowleveltexture/init%28descriptor%29.md)
+  Creates a low-level texture from a descriptor.
+### Describing a texture
+- [LowLevelTexture.Descriptor](./lowleveltexture/descriptor-swift.struct.md)
+  An object that you use to configure new `LowLevelTexture` objects.
+- [let descriptor: LowLevelTexture.Descriptor](./lowleveltexture/descriptor-swift.property.md)
+  The descriptor that you use to initialize the `LowLevelTexture`.
+### Reading texture contents
+- [func read() -> any MTLTexture](./lowleveltexture/read%28%29.md)
+  Retrieves the current texture for GPU reading.
 ### Replacing texture contents
 - [func replace(deviceResource: LowLevelDeviceResource, using: (any MTLCommandBuffer)?)](./lowleveltexture/replace%28deviceresource,using%29.md)
   Replaces this object’s underlying texture with an existing [`LowLevelDeviceResource`](./lowleveldeviceresource.md) created and managed by the application.
-### Structures
-- [LowLevelTexture.Descriptor](./lowleveltexture/descriptor-swift.struct.md)
-  An object that you use to configure new `LowLevelTexture` objects.
-### Initializers
-- [init(descriptor: LowLevelTexture.Descriptor) throws](./lowleveltexture/init%28descriptor%29.md)
-  Creates a low-level texture from a descriptor.
-### Instance Properties
-- [let descriptor: LowLevelTexture.Descriptor](./lowleveltexture/descriptor-swift.property.md)
-  The descriptor that you use to initialize the `LowLevelTexture`.
-### Instance Methods
-- [func read() -> any MTLTexture](./lowleveltexture/read%28%29.md)
-  Retrieves the current texture for GPU reading.
 - [func replace(using: any MTLCommandBuffer) -> any MTLTexture](./lowleveltexture/replace%28using%29.md)
   Retrieves a Metal texture that your app’s shaders can write to when they run on a GPU.
 

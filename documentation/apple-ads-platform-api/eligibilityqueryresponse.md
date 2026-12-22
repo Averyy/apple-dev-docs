@@ -33,9 +33,7 @@ To iterate through large result sets, use the `totalCount` and `offset` fields o
       "minAge": 18,
       "state": "ELIGIBLE",
       "countryOrRegion": "US",
-      "deviceClass": "IPHONE",
-      "creationTime": "2026-02-05T08:30:00.000",
-      "modificationTime": "2026-03-05T08:30:00.000"
+      "deviceClass": "IPHONE"
     },
     {
       "adamId": 10738622087,
@@ -44,9 +42,7 @@ To iterate through large result sets, use the `totalCount` and `offset` fields o
       "minAge": 18,
       "state": "INELIGIBLE",
       "countryOrRegion": "BR",
-      "deviceClass": "IPHONE",
-      "creationTime": "2026-02-05T08:30:00.000",
-      "modificationTime": "2026-03-05T08:30:00.000"
+      "deviceClass": "IPHONE"
     }
   ],
   "pagination": {

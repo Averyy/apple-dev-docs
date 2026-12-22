@@ -69,6 +69,18 @@ $ st-flash --reset write .build/armv7em-apple-none-macho/release/Application.bin
 
 The LED strip lights up and slowly animates a color gradient.
 
+## See Also
+
+### STM32 examples
+- [Blinking an LED on the STM32F746G-DISCO](./stm32blinkguide.md)
+  Run a baremetal Swift MMIO program that blinks an LED on the STM32F746G-DISCO board, with no vendor SDKs or external toolchains.
+- [Echoing UART input on the STM32F746G-DISCO](./stm32uartechoguide.md)
+  Run a baremetal Swift program that echoes UART1 input on the STM32F746G-DISCO board, with no vendor SDKs or external toolchains.
+- [Animating a Swift logo on the STM32F746G-DISCO’s LCD](./stm32lcdlogoguide.md)
+  Run a baremetal Swift program that drives the STM32F746G-DISCO’s onboard LCD panel, animating a bouncing Swift logo on a fading background.
+- [Running LVGL on the STM32F746G-DISCO](./stm32lvglguide.md)
+  Run a full graphical Swift firmware on the STM32F746G-DISCO board, driving an LVGL user interface on the onboard LCD with touch input.
+
 
 ---
 

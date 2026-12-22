@@ -20,6 +20,14 @@ The name of the Metal function in the library.
 var name: String { get set }
 ```
 
+## See Also
+
+### Configuring the shader function
+- [var library: any MTLLibrary](./library.md)
+  The Metal library that contains the function.
+- [var constantValues: MTLFunctionConstantValues](./constantvalues.md)
+  The constant values to use when creating the function. These correspond to constants defined in your Metal code.
+
 
 ---
 

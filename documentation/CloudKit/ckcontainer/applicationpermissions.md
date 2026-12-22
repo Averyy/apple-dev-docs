@@ -29,7 +29,7 @@ enum CKApplicationPermissions : NSUInteger;
 
 ### Creating Permissions
 - [init(rawValue: UInt)](./applicationpermissions/init%28rawvalue%29.md)
-  Creates a premission with the specified raw value.
+  Creates a permission with the specified raw value.
 ### Accessing Permissions
 - [static var userDiscoverability: CKContainer.ApplicationPermissions](./applicationpermissions/userdiscoverability.md)
   The user is discoverable using their email address.

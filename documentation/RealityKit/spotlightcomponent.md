@@ -53,6 +53,15 @@ Because this behavior varies by device, verify your scene’s lighting on the ol
 
 ## Topics
 
+### Creating a spotlight
+- [init(color: SpotLightComponent.Color, intensity: Float, innerAngleInDegrees: Float, outerAngleInDegrees: Float, attenuationRadius: Float)](./spotlightcomponent/init%28color,intensity,innerangleindegrees,outerangleindegrees,attenuationradius%29-5lat6.md)
+  Creates a spotlight with the given parameters.
+- [init(color: SpotLightComponent.Color, intensity: Float, innerAngleInDegrees: Float, outerAngleInDegrees: Float, attenuationRadius: Float)](./spotlightcomponent/init%28color,intensity,innerangleindegrees,outerangleindegrees,attenuationradius%29-6hhqb.md)
+  Creates a spotlight with the given parameters.
+- [init(color: SpotLightComponent.Color, intensity: Float, innerAngleInDegrees: Float, outerAngleInDegrees: Float, attenuationRadius: Float, attenuationFalloffExponent: Float)](./spotlightcomponent/init%28color,intensity,innerangleindegrees,outerangleindegrees,attenuationradius,attenuationfalloffexponent%29-9is8b.md)
+  Creates a spotlight with the given parameters.
+- [init(color: SpotLightComponent.Color, intensity: Float, innerAngleInDegrees: Float, outerAngleInDegrees: Float, attenuationRadius: Float, attenuationFalloffExponent: Float)](./spotlightcomponent/init%28color,intensity,innerangleindegrees,outerangleindegrees,attenuationradius,attenuationfalloffexponent%29-f6oe.md)
+  Creates a spotlight with the given parameters.
 ### Configuring the spotlight
 - [var intensity: Float](./spotlightcomponent/intensity.md)
   The intensity of the spotlight measured in lumen.
@@ -64,6 +73,11 @@ Because this behavior varies by device, verify your scene’s lighting on the ol
   The distance from the light source where its intensity reaches zero.
 - [var attenuationFalloffExponent: Float](./spotlightcomponent/attenuationfalloffexponent.md)
   The exponent value for the light’s intensity falloff-transition curve.
+### Setting the color
+- [var color: SpotLightComponent.Color](./spotlightcomponent/color-2o8ve.md)
+  A color for the spotlight.
+- [var color: SpotLightComponent.Color](./spotlightcomponent/color-6enoj.md)
+  A color for the spotlight.
 ### Supporting types
 - [SpotLightComponent.Color](./spotlightcomponent/color-swift.typealias.md)
   A platform-specific type used to define color for a spotlight.
@@ -83,11 +97,6 @@ Because this behavior varies by device, verify your scene’s lighting on the ol
   Creates a spotlight with the given parameters.
 - [init(color:intensity:innerAngleInDegrees:outerAngleInDegrees:attenuationRadius:attenuationFalloffExponent:)](./spotlightcomponent/init%28color,intensity,innerangleindegrees,outerangleindegrees,attenuationradius,attenuationfalloffexponent%29.md)
   Creates a spotlight with the given parameters.
-### Instance Properties
-- [var color: SpotLightComponent.Color](./spotlightcomponent/color-2o8ve.md)
-  A color for the spotlight.
-- [var color: SpotLightComponent.Color](./spotlightcomponent/color-6enoj.md)
-  A color for the spotlight.
 
 ## Relationships
 

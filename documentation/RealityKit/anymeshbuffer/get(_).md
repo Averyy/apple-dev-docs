@@ -24,6 +24,7 @@ func get<Value>(_: Value.Type = Value.self) -> MeshBuffer<Value>?
 - [var elementType: MeshBuffers.ElementType](./elementtype.md)
 - [var id: MeshBuffers.Identifier](./id.md)
 - [var rate: MeshBuffers.Rate](./rate.md)
+- [var count: Int](./count.md)
 
 
 ---

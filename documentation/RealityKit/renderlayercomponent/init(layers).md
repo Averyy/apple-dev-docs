@@ -29,6 +29,8 @@ init(layers: RenderLayer.Set)
 ### Creating a component
 - [init(layer: RenderLayer)](./init%28layer%29.md)
   Creates a layer component with a single layer.
+- [init(RenderLayer...)](./init%28_%29.md)
+  Creates a layer component with the specified layers.
 
 
 ---

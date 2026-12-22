@@ -20,6 +20,13 @@ Creates a collision component.
 init(shapes: [ShapeResource], isStatic: Bool, filter: CollisionFilter = .default)
 ```
 
+## See Also
+
+### Creating the collision component
+- [init(shapes: [ShapeResource], mode: CollisionComponent.Mode, filter: CollisionFilter)](./init%28shapes,mode,filter%29.md)
+  Creates a collision component with the given collision shape, mode, and filter parameters.
+- [init(shapes: [ShapeResource], mode: CollisionComponent.Mode, collisionOptions: CollisionComponent.CollisionOptions, filter: CollisionFilter)](./init%28shapes,mode,collisionoptions,filter%29.md)
+
 
 ---
 

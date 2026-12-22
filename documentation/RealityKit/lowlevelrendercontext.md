@@ -31,6 +31,8 @@ Use a `LowLevelRenderContext` to construct meshes, textures, buffers, argument t
   The Metal device that backs this render context.
 - [var shaderGraph: any LowLevelRenderContextShaderGraph](./lowlevelrendercontext/shadergraph.md)
   The ShaderGraph function creation interface for this render context.
+- [var lighting: any LowLevelRenderContextLighting](./lowlevelrendercontext/lighting.md)
+  The lighting function creation interface for this context.
 ### Creating resources
 - [func makeBufferResource(descriptor: LowLevelBufferResource.Descriptor) throws -> LowLevelBufferResource](./lowlevelrendercontext/makebufferresource%28descriptor%29.md)
   Creates a GPU-managed buffer resource from the given descriptor.
@@ -77,9 +79,6 @@ Use a `LowLevelRenderContext` to construct meshes, textures, buffers, argument t
 ### Synchronizing command buffers
 - [func waitForCommandBuffer(any MTLCommandBuffer)](./lowlevelrendercontext/waitforcommandbuffer%28_%29.md)
   Adds a command buffer that the renderer should wait on before using resources for rendering.
-### Instance Properties
-- [var lighting: any LowLevelRenderContextLighting](./lowlevelrendercontext/lighting.md)
-  The lighting function creation interface for this context.
 ### Instance Methods
 - [func makeGeometryModifier(descriptor:)](./lowlevelrendercontext/makegeometrymodifier%28descriptor%29.md)
   Synchronous variant of [`makeGeometryModifier(descriptor:)`](./lowlevelrendercontext/makegeometrymodifier%28descriptor%29.md). Blocks the current thread until compilation completes.

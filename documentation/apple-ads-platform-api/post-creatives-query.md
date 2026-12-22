@@ -22,11 +22,10 @@ See [`QueryFilterOperator`](./queryfilteroperator.md) for the full set of suppor
 | Field | Type | Operators | Sortable | Description |
 | --- | --- | --- | --- | --- |
 | `id` | integer | `EQUALS`, `IN` | Yes (default) | Primary identifier of the ad creative. |
-| `adAccountId` | integer | `EQUALS` |  | Reference to the ad account. |
-| `name` | string | `EQUALS`, `STARTS_WITH` |  | Name of the ad creative. |
-| `creativeType` | string (enum) | `EQUALS`, `IN` |  | Type of ad creative. See [`CreativeType`](./creativetype.md). |
-| `systemStatus` | string (enum) | `EQUALS`, `IN` |  | System validation status. |
-| `deleted` | boolean | `EQUALS` |  | Whether the ad creative has been deleted. Excluded by default unless explicitly filtered to `true`. |
+| `name` | string | `EQUALS`, `IN`, `STARTS_WITH`, `ENDS_WITH` | Yes | Name of the ad creative. |
+| `creativeType` | string (enum) | `EQUALS`, `NOT_EQUALS`, `IN` | Yes | Type of ad creative. See [`CreativeType`](./creativetype.md). |
+| `systemStatus` | string (enum) | `EQUALS`, `IN` | Yes | System validation status. |
+| `deleted` | boolean | `EQUALS`, `IN` | No | Whether the ad creative has been deleted. Excluded by default unless explicitly filtered to `true`. |
 
 The request body is a [`QueryRequest`](./queryrequest.md) composed of [`QueryFilter`](./queryfilter.md) conditions and [`QuerySort`](./querysort.md) directives ([`QuerySortOrder`](./querysortorder.md)), controlled by [`QueryPagination`](./querypagination.md).
 

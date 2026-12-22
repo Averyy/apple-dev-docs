@@ -42,7 +42,9 @@ Most of these reasons trace back to a payment or compliance issue, such as an ex
 
 ```json
 {
-  "systemStatusReasons": ["PAYMENT_DECLINED"]
+  "systemStatusReasons": [
+    "PAYMENT_DECLINED"
+  ]
 }
 ```
 

@@ -50,7 +50,9 @@ The `AppLocaleDetails` object represents the localized metadata and asset groupi
         }
       ]
     }
-  }
+  },
+  "creationTime": "2025-01-10T08:00:00.000",
+  "modificationTime": "2025-01-12T09:30:00.000"
 }
 ```
 

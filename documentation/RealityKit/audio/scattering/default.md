@@ -20,6 +20,16 @@ The default set of scattering data.
 static let `default`: Audio.Scattering
 ```
 
+## See Also
+
+### Creating a scattering value
+- [static func uniform(Float) -> Audio.Scattering](./uniform%28_%29.md)
+  Creates a scattering data set with the coefficient applied uniformly for every frequency.
+- [init(_:)](./init%28_%29.md)
+  Creates a scattering data set from a sequence of pairs of center frequency and scattering coefficient.
+- [init(dictionaryLiteral: (Float, Float)...)](./init%28dictionaryliteral%29.md)
+  Creates a scattering data set from a sequence of pairs of center frequency and scattering coefficient.
+
 
 ---
 

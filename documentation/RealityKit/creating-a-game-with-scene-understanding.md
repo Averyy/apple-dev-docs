@@ -2,7 +2,7 @@
 
 **Framework**: RealityKit  
 **Role**: Sample Code  
-**Download**: [CreatingAGameWithSceneUnderstanding.zip](https://docs-assets.developer.apple.com/published/268ff3844539/CreatingAGameWithSceneUnderstanding.zip)
+**Download**: [CreatingAGameWithSceneUnderstanding.zip](https://docs-assets.developer.apple.com/published/8667ec475d8e/CreatingAGameWithSceneUnderstanding.zip)
 
 Create AR games and experiences that interact with real-world objects on LiDAR-equipped iOS devices.
 
@@ -10,7 +10,7 @@ Create AR games and experiences that interact with real-world objects on LiDAR-e
 - iOS 15.0+
 - iPadOS 15.0+
 - Mac Catalyst 15.0+
-- Xcode 14.2+
+- Xcode 27.0+
 
 ## Overview
 

@@ -26,16 +26,16 @@ struct CustomMaterialTexture
   Creates a custom texture from a texture resource.
 - [init(MaterialParameters.Texture)](./custommaterialtexture/init%28_%29-71hfh.md)
   Creates a custom texture by copying values from a material parameters texture.
+- [init(TextureResource, MTLTextureSwizzleChannels)](./custommaterialtexture/init%28_,_%29.md)
+  Creates a custom texture from a texture resource.
 ### Accessing texture resources
 - [var resource: TextureResource](./custommaterialtexture/resource.md)
   The texture resource you use to create a custom texture.
+### Configuring texture channels
+- [var swizzle: MTLTextureSwizzleChannels](./custommaterialtexture/swizzle.md)
 ### Initializers
 - [init(_:)](./custommaterialtexture/init%28_%29.md)
   Creates a custom texture from a texture resource.
-- [init(TextureResource, MTLTextureSwizzleChannels)](./custommaterialtexture/init%28_,_%29.md)
-  Creates a custom texture from a texture resource.
-### Instance Properties
-- [var swizzle: MTLTextureSwizzleChannels](./custommaterialtexture/swizzle.md)
 
 ## See Also
 

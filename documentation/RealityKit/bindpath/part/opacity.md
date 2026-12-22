@@ -24,6 +24,15 @@ case opacity
 
 This BindTarget references a Float type
 
+## See Also
+
+### Animating entity appearance
+- [BindPath.Part.billboardBlendFactor](./billboardblendfactor.md)
+- [BindPath.Part.material(_:)](./material%28_%29.md)
+  A path component to animate a material property.
+- [BindPath.Part.materialParameter(_:)](./materialparameter%28_%29.md)
+  A path component to name a material parameter to animate
+
 
 ---
 

@@ -28,6 +28,8 @@ convenience init(positions: [SIMD3<Float>], triangleIndices: [UInt32]) throws
 ## See Also
 
 ### Creating a cloth mesh
+- [convenience init(from: MeshResource) throws](./init%28from%29.md)
+  Creates a cloth mesh resource from a rendering mesh resource.
 - [static func patch(size: SIMD2<Float>, targetEdgeLength: Float) throws -> Self](./patch%28size,targetedgelength%29.md)
   Creates a rectangular patch mesh with a topology suitable for cloth simulation.
 - [static func box(size: SIMD3<Float>, targetEdgeLength: Float) throws -> Self](./box%28size,targetedgelength%29.md)

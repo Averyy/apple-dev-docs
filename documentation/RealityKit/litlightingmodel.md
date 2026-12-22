@@ -22,6 +22,8 @@ struct LitLightingModel
 
 ## Topics
 
+### Creating a lit lighting model
+- [init()](./litlightingmodel/init%28%29.md)
 ### Configuring shading models
 - [var diffuseModel: LitLightingModel.DiffuseModel](./litlightingmodel/diffusemodel-swift.property.md)
   The diffuse algorithm to use.
@@ -40,8 +42,6 @@ struct LitLightingModel
   Whether to account for multiple scattering between microfacets.
 - [var isBentNormalEnabled: Bool](./litlightingmodel/isbentnormalenabled.md)
   Whether to apply bent normal maps to improve ambient occlusion accuracy.
-### Initializers
-- [init()](./litlightingmodel/init%28%29.md)
 
 ## Relationships
 

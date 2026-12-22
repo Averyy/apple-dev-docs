@@ -18,6 +18,12 @@ A tint color applied to the base color.
 var tintColor: UIColor { get set }
 ```
 
+## See Also
+
+### Tinting an unlit material
+- [var tintColor: NSColor](./tintcolor-9v1sw.md)
+  A tint color applied to the base color.
+
 
 ---
 

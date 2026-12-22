@@ -18,6 +18,14 @@
 var count: Int { get }
 ```
 
+## See Also
+
+### Inspecting a mesh buffer
+- [var elementType: MeshBuffers.ElementType](./elementtype.md)
+- [var id: MeshBuffers.Identifier](./id.md)
+- [var rate: MeshBuffers.Rate](./rate.md)
+- [func get<Value>(Value.Type) -> MeshBuffer<Value>?](./get%28_%29.md)
+
 
 ---
 

@@ -35,15 +35,14 @@ Create a `LowLevelMeshPart` using [`makeMeshPart(resource:indexOffset:indexCount
   The winding order of front-facing polygons.
 - [func setIndexRange(indexOffset: Int, indexCount: Int) throws(LowLevelRenderContextError)](./lowlevelmeshpart/setindexrange%28indexoffset,indexcount%29.md)
   Updates the first index and index count for this mesh part.
-### Instance Properties
-- [var bounds: BoundingSphereBox](./lowlevelmeshpart/bounds.md)
-  The bounding volume of this mesh part, in model space.
-- [var indexCount: Int](./lowlevelmeshpart/indexcount.md)
-  The number of indices to use for this part.
-- [var indexOffset: Int](./lowlevelmeshpart/indexoffset.md)
-  The byte offset of the first index.
 - [var resource: LowLevelMeshResource](./lowlevelmeshpart/resource.md)
   The mesh resource whose index and vertex buffers this part draws from.
+- [var indexOffset: Int](./lowlevelmeshpart/indexoffset.md)
+  The byte offset of the first index.
+- [var indexCount: Int](./lowlevelmeshpart/indexcount.md)
+  The number of indices to use for this part.
+- [var bounds: BoundingSphereBox](./lowlevelmeshpart/bounds.md)
+  The bounding volume of this mesh part, in model space.
 
 ## See Also
 

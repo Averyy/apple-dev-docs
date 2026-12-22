@@ -32,7 +32,7 @@ The `DailyBudgetCreate` object is the create-time counterpart to [`DailyBudget`]
 
 ## Properties
 
-- `value` (Money): The daily budget amount as a Money object with `amount` (decimal string) and ISO 4217 `currency` code. See [`Money`](./money.md).
+- `value` (Money): The daily budget amount as a Money object with `amount` (decimal string) and ISO 4217 `currency` code. Both are required, and omitting `currency` returns an error. See [`Money`](./money.md).
 
 ## See Also
 

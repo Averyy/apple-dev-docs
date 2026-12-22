@@ -31,6 +31,10 @@ The frame of reference for this point depends on the reference entity used in th
   The position of the hit.
 - [var distance: Float](./distance.md)
   The distance from the ray origin to the hit, or the convex shape travel distance.
+- [var shapeIndex: Int](./shapeindex.md)
+  The index of the shape that was hit.
+- [var triangleHit: CollisionCastHit.TriangleHit?](./trianglehit-swift.property.md)
+  Information the system provides when a ray touches or intersects a triangle mesh.
 
 
 ---

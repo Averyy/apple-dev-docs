@@ -20,6 +20,11 @@ Creates an empty `DirectionalSwitchingResolutions` for the base level.
 init()
 ```
 
+## See Also
+
+### Creating switching resolutions
+- [init(positiveX: Float, negativeX: Float, positiveY: Float, negativeY: Float, positiveZ: Float, negativeZ: Float)](./init%28positivex,negativex,positivey,negativey,positivez,negativez%29.md)
+
 
 ---
 

@@ -31,6 +31,7 @@ The set of gesture recognizers created to handle the requested gestures.
 
 ### Adding gesture recognizers to entities
 - [func gestureRecognizer(UIGestureRecognizer, shouldRecognizeSimultaneouslyWith: UIGestureRecognizer) -> Bool](./gesturerecognizer%28_,shouldrecognizesimultaneouslywith%29.md)
+- [func gestureRecognizer(UIGestureRecognizer, shouldReceive: UITouch) -> Bool](./gesturerecognizer%28_,shouldreceive%29.md)
 
 
 ---

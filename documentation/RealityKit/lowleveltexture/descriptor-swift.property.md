@@ -21,6 +21,12 @@ The descriptor that you use to initialize the `LowLevelTexture`.
 final let descriptor: LowLevelTexture.Descriptor
 ```
 
+## See Also
+
+### Describing a texture
+- [LowLevelTexture.Descriptor](./descriptor-swift.struct.md)
+  An object that you use to configure new `LowLevelTexture` objects.
+
 
 ---
 

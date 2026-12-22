@@ -46,6 +46,8 @@ If you want to loop an animation, call the resource’s [`repeat(count:)`](./ani
   Creates an animation that repeats the specified number of times.
 - [func `repeat`(duration: TimeInterval) -> AnimationResource](./animationresource/repeat%28duration%29.md)
   Repeats an animation for the specified amount of time.
+- [static func makeActionAnimation<T>(for: T, duration: TimeInterval, name: String, bindTarget: BindTarget?, blendLayer: Int32, repeatMode: AnimationRepeatMode, fillMode: AnimationFillMode, trimStart: TimeInterval?, trimEnd: TimeInterval?, trimDuration: TimeInterval?, offset: TimeInterval, delay: TimeInterval, speed: Float) throws -> AnimationResource](./animationresource/makeactionanimation%28for,duration,name,bindtarget,blendlayer,repeatmode,fillmode,trimstart,trimend,trimduration,offset,delay,speed%29.md)
+  Creates an action animation containing a single event definition from an action.
 ### Inspecting animation information
 - [let name: String?](./animationresource/name.md)
   The name of the animation resource.
@@ -56,9 +58,6 @@ If you want to loop an animation, call the resource’s [`repeat(count:)`](./ani
 ### Associating an animation with an entity
 - [func store(in: Entity)](./animationresource/store%28in%29.md)
   Adds the animation to an entity without playing it.
-### Type Methods
-- [static func makeActionAnimation<T>(for: T, duration: TimeInterval, name: String, bindTarget: BindTarget?, blendLayer: Int32, repeatMode: AnimationRepeatMode, fillMode: AnimationFillMode, trimStart: TimeInterval?, trimEnd: TimeInterval?, trimDuration: TimeInterval?, offset: TimeInterval, delay: TimeInterval, speed: Float) throws -> AnimationResource](./animationresource/makeactionanimation%28for,duration,name,bindtarget,blendlayer,repeatmode,fillmode,trimstart,trimend,trimduration,offset,delay,speed%29.md)
-  Creates an action animation containing a single event definition from an action.
 
 ## Relationships
 

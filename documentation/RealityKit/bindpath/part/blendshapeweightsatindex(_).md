@@ -18,6 +18,13 @@
 case blendShapeWeightsAtIndex(Int = 0)
 ```
 
+## See Also
+
+### Animating blend shapes
+- [BindPath.Part.blendShapeWeights](./blendshapeweights.md)
+  An option the entity’s blend shape weights animate. Requires that the entity has a BlendShapeWeightsComponent. Can be indexed by blend shape index or by blend shape name.  Default is by index 0.
+- [case blendShapeWeightsWithID(BlendShapeWeightsData.ID)](./blendshapeweightswithid%28_%29.md)
+
 
 ---
 

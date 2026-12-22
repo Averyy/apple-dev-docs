@@ -25,6 +25,8 @@ var shaderGraph: any LowLevelRenderContextShaderGraph { get }
 ### Accessing the render context
 - [var device: any MTLDevice](./device.md)
   The Metal device that backs this render context.
+- [var lighting: any LowLevelRenderContextLighting](./lighting.md)
+  The lighting function creation interface for this context.
 
 
 ---

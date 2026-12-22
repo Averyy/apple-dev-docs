@@ -30,6 +30,7 @@ Available when `Value` is `SIMD2<Float>`.
 - [var byValue: simd_quatf?](./byvalue-460jf.md)
 - [var byValue: SIMD3<Float>?](./byvalue-3bp3q.md)
 - [var byValue: SIMD4<Float>?](./byvalue-7zwq3.md)
+- [var byValue: BlendShapeWeights?](./byvalue-2m18u.md)
 
 
 ---

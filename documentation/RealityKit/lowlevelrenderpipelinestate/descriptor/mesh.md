@@ -23,6 +23,8 @@ var mesh: LowLevelMeshResource.Descriptor? { get set }
 ## See Also
 
 ### Configuring the pipeline
+- [var material: LowLevelMaterialResource](./material.md)
+  The compiled material for this pipeline state.
 - [var renderTargets: LowLevelRenderTarget.DescriptorSet](./rendertargets.md)
   The set of render target descriptors this pipeline state is compatible with.
 - [var blending: LowLevelRenderPipelineState.Descriptor.Blending?](./blending-swift.property.md)

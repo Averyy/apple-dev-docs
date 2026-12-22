@@ -40,6 +40,28 @@ For information, see [`clearcoatNormal`](./clearcoatnormal-swift.property.md).
 - [static let textureSemantic: TextureResource.Semantic](./clearcoatnormal-swift.struct/texturesemantic.md)
   The intended use of the object’s texture property.
 
+## See Also
+
+### Describing material properties
+- [PhysicallyBasedMaterial.BaseColor](./basecolor-swift.struct.md)
+  An object that defines an entity’s base color.
+- [PhysicallyBasedMaterial.Roughness](./roughness-swift.struct.md)
+  An object that defines the roughness of an entity’s surface.
+- [PhysicallyBasedMaterial.Metallic](./metallic-swift.struct.md)
+  An object that defines the reflectiveness of an entity.
+- [PhysicallyBasedMaterial.Normal](./normal-swift.struct.md)
+  An object that specifies an entity’s normal map.
+- [PhysicallyBasedMaterial.AmbientOcclusion](./ambientocclusion-swift.struct.md)
+  An object that defines the ambient occlusion of an entity’s surface.
+- [PhysicallyBasedMaterial.Specular](./specular-swift.struct.md)
+  An object that defines the specular highlights of an entity.
+- [PhysicallyBasedMaterial.Clearcoat](./clearcoat-swift.struct.md)
+  An object that defines the intensity of an entity’s clear, shiny coating.
+- [PhysicallyBasedMaterial.ClearcoatRoughness](./clearcoatroughness-swift.struct.md)
+  An object that defines the degree to which an entity’s clear, shiny coating scatters light to create soft highlights.
+- [PhysicallyBasedMaterial.Texture](./texture.md)
+  The texture type to use for materials of this class.
+
 
 ---
 

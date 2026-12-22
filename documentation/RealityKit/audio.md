@@ -36,12 +36,12 @@ enum Audio
   An object that holds a set of absorption data.
 - [struct Scattering](./audio/scattering.md)
   An object that holds a set of scattering data.
-### Type Aliases
+### Measuring and generating audio
 - [typealias Decibel](./audio/decibel.md)
   The unit for measuring intensity of sound on a logarithmic scale.
 - [typealias GeneratorRenderHandler](./audio/generatorrenderhandler.md)
   A handler that generates real-time audio.
-### Enumerations
+### Shaping sound propagation
 - [Audio.Directivity](./audio/directivity.md)
   The radiation pattern of sound emitted from an entity.
 - [Audio.DistanceAttenuation](./audio/distanceattenuation.md)

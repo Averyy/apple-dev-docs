@@ -17,6 +17,12 @@
 typealias TriangleFillMode = MaterialParameterTypes.TriangleFillMode
 ```
 
+## See Also
+
+### Rasterizing triangles
+- [var triangleFillMode: CustomMaterial.TriangleFillMode](./trianglefillmode-swift.property.md)
+  The object that controls how RealityKit draws triangles.
+
 
 ---
 

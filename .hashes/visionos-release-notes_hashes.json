@@ -186,13 +186,13 @@
     }
   },
   "metadata": {
-    "gone_links": [
-      "https://developer.apple.com/documentation/Xcode-Release-Notes/xcode-27_4-release-notes"
-    ],
     "render": {
       "version": 4
     },
     "text_links": {
+      "https://developer.apple.com/tutorials/data/documentation/visionos-release-notes/visionos-27_4-release-notes.json": [
+        "https://developer.apple.com/documentation/Xcode-Release-Notes/xcode-27_4-release-notes"
+      ],
       "https://developer.apple.com/tutorials/data/documentation/visionos-release-notes/visionos-release-notes.json": [
         "https://developer.apple.com/documentation/storekit/automaticproductplaceholdericon/4278999-producticonborder"
       ]

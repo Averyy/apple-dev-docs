@@ -42,8 +42,15 @@ Omitting either required filter returns a 400 error with a `MISSING_REQUIRED_FIL
 
 ### Example
 
+The `fields` entry in the example below.
+
 ```json
 {
+  "fields": [
+    "id",
+    "campaignId",
+    "suggestedDailyBudgetAmount"
+  ],
   "filters": [
     {
       "field": "promotedObjectId",
@@ -83,6 +90,7 @@ Omitting either required filter returns a 400 error with a `MISSING_REQUIRED_FIL
 
 ## Properties
 
+- `fields` ([string]): Names of the response properties to include in each returned object. If omitted, null, or empty, all properties are returned. Some properties are returned by default, whether or not they are listed.
 - `filters` ([RecommendationFilterCondition]): Array of filter conditions. `promotedObjectId` and `promotedObjectType` filters are required on every request. See [`FilterCondition`](./recommendationfiltercondition.md).
 - `sorting` ([RecommendationSorting]): Array of sort specifications. Multiple entries are applied in order (primary sort first). See [`Sorting`](./sorting.md).
 - `pagination` (RecommendationQueryRequestPagination): Pagination parameters controlling offset and page size. Defaults: `offset` 0, `pageSize` 20. See [`QueryRequestPagination`](./recommendationqueryrequestpagination.md).

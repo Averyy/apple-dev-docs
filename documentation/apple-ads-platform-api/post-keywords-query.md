@@ -127,7 +127,10 @@ POST /v1/keywords/query
    {
      "field": "adGroupId",
      "operator": "IN",
-     "value": [555666777, 555666888]
+     "value": [
+       555666777,
+       555666888
+     ]
    }
  ],
  "pagination": {

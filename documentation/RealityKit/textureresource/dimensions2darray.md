@@ -38,6 +38,12 @@ This specifies the width, height, and length of the 2D array texture.
 - [Sendable](../../Swift/sendable.md)
 - [SendableMetatype](../../Swift/sendablemetatype.md)
 
+## See Also
+
+### Creating a 2D array texture resource
+- [static texture2DArray(slices:named:options:)](./texture2darray%28slices,named,options%29.md)
+  Asynchronously creates a 2D texture array by generating it from images.
+
 
 ---
 

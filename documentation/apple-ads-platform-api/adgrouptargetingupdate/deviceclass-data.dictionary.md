@@ -21,7 +21,9 @@ Applies to App Store campaigns. Uses the [`TargetingDataUpdate`](../targetingdat
 
 ```json
 "deviceClass": {
-  "include": ["IPHONE"]
+  "include": [
+    "IPHONE"
+  ]
 }
 ```
 

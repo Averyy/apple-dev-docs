@@ -6,7 +6,7 @@
     },
     "https://developer.apple.com/documentation/metalfx/applying-temporal-antialiasing-and-upscaling-using-metalfx": {
       "file_path": "documentation/MetalFX/applying-temporal-antialiasing-and-upscaling-using-metalfx.md",
-      "hash": "42fd9be8a59efe4d484ed41df5f92e17ef01a6cb249a77ba0fd047ba824957f2"
+      "hash": "63f9673b9bc288715d3a637cb0572a70437959623f269864c0d681ee8d8b073c"
     },
     "https://developer.apple.com/documentation/metalfx/interpolating-frames-with-metalfx": {
       "file_path": "documentation/MetalFX/interpolating-frames-with-metalfx.md",
@@ -1086,7 +1086,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/metalfx/applying-temporal-antialiasing-and-upscaling-using-metalfx.json": {
       "file_path": "documentation/MetalFX/applying-temporal-antialiasing-and-upscaling-using-metalfx.md",
-      "hash": "42fd9be8a59efe4d484ed41df5f92e17ef01a6cb249a77ba0fd047ba824957f2"
+      "hash": "63f9673b9bc288715d3a637cb0572a70437959623f269864c0d681ee8d8b073c"
     },
     "https://developer.apple.com/tutorials/data/documentation/metalfx/interpolating-frames-with-metalfx.json": {
       "file_path": "documentation/MetalFX/interpolating-frames-with-metalfx.md",

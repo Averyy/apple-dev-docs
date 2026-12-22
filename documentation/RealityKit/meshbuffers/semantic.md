@@ -24,6 +24,15 @@ struct Semantic<Element>
 - [Identifiable](../../Swift/identifiable.md)
 - [MeshBufferSemantic](../meshbuffersemantic.md)
 
+## See Also
+
+### Describing buffers
+- [MeshBuffers.Identifier](./identifier.md)
+- [MeshBuffers.ElementType](./elementtype.md)
+  The data type for each element of the buffer.
+- [MeshBuffers.Rate](./rate.md)
+  Defines how elements in the buffer map to features of the mesh.
+
 
 ---
 

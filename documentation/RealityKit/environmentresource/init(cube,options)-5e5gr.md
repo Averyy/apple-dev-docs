@@ -76,6 +76,20 @@ await MainActor.run {
 - `cubeTexture`: A skybox cube texture of type `.cubeType` and `.color` or `.hdrColor` semantics.
 - `options`: A configuration for generating the environment resource.
 
+## See Also
+
+### Loading the resource
+- [convenience init(named: String, in: Bundle?) async throws](./init%28named,in%29.md)
+  Asynchronously loads an environment resource from a bundle.
+- [convenience init(equirectangular: CGImage, withName: String?) async throws](./init%28equirectangular,withname%29-8o2v7.md)
+  Asynchronously generates an environment resource from an equirectangular image.
+- [convenience init(equirectangular: CGImage, withName: String?) throws](./init%28equirectangular,withname%29-8ctgr.md)
+  Synchronously creates an environment resource from an equirectangular image.
+- [convenience init(cube: TextureResource, options: EnvironmentResource.CreateOptions) async throws](./init%28cube,options%29-9j9rn.md)
+  Asynchronously creates an environment resource from a cube texture.
+- [static func load(named: String, in: Bundle?) throws -> EnvironmentResource](./load%28named,in%29.md)
+  Synchronously loads an environment resource from a bundle.
+
 
 ---
 

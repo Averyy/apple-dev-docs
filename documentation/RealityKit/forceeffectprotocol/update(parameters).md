@@ -36,6 +36,8 @@ func update(parameters: inout ForceEffectParameters)
 ### Updating effects
 - [static func register(((inout ForceEffectEvent<Self>) -> Void)?)](./register%28_%29-1zt9t.md)
   Registers the custom effect.
+- [static func register(((inout ForceEffectEvent<Self>) -> Void)?)](./register%28_%29-96fsp.md)
+  Register the codable custom effect. If a handler is specified, the closure is used to update the effect.
 - [struct PhysicsBodyParameterTypes](../physicsbodyparametertypes.md)
   Defines which rigid body inputs are required by a force effect’s update handler.
 - [struct ForceEffectParameters](../forceeffectparameters.md)

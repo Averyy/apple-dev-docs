@@ -23,7 +23,15 @@ See [`QueryFilterOperator`](./queryfilteroperator.md) for the full set of suppor
 
 | Field | Type | Operators | Sortable | Description |
 | --- | --- | --- | --- | --- |
-| `promotedObjectId` | string | `IN` |  | Scope results to a specific brand. The only field supported by `PolicyAssignmentQueryRequest`. |
+| `id` | integer | `EQUALS`, `NOT_EQUALS`, `IN` | Yes | Policy assignment identifier. |
+| `promotedObjectId` | string | `EQUALS`, `NOT_EQUALS`, `IN` | No | Scope results to a specific brand. |
+| `entityId` | string | `EQUALS`, `NOT_EQUALS`, `IN` | Yes | Identifier of the affected entity. |
+| `entityType` | string | `EQUALS`, `NOT_EQUALS`, `IN` | Yes | Type of the affected entity, for example `BUSINESS_BRAND`. |
+| `componentType` | string | `EQUALS`, `NOT_EQUALS`, `IN` | Yes | Type of the entity component that triggered the policy, for example `ENTITY_ASSET`. |
+| `component` | string | `EQUALS`, `NOT_EQUALS`, `IN` | Yes | Identifier of the specific entity component, for example an asset UUID. |
+| `code` | string | `EQUALS`, `NOT_EQUALS`, `IN` | No | Rejection reason code, for example `PERSONAL_INFORMATION`. |
+| `title` | string | `EQUALS`, `NOT_EQUALS`, `LIKE`, `NOT_LIKE` | No | Human-readable title of the rejection reason. |
+| `body` | string | `EQUALS`, `NOT_EQUALS`, `LIKE`, `NOT_LIKE` | No | Detailed explanation of the rejection reason. |
 
 The request body is a [`QueryRequest`](./queryrequest.md)-shaped object composed of [`QueryFilter`](./queryfilter.md) conditions and [`QuerySort`](./querysort.md) directives ([`QuerySortOrder`](./querysortorder.md)), controlled by [`QueryPagination`](./querypagination.md).
 
@@ -33,7 +41,7 @@ The request body is a [`QueryRequest`](./queryrequest.md)-shaped object composed
 
 | Field | Type | Required | Description |
 | --- | --- | --- | --- |
-| `filters` | array | No | Array of filter conditions. Supported field: `promotedObjectId`. |
+| `filters` | array | No | Array of filter conditions. See Filterable Fields. |
 | `sorting` | array | No | Array of sort directives. Each entry specifies a `field` and `order` (`ASC` or `DESC`). |
 | `pagination` | object | No | Pagination object with `pageSize` (default: 20), `offset` (default: 0), and optional `fetchTotalCount` (boolean). When `fetchTotalCount` is `true`, the response includes the total count of matching records. |
 

@@ -110,6 +110,18 @@ For completely baremetal development without any SDK, see [Using Embedded Swift 
 
 Remember that Embedded Swift is designed to have minimal impact on the overall system architecture, allowing you to start with small Swift components and gradually expand your Swift codebase as you become more comfortable with the language in embedded contexts.
 
+## See Also
+
+### SDK support
+- [Bringing Embedded Swift to a new platform](./portingtonewplatforms.md)
+  Implement the small set of runtime entry points that Embedded Swift expects from any platform, hosted or baremetal.
+- [Using Embedded Swift in baremetal mode](./baremetal.md)
+  Program without an SDK for maximum control and minimal size.
+- [Integrating with the Raspberry Pi Pico SDK](./integratewithpico.md)
+  Set up a project that can seamlessly use C APIs from the Pico SDK.
+- [Integrating with the Zephyr RTOS SDK](./integratewithzephyr.md)
+  Integrate Swift with Zephyr RTOS for embedded systems development.
+
 
 ---
 

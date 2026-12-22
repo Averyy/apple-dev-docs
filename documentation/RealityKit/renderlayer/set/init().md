@@ -20,6 +20,12 @@ Creates an empty set of render layers.
 init()
 ```
 
+## See Also
+
+### Creating a set
+- [init<S>(S)](./init%28_%29.md)
+  Creates a set of render layers from a sequence.
+
 
 ---
 

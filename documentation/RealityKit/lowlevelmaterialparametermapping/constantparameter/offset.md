@@ -20,6 +20,12 @@ The byte offset of this constant within its buffer slot.
 var offset: Int { get set }
 ```
 
+## See Also
+
+### Locating the constant
+- [var name: String](./name.md)
+  The name of the constant as declared in the Metal shader.
+
 
 ---
 

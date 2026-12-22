@@ -25,7 +25,10 @@ The `QueryFilter` defines one filter condition in a `QueryRequest.filters` array
 {
   "field": "name",
   "operator": "CONTAINS_ANY",
-  "value": ["AwayFinder", "AwayFinder Promo"],
+  "value": [
+    "AwayFinder",
+    "AwayFinder Promo"
+  ],
   "ignoreCase": true
 }
 ```

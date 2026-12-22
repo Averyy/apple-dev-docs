@@ -49,14 +49,13 @@ For more information on creating custom materials and writing shader functions, 
 ### Creating surface shader objects
 - [init(named: String, in: any MTLLibrary)](./surfaceshader/init%28named,in%29.md)
   Creates a surface shader object from a named function in a Metal library.
+- [init(named: String, in: any MTLLibrary, constantValues: MTLFunctionConstantValues)](./surfaceshader/init%28named,in,constantvalues%29.md)
+  Creates a surface shader with the specified function constant values.
 ### Accessing surface shader properties
 - [var name: String](./surfaceshader/name.md)
   The name of the surface shader function.
 - [var library: any MTLLibrary](./surfaceshader/library.md)
   The Metal library that contains this surface shader function.
-### Initializers
-- [init(named: String, in: any MTLLibrary, constantValues: MTLFunctionConstantValues)](./surfaceshader/init%28named,in,constantvalues%29.md)
-  Creates a surface shader with the specified function constant values.
 
 ## Relationships
 

@@ -30,6 +30,7 @@ Available when `Value` is `SIMD3<Float>`.
 - [var fromValue: simd_quatf?](./fromvalue-12wzs.md)
 - [var fromValue: SIMD2<Float>?](./fromvalue-5kx2b.md)
 - [var fromValue: SIMD4<Float>?](./fromvalue-5ckq7.md)
+- [var fromValue: BlendShapeWeights?](./fromvalue-66cs6.md)
 
 
 ---

@@ -31,6 +31,8 @@ var isAdditive: Bool { get set }
   The order in which the framework composites the animation.
 - [var jointNames: [String]](./jointnames.md)
   Joint names that define the joints in the skeletal pose.
+- [var weightNames: [String]](./weightnames.md)
+  Weight names that define the weights for the blend shape.
 - [var isScaleAnimated: Bool](./isscaleanimated.md)
   A Boolean value that indicates whether that animation interpolates changes to the target’s size.
 - [var isRotationAnimated: Bool](./isrotationanimated.md)

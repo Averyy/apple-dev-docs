@@ -20,6 +20,12 @@ Allow the engine to determine the optimal number of shadow cascades to use – d
 static var automatic: DirectionalLightComponent.Shadow.Cascades { get }
 ```
 
+## See Also
+
+### Creating cascades
+- [static func fixed(Int, bias: Float) -> DirectionalLightComponent.Shadow.Cascades](./fixed%28_,bias%29.md)
+  Specify a fixed number of shadow cascades to use.
+
 
 ---
 

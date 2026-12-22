@@ -36,6 +36,18 @@ The `descriptor` must match the `argumentTableDescriptor` of the corresponding m
 - `buffers`: The buffer slices to bind, in slot order.
 - `textures`: The texture resources to bind, in slot order.
 
+## See Also
+
+### Creating resources
+- [func makeBufferResource(descriptor: LowLevelBufferResource.Descriptor) throws -> LowLevelBufferResource](./makebufferresource%28descriptor%29.md)
+  Creates a GPU-managed buffer resource from the given descriptor.
+- [func makeTextureResource(descriptor: LowLevelTextureResource.Descriptor) throws -> LowLevelTextureResource](./maketextureresource%28descriptor%29.md)
+  Creates a texture resource from the given descriptor.
+- [func makeMeshResource(descriptor: LowLevelMeshResource.Descriptor) throws -> LowLevelMeshResource](./makemeshresource%28descriptor%29.md)
+  Creates a mesh resource from the given descriptor.
+- [func makeInstanceTransformResource(instanceCapacity: Int) throws -> LowLevelInstanceTransformResource](./makeinstancetransformresource%28instancecapacity%29.md)
+  Creates a transform buffer resource for GPU instancing.
+
 
 ---
 

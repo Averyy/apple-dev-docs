@@ -31,11 +31,11 @@ struct OffMeshConnection
   The end point of the off-mesh connection.
 - [var isBidirectional: Bool](./offmeshconnection/isbidirectional.md)
   Whether the connection is bidirectional. If false, pathfinds will only allow going from startPoint to endPoint. If true, pathfinds will allow going in both directions.
-### Instance Properties
-- [var label: String](./offmeshconnection/label.md)
-  The label on the connection for other systems to know what type of movement should occur here.
+### Configuring the connection
 - [var radius: Float](./offmeshconnection/radius.md)
   The distance to the connection that counts as being close enough to use it.
+- [var label: String](./offmeshconnection/label.md)
+  The label on the connection for other systems to know what type of movement should occur here.
 
 ## See Also
 

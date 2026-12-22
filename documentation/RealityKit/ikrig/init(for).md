@@ -24,6 +24,12 @@ init(for skeleton: MeshResource.Skeleton) throws
 
 - `skeleton`: The rig skeleton.
 
+## See Also
+
+### Creating a rig
+- [init(named: String, rootJoint: SkeletonResource.Joint) throws](./init%28named,rootjoint%29.md)
+  Creates an IK rig from a joint hierarchy.
+
 
 ---
 

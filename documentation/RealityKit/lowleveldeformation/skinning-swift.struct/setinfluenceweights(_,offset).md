@@ -40,6 +40,8 @@ The buffer must contain `influencesPerVertex × vertexCount` Float values.
   Sets the buffer containing inverse bind-pose matrices.
 - [func replaceInfluenceJointIndices<R>((inout MutableRawSpan) -> R) throws -> R](./replaceinfluencejointindices%28_%29.md)
   Fills the influence joint index buffer using the given closure.    /// After the closure returns, the framework validates every index. An out-of-range index causes a throw.
+- [var geometryBindTransform: simd_float4x4](./geometrybindtransform.md)
+  The geometry bind transform applied to vertex positions before the joint skinning math.
 
 
 ---

@@ -42,6 +42,8 @@ The value is `0` if the texture isn’t a 3D texture.
   The number of mipmaps for the texture.
 - [var semantic: TextureResource.Semantic?](./semantic-swift.property.md)
   The intended usage of the texture resource.
+- [TextureResource.Semantic](./semantic-swift.enum.md)
+  An object for specifying the intended use of a texture.
 
 
 ---

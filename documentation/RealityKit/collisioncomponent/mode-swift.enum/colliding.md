@@ -24,6 +24,14 @@ case colliding
 
 Enabling this flag allows collision objects to interact with dynamic rigid bodies without requiring an extra physicsBody component.
 
+## See Also
+
+### Collision modes
+- [CollisionComponent.Mode.default](./default.md)
+  A default collision object.
+- [CollisionComponent.Mode.trigger](./trigger.md)
+  A trigger collision object.
+
 
 ---
 

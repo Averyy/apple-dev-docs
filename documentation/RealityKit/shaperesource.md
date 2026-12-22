@@ -41,27 +41,28 @@ A representation of a shape.
 ### Generating capsules
 - [static func generateCapsule(height: Float, radius: Float) -> ShapeResource](./shaperesource/generatecapsule%28height,radius%29.md)
   Creates a capsule shape with the specified height and radius.
+### Generating static meshes
+- [static generateStaticMesh(from:)](./shaperesource/generatestaticmesh%28from%29.md)
+  Creates a static collision mesh from a mesh resource.
+- [static func generateStaticMesh(positions: [SIMD3<Float>], faceIndices: [UInt16]) async throws -> ShapeResource](./shaperesource/generatestaticmesh%28positions,faceindices%29.md)
+  Creates a static collision mesh from an array of vertex positions and face indices.
 ### Generating convex shapes
 - [static func generateConvex(from: [SIMD3<Float>]) -> ShapeResource](./shaperesource/generateconvex%28from%29-6q0wj.md)
   Creates a convex shape from the given points.
 - [static func generateConvex(from: MeshResource) -> ShapeResource](./shaperesource/generateconvex%28from%29-53jm9.md)
   Creates a convex shape from the given mesh.
+### Getting a bounding box
+- [var bounds: BoundingBox](./shaperesource/bounds.md)
+  Axis aligned bounding box in world space.
 ### Operators
 - [static func == (ShapeResource, ShapeResource) -> Bool](./shaperesource/eqeq%28_,_%29.md)
   Indicates whether two shapes are equal.
-### Instance Properties
-- [var bounds: BoundingBox](./shaperesource/bounds.md)
-  Axis aligned bounding box in world space.
 ### Instance Methods
 - [func hash(into: inout Hasher)](./shaperesource/hash%28into%29.md)
   Hashes the essential components of the shape by feeding them into the given hash function.
 ### Type Methods
 - [static generateConvex(from:)](./shaperesource/generateconvex%28from%29.md)
   Creates a convex shape from the given mesh.
-- [static generateStaticMesh(from:)](./shaperesource/generatestaticmesh%28from%29.md)
-  Creates a static collision mesh from a mesh resource.
-- [static func generateStaticMesh(positions: [SIMD3<Float>], faceIndices: [UInt16]) async throws -> ShapeResource](./shaperesource/generatestaticmesh%28positions,faceindices%29.md)
-  Creates a static collision mesh from an array of vertex positions and face indices.
 
 ## Relationships
 

@@ -51,6 +51,8 @@ Create a `GeometryModifier` by calling [`makeGeometryModifier(descriptor:)`](../
   A compiled Metal function that implements the surface shader function.
 - [var geometry: LowLevelMaterialResource.GeometryModifier](./geometry.md)
   The compiled vertex-stage geometry modifier.
+- [var lighting: LowLevelMaterialResource.LightingFunction](./lighting.md)
+  The compiled lighting evaluation function.
 - [LowLevelMaterialResource.LightingFunction](./lightingfunction.md)
   A compiled Metal function that evaluates lighting.
 - [LowLevelMaterialResource.Function](./function.md)

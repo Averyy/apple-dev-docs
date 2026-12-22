@@ -30,6 +30,22 @@ Available when `Self` conforms to `Decodable` and `Encodable`.
 @preconcurrency static func register(_ updateHandler: (@MainActor (inout ForceEffectEvent<Self>) -> Void)? = nil)
 ```
 
+## See Also
+
+### Updating effects
+- [func update(parameters: inout ForceEffectParameters)](./update%28parameters%29.md)
+  Defines how the custom force effect computes forces at each physics simulation step.
+- [static func register(((inout ForceEffectEvent<Self>) -> Void)?)](./register%28_%29-1zt9t.md)
+  Registers the custom effect.
+- [struct PhysicsBodyParameterTypes](../physicsbodyparametertypes.md)
+  Defines which rigid body inputs are required by a force effect’s update handler.
+- [struct ForceEffectParameters](../forceeffectparameters.md)
+  The force effect input data to the effect’s update handler or closure.
+- [struct ForceEffectEvent](../forceeffectevent.md)
+  A struct that defines the arguments to the custom force effect update closure.
+- [struct UnsafeForceEffectBuffer](../unsafeforceeffectbuffer.md)
+  Provides access to physics body parameters from the effect’s update function or event handler.
+
 
 ---
 

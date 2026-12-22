@@ -50,6 +50,12 @@ funcConstants.setConstantValue(&yes, type: .bool, index: 0)
 let geom = CustomMaterial.SurfaceShader.init(named: "surfaceShader", in: library, constantValues: constants)
 ```
 
+## See Also
+
+### Creating surface shader objects
+- [init(named: String, in: any MTLLibrary)](./init%28named,in%29.md)
+  Creates a surface shader object from a named function in a Metal library.
+
 
 ---
 

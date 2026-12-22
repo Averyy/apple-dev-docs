@@ -6,7 +6,7 @@
     },
     "https://developer.apple.com/documentation/mapkit/annotating-a-map-with-custom-data": {
       "file_path": "documentation/MapKit/annotating-a-map-with-custom-data.md",
-      "hash": "45583775e54edc4d6a09b22cc2ce2e3c6d5b7c5399c6cbf6d0f29ec9ac78ec4d"
+      "hash": "1c81613d793ba13956e8bd3f37b8a026bae8367260afb1e3987909c0dd4dc4d3"
     },
     "https://developer.apple.com/documentation/mapkit/annotation": {
       "file_path": "documentation/MapKit/annotation.md",
@@ -62,7 +62,7 @@
     },
     "https://developer.apple.com/documentation/mapkit/decluttering-a-map-with-mapkit-annotation-clustering": {
       "file_path": "documentation/MapKit/decluttering-a-map-with-mapkit-annotation-clustering.md",
-      "hash": "64ead9d706acc9a18d64fc68427cf520c86988052d7ab57311b29efad2e4a927"
+      "hash": "16f593c52eb81b75810ba4e548a16cfa395eb468013b65ffa9cd241c1a185dac"
     },
     "https://developer.apple.com/documentation/mapkit/defaultuserannotationcontent": {
       "file_path": "documentation/MapKit/defaultuserannotationcontent.md",
@@ -78,7 +78,7 @@
     },
     "https://developer.apple.com/documentation/mapkit/displaying-an-indoor-map": {
       "file_path": "documentation/MapKit/displaying-an-indoor-map.md",
-      "hash": "14c2d6cabbf7c2e9454f9c832116db9b3f195f3c3ec156e9ed99486b79e57eb9"
+      "hash": "3c80a93e5528c1727d1214a95c7968634e9ebb59b4d773cd5d2fabf2e9fe0343"
     },
     "https://developer.apple.com/documentation/mapkit/displaying-an-updating-path-of-a-user-s-location-history": {
       "file_path": "documentation/MapKit/displaying-an-updating-path-of-a-user-s-location-history.md",
@@ -5186,7 +5186,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkit/annotating-a-map-with-custom-data.json": {
       "file_path": "documentation/MapKit/annotating-a-map-with-custom-data.md",
-      "hash": "45583775e54edc4d6a09b22cc2ce2e3c6d5b7c5399c6cbf6d0f29ec9ac78ec4d"
+      "hash": "1c81613d793ba13956e8bd3f37b8a026bae8367260afb1e3987909c0dd4dc4d3"
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkit/annotation.json": {
       "file_path": "documentation/MapKit/annotation.md",
@@ -5242,7 +5242,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkit/decluttering-a-map-with-mapkit-annotation-clustering.json": {
       "file_path": "documentation/MapKit/decluttering-a-map-with-mapkit-annotation-clustering.md",
-      "hash": "64ead9d706acc9a18d64fc68427cf520c86988052d7ab57311b29efad2e4a927"
+      "hash": "16f593c52eb81b75810ba4e548a16cfa395eb468013b65ffa9cd241c1a185dac"
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkit/defaultuserannotationcontent.json": {
       "file_path": "documentation/MapKit/defaultuserannotationcontent.md",
@@ -5258,7 +5258,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkit/displaying-an-indoor-map.json": {
       "file_path": "documentation/MapKit/displaying-an-indoor-map.md",
-      "hash": "14c2d6cabbf7c2e9454f9c832116db9b3f195f3c3ec156e9ed99486b79e57eb9"
+      "hash": "3c80a93e5528c1727d1214a95c7968634e9ebb59b4d773cd5d2fabf2e9fe0343"
     },
     "https://developer.apple.com/tutorials/data/documentation/mapkit/displaying-an-updating-path-of-a-user-s-location-history.json": {
       "file_path": "documentation/MapKit/displaying-an-updating-path-of-a-user-s-location-history.md",

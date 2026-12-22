@@ -20,6 +20,12 @@ specify your own cadence and read / write options
 init(cadence: MeshDeformerOptions.Cadence, inputSpec: MeshDeformerVertexOptions, outputSpec: MeshDeformerVertexOptions)
 ```
 
+## See Also
+
+### Creating deformer options
+- [init()](./init%28%29.md)
+  defaults to on demand, and reads and writes positions only
+
 
 ---
 

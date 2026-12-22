@@ -43,6 +43,8 @@ Look for one of the events in [`AudioEvents`](./audioevents.md) if you want to b
   The individual gain in decibels of the audio playback controller output.
 - [func fade(to: AudioPlaybackController.Decibel, duration: TimeInterval)](./audioplaybackcontroller/fade%28to,duration%29.md)
   Transitions the gain to the given value over a time interval using a linear curve.
+- [AudioPlaybackController.Decibel](./audioplaybackcontroller/decibel.md)
+  The unit for measuring intensity of sound on a logarithmic scale.
 ### Setting the speed
 - [var speed: Double](./audioplaybackcontroller/speed.md)
   The rate of playback of the audio resource, with a range of `[.25, 4]`
@@ -56,6 +58,8 @@ Look for one of the events in [`AudioEvents`](./audioevents.md) if you want to b
   Pauses playback of the audio resource while maintaining the position in the audio stream.
 - [func stop()](./audioplaybackcontroller/stop%28%29.md)
   Stops playback of the audio resource and discards the location in the audio stream.
+- [func seek(to: Duration)](./audioplaybackcontroller/seek%28to%29.md)
+  Sets the playback position to the specified time.
 - [var isPlaying: Bool](./audioplaybackcontroller/isplaying.md)
   A Boolean value that indicates whether playback is currently active.
 ### Handling completion
@@ -67,12 +71,6 @@ Look for one of the events in [`AudioEvents`](./audioevents.md) if you want to b
 ### Scheduling audio playback
 - [func play(at: AVAudioTime) throws](./audioplaybackcontroller/play%28at%29.md)
   Plays the audio resource asynchronously at a specified time.
-### Instance Methods
-- [func seek(to: Duration)](./audioplaybackcontroller/seek%28to%29.md)
-  Sets the playback position to the specified time.
-### Type Aliases
-- [AudioPlaybackController.Decibel](./audioplaybackcontroller/decibel.md)
-  The unit for measuring intensity of sound on a logarithmic scale.
 
 ## Relationships
 

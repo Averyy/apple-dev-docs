@@ -86,6 +86,12 @@ It’s very common to integrate with existing SDKs in embedded development. This
 
 Most embedded SDKs provide a build system integration, commonly with CMake, Make, or their own custom build scripts. For details and concrete examples of how to integrate with more common platforms, SDKs and build systems, see [Integrating with embedded platforms](./integratingwithplatforms.md).
 
+## See Also
+
+### Essentials
+- [Introducing Embedded Swift](./introduction.md)
+  Write Swift code for microcontrollers, embedded systems, and baremetal applications.
+
 
 ---
 

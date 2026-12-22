@@ -60,25 +60,24 @@ To be notified when the group finishes playing, subscribe to [`AudioEvents.Playb
   Plays all audio resources in the group asynchronously at a specified time.
 - [func seek(to: Duration)](./audioplaybackgroupcontroller/seek%28to%29.md)
   Sets the playback position to the specified time.
+- [func play()](./audioplaybackgroupcontroller/play%28%29.md)
+  Plays the audio resource.
+- [func pause()](./audioplaybackgroupcontroller/pause%28%29.md)
+  Pauses playback of the audio resource while maintaining the position in the audio stream.
+- [func stop()](./audioplaybackgroupcontroller/stop%28%29.md)
+  Stops playback of the audio resource and discards the location in the audio stream.
+- [func fade(to: Audio.Decibel, duration: TimeInterval)](./audioplaybackgroupcontroller/fade%28to,duration%29.md)
+  Transitions the gain to the given value over a time interval using a linear curve for all audio resources in the group.
+### Adjusting volume and speed
+- [var gain: Audio.Decibel](./audioplaybackgroupcontroller/gain.md)
+  The individual gain in decibels for all audio resources in the group.
+- [var speed: Double](./audioplaybackgroupcontroller/speed.md)
+  The rate of playback for all audio resources in the group, with a range of `[.25, 4]`
 ### Accessing playback state
 - [let resourcesAndEntities: [(AudioResource, Entity)]](./audioplaybackgroupcontroller/resourcesandentities.md)
   The resource and entity tuples that comprise the playback group
-### Instance Properties
-- [var gain: Audio.Decibel](./audioplaybackgroupcontroller/gain.md)
-  The individual gain in decibels for all audio resources in the group.
 - [var isPlaying: Bool](./audioplaybackgroupcontroller/isplaying.md)
   A Boolean value that indicates whether playback is currently active.
-- [var speed: Double](./audioplaybackgroupcontroller/speed.md)
-  The rate of playback for all audio resources in the group, with a range of `[.25, 4]`
-### Instance Methods
-- [func fade(to: Audio.Decibel, duration: TimeInterval)](./audioplaybackgroupcontroller/fade%28to,duration%29.md)
-  Transitions the gain to the given value over a time interval using a linear curve for all audio resources in the group.
-- [func pause()](./audioplaybackgroupcontroller/pause%28%29.md)
-  Pauses playback of the audio resource while maintaining the position in the audio stream.
-- [func play()](./audioplaybackgroupcontroller/play%28%29.md)
-  Plays the audio resource.
-- [func stop()](./audioplaybackgroupcontroller/stop%28%29.md)
-  Stops playback of the audio resource and discards the location in the audio stream.
 
 ## Relationships
 

@@ -30,6 +30,10 @@ Initializes a preconfigured AudioFileResource asynchronously from a Reality Comp
 ### Loading audio from a bundle
 - [convenience init(named: String, in: Bundle?, configuration: AudioFileResource.Configuration) async throws](./init%28named,in,configuration%29.md)
   Initializes an AudioFileResource asynchronously.
+- [static func load(named: String, from: String, in: Bundle?) throws -> AudioFileResource](./load%28named,from,in%29.md)
+  Loads a preconfigured AudioFileResource from a Reality Composer Pro project with the given `name` as the the prim-path of the AudioFile, and the `scene` as the name of the USD file name.
+- [static func load(named: String, in: Bundle?, configuration: AudioFileResource.Configuration) throws -> AudioFileResource](./load%28named,in,configuration%29.md)
+  Loads an AudioFileResource synchronously.
 
 
 ---

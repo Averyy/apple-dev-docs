@@ -34,8 +34,14 @@ You can associate active Apple Maps campaigns only with categories that have `el
     "blockedGroups": [],
     "allowedGroups": [
       {
-        "supplyPlacement": ["SEARCH_TAB", "SEARCH_RESULTS"],
-        "countryOrRegion": ["US", "GB"]
+        "supplyPlacement": [
+          "SEARCH_TAB",
+          "SEARCH_RESULTS"
+        ],
+        "countryOrRegion": [
+          "US",
+          "GB"
+        ]
       }
     ],
     "modificationTime": "2025-01-10T08:00:00.000"

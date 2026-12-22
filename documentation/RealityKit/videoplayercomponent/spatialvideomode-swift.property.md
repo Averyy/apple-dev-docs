@@ -19,6 +19,14 @@ var spatialVideoMode: VideoPlayerComponent.SpatialVideoMode { get }
 
 Determined by checking if the current video content is able to satisfy the requested desiredSpatialVideoMode
 
+## See Also
+
+### Rendering spatial video
+- [var desiredSpatialVideoMode: VideoPlayerComponent.SpatialVideoMode](./desiredspatialvideomode.md)
+  The viewer’s selected spatial video rendering mode.
+- [VideoPlayerComponent.SpatialVideoMode](./spatialvideomode-swift.enum.md)
+  Spatial Videos’s rendering mode.
+
 
 ---
 

@@ -2,15 +2,15 @@
 
 **Framework**: Foundation  
 **Role**: Sample Code  
-**Download**: [IncreasingAppUsageWithSuggestionsBasedOnUserActivities.zip](https://docs-assets.developer.apple.com/published/b8d8e4357791/IncreasingAppUsageWithSuggestionsBasedOnUserActivities.zip)
+**Download**: [IncreasingAppUsageWithSuggestionsBasedOnUserActivities.zip](https://docs-assets.developer.apple.com/published/8b3afa3c5ef4/IncreasingAppUsageWithSuggestionsBasedOnUserActivities.zip)
 
 Provide a continuous user experience by capturing information from your app and displaying this information as proactive suggestions across the system.
 
 **Availability**:
-- iOS 14.0+
-- iPadOS 14.0+
-- Mac Catalyst 14.0+
-- Xcode 13.0+
+- iOS 15.6+
+- iPadOS 15.6+
+- Mac Catalyst 15.6+
+- Xcode 27.0+
 
 ## Overview
 
@@ -115,7 +115,7 @@ activity.webpageURL = mapItem?.url
 
 ### Handle Activities
 
-When a user interacts with a proactive suggestion for your app, such as through Siri Shortcuts, the system restores your app to the foreground, receives data associated with its user activity, and calls [`application(_:continue:restorationHandler:)`](../UIKit/uiapplicationdelegate/application%28_,continue,restorationhandler%29.md).
+When a user interacts with a proactive suggestion for your app, such as through Siri Shortcuts, the system restores your app to the foreground, receives data associated with its user activity, and calls [`scene(_:continue:)`](../UIKit/uiscenedelegate/scene%28_,continue%29.md).
 
 To give `SearchViewController` a chance to perform its state restoration operation through [`restoreUserActivityState(_:)`](../UIKit/uiresponder/restoreuseractivitystate%28_%29.md), the sample app verifies the activity type of the user activity object, and passes the first tab’s view controller hierarchy to the `restorationHandler` block parameter.
 

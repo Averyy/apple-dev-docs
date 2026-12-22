@@ -29,6 +29,12 @@ The buffer’s contents are in an uninitialized state.
 
 - `commandBuffer`: The [`MTLCommandBuffer`](../../Metal/mtlcommandbuffer.md) you intend to use for texture modifications. RealityKit waits for the command buffer to complete before utilizing the texture for rendering.
 
+## See Also
+
+### Replacing texture contents
+- [func replace(deviceResource: LowLevelDeviceResource, using: (any MTLCommandBuffer)?)](./replace%28deviceresource,using%29.md)
+  Replaces this object’s underlying texture with an existing [`LowLevelDeviceResource`](../lowleveldeviceresource.md) created and managed by the application.
+
 
 ---
 

@@ -27,7 +27,7 @@ object BulkKeywordUpdate
 ## Properties
 
 - `id` (int64) *(required)*: The identifier of the keyword to update.
-- `bid` (BulkKeywordUpdate.Bid): The updated keyword-level bid amount. See [`Money`](./money.md).
+- `bid` (BulkKeywordUpdate.Bid): The updated keyword-level bid amount. Include both `amount` and `currency`. See [`Money`](./money.md).
 - `status` (BulkKeywordUpdate.Status): The updated keyword status. See [`KeywordStatus`](./keywordstatus.md).
 
 ## See Also

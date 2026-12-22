@@ -31,9 +31,9 @@ When you select a scenario, the Declared Age Range API returns the corresponding
 
 | Test case | Lower bound | Upper bound | Age declaration | Significant app update notification | PermissionKit response |
 | --- | --- | --- | --- | --- | --- |
-| Under 13, significant change approved | — | 12 | [guardianDeclared](../DeclaredAgeRange/agerangeservice/agerangedeclaration/guardiandeclared.md) | True | [`approve`](../PermissionKit/permissionchoice/approve.md) |
-| 13 - 15, significant change approved | 13 | 15 | [guardianDeclared](../DeclaredAgeRange/agerangeservice/agerangedeclaration/guardiandeclared.md) | True | [`approve`](../PermissionKit/permissionchoice/approve.md) |
-| 16 - 17, significant change declined | 16 | 17 | [guardianDeclared](../DeclaredAgeRange/agerangeservice/agerangedeclaration/guardiandeclared.md) | True | [`decline`](../PermissionKit/permissionchoice/decline.md) |
+| Under 13, age confirmed, significant change approved | — | 12 | [confirmed](../DeclaredAgeRange/agerangeservice/agerangedeclaration/confirmed.md) | True | [`approve`](../PermissionKit/permissionchoice/approve.md) |
+| 13 - 15, age confirmed, significant change approved | 13 | 15 | [confirmed](../DeclaredAgeRange/agerangeservice/agerangedeclaration/confirmed.md) | True | [`approve`](../PermissionKit/permissionchoice/approve.md) |
+| 16 - 17, age confirmed, significant change declined | 16 | 17 | [confirmed](../DeclaredAgeRange/agerangeservice/agerangedeclaration/confirmed.md) | True | [`decline`](../PermissionKit/permissionchoice/decline.md) |
 | 18+, age not confirmed, significant change not applicable | 18 | — | [selfDeclared](../DeclaredAgeRange/agerangeservice/agerangedeclaration/selfdeclared.md) | False | [`AskError.notAvailable`](../PermissionKit/askerror/notavailable.md) |
 | 18+, age confirmed, significant change not applicable | 18 | — | [confirmed](../DeclaredAgeRange/agerangeservice/agerangedeclaration/confirmed.md) | False | [`AskError.notAvailable`](../PermissionKit/askerror/notavailable.md) |
 | 18+, age confirmed, significant change applicable | 18 | — | [confirmed](../DeclaredAgeRange/agerangeservice/agerangedeclaration/confirmed.md) | True | [`AskError.notAvailable`](../PermissionKit/askerror/notavailable.md) |

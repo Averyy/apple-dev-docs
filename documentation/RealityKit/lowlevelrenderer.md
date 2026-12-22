@@ -31,6 +31,8 @@ final class LowLevelRenderer
   Creates a renderer, asynchronously compiling all required GPU resources.
 - [LowLevelRenderer.Configuration](./lowlevelrenderer/configuration.md)
   The configuration for a renderer.
+- [init(resources: LowLevelRenderer.Resources) throws(LowLevelRendererError)](./lowlevelrenderer/init%28resources%29.md)
+  Creates a renderer using pre-compiled GPU resources.
 ### Rendering a frame
 - [func render(using: any MTLCommandBuffer, (inout LowLevelRenderer.RenderState) -> ())](./lowlevelrenderer/render%28using,_%29.md)
   Encodes draw calls for the frame into the given command buffer using a caller-controlled render callback.
@@ -38,6 +40,8 @@ final class LowLevelRenderer
   The per-frame render state passed to the `render(using:_:)` callback.
 - [LowLevelRenderer.Resources](./lowlevelrenderer/resources.md)
   Prepared GPU resources for a renderer.
+- [var time: Float](./lowlevelrenderer/time.md)
+  The scene time, in seconds, that the renderer passes to shaders as a uniform.
 ### Managing mesh instances
 - [func meshInstances(at: Int) -> LowLevelMeshInstanceArray?](./lowlevelrenderer/meshinstances%28at%29.md)
   Returns the mesh instance array at the given slot index, or `nil` if the slot is unoccupied.
@@ -79,12 +83,6 @@ final class LowLevelRenderer
   The per-frame output target configuration for a renderer.
 - [var renderTargetDescriptor: LowLevelRenderTarget.Descriptor](./lowlevelrenderer/rendertargetdescriptor.md)
   The render target descriptor derived from the renderer’s configuration.
-### Initializers
-- [init(resources: LowLevelRenderer.Resources) throws(LowLevelRendererError)](./lowlevelrenderer/init%28resources%29.md)
-  Creates a renderer using pre-compiled GPU resources.
-### Instance Properties
-- [var time: Float](./lowlevelrenderer/time.md)
-  The scene time, in seconds, that the renderer passes to shaders as a uniform.
 
 ## See Also
 

@@ -18,6 +18,12 @@
 init(source: VirtualEnvironmentProbeComponent.Source = .none, influence: VirtualEnvironmentProbeComponent.Influence = .global)
 ```
 
+## See Also
+
+### Creating a probe component
+- [init(source: VirtualEnvironmentProbeComponent.Source)](./init%28source%29.md)
+  Creates a virtual-environment probe component.
+
 
 ---
 

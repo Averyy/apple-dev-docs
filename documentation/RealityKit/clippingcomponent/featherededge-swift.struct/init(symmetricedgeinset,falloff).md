@@ -20,6 +20,11 @@ Initializes both [`positiveEdgeInset`](./positiveedgeinset.md) and [`negativeEdg
 init(symmetricEdgeInset: SIMD3<Float> = .zero, falloff: ClippingComponent.FeatheredEdge.Falloff = .linear)
 ```
 
+## See Also
+
+### Creating a feathered edge
+- [static var none: ClippingComponent.FeatheredEdge](./none.md)
+
 
 ---
 

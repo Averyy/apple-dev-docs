@@ -25,6 +25,8 @@ struct MeshDeformationStack
 ### Creating a deformation stack
 - [init(deformers: [any MeshDeformer], targets: [MeshScope])](./meshdeformationstack/init%28deformers,targets%29.md)
   Initializer deformers, and target configurations.
+- [init()](./meshdeformationstack/init%28%29.md)
+  Default empty initializer
 ### Configuring deformation
 - [var deformers: [any MeshDeformer]](./meshdeformationstack/deformers.md)
   The `Deformers` to apply in order to a mesh.
@@ -33,9 +35,6 @@ struct MeshDeformationStack
 ### Comparing stacks
 - [static func == (MeshDeformationStack, MeshDeformationStack) -> Bool](./meshdeformationstack/eqeq%28_,_%29.md)
   Returns a Boolean value indicating whether two values are equal.
-### Initializers
-- [init()](./meshdeformationstack/init%28%29.md)
-  Default empty initializer
 
 ## Relationships
 

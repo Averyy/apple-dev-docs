@@ -16,6 +16,13 @@
 @preconcurrency @objc dynamic func gestureRecognizer(_ gestureRecognizer: UIGestureRecognizer, shouldReceive touch: UITouch) -> Bool
 ```
 
+## See Also
+
+### Adding gesture recognizers to entities
+- [func installGestures(ARView.EntityGestures, for: any HasCollision) -> [any EntityGestureRecognizer]](./installgestures%28_,for%29.md)
+  Installs standard gestures onto the given entity, configured to be recognized simultaneously.
+- [func gestureRecognizer(UIGestureRecognizer, shouldRecognizeSimultaneouslyWith: UIGestureRecognizer) -> Bool](./gesturerecognizer%28_,shouldrecognizesimultaneouslywith%29.md)
+
 
 ---
 

@@ -23,6 +23,7 @@ var id: MeshBuffers.Identifier { get }
 ### Inspecting a mesh buffer
 - [var elementType: MeshBuffers.ElementType](./elementtype.md)
 - [var rate: MeshBuffers.Rate](./rate.md)
+- [var count: Int](./count.md)
 - [func get<Value>(Value.Type) -> MeshBuffer<Value>?](./get%28_%29.md)
 
 

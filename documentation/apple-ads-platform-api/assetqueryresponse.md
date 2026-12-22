@@ -21,6 +21,8 @@ The `AssetQueryResponse` object is the top-level envelope returned by [`Query As
 
 ### Example
 
+The `assetDetails` object omits `previewImageUrl` because the API returns it only for some assets. See [`AssetImage`](./assetimage.md).
+
 ```json
 {
   "result": [

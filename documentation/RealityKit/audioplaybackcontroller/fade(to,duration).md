@@ -35,6 +35,8 @@ The target gain must be zero or negative, where zero is nominal loudness and neg
 ### Setting the volume
 - [var gain: AudioPlaybackController.Decibel](./gain.md)
   The individual gain in decibels of the audio playback controller output.
+- [AudioPlaybackController.Decibel](./decibel.md)
+  The unit for measuring intensity of sound on a logarithmic scale.
 
 
 ---

@@ -23,7 +23,6 @@ struct Cascades
 ### Creating cascades
 - [static func fixed(Int, bias: Float) -> DirectionalLightComponent.Shadow.Cascades](./cascades-swift.struct/fixed%28_,bias%29.md)
   Specify a fixed number of shadow cascades to use.
-### Type Properties
 - [static var automatic: DirectionalLightComponent.Shadow.Cascades](./cascades-swift.struct/automatic.md)
   Allow the engine to determine the optimal number of shadow cascades to use – depending on the scene and camera configuration in any given frame.
 

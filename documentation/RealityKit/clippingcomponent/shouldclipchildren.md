@@ -31,6 +31,8 @@ When `false`, only the entity with this component is affected (if `shouldClipSel
 ### Configuring clipping behavior
 - [var shouldClipSelf: Bool](./shouldclipself.md)
   Controls whether the entity itself is clipped by this component’s bounds.
+- [var bounds: BoundingBox](./bounds.md)
+  The bounding box that defines the clipping region in the entity’s local coordinate space.
 
 
 ---

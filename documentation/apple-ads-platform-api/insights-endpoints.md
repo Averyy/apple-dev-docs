@@ -93,7 +93,7 @@ The endpoint returns a fiscal week when its Sunday falls inside the requested ra
 ## Topics
 
 - [Impression Share Query](./query-app-impression-share-data.md)
-  Retrieve impression share data showing how often your ads appear relative to total eligible impressions for a given search term and country.
+  Retrieve impression share data.
 - [Search Term Popularity Query](./query-app-search-term-popularity-data.md)
   Retrieve the relative search volume ranking of search terms for a given App Store genre and country or region.
 - [Low Volume Search Term Query](./query-app-low-volume-search-term-data.md)

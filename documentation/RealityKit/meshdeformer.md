@@ -27,6 +27,11 @@ protocol MeshDeformer : Decodable, Encodable, Equatable, Sendable
   Provide a unique identifier for type of deformer. There can only be one `deform` function associated with each type String. However, each `deform` can vary greatly based on run time options and input.
 - [var type: String](./meshdeformer/type-nxsx.md)
   provide a unique identifier for type of deformer, default implementation provided
+### Specifying the execution mode
+- [var mode: MeshDeformerExecutionMode](./meshdeformer/mode-6ci1w.md)
+  specify which `deform` function will be called, default implementation is provided
+- [static var mode: MeshDeformerExecutionMode](./meshdeformer/mode-v9mj.md)
+  specify which `deform` function will be called, default implementation is provided
 ### Configuring deformation options
 - [var options: MeshDeformerOptions](./meshdeformer/options.md)
   provide options for the deformer, default implementation is provided
@@ -38,12 +43,6 @@ protocol MeshDeformer : Decodable, Encodable, Equatable, Sendable
 ### Comparing deformers
 - [func isDeformerEqual(other: any MeshDeformer) -> Bool](./meshdeformer/isdeformerequal%28other%29.md)
   default implementation is provided
-### Instance Properties
-- [var mode: MeshDeformerExecutionMode](./meshdeformer/mode-6ci1w.md)
-  specify which `deform` function will be called, default implementation is provided
-### Type Properties
-- [static var mode: MeshDeformerExecutionMode](./meshdeformer/mode-v9mj.md)
-  specify which `deform` function will be called, default implementation is provided
 
 ## Relationships
 

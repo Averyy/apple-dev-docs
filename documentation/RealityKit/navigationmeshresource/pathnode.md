@@ -29,11 +29,11 @@ struct PathNode
   The category of the node.
 - [NavigationMeshResource.PathNode.Category](./pathnode/category-swift.enum.md)
   The categories of path nodes.
-### Instance Properties
-- [var label: String](./pathnode/label.md)
-  The label of the node.
+### Describing a path node
 - [var position: SIMD3<Float>](./pathnode/position.md)
   The position of the node.
+- [var label: String](./pathnode/label.md)
+  The label of the node.
 
 ## Relationships
 

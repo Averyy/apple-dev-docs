@@ -40,6 +40,8 @@ Some entities imported from USDZ files have more than one set of UV coordinates.
 ### Modifying texture coordinates
 - [var secondaryTextureCoordinateTransform: PhysicallyBasedMaterial.TextureCoordinateTransform](./secondarytexturecoordinatetransform.md)
   A two-dimensional transformation to apply to the entity’s secondary texture coordinates.
+- [PhysicallyBasedMaterial.TextureCoordinateTransform](./texturecoordinatetransform-swift.typealias.md)
+  An alias for the texture coordinate transform that’s appropriate for this material class.
 
 
 ---

@@ -27,6 +27,8 @@ var layers: RenderLayer.Set
   The sort layer for the decal. Higher layers show up on top of lower layers.
 - [var receiverEntities: Set<Entity>](./receiverentities.md)
   An optional set of receiver entities that are not part of any layers. The limit on the number of receiver entities is 8, extra entities are ignored.
+- [var bounds: SIMD3<Float>](./bounds.md)
+  The bounds of the decal volume defined in entity local space.
 
 
 ---

@@ -51,6 +51,10 @@ let roughConcrete: Audio.Material = .concrete.scalingScattering { frequency in
 ### Adjusting acoustic properties
 - [func scalingAbsorption(by: (Float) -> Float) -> Audio.Material](./scalingabsorption%28by%29.md)
   Scale the absorption data by a frequency-dependent scalar value between -1 and 1.
+- [func absorption(Audio.Absorption) -> Audio.Material](./absorption%28_%29.md)
+  Creates a new audio material with the provided absorption data.
+- [func scattering(Audio.Scattering) -> Audio.Material](./scattering%28_%29.md)
+  Creates a new audio material with the provided scattering data.
 
 
 ---

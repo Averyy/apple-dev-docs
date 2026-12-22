@@ -30,6 +30,16 @@ This value defaults to [`MaterialParameterTypes.FaceCulling.back`](../materialpa
 
 You can change the culling behavior to cull front faces instead or to turn off face culling altogether, but be aware that turning off face culling results in less efficient rendering and may negatively impact your app’s frame rate.
 
+## See Also
+
+### Configuring rendering
+- [var triangleFillMode: ShaderGraphMaterial.TriangleFillMode](./trianglefillmode-swift.property.md)
+  The object that controls how RealityKit draws triangles.
+- [var readsDepth: Bool](./readsdepth.md)
+  A boolean value that determines whether this material performs the depth test by reading RealityKit’s depth buffer.
+- [var writesDepth: Bool](./writesdepth.md)
+  A boolean value that determines whether this material writes its depth into RealityKit’s depth buffer.
+
 
 ---
 

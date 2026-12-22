@@ -34,6 +34,14 @@ If you want to customize the placeholder or apply [`ResolvedModel3D`](../resolve
 - `catalog`: A collection of alternative representations for an entity.
 - `configurations`: A dictionary of configuration choices the initializer applies as it loads the entity, mapping the ID of a configuration set to the ID of a configuration within that set.
 
+## See Also
+
+### Loading from a catalog
+- [init<Model, Placeholder>(from: Entity.ConfigurationCatalog, configurations: [String : String]?, content: (ResolvedModel3D) -> Model, placeholder: () -> Placeholder)](./init%28from,configurations,content,placeholder%29.md)
+  Loads and displays a modifiable model using the provided `ConfigurationCatalog` and configuration choices using a custom placeholder until the model loads.
+- [init(from: Entity.ConfigurationCatalog, configurations: [String : String]?, transaction: Transaction, content: (Model3DPhase) -> Content)](./init%28from,configurations,transaction,content%29.md)
+  Loads and displays a modifiable model using the provided `ConfigurationCatalog` and configuration choices in phases.
+
 
 ---
 

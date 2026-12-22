@@ -25,6 +25,8 @@ var elements: [Element] { get }
 ### Inspecting a mesh
 - [var rate: MeshBuffers.Rate](./rate.md)
   Rate of the buffer.
+- [let count: Int](./count.md)
+  The number of elements in the buffer.
 
 
 ---

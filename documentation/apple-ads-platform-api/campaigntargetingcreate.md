@@ -24,13 +24,21 @@ The `CampaignTargetingCreate` object is the create-time counterpart to [`Campaig
 ```json
 {
   "supplySource": {
-    "include": ["APPSTORE"]
+    "include": [
+      "APPSTORE"
+    ]
   },
   "supplyPlacement": {
-    "include": ["APPSTORE_SEARCH_RESULTS", "APPSTORE_SEARCH_TAB"]
+    "include": [
+      "APPSTORE_SEARCH_RESULTS",
+      "APPSTORE_SEARCH_TAB"
+    ]
   },
   "countryOrRegion": {
-    "include": ["US", "CA"]
+    "include": [
+      "US",
+      "CA"
+    ]
   }
 }
 ```

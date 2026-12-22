@@ -20,6 +20,14 @@ The number of elements in the buffer.
 let count: Int
 ```
 
+## See Also
+
+### Inspecting a mesh
+- [var elements: [Element]](./elements.md)
+  Access the buffer as an array. This may create a copy if the data are not already an array.
+- [var rate: MeshBuffers.Rate](./rate.md)
+  Rate of the buffer.
+
 
 ---
 

@@ -25,6 +25,8 @@ struct MeshDeformerOptions
 ### Creating deformer options
 - [init(cadence: MeshDeformerOptions.Cadence, inputSpec: MeshDeformerVertexOptions, outputSpec: MeshDeformerVertexOptions)](./meshdeformeroptions/init%28cadence,inputspec,outputspec%29.md)
   specify your own cadence and read / write options
+- [init()](./meshdeformeroptions/init%28%29.md)
+  defaults to on demand, and reads and writes positions only
 ### Specifying vertex data
 - [let inputSpec: MeshDeformerVertexOptions](./meshdeformeroptions/inputspec.md)
   The expected vertex buffer input spec for the deformer type.
@@ -35,9 +37,6 @@ struct MeshDeformerOptions
   Determines the update frequence for the defomer type.
 - [MeshDeformerOptions.Cadence](./meshdeformeroptions/cadence-swift.enum.md)
   Specifies when RealityKit applies the custom deformer functions.
-### Initializers
-- [init()](./meshdeformeroptions/init%28%29.md)
-  defaults to on demand, and reads and writes positions only
 
 ## Relationships
 

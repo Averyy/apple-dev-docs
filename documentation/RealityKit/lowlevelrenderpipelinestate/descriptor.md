@@ -28,6 +28,8 @@ struct Descriptor
 ### Configuring the pipeline
 - [var mesh: LowLevelMeshResource.Descriptor?](./descriptor/mesh.md)
   The vertex format of the mesh this pipeline renders.
+- [var material: LowLevelMaterialResource](./descriptor/material.md)
+  The compiled material for this pipeline state.
 - [var renderTargets: LowLevelRenderTarget.DescriptorSet](./descriptor/rendertargets.md)
   The set of render target descriptors this pipeline state is compatible with.
 - [var blending: LowLevelRenderPipelineState.Descriptor.Blending?](./descriptor/blending-swift.property.md)
@@ -36,9 +38,6 @@ struct Descriptor
   An alpha blending mode for transparent draw calls.
 - [var writeMask: MTLColorWriteMask](./descriptor/writemask.md)
   The color channels written to the output attachment.
-### Instance Properties
-- [var material: LowLevelMaterialResource](./descriptor/material.md)
-  The compiled material for this pipeline state.
 
 ## Relationships
 

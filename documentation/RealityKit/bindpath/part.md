@@ -45,31 +45,34 @@ let target3: BindTarget = .entity("entityA").entity("entityB").parameter("myInt"
   A path component for a nested scene.
 - [BindPath.Part.transform](./part/transform.md)
   A path component to animate a transform.
+### Animating entity appearance
+- [BindPath.Part.billboardBlendFactor](./part/billboardblendfactor.md)
+- [BindPath.Part.opacity](./part/opacity.md)
+  An path component to animate an opacity. Requires that the entity has an OpacityComponent
+- [BindPath.Part.material(_:)](./part/material%28_%29.md)
+  A path component to animate a material property.
+- [BindPath.Part.materialParameter(_:)](./part/materialparameter%28_%29.md)
+  A path component to name a material parameter to animate
+### Animating blend shapes
+- [BindPath.Part.blendShapeWeights](./part/blendshapeweights.md)
+  An option the entity’s blend shape weights animate. Requires that the entity has a BlendShapeWeightsComponent. Can be indexed by blend shape index or by blend shape name.  Default is by index 0.
+- [BindPath.Part.blendShapeWeightsAtIndex(_:)](./part/blendshapeweightsatindex%28_%29.md)
+- [case blendShapeWeightsWithID(BlendShapeWeightsData.ID)](./part/blendshapeweightswithid%28_%29.md)
+### Animating inverse kinematics
+- [case ikSolver(IKComponent.Solver.ID?)](./part/iksolver%28_%29.md)
+  A path component to an IK solver instance.
+- [case ikConstraintTarget(IKComponent.Constraint.ID)](./part/ikconstrainttarget%28_%29.md)
+  A path component to an IK solver’s constraint target transform.
+- [case ikConstraintLookAtTarget(IKComponent.Constraint.ID)](./part/ikconstraintlookattarget%28_%29.md)
+  A path component to an IK solver’s constraint target look at position.
+### Animating skeletal poses
+- [case skeletalPose(SkeletalPose.ID)](./part/skeletalpose%28_%29.md)
 ### Accessing path parts
 - [BindPath.Part.rootMotion](./part/rootmotion.md)
   Identifies a sampled transform animation as root motion for its target entity.
 ### Operators
 - [static func == (BindPath.Part, BindPath.Part) -> Bool](./part/eqeq%28_,_%29.md)
   Returns a Boolean value that indicates whether two components of a bind path are equal.
-### Enumeration Cases
-- [BindPath.Part.billboardBlendFactor](./part/billboardblendfactor.md)
-- [BindPath.Part.blendShapeWeights](./part/blendshapeweights.md)
-  An option the entity’s blend shape weights animate. Requires that the entity has a BlendShapeWeightsComponent. Can be indexed by blend shape index or by blend shape name.  Default is by index 0.
-- [BindPath.Part.blendShapeWeightsAtIndex(_:)](./part/blendshapeweightsatindex%28_%29.md)
-- [case blendShapeWeightsWithID(BlendShapeWeightsData.ID)](./part/blendshapeweightswithid%28_%29.md)
-- [case ikConstraintLookAtTarget(IKComponent.Constraint.ID)](./part/ikconstraintlookattarget%28_%29.md)
-  A path component to an IK solver’s constraint target look at position.
-- [case ikConstraintTarget(IKComponent.Constraint.ID)](./part/ikconstrainttarget%28_%29.md)
-  A path component to an IK solver’s constraint target transform.
-- [case ikSolver(IKComponent.Solver.ID?)](./part/iksolver%28_%29.md)
-  A path component to an IK solver instance.
-- [BindPath.Part.material(_:)](./part/material%28_%29.md)
-  A path component to animate a material property.
-- [BindPath.Part.materialParameter(_:)](./part/materialparameter%28_%29.md)
-  A path component to name a material parameter to animate
-- [BindPath.Part.opacity](./part/opacity.md)
-  An path component to animate an opacity. Requires that the entity has an OpacityComponent
-- [case skeletalPose(SkeletalPose.ID)](./part/skeletalpose%28_%29.md)
 
 ## Relationships
 

@@ -76,6 +76,16 @@ if let source = CGImageSourceCreateWithURL(url as CFURL, nil),
 - `faceSize`: The dimension of a cube face. When `faceSize` is `nil`, RealityKit computes the size based on the equirectangular image’s dimensions. RealityKit clamps the value to the source image’s height. For best results, pass values that are one-third of the cubeʻs width or less.
 - `options`: A configuration for generating the texture.
 
+## See Also
+
+### Creating a cube texture resource
+- [TextureResource.DimensionsCube](./dimensionscube.md)
+  The dimensions of the cube texture.
+- [convenience(cubeFromImage:named:options:)](./init%28cubefromimage,named,options%29.md)
+  Asynchronously creates a cube texture resource from a 2D image of cube faces.
+- [static cube(slices:named:options:)](./cube%28slices,named,options%29.md)
+  Asynchronously creates a cube texture resource from face images.
+
 
 ---
 

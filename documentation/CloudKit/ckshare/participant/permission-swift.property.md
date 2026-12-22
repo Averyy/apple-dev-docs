@@ -31,7 +31,7 @@ This property controls the permissions that the participant has for the share. F
 
 ## See Also
 
-### Managing the Participant’s Capabilites
+### Managing the Participant’s Capabilities
 - [CKShare.Participant.Permission](./permission-swift.typealias.md)
   A type that represents the permissions for a participant.
 - [CKShare.ParticipantPermission](../participantpermission.md)

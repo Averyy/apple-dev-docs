@@ -28,6 +28,16 @@ If false, meshes with this material will not write their depth into RealityKitâ€
 
 The default value is true.
 
+## See Also
+
+### Configuring rendering
+- [var faceCulling: ShaderGraphMaterial.FaceCulling](./faceculling-swift.property.md)
+  A process in which the system specifies polygons to remove before rendering a mesh using this material.
+- [var triangleFillMode: ShaderGraphMaterial.TriangleFillMode](./trianglefillmode-swift.property.md)
+  The object that controls how RealityKit draws triangles.
+- [var readsDepth: Bool](./readsdepth.md)
+  A boolean value that determines whether this material performs the depth test by reading RealityKitâ€™s depth buffer.
+
 
 ---
 

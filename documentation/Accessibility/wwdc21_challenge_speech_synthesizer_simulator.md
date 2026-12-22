@@ -2,7 +2,7 @@
 
 **Framework**: Accessibility  
 **Role**: Sample Code  
-**Download**: [WWDC21ChallengeSpeechSynthesizerSimulator.zip](https://docs-assets.developer.apple.com/published/440080dfff4e/WWDC21ChallengeSpeechSynthesizerSimulator.zip)
+**Download**: [WWDC21ChallengeSpeechSynthesizerSimulator.zip](https://docs-assets.developer.apple.com/published/da92acbabfea/WWDC21ChallengeSpeechSynthesizerSimulator.zip)
 
 Simulate a conversation using speech synthesis.
 
@@ -10,7 +10,7 @@ Simulate a conversation using speech synthesis.
 - iOS 15.0+
 - iPadOS 15.0+
 - Mac Catalyst 15.0+
-- Xcode 13.0+
+- Xcode 27.0+
 
 ## Overview
 

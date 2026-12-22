@@ -116,7 +116,9 @@ The response lists each accessible ad account alongside your roles:
           "name": "AwayFinder",
           "orgId": 27154130
         },
-        "roles": ["Admin"]
+        "roles": [
+          "Admin"
+        ]
       }
     ]
   }
@@ -150,7 +152,9 @@ The response returns the full ad account record:
     "paymentModel": "PAYG",
     "systemStatus": "ACTIVE",
     "systemStatusReasons": [],
-    "productFeatures": ["APPSTORE_APP_MANUAL"],
+    "productFeatures": [
+      "APPSTORE_APP_MANUAL"
+    ],
     "delegations": [
       {
         "resourceId": "12345678",

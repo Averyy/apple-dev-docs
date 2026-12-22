@@ -27,6 +27,12 @@ var parameterTypes: PhysicsBodyParameterTypes { get }
 - [var parameterTypes: PhysicsBodyParameterTypes](./parametertypes-whuc.md)
   Positions are returned by default to effect handlers.
 
+## See Also
+
+### Configuring the force effect
+- [var forceMode: ForceMode](./forcemode.md)
+  The mode that controls how the physics system interprets the outputs from a user’s custom force computation.
+
 
 ---
 

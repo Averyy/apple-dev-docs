@@ -36,7 +36,6 @@ struct MeshModelCollection
   Update an existing model. The old model is returned.
 - [subscript(String) -> MeshResource.Model?](./meshmodelcollection/subscript%28_%29.md)
   Read a model given its id.
-### Instance Properties
 - [var count: Int](./meshmodelcollection/count.md)
   Number of models.
 - [var isEmpty: Bool](./meshmodelcollection/isempty.md)

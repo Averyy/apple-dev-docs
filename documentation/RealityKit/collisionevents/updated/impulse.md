@@ -25,6 +25,12 @@ let impulse: Float
 ### Characterizing the collision
 - [let position: SIMD3<Float>](./position.md)
   A position representing the estimated point of contact.
+- [var contacts: [Contact]](./contacts.md)
+  All contacts between the collision pair. Empty if all contact information is not requested.
+- [var impulseDirection: SIMD3<Float>](./impulsedirection.md)
+  The direction of the total impulse in scene coordinate space.
+- [var penetrationDistance: Float](./penetrationdistance.md)
+  The estimated distance of overlap between the two colliding entities in scene coordinate space.
 
 
 ---

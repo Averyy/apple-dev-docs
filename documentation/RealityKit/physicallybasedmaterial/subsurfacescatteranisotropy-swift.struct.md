@@ -20,15 +20,14 @@ struct SubsurfaceScatterAnisotropy
 
 ## Topics
 
+### Creating a scatter anisotropy
+- [init(texture: PhysicallyBasedMaterial.Texture?)](./subsurfacescatteranisotropy-swift.struct/init%28texture%29.md)
 ### Accessing texture keys
 - [static let textureKey: String](./subsurfacescatteranisotropy-swift.struct/texturekey.md)
 - [static let scaleKey: String](./subsurfacescatteranisotropy-swift.struct/scalekey.md)
-### Initializers
-- [init(texture: PhysicallyBasedMaterial.Texture?)](./subsurfacescatteranisotropy-swift.struct/init%28texture%29.md)
-### Instance Properties
+### Accessing scale and texture data
 - [var scale: Float](./subsurfacescatteranisotropy-swift.struct/scale.md)
 - [var texture: PhysicallyBasedMaterial.Texture?](./subsurfacescatteranisotropy-swift.struct/texture.md)
-### Type Properties
 - [static let textureSemantic: TextureResource.Semantic](./subsurfacescatteranisotropy-swift.struct/texturesemantic.md)
 
 ## Relationships

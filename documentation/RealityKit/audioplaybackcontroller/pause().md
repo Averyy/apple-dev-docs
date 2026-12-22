@@ -32,6 +32,8 @@ Resume playback of a paused audio resource by calling the [`play()`](./play%28%2
   Plays the audio resource.
 - [func stop()](./stop%28%29.md)
   Stops playback of the audio resource and discards the location in the audio stream.
+- [func seek(to: Duration)](./seek%28to%29.md)
+  Sets the playback position to the specified time.
 - [var isPlaying: Bool](./isplaying.md)
   A Boolean value that indicates whether playback is currently active.
 

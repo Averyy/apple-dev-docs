@@ -15,6 +15,12 @@ A color for the spotlight.
 var color: SpotLightComponent.Color { get set }
 ```
 
+## See Also
+
+### Setting the color
+- [var color: SpotLightComponent.Color](./color-6enoj.md)
+  A color for the spotlight.
+
 
 ---
 

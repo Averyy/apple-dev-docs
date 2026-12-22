@@ -28,6 +28,22 @@ $ swiftc -target <target> -enable-experimental-feature Embedded -wmo \
 
 The Embedded Swift standard library is distributed in the toolchain the same way: It’s strictly a .swiftmodule without any compiled code present anywhere. All the compiling into machine code is performed as part of the client’s build. This has the major benefit that the client’s build can provide additional ABI and ISA defining flags, such as the above-mentioned `-mfloat-abi`, `-fshort-enums`, `-mcpu`, `-march` flags, and these flags in the client’s build will apply to all the library code (including standard library code) as well.
 
+## See Also
+
+### Language features
+- [Reviewing the language subset](./languagesubset.md)
+  Learn about the Embedded Swift language subset compared to full Swift.
+- [Using strings](./strings.md)
+  Enable full Unicode-compliant string support in Embedded Swift.
+- [Conditionalizing compilation for Embedded Swift](./conditionalcompilation.md)
+  Share code between Embedded Swift and full Swift using conditional compilation.
+- [Managing external dependencies](./externaldependencies.md)
+  Learn what external system dependencies to expect from Embedded Swift compilations.
+- [Working with existentials](./existentials.md)
+  Learn about restrictions on existentials that apply in Embedded Swift.
+- [Restricting non-final generic methods](./nonfinalgenericmethods.md)
+  Learn why unbound generic methods aren’t allowed in Embedded Swift.
+
 
 ---
 

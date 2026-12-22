@@ -24,6 +24,7 @@ The `PolicyAssignmentQueryRequest` object extends the standard `QueryRequest` pa
 - `filters` ([QueryFilter]): Filter conditions for the query. Supported filterable fields are `promotedObjectId` (operators `IN`, `EQUALS`; filters by brand or promoted object ID) and `deleted` (operator `EQUALS`; includes soft-deleted records when `true`, excludes them when `false`). See [`QueryFilter`](./queryfilter.md).
 - `sorting` ([QuerySort]): Sort directives. Each entry specifies a `field` (for example, `id`) and `order` (`ASC` or `DESC`). See [`QuerySort`](./querysort.md).
 - `pagination` (QueryPagination): Pagination parameters. Default `pageSize`: 20. Default `offset`: 0. Set `fetchTotalCount` to `true` inside the pagination object to include the total count of matching records in the response. See [`QueryPagination`](./querypagination.md).
+- `fields` ([string]): Names of the response properties to include in each returned object. If omitted, null, or empty, all properties are returned. Some properties are returned by default, whether or not they are listed.
 
 ## See Also
 

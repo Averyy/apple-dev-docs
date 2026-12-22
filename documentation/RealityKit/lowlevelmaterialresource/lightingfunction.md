@@ -48,6 +48,8 @@ Create a `LightingFunction` through a context’s [`lighting`](../lowlevelrender
   A compiled Metal function that implements the surface shader function.
 - [var geometry: LowLevelMaterialResource.GeometryModifier](./geometry.md)
   The compiled vertex-stage geometry modifier.
+- [var lighting: LowLevelMaterialResource.LightingFunction](./lighting.md)
+  The compiled lighting evaluation function.
 - [LowLevelMaterialResource.GeometryModifier](./geometrymodifier.md)
   A compiled Metal function that implements the geometry modifier function.
 - [LowLevelMaterialResource.Function](./function.md)

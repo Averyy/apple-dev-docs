@@ -72,6 +72,14 @@ Because this behavior varies by device, verify your scene’s lighting on the ol
 ### Creating a point light component
 - [init(cgColor: CGColor, intensity: Float, attenuationRadius: Float)](./pointlightcomponent/init%28cgcolor,intensity,attenuationradius%29.md)
   Creates a new instance with the specified color, intensity and attenuation.
+- [init(color: PointLightComponent.Color, intensity: Float, attenuationRadius: Float)](./pointlightcomponent/init%28color,intensity,attenuationradius%29-3m3id.md)
+  Creates a point light component with a configuration.
+- [init(color: PointLightComponent.Color, intensity: Float, attenuationRadius: Float)](./pointlightcomponent/init%28color,intensity,attenuationradius%29-7y5wz.md)
+  Creates a point light component with a configuration.
+- [init(color: PointLightComponent.Color, intensity: Float, attenuationRadius: Float, attenuationFalloffExponent: Float)](./pointlightcomponent/init%28color,intensity,attenuationradius,attenuationfalloffexponent%29-3f9x2.md)
+  Creates a point light component with a configuration.
+- [init(color: PointLightComponent.Color, intensity: Float, attenuationRadius: Float, attenuationFalloffExponent: Float)](./pointlightcomponent/init%28color,intensity,attenuationradius,attenuationfalloffexponent%29-6pbxe.md)
+  Creates a point light component with a configuration.
 ### Configuring the light
 - [var attenuationRadius: Float](./pointlightcomponent/attenuationradius.md)
   The distance from the light source where its intensity reaches zero.
@@ -79,6 +87,11 @@ Because this behavior varies by device, verify your scene’s lighting on the ol
   The intensity of the point light, measured in lumen.
 - [var attenuationFalloffExponent: Float](./pointlightcomponent/attenuationfalloffexponent.md)
   The exponent value for the light’s intensity falloff-transition curve.
+### Setting the color
+- [var color: PointLightComponent.Color](./pointlightcomponent/color-4ksx7.md)
+  A color for the point light.
+- [var color: PointLightComponent.Color](./pointlightcomponent/color-8gecu.md)
+  A color for the point light.
 ### Supporting types
 - [PointLightComponent.Color](./pointlightcomponent/color-swift.typealias.md)
   A platform-specific type used to define color for a point light.
@@ -93,11 +106,6 @@ Because this behavior varies by device, verify your scene’s lighting on the ol
   Creates a point light component with a configuration.
 - [init(color:intensity:attenuationRadius:attenuationFalloffExponent:)](./pointlightcomponent/init%28color,intensity,attenuationradius,attenuationfalloffexponent%29.md)
   Creates a point light component with a configuration.
-### Instance Properties
-- [var color: PointLightComponent.Color](./pointlightcomponent/color-4ksx7.md)
-  A color for the point light.
-- [var color: PointLightComponent.Color](./pointlightcomponent/color-8gecu.md)
-  A color for the point light.
 
 ## Relationships
 

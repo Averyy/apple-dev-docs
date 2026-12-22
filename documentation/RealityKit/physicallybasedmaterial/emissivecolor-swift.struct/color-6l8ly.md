@@ -17,6 +17,11 @@
 var color: UIColor { get set }
 ```
 
+## See Also
+
+### Accessing the color
+- [var color: NSColor](./color-9ktf.md)
+
 
 ---
 

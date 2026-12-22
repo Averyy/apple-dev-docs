@@ -27,7 +27,10 @@ The expected string format also depends on `field`: a plain name for `adminArea`
 {
   "field": "locality",
   "operator": "IN",
-  "value": ["US|New York|Brooklyn", "US|California|San Francisco"]
+  "value": [
+    "US|New York|Brooklyn",
+    "US|California|San Francisco"
+  ]
 }
 ```
 

@@ -24,6 +24,14 @@ var bufferIndex: Int { get set }
 
 Most usage scenarios use only one buffer. Use an index less than [`maxVertexBufferCount`](../descriptor-swift.struct/maxvertexbuffercount.md).
 
+## See Also
+
+### Locating vertex data
+- [var bufferOffset: Int](./bufferoffset.md)
+  The byte offset into the buffer for the first byte of this layout.
+- [var bufferStride: Int](./bufferstride.md)
+  The distance, in bytes, between consecutive vertices for attributes using this layout.
+
 
 ---
 

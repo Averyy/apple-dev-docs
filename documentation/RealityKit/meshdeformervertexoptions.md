@@ -52,7 +52,7 @@ struct MeshDeformerVertexOptions
   Specifies uv7s only.
 ### Storing option values
 - [MeshDeformerVertexOptions.OptionStorage](./meshdeformervertexoptions/optionstorage.md)
-### Type Properties
+### Specifying all vertex data
 - [static var all: MeshDeformerVertexOptions](./meshdeformervertexoptions/all.md)
   Specifies all  vertex types.
 

@@ -26,8 +26,8 @@ var viewingMode: ImagePresentationComponent.ViewingMode { get }
   The currently valid viewing modes for the image being presented.
 - [static func supportedViewingModes(for: CGImageSource) -> Set<ImagePresentationComponent.ViewingMode>](./supportedviewingmodes%28for%29-7za1y.md)
   The viewing modes supported by the provided image source.
-- [static func supportedViewingModes(for: CGImageSource) -> Set<ImagePresentationComponent.ViewingMode>](./supportedviewingmodes%28for%29-7za1y.md)
-  The viewing modes supported by the provided image source.
+- [static func supportedViewingModes(for: ImagePresentationComponent.Spatial3DImage) -> Set<ImagePresentationComponent.ViewingMode>](./supportedviewingmodes%28for%29-4emjx.md)
+  The viewing modes supported by the provided spatial 3D image.
 
 
 ---

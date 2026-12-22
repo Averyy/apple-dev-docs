@@ -32,6 +32,11 @@ let layers: RenderLayer.Set = [.defaultLayer, RenderLayer("com.myapp.hero")]
 
 ## Topics
 
+### Creating a set
+- [init()](./set/init%28%29.md)
+  Creates an empty set of render layers.
+- [init<S>(S)](./set/init%28_%29.md)
+  Creates a set of render layers from a sequence.
 ### Inspecting the set
 - [var count: Int](./set/count.md)
   The number of layers in the set.
@@ -39,12 +44,7 @@ let layers: RenderLayer.Set = [.defaultLayer, RenderLayer("com.myapp.hero")]
   A Boolean value indicating whether the set contains no layers.
 - [func contains(RenderLayer) -> Bool](./set/contains%28_%29.md)
   Returns a Boolean value indicating whether the set contains the given layer.
-### Initializers
-- [init()](./set/init%28%29.md)
-  Creates an empty set of render layers.
-- [init<S>(S)](./set/init%28_%29.md)
-  Creates a set of render layers from a sequence.
-### Instance Methods
+### Modifying the set
 - [func insert(RenderLayer) -> (inserted: Bool, memberAfterInsert: RenderLayer)](./set/insert%28_%29.md)
   Inserts the given layer into the set.
 - [func remove(RenderLayer) -> RenderLayer?](./set/remove%28_%29.md)

@@ -21,7 +21,9 @@ Country IDs are returned by [`Search Geo Locations`](../searches-for-a-list-of-g
 
 ```json
 "country": {
-  "include": ["1125"]
+  "include": [
+    "1125"
+  ]
 }
 ```
 

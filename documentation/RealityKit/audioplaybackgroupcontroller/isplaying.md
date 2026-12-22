@@ -25,6 +25,12 @@ A Boolean value that indicates whether playback is currently active.
 
 You may experience a small delay between when you call the [`play()`](./play%28%29.md) method and when the [`isPlaying`](./isplaying.md) property reports `true`.
 
+## See Also
+
+### Accessing playback state
+- [let resourcesAndEntities: [(AudioResource, Entity)]](./resourcesandentities.md)
+  The resource and entity tuples that comprise the playback group
+
 
 ---
 

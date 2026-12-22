@@ -2,7 +2,7 @@
 
 **Framework**: MapKit  
 **Role**: Sample Code  
-**Download**: [DeclutteringAMapWithMapKitAnnotationClustering.zip](https://docs-assets.developer.apple.com/published/8f52e0ee5541/DeclutteringAMapWithMapKitAnnotationClustering.zip)
+**Download**: [DeclutteringAMapWithMapKitAnnotationClustering.zip](https://docs-assets.developer.apple.com/published/b91c1b00fec7/DeclutteringAMapWithMapKitAnnotationClustering.zip)
 
 Enhance the readability of a map by replacing overlapping annotations with a clustering annotation view.
 
@@ -10,7 +10,7 @@ Enhance the readability of a map by replacing overlapping annotations with a clu
 - iOS 18.0+
 - iPadOS 18.0+
 - Mac Catalyst 18.0+
-- Xcode 16.3+
+- Xcode 27.0+
 
 ## Overview
 

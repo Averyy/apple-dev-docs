@@ -22,6 +22,8 @@ struct Filter
 
 ## Topics
 
+### Creating a filter
+- [init()](./filter-swift.struct/init%28%29.md)
 ### Configuring the filter
 - [var includeFlags: NavigationMeshResource.FlagGroup](./filter-swift.struct/includeflags.md)
   The set of flags to include when pathfinding. The path will only move through polygons that have any of these flags set.
@@ -29,8 +31,6 @@ struct Filter
   The set of flags to ignore when pathfinding. The path will not be able to move through any polygons with any of these flags set.
 - [var areaCosts: [NavigationMeshResource.Area : Float]](./filter-swift.struct/areacosts.md)
   The costs for pathing through an area. The path can move through polygons with these areas, but will try to find the lowest-cost path, avoiding high-cost areas if possible.
-### Initializers
-- [init()](./filter-swift.struct/init%28%29.md)
 
 ## See Also
 

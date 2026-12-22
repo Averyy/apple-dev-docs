@@ -60,6 +60,10 @@ entity.components.set(ReverbComponent(reverb: reverb))
 ### Creating a custom mesh
 - [convenience init(positions: [SIMD3<Float>], triangleIndices: [UInt32], materials: [UInt32]) throws](./reverbmeshresource/init%28positions,triangleindices,materials%29.md)
   Creates a reverb mesh resource from a list of positions, triangle indices, and material indices.
+- [convenience init(from: [MeshDescriptor]) throws](./reverbmeshresource/init%28from%29-4gz03.md)
+  Creates a reverb mesh resource from a list of mesh descriptors.
+- [convenience init(from: MeshResource) throws](./reverbmeshresource/init%28from%29-7ebm8.md)
+  Creates a reverb mesh resource from a mesh resource.
 ### Initializers
 - [convenience(from:)](./reverbmeshresource/init%28from%29.md)
   Creates a reverb mesh resource from a mesh resource.

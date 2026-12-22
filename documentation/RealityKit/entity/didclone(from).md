@@ -36,8 +36,8 @@ This method clones all component data automatically. When you clone an entity th
   Creates a new entity.
 - [convenience init(components: [any Component])](./init%28components%29-1lmhe.md)
   Creates an entity with multiple components.
-- [convenience init(components: [any Component])](./init%28components%29-1lmhe.md)
-  Creates an entity with multiple components.
+- [convenience init<each T>(components: repeat each T)](./init%28components%29-5cxxk.md)
+  Creates an entity with one or multiple components.
 - [func clone(recursive: Bool) -> Self](./clone%28recursive%29.md)
   Duplicates an entity to create a new entity.
 

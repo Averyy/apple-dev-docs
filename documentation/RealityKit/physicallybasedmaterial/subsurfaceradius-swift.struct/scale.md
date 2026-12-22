@@ -18,6 +18,12 @@
 var scale: Float
 ```
 
+## See Also
+
+### Accessing scale and texture data
+- [var texture: PhysicallyBasedMaterial.Texture?](./texture.md)
+- [static let textureSemantic: TextureResource.Semantic](./texturesemantic.md)
+
 
 ---
 

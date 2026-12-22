@@ -21,7 +21,9 @@ Applies to App Store campaigns. Uses the [`TargetingDataUpdate`](../targetingdat
 
 ```json
 "minAge": {
-  "include": ["18"]
+  "include": [
+    "18"
+  ]
 }
 ```
 

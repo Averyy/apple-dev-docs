@@ -18,6 +18,14 @@
 init(_ rect3D: Rect3D)
 ```
 
+## See Also
+
+### Creating a bounding box
+- [init()](./init%28%29.md)
+  Creates an empty bounding box.
+- [init(min: SIMD3<Float>, max: SIMD3<Float>)](./init%28min,max%29.md)
+  Creates a bounding box with the given settings.
+
 
 ---
 

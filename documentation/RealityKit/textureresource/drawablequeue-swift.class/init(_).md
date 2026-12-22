@@ -25,6 +25,12 @@ Create a new drawable queue.
 
 - `descriptor`: A descriptor object that describes the texture to be created.
 
+## See Also
+
+### Creating a queue
+- [TextureResource.DrawableQueue.Descriptor](./descriptor.md)
+  Describes the texture managed by the drawable queue
+
 
 ---
 

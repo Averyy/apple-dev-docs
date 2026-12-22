@@ -7,7 +7,7 @@
 Get a list of assignments currently assigned to a user or device.
 
 **Availability**:
-- VPP License Management 1.1+
+- VPP License Management 1.1+ - Deprecated in 2.0
 
 > **Deprecated**: This legacy API is currently in maintenance mode. Apple won’t add any new functionality to it.
 

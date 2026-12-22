@@ -15,6 +15,29 @@ Request body for the impression share query endpoint.
 object ImpressionShareQueryRequest
 ```
 
+## Fields
+
+Use `fields` to choose which properties each returned object includes. If `fields` is omitted, null, or empty, all properties are returned.
+
+| Field | Description |
+| --- | --- |
+| `day` | Date of the data point. Returned for `DAILY` granularity. |
+| `week` | Week of the data point. Returned for `WEEKLY_SUN_SAT` granularity. |
+| `appName` | Name of the app. |
+| `promotedObjectId` | Identifier of the promoted object. |
+| `countryOrRegion` | Country or region of the data point. |
+| `searchTerm` | Search term the data applies to. |
+| `lowImpressionShare` | Low end of the impression share range. |
+| `highImpressionShare` | High end of the impression share range. |
+| `rank` | Rank of the app for the search term. Returned only when requested or when `fields` is omitted. |
+| `searchPopularity1to5` | Search popularity of the term on a scale of 1 to 5. |
+
+Granularity affects the date column:
+
+- The date column is added automatically based on `timeRange.granularity`, even if you don’t request it. This is `day` for `DAILY` and `week` for `WEEKLY_SUN_SAT`.
+- `day` can’t be requested with `WEEKLY_SUN_SAT`.
+- `week` can’t be requested with `DAILY`.
+
 ## Example
 
 ```json
@@ -61,6 +84,9 @@ object ImpressionShareQueryRequest
 
 ## Properties
 
+- `fields` ([string]): Names of the response properties to include in each returned object. If omitted, null, or empty, all properties are returned. See the Fields table below this list for the allowed values and behavior.
+
+  **Allowed Values**: `day`, `week`, `appName`, `promotedObjectId`, `countryOrRegion`, `searchTerm`, `lowImpressionShare`, `highImpressionShare`, `rank`, `searchPopularity1to5`
 - `filters` ([Filter]): Filter conditions. All filters are optional. See [`Filter`](./filter.md) for the supported operators.
 - `sorting` ([Sorting]): Sort criteria. Maximum 2 sort fields. Any response field can be sorted on. Default is `day` descending for `DAILY` and `week` descending for `WEEKLY_SUN_SAT`.
 - `timeRange` (ImpressionShareTimeRange) *(required)*: Specifies the date window to query. `timeZone` is optional and fixed to UTC. See [`ImpressionShareTimeRange`](./impressionsharetimerange.md) for details.

@@ -65,6 +65,16 @@ await MainActor.run {
 - `resourceName`: A unique name for syncing the texture resource across the network. The name is empty if you don’t include one.
 - `options`: A configuration for generating the texture.
 
+## See Also
+
+### Creating a cube texture resource
+- [TextureResource.DimensionsCube](./dimensionscube.md)
+  The dimensions of the cube texture.
+- [convenience(cubeFromEquirectangular:named:quality:faceSize:options:)](./init%28cubefromequirectangular,named,quality,facesize,options%29.md)
+  Asynchronously creates a cube texture resource from an equirectangular image.
+- [convenience(cubeFromImage:named:options:)](./init%28cubefromimage,named,options%29.md)
+  Asynchronously creates a cube texture resource from a 2D image of cube faces.
+
 
 ---
 

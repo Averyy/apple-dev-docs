@@ -35,6 +35,8 @@ convenience init(configuration: LowLevelRenderer.Configuration, renderContext: a
 ### Creating a renderer
 - [LowLevelRenderer.Configuration](./configuration.md)
   The configuration for a renderer.
+- [init(resources: LowLevelRenderer.Resources) throws(LowLevelRendererError)](./init%28resources%29.md)
+  Creates a renderer using pre-compiled GPU resources.
 
 
 ---

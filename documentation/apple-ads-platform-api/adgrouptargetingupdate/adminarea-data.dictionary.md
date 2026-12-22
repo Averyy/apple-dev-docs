@@ -21,7 +21,9 @@ Admin area IDs are returned by [`Search Geo Locations`](../searches-for-a-list-o
 
 ```json
 "adminArea": {
-  "include": ["2068"]
+  "include": [
+    "2068"
+  ]
 }
 ```
 

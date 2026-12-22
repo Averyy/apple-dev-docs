@@ -42,6 +42,7 @@ for component in entity.components {
   Adds a new component to the set, or overrides an existing one.
 - [func set([any Component])](./componentset/set%28_%29-2qzsc.md)
   Adds multiple components to the set, overriding any existing components of the same type.
+- [func set<T>(T)](./componentset/set%28_%29-ogkv.md)
 - [func remove(any Component.Type)](./componentset/remove%28_%29.md)
   Removes the component of the specified type from the collection.
 - [func removeAll()](./componentset/removeall%28%29.md)
@@ -51,6 +52,8 @@ for component in entity.components {
   Gets or sets the component of the specified type.
 - [subscript(any Component.Type) -> (any Component)?](./componentset/subscript%28_%29-47rhg.md)
   Gets or sets the component with a specific dynamically supplied type.
+- [subscript<T>(T.Type) -> T?](./componentset/subscript%28_%29-8cvzs.md)
+  Gets or sets the component of the specified type.
 ### Counting members
 - [var count: Int](./componentset/count.md)
   The number of components in the collection.

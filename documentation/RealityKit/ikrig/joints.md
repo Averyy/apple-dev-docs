@@ -20,6 +20,12 @@ A collection of all of the rig’s joint settings.
 var joints: IKRig.JointCollection
 ```
 
+## See Also
+
+### Configuring joints and constraints
+- [var constraints: IKRig.ConstraintsCollection](./constraints.md)
+  A collection of all of the rig’s constraint settings.
+
 
 ---
 

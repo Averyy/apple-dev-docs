@@ -40,6 +40,11 @@ An entity acquires a [`Transform`](./transform.md) component, as well as a set o
   Creates a new transform from the specified Euler angles.
 - [init(matrix: float4x4)](./transform/init%28matrix%29.md)
   Creates a new transform represented as a 4x4 matrix.
+- [init(AffineTransform3D)](./transform/init%28_%29.md)
+- [init(projectiveTransform: ProjectiveTransform3D)](./transform/init%28projectivetransform%29-2mch1.md)
+  A convenience initializer for the Transform Component that takes a `ProjectiveTransform3D`
+- [init(projectiveTransform: ProjectiveTransform3DFloat)](./transform/init%28projectivetransform%29-6cp20.md)
+  A convenience initializer for the Transform Component that takes a `ProjectiveTransform3DFloat`
 ### Setting transform properties
 - [var scale: SIMD3<Float>](./transform/scale.md)
   The scaling factor applied to the entity.
@@ -52,8 +57,10 @@ An entity acquires a [`Transform`](./transform.md) component, as well as a set o
 ### Getting the identity transform
 - [static let identity: Transform](./transform/identity.md)
   The identity transform.
+### Applying a transform
+- [func applying(ProjectiveTransform3DFloat) -> Transform](./transform/applying%28_%29.md)
+  Returns a transformed copy of the value.
 ### Initializers
-- [init(AffineTransform3D)](./transform/init%28_%29.md)
 - [init(projectiveTransform:)](./transform/init%28projectivetransform%29.md)
   A convenience initializer for the Transform Component that takes a `ProjectiveTransform3D`
 ### Instance Methods

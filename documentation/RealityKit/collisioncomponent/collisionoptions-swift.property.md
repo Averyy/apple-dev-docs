@@ -18,6 +18,12 @@
 var collisionOptions: CollisionComponent.CollisionOptions { get set }
 ```
 
+## See Also
+
+### Configuring collision reporting
+- [CollisionComponent.CollisionOptions](./collisionoptions-swift.struct.md)
+  The options set that defines how a collision object reports collisions.
+
 
 ---
 

@@ -38,6 +38,11 @@ environment.components.set(probeComponent)
 
 ### Creating a probe component
 - [init(source: VirtualEnvironmentProbeComponent.Source, influence: VirtualEnvironmentProbeComponent.Influence)](./virtualenvironmentprobecomponent/init%28source,influence%29.md)
+- [init(source: VirtualEnvironmentProbeComponent.Source)](./virtualenvironmentprobecomponent/init%28source%29.md)
+  Creates a virtual-environment probe component.
+### Choosing the lighting source
+- [var source: VirtualEnvironmentProbeComponent.Source](./virtualenvironmentprobecomponent/source-swift.property.md)
+  The source of diffuse and specular lighting for environment lighting calculations.
 ### Configuring probe influence
 - [var influence: VirtualEnvironmentProbeComponent.Influence](./virtualenvironmentprobecomponent/influence-swift.property.md)
 - [VirtualEnvironmentProbeComponent.Influence](./virtualenvironmentprobecomponent/influence-swift.struct.md)
@@ -45,12 +50,6 @@ environment.components.set(probeComponent)
 ### Structures
 - [VirtualEnvironmentProbeComponent.Probe](./virtualenvironmentprobecomponent/probe.md)
   A sample of the environment around a point in a scene the system uses for environment-based lighting.
-### Initializers
-- [init(source: VirtualEnvironmentProbeComponent.Source)](./virtualenvironmentprobecomponent/init%28source%29.md)
-  Creates a virtual-environment probe component.
-### Instance Properties
-- [var source: VirtualEnvironmentProbeComponent.Source](./virtualenvironmentprobecomponent/source-swift.property.md)
-  The source of diffuse and specular lighting for environment lighting calculations.
 ### Enumerations
 - [VirtualEnvironmentProbeComponent.Source](./virtualenvironmentprobecomponent/source-swift.enum.md)
   Options that define the source of diffuse and specular lighting for environment lighting calculations.

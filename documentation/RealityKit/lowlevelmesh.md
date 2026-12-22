@@ -161,7 +161,7 @@ The [`MeshResource`](./meshresource.md) retains a reference to the `LowLevelMesh
   Retrieves a Metal vertex buffer you can use to replace the contents of the specified buffer on the GPU using Metal.
 - [func replaceIndices(using: any MTLCommandBuffer) -> any MTLBuffer](./lowlevelmesh/replaceindices%28using%29.md)
   Retrieves a Metal index buffer that you can use to replace the indices of this low-level mesh.
-### Structures
+### Supporting types
 - [LowLevelMesh.Attribute](./lowlevelmesh/attribute.md)
   An object that determines how to store vertex attribute data in memory and map it to RealityKit shader attributes.
 - [LowLevelMesh.Descriptor](./lowlevelmesh/descriptor-swift.struct.md)
@@ -172,7 +172,6 @@ The [`MeshResource`](./meshresource.md) retains a reference to the `LowLevelMesh
   An object that describes a range of primitives to display, and their material index.
 - [LowLevelMesh.PartsCollection](./lowlevelmesh/partscollection.md)
   An object that holds a mutable collection low-level mesh parts.
-### Enumerations
 - [LowLevelMesh.VertexSemantic](./lowlevelmesh/vertexsemantic.md)
   Designates the intended usage of a vertex attribute.
 

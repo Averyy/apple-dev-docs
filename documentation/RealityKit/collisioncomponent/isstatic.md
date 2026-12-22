@@ -24,6 +24,12 @@ var isStatic: Bool { get set }
 
 When an object is static the physics engine recognizes that the object isn’t moving, which typically improves performance.
 
+## See Also
+
+### Setting the collision mode
+- [var mode: CollisionComponent.Mode](./mode-swift.property.md)
+  The collision mode.
+
 
 ---
 

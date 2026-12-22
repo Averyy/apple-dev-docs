@@ -33,6 +33,8 @@ struct Resources
   Encodes draw calls for the frame into the given command buffer using a caller-controlled render callback.
 - [LowLevelRenderer.RenderState](./renderstate.md)
   The per-frame render state passed to the `render(using:_:)` callback.
+- [var time: Float](./time.md)
+  The scene time, in seconds, that the renderer passes to shaders as a uniform.
 
 
 ---

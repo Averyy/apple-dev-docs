@@ -26,11 +26,11 @@ struct FrictionOverridesCollection
   The pair of materials whose combined frictions are overridden.
 - [ClothSimulationComponent.FrictionOverridesCollection.Value](./frictionoverridescollection/value.md)
   The combined frictions that override the frictions used between a pair of materials.
-### Removing overrides
-- [func removeOverride(forKey: ClothSimulationComponent.FrictionOverridesCollection.Key)](./frictionoverridescollection/removeoverride%28forkey%29.md)
-### Subscripts
+### Accessing overrides
 - [subscript(ClothSimulationComponent.FrictionOverridesCollection.Key) -> ClothSimulationComponent.FrictionOverridesCollection.Value?](./frictionoverridescollection/subscript%28_%29.md)
   Accesses the friction override for the given material pair, returning `nil` if no override exists.
+### Removing overrides
+- [func removeOverride(forKey: ClothSimulationComponent.FrictionOverridesCollection.Key)](./frictionoverridescollection/removeoverride%28forkey%29.md)
 
 ## Relationships
 

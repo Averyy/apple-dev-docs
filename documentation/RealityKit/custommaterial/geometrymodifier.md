@@ -44,14 +44,13 @@ For more information on creating custom materials and writing shader functions, 
 ### Creating geometry modifier objects
 - [init(named: String, in: any MTLLibrary)](./geometrymodifier/init%28named,in%29.md)
   Creates a geometry modifier object from a named function in a Metal library.
+- [init(named: String, in: any MTLLibrary, constantValues: MTLFunctionConstantValues)](./geometrymodifier/init%28named,in,constantvalues%29.md)
+  Creates a geometry modifier with the specified function constant values.
 ### Accessing geometry modifier properties
 - [var name: String](./geometrymodifier/name.md)
   The name of the geometry modifier function.
 - [var library: any MTLLibrary](./geometrymodifier/library.md)
   The Metal library that contains this surface shader function.
-### Initializers
-- [init(named: String, in: any MTLLibrary, constantValues: MTLFunctionConstantValues)](./geometrymodifier/init%28named,in,constantvalues%29.md)
-  Creates a geometry modifier with the specified function constant values.
 
 ## Relationships
 

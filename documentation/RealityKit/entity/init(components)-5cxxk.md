@@ -53,6 +53,18 @@ let sphereEntity = Entity(
 
 - `components`: A comma-delimited list of components to add to the entity.
 
+## See Also
+
+### Creating an entity
+- [init()](./init%28%29.md)
+  Creates a new entity.
+- [convenience init(components: [any Component])](./init%28components%29-1lmhe.md)
+  Creates an entity with multiple components.
+- [func clone(recursive: Bool) -> Self](./clone%28recursive%29.md)
+  Duplicates an entity to create a new entity.
+- [func didClone(from: Entity)](./didclone%28from%29.md)
+  Tells a newly cloned entity that cloning is complete.
+
 
 ---
 

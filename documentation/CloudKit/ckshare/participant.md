@@ -49,7 +49,7 @@ Participants with write permissions can modify or delete any record that you inc
 ### Accessing the Participant’s Identity
 - [var userIdentity: CKUserIdentity](./participant/useridentity.md)
   The identity of the participant.
-### Managing the Participant’s Capabilites
+### Managing the Participant’s Capabilities
 - [var permission: CKShare.ParticipantPermission](./participant/permission-swift.property.md)
   The participant’s permission level for the share.
 - [CKShare.Participant.Permission](./participant/permission-swift.typealias.md)
@@ -62,9 +62,6 @@ Participants with write permissions can modify or delete any record that you inc
   A type that represents the role for a participant.
 - [CKShare.ParticipantRole](./participantrole.md)
   Constants that represent the role of a share’s participant.
-### Deprecated
-- [Deprecated Symbols](../participant-deprecated-symbols.md)
-  Review unsupported symbols and their replacements.
 ### Initializers
 - [init?(coder: NSCoder)](./participant/init%28coder%29.md)
 ### Instance Properties

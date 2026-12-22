@@ -20,6 +20,12 @@ Creates a new instance with [`PhysicallyBasedMaterial.BaseColor`](../physicallyb
 init(baseColor: PhysicallyBasedMaterial.BaseColor)
 ```
 
+## See Also
+
+### Creating a decal component
+- [init()](./init%28%29.md)
+  Creates a new instance without a base color.
+
 
 ---
 

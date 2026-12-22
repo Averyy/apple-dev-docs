@@ -28,6 +28,12 @@ convenience init(from skeleton: MeshResource.Skeleton) throws
 
 - `skeleton`: The mesh resource skeleton to convert.
 
+## See Also
+
+### Creating a skeleton resource
+- [convenience init(named: String, rootJoint: SkeletonResource.Joint, animationEvaluation: SkeletonResource.AnimationEvaluation) throws](./init%28named,rootjoint,animationevaluation%29.md)
+  Creates a skeleton resource with the specified name, joint hierarchy, and animation-evaluation data.
+
 
 ---
 

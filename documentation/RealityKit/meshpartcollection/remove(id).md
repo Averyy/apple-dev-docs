@@ -30,6 +30,12 @@ mutating func remove(id: String) -> MeshResource.Part?
   Remove all the parts.
 - [func update(MeshResource.Part) -> MeshResource.Part?](./update%28_%29.md)
   Update an existing part. The old part is returned.
+- [var count: Int](./count.md)
+  Number of parts.
+- [var isEmpty: Bool](./isempty.md)
+  True if there are no parts.
+- [subscript(String) -> MeshResource.Part?](./subscript%28_%29.md)
+  Read a part given its id.
 
 
 ---

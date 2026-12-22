@@ -22,12 +22,12 @@ struct BufferParameter
 
 ## Topics
 
+### Identifying the parameter
+- [var name: String](./bufferparameter/name.md)
+  The name of the buffer parameter as declared in the Metal shader.
 ### Accessing the buffer size
 - [var size: Int](./bufferparameter/size.md)
   The byte size of the buffer parameter.
-### Instance Properties
-- [var name: String](./bufferparameter/name.md)
-  The name of the buffer parameter as declared in the Metal shader.
 
 ## Relationships
 

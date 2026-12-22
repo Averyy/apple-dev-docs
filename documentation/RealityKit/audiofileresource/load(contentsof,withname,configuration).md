@@ -25,6 +25,12 @@ Loads an AudioFileResource synchronously.
 
 > ❗ **Important**: The name provided **must** be unique.
 
+## See Also
+
+### Loading audio from a URL
+- [convenience init(contentsOf: URL, withName: String?, configuration: AudioFileResource.Configuration) async throws](./init%28contentsof,withname,configuration%29.md)
+  Initializes an AudioFileResource asynchronously.
+
 
 ---
 

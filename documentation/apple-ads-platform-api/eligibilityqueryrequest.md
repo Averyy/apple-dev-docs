@@ -19,7 +19,7 @@ object EligibilityQueryRequest
 
 The `EligibilityQueryRequest` object is the request body for the eligibility query endpoint. To filter, paginate, and sort the app eligibility records returned, use it.
 
-The `filters` array accepts `QueryFilter` objects targeting filterable fields on the eligibility resource. Combine multiple filters to narrow results. For example, filter by `adamId` to check eligibility for a specific app.
+The `filters` array accepts `QueryFilter` objects targeting filterable fields on the eligibility resource. Combine multiple filters to narrow results. An `adamId` filter with the `EQUALS` operator is required. Requests without it return an error.
 
 The `filters` array supports the following fields:
 
@@ -61,6 +61,7 @@ The `filters` array supports the following fields:
 - `filters` ([QueryFilter]): See [`QueryFilter`](./queryfilter.md) for details.
 - `sorting` ([QuerySort]): See [`QuerySort`](./querysort.md) for details.
 - `pagination` (QueryPagination): See [`QueryPagination`](./querypagination.md) for details.
+- `fields` ([string]): Names of the response properties to include in each returned object. If omitted, null, or empty, all properties are returned. Some properties are returned by default, whether or not they are listed.
 
 ## See Also
 

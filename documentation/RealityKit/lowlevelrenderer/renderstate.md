@@ -44,6 +44,8 @@ struct RenderState
   Encodes draw calls for the frame into the given command buffer using a caller-controlled render callback.
 - [LowLevelRenderer.Resources](./resources.md)
   Prepared GPU resources for a renderer.
+- [var time: Float](./time.md)
+  The scene time, in seconds, that the renderer passes to shaders as a uniform.
 
 
 ---

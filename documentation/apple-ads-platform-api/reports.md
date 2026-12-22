@@ -34,7 +34,7 @@ Every report request uses either [`AppsReportingRequest`](./appsreportingrequest
 - The `filters` field is an array of [`Filter`](./filter.md) conditions that narrow results by field, operator, and value.
 - The `sorting` field is an array of [`Sorting`](./sorting.md) objects that order rows by field and direction.
 - The `pagination` field uses [`RequestPagination`](./requestpagination.md), with `offset` and `pageSize` (maximum 5000, default 100).
-- The `fields` field is an optional list of field names to return. Omit it to receive all fields.
+- The `fields` field is an optional list of response property names to include. If omitted, null, or empty, all properties are returned. Some properties are returned by default, whether or not they are listed.
 - The `groupBy` field is an optional dimensional breakdown. Supported values differ between Apps and Brands, and additional restrictions apply at the keyword and search term entity levels. When you omit `groupBy`, the response returns one aggregate row per entity with no dimensional breakdown. We recommend providing at least one `groupBy` value to get meaningful segmented data in most reporting use cases.
 - The `options` field sets row inclusion flags via [`AppsOptions`](./appsoptions.md) or [`BrandsOptions`](./brandsoptions.md).
 

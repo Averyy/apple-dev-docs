@@ -2,315 +2,315 @@
   "hashes": {
     "https://docs.swift.org/latest/data/documentation/embeddedswift.json": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/EmbeddedSwift.md",
-      "hash": "7f539c62a8567fe9e8824c4f14c01c59d05a1d4b4565ebbb441a85a86673dfff"
+      "hash": "92f1a160b4e00c9ade59c4a32dd40f889aa93f75c8cfc800e088b2b3ca5e77b2"
     },
     "https://docs.swift.org/latest/data/documentation/embeddedswift/abi.json": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/abi.md",
-      "hash": "de73e8add134ca4e81ece4d0ca247ffd9f51b8a08c1d16bf9056f99696c74840"
+      "hash": "d75d2ed17b5684fff7426fd4d3360e54e9dcc2f3d7b2aa7ff7d5b1027b298feb"
     },
     "https://docs.swift.org/latest/data/documentation/embeddedswift/baremetal.json": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/baremetal.md",
-      "hash": "cb0a14ecc21ad9a295449c189115763bd1f8dd4c8bd47847bcbdb2e0f84d644c"
+      "hash": "9fa46b205e4612b1516f8c1741f599f21fdc305611b22b564eb81d5b1d3e0c93"
     },
     "https://docs.swift.org/latest/data/documentation/embeddedswift/basics.json": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/basics.md",
-      "hash": "d44291a7232b2efa2e5f1fb0caddcc430db12cede407513d6d0dd447eb6dab14"
+      "hash": "92cc2084e5da0d3054debb52085ce3109358b3b414276ece346c1e5ef2c1d9f4"
     },
     "https://docs.swift.org/latest/data/documentation/embeddedswift/conditionalcompilation.json": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/conditionalcompilation.md",
-      "hash": "a4665034614e5d40a80d55e48e9afba204a44e8fc8423ed67726118b65abb706"
+      "hash": "0ac8129ddddb867598864e92101452349b65ca55385a1fb7084a1e2a11ed7d3b"
     },
     "https://docs.swift.org/latest/data/documentation/embeddedswift/esp32guide.json": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/esp32guide.md",
-      "hash": "af2669f1108963fa46de3a0481bf434b3ecd7a7f0b7ad234010ce32249ea6b2a"
+      "hash": "fbdd3d9450ae592a5be9cc675503ef3039dc97e1244b2ee1cbcc15915e549f1d"
     },
     "https://docs.swift.org/latest/data/documentation/embeddedswift/esp32ledstripguide.json": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/esp32ledstripguide.md",
-      "hash": "b388caeeb5b37f355da9093baf6907e3914767c403280ac3aad96ff4a571effe"
+      "hash": "d8b8f042cfdeec98ac00f1e91b7cafc904cc9d431881b085e0bcf5ca2966acad"
     },
     "https://docs.swift.org/latest/data/documentation/embeddedswift/esp32uartechoguide.json": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/esp32uartechoguide.md",
-      "hash": "6664e0cc6f54f830d6512cac2575e40ffb521bf2ea539b3e2eb6f9aa9e675c28"
+      "hash": "1c9abc3b0b3dcd5a6c2d20e7fe387a17adfe7ad3899341ec124d4d788244b614"
     },
     "https://docs.swift.org/latest/data/documentation/embeddedswift/examples.json": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/examples.md",
-      "hash": "0ec6fd5f0af75cded7dd9e8f1e972bf18f7c376b36eeddf2fba0598012cbc73c"
+      "hash": "a59f0f17c0f8525a92cfdfe6cc32f15078628883f732049d6ea087fc647b7071"
     },
     "https://docs.swift.org/latest/data/documentation/embeddedswift/existentials.json": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/existentials.md",
-      "hash": "931b52a3717f6f3042815e9b0007bcb05b88fbf21f0d1956db30dd3131485b02"
+      "hash": "41db375d0958329973440cbaf23deb506a0297664e59528ce80581383cf751f6"
     },
     "https://docs.swift.org/latest/data/documentation/embeddedswift/externaldependencies.json": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/externaldependencies.md",
-      "hash": "b0a9895fa223f8f9a822b065debfca07c57519e474c4119ea68b2742ef929967"
+      "hash": "b0d95de5326d655c87b1e21fd7d8a020da1809e7c35d1b3bb3f277507a85ae3e"
     },
     "https://docs.swift.org/latest/data/documentation/embeddedswift/harmonyguide.json": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/harmonyguide.md",
-      "hash": "5f11917bf6d1eb2acc7cb0fbea506dc23f221f08bcd28d75d00072bdd4c7ae3b"
+      "hash": "1b50ccfd386df062b84f8bd5cce6bde4751a240b5fb0401f2ff8c6943339df31"
     },
     "https://docs.swift.org/latest/data/documentation/embeddedswift/installembeddedswift.json": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/installembeddedswift.md",
-      "hash": "596cdcd7d62813382bba4ff94dd0acce6720850e89f6bc74285faa93fcbf6ea6"
+      "hash": "abc39a76c1176e5b2e2b3446e76d4e4449515cc9b882fadae4ce88082355070c"
     },
     "https://docs.swift.org/latest/data/documentation/embeddedswift/integratewithpico.json": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/integratewithpico.md",
-      "hash": "43ea7c95f5bafabace70fd9310b500894f47601770f97646cca2069adc2b96c3"
+      "hash": "6d7c84739a9a4e97f00c37b9b4084dd6735a52a638320461ea39d3aa04a3065a"
     },
     "https://docs.swift.org/latest/data/documentation/embeddedswift/integratewithzephyr.json": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/integratewithzephyr.md",
-      "hash": "fbd1eefad11f6fffa47a35f46b5205db057b58ccf432f7d1d607d9eeed5dfdf3"
+      "hash": "209bf35887c26319c38d52be27934eb3cc721378403280a64f943d6d4ff9424b"
     },
     "https://docs.swift.org/latest/data/documentation/embeddedswift/integratingwithplatforms.json": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/integratingwithplatforms.md",
-      "hash": "03e9d24928ff7dde91c72086eefdde5019f4f3354666e5a463e4560a5c206ae4"
+      "hash": "00a3980be598ad9bcc1548167e606a8a6c6b4ef16f4b892c31280533e03c3c5a"
     },
     "https://docs.swift.org/latest/data/documentation/embeddedswift/introduction.json": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/introduction.md",
-      "hash": "7d44f2b85ea4c48282c839b04106ff5c4b62aea613c0091b9c635cb18a78c330"
+      "hash": "b0bb398c9fe77cce585eb27f072408542d1c84539586c426c20e1a5480a05810"
     },
     "https://docs.swift.org/latest/data/documentation/embeddedswift/languagesubset.json": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/languagesubset.md",
-      "hash": "9503934211f0e191e70a0e515d6bfee94d80797c0251c63058178ccb36b5578f"
+      "hash": "02956fbf7aa31b5d99866e7b659700e695be3f524f409f34cebc010c02cc8bb3"
     },
     "https://docs.swift.org/latest/data/documentation/embeddedswift/libraries.json": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/libraries.md",
-      "hash": "5055dfdfa9675336eb1638f8ca2ad0bc70cf14474b7ecf5e084ab02b9fa19cdb"
+      "hash": "41c1df6db5e8f427094b45744c109b93de77d3cb661f2791fc0b07f6dda9bfc1"
     },
     "https://docs.swift.org/latest/data/documentation/embeddedswift/macosguide.json": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/macosguide.md",
-      "hash": "4b6c2b8863b39e9d579d3905d9a6d592833098d6670001d1d293b432ff10da42"
+      "hash": "07fdafa483232c9706b0cf2d7a901afd773d127a0046ba547c60ddfaf1487e12"
     },
     "https://docs.swift.org/latest/data/documentation/embeddedswift/nonfinalgenericmethods.json": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/nonfinalgenericmethods.md",
-      "hash": "73198688aaa07851ca2753ffd2fc891e60af0d21cd9fdf6e1d123fc3b180de62"
+      "hash": "70798b9acf80d3565fc5feb9e468efcd1576c95e380e40ed3cac9f97a4587b20"
     },
     "https://docs.swift.org/latest/data/documentation/embeddedswift/nrfblinkguide.json": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/nrfblinkguide.md",
-      "hash": "c051bd90d2e0613202c416d73bc628b43be2185e0d8fd828e13ff26b1d4f17ce"
+      "hash": "216b7626dfa0d7b82a75717f87fbfaa5960bf4346ce93960957b891f991c2514"
     },
     "https://docs.swift.org/latest/data/documentation/embeddedswift/nuttxriscvblinkguide.json": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/nuttxriscvblinkguide.md",
-      "hash": "b426ae34c338ca72c8c07a44ff80d4bfac28e6d97a12cce21a4a6e48976c5654"
+      "hash": "5ee04e5de51be7fe1023b5d00f099dfd3fbbb26d94af4a5719afbb6ca4e56151"
     },
     "https://docs.swift.org/latest/data/documentation/embeddedswift/portingtonewplatforms.json": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/portingtonewplatforms.md",
-      "hash": "24299d662851974e36115f4706776721493b45fddfb2de628837b465464ab4f1"
+      "hash": "5e4128afa35089874cbf14745a9b4da02276e0f230111b0ee5e9c6c2f6437dbd"
     },
     "https://docs.swift.org/latest/data/documentation/embeddedswift/rpi4bblinkguide.json": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/rpi4bblinkguide.md",
-      "hash": "3d93ebc4386bae7858218aedd8644afdfa6c8a2be5c1f89f958caa93f039723f"
+      "hash": "1fe223c211890f9497220eccddb83e94e944b5933ca6db66d98f1af48d9d2e4d"
     },
     "https://docs.swift.org/latest/data/documentation/embeddedswift/rpi5blinkguide.json": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/rpi5blinkguide.md",
-      "hash": "37dc5af73d77218b4f30f2bc216a5b2378b92069b30ef1573b7e4c9b97bb7ba3"
+      "hash": "80085fe0fc621e80cbda7c491ffb71d6898b761f3caa50c4c95591863d889791"
     },
     "https://docs.swift.org/latest/data/documentation/embeddedswift/rpipico2neopixelguide.json": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/rpipico2neopixelguide.md",
-      "hash": "e3dca414f33aa1748127a81276f24428ceb51cb33874a6d8796b7a8bf4cbe96c"
+      "hash": "f9ceb7d1d3a6d2b5225eef6514bae1f519dc27f5bddb7af58f99aa78c0e561d1"
     },
     "https://docs.swift.org/latest/data/documentation/embeddedswift/rpipicoblinkguide.json": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/rpipicoblinkguide.md",
-      "hash": "6d421960a4da23bdd301256cc058bd3f669a07caa1c52032b5a8038e8dc55730"
+      "hash": "d4a41239e950a01b2d72f314b03ab9a3252cb1f2443dcdd0e2b4e79e4eaeb5bb"
     },
     "https://docs.swift.org/latest/data/documentation/embeddedswift/rpipicoguide.json": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/rpipicoguide.md",
-      "hash": "45963c7f7820c4fe7987b63738dd8d887ceac00412c0cc97cb2d046c82800484"
+      "hash": "bcf2fa1300603d0ba7ce31fe866d5abc03674e512cd5bb25f3800e204723088f"
     },
     "https://docs.swift.org/latest/data/documentation/embeddedswift/rpipicowblinkguide.json": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/rpipicowblinkguide.md",
-      "hash": "2934e00c523ef0c7464512061721994a8dc407d000cf63ad36c55ff9b40cd853"
+      "hash": "dd533d2115bb612f54578cfea9698b18672529edfe846efbdfb8329f2e6ffb23"
     },
     "https://docs.swift.org/latest/data/documentation/embeddedswift/status.json": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/status.md",
-      "hash": "eb39c784042093417673ea7f2db470e953ede9a68bdc9719b81f2a9d04423603"
+      "hash": "59f55869aa512b85161bf50e198c9b904870d842efcec81aba9f9881aa05e485"
     },
     "https://docs.swift.org/latest/data/documentation/embeddedswift/stm32baremetalguide.json": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/stm32baremetalguide.md",
-      "hash": "c24e3c3a6d5bec8522ebce52654dedb95fecce89ed341a761ec52bdea1f8dd94"
+      "hash": "6753949cec2bd670eae32f69de465bede38332699de79de25b98e1661218e4b4"
     },
     "https://docs.swift.org/latest/data/documentation/embeddedswift/stm32blinkguide.json": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/stm32blinkguide.md",
-      "hash": "d7d24b245c86264e0a17d6fff4f854e27548e5809036708a9cfe6ce575ead772"
+      "hash": "64e5157dba4c030473cddba0d8f451b1f6faf199879707a33e4914d4d093a152"
     },
     "https://docs.swift.org/latest/data/documentation/embeddedswift/stm32lcdlogoguide.json": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/stm32lcdlogoguide.md",
-      "hash": "c3e8f959a48a06f4caa9e4b327626f0c16a9d0836bf335f84f33e05af40a4307"
+      "hash": "830428049c1a352f80e4ae609b2616f4a59be3a8f68a33f289ea78902f8455dd"
     },
     "https://docs.swift.org/latest/data/documentation/embeddedswift/stm32lvglguide.json": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/stm32lvglguide.md",
-      "hash": "0bc05fdc77aec72db32abded82c92a65b8312393388ebd0a8f958e3f4791b282"
+      "hash": "f4d80b9ea91218b41e4c6db94efa551d77db19048f10b3d5df66c0ff2b9eef7f"
     },
     "https://docs.swift.org/latest/data/documentation/embeddedswift/stm32neopixelguide.json": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/stm32neopixelguide.md",
-      "hash": "b00c4149325a567211d593dc01ff6d7c649623ffcd742dba9a5fd0f999424db4"
+      "hash": "1e3871ac48ee61fb332fda57b37f043ac9ec338f1705f82f9222f92928055d6e"
     },
     "https://docs.swift.org/latest/data/documentation/embeddedswift/stm32uartechoguide.json": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/stm32uartechoguide.md",
-      "hash": "10084af2142702bfbc3ec795855e8f1e4a2b160c27bb2d0d6c645ff1c6fa41b8"
+      "hash": "12aeeeec68cc1338dd721782e0f0879a144b1e78cfdf8ed88578ff1e8822b2d0"
     },
     "https://docs.swift.org/latest/data/documentation/embeddedswift/strings.json": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/strings.md",
-      "hash": "97028f85109a2e90a433cf84d41712f74bafd2bb720ed1972e00f81349641b4c"
+      "hash": "5292a0e9724dcd7dee0ec38b696976364e433b71eb8b05465e34db5303f841a3"
     },
     "https://docs.swift.org/latest/data/documentation/embeddedswift/svd2lldbguide.json": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/svd2lldbguide.md",
-      "hash": "9818d8f79da648e0da36ceeb1543144cc4e078db987e5f5f3ca6c349950f5491"
+      "hash": "438dc8068ca3c45c8c84e6f0eb4f68eb38fa5f981297d9ef4c4b7c0242127b51"
     },
     "https://docs.swift.org/latest/documentation/embeddedswift": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/EmbeddedSwift.md",
-      "hash": "7f539c62a8567fe9e8824c4f14c01c59d05a1d4b4565ebbb441a85a86673dfff"
+      "hash": "92f1a160b4e00c9ade59c4a32dd40f889aa93f75c8cfc800e088b2b3ca5e77b2"
     },
     "https://docs.swift.org/latest/documentation/embeddedswift/abi": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/abi.md",
-      "hash": "de73e8add134ca4e81ece4d0ca247ffd9f51b8a08c1d16bf9056f99696c74840"
+      "hash": "d75d2ed17b5684fff7426fd4d3360e54e9dcc2f3d7b2aa7ff7d5b1027b298feb"
     },
     "https://docs.swift.org/latest/documentation/embeddedswift/baremetal": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/baremetal.md",
-      "hash": "cb0a14ecc21ad9a295449c189115763bd1f8dd4c8bd47847bcbdb2e0f84d644c"
+      "hash": "9fa46b205e4612b1516f8c1741f599f21fdc305611b22b564eb81d5b1d3e0c93"
     },
     "https://docs.swift.org/latest/documentation/embeddedswift/basics": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/basics.md",
-      "hash": "d44291a7232b2efa2e5f1fb0caddcc430db12cede407513d6d0dd447eb6dab14"
+      "hash": "92cc2084e5da0d3054debb52085ce3109358b3b414276ece346c1e5ef2c1d9f4"
     },
     "https://docs.swift.org/latest/documentation/embeddedswift/conditionalcompilation": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/conditionalcompilation.md",
-      "hash": "a4665034614e5d40a80d55e48e9afba204a44e8fc8423ed67726118b65abb706"
+      "hash": "0ac8129ddddb867598864e92101452349b65ca55385a1fb7084a1e2a11ed7d3b"
     },
     "https://docs.swift.org/latest/documentation/embeddedswift/esp32guide": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/esp32guide.md",
-      "hash": "af2669f1108963fa46de3a0481bf434b3ecd7a7f0b7ad234010ce32249ea6b2a"
+      "hash": "fbdd3d9450ae592a5be9cc675503ef3039dc97e1244b2ee1cbcc15915e549f1d"
     },
     "https://docs.swift.org/latest/documentation/embeddedswift/esp32ledstripguide": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/esp32ledstripguide.md",
-      "hash": "b388caeeb5b37f355da9093baf6907e3914767c403280ac3aad96ff4a571effe"
+      "hash": "d8b8f042cfdeec98ac00f1e91b7cafc904cc9d431881b085e0bcf5ca2966acad"
     },
     "https://docs.swift.org/latest/documentation/embeddedswift/esp32uartechoguide": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/esp32uartechoguide.md",
-      "hash": "6664e0cc6f54f830d6512cac2575e40ffb521bf2ea539b3e2eb6f9aa9e675c28"
+      "hash": "1c9abc3b0b3dcd5a6c2d20e7fe387a17adfe7ad3899341ec124d4d788244b614"
     },
     "https://docs.swift.org/latest/documentation/embeddedswift/examples": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/examples.md",
-      "hash": "0ec6fd5f0af75cded7dd9e8f1e972bf18f7c376b36eeddf2fba0598012cbc73c"
+      "hash": "a59f0f17c0f8525a92cfdfe6cc32f15078628883f732049d6ea087fc647b7071"
     },
     "https://docs.swift.org/latest/documentation/embeddedswift/existentials": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/existentials.md",
-      "hash": "931b52a3717f6f3042815e9b0007bcb05b88fbf21f0d1956db30dd3131485b02"
+      "hash": "41db375d0958329973440cbaf23deb506a0297664e59528ce80581383cf751f6"
     },
     "https://docs.swift.org/latest/documentation/embeddedswift/externaldependencies": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/externaldependencies.md",
-      "hash": "b0a9895fa223f8f9a822b065debfca07c57519e474c4119ea68b2742ef929967"
+      "hash": "b0d95de5326d655c87b1e21fd7d8a020da1809e7c35d1b3bb3f277507a85ae3e"
     },
     "https://docs.swift.org/latest/documentation/embeddedswift/harmonyguide": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/harmonyguide.md",
-      "hash": "5f11917bf6d1eb2acc7cb0fbea506dc23f221f08bcd28d75d00072bdd4c7ae3b"
+      "hash": "1b50ccfd386df062b84f8bd5cce6bde4751a240b5fb0401f2ff8c6943339df31"
     },
     "https://docs.swift.org/latest/documentation/embeddedswift/installembeddedswift": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/installembeddedswift.md",
-      "hash": "596cdcd7d62813382bba4ff94dd0acce6720850e89f6bc74285faa93fcbf6ea6"
+      "hash": "abc39a76c1176e5b2e2b3446e76d4e4449515cc9b882fadae4ce88082355070c"
     },
     "https://docs.swift.org/latest/documentation/embeddedswift/integratewithpico": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/integratewithpico.md",
-      "hash": "43ea7c95f5bafabace70fd9310b500894f47601770f97646cca2069adc2b96c3"
+      "hash": "6d7c84739a9a4e97f00c37b9b4084dd6735a52a638320461ea39d3aa04a3065a"
     },
     "https://docs.swift.org/latest/documentation/embeddedswift/integratewithzephyr": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/integratewithzephyr.md",
-      "hash": "fbd1eefad11f6fffa47a35f46b5205db057b58ccf432f7d1d607d9eeed5dfdf3"
+      "hash": "209bf35887c26319c38d52be27934eb3cc721378403280a64f943d6d4ff9424b"
     },
     "https://docs.swift.org/latest/documentation/embeddedswift/integratingwithplatforms": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/integratingwithplatforms.md",
-      "hash": "03e9d24928ff7dde91c72086eefdde5019f4f3354666e5a463e4560a5c206ae4"
+      "hash": "00a3980be598ad9bcc1548167e606a8a6c6b4ef16f4b892c31280533e03c3c5a"
     },
     "https://docs.swift.org/latest/documentation/embeddedswift/introduction": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/introduction.md",
-      "hash": "7d44f2b85ea4c48282c839b04106ff5c4b62aea613c0091b9c635cb18a78c330"
+      "hash": "b0bb398c9fe77cce585eb27f072408542d1c84539586c426c20e1a5480a05810"
     },
     "https://docs.swift.org/latest/documentation/embeddedswift/languagesubset": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/languagesubset.md",
-      "hash": "9503934211f0e191e70a0e515d6bfee94d80797c0251c63058178ccb36b5578f"
+      "hash": "02956fbf7aa31b5d99866e7b659700e695be3f524f409f34cebc010c02cc8bb3"
     },
     "https://docs.swift.org/latest/documentation/embeddedswift/libraries": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/libraries.md",
-      "hash": "5055dfdfa9675336eb1638f8ca2ad0bc70cf14474b7ecf5e084ab02b9fa19cdb"
+      "hash": "41c1df6db5e8f427094b45744c109b93de77d3cb661f2791fc0b07f6dda9bfc1"
     },
     "https://docs.swift.org/latest/documentation/embeddedswift/macosguide": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/macosguide.md",
-      "hash": "4b6c2b8863b39e9d579d3905d9a6d592833098d6670001d1d293b432ff10da42"
+      "hash": "07fdafa483232c9706b0cf2d7a901afd773d127a0046ba547c60ddfaf1487e12"
     },
     "https://docs.swift.org/latest/documentation/embeddedswift/nonfinalgenericmethods": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/nonfinalgenericmethods.md",
-      "hash": "73198688aaa07851ca2753ffd2fc891e60af0d21cd9fdf6e1d123fc3b180de62"
+      "hash": "70798b9acf80d3565fc5feb9e468efcd1576c95e380e40ed3cac9f97a4587b20"
     },
     "https://docs.swift.org/latest/documentation/embeddedswift/nrfblinkguide": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/nrfblinkguide.md",
-      "hash": "c051bd90d2e0613202c416d73bc628b43be2185e0d8fd828e13ff26b1d4f17ce"
+      "hash": "216b7626dfa0d7b82a75717f87fbfaa5960bf4346ce93960957b891f991c2514"
     },
     "https://docs.swift.org/latest/documentation/embeddedswift/nuttxriscvblinkguide": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/nuttxriscvblinkguide.md",
-      "hash": "b426ae34c338ca72c8c07a44ff80d4bfac28e6d97a12cce21a4a6e48976c5654"
+      "hash": "5ee04e5de51be7fe1023b5d00f099dfd3fbbb26d94af4a5719afbb6ca4e56151"
     },
     "https://docs.swift.org/latest/documentation/embeddedswift/portingtonewplatforms": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/portingtonewplatforms.md",
-      "hash": "24299d662851974e36115f4706776721493b45fddfb2de628837b465464ab4f1"
+      "hash": "5e4128afa35089874cbf14745a9b4da02276e0f230111b0ee5e9c6c2f6437dbd"
     },
     "https://docs.swift.org/latest/documentation/embeddedswift/rpi4bblinkguide": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/rpi4bblinkguide.md",
-      "hash": "3d93ebc4386bae7858218aedd8644afdfa6c8a2be5c1f89f958caa93f039723f"
+      "hash": "1fe223c211890f9497220eccddb83e94e944b5933ca6db66d98f1af48d9d2e4d"
     },
     "https://docs.swift.org/latest/documentation/embeddedswift/rpi5blinkguide": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/rpi5blinkguide.md",
-      "hash": "37dc5af73d77218b4f30f2bc216a5b2378b92069b30ef1573b7e4c9b97bb7ba3"
+      "hash": "80085fe0fc621e80cbda7c491ffb71d6898b761f3caa50c4c95591863d889791"
     },
     "https://docs.swift.org/latest/documentation/embeddedswift/rpipico2neopixelguide": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/rpipico2neopixelguide.md",
-      "hash": "e3dca414f33aa1748127a81276f24428ceb51cb33874a6d8796b7a8bf4cbe96c"
+      "hash": "f9ceb7d1d3a6d2b5225eef6514bae1f519dc27f5bddb7af58f99aa78c0e561d1"
     },
     "https://docs.swift.org/latest/documentation/embeddedswift/rpipicoblinkguide": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/rpipicoblinkguide.md",
-      "hash": "6d421960a4da23bdd301256cc058bd3f669a07caa1c52032b5a8038e8dc55730"
+      "hash": "d4a41239e950a01b2d72f314b03ab9a3252cb1f2443dcdd0e2b4e79e4eaeb5bb"
     },
     "https://docs.swift.org/latest/documentation/embeddedswift/rpipicoguide": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/rpipicoguide.md",
-      "hash": "45963c7f7820c4fe7987b63738dd8d887ceac00412c0cc97cb2d046c82800484"
+      "hash": "bcf2fa1300603d0ba7ce31fe866d5abc03674e512cd5bb25f3800e204723088f"
     },
     "https://docs.swift.org/latest/documentation/embeddedswift/rpipicowblinkguide": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/rpipicowblinkguide.md",
-      "hash": "2934e00c523ef0c7464512061721994a8dc407d000cf63ad36c55ff9b40cd853"
+      "hash": "dd533d2115bb612f54578cfea9698b18672529edfe846efbdfb8329f2e6ffb23"
     },
     "https://docs.swift.org/latest/documentation/embeddedswift/status": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/status.md",
-      "hash": "eb39c784042093417673ea7f2db470e953ede9a68bdc9719b81f2a9d04423603"
+      "hash": "59f55869aa512b85161bf50e198c9b904870d842efcec81aba9f9881aa05e485"
     },
     "https://docs.swift.org/latest/documentation/embeddedswift/stm32baremetalguide": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/stm32baremetalguide.md",
-      "hash": "c24e3c3a6d5bec8522ebce52654dedb95fecce89ed341a761ec52bdea1f8dd94"
+      "hash": "6753949cec2bd670eae32f69de465bede38332699de79de25b98e1661218e4b4"
     },
     "https://docs.swift.org/latest/documentation/embeddedswift/stm32blinkguide": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/stm32blinkguide.md",
-      "hash": "d7d24b245c86264e0a17d6fff4f854e27548e5809036708a9cfe6ce575ead772"
+      "hash": "64e5157dba4c030473cddba0d8f451b1f6faf199879707a33e4914d4d093a152"
     },
     "https://docs.swift.org/latest/documentation/embeddedswift/stm32lcdlogoguide": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/stm32lcdlogoguide.md",
-      "hash": "c3e8f959a48a06f4caa9e4b327626f0c16a9d0836bf335f84f33e05af40a4307"
+      "hash": "830428049c1a352f80e4ae609b2616f4a59be3a8f68a33f289ea78902f8455dd"
     },
     "https://docs.swift.org/latest/documentation/embeddedswift/stm32lvglguide": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/stm32lvglguide.md",
-      "hash": "0bc05fdc77aec72db32abded82c92a65b8312393388ebd0a8f958e3f4791b282"
+      "hash": "f4d80b9ea91218b41e4c6db94efa551d77db19048f10b3d5df66c0ff2b9eef7f"
     },
     "https://docs.swift.org/latest/documentation/embeddedswift/stm32neopixelguide": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/stm32neopixelguide.md",
-      "hash": "b00c4149325a567211d593dc01ff6d7c649623ffcd742dba9a5fd0f999424db4"
+      "hash": "1e3871ac48ee61fb332fda57b37f043ac9ec338f1705f82f9222f92928055d6e"
     },
     "https://docs.swift.org/latest/documentation/embeddedswift/stm32uartechoguide": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/stm32uartechoguide.md",
-      "hash": "10084af2142702bfbc3ec795855e8f1e4a2b160c27bb2d0d6c645ff1c6fa41b8"
+      "hash": "12aeeeec68cc1338dd721782e0f0879a144b1e78cfdf8ed88578ff1e8822b2d0"
     },
     "https://docs.swift.org/latest/documentation/embeddedswift/strings": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/strings.md",
-      "hash": "97028f85109a2e90a433cf84d41712f74bafd2bb720ed1972e00f81349641b4c"
+      "hash": "5292a0e9724dcd7dee0ec38b696976364e433b71eb8b05465e34db5303f841a3"
     },
     "https://docs.swift.org/latest/documentation/embeddedswift/svd2lldbguide": {
       "file_path": "documentation/Swift-Org/EmbeddedSwift/svd2lldbguide.md",
-      "hash": "9818d8f79da648e0da36ceeb1543144cc4e078db987e5f5f3ca6c349950f5491"
+      "hash": "438dc8068ca3c45c8c84e6f0eb4f68eb38fa5f981297d9ef4c4b7c0242127b51"
     }
   },
   "metadata": {

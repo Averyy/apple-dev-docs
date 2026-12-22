@@ -66,6 +66,8 @@ let sampleAnim = SampledAnimationType(
   Creates an animation with a collection of frames that represent incremental steps in the overall timeline.
 - [init(jointNames: [String], frames: [Value], name: String, tweenMode: TweenMode, frameInterval: Float, isAdditive: Bool, isScaleAnimated: Bool, isRotationAnimated: Bool, isTranslationAnimated: Bool, bindTarget: BindTarget?, blendLayer: Int32, repeatMode: AnimationRepeatMode, fillMode: AnimationFillMode, trimStart: TimeInterval?, trimEnd: TimeInterval?, trimDuration: TimeInterval?, offset: TimeInterval, delay: TimeInterval, speed: Float)](./sampledanimation/init%28jointnames,frames,name,tweenmode,frameinterval,isadditive,isscaleanimated,isrotationanimated,istranslationanimated,bindtarget,blendlayer,repeatmode,fillmode,trimstart,trimend,trimduration,offset,delay,speed%29.md)
   Creates an animation that interpolates between two configurations of the given joints.
+- [init(weightNames: [String], frames: [Value], name: String, tweenMode: TweenMode, frameInterval: Float, isAdditive: Bool, bindTarget: BindTarget?, blendLayer: Int32, repeatMode: AnimationRepeatMode, fillMode: AnimationFillMode, trimStart: TimeInterval?, trimEnd: TimeInterval?, trimDuration: TimeInterval?, offset: TimeInterval, delay: TimeInterval, speed: Float)](./sampledanimation/init%28weightnames,frames,name,tweenmode,frameinterval,isadditive,bindtarget,blendlayer,repeatmode,fillmode,trimstart,trimend,trimduration,offset,delay,speed%29.md)
+  Creates an animation that blends between a configuration of blend targets.
 ### Configuring the animation
 - [var name: String](./sampledanimation/name.md)
   A textual name for the animation.
@@ -75,6 +77,8 @@ let sampleAnim = SampledAnimationType(
   The order in which the framework composites the animation.
 - [var jointNames: [String]](./sampledanimation/jointnames.md)
   The names of the joints to animate.
+- [var weightNames: [String]](./sampledanimation/weightnames.md)
+  The names of the weights to animate.
 - [var isRotationAnimated: Bool](./sampledanimation/isrotationanimated.md)
   A Boolean value that indicates whether the animation observes rotational changes in the entity’s transform.
 - [var isScaleAnimated: Bool](./sampledanimation/isscaleanimated.md)
@@ -102,6 +106,8 @@ let sampleAnim = SampledAnimationType(
   An array of floating-point triplets in which each element represents a discrete state of the animated property at a given point in the animation’s timeline.
 - [var frames: [SIMD4<Float>]](./sampledanimation/frames-2ywfx.md)
   An array of floating-point quadruples in which each element represents a discrete state of the animated property at a given point in the animation’s timeline.
+- [var frames: [BlendShapeWeights]](./sampledanimation/frames-9jtu9.md)
+  An array of weights in which each element represents a discrete state of the target entity at a given point in the animation’s timeline.
 ### Timing the animation
 - [var frameInterval: Float](./sampledanimation/frameinterval.md)
   The duration within the animation timeline for each frame in the frames array.
@@ -135,14 +141,6 @@ let sampleAnim = SampledAnimationType(
   Processes skeletal animation with the specified operations.
 - [SampledAnimation.SkeletalAnimationOperation](./sampledanimation/skeletalanimationoperation.md)
   Operations that can be performed on skeletal animations.
-### Initializers
-- [init(weightNames: [String], frames: [Value], name: String, tweenMode: TweenMode, frameInterval: Float, isAdditive: Bool, bindTarget: BindTarget?, blendLayer: Int32, repeatMode: AnimationRepeatMode, fillMode: AnimationFillMode, trimStart: TimeInterval?, trimEnd: TimeInterval?, trimDuration: TimeInterval?, offset: TimeInterval, delay: TimeInterval, speed: Float)](./sampledanimation/init%28weightnames,frames,name,tweenmode,frameinterval,isadditive,bindtarget,blendlayer,repeatmode,fillmode,trimstart,trimend,trimduration,offset,delay,speed%29.md)
-  Creates an animation that blends between a configuration of blend targets.
-### Instance Properties
-- [var frames: [BlendShapeWeights]](./sampledanimation/frames-9jtu9.md)
-  An array of weights in which each element represents a discrete state of the target entity at a given point in the animation’s timeline.
-- [var weightNames: [String]](./sampledanimation/weightnames.md)
-  The names of the weights to animate.
 
 ## Relationships
 

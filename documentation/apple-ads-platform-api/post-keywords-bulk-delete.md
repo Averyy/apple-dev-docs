@@ -12,7 +12,7 @@ Soft-deletes multiple keywords in a single request.
 
 ## Discussion
 
-Each item in `items` requires a `correlationId`, unique within the batch, and a `data` object with the `id` of the keyword to delete. The API processes each deletion independently.
+Each item in `items` requires a `correlationId`, unique within the batch (an item without one rejects the whole request with a 400 error), and a `data` object with the `id` of the keyword to delete. The API processes each deletion independently.
 
 When `allowPartialSuccess: true` is set in the request, this endpoint uses partial success semantics: if some items fail (for example, an already-deleted ID fails with `ENTITY_NOT_FOUND`), the API still processes the successful deletions. When omitted or `false`, any single item failure rejects the entire batch. The response includes a per-item result with each item’s `correlationId` and success status, with failed items reporting `success: false`. It doesn’t include the deleted keyword.
 

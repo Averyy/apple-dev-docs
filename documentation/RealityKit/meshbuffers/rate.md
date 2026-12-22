@@ -36,6 +36,14 @@ enum Rate
 - [Equatable](../../Swift/equatable.md)
 - [Hashable](../../Swift/hashable.md)
 
+## See Also
+
+### Describing buffers
+- [MeshBuffers.Identifier](./identifier.md)
+- [MeshBuffers.Semantic](./semantic.md)
+- [MeshBuffers.ElementType](./elementtype.md)
+  The data type for each element of the buffer.
+
 
 ---
 

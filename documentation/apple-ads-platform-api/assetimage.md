@@ -17,7 +17,7 @@ object AssetImage
 
 ## Discussion
 
-The `AssetImage` object contains the image-specific metadata for an asset when `assetType` is `IMAGE`. All fields are read-only, and the system populates them when it ingests the asset from the provider. To verify the asset meets size requirements for a given ad placement, use `width`, `height`, and `orientation`.
+The `AssetImage` object contains the image-specific metadata for an asset when `assetType` is `IMAGE`. All fields are read-only, and the system populates them when it ingests the asset from the provider. To verify the asset meets size requirements for a given ad placement, use `width`, `height`, and `orientation`. Some assets also include a `previewImageUrl` field holding the full URL of the poster image.
 
 ### Example
 
@@ -41,7 +41,7 @@ The `AssetImage` object contains the image-specific metadata for an asset when `
 - `adAccountId` (string): Ad account identifier. Present for custom assets. Read-only.
 - `width` (int64): Width of the image in pixels. Read-only.
 - `height` (int64): Height of the image in pixels. Read-only.
-- `format` (ImageType): Image format. Possible values: `JPEG`, `JPG`, `PNG`, `HEIC`, `HEIF`, `SVG`, `WEBP`. Read-only.
+- `format` (ImageType): File format. Possible values: `JPEG`, `JPG`, `PNG`, `HEIC`, `HEIF`, `SVG`, `WEBP`. Video assets return `M3U8`. Read-only.
 - `sizeBytes` (int64): File size in bytes. Read-only.
 - `orientation` (Orientation): Image orientation. Possible values: `PORTRAIT`, `LANDSCAPE`, `SQUARE`. Read-only.
 - `providerAssetUrl` (string): Source URL of the image at the provider system. Read-only.

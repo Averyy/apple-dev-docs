@@ -112,6 +112,8 @@ If you attempt to save a record and the server’s version of that record is new
   An error that occurs when CloudKit truncates a query’s results.
 - [CKError.Code](./ckerror/code.md)
   The error codes that CloudKit returns.
+### Getting Error Information
+- [static var errorDomain: String](./ckerror/errordomain.md)
 ### Getting Partial Errors
 - [var partialErrorsByItemID: [AnyHashable : any Error]?](./ckerror/partialerrorsbyitemid.md)
   The dictionary that contains errors that relate to individual record operations.
@@ -126,7 +128,6 @@ If you attempt to save a record and the server’s version of that record is new
 - [var retryAfterSeconds: Double?](./ckerror/retryafterseconds.md)
   The number of seconds to wait before you retry the request.
 ### Type Properties
-- [static var errorDomain: String](./ckerror/errordomain.md)
 - [static var participantAlreadyInvited: CKError.Code](./ckerror/participantalreadyinvited.md)
 
 ## Relationships

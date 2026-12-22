@@ -4,7 +4,7 @@
 **Kind**: init  
 **Role**: Initializer
 
-Creates a premission with the specified raw value.
+Creates a permission with the specified raw value.
 
 **Availability**:
 - iOS 8.0+

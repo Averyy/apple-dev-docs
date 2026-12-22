@@ -63,43 +63,47 @@ Create dynamic materials without Metal.
   A type that describes the material aspects of a mesh, like color and texture.
 - [struct MaterialParameterTypes](./materialparametertypes.md)
   A set of types that material parameters can use.
-### Accessing the program
-- [var program: ShaderGraphMaterial.Program](./shadergraphmaterial/program-swift.property.md)
-- [ShaderGraphMaterial.Program](./shadergraphmaterial/program-swift.struct.md)
-### Initializers
+### Creating a material
 - [init(materialXLabel: String, data: Data) async throws](./shadergraphmaterial/init%28materialxlabel,data%29.md)
   Loads a ShaderGraphMaterial from MaterialX data.
-- [init(named:from:)](./shadergraphmaterial/init%28named,from%29.md)
+- [init(named: String, from: URL) async throws](./shadergraphmaterial/init%28named,from%29-52t12.md)
+  Loads a ShaderGraphMaterial from a url.
+- [init(named: String, from: Data) async throws](./shadergraphmaterial/init%28named,from%29-9qt59.md)
   Loads a ShaderGraphMaterial from a named material within a USD file.
 - [init(named: String, from: String, in: Bundle?) async throws](./shadergraphmaterial/init%28named,from,in%29.md)
   Loads a ShaderGraphMaterial from a bundle.
 - [init(program: ShaderGraphMaterial.Program)](./shadergraphmaterial/init%28program%29.md)
   Create a ShaderGraphMaterial with an already initialized Program. Use this method when you want to preload a library of shaders and create instances of them quickly and synchronously via ShaderGraphMaterials at runtime.
-### Instance Properties
+### Accessing the program
+- [var program: ShaderGraphMaterial.Program](./shadergraphmaterial/program-swift.property.md)
+- [ShaderGraphMaterial.Program](./shadergraphmaterial/program-swift.struct.md)
+### Configuring rendering
 - [var faceCulling: ShaderGraphMaterial.FaceCulling](./shadergraphmaterial/faceculling-swift.property.md)
   A process in which the system specifies polygons to remove before rendering a mesh using this material.
-- [var parameterNames: [String]](./shadergraphmaterial/parameternames.md)
-- [var readsDepth: Bool](./shadergraphmaterial/readsdepth.md)
-  A boolean value that determines whether this material performs the depth test by reading RealityKit’s depth buffer.
 - [var triangleFillMode: ShaderGraphMaterial.TriangleFillMode](./shadergraphmaterial/trianglefillmode-swift.property.md)
   The object that controls how RealityKit draws triangles.
+- [var readsDepth: Bool](./shadergraphmaterial/readsdepth.md)
+  A boolean value that determines whether this material performs the depth test by reading RealityKit’s depth buffer.
 - [var writesDepth: Bool](./shadergraphmaterial/writesdepth.md)
   A boolean value that determines whether this material writes its depth into RealityKit’s depth buffer.
-### Instance Methods
+### Working with parameters
+- [var parameterNames: [String]](./shadergraphmaterial/parameternames.md)
 - [func getParameter(handle: MaterialParameters.Handle) -> MaterialParameters.Value?](./shadergraphmaterial/getparameter%28handle%29.md)
 - [func getParameter(name: String) -> MaterialParameters.Value?](./shadergraphmaterial/getparameter%28name%29.md)
 - [func setParameter(handle: MaterialParameters.Handle, value: MaterialParameters.Value) throws](./shadergraphmaterial/setparameter%28handle,value%29.md)
 - [func setParameter(name: String, value: MaterialParameters.Value) throws](./shadergraphmaterial/setparameter%28name,value%29.md)
+- [static func parameterHandle(name: String) -> MaterialParameters.Handle](./shadergraphmaterial/parameterhandle%28name%29.md)
+### Handling errors
+- [ShaderGraphMaterial.Error](./shadergraphmaterial/error.md)
+- [ShaderGraphMaterial.LoadError](./shadergraphmaterial/loaderror.md)
+### Initializers
+- [init(named:from:)](./shadergraphmaterial/init%28named,from%29.md)
+  Loads a ShaderGraphMaterial from a named material within a USD file.
 ### Type Aliases
 - [ShaderGraphMaterial.FaceCulling](./shadergraphmaterial/faceculling-swift.typealias.md)
   An alias for the cull mode object that’s appropriate for this material class.
 - [ShaderGraphMaterial.TriangleFillMode](./shadergraphmaterial/trianglefillmode-swift.typealias.md)
   An alias for the triangle fill mode object that’s appropriate for this material class.
-### Type Methods
-- [static func parameterHandle(name: String) -> MaterialParameters.Handle](./shadergraphmaterial/parameterhandle%28name%29.md)
-### Enumerations
-- [ShaderGraphMaterial.Error](./shadergraphmaterial/error.md)
-- [ShaderGraphMaterial.LoadError](./shadergraphmaterial/loaderror.md)
 
 ## Relationships
 

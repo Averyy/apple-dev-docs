@@ -113,6 +113,18 @@ $ ninja -v
 
 This should produce several build artifacts in the `build/` subdirectory, include `swift-blinky.uf2`, which can be directly uploaded to the Pico by copying it into the fake Mass Storage Volume that the device presents when plugged over USB in BOOTSEL mode.
 
+## See Also
+
+### SDK support
+- [Integrating with embedded platforms](./integratingwithplatforms.md)
+  Learn the common patterns and approaches for integrating Swift with existing embedded systems.
+- [Bringing Embedded Swift to a new platform](./portingtonewplatforms.md)
+  Implement the small set of runtime entry points that Embedded Swift expects from any platform, hosted or baremetal.
+- [Using Embedded Swift in baremetal mode](./baremetal.md)
+  Program without an SDK for maximum control and minimal size.
+- [Integrating with the Zephyr RTOS SDK](./integratewithzephyr.md)
+  Integrate Swift with Zephyr RTOS for embedded systems development.
+
 
 ---
 

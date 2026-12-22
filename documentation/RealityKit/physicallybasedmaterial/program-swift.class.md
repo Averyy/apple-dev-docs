@@ -58,6 +58,11 @@ let material = PhysicallyBasedMaterial(program: program)
 - [Sendable](../../Swift/sendable.md)
 - [SendableMetatype](../../Swift/sendablemetatype.md)
 
+## See Also
+
+### Setting shader properties
+- [var program: PhysicallyBasedMaterial.Program](./program-swift.property.md)
+
 
 ---
 

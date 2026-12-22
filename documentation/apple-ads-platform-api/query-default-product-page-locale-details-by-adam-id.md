@@ -30,7 +30,7 @@ See [`QueryFilterOperator`](./queryfilteroperator.md) for the full set of suppor
 
 | Field | Type | Operators | Sortable | Description |
 | --- | --- | --- | --- | --- |
-| `languageCode` | string |  |  | Filter to a specific locale, such as `en-US` or `fr-FR`. |
+| `languageCode` | string | `EQUALS`, `NOT_EQUALS`, `IN` | Yes | Filter to a specific locale, such as `en-US` or `fr-FR`. |
 
 The `adamId` field identifies the app via the URL path (`/v1/apps/{adamId}/locale-details/query`), not a request body filter. The request body is a [`QueryRequest`](./queryrequest.md) composed of [`QueryFilter`](./queryfilter.md) conditions and [`QuerySort`](./querysort.md) directives ([`QuerySortOrder`](./querysortorder.md)), controlled by [`QueryPagination`](./querypagination.md).
 

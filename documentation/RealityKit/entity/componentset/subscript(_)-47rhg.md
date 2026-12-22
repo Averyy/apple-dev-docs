@@ -36,6 +36,8 @@ Gets or sets the component with a specific dynamically supplied type.
 ### Accessing members
 - [subscript<T>(T.Type) -> T?](./subscript%28_%29-5wdsf.md)
   Gets or sets the component of the specified type.
+- [subscript<T>(T.Type) -> T?](./subscript%28_%29-8cvzs.md)
+  Gets or sets the component of the specified type.
 
 
 ---

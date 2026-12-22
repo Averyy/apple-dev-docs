@@ -28,6 +28,16 @@ Example usage:
 let material: Audio.Material = .wood.scattering([500: 0.3, 1000: 0.4, 4000: 0.5])
 ```
 
+## See Also
+
+### Adjusting acoustic properties
+- [func scalingAbsorption(by: (Float) -> Float) -> Audio.Material](./scalingabsorption%28by%29.md)
+  Scale the absorption data by a frequency-dependent scalar value between -1 and 1.
+- [func scalingScattering(by: (Float) -> Float) -> Audio.Material](./scalingscattering%28by%29.md)
+  Scale the scattering data by a frequency-dependent scalar value between -1 and 1.
+- [func absorption(Audio.Absorption) -> Audio.Material](./absorption%28_%29.md)
+  Creates a new audio material with the provided absorption data.
+
 
 ---
 

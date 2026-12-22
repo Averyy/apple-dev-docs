@@ -38,6 +38,12 @@ This specifies the width, height, and depth of the 3D texture
 - [Sendable](../../Swift/sendable.md)
 - [SendableMetatype](../../Swift/sendablemetatype.md)
 
+## See Also
+
+### Creating a 3D texture resource
+- [static texture3D(slices:named:options:)](./texture3d%28slices,named,options%29.md)
+  Asynchronously creates a 3D texture by generating it from images.
+
 
 ---
 

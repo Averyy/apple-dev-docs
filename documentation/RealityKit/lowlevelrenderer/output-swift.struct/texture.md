@@ -36,7 +36,7 @@ Corresponds to the level/slice/depthPlane parameters on `MTLRenderPassAttachment
   The slice of the texture to use. Corresponds to `MTLRenderPassAttachmentDescriptor.slice`.
 - [var depthPlane: Int](./texture/depthplane.md)
   The depth plane of the texture to use. Corresponds to `MTLRenderPassAttachmentDescriptor.depthPlane`.
-### Instance Properties
+### Accessing the Metal texture
 - [var texture: any MTLTexture](./texture/texture.md)
   The underlying Metal texture.
 

@@ -44,6 +44,8 @@ The renderer sizes the uniforms buffer to `uniformsSize` bytes and configures th
 ### Creating a descriptor
 - [init(named: String, in: any MTLLibrary, constantValues: MTLFunctionConstantValues)](./init%28named,in,constantvalues%29.md)
   Creates a descriptor referencing the named function in the given library, with the provided function constant values.
+- [init(named: String, in: any MTLLibrary)](./init%28named,in%29.md)
+  Creates a descriptor referencing the named function in the given library.
 - [init<UniformsType>(named: String, in: any MTLLibrary, constantValues: MTLFunctionConstantValues, uniformsType: UniformsType.Type)](./init%28named,in,constantvalues,uniformstype%29.md)
   Creates a descriptor for a geometry modifier that accepts a custom uniforms argument buffer, deriving the buffer size from `uniformsType`.
 

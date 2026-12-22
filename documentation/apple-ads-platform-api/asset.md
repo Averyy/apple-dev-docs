@@ -45,7 +45,8 @@ Query endpoint requests support fields marked **Filterable** in the properties a
     "providerToken": "Purple123/v4/9b/7a/a4/awayfinder_hero.png",
     "checkSum": "a3c2e1d4b5f6",
     "sortPosition": 1,
-    "adAccountId": "123456789"
+    "adAccountId": "123456789",
+    "previewImageUrl": "https://is5-ssl.mzstatic.com/image/thumb/Purple123/v4/9b/7a/a4/awayfinder_hero_poster.png/2048x2732.png"
   },
   "parentAssetId": null,
   "variantIds": [],
@@ -75,7 +76,7 @@ Query endpoint requests support fields marked **Filterable** in the properties a
 - `promotedObjectId` (string): Identifier of the promoted object (for example, `adamId` for apps, `brandId` for Maps). Filterable with `EQUALS`.
 - `promotedObjectType` (PromotedObjectType): The type of the promoted object. See [`PromotedObjectType`](./promotedobjecttype.md) for details. Filterable with `EQUALS`.
 - `providerAssetMetadata` (Asset.ProviderAssetMetadata): Provider-specific metadata. Structure varies by provider type. For example, an App Store Connect asset returns keys such as `appPreviewDevice` and `assetGenId`.
-- `assetDetails` (AssetImage): Type-specific asset details. When `assetType` is `IMAGE`, contains `AssetImage` properties: `width`, `height`, `format`, `sizeBytes`, `orientation`, `providerAssetUrl` (provider URL for accessing the image), `providerToken` (provider token for referencing the image in provider-specific APIs), `checkSum` (file checksum), `sortPosition` (display order for UI sorting), and `adAccountId` (ad account identifier, present for custom assets). See [`AssetImage`](./assetimage.md) for details.
+- `assetDetails` (AssetImage): Type-specific asset details. When `assetType` is `IMAGE`, contains `AssetImage` properties: `width`, `height`, `format`, `sizeBytes`, `orientation`, `providerAssetUrl` (provider URL for accessing the image), `providerToken` (provider token for referencing the image in provider-specific APIs), `checkSum` (file checksum), `sortPosition` (display order for UI sorting), `adAccountId` (ad account identifier, present for custom assets), and `previewImageUrl` (full URL of the poster image, returned only for some assets). See [`AssetImage`](./assetimage.md) for details.
 - `parentAssetId` (string): Identifier of the parent asset if this asset is a variant (crop, resize). Null for original assets.
 - `variantIds` ([string]): Asset variant identifiers (for example, different sizes, formats, or localizations).
 - `creationTime` (date-time): Asset creation timestamp (ISO-8601 format). Read-only.

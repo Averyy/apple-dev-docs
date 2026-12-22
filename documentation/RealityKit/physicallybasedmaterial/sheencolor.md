@@ -31,6 +31,9 @@ Use `sheen` to add specular highlights that simulate subtle reflections, like th
   Creates a sheen color in macOS.
 - [init(tint: NSColor, texture: MaterialParameters.Texture?)](./sheencolor/init%28tint,texture%29-12ev9.md)
   Creates a sheen color in macOS.
+### Accessing the tint color
+- [var tint: UIColor](./sheencolor/tint-20njd.md)
+- [var tint: NSColor](./sheencolor/tint-8az9f.md)
 ### Accessing texture data
 - [var texture: PhysicallyBasedMaterial.Texture?](./sheencolor/texture.md)
   An optional image texture for defining the property.
@@ -39,9 +42,6 @@ Use `sheen` to add specular highlights that simulate subtle reflections, like th
 ### Initializers
 - [init(tint:texture:)](./sheencolor/init%28tint,texture%29.md)
   Creates a sheen color in macOS.
-### Instance Properties
-- [var tint: UIColor](./sheencolor/tint-20njd.md)
-- [var tint: NSColor](./sheencolor/tint-8az9f.md)
 
 ## See Also
 

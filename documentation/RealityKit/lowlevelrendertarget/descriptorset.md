@@ -29,7 +29,6 @@ struct DescriptorSet
 ### Creating a descriptor set
 - [init(arrayLiteral: LowLevelRenderTarget.Descriptor...)](./descriptorset/init%28arrayliteral%29.md)
   Creates a descriptor set from an array literal of render target descriptors.
-### Initializers
 - [init([LowLevelRenderTarget.Descriptor])](./descriptorset/init%28_%29.md)
   Creates a descriptor set from an array of render target descriptors.
 

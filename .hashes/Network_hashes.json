@@ -78,7 +78,7 @@
     },
     "https://developer.apple.com/documentation/network/building-a-custom-peer-to-peer-protocol": {
       "file_path": "documentation/Network/building-a-custom-peer-to-peer-protocol.md",
-      "hash": "20775153e372c25b2763303011a3cff0163301e3e7faa251ea0e54aeebc8b7a6"
+      "hash": "9e65a2aa13a8ec21dc88602576ac90f7ff7e324a4f35344da98b4a305c409738"
     },
     "https://developer.apple.com/documentation/network/c-language-symbols": {
       "file_path": "documentation/Network/c-language-symbols.md",
@@ -118,7 +118,7 @@
     },
     "https://developer.apple.com/documentation/network/collecting-network-connection-metrics": {
       "file_path": "documentation/Network/collecting-network-connection-metrics.md",
-      "hash": "809c3c926c3d6a315527588ba3946023a9914d0785f2276352c509da93fd0864"
+      "hash": "384b92ff48c170932ebbb724aefb705ab78474dad216a2132afee9372725fe2e"
     },
     "https://developer.apple.com/documentation/network/connectable": {
       "file_path": "documentation/Network/connectable.md",
@@ -7978,7 +7978,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/network/building-a-custom-peer-to-peer-protocol.json": {
       "file_path": "documentation/Network/building-a-custom-peer-to-peer-protocol.md",
-      "hash": "20775153e372c25b2763303011a3cff0163301e3e7faa251ea0e54aeebc8b7a6"
+      "hash": "9e65a2aa13a8ec21dc88602576ac90f7ff7e324a4f35344da98b4a305c409738"
     },
     "https://developer.apple.com/tutorials/data/documentation/network/c-language-symbols.json": {
       "file_path": "documentation/Network/c-language-symbols.md",
@@ -8018,7 +8018,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/network/collecting-network-connection-metrics.json": {
       "file_path": "documentation/Network/collecting-network-connection-metrics.md",
-      "hash": "809c3c926c3d6a315527588ba3946023a9914d0785f2276352c509da93fd0864"
+      "hash": "384b92ff48c170932ebbb724aefb705ab78474dad216a2132afee9372725fe2e"
     },
     "https://developer.apple.com/tutorials/data/documentation/network/connectable.json": {
       "file_path": "documentation/Network/connectable.md",

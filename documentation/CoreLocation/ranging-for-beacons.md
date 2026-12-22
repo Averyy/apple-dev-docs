@@ -2,15 +2,15 @@
 
 **Framework**: Core Location  
 **Role**: Sample Code  
-**Download**: [RangingForBeacons.zip](https://docs-assets.developer.apple.com/published/d7d2b5ab19c1/RangingForBeacons.zip)
+**Download**: [RangingForBeacons.zip](https://docs-assets.developer.apple.com/published/6ff1038eb050/RangingForBeacons.zip)
 
 Configure a device to act as a beacon and to detect surrounding beacons.
 
 **Availability**:
-- iOS 13.0+
-- iPadOS 13.0+
-- Mac Catalyst 13.0+
-- Xcode 11.2+
+- iOS 17.0+
+- iPadOS 17.0+
+- Mac Catalyst 17.0+
+- Xcode 27.0+
 
 ## Overview
 

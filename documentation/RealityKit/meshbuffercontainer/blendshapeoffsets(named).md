@@ -22,6 +22,13 @@ func blendShapeOffsets(named: String) -> MeshBuffers.BlendShapeOffsets?
 
 - Returns a MeshBuffer that is associated with the name
 
+## See Also
+
+### Working with blend shapes
+- [var blendShapeNames: [String]](./blendshapenames.md)
+  An array of blendShape names that exist in MeshBufferContainer
+- [func setBlendShapeOffsets(named: String, buffer: MeshBuffers.BlendShapeOffsets?)](./setblendshapeoffsets%28named,buffer%29.md)
+
 
 ---
 

@@ -10,7 +10,7 @@ Build bulk keyword and negative keyword requests, and read per-item results.
 
 ## Overview
 
-Every bulk request wraps its items in an `items` array, and each item carries a client-supplied `correlationId` and a `data` object. The response returns one entry per item with the same `correlationId`, so you can match each result to its input. Create and update results return the entity. Delete results omit it and report only success or per-item errors.
+Every bulk request wraps its items in an `items` array, and each item must include a client-supplied `correlationId` and a `data` object. The response returns one entry per item with the same `correlationId`, so you can match each result to its input. Create and update results return the entity. Delete results omit it and report only success or per-item errors.
 
 Request and response objects exist for create, update, and delete on both keywords and negative keywords. For endpoint behavior and partial success, see [Bulk Operations Endpoints](./bulk-operations-endpoints.md).
 
@@ -63,7 +63,7 @@ Request and response objects exist for create, update, and delete on both keywor
 - [object BulkNegativeKeywordUpdate](./bulknegativekeywordupdate.md)
   The `data` payload for a single negative-keyword-update item within a bulk update request, identifying the record by `id`.
 - [object BulkOperationRequestItem](./bulkoperationrequestitem.md)
-  Base item wrapper for bulk operation requests, carrying only the client-supplied `correlationId`.
+  Base item wrapper for bulk operation requests, containing only the client-supplied `correlationId`.
 - [object KeywordCreateBulkRequestItem](./keywordcreatebulkrequestitem.md)
   A single item in a keyword bulk-create request.
 - [object KeywordDeleteBulkRequestItem](./keyworddeletebulkrequestitem.md)

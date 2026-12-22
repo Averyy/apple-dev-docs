@@ -21,6 +21,12 @@ The buffer for a given semantic. There can only be one buffer for any given ID.
 subscript<S>(semantic: S) -> MeshBuffer<S.Element>? where S : MeshBufferSemantic { get set }
 ```
 
+## See Also
+
+### Accessing all buffers
+- [var buffers: [MeshBuffers.Identifier : AnyMeshBuffer]](./buffers.md)
+  Descriptors for the buffers.
+
 
 ---
 

@@ -44,13 +44,19 @@ The `groupBy` dimensions specified in the report request determine the values of
   "systemStatusLimitingReasons": [],
   "targeting": {
     "supplyPlacement": {
-      "include": ["APPSTORE_SEARCH_RESULTS"]
+      "include": [
+        "APPSTORE_SEARCH_RESULTS"
+      ]
     },
     "lifetimeStorefronts": {
-      "include": ["US"]
+      "include": [
+        "US"
+      ]
     },
     "countryOrRegion": {
-      "include": ["US"]
+      "include": [
+        "US"
+      ]
     }
   },
   "dailyBudget": {

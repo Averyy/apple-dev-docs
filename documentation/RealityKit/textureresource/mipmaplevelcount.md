@@ -42,6 +42,8 @@ Mipmaps are additional copies of the same texture at different resolutions. This
   The number of slices in the texture array.
 - [var semantic: TextureResource.Semantic?](./semantic-swift.property.md)
   The intended usage of the texture resource.
+- [TextureResource.Semantic](./semantic-swift.enum.md)
+  An object for specifying the intended use of a texture.
 
 
 ---

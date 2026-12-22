@@ -22,13 +22,13 @@ struct FlagGroup
 
 ## Topics
 
+### Creating a flag group
+- [init(UInt64)](./flaggroup/init%28_%29.md)
 ### Modifying flags
 - [func setFlag(NavigationMeshResource.Flag)](./flaggroup/setflag%28_%29.md)
   Sets a specific flag in the [`NavigationMeshResource.FlagGroup`](./flaggroup.md).
 - [func unsetFlag(NavigationMeshResource.Flag)](./flaggroup/unsetflag%28_%29.md)
   Unsets a specific flag in the [`NavigationMeshResource.FlagGroup`](./flaggroup.md).
-### Initializers
-- [init(UInt64)](./flaggroup/init%28_%29.md)
 
 ## Relationships
 

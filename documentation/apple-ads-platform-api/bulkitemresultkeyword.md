@@ -19,7 +19,7 @@ object BulkItemResultKeyword
 
 The `BulkItemResultKeyword` object extends [`BulkItemResult`](./bulkitemresult.md) with a typed `result` field containing the `Keyword` object the operation created or updated. Used by `KeywordCreateBulkResponse` and `KeywordUpdateBulkResponse`; bulk delete doesn’t return the entity (see [`KeywordDeleteBulkResponse`](./keyworddeletebulkresponse.md)).
 
-On success, `result` contains the full `Keyword` entity as it exists after the operation. On failure, `success` is `false` and `error` carries per-item details.
+On success, `result` contains the full `Keyword` entity as it exists after the operation. On failure, `success` is `false` and `error` includes per-item details.
 
 ### Example
 

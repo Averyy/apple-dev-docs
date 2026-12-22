@@ -2,16 +2,16 @@
 
 **Framework**: Foundation  
 **Role**: Sample Code  
-**Download**: [SynchronizingAppPreferencesWithICloud.zip](https://docs-assets.developer.apple.com/published/fbdec1516d89/SynchronizingAppPreferencesWithICloud.zip)
+**Download**: [SynchronizingAppPreferencesWithICloud.zip](https://docs-assets.developer.apple.com/published/7db878ae55fd/SynchronizingAppPreferencesWithICloud.zip)
 
 Store app preferences in iCloud and share them among instances of your app running on a user’s connected devices.
 
 **Availability**:
-- iOS 13.5+
-- iPadOS 13.5+
-- Mac Catalyst 13.5+
-- macOS 10.13+
-- Xcode 11.6+
+- iOS 17.0+
+- iPadOS 17.0+
+- Mac Catalyst 17.0+
+- macOS 14.0+
+- Xcode 27.0+
 
 ## Overview
 

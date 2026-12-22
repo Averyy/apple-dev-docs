@@ -18,6 +18,12 @@
 var program: UnlitMaterial.Program { get set }
 ```
 
+## See Also
+
+### Setting shader properties
+- [UnlitMaterial.Program](./program-swift.class.md)
+  An object that represents the backing shader compilation required for unlit materials.
+
 
 ---
 

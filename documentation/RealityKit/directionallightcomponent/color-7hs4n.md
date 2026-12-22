@@ -19,6 +19,12 @@ A color for the directional light.
 var color: DirectionalLightComponent.Color { get set }
 ```
 
+## See Also
+
+### Setting the color
+- [var color: DirectionalLightComponent.Color](./color-5ebuh.md)
+  A color for the directional light.
+
 
 ---
 

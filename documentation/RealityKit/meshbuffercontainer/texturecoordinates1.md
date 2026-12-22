@@ -35,6 +35,20 @@ var textureCoordinates1: MeshBuffers.TextureCoordinates? { get set }
   Buffer of texture coordinates set 6, if any.
 - [var textureCoordinates7: MeshBuffers.TextureCoordinates?](./texturecoordinates7.md)
   Buffer of texture coordinates set 7, if any.
+- [var textureCoordinates: MeshBuffers.TextureCoordinates?](./texturecoordinates.md)
+  Buffer of texture coordinates, if any.
+- [var uv2: MeshBuffers.UVs?](./uv2.md)
+  Buffer of UV data set 2, if any.
+- [var uv3: MeshBuffers.UVs?](./uv3.md)
+  Buffer of UV data set 3, if any.
+- [var uv4: MeshBuffers.UVs?](./uv4.md)
+  Buffer of UV data set 4, if any.
+- [var uv5: MeshBuffers.UVs?](./uv5.md)
+  Buffer of UV data set 5, if any.
+- [var uv6: MeshBuffers.UVs?](./uv6.md)
+  Buffer of UV data set 6, if any.
+- [var uv7: MeshBuffers.UVs?](./uv7.md)
+  Buffer of UV data set 7, if any.
 
 
 ---

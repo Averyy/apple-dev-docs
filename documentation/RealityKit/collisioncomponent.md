@@ -43,26 +43,24 @@ The `filter` property defines the entity’s collision filter, which determines 
 ### Creating the collision component
 - [init(shapes: [ShapeResource], mode: CollisionComponent.Mode, filter: CollisionFilter)](./collisioncomponent/init%28shapes,mode,filter%29.md)
   Creates a collision component with the given collision shape, mode, and filter parameters.
+- [init(shapes: [ShapeResource], mode: CollisionComponent.Mode, collisionOptions: CollisionComponent.CollisionOptions, filter: CollisionFilter)](./collisioncomponent/init%28shapes,mode,collisionoptions,filter%29.md)
+- [init(shapes: [ShapeResource], isStatic: Bool, filter: CollisionFilter)](./collisioncomponent/init%28shapes,isstatic,filter%29.md)
+  Creates a collision component.
 ### Setting the collision mode
 - [var mode: CollisionComponent.Mode](./collisioncomponent/mode-swift.property.md)
   The collision mode.
+- [var isStatic: Bool](./collisioncomponent/isstatic.md)
+  A Boolean value that indicates whether the collider is static.
+### Configuring collision reporting
+- [var collisionOptions: CollisionComponent.CollisionOptions](./collisioncomponent/collisionoptions-swift.property.md)
+- [CollisionComponent.CollisionOptions](./collisioncomponent/collisionoptions-swift.struct.md)
+  The options set that defines how a collision object reports collisions.
 ### Filtering collisions
 - [var filter: CollisionFilter](./collisioncomponent/filter.md)
   The collision filter used to segregate entities into different collision groups.
 ### Setting collision shapes
 - [var shapes: [ShapeResource]](./collisioncomponent/shapes.md)
   A collection of shape resources that collectively represent the outer dimensions of an entity for the purposes of collision detection.
-### Structures
-- [CollisionComponent.CollisionOptions](./collisioncomponent/collisionoptions-swift.struct.md)
-  The options set that defines how a collision object reports collisions.
-### Initializers
-- [init(shapes: [ShapeResource], isStatic: Bool, filter: CollisionFilter)](./collisioncomponent/init%28shapes,isstatic,filter%29.md)
-  Creates a collision component.
-- [init(shapes: [ShapeResource], mode: CollisionComponent.Mode, collisionOptions: CollisionComponent.CollisionOptions, filter: CollisionFilter)](./collisioncomponent/init%28shapes,mode,collisionoptions,filter%29.md)
-### Instance Properties
-- [var collisionOptions: CollisionComponent.CollisionOptions](./collisioncomponent/collisionoptions-swift.property.md)
-- [var isStatic: Bool](./collisioncomponent/isstatic.md)
-  A Boolean value that indicates whether the collider is static.
 ### Enumerations
 - [CollisionComponent.Mode](./collisioncomponent/mode-swift.enum.md)
   A mode that dictates how much collision data is collected for a given entity.

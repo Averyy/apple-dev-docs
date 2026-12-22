@@ -38,14 +38,13 @@ The frame of reference for the position and normal of the hit depends on the ref
   The normal of the hit.
 - [var distance: Float](./collisioncasthit/distance.md)
   The distance from the ray origin to the hit, or the convex shape travel distance.
-### Structures
-- [CollisionCastHit.TriangleHit](./collisioncasthit/trianglehit-swift.struct.md)
-  Information returned when ray intersects a triangle mesh.
-### Instance Properties
 - [var shapeIndex: Int](./collisioncasthit/shapeindex.md)
   The index of the shape that was hit.
 - [var triangleHit: CollisionCastHit.TriangleHit?](./collisioncasthit/trianglehit-swift.property.md)
   Information the system provides when a ray touches or intersects a triangle mesh.
+### Structures
+- [CollisionCastHit.TriangleHit](./collisioncasthit/trianglehit-swift.struct.md)
+  Information returned when ray intersects a triangle mesh.
 
 ## Relationships
 

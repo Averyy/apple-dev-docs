@@ -18,6 +18,13 @@
 mutating func setBlendShapeOffsets(named: String, buffer: MeshBuffers.BlendShapeOffsets?)
 ```
 
+## See Also
+
+### Working with blend shapes
+- [var blendShapeNames: [String]](./blendshapenames.md)
+  An array of blendShape names that exist in MeshBufferContainer
+- [func blendShapeOffsets(named: String) -> MeshBuffers.BlendShapeOffsets?](./blendshapeoffsets%28named%29.md)
+
 
 ---
 

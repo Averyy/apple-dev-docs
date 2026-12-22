@@ -26,7 +26,6 @@ The API returns `RejectionReasonResponse` as the envelope when you retrieve reje
   "result": {
     "id": 14919,
     "adamId": 987654321,
-    "creativeId": 456789,
     "productPageId": "9ea4bb81-5f18-401f-bfe1-101a6ee6d328",
     "assetId": "41a91e19-e021-45bb-ac5a-5faec02f9445",
     "supplySource": "APPSTORE",
@@ -36,16 +35,14 @@ The API returns `RejectionReasonResponse` as the envelope when you retrieve reje
     "reasonType": "REJECTION_REASON",
     "reasonCode": "APP_NOT_ELIGIBLE",
     "comment": "Product page metadata does not meet App Store review guidelines.",
-    "reasonLevel": "CUSTOM_PRODUCT_PAGE_LOCALE",
-    "creationTime": "2026-02-05T08:30:00.000",
-    "modificationTime": "2026-03-05T08:30:00.000"
+    "reasonLevel": "CUSTOM_PRODUCT_PAGE_LOCALE"
   }
 }
 ```
 
 ## Properties
 
-- `result` (CreativeRejectionReason): The rejection reason record describing why an ad creative was rejected during review. See [`CreativeRejectionReason`](./creativerejectionreason.md) for the full field reference, including `creativeId` and `reasonLevel`. Read-only.
+- `result` (CreativeRejectionReason): The rejection reason record describing why an ad creative was rejected during review. See [`CreativeRejectionReason`](./creativerejectionreason.md) for the full field reference, including `reasonLevel`. Read-only.
 - `error` (Error): Error details if the request failed. Absent on success. See [`Error`](./error.md).
 
 ## See Also

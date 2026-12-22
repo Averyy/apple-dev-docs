@@ -36,6 +36,22 @@ extension MyStruct: Codable {
 }
 ```
 
+## See Also
+
+### Language features
+- [Reviewing the language subset](./languagesubset.md)
+  Learn about the Embedded Swift language subset compared to full Swift.
+- [Using strings](./strings.md)
+  Enable full Unicode-compliant string support in Embedded Swift.
+- [Using libraries and modules in Embedded Swift](./libraries.md)
+  Learn about the library setup and linkage model of Embedded Swift.
+- [Managing external dependencies](./externaldependencies.md)
+  Learn what external system dependencies to expect from Embedded Swift compilations.
+- [Working with existentials](./existentials.md)
+  Learn about restrictions on existentials that apply in Embedded Swift.
+- [Restricting non-final generic methods](./nonfinalgenericmethods.md)
+  Learn why unbound generic methods aren’t allowed in Embedded Swift.
+
 
 ---
 

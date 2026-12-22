@@ -49,12 +49,12 @@ To add an environment resource to your Xcode project, see [`EnvironmentResource`
   Asynchronously loads an environment resource from a bundle.
 - [convenience init(equirectangular: CGImage, withName: String?) async throws](./init%28equirectangular,withname%29-8o2v7.md)
   Asynchronously generates an environment resource from an equirectangular image.
-- [convenience init(equirectangular: CGImage, withName: String?) async throws](./init%28equirectangular,withname%29-8o2v7.md)
-  Asynchronously generates an environment resource from an equirectangular image.
+- [convenience init(equirectangular: CGImage, withName: String?) throws](./init%28equirectangular,withname%29-8ctgr.md)
+  Synchronously creates an environment resource from an equirectangular image.
 - [convenience init(cube: TextureResource, options: EnvironmentResource.CreateOptions) async throws](./init%28cube,options%29-9j9rn.md)
   Asynchronously creates an environment resource from a cube texture.
-- [convenience init(cube: TextureResource, options: EnvironmentResource.CreateOptions) async throws](./init%28cube,options%29-9j9rn.md)
-  Asynchronously creates an environment resource from a cube texture.
+- [convenience init(cube: TextureResource, options: EnvironmentResource.CreateOptions) throws](./init%28cube,options%29-5e5gr.md)
+  Synchronously generates an environment resource from a cube texture resource.
 
 
 ---

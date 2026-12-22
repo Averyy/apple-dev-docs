@@ -21,8 +21,8 @@ See [`QueryFilterOperator`](./queryfilteroperator.md) for the full set of suppor
 
 | Field | Type | Operators | Sortable | Description |
 | --- | --- | --- | --- | --- |
-| `id` | string | `EQUALS`, `IN` |  | ID of the brand. |
-| `eligibility.status` | string (enum) | `EQUALS` |  | Ad serving eligibility for the brand. See [`Eligibility`](./eligibility.md). |
+| `id` | string | `EQUALS`, `NOT_EQUALS`, `IN`, `NOT_IN`, `GREATER_THAN`, `GREATER_THAN_OR_EQUAL_TO`, `LESS_THAN`, `LESS_THAN_OR_EQUAL_TO` | Yes | ID of the brand. |
+| `eligibility.status` | string (enum) | `EQUALS`, `NOT_EQUALS`, `IN` | Yes | Ad serving eligibility for the brand. See [`Eligibility`](./eligibility.md). |
 
 The request body is a [`QueryRequest`](./queryrequest.md) composed of [`QueryFilter`](./queryfilter.md) conditions and [`QuerySort`](./querysort.md) directives ([`QuerySortOrder`](./querysortorder.md)), controlled by [`QueryPagination`](./querypagination.md).
 

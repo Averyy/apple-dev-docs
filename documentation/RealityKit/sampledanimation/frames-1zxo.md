@@ -43,6 +43,8 @@ This array contains sequential values for the animated property when [`bindTarge
   An array of floating-point pairs in which each element represents a discrete state of the animated property at a given point in the animation’s timeline.
 - [var frames: [SIMD4<Float>]](./frames-2ywfx.md)
   An array of floating-point quadruples in which each element represents a discrete state of the animated property at a given point in the animation’s timeline.
+- [var frames: [BlendShapeWeights]](./frames-9jtu9.md)
+  An array of weights in which each element represents a discrete state of the target entity at a given point in the animation’s timeline.
 
 
 ---

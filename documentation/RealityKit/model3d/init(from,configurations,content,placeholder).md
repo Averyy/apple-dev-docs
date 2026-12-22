@@ -39,6 +39,14 @@ If the load operation fails, [`Model3D`](../model3d.md) continues to display the
 - `content`: A closure that takes the loaded model as an input, and returns the view to show. You can return the model directly, or modify it as needed before returning it.
 - `placeholder`: A closure that returns the view to show until the load operation completes successfully.
 
+## See Also
+
+### Loading from a catalog
+- [init(from: Entity.ConfigurationCatalog, configurations: [String : String]?)](./init%28from,configurations%29.md)
+  Loads and displays a model using the provided `ConfigurationCatalog` and configuration choices.
+- [init(from: Entity.ConfigurationCatalog, configurations: [String : String]?, transaction: Transaction, content: (Model3DPhase) -> Content)](./init%28from,configurations,transaction,content%29.md)
+  Loads and displays a modifiable model using the provided `ConfigurationCatalog` and configuration choices in phases.
+
 
 ---
 

@@ -4,7 +4,7 @@
 **Kind**: dictionary  
 **Role**: Object
 
-Base item wrapper for bulk operation requests, carrying only the client-supplied `correlationId`.
+Base item wrapper for bulk operation requests, containing only the client-supplied `correlationId`.
 
 **Availability**:
 - Apple Ads Platform API 1.0+
@@ -17,7 +17,7 @@ object BulkOperationRequestItem
 
 ## Properties
 
-- `correlationId` (int64): Client-supplied identifier used to correlate this request item with its corresponding result in the response.
+- `correlationId` (int64): Client-supplied identifier used to correlate this request item with its corresponding result in the response. Every item must include it, or the request returns a 400 error.
 
 ## See Also
 

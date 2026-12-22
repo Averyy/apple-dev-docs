@@ -38,6 +38,8 @@ You are responsible for committing the command buffer after this call returns.
   The per-frame render state passed to the `render(using:_:)` callback.
 - [LowLevelRenderer.Resources](./resources.md)
   Prepared GPU resources for a renderer.
+- [var time: Float](./time.md)
+  The scene time, in seconds, that the renderer passes to shaders as a uniform.
 
 
 ---

@@ -28,6 +28,14 @@ init(resources: LowLevelRenderer.Resources) throws(LowLevelRendererError)
 
 - `resources`: Pre-compiled GPU resources for this renderer’s configuration.
 
+## See Also
+
+### Creating a renderer
+- [convenience init(configuration: LowLevelRenderer.Configuration, renderContext: any LowLevelRenderContext) async throws](./init%28configuration,rendercontext%29.md)
+  Creates a renderer, asynchronously compiling all required GPU resources.
+- [LowLevelRenderer.Configuration](./configuration.md)
+  The configuration for a renderer.
+
 
 ---
 

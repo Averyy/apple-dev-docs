@@ -18,6 +18,12 @@
 let name: String
 ```
 
+## See Also
+
+### Describing the identifier
+- [let isBlendShape: Bool](./isblendshape.md)
+- [let isCustom: Bool](./iscustom.md)
+
 
 ---
 

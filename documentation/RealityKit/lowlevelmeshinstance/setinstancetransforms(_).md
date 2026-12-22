@@ -33,6 +33,10 @@ final func setInstanceTransforms(_ instanceTransforms: LowLevelInstanceTransform
 ### Positioning instances
 - [var instanceTransforms: LowLevelInstanceTransformResource?](./instancetransforms.md)
   The transform buffer for GPU instancing, or `nil` for single-instance rendering.
+- [var transform: simd_float4x4](./transform.md)
+  The local-to-world transform applied to this mesh instance.
+- [var bounds: BoundingSphereBox?](./bounds.md)
+  The bounds of this mesh instance, in model space, or `nil` to derive bounds from the mesh part.
 
 
 ---

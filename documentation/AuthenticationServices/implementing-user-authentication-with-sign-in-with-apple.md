@@ -2,15 +2,15 @@
 
 **Framework**: Authentication Services  
 **Role**: Sample Code  
-**Download**: [ImplementingUserAuthenticationWithSignInWithApple.zip](https://docs-assets.developer.apple.com/published/4b0771b46501/ImplementingUserAuthenticationWithSignInWithApple.zip)
+**Download**: [ImplementingUserAuthenticationWithSignInWithApple.zip](https://docs-assets.developer.apple.com/published/b454ec01a5eb/ImplementingUserAuthenticationWithSignInWithApple.zip)
 
 Provide a way for users of your app to set up an account and start using your services.
 
 **Availability**:
-- iOS 13.0+
-- iPadOS 13.0+
-- Mac Catalyst 13.0+
-- Xcode 11.3+
+- iOS 17.0+
+- iPadOS 17.0+
+- Mac Catalyst 17.0+
+- Xcode 27.0+
 
 ## Overview
 
@@ -145,12 +145,12 @@ The `authorizationController(controller:didCompleteWithAuthorization:)` delegate
 
 ### Check User Credentials at Launch
 
-The sample app only shows the Sign in with Apple user interface when necessary. The app delegate checks the status of the saved user credentials immediately after launch in the `AppDelegate.application(_:didFinishLaunchingWithOptions:)` function.
+The sample app only shows the Sign in with Apple user interface when necessary. The app delegate checks the status of the saved user credentials when the app’s scene connects, in the `AppDelegate.scene(_:willConnectTo:options:)` function.
 
 The [`ASAuthorizationAppleIDProvider.getCredentialState()`](./asauthorizationappleidprovider/getcredentialstate%28foruserid,completion%29.md) function retrieves the state of the user identifier saved in the keychain. If the user granted authorization for the app (for example, the user is signed into the app with their Apple ID on the device), then the app continues executing. If the user revoked authorization for the app, or the user’s credential state not found, the app displays the log in form by invoking the `showLoginViewController()` function.
 
 ```swift
-func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?) -> Bool {
+func scene(_ scene: UIScene, willConnectTo session: UISceneSession, options connectionOptions: UIScene.ConnectionOptions) {
     let appleIDProvider = ASAuthorizationAppleIDProvider()
     appleIDProvider.getCredentialState(forUserID: KeychainItem.currentUserIdentifier) { (credentialState, error) in
         switch credentialState {
@@ -165,7 +165,6 @@ func application(_ application: UIApplication, didFinishLaunchingWithOptions lau
             break
         }
     }
-    return true
 }
 ```
 

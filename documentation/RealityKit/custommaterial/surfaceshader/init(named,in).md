@@ -67,6 +67,12 @@ For more information on creating custom materials and writing shader functions, 
 - `name`: The name of the surface shader function.
 - `library`: The Metal library that contains the function.
 
+## See Also
+
+### Creating surface shader objects
+- [init(named: String, in: any MTLLibrary, constantValues: MTLFunctionConstantValues)](./init%28named,in,constantvalues%29.md)
+  Creates a surface shader with the specified function constant values.
+
 
 ---
 

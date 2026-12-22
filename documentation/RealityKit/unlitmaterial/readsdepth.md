@@ -28,6 +28,12 @@ If false, meshes with this material will ignore the depth test, and always rende
 
 The default value is true.
 
+## See Also
+
+### Setting depth testing properties
+- [var writesDepth: Bool](./writesdepth.md)
+  A boolean value that determines whether this material writes its depth into RealityKit’s depth buffer.
+
 
 ---
 

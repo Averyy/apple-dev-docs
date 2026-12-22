@@ -66,6 +66,22 @@ For (2), external dependencies are also triggered by specific code needing them,
 
 The user and/or the platform (through basic libraries like libc or compiler builtins) is expected to provide these APIs.
 
+## See Also
+
+### Language features
+- [Reviewing the language subset](./languagesubset.md)
+  Learn about the Embedded Swift language subset compared to full Swift.
+- [Using strings](./strings.md)
+  Enable full Unicode-compliant string support in Embedded Swift.
+- [Conditionalizing compilation for Embedded Swift](./conditionalcompilation.md)
+  Share code between Embedded Swift and full Swift using conditional compilation.
+- [Using libraries and modules in Embedded Swift](./libraries.md)
+  Learn about the library setup and linkage model of Embedded Swift.
+- [Working with existentials](./existentials.md)
+  Learn about restrictions on existentials that apply in Embedded Swift.
+- [Restricting non-final generic methods](./nonfinalgenericmethods.md)
+  Learn why unbound generic methods aren’t allowed in Embedded Swift.
+
 
 ---
 

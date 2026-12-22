@@ -21,17 +21,17 @@ Users with organization-level permissions don’t need the `X-AP-Context` header
 
 | Field | Type | Operators | Sortable | Description |
 | --- | --- | --- | --- | --- |
-| `deleted` | boolean | `EQUALS`, `IN` |  | Whether the budget order has been soft-deleted. |
-| `id` | integer | `EQUALS`, `IN` |  | System-assigned unique identifier for the budget order. |
+| `deleted` | boolean | `EQUALS`, `IN` | No | Whether the budget order has been soft-deleted. |
+| `id` | integer | `EQUALS`, `IN` | Yes | System-assigned unique identifier for the budget order. |
 | `name` | string | `EQUALS`, `IN`, `LIKE`, `STARTS_WITH`, `ENDS_WITH` | Yes | The budget order’s display name. |
-| `orgId` | integer | `EQUALS` |  | The organization that owns the budget order. |
-| `adAccountIds` | array of integers | `EQUALS`, `IN` |  | The ad accounts the budget order is assigned to. |
-| `systemStatus` | string (enum) | `EQUALS`, `IN` |  | The budget order’s current status. See [`BudgetSystemStatus`](./budgetsystemstatus.md). |
-| `systemStatusReasons` | array of strings (enum) | `CONTAINS_ANY`, `CONTAINS_ALL`, `NOT_CONTAINS_ANY`, `NOT_CONTAINS_ALL`, `IS_NULL`, `IS_NOT_NULL` |  | Reasons contributing to the current `systemStatus`. See [`BudgetSystemStatusReason`](./budgetsystemstatusreason.md). |
-| `startTime` | string (date-time) | `EQUALS`, `NOT_EQUALS`, `GREATER_THAN`, `GREATER_THAN_OR_EQUAL_TO`, `LESS_THAN`, `LESS_THAN_OR_EQUAL_TO` |  | The budget order’s scheduled start date and time. |
-| `endTime` | string (date-time) | `EQUALS`, `NOT_EQUALS`, `GREATER_THAN`, `GREATER_THAN_OR_EQUAL_TO`, `LESS_THAN`, `LESS_THAN_OR_EQUAL_TO` |  | The budget order’s scheduled end date and time. |
-| `creationTime` | string (date-time) | `EQUALS`, `NOT_EQUALS`, `GREATER_THAN`, `GREATER_THAN_OR_EQUAL_TO`, `LESS_THAN`, `LESS_THAN_OR_EQUAL_TO` |  | Timestamp when the budget order was created. |
-| `modificationTime` | string (date-time) | `EQUALS`, `NOT_EQUALS`, `GREATER_THAN`, `GREATER_THAN_OR_EQUAL_TO`, `LESS_THAN`, `LESS_THAN_OR_EQUAL_TO` |  | Timestamp of the last modification to the budget order. |
+| `orgId` | integer | `EQUALS` | No | The organization that owns the budget order. |
+| `adAccountIds` | array of integers | `EQUALS`, `IN` | No | The ad accounts the budget order is assigned to. |
+| `systemStatus` | string (enum) | `EQUALS`, `IN` | Yes | The budget order’s current status. See [`BudgetSystemStatus`](./budgetsystemstatus.md). |
+| `systemStatusReasons` | array of strings (enum) | `CONTAINS_ANY`, `CONTAINS_ALL`, `NOT_CONTAINS_ANY`, `NOT_CONTAINS_ALL`, `IS_NULL`, `IS_NOT_NULL` | No | Reasons contributing to the current `systemStatus`. See [`BudgetSystemStatusReason`](./budgetsystemstatusreason.md). |
+| `startTime` | string (date-time) | `EQUALS`, `NOT_EQUALS`, `GREATER_THAN`, `GREATER_THAN_OR_EQUAL_TO`, `LESS_THAN`, `LESS_THAN_OR_EQUAL_TO` | Yes | The budget order’s scheduled start date and time. |
+| `endTime` | string (date-time) | `EQUALS`, `NOT_EQUALS`, `GREATER_THAN`, `GREATER_THAN_OR_EQUAL_TO`, `LESS_THAN`, `LESS_THAN_OR_EQUAL_TO` | Yes | The budget order’s scheduled end date and time. |
+| `creationTime` | string (date-time) | `EQUALS`, `NOT_EQUALS`, `GREATER_THAN`, `GREATER_THAN_OR_EQUAL_TO`, `LESS_THAN`, `LESS_THAN_OR_EQUAL_TO` | Yes | Timestamp when the budget order was created. |
+| `modificationTime` | string (date-time) | `EQUALS`, `NOT_EQUALS`, `GREATER_THAN`, `GREATER_THAN_OR_EQUAL_TO`, `LESS_THAN`, `LESS_THAN_OR_EQUAL_TO` | Yes | Timestamp of the last modification to the budget order. |
 
 The `value` and `invoiceDetail` fields aren’t filterable. The request body is a [`QueryRequest`](./queryrequest.md) composed of [`QueryFilter`](./queryfilter.md) conditions and [`QuerySort`](./querysort.md) directives ([`QuerySortOrder`](./querysortorder.md)), controlled by [`QueryPagination`](./querypagination.md).
 

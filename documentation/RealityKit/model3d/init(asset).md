@@ -16,6 +16,11 @@ init(asset: Model3DAsset) where Content == ResolvedModel3D
 
 Available when `Content` conforms to `View`.
 
+## See Also
+
+### Loading a model asset
+- [init<Model>(asset: Model3DAsset, content: (ResolvedModel3D) -> Model)](./init%28asset,content%29.md)
+
 
 ---
 

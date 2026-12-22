@@ -76,6 +76,20 @@ Alternatively, rename `Application.bin` to `kernel_2712.img` directly, or set a 
 
 Place the SD card in the Raspberry Pi 5 and connect it to power. After the boot sequence, the green (ACT) LED blinks in a regular pattern.
 
+## See Also
+
+### Raspberry Pi examples
+- [Blinking an LED on the Raspberry Pi 4B](./rpi4bblinkguide.md)
+  Run a baremetal Swift MMIO program that blinks the Raspberry Pi 4B’s status LED, with no SDK or operating system.
+- [Blinking an LED in Morse code on the Raspberry Pi Pico W with the Pico SDK](./rpipicowblinkguide.md)
+  Run a Swift program on a Raspberry Pi Pico W or Pico 2 W that signals “SOS” in Morse code using the Pico SDK’s Wi-Fi chip driver.
+- [Blinking an LED in Morse code on the Raspberry Pi Pico](./rpipicoblinkguide.md)
+  Run a baremetal Swift program on a Raspberry Pi Pico that spells “Hello Swift!” in Morse code on the onboard LED, with no SDK or operating system.
+- [Driving a NeoPixel LED on the Raspberry Pi Pico 2](./rpipico2neopixelguide.md)
+  Run a baremetal Swift program that drives a WS2812 NeoPixel RGB LED from an RP2350’s PIO block, with no SDK or operating system.
+- [Building Harmony, a Bluetooth speaker and ferrofluid visualizer](./harmonyguide.md)
+  Build and flash Harmony, a Raspberry Pi Pico W firmware in Swift that streams Bluetooth audio and drives a ferrofluid visualizer.
+
 
 ---
 

@@ -38,6 +38,14 @@ let mesh = try ReverbMeshResource(
 - `triangleIndices`: The triangle indices that reference positions in the `positions` array.
 - `materials`: An array of material indices, one per triangle, that map each face to a material in the [`Audio.Material`](../audio/material.md) array provided to [`simulated(mesh:materials:)`](../reverb/simulated%28mesh,materials%29.md).
 
+## See Also
+
+### Creating a custom mesh
+- [convenience init(from: [MeshDescriptor]) throws](./init%28from%29-4gz03.md)
+  Creates a reverb mesh resource from a list of mesh descriptors.
+- [convenience init(from: MeshResource) throws](./init%28from%29-7ebm8.md)
+  Creates a reverb mesh resource from a mesh resource.
+
 
 ---
 

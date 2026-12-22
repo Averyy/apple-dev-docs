@@ -29,6 +29,8 @@ An instance is culled if its mesh part bounds lie entirely outside any single pl
 ### Creating a frustum
 - [init(cullingPlanes: [LowLevelRenderer.CullConfiguration.Plane])](./init%28cullingplanes%29.md)
   Creates a frustum with the given culling planes.
+- [init(from: LowLevelRenderer.Camera)](./init%28from%29.md)
+  Creates a frustum by computing the culling planes for the given camera.
 
 
 ---

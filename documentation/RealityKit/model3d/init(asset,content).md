@@ -16,6 +16,11 @@ init<Model>(asset: Model3DAsset, @ViewBuilder content: @escaping (ResolvedModel3
 
 Available when `Content` conforms to `View`.
 
+## See Also
+
+### Loading a model asset
+- [init(asset: Model3DAsset)](./init%28asset%29.md)
+
 
 ---
 

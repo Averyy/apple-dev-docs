@@ -91,6 +91,12 @@ See [`init(named:in:)`](./init%28named,in%29.md) for an example of optimally loa
 - `format`: The semantic interpretation of the pixel data.
 - `contents`: Pixel data the system copies into the created texture.
 
+## See Also
+
+### Creating a 2D texture resource
+- [TextureResource.Dimensions2D](./dimensions2d.md)
+  The dimensions of a 2D texture.
+
 
 ---
 

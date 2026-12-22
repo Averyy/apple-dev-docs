@@ -2,16 +2,16 @@
 
 **Framework**: Foundation  
 **Role**: Sample Code  
-**Download**: [ContinuingUserActivitiesWithHandoff.zip](https://docs-assets.developer.apple.com/published/fb0d52fad60a/ContinuingUserActivitiesWithHandoff.zip)
+**Download**: [ContinuingUserActivitiesWithHandoff.zip](https://docs-assets.developer.apple.com/published/95901a5e9075/ContinuingUserActivitiesWithHandoff.zip)
 
 Define and manage which of your app’s activities can be continued between devices.
 
 **Availability**:
-- iOS 12.0+
-- iPadOS 12.0+
-- Mac Catalyst 12.0+
-- macOS 10.14+
-- Xcode 15.0+
+- iOS 17.0+
+- iPadOS 17.0+
+- Mac Catalyst 17.0+
+- macOS 14.0+
+- Xcode 27.0+
 
 ## Overview
 
@@ -92,19 +92,17 @@ func updateViewingRegion(_ region: MKCoordinateRegion) {
 
 When you move to another device, macOS or iOS indicates that a Handoff activity is available. macOS displays a Handoff icon at the beginning of the Dock, with a badge indicating the type of source device. On iOS, the Handoff banner appears at the bottom of the screen in the app switcher, showing the app and source device name.
 
-When you launch the app using the Handoff prompts, the system calls methods in `UIApplicationDelegate` (iOS) or `NSApplicationDelegate` (macOS) to provide the Handoff activity. The `application(_:continue:restorationHandler:)` method provides the activity, along with a completion handler that you call with an array of view controllers that can handle the activity.  The implementation in the iOS app delegate just finds and passes the first view controller, an instance of `MapViewController`.
+When you launch the app using the Handoff prompts, the system calls methods in [`UIWindowSceneDelegate`](../UIKit/uiwindowscenedelegate.md) (iOS) or [`NSApplicationDelegate`](../AppKit/nsapplicationdelegate.md) (macOS) to provide the Handoff activity. On iOS, the [`scene(_:continue:)`](../UIKit/uiscenedelegate/scene%28_,continue%29.md) method provides the activity, and the implementation finds the first view controller, an instance of `MapViewController`, and passes it the activity:
 
 ```swift
-func application(_ application: UIApplication, continue userActivity: NSUserActivity,
-                 restorationHandler: @escaping ([UIUserActivityRestoring]?) -> Void) -> Bool {
-    guard let topNav = application.keyWindow?.rootViewController as? UINavigationController,
+func scene(_ scene: UIScene, continue userActivity: NSUserActivity) {
+    guard let topNav = window?.rootViewController as? UINavigationController,
         let mapVC = topNav.viewControllers.first as? MapViewController else {
-        return false
+        return
     }
     
     mapVC.loadView()
-    restorationHandler([mapVC])
-    return true
+    mapVC.restoreUserActivityState(userActivity)
 }
 ```
 

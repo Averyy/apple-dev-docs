@@ -2,7 +2,7 @@
 
 **Framework**: MetalFX  
 **Role**: Sample Code  
-**Download**: [ApplyingTemporalAntialiasingAndUpscalingUsingMetalFX.zip](https://docs-assets.developer.apple.com/published/cd4b8936af25/ApplyingTemporalAntialiasingAndUpscalingUsingMetalFX.zip)
+**Download**: [ApplyingTemporalAntialiasingAndUpscalingUsingMetalFX.zip](https://docs-assets.developer.apple.com/published/85015fd5bc62/ApplyingTemporalAntialiasingAndUpscalingUsingMetalFX.zip)
 
 Reduce render workloads while increasing image detail with MetalFX.
 
@@ -11,7 +11,7 @@ Reduce render workloads while increasing image detail with MetalFX.
 - iPadOS 16.0+
 - Mac Catalyst 16.0+
 - macOS 13.0+
-- Xcode 14.0+
+- Xcode 27.0+
 
 ## Overview
 
@@ -23,7 +23,7 @@ This sample code project requires the following:
 
 - macOS 13 or later, and a Mac with the M1 chip or an Intel-based Mac
 - iOS 16 or later, and an iPad with the M1 chip
-- Xcode 14 or later
+- Xcode 27 or later
 
 ## See Also
 

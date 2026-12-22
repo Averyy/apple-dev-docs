@@ -55,6 +55,12 @@ Compression allows varying levels of memory usage gains at the cost of image-qua
   An object that references the pixel data for each mipmap level of a texture.
 - [TextureResource.Format](./format.md)
   The pixel format and encoding of a texture.
+- [TextureResource.CreateOptions](./createoptions.md)
+  An object that holds texture resource creation options.
+- [TextureResource.MipmapsMode](./mipmapsmode.md)
+  An enumeration for specifying how to allocate and generate mipmaps for a texture.
+- [TextureResource.SamplingQuality](./samplingquality.md)
+  An object for controlling the texture-sampling quality.
 
 
 ---

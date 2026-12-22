@@ -47,6 +47,12 @@ funcConstants.setConstantValue(&yes, type: .bool, index: 0)
 let geom = CustomMaterial.GeometryModifier.init(named: "geometryModifier", in: library, constantValues: constants)
 ```
 
+## See Also
+
+### Creating geometry modifier objects
+- [init(named: String, in: any MTLLibrary)](./init%28named,in%29.md)
+  Creates a geometry modifier object from a named function in a Metal library.
+
 
 ---
 

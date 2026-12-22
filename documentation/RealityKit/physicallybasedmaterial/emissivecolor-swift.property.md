@@ -45,6 +45,8 @@ if let emissiveResource = try? TextureResource.load(named:"entity_emissive") {
 ### Adding light emission
 - [var emissiveIntensity: Float](./emissiveintensity.md)
   The intensity of light emitted by the entity.
+- [PhysicallyBasedMaterial.EmissiveColor](./emissivecolor-swift.struct.md)
+  An object that defines the color of the light an entity emits.
 
 
 ---

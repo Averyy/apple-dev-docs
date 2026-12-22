@@ -2,15 +2,15 @@
 
 **Framework**: HomeKit  
 **Role**: Sample Code  
-**Download**: [ConfiguringAHomeAutomationDevice.zip](https://docs-assets.developer.apple.com/published/41e814f00d11/ConfiguringAHomeAutomationDevice.zip)
+**Download**: [ConfiguringAHomeAutomationDevice.zip](https://docs-assets.developer.apple.com/published/8f5555fe8ac7/ConfiguringAHomeAutomationDevice.zip)
 
 Give users a familiar experience when they manage HomeKit accessories.
 
 **Availability**:
-- iOS 12.1+
-- iPadOS 12.1+
-- Mac Catalyst 12.1+
-- Xcode 10.2+
+- iOS 17.0+
+- iPadOS 17.0+
+- Mac Catalyst 17.0+
+- Xcode 27.0+
 
 ## Overview
 

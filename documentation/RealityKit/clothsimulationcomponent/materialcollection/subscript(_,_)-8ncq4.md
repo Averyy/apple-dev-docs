@@ -30,6 +30,8 @@ subscript(name: String, type: ClothBodyMaterial.Type) -> ClothBodyMaterial? { ge
 ### Accessing materials
 - [subscript(String, ClothBodyMaterial.Type) -> ClothBodyMaterial?](./subscript%28_,_%29-49wu.md)
   Accesses a body material by name, returning `nil` if the name is absent or the material is not a body material.
+- [subscript(String) -> ClothSimulationComponent.Material?](./subscript%28_%29.md)
+  Accesses the material with the given name, returning `nil` if no material with that name exists.
 
 
 ---

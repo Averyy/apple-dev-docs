@@ -2,16 +2,16 @@
 
 **Framework**: Xcode  
 **Role**: Sample Code  
-**Download**: [CreatingCustomModelersForIntelligentInstruments.zip](https://docs-assets.developer.apple.com/published/58a236c85443/CreatingCustomModelersForIntelligentInstruments.zip)
+**Download**: [CreatingCustomModelersForIntelligentInstruments.zip](https://docs-assets.developer.apple.com/published/6dd66274938a/CreatingCustomModelersForIntelligentInstruments.zip)
 
 Create Custom Modelers with the CLIPS language and learn how the embedded rules engine works.
 
 **Availability**:
-- iOS 12.2+
-- iPadOS 12.2+
-- Mac Catalyst 12.2+
+- iOS 17.0+
+- iPadOS 17.0+
+- Mac Catalyst 17.0+
 - macOS 14.2+
-- Xcode 15.1+
+- Xcode 27.0+
 
 ## Overview
 
@@ -23,7 +23,7 @@ Each Instruments Distribution Package target within the Xcode project uses incre
 
 ### Configure the Sample Code Project
 
-This sample requires Xcode 11 or later and iOS 12 or later.
+This sample requires Xcode 27 or later and iOS 17 or later.
 
 Select GoatList from the target choices in Xcode to run the sample app on a simulated or physical iOS device. When the app launches, select a Modeling target to run on your Mac. The Modeling target launches Instruments. Next, select the Blank template and click the Add button (+) in the upper-right corner to search for the Instrument that was created when building the target. Searching for “Mobile Agent” should reveal the Custom Instrument. Once you select the proper device and target process within Instruments, you’re ready to record.
 

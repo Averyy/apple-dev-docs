@@ -40,8 +40,8 @@ All component data is cloned automatically. If you clone an entity that stores c
   Creates a new entity.
 - [convenience init(components: [any Component])](./init%28components%29-1lmhe.md)
   Creates an entity with multiple components.
-- [convenience init(components: [any Component])](./init%28components%29-1lmhe.md)
-  Creates an entity with multiple components.
+- [convenience init<each T>(components: repeat each T)](./init%28components%29-5cxxk.md)
+  Creates an entity with one or multiple components.
 - [func didClone(from: Entity)](./didclone%28from%29.md)
   Tells a newly cloned entity that cloning is complete.
 

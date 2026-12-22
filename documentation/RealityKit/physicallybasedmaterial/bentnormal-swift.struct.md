@@ -26,13 +26,12 @@ struct BentNormal
 
 ## Topics
 
+### Creating a bent normal
+- [init(texture: PhysicallyBasedMaterial.Texture?)](./bentnormal-swift.struct/init%28texture%29.md)
 ### Accessing the texture key
 - [static let textureKey: String](./bentnormal-swift.struct/texturekey.md)
-### Initializers
-- [init(texture: PhysicallyBasedMaterial.Texture?)](./bentnormal-swift.struct/init%28texture%29.md)
-### Instance Properties
+### Accessing texture data
 - [var texture: PhysicallyBasedMaterial.Texture?](./bentnormal-swift.struct/texture.md)
-### Type Properties
 - [static let textureSemantic: TextureResource.Semantic](./bentnormal-swift.struct/texturesemantic.md)
 
 ## See Also

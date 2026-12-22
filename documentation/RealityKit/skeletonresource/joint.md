@@ -42,13 +42,12 @@ let arm = try Joint("shoulder") {
 ### Inspecting a joint
 - [var id: String](./joint/id.md)
   The identifier of the joint, automatically derived from the joint name.
+- [let name: String](./joint/name.md)
+  The unique name of the joint. Names should be unique within a skeleton.
 - [var restPoseTransform: Transform](./joint/restposetransform.md)
   The rest pose transform of the joint. Defines position, rotation, and scale relative to the parent joint in local space. Used as the reference pose for all animations and deformations.
 - [let children: [SkeletonResource.Joint]](./joint/children.md)
   The child joints of this joint. All children must have unique names within the same parent. `JointBuilder` preserves the order children are declared in the closure body, so iteration over `children` is deterministic.
-### Instance Properties
-- [let name: String](./joint/name.md)
-  The unique name of the joint. Names should be unique within a skeleton.
 
 ## Relationships
 

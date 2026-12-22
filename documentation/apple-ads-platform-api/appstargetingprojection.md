@@ -24,13 +24,23 @@ The `AppsTargetingProjection` object describes the targeting scope for an apps c
 ```json
 {
   "supplyPlacement": {
-    "include": ["APPSTORE_SEARCH_RESULTS", "APPSTORE_SEARCH_TAB"]
+    "include": [
+      "APPSTORE_SEARCH_RESULTS",
+      "APPSTORE_SEARCH_TAB"
+    ]
   },
   "lifetimeStorefronts": {
-    "include": ["US", "CA", "GB"]
+    "include": [
+      "US",
+      "CA",
+      "GB"
+    ]
   },
   "countryOrRegion": {
-    "include": ["US", "CA"]
+    "include": [
+      "US",
+      "CA"
+    ]
   }
 }
 ```

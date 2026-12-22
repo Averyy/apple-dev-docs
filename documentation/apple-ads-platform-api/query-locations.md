@@ -21,14 +21,14 @@ See [`QueryFilterOperator`](./queryfilteroperator.md) for the full set of suppor
 
 | Field | Type | Operators | Sortable | Description |
 | --- | --- | --- | --- | --- |
-| `brandId` | string | `EQUALS` |  | Filter by the brand the location belongs to. |
-| `name` | string | `EQUALS`, `STARTS_WITH` | Yes | Filter by location display name or prefix. |
-| `status` | string (enum) | `EQUALS`, `IN` |  | Filter by operational status: `OPEN`, `OPENING_SOON`, `CLOSED`, `MOVED`, `TEMPORARILY_CLOSED`. |
-| `address.countryOrRegion` | string | `EQUALS`, `IN` |  | Filter by ISO 3166-1 alpha-2 country or region code. |
-| `address.adminArea` | string | `EQUALS`, `IN` |  | Filter by state or province name. |
-| `address.locality` | string | `EQUALS`, `STARTS_WITH` |  | Filter by city or town name. |
-| `address.postalCode` | string | `EQUALS`, `IN` |  | Filter by postal or ZIP code. |
-| `eligibility.status` | string (enum) | `EQUALS`, `IN` |  | Filter by eligibility status: `ELIGIBLE`, `INELIGIBLE`, `LIMITED`, `PENDING`, `UNDEFINED`. |
+| `brandId` | string | `EQUALS`, `NOT_EQUALS`, `IN`, `NOT_IN`, `GREATER_THAN`, `GREATER_THAN_OR_EQUAL_TO`, `LESS_THAN`, `LESS_THAN_OR_EQUAL_TO` | No | Filter by the brand the location belongs to. |
+| `name` | string | `EQUALS`, `NOT_EQUALS`, `IN`, `STARTS_WITH`, `ENDS_WITH` | Yes | Filter by location display name or prefix. |
+| `status` | string (enum) | `EQUALS`, `NOT_EQUALS`, `IN` | No | Filter by operational status: `OPEN`, `OPENING_SOON`, `CLOSED`, `MOVED`, `TEMPORARILY_CLOSED`. |
+| `address.countryOrRegion` | string | `EQUALS`, `NOT_EQUALS`, `IN` | Yes | Filter by ISO 3166-1 alpha-2 country or region code. |
+| `address.adminArea` | string | `EQUALS`, `NOT_EQUALS`, `IN`, `STARTS_WITH`, `ENDS_WITH` | Yes | Filter by state or province name. |
+| `address.locality` | string | `EQUALS`, `NOT_EQUALS`, `IN`, `STARTS_WITH`, `ENDS_WITH` | Yes | Filter by city or town name. |
+| `address.postalCode` | string | `EQUALS`, `NOT_EQUALS`, `IN` | Yes | Filter by postal or ZIP code. |
+| `eligibility.status` | string (enum) | `EQUALS`, `NOT_EQUALS`, `IN` | Yes | Filter by eligibility status: `ELIGIBLE`, `INELIGIBLE`, `LIMITED`, `PENDING`, `UNDEFINED`. |
 
 The request body is a [`QueryRequest`](./queryrequest.md) composed of [`QueryFilter`](./queryfilter.md) conditions and [`QuerySort`](./querysort.md) directives ([`QuerySortOrder`](./querysortorder.md)), controlled by [`QueryPagination`](./querypagination.md).
 

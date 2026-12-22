@@ -61,7 +61,7 @@ Every asset response includes the following fields:
 | `promotedObjectId` | Identifier of the promoted object (`adamId` for an app, `brandId` for a brand). |
 | `promotedObjectType` | The type of the promoted object: `APPSTORE_APP` or `BUSINESS_BRAND`. |
 | `providerAssetMetadata` | Provider-specific metadata. Structure varies by provider type. |
-| `assetDetails` | Type-specific media metadata. For `IMAGE` assets, contains [`AssetImage`](./assetimage.md) fields, including `format` (see [`ImageType`](./imagetype.md)) and `orientation` (see [`Orientation`](./orientation.md)). |
+| `assetDetails` | Type-specific media metadata. For `IMAGE` assets, contains [`AssetImage`](./assetimage.md) fields, including `format` (see [`ImageType`](./imagetype.md), `M3U8` for video assets) and `orientation` (see [`Orientation`](./orientation.md)). |
 | `parentAssetId` | Identifier of the parent asset if this asset is a variant. |
 | `variantIds` | Identifiers for asset variants (for example, different sizes or localizations). |
 | `eligibility` | Eligibility data. See [`AssetEligibility`](./asseteligibility.md) for the `status` field (see [`AssetEligibilityStatus`](./asseteligibilitystatus.md)) and the `blockedGroups`/`allowedGroups` constraint fields (see [`AssetConstraintGroup`](./assetconstraintgroup.md)). Always returned unless excluded via a `fields` projection parameter. |

@@ -49,6 +49,9 @@ enum Target
   An anchor point attached to the object specified by a group and a name in AR Resources.
 - [case referenceObject(from: AnchoringComponent.ObjectAnchoringSource)](./target-swift.enum/referenceobject%28from%29.md)
   An anchor point attached to an object that matches the reference of an object anchor.
+### Accessory anchor targets
+- [case accessory(from: AnchoringComponent.AccessoryAnchoringSource, location: AnchoringComponent.AccessoryLocation)](./target-swift.enum/accessory%28from,location%29.md)
+  An anchor point attached to a specific point on a tracked accessory.
 ### Structures
 - [AnchoringComponent.Target.Alignment](./target-swift.enum/alignment.md)
   Defines the alignment of real-world surfaces to seek as targets.
@@ -59,9 +62,6 @@ enum Target
 ### Operators
 - [static func == (AnchoringComponent.Target, AnchoringComponent.Target) -> Bool](./target-swift.enum/eqeq%28_,_%29.md)
   Indicates whether two targets are equal.
-### Enumeration Cases
-- [case accessory(from: AnchoringComponent.AccessoryAnchoringSource, location: AnchoringComponent.AccessoryLocation)](./target-swift.enum/accessory%28from,location%29.md)
-  An anchor point attached to a specific point on a tracked accessory.
 ### Instance Methods
 - [func hash(into: inout Hasher)](./target-swift.enum/hash%28into%29.md)
   Hashes the essential components of the target by feeding them into the given hash function.

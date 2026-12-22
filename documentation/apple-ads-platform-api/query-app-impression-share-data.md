@@ -4,14 +4,14 @@
 **Kind**: httpRequest  
 **Role**: Web Service Endpoint
 
-Retrieve impression share data showing how often your ads appear relative to total eligible impressions for a given search term and country.
+Retrieve impression share data.
 
 **Availability**:
 - Apple Ads Platform API 1.0+
 
 ## Discussion
 
-This endpoint measures impression share: what fraction of available impressions your app captures for a given search term and country. To identify competitive gaps, use this data. A low impression share on a high-volume term indicates that either budget, bid, or eligibility constraints are limiting your reach.
+This endpoint measures impression share: how often your ads appear relative to total eligible impressions for a given search term and country. To identify competitive gaps, use this data. A low impression share on a high-volume term indicates that either budget, bid, or eligibility constraints are limiting your reach.
 
 See [`Filter`](./filter.md) for the full set of supported comparison operators.
 
@@ -53,6 +53,8 @@ Each row in the response carries the following fields.
 | `highImpressionShare` | Upper bound of impression share. See Impression Share Encoding below. |
 | `rank` | App’s impression share rank for this search term and country. `1` = highest share. |
 | `searchPopularity1to5` | Relative search volume on a 1–5 scale. `5` = most popular. |
+
+Use the optional `fields` request array to limit which columns are returned. If `fields` is omitted, null, or empty, all properties are returned. The date column for the selected granularity is always added automatically, `day` can’t be requested with `WEEKLY_SUN_SAT`, and `week` can’t be requested with `DAILY`. `rank` is returned only when requested or when `fields` is omitted.
 
 ### Impression Share Encoding
 
@@ -110,7 +112,9 @@ POST /v1/insights/apps/impression-share/query
    {
      "field": "promotedObjectId",
      "operator": "IN",
-     "value": ["123456789"]
+     "value": [
+       "123456789"
+     ]
    },
    {
      "field": "countryOrRegion",
@@ -187,7 +191,9 @@ POST /v1/insights/apps/impression-share/query
    {
      "field": "promotedObjectId",
      "operator": "IN",
-     "value": ["123456789"]
+     "value": [
+       "123456789"
+     ]
    }
  ],
  "options": {
@@ -254,7 +260,9 @@ POST /v1/insights/apps/impression-share/query
    {
      "field": "promotedObjectId",
      "operator": "IN",
-     "value": ["123456789"]
+     "value": [
+       "123456789"
+     ]
    },
    {
      "field": "countryOrRegion",
@@ -301,6 +309,76 @@ POST /v1/insights/apps/impression-share/query
    "offset": 0,
    "pageSize": 20
  }
+}
+```
+
+**Select Columns**:
+
+Return only the columns you need by listing them in `fields`.
+
+### Request
+
+Queries daily first-slot impression share and limits each row to the search term, the impression share range and the rank. The `day` column is added automatically for `DAILY` granularity.
+
+```http
+POST /v1/insights/apps/impression-share/query
+
+{
+  "fields": [
+    "searchTerm",
+    "lowImpressionShare",
+    "highImpressionShare",
+    "rank"
+  ],
+  "filters": [
+    {
+      "field": "promotedObjectId",
+      "operator": "IN",
+      "value": [
+        "123456789"
+      ]
+    },
+    {
+      "field": "countryOrRegion",
+      "operator": "EQUALS",
+      "value": "US"
+    }
+  ],
+  "options": {
+    "impressionShareReportType": "FIRST_SLOT"
+  },
+  "timeRange": {
+    "start": "2025-01-01",
+    "end": "2025-01-07",
+    "granularity": "DAILY"
+  },
+  "pagination": {
+    "offset": 0,
+    "pageSize": 20
+  }
+}
+```
+
+### Response
+
+```json
+{
+  "result": {
+    "rows": [
+      {
+        "day": "2025-01-01",
+        "searchTerm": "travel planner app",
+        "lowImpressionShare": 0.18,
+        "highImpressionShare": 0.18,
+        "rank": 2
+      }
+    ]
+  },
+  "pagination": {
+    "totalCount": 1,
+    "offset": 0,
+    "pageSize": 20
+  }
 }
 ```
 

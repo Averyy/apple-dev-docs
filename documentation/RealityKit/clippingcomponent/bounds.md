@@ -24,6 +24,14 @@ var bounds: BoundingBox
 
 Content outside this bounding box will be clipped (hard edge or faded out based on feathering). The bounds are defined relative to the entity’s origin and are affected by the entity’s transform.
 
+## See Also
+
+### Configuring clipping behavior
+- [var shouldClipChildren: Bool](./shouldclipchildren.md)
+  Controls whether child entities are clipped by this component’s bounds.
+- [var shouldClipSelf: Bool](./shouldclipself.md)
+  Controls whether the entity itself is clipped by this component’s bounds.
+
 
 ---
 

@@ -2,17 +2,17 @@
 
 **Framework**: Game Controller  
 **Role**: Sample Code  
-**Download**: [SupportingGameControllers.zip](https://docs-assets.developer.apple.com/published/d7e013f913fb/SupportingGameControllers.zip)
+**Download**: [SupportingGameControllers.zip](https://docs-assets.developer.apple.com/published/5c6dac34697b/SupportingGameControllers.zip)
 
 Support a physical controller or add a virtual controller to enhance how people interact with your game through haptics, lighting, and motion sensing.
 
 **Availability**:
-- iOS 14.0+
-- iPadOS 14.0+
-- Mac Catalyst 14.0+
-- macOS 11.0+
-- tvOS 14.0+
-- Xcode 12.5+
+- iOS 17.0+
+- iPadOS 17.0+
+- Mac Catalyst 17.0+
+- macOS 14.0+
+- tvOS 17.0+
+- Xcode 27.0+
 
 ## Overview
 

@@ -38,6 +38,8 @@ The returned set of viewing modes will never include the `.spatial3D` or `.spati
   The user-selected preferred content viewing mode.
 - [var availableViewingModes: Set<ImagePresentationComponent.ViewingMode>](./availableviewingmodes.md)
   The currently valid viewing modes for the image being presented.
+- [static func supportedViewingModes(for: ImagePresentationComponent.Spatial3DImage) -> Set<ImagePresentationComponent.ViewingMode>](./supportedviewingmodes%28for%29-4emjx.md)
+  The viewing modes supported by the provided spatial 3D image.
 
 
 ---

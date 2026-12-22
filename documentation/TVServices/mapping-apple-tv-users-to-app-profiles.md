@@ -2,13 +2,13 @@
 
 **Framework**: TV Services  
 **Role**: Sample Code  
-**Download**: [MappingAppleTVUsersToAppProfiles.zip](https://docs-assets.developer.apple.com/published/d4b9171f4a3e/MappingAppleTVUsersToAppProfiles.zip)
+**Download**: [MappingAppleTVUsersToAppProfiles.zip](https://docs-assets.developer.apple.com/published/05ee404f7f70/MappingAppleTVUsersToAppProfiles.zip)
 
 Adapt the content of your app for the current viewer by using an entitlement and simplifying sign-in flows.
 
 **Availability**:
 - tvOS 15.0+
-- Xcode 14.0+
+- Xcode 27.0+
 
 ## Overview
 

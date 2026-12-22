@@ -18,6 +18,11 @@
 var currentRenderingStatus: VideoPlayerComponent.RenderingStatus { get }
 ```
 
+## See Also
+
+### Checking rendering status
+- [VideoPlayerComponent.RenderingStatus](./renderingstatus.md)
+
 
 ---
 

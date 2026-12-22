@@ -34,7 +34,7 @@ Set `count` to the number of active cameras before calling [`render(using:_:)`](
   The number of active cameras.
 - [static let maxCount: Int](./cameraarray/maxcount.md)
   The maximum number of cameras supported.
-### Subscripts
+### Accessing cameras
 - [subscript(Int) -> LowLevelRenderer.Camera](./cameraarray/subscript%28_%29.md)
   Returns or sets the camera at the given index.
 

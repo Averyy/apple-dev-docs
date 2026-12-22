@@ -24,6 +24,12 @@ var isEmpty: Bool { get }
 
 This value is `true` if the box is empty.
 
+## See Also
+
+### Getting an empty box
+- [static let empty: BoundingBox](./empty.md)
+  An empty bounding box.
+
 
 ---
 

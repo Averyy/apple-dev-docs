@@ -45,6 +45,18 @@ proxyTarget.components.set(targetComponent)
 ### Conforms To
 - [Component](../component.md)
 
+## See Also
+
+### Supporting types
+- [ManipulationComponent.AudioConfiguration](./audioconfiguration-swift.struct.md)
+  A configuration for audio playback during an interaction.
+- [ManipulationComponent.Dynamics](./dynamics-swift.struct.md)
+  Settings that allow customization of the interaction behavior per target.
+- [ManipulationComponent.InputDevice](./inputdevice.md)
+  Describes an input device like a hand or a trackpad.
+- [ManipulationComponent.ReleaseBehavior](./releasebehavior-swift.struct.md)
+  A behavior describing the path the object takes when it’s released after an interaction.
+
 
 ---
 

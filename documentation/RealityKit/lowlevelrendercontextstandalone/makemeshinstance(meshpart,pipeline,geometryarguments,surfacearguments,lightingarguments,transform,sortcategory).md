@@ -40,6 +40,14 @@ Pass `nil` for any argument table stage not required by the material.
 - `transform`: The initial local-to-world transform of this instance.
 - `sortCategory`: The category (opaque or transparent) for sorting.
 
+## See Also
+
+### Creating meshes
+- [func makeMeshPart(resource: LowLevelMeshResource, indexOffset: Int, indexCount: Int, primitive: MTLPrimitiveType, windingOrder: MTLWinding, bounds: BoundingSphereBox) throws -> LowLevelMeshPart](./makemeshpart%28resource,indexoffset,indexcount,primitive,windingorder,bounds%29.md)
+  Creates a mesh part that selects a contiguous range of indices from a mesh resource.
+- [func makeMeshInstanceArray(renderTargets: LowLevelRenderTarget.DescriptorSet, count: Int) throws -> LowLevelMeshInstanceArray](./makemeshinstancearray%28rendertargets,count%29.md)
+  Creates a fixed-capacity ordered collection of mesh instances for the given render targets.
+
 
 ---
 

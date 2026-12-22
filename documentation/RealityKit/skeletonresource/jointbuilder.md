@@ -50,6 +50,10 @@ Both forms can be mixed freely. Each `Joint` in any array can itself be a fully 
 ### Building joints
 - [static func buildBlock([SkeletonResource.Joint]...) -> [SkeletonResource.Joint]](./jointbuilder/buildblock%28_%29.md)
   Combines all joints declared in the closure body into the parent’s `children`.
+- [static func buildExpression([SkeletonResource.Joint]) -> [SkeletonResource.Joint]](./jointbuilder/buildexpression%28_%29-10xi7.md)
+  Treats a `[Joint]` value in the closure body as a list of children of the parent. All elements become children, in array order; they are siblings of any other joints declared in the same closure body.
+- [static func buildExpression(SkeletonResource.Joint) -> [SkeletonResource.Joint]](./jointbuilder/buildexpression%28_%29-14dgc.md)
+  Treats a single `Joint` value in the closure body as one child of the parent.
 ### Type Methods
 - [static buildExpression(_:)](./jointbuilder/buildexpression%28_%29.md)
   Treats a single `Joint` value in the closure body as one child of the parent.

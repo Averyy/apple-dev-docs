@@ -2254,7 +2254,7 @@
     },
     "https://developer.apple.com/documentation/corelocation/ranging-for-beacons": {
       "file_path": "documentation/CoreLocation/ranging-for-beacons.md",
-      "hash": "c6af585ca872e8b3fc323912a530ea471417e900b74c862745d619e5e392ada7"
+      "hash": "25b207b89413d54d68257eac6c80ba34e4e7c4ae29975228fb110d9ca8161fe2"
     },
     "https://developer.apple.com/documentation/corelocation/requesting-authorization-to-use-location-services": {
       "file_path": "documentation/CoreLocation/requesting-authorization-to-use-location-services.md",
@@ -4526,7 +4526,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/corelocation/ranging-for-beacons.json": {
       "file_path": "documentation/CoreLocation/ranging-for-beacons.md",
-      "hash": "c6af585ca872e8b3fc323912a530ea471417e900b74c862745d619e5e392ada7"
+      "hash": "25b207b89413d54d68257eac6c80ba34e4e7c4ae29975228fb110d9ca8161fe2"
     },
     "https://developer.apple.com/tutorials/data/documentation/corelocation/requesting-authorization-to-use-location-services.json": {
       "file_path": "documentation/CoreLocation/requesting-authorization-to-use-location-services.md",

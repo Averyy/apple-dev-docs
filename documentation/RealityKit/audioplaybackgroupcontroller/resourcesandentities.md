@@ -21,6 +21,12 @@ The resource and entity tuples that comprise the playback group
 @preconcurrency final let resourcesAndEntities: [(AudioResource, Entity)]
 ```
 
+## See Also
+
+### Accessing playback state
+- [var isPlaying: Bool](./isplaying.md)
+  A Boolean value that indicates whether playback is currently active.
+
 
 ---
 

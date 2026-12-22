@@ -25,6 +25,8 @@ struct Descriptor
 ### Creating a descriptor
 - [init(named: String, in: any MTLLibrary, constantValues: MTLFunctionConstantValues)](./descriptor/init%28named,in,constantvalues%29.md)
   Creates a descriptor referencing the named function in the given library, with the provided function constant values.
+- [init(named: String, in: any MTLLibrary)](./descriptor/init%28named,in%29.md)
+  Creates a descriptor referencing the named function in the given library.
 - [init(named: String, in: any MTLLibrary, constantValues: MTLFunctionConstantValues, uniformsSize: Int)](./descriptor/init%28named,in,constantvalues,uniformssize%29.md)
   Creates a descriptor for a surface shader that accepts a custom uniforms argument buffer.
 - [init<UniformsType>(named: String, in: any MTLLibrary, constantValues: MTLFunctionConstantValues, uniformsType: UniformsType.Type)](./descriptor/init%28named,in,constantvalues,uniformstype%29.md)
@@ -32,14 +34,10 @@ struct Descriptor
 ### Configuring the shader function
 - [var library: any MTLLibrary](./descriptor/library.md)
   The Metal library that contains the function.
-- [var constantValues: MTLFunctionConstantValues](./descriptor/constantvalues.md)
-  The constant values to use when creating the function. These correspond to constants defined in your Metal code.
-### Initializers
-- [init(named: String, in: any MTLLibrary)](./descriptor/init%28named,in%29.md)
-  Creates a descriptor referencing the named function in the given library.
-### Instance Properties
 - [var name: String](./descriptor/name.md)
   The name of the Metal function in the library.
+- [var constantValues: MTLFunctionConstantValues](./descriptor/constantvalues.md)
+  The constant values to use when creating the function. These correspond to constants defined in your Metal code.
 
 ## Relationships
 

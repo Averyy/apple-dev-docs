@@ -2,15 +2,15 @@
 
 **Framework**: HomeKit  
 **Role**: Sample Code  
-**Download**: [InteractingWithAHomeAutomationNetwork.zip](https://docs-assets.developer.apple.com/published/cece14a55f82/InteractingWithAHomeAutomationNetwork.zip)
+**Download**: [InteractingWithAHomeAutomationNetwork.zip](https://docs-assets.developer.apple.com/published/8bfc1b19110a/InteractingWithAHomeAutomationNetwork.zip)
 
 Find all the automation accessories in the primary home and control their state.
 
 **Availability**:
-- iOS 12.1+
-- iPadOS 12.1+
-- Mac Catalyst 12.1+
-- Xcode 12.3+
+- iOS 17.0+
+- iPadOS 17.0+
+- Mac Catalyst 17.0+
+- Xcode 27.0+
 
 ## Overview
 

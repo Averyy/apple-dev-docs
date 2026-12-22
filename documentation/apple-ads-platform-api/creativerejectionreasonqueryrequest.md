@@ -32,7 +32,7 @@ The `CreativeRejectionReasonQueryRequest` object is the request body for queryin
   ],
   "sorting": [
     {
-      "field": "creationTime",
+      "field": "id",
       "order": "DESC"
     }
   ],
@@ -48,6 +48,7 @@ The `CreativeRejectionReasonQueryRequest` object is the request body for queryin
 - `filters` ([QueryFilter]): Scopes results to specific ad creatives or rejection reason types. Accepts `QueryFilter` objects targeting filterable fields such as `adamId`, to retrieve rejection reasons for a specific app. See [`QueryFilter`](./queryfilter.md).
 - `sorting` ([QuerySort]): Standard `QueryRequest` sorting for the result set. See [`QuerySort`](./querysort.md).
 - `pagination` (QueryPagination): Standard `QueryRequest` pagination for navigating large result sets. See [`QueryPagination`](./querypagination.md).
+- `fields` ([string]): Names of the response properties to include in each returned object. If omitted, null, or empty, all properties are returned. Some properties are returned by default, whether or not they are listed.
 
 ## See Also
 

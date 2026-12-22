@@ -22,14 +22,14 @@ struct TextureParameter
 
 ## Topics
 
+### Identifying the parameter
+- [var name: String](./textureparameter/name.md)
+  The name of the texture parameter as declared in the Metal shader.
 ### Accessing texture parameters
 - [var textureIndex: Int](./textureparameter/textureindex.md)
   The slot index within the argument table’s texture array.
 - [var metalType: MTLTextureType](./textureparameter/metaltype.md)
   The expected Metal texture type.
-### Instance Properties
-- [var name: String](./textureparameter/name.md)
-  The name of the texture parameter as declared in the Metal shader.
 
 ## Relationships
 

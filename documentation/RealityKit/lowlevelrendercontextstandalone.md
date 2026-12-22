@@ -35,6 +35,32 @@ final class LowLevelRenderContextStandalone
   Configuration for creating a standalone render context backed by a Metal device.
 - [LowLevelRenderContextStandalone.Resources](./lowlevelrendercontextstandalone/resources.md)
   Resources needed for a render context
+- [var device: any MTLDevice](./lowlevelrendercontextstandalone/device.md)
+  The Metal device that backs this render context.
+### Creating resources
+- [func makeBufferResource(descriptor: LowLevelBufferResource.Descriptor) throws -> LowLevelBufferResource](./lowlevelrendercontextstandalone/makebufferresource%28descriptor%29.md)
+  Creates a GPU-managed buffer resource from the given descriptor.
+- [func makeTextureResource(descriptor: LowLevelTextureResource.Descriptor) throws -> LowLevelTextureResource](./lowlevelrendercontextstandalone/maketextureresource%28descriptor%29.md)
+  Creates a texture resource from the given descriptor.
+- [func makeMeshResource(descriptor: LowLevelMeshResource.Descriptor) throws -> LowLevelMeshResource](./lowlevelrendercontextstandalone/makemeshresource%28descriptor%29.md)
+  Creates a mesh resource from the given descriptor.
+- [func makeInstanceTransformResource(instanceCapacity: Int) throws -> LowLevelInstanceTransformResource](./lowlevelrendercontextstandalone/makeinstancetransformresource%28instancecapacity%29.md)
+  Creates a transform buffer resource for GPU instancing.
+- [func makeArgumentTable(descriptor: LowLevelArgumentTable.Descriptor, buffers: [LowLevelBufferSlice], textures: [LowLevelTextureResource]) throws -> LowLevelArgumentTable](./lowlevelrendercontextstandalone/makeargumenttable%28descriptor,buffers,textures%29.md)
+  Creates an argument table that binds the provided buffer slices and textures.
+### Creating meshes
+- [func makeMeshPart(resource: LowLevelMeshResource, indexOffset: Int, indexCount: Int, primitive: MTLPrimitiveType, windingOrder: MTLWinding, bounds: BoundingSphereBox) throws -> LowLevelMeshPart](./lowlevelrendercontextstandalone/makemeshpart%28resource,indexoffset,indexcount,primitive,windingorder,bounds%29.md)
+  Creates a mesh part that selects a contiguous range of indices from a mesh resource.
+- [func makeMeshInstance(meshPart: LowLevelMeshPart, pipeline: LowLevelRenderPipelineState, geometryArguments: LowLevelArgumentTable?, surfaceArguments: LowLevelArgumentTable?, lightingArguments: LowLevelArgumentTable?, transform: simd_float4x4, sortCategory: LowLevelMeshInstance.SortCategory) throws -> LowLevelMeshInstance](./lowlevelrendercontextstandalone/makemeshinstance%28meshpart,pipeline,geometryarguments,surfacearguments,lightingarguments,transform,sortcategory%29.md)
+  Creates a drawable mesh instance pairing a mesh part with a compiled pipeline state and optional per-draw argument tables.
+- [func makeMeshInstanceArray(renderTargets: LowLevelRenderTarget.DescriptorSet, count: Int) throws -> LowLevelMeshInstanceArray](./lowlevelrendercontextstandalone/makemeshinstancearray%28rendertargets,count%29.md)
+  Creates a fixed-capacity ordered collection of mesh instances for the given render targets.
+### Creating geometry modifiers
+- [func makeDefaultGeometryModifier() -> sending LowLevelMaterialResource.GeometryModifier](./lowlevelrendercontextstandalone/makedefaultgeometrymodifier%28%29.md)
+  Returns a pass-through geometry modifier that performs no vertex transformation.
+### Synchronizing command buffers
+- [func waitForCommandBuffer(any MTLCommandBuffer)](./lowlevelrendercontextstandalone/waitforcommandbuffer%28_%29.md)
+  Adds a command buffer that the renderer should wait on before using resources for rendering.
 ### Creating lighting functions
 - [func makeImageBasedLightingFunction() -> sending LowLevelMaterialResource.LightingFunction](./lowlevelrendercontextstandalone/makeimagebasedlightingfunction%28%29.md)
   Returns a lighting function using image-based lighting (IBL).

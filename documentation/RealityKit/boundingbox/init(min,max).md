@@ -30,6 +30,7 @@ init(min: SIMD3<Float>, max: SIMD3<Float>)
 ### Creating a bounding box
 - [init()](./init%28%29.md)
   Creates an empty bounding box.
+- [init(Rect3D)](./init%28_%29.md)
 
 
 ---

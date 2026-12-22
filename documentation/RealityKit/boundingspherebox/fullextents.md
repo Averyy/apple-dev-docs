@@ -31,6 +31,8 @@ The full extents are equal to twice the [`halfExtents`](./halfextents.md).
   The center of the bounding volume in model space.
 - [var halfExtents: SIMD3<Float>?](./halfextents.md)
   The half-extents of the optional axis-aligned bounding box.
+- [var radius: Float](./radius.md)
+  The bounding sphere radius.
 
 
 ---

@@ -27,7 +27,6 @@ struct Data
   The allocation containing the vertex data.
 - [let stride: Int](./data/stride.md)
   The stride of the vertex data.
-### Instance Properties
 - [let format: MTLVertexFormat](./data/format.md)
   The format of the vertices.
 - [let offset: Int](./data/offset.md)

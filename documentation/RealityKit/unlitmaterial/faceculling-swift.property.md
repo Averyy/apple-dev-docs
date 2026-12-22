@@ -18,6 +18,12 @@
 var faceCulling: UnlitMaterial.FaceCulling { get set }
 ```
 
+## See Also
+
+### Culling unnecessary polygons
+- [UnlitMaterial.FaceCulling](./faceculling-swift.typealias.md)
+  An alias for the cull mode object that’s appropriate for this material class.
+
 
 ---
 

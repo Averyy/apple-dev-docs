@@ -65,6 +65,12 @@ For more information on creating custom materials and writing shader functions, 
 - `name`: The name of the geometry modifier function.
 - `library`: The Metal library that contains the function.
 
+## See Also
+
+### Creating geometry modifier objects
+- [init(named: String, in: any MTLLibrary, constantValues: MTLFunctionConstantValues)](./init%28named,in,constantvalues%29.md)
+  Creates a geometry modifier with the specified function constant values.
+
 
 ---
 

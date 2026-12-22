@@ -67,12 +67,12 @@ Because this behavior varies by device, verify your scene’s lighting on the ol
   Creates a directional light with a configuration.
 - [init(color: DirectionalLightComponent.Color, intensity: Float, isRealWorldProxy: Bool)](./directionallightcomponent/init%28color,intensity,isrealworldproxy%29-42x82.md)
   Creates a directional light with a configuration.
-- [init(color: DirectionalLightComponent.Color, intensity: Float, isRealWorldProxy: Bool)](./directionallightcomponent/init%28color,intensity,isrealworldproxy%29-42x82.md)
+- [init(color: DirectionalLightComponent.Color, intensity: Float, isRealWorldProxy: Bool)](./directionallightcomponent/init%28color,intensity,isrealworldproxy%29-4zevy.md)
   Creates a directional light with a configuration.
 ### Setting the color
 - [var color: DirectionalLightComponent.Color](./directionallightcomponent/color-5ebuh.md)
   A color for the directional light.
-- [var color: DirectionalLightComponent.Color](./directionallightcomponent/color-5ebuh.md)
+- [var color: DirectionalLightComponent.Color](./directionallightcomponent/color-7hs4n.md)
   A color for the directional light.
 ### Setting intensity and shadows
 - [var intensity: Float](./directionallightcomponent/intensity.md)
@@ -91,9 +91,6 @@ Because this behavior varies by device, verify your scene’s lighting on the ol
 ### Initializers
 - [init(color:intensity:isRealWorldProxy:)](./directionallightcomponent/init%28color,intensity,isrealworldproxy%29.md)
   Creates a directional light with a configuration.
-### Instance Properties
-- [var color: DirectionalLightComponent.Color](./directionallightcomponent/color-7hs4n.md)
-  A color for the directional light.
 
 ## Relationships
 

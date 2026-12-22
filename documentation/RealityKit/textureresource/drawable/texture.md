@@ -27,6 +27,8 @@ var texture: any MTLTexture { get }
   The DrawableQueue that this Drawable is owned by
 - [func present()](./present%28%29.md)
   Presents the updated texture to the renderer as soon as possible.
+- [func presentOnSceneUpdate()](./presentonsceneupdate%28%29.md)
+  Presents the updated texture to the renderer atomically with the current scene update.
 
 
 ---

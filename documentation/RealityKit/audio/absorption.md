@@ -42,15 +42,15 @@ let data: Audio.Absorption = [500: 0.3, 1000: 0.4, 4000: 0.5]
 ### Creating an absorption value
 - [static func uniform(Float) -> Audio.Absorption](./absorption/uniform%28_%29.md)
   Creates an absorption data set with the coefficient applied uniformly for every frequency.
+- [init(_:)](./absorption/init%28_%29.md)
+  Creates an absorption data set from a sequence of pairs of center frequency and Sabine absorption coefficient.
+- [init(dictionaryLiteral: (Float, Float)...)](./absorption/init%28dictionaryliteral%29.md)
+  Creates an absorption data set from a sequence of pairs of center frequency and Sabine absorption coefficient.
+- [static let `default`: Audio.Absorption](./absorption/default.md)
+  The default set of absorption data.
 ### Scaling absorption
 - [func scaled(by: (Float) -> Float) -> Audio.Absorption](./absorption/scaled%28by%29.md)
   Scale the absorption data by a frequency-dependent scalar value between -1 and 1.
-### Initializers
-- [init(_:)](./absorption/init%28_%29.md)
-  Creates an absorption data set from a sequence of pairs of center frequency and Sabine absorption coefficient.
-### Type Properties
-- [static let `default`: Audio.Absorption](./absorption/default.md)
-  The default set of absorption data.
 ### Default Implementations
 - [ExpressibleByDictionaryLiteral Implementations](./absorption/expressiblebydictionaryliteral-implementations.md)
 

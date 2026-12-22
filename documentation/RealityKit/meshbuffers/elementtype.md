@@ -42,6 +42,14 @@ enum ElementType
 - [Equatable](../../Swift/equatable.md)
 - [Hashable](../../Swift/hashable.md)
 
+## See Also
+
+### Describing buffers
+- [MeshBuffers.Identifier](./identifier.md)
+- [MeshBuffers.Semantic](./semantic.md)
+- [MeshBuffers.Rate](./rate.md)
+  Defines how elements in the buffer map to features of the mesh.
+
 
 ---
 

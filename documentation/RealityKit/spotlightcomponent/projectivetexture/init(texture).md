@@ -20,6 +20,14 @@ Creates a new instance with the specified texture
 init(texture: TextureResource)
 ```
 
+## See Also
+
+### Creating a projective texture
+- [init(texture: TextureResource, coordinateTransform: SpotLightComponent.ProjectiveTexture.TextureCoordinateTransform)](./init%28texture,coordinatetransform%29.md)
+  Creates a new instance with the specified texture and coordinate transform for scale and rotation
+- [init(texture: TextureResource, scale: SIMD2<Float>)](./init%28texture,scale%29.md)
+  Creates a new instance with the specified texture and scale
+
 
 ---
 

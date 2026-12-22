@@ -2,15 +2,15 @@
 
 **Framework**: Accessibility  
 **Role**: Sample Code  
-**Download**: [DeliveringAnExceptionalAccessibilityExperience.zip](https://docs-assets.developer.apple.com/published/410d99e88578/DeliveringAnExceptionalAccessibilityExperience.zip)
+**Download**: [DeliveringAnExceptionalAccessibilityExperience.zip](https://docs-assets.developer.apple.com/published/a8ce35a0ed2e/DeliveringAnExceptionalAccessibilityExperience.zip)
 
 Make improvements to your app’s interaction model to support assistive technologies such as VoiceOver.
 
 **Availability**:
-- iOS 12.0+
-- iPadOS 12.0+
-- Mac Catalyst 12.0+
-- Xcode 11.3+
+- iOS 17.0+
+- iPadOS 17.0+
+- Mac Catalyst 17.0+
+- Xcode 27.0+
 
 ## Overview
 

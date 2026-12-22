@@ -14,7 +14,7 @@
     },
     "https://developer.apple.com/documentation/sirikit/booking-rides-with-sirikit": {
       "file_path": "documentation/SiriKit/booking-rides-with-sirikit.md",
-      "hash": "8142caa0f60f5b7ceb88f6f782ee3693d9a877f34e7e59ea7ab38c15d2d4b46e"
+      "hash": "667775be1d2e5adf1a831baf34dbe235ddfdb5928b4272b3b37fd3f8a9fcae5d"
     },
     "https://developer.apple.com/documentation/sirikit/car-commands": {
       "file_path": "documentation/SiriKit/car-commands.md",
@@ -86,7 +86,7 @@
     },
     "https://developer.apple.com/documentation/sirikit/handling-payment-requests-with-sirikit": {
       "file_path": "documentation/SiriKit/handling-payment-requests-with-sirikit.md",
-      "hash": "5d46a880bec743db55e0e074a32ecd909094c2b504db630c5a6578d60fe39384"
+      "hash": "7331d2982a17a6120d8c50523fe77ba4e507de04166eddecc1e45f520c0f2d6a"
     },
     "https://developer.apple.com/documentation/sirikit/handling-the-ride-booking-intents": {
       "file_path": "documentation/SiriKit/handling-the-ride-booking-intents.md",
@@ -94,7 +94,7 @@
     },
     "https://developer.apple.com/documentation/sirikit/handling-workout-requests-with-sirikit": {
       "file_path": "documentation/SiriKit/handling-workout-requests-with-sirikit.md",
-      "hash": "e177cf4c22eb7deb77c6507cc11f087cb6ab72f1d913c44bdac16e1a7a7b25f8"
+      "hash": "59fec27d7fe7e1b9869c670d56a86c59497c99d9db1f8671d6c41a9c4584e2d0"
     },
     "https://developer.apple.com/documentation/sirikit/improving-interactions-between-siri-and-your-messaging-app": {
       "file_path": "documentation/SiriKit/improving-interactions-between-siri-and-your-messaging-app.md",
@@ -106,7 +106,7 @@
     },
     "https://developer.apple.com/documentation/sirikit/integrating-your-app-with-siri-event-suggestions": {
       "file_path": "documentation/SiriKit/integrating-your-app-with-siri-event-suggestions.md",
-      "hash": "432b78b149697b2c3ccb46d4c66a8826620a6f86fd0f34d49eb4b6b404b890a3"
+      "hash": "f3781338b007610da852fdce2e1c9482c8500e24c4cecffb0cd5c34d8b665275"
     },
     "https://developer.apple.com/documentation/sirikit/intent-class-identifiers": {
       "file_path": "documentation/SiriKit/intent-class-identifiers.md",
@@ -242,7 +242,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/sirikit/booking-rides-with-sirikit.json": {
       "file_path": "documentation/SiriKit/booking-rides-with-sirikit.md",
-      "hash": "8142caa0f60f5b7ceb88f6f782ee3693d9a877f34e7e59ea7ab38c15d2d4b46e"
+      "hash": "667775be1d2e5adf1a831baf34dbe235ddfdb5928b4272b3b37fd3f8a9fcae5d"
     },
     "https://developer.apple.com/tutorials/data/documentation/sirikit/car-commands.json": {
       "file_path": "documentation/SiriKit/car-commands.md",
@@ -314,7 +314,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/sirikit/handling-payment-requests-with-sirikit.json": {
       "file_path": "documentation/SiriKit/handling-payment-requests-with-sirikit.md",
-      "hash": "5d46a880bec743db55e0e074a32ecd909094c2b504db630c5a6578d60fe39384"
+      "hash": "7331d2982a17a6120d8c50523fe77ba4e507de04166eddecc1e45f520c0f2d6a"
     },
     "https://developer.apple.com/tutorials/data/documentation/sirikit/handling-the-ride-booking-intents.json": {
       "file_path": "documentation/SiriKit/handling-the-ride-booking-intents.md",
@@ -322,7 +322,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/sirikit/handling-workout-requests-with-sirikit.json": {
       "file_path": "documentation/SiriKit/handling-workout-requests-with-sirikit.md",
-      "hash": "e177cf4c22eb7deb77c6507cc11f087cb6ab72f1d913c44bdac16e1a7a7b25f8"
+      "hash": "59fec27d7fe7e1b9869c670d56a86c59497c99d9db1f8671d6c41a9c4584e2d0"
     },
     "https://developer.apple.com/tutorials/data/documentation/sirikit/improving-interactions-between-siri-and-your-messaging-app.json": {
       "file_path": "documentation/SiriKit/improving-interactions-between-siri-and-your-messaging-app.md",
@@ -334,7 +334,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/sirikit/integrating-your-app-with-siri-event-suggestions.json": {
       "file_path": "documentation/SiriKit/integrating-your-app-with-siri-event-suggestions.md",
-      "hash": "432b78b149697b2c3ccb46d4c66a8826620a6f86fd0f34d49eb4b6b404b890a3"
+      "hash": "f3781338b007610da852fdce2e1c9482c8500e24c4cecffb0cd5c34d8b665275"
     },
     "https://developer.apple.com/tutorials/data/documentation/sirikit/intent-class-identifiers.json": {
       "file_path": "documentation/SiriKit/intent-class-identifiers.md",

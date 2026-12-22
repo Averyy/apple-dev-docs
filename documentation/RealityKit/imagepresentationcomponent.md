@@ -64,8 +64,8 @@ If you created the component with a [`ImagePresentationComponent.Spatial3DImage`
   The currently valid viewing modes for the image being presented.
 - [static func supportedViewingModes(for: CGImageSource) -> Set<ImagePresentationComponent.ViewingMode>](./imagepresentationcomponent/supportedviewingmodes%28for%29-7za1y.md)
   The viewing modes supported by the provided image source.
-- [static func supportedViewingModes(for: CGImageSource) -> Set<ImagePresentationComponent.ViewingMode>](./imagepresentationcomponent/supportedviewingmodes%28for%29-7za1y.md)
-  The viewing modes supported by the provided image source.
+- [static func supportedViewingModes(for: ImagePresentationComponent.Spatial3DImage) -> Set<ImagePresentationComponent.ViewingMode>](./imagepresentationcomponent/supportedviewingmodes%28for%29-4emjx.md)
+  The viewing modes supported by the provided spatial 3D image.
 ### Retrieving the current image size
 - [var screenImageDimension: SIMD2<Float>](./imagepresentationcomponent/screenimagedimension.md)
   The image resolution of the currently presented image, in pixels.
@@ -74,7 +74,7 @@ If you created the component with a [`ImagePresentationComponent.Spatial3DImage`
   The height of the screen mesh, in meters, when the image is presented in a non-immersive viewing mode.
 - [var presentationScreenSize: SIMD2<Float>](./imagepresentationcomponent/presentationscreensize.md)
   The size of the screen presenting the image, with the format [width, height] in meters.
-### Instance Methods
+### Retrieving the aspect ratio
 - [func aspectRatio(for: ImagePresentationComponent.ViewingMode) -> Float?](./imagepresentationcomponent/aspectratio%28for%29.md)
   The aspect ratio of the image this component will present for the requested viewing mode.
 ### Type Methods

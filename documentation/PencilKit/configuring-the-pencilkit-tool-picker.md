@@ -7,10 +7,10 @@
 Incorporate a custom PencilKit tool picker with a variety of system and custom tools into a drawing app.
 
 **Availability**:
-- iOS 27.0+
-- iPadOS 27.0+
-- Mac Catalyst 27.0+
-- visionOS 27.0+
+- iOS 18.0+
+- iPadOS 18.0+
+- Mac Catalyst 18.0+
+- visionOS 2.0+
 - Xcode 27.0+
 
 ## Overview

@@ -29,6 +29,24 @@ This method has no effect if the animation is complete. After you stop the anima
 
 - `blendOutDuration`: Time (in seconds) to fade out the animation before it stops.
 
+## See Also
+
+### Inspecting and controlling playback
+- [func pause()](./pause%28%29.md)
+  Pauses the animation.
+- [func resume()](./resume%28%29.md)
+  Resumes a paused animation.
+- [func stop()](./stop%28%29.md)
+  Stops an animation.
+- [var isPlaying: Bool](./isplaying.md)
+  A Boolean value that indicates whether the animation plays.
+- [var isStopped: Bool](./isstopped.md)
+  A Boolean value that indicates whether the animation stopped.
+- [var isValid: Bool](./isvalid.md)
+  A Boolean value that indicates whether the animation controller is functional.
+- [var blendFactor: Float](./blendfactor.md)
+  The level of influence the controller gives to its animation.
+
 
 ---
 

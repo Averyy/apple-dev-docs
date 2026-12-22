@@ -31,6 +31,10 @@ subscript(id: String) -> MeshResource.Model? { get }
   Remove all the models.
 - [func update(MeshResource.Model) -> MeshResource.Model?](./update%28_%29.md)
   Update an existing model. The old model is returned.
+- [var count: Int](./count.md)
+  Number of models.
+- [var isEmpty: Bool](./isempty.md)
+  True if there are no models.
 
 
 ---

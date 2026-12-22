@@ -20,6 +20,12 @@ The label of the node.
 var label: String
 ```
 
+## See Also
+
+### Describing a path node
+- [var position: SIMD3<Float>](./position.md)
+  The position of the node.
+
 
 ---
 

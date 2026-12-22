@@ -2,15 +2,15 @@
 
 **Framework**: Background Tasks  
 **Role**: Sample Code  
-**Download**: [RefreshingAndMaintainingYourAppUsingBackgroundTasks.zip](https://docs-assets.developer.apple.com/published/059fe58a5ca5/RefreshingAndMaintainingYourAppUsingBackgroundTasks.zip)
+**Download**: [RefreshingAndMaintainingYourAppUsingBackgroundTasks.zip](https://docs-assets.developer.apple.com/published/2efc31ff11e4/RefreshingAndMaintainingYourAppUsingBackgroundTasks.zip)
 
 Use scheduled background tasks for refreshing your app content and for performing maintenance.
 
 **Availability**:
-- iOS 13.0+
-- iPadOS 13.0+
-- Mac Catalyst 13.0+
-- Xcode 14.3+
+- iOS 17.0+
+- iPadOS 17.0+
+- Mac Catalyst 17.0+
+- Xcode 27.0+
 
 ## Overview
 

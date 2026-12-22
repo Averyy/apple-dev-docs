@@ -26,6 +26,12 @@ init(name: String? = nil, absorption: Audio.Absorption, scattering: Audio.Scatte
 - `absorption`: The absorption characteristics of the material.
 - `scattering`: The scattering characteristics of the material.
 
+## See Also
+
+### Creating a material
+- [static let `default`: Audio.Material](./default.md)
+  Default audio material.
+
 
 ---
 

@@ -33,6 +33,9 @@ With physically based rendering (PBR), you can give entities in RealityKit the a
   Creates a color of emitted light in iOS.
 - [init(CustomMaterial.EmissiveColor)](./emissivecolor-swift.struct/init%28_%29.md)
   Creates a color of emitted light from a custom material’s emissive color property.
+### Accessing the color
+- [var color: UIColor](./emissivecolor-swift.struct/color-6l8ly.md)
+- [var color: NSColor](./emissivecolor-swift.struct/color-9ktf.md)
 ### Accessing texture data
 - [var texture: PhysicallyBasedMaterial.Texture?](./emissivecolor-swift.struct/texture.md)
   An optional image texture that defines the color of light emission.
@@ -41,9 +44,6 @@ With physically based rendering (PBR), you can give entities in RealityKit the a
 ### Initializers
 - [init(color:texture:)](./emissivecolor-swift.struct/init%28color,texture%29.md)
   Creates a color of emitted light in iOS.
-### Instance Properties
-- [var color: UIColor](./emissivecolor-swift.struct/color-6l8ly.md)
-- [var color: NSColor](./emissivecolor-swift.struct/color-9ktf.md)
 
 ## See Also
 

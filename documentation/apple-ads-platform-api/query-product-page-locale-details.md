@@ -27,9 +27,9 @@ See [`QueryFilterOperator`](./queryfilteroperator.md) for the full set of suppor
 
 | Field | Type | Operators | Sortable | Description |
 | --- | --- | --- | --- | --- |
-| `productPageId` | string (UUID) | `EQUALS` |  | Scopes the query to a specific product page. See Key Constraints below. |
-| `language` | string | `EQUALS` |  | Filter to a specific language identifier, such as `en`, `fr`, or `yue`. |
-| `languageCode` | string | `EQUALS` |  | Filter to a specific locale, such as `en-US`, `fr-FR`, or `zh-Hans`. |
+| `productPageId` | string (UUID) | `EQUALS`, `NOT_EQUALS`, `IN` | Yes | Scopes the query to a specific product page. See Key Constraints below. |
+| `language` | string | `EQUALS`, `NOT_EQUALS`, `IN` | Yes | Filter to a specific language identifier, such as `en`, `fr`, or `yue`. |
+| `languageCode` | string | `EQUALS`, `NOT_EQUALS`, `IN` | Yes | Filter to a specific locale, such as `en-US`, `fr-FR`, or `zh-Hans`. |
 
 The request body is a [`QueryRequest`](./queryrequest.md) composed of [`QueryFilter`](./queryfilter.md) conditions and [`QuerySort`](./querysort.md) directives ([`QuerySortOrder`](./querysortorder.md)), controlled by [`QueryPagination`](./querypagination.md).
 

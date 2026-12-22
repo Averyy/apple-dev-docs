@@ -22,7 +22,7 @@
     },
     "https://developer.apple.com/documentation/avkit/adopting-picture-in-picture-playback-in-tvos": {
       "file_path": "documentation/AVKit/adopting-picture-in-picture-playback-in-tvos.md",
-      "hash": "c77eb3884d11f40f80d62de666c7fdb50bc3c405eb7770f3db10d482a0586d17"
+      "hash": "10ed460de4350aeacbf9ecdce93005bb960a7d75f1a580bb8e393f31bef0480d"
     },
     "https://developer.apple.com/documentation/avkit/adopting-the-system-player-interface-in-visionos": {
       "file_path": "documentation/AVKit/adopting-the-system-player-interface-in-visionos.md",
@@ -2846,7 +2846,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/avkit/adopting-picture-in-picture-playback-in-tvos.json": {
       "file_path": "documentation/AVKit/adopting-picture-in-picture-playback-in-tvos.md",
-      "hash": "c77eb3884d11f40f80d62de666c7fdb50bc3c405eb7770f3db10d482a0586d17"
+      "hash": "10ed460de4350aeacbf9ecdce93005bb960a7d75f1a580bb8e393f31bef0480d"
     },
     "https://developer.apple.com/tutorials/data/documentation/avkit/adopting-the-system-player-interface-in-visionos.json": {
       "file_path": "documentation/AVKit/adopting-the-system-player-interface-in-visionos.md",

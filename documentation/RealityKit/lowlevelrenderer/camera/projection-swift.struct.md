@@ -35,7 +35,7 @@ struct Projection
 ### Creating custom projections
 - [static func custom(matrix: simd_float4x4) -> LowLevelRenderer.Camera.Projection](./projection-swift.struct/custom%28matrix%29.md)
   Creates a projection using a caller-supplied matrix.
-### Instance Properties
+### Accessing the projection matrix
 - [var matrix: simd_float4x4](./projection-swift.struct/matrix.md)
   The column-major 4×4 matrix that transforms from view space to clip space.
 

@@ -175,6 +175,16 @@ Open a [new Pico project in Wokwi](https://wokwi.com/projects/new/pi-pico). Clic
 
 Once you upload the UF2 file to Wokwi, the simulation will start, and the LED should begin blinking repeatedly. Hooray! Our first Embedded Swift program is running in an emulator!
 
+## See Also
+
+### Essentials
+- [Trying out Embedded Swift on macOS](./macosguide.md)
+  Build a simple program for your host OS with Embedded Swift.
+- [Debugging with SVD2LLDB](./svd2lldbguide.md)
+  Debug Swift Embedded code on Raspberry Pi Pico boards using LLDB hardware debugging features.
+- [Setting up a baremetal STM32 project with Embedded Swift](./stm32baremetalguide.md)
+  Program a STM32 microcontroller directly with low-level Swift code.
+
 
 ---
 

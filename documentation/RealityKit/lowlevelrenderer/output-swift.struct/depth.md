@@ -20,6 +20,12 @@ The depth output texture. Corresponds to `MTLRenderPassDepthAttachmentDescriptor
 var depth: LowLevelRenderer.Output.Texture? { get set }
 ```
 
+## See Also
+
+### Accessing the output textures
+- [var color: LowLevelRenderer.Output.Texture?](./color.md)
+  The color output texture. Corresponds to `MTLRenderPassColorAttachmentDescriptor.texture`.
+
 
 ---
 

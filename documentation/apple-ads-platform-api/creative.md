@@ -61,8 +61,12 @@ To review who changed this object and when, query [`Query Change History`](./que
     "status": "ELIGIBLE",
     "allowedGroups": [
       {
-        "supplyPlacement": ["APPSTORE_SEARCH_RESULTS"],
-        "countryOrRegion": ["US"]
+        "supplyPlacement": [
+          "APPSTORE_SEARCH_RESULTS"
+        ],
+        "countryOrRegion": [
+          "US"
+        ]
       }
     ],
     "blockedGroups": []

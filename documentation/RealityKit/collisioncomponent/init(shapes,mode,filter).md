@@ -26,6 +26,13 @@ init(shapes: [ShapeResource], mode: CollisionComponent.Mode = .default, filter: 
 - `mode`: The mode of the collision component.
 - `filter`: A filter that limits the other entities with which the entity can collide.
 
+## See Also
+
+### Creating the collision component
+- [init(shapes: [ShapeResource], mode: CollisionComponent.Mode, collisionOptions: CollisionComponent.CollisionOptions, filter: CollisionFilter)](./init%28shapes,mode,collisionoptions,filter%29.md)
+- [init(shapes: [ShapeResource], isStatic: Bool, filter: CollisionFilter)](./init%28shapes,isstatic,filter%29.md)
+  Creates a collision component.
+
 
 ---
 

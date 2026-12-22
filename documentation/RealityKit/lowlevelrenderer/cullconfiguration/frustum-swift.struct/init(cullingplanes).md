@@ -27,6 +27,8 @@ init(cullingPlanes: [LowLevelRenderer.CullConfiguration.Plane])
 ## See Also
 
 ### Creating a frustum
+- [init(from: LowLevelRenderer.Camera)](./init%28from%29.md)
+  Creates a frustum by computing the culling planes for the given camera.
 - [var cullingPlanes: [LowLevelRenderer.CullConfiguration.Plane]](./cullingplanes.md)
   The planes that define the culling volume.
 

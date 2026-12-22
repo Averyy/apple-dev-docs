@@ -20,15 +20,14 @@ struct SubsurfaceWeight
 
 ## Topics
 
+### Creating a subsurface weight
+- [init(scale: Float, texture: PhysicallyBasedMaterial.Texture?)](./subsurfaceweight-swift.struct/init%28scale,texture%29.md)
 ### Accessing material keys
 - [static let textureKey: String](./subsurfaceweight-swift.struct/texturekey.md)
 - [static let scaleKey: String](./subsurfaceweight-swift.struct/scalekey.md)
-### Initializers
-- [init(scale: Float, texture: PhysicallyBasedMaterial.Texture?)](./subsurfaceweight-swift.struct/init%28scale,texture%29.md)
-### Instance Properties
+### Accessing scale and texture data
 - [var scale: Float](./subsurfaceweight-swift.struct/scale.md)
 - [var texture: PhysicallyBasedMaterial.Texture?](./subsurfaceweight-swift.struct/texture.md)
-### Type Properties
 - [static let textureSemantic: TextureResource.Semantic](./subsurfaceweight-swift.struct/texturesemantic.md)
 
 ## Relationships

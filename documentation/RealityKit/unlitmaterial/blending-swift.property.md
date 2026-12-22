@@ -25,6 +25,8 @@ var blending: UnlitMaterial.Blending { get set }
 ### Controlling opacity
 - [var opacityThreshold: Float?](./opacitythreshold.md)
   A threshold below which RealityKit ignores opacity.
+- [UnlitMaterial.Blending](./blending-swift.typealias.md)
+  The type used to represent opacity information.
 
 
 ---

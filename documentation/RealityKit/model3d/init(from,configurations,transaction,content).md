@@ -41,6 +41,14 @@ To add transitions when you change the name, apply an identifier to the [`Model3
 - `transaction`: The transaction to use when the phase changes.
 - `content`: A closure that takes the load phase as an input, and returns the view to display for the specified phase.
 
+## See Also
+
+### Loading from a catalog
+- [init(from: Entity.ConfigurationCatalog, configurations: [String : String]?)](./init%28from,configurations%29.md)
+  Loads and displays a model using the provided `ConfigurationCatalog` and configuration choices.
+- [init<Model, Placeholder>(from: Entity.ConfigurationCatalog, configurations: [String : String]?, content: (ResolvedModel3D) -> Model, placeholder: () -> Placeholder)](./init%28from,configurations,content,placeholder%29.md)
+  Loads and displays a modifiable model using the provided `ConfigurationCatalog` and configuration choices using a custom placeholder until the model loads.
+
 
 ---
 

@@ -26,6 +26,8 @@ var device: any MTLDevice { get }
 ### Accessing the render context
 - [var shaderGraph: any LowLevelRenderContextShaderGraph](./shadergraph.md)
   The ShaderGraph function creation interface for this render context.
+- [var lighting: any LowLevelRenderContextLighting](./lighting.md)
+  The lighting function creation interface for this context.
 
 
 ---

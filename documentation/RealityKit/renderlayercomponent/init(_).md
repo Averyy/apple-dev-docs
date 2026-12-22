@@ -24,6 +24,14 @@ init(_ layers: RenderLayer...)
 
 - `layers`: The layers this entity participates in
 
+## See Also
+
+### Creating a component
+- [init(layer: RenderLayer)](./init%28layer%29.md)
+  Creates a layer component with a single layer.
+- [init(layers: RenderLayer.Set)](./init%28layers%29.md)
+  Creates a layer component with the specified layers.
+
 
 ---
 

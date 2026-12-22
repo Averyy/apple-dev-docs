@@ -43,6 +43,8 @@ The material’s shader function doesn’t have to do anything to apply the tran
 ### Modifying texture coordinates
 - [var textureCoordinateTransform: CustomMaterial.TextureCoordinateTransform](./texturecoordinatetransform-swift.property.md)
   A two-dimensional transformation RealityKit applies to the entity’s primary texture coordinates.
+- [CustomMaterial.TextureCoordinateTransform](./texturecoordinatetransform-swift.typealias.md)
+  The object type that custom material use to hold UV texture coordinates.
 
 
 ---

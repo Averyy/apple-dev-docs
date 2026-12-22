@@ -42,12 +42,12 @@ RealityKit supports the same input formats as Image I/O, such as `.png` and `.jp
   Asynchronously loads an environment resource from a bundle.
 - [convenience init(equirectangular: CGImage, withName: String?) async throws](./environmentresource/init%28equirectangular,withname%29-8o2v7.md)
   Asynchronously generates an environment resource from an equirectangular image.
-- [convenience init(equirectangular: CGImage, withName: String?) async throws](./environmentresource/init%28equirectangular,withname%29-8o2v7.md)
-  Asynchronously generates an environment resource from an equirectangular image.
+- [convenience init(equirectangular: CGImage, withName: String?) throws](./environmentresource/init%28equirectangular,withname%29-8ctgr.md)
+  Synchronously creates an environment resource from an equirectangular image.
 - [convenience init(cube: TextureResource, options: EnvironmentResource.CreateOptions) async throws](./environmentresource/init%28cube,options%29-9j9rn.md)
   Asynchronously creates an environment resource from a cube texture.
-- [convenience init(cube: TextureResource, options: EnvironmentResource.CreateOptions) async throws](./environmentresource/init%28cube,options%29-9j9rn.md)
-  Asynchronously creates an environment resource from a cube texture.
+- [convenience init(cube: TextureResource, options: EnvironmentResource.CreateOptions) throws](./environmentresource/init%28cube,options%29-5e5gr.md)
+  Synchronously generates an environment resource from a cube texture resource.
 - [static func load(named: String, in: Bundle?) throws -> EnvironmentResource](./environmentresource/load%28named,in%29.md)
   Synchronously loads an environment resource from a bundle.
 ### Configuring the resource creation

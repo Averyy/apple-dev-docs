@@ -18,6 +18,14 @@
 var billboardBlendFactor: BindTarget { get }
 ```
 
+## See Also
+
+### Animating entity appearance
+- [var opacity: BindTarget](./opacity.md)
+  A bind target for the entity’s opacity.. Requires that the entity has an OpacityComponent
+- [func material(Int) -> BindTarget.MaterialPath](./material%28_%29.md)
+  Provides a specified material’s path.
+
 
 ---
 

@@ -96,6 +96,14 @@ The default UART configuration in `Main.swift` uses UART1, GPIO20 for TX, GPIO19
 let uart = Uart(portNum: 1, txPin: 20, rxPin: 19, baudRate: 115200)
 ```
 
+## See Also
+
+### ESP32 examples
+- [Blinking an LED on the ESP32](./esp32guide.md)
+  Run a Swift LED-blink program on a RISC-V ESP32 device using the ESP-IDF SDK.
+- [Driving a WS2812 LED strip on the ESP32](./esp32ledstripguide.md)
+  Run a Swift program that animates a WS2812 LED strip on a RISC-V ESP32 device using the ESP-IDF SDK.
+
 
 ---
 

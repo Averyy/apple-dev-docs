@@ -33,6 +33,8 @@ Alternatively, instead of waiting for completion you can call `MTLCommandBuffer.
   The DrawableQueue that this Drawable is owned by
 - [var texture: any MTLTexture](./texture.md)
   A Metal texture object that contains the drawable’s contents.
+- [func presentOnSceneUpdate()](./presentonsceneupdate%28%29.md)
+  Presents the updated texture to the renderer atomically with the current scene update.
 
 
 ---

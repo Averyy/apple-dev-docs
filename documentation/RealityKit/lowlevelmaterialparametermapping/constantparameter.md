@@ -22,14 +22,14 @@ struct ConstantParameter
 
 ## Topics
 
-### Accessing the parameter type
-- [var metalType: MTLDataType](./constantparameter/metaltype.md)
-  The Metal data type of this constant.
-### Instance Properties
+### Locating the constant
 - [var name: String](./constantparameter/name.md)
   The name of the constant as declared in the Metal shader.
 - [var offset: Int](./constantparameter/offset.md)
   The byte offset of this constant within its buffer slot.
+### Accessing the parameter type
+- [var metalType: MTLDataType](./constantparameter/metaltype.md)
+  The Metal data type of this constant.
 
 ## Relationships
 

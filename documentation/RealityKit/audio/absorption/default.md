@@ -20,6 +20,16 @@ The default set of absorption data.
 static let `default`: Audio.Absorption
 ```
 
+## See Also
+
+### Creating an absorption value
+- [static func uniform(Float) -> Audio.Absorption](./uniform%28_%29.md)
+  Creates an absorption data set with the coefficient applied uniformly for every frequency.
+- [init(_:)](./init%28_%29.md)
+  Creates an absorption data set from a sequence of pairs of center frequency and Sabine absorption coefficient.
+- [init(dictionaryLiteral: (Float, Float)...)](./init%28dictionaryliteral%29.md)
+  Creates an absorption data set from a sequence of pairs of center frequency and Sabine absorption coefficient.
+
 
 ---
 

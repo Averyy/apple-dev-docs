@@ -20,6 +20,12 @@ defaults to on demand, and reads and writes positions only
 init()
 ```
 
+## See Also
+
+### Creating deformer options
+- [init(cadence: MeshDeformerOptions.Cadence, inputSpec: MeshDeformerVertexOptions, outputSpec: MeshDeformerVertexOptions)](./init%28cadence,inputspec,outputspec%29.md)
+  specify your own cadence and read / write options
+
 
 ---
 

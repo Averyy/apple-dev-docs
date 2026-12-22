@@ -29,6 +29,8 @@ When `true`, the entity’s own geometry is clipped by the bounding volume. When
 ### Configuring clipping behavior
 - [var shouldClipChildren: Bool](./shouldclipchildren.md)
   Controls whether child entities are clipped by this component’s bounds.
+- [var bounds: BoundingBox](./bounds.md)
+  The bounding box that defines the clipping region in the entity’s local coordinate space.
 
 
 ---

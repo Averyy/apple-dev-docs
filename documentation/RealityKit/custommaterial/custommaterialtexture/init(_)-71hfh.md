@@ -34,6 +34,8 @@ init(_ resource: TextureResource)
 ### Creating a custom texture
 - [init(TextureResource)](./init%28_%29-1i8wq.md)
   Creates a custom texture from a texture resource.
+- [init(TextureResource, MTLTextureSwizzleChannels)](./init%28_,_%29.md)
+  Creates a custom texture from a texture resource.
 
 
 ---

@@ -56,7 +56,9 @@ The `assetsByDevice` map is the primary structure for accessing locale media.
       "appPreviewDeviceFallBackDevices": []
     }
   },
-  "productPageId": "133fc807-d4d5-4c77-92ae-1d6ffdf0c7dc"
+  "productPageId": "133fc807-d4d5-4c77-92ae-1d6ffdf0c7dc",
+  "creationTime": "2025-01-10T08:00:00.000",
+  "modificationTime": "2025-01-12T09:30:00.000"
 }
 ```
 

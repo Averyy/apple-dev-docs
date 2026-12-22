@@ -27,6 +27,10 @@ var distance: Float { get }
   The position of the hit.
 - [var normal: SIMD3<Float>](./normal.md)
   The normal of the hit.
+- [var shapeIndex: Int](./shapeindex.md)
+  The index of the shape that was hit.
+- [var triangleHit: CollisionCastHit.TriangleHit?](./trianglehit-swift.property.md)
+  Information the system provides when a ray touches or intersects a triangle mesh.
 
 
 ---

@@ -97,6 +97,14 @@ If you don’t have a physical device, you can simulate the firmware directly in
 4. Click the Play button to start the simulation.
 5. Click the Pause button at any time to freeze the simulation and inspect the current state of the GPIO pins.
 
+## See Also
+
+### ESP32 examples
+- [Blinking an LED on the ESP32](./esp32guide.md)
+  Run a Swift LED-blink program on a RISC-V ESP32 device using the ESP-IDF SDK.
+- [Echoing UART input on the ESP32](./esp32uartechoguide.md)
+  Run a Swift UART echo program on a RISC-V ESP32 device using the ESP-IDF SDK.
+
 
 ---
 

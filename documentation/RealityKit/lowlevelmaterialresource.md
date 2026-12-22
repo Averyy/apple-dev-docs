@@ -40,6 +40,8 @@ Create a `LowLevelMaterialResource` by building a [`LowLevelMaterialResource.Des
   A compiled Metal function that implements the surface shader function.
 - [var geometry: LowLevelMaterialResource.GeometryModifier](./lowlevelmaterialresource/geometry.md)
   The compiled vertex-stage geometry modifier.
+- [var lighting: LowLevelMaterialResource.LightingFunction](./lowlevelmaterialresource/lighting.md)
+  The compiled lighting evaluation function.
 - [LowLevelMaterialResource.GeometryModifier](./lowlevelmaterialresource/geometrymodifier.md)
   A compiled Metal function that implements the geometry modifier function.
 - [LowLevelMaterialResource.LightingFunction](./lowlevelmaterialresource/lightingfunction.md)
@@ -49,9 +51,6 @@ Create a `LowLevelMaterialResource` by building a [`LowLevelMaterialResource.Des
 ### Reading shader graph output
 - [LowLevelMaterialResource.ShaderGraphOutput](./lowlevelmaterialresource/shadergraphoutput.md)
   The compiled Metal shader functions derived from a ShaderGraph.
-### Instance Properties
-- [var lighting: LowLevelMaterialResource.LightingFunction](./lowlevelmaterialresource/lighting.md)
-  The compiled lighting evaluation function.
 
 ## Relationships
 

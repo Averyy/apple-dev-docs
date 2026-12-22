@@ -19,6 +19,12 @@ Creates an external force with zero magnitude.
 init()
 ```
 
+## See Also
+
+### Creating an external force
+- [init(SIMD3<Float>)](./init%28_%29.md)
+  Creates an external force with the given force vector.
+
 
 ---
 

@@ -38,6 +38,12 @@ To create a layer from a runtime string, use [`init(rawValue:)`](./init%28rawval
 
 - `rawValue`: A unique compile-time constant name for this layer.
 
+## See Also
+
+### Creating a render layer
+- [init?(rawValue: String)](./init%28rawvalue%29.md)
+  Creates a custom render layer with the specified runtime name.
+
 
 ---
 

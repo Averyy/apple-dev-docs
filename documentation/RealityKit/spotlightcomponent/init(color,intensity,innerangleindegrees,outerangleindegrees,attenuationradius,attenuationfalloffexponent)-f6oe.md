@@ -34,6 +34,16 @@ init(color: SpotLightComponent.Color = .white, intensity: Float = 6740.94, inner
 - `attenuationRadius`: The distance from the light source where its intensity reaches zero. Any objects at or beyond this distance do not receive illumination.
 - `attenuationFalloffExponent`: An exponent value for the light’s intensity falloff-transition curve.
 
+## See Also
+
+### Creating a spotlight
+- [init(color: SpotLightComponent.Color, intensity: Float, innerAngleInDegrees: Float, outerAngleInDegrees: Float, attenuationRadius: Float)](./init%28color,intensity,innerangleindegrees,outerangleindegrees,attenuationradius%29-5lat6.md)
+  Creates a spotlight with the given parameters.
+- [init(color: SpotLightComponent.Color, intensity: Float, innerAngleInDegrees: Float, outerAngleInDegrees: Float, attenuationRadius: Float)](./init%28color,intensity,innerangleindegrees,outerangleindegrees,attenuationradius%29-6hhqb.md)
+  Creates a spotlight with the given parameters.
+- [init(color: SpotLightComponent.Color, intensity: Float, innerAngleInDegrees: Float, outerAngleInDegrees: Float, attenuationRadius: Float, attenuationFalloffExponent: Float)](./init%28color,intensity,innerangleindegrees,outerangleindegrees,attenuationradius,attenuationfalloffexponent%29-9is8b.md)
+  Creates a spotlight with the given parameters.
+
 
 ---
 

@@ -35,7 +35,11 @@ To review who changed this object and when, query [`Query Change History`](./que
     {
       "field": "adminArea",
       "operator": "IN",
-      "value": ["California", "Oregon", "Washington"]
+      "value": [
+        "California",
+        "Oregon",
+        "Washington"
+      ]
     }
   ],
   "locationIds": [

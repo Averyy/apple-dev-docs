@@ -33,6 +33,12 @@ The triangle mesh is pre-processed into an optimized format before being used by
 - `positions`: An array of vertex positions containing discrete points on the mesh.
 - `faceIndices`: An array of integers used to index into the position array. Each three indices define a polygon in the mesh.
 
+## See Also
+
+### Generating static meshes
+- [static generateStaticMesh(from:)](./generatestaticmesh%28from%29.md)
+  Creates a static collision mesh from a mesh resource.
+
 
 ---
 

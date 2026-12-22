@@ -94,6 +94,8 @@ struct MeshBuffer<Element>
   Access the buffer as an array. This may create a copy if the data are not already an array.
 - [var rate: MeshBuffers.Rate](./meshbuffer/rate.md)
   Rate of the buffer.
+- [let count: Int](./meshbuffer/count.md)
+  The number of elements in the buffer.
 ### Iterating the elements of a buffer
 - [func forEach((Element, Element) throws -> Void) rethrows](./meshbuffer/foreach%28_%29-53vhs.md)
   Iterate over pairs of elements.
@@ -108,9 +110,6 @@ struct MeshBuffer<Element>
   Create buffer from an array of elements.
 - [init(elements:indices:)](./meshbuffer/init%28elements,indices%29.md)
   Create buffer from an array of element values and an array of indices into that value array.
-### Instance Properties
-- [let count: Int](./meshbuffer/count.md)
-  The number of elements in the buffer.
 ### Instance Methods
 - [func forEach(_:)](./meshbuffer/foreach%28_%29.md)
   Iterate over pairs of elements.

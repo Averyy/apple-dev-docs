@@ -58,6 +58,10 @@ See [`PortalComponent`](./portalcomponent.md) for example usage.
 
 ## Topics
 
+### Creating a portal material
+- [init()](./portalmaterial/init%28%29.md)
+- [init(program: PortalMaterial.Program)](./portalmaterial/init%28program%29.md)
+  Creates a portal material from a previously compiled program.
 ### Specifying the shader program
 - [var program: PortalMaterial.Program](./portalmaterial/program-swift.property.md)
   The compiled program that drives this material’s surface and geometry shading.
@@ -74,18 +78,14 @@ See [`PortalComponent`](./portalcomponent.md) for example usage.
   Sets the value of a parameter identified by a handle.
 - [static func parameterHandle(name: String) -> MaterialParameters.Handle](./portalmaterial/parameterhandle%28name%29.md)
   Returns a handle for the parameter with the given name.
-### Initializers
-- [init()](./portalmaterial/init%28%29.md)
-- [init(program: PortalMaterial.Program)](./portalmaterial/init%28program%29.md)
-  Creates a portal material from a previously compiled program.
-### Instance Properties
+### Culling unnecessary polygons
 - [var faceCulling: PortalMaterial.FaceCulling](./portalmaterial/faceculling-swift.property.md)
   A process in which the system specifies polygons to remove before rendering a mesh using this material.
-- [var triangleFillMode: PortalMaterial.TriangleFillMode](./portalmaterial/trianglefillmode-swift.property.md)
-  The object that controls how RealityKit draws triangles.
-### Type Aliases
 - [PortalMaterial.FaceCulling](./portalmaterial/faceculling-swift.typealias.md)
   An alias for the cull mode object that’s appropriate for this material class.
+### Rasterizing triangles
+- [var triangleFillMode: PortalMaterial.TriangleFillMode](./portalmaterial/trianglefillmode-swift.property.md)
+  The object that controls how RealityKit draws triangles.
 - [PortalMaterial.TriangleFillMode](./portalmaterial/trianglefillmode-swift.typealias.md)
   An alias for the triangle fill mode object that’s appropriate for this material class.
 

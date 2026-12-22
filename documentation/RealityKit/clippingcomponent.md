@@ -52,14 +52,13 @@ windowEntity.components.set(clipping)
   Controls whether child entities are clipped by this component’s bounds.
 - [var shouldClipSelf: Bool](./clippingcomponent/shouldclipself.md)
   Controls whether the entity itself is clipped by this component’s bounds.
+- [var bounds: BoundingBox](./clippingcomponent/bounds.md)
+  The bounding box that defines the clipping region in the entity’s local coordinate space.
 ### Feathering clipped edges
 - [var featheredEdge: ClippingComponent.FeatheredEdge](./clippingcomponent/featherededge-swift.property.md)
   The feathering configuration for the clipping boundaries.
 - [ClippingComponent.FeatheredEdge](./clippingcomponent/featherededge-swift.struct.md)
   Configuration for feathering the clipping boundaries.
-### Instance Properties
-- [var bounds: BoundingBox](./clippingcomponent/bounds.md)
-  The bounding box that defines the clipping region in the entity’s local coordinate space.
 
 ## Relationships
 

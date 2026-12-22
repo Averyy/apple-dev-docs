@@ -41,6 +41,8 @@ The value returned by `body`.
   Sets the buffer containing per-vertex influence weights.
 - [func setInverseBindPoses(any MTLBuffer, offset: Int) throws](./setinversebindposes%28_,offset%29.md)
   Sets the buffer containing inverse bind-pose matrices.
+- [var geometryBindTransform: simd_float4x4](./geometrybindtransform.md)
+  The geometry bind transform applied to vertex positions before the joint skinning math.
 
 
 ---

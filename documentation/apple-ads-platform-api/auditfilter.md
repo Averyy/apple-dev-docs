@@ -107,7 +107,10 @@ The `entityType` field in both summary and detail responses identifies which API
 {
   "field": "campaignId",
   "operator": "IN",
-  "value": ["123456789", "987654321"]
+  "value": [
+    "123456789",
+    "987654321"
+  ]
 }
 ```
 

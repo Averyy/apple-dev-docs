@@ -31,6 +31,14 @@ Gets or sets the component of the specified type.
 @abi(@MainActor @preconcurrency subscript<T>(optimized componentType: T.Type) -> T? where T : Component { get set }) @MainActor @preconcurrency subscript<T>(componentType: T.Type) -> T? where T : Component { get set }
 ```
 
+## See Also
+
+### Accessing members
+- [subscript<T>(T.Type) -> T?](./subscript%28_%29-5wdsf.md)
+  Gets or sets the component of the specified type.
+- [subscript(any Component.Type) -> (any Component)?](./subscript%28_%29-47rhg.md)
+  Gets or sets the component with a specific dynamically supplied type.
+
 
 ---
 

@@ -28,9 +28,12 @@ struct BoundingBox
   Creates an empty bounding box.
 - [init(min: SIMD3<Float>, max: SIMD3<Float>)](./boundingbox/init%28min,max%29.md)
   Creates a bounding box with the given settings.
+- [init(Rect3D)](./boundingbox/init%28_%29.md)
 ### Getting an empty box
 - [static let empty: BoundingBox](./boundingbox/empty.md)
   An empty bounding box.
+- [var isEmpty: Bool](./boundingbox/isempty.md)
+  A Boolean that indicates whether the bounding box is empty.
 ### Getting the box characteristics
 - [var max: SIMD3<Float>](./boundingbox/max.md)
   The position of the maximum corner of the box.
@@ -69,11 +72,6 @@ struct BoundingBox
 ### Operators
 - [static func == (BoundingBox, BoundingBox) -> Bool](./boundingbox/eqeq%28_,_%29.md)
   Indicates whether two bounding boxes are equal.
-### Initializers
-- [init(Rect3D)](./boundingbox/init%28_%29.md)
-### Instance Properties
-- [var isEmpty: Bool](./boundingbox/isempty.md)
-  A Boolean that indicates whether the bounding box is empty.
 ### Instance Methods
 - [func contains(_:)](./boundingbox/contains%28_%29.md)
   Checks whether the bounding box contains the specified bounds.

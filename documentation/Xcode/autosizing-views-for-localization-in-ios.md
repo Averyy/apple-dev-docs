@@ -2,15 +2,15 @@
 
 **Framework**: Xcode  
 **Role**: Sample Code  
-**Download**: [AutosizingViewsForLocalizationInIOS.zip](https://docs-assets.developer.apple.com/published/344a90c0a885/AutosizingViewsForLocalizationInIOS.zip)
+**Download**: [AutosizingViewsForLocalizationInIOS.zip](https://docs-assets.developer.apple.com/published/74f1ebff2720/AutosizingViewsForLocalizationInIOS.zip)
 
 Add auto layout constraints to your app to achieve localizable views.
 
 **Availability**:
-- iOS 12.0+
-- iPadOS 12.0+
-- Mac Catalyst 12.0+
-- Xcode 12.0+
+- iOS 17.0+
+- iPadOS 17.0+
+- Mac Catalyst 17.0+
+- Xcode 27.0+
 
 ## Overview
 

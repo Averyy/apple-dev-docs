@@ -11,7 +11,7 @@ Retrieve the details of an ad creative rejection reason by ID.
 
 ## Discussion
 
-This endpoint retrieves the details of a specific ad creative rejection reason by its identifier, including the reason code and description. See [`CreativeRejectionReason`](./creativerejectionreason.md) for the full field reference, including `creativeId` and the `reasonLevel` values.
+This endpoint retrieves the details of a specific ad creative rejection reason by its identifier, including the reason code and description. See [`CreativeRejectionReason`](./creativerejectionreason.md) for the full field reference, including the `reasonLevel` values.
 
 ## Payload Examples
 
@@ -30,7 +30,6 @@ GET /v1/rejection-reasons/apps/112233445
  "result": {
    "id": 112233445,
    "adamId": 123456789,
-   "creativeId": 456789,
    "productPageId": "1a2b3c4d-0001",
    "assetId": null,
    "supplySource": "APPSTORE",
@@ -40,9 +39,7 @@ GET /v1/rejection-reasons/apps/112233445
    "reasonType": "REJECTION_REASON",
    "reasonCode": "APP_NOT_ELIGIBLE",
    "comment": null,
-   "reasonLevel": "CUSTOM_PRODUCT_PAGE_LOCALE",
-   "creationTime": "2026-02-05T08:30:00.000",
-   "modificationTime": "2026-03-05T08:30:00.000"
+   "reasonLevel": "CUSTOM_PRODUCT_PAGE_LOCALE"
  }
 }
 ```

@@ -27,6 +27,8 @@ var sortOrder: Int32
   The layers this decal affects. Only entities whose [`layers`](../renderlayercomponent/layers.md) intersect with these layers will be affected.
 - [var receiverEntities: Set<Entity>](./receiverentities.md)
   An optional set of receiver entities that are not part of any layers. The limit on the number of receiver entities is 8, extra entities are ignored.
+- [var bounds: SIMD3<Float>](./bounds.md)
+  The bounds of the decal volume defined in entity local space.
 
 
 ---

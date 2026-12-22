@@ -2,15 +2,15 @@
 
 **Framework**: Core NFC  
 **Role**: Sample Code  
-**Download**: [CreatingNFCTagsFromYourIPhone.zip](https://docs-assets.developer.apple.com/published/9348bb938213/CreatingNFCTagsFromYourIPhone.zip)
+**Download**: [CreatingNFCTagsFromYourIPhone.zip](https://docs-assets.developer.apple.com/published/ff9f6edc9556/CreatingNFCTagsFromYourIPhone.zip)
 
 Save data to tags, and interact with them using native tag protocols.
 
 **Availability**:
-- iOS 14.0+
-- iPadOS 14.0+
-- Mac Catalyst 14.0+
-- Xcode 12.0+
+- iOS 17.0+
+- iPadOS 17.0+
+- Mac Catalyst 17.0+
+- Xcode 27.0+
 
 ## Overview
 

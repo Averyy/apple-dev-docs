@@ -472,7 +472,9 @@ POST /v1/campaigns/query
      "deleted": false,
      "paymentModel": "PAYG",
      "systemStatus": "NOT_RUNNING",
-     "systemStatusReasons": ["PAUSED_BY_USER"],
+     "systemStatusReasons": [
+       "PAUSED_BY_USER"
+     ],
      "systemStatusLimitingReasons": [],
      "displayStatus": "PAUSED"
    }
@@ -482,6 +484,53 @@ POST /v1/campaigns/query
    "offset": 0,
    "pageSize": 20
  }
+}
+```
+
+**Select Fields**:
+
+Return only the campaign properties you need by listing them in `fields`.
+
+### Request
+
+Queries campaigns and limits each result to `id`, `name` and `status`.
+
+```http
+POST /v1/campaigns/query
+
+{
+  "fields": [
+    "id",
+    "name",
+    "status"
+  ],
+  "pagination": {
+    "offset": 0,
+    "pageSize": 2
+  }
+}
+```
+
+### Response
+
+```json
+{
+  "result": [
+    {
+      "id": 111222333,
+      "name": "AwayFinder Spring Campaign",
+      "status": "ENABLED"
+    },
+    {
+      "id": 111222334,
+      "name": "AwayFinder Summer Campaign",
+      "status": "ENABLED"
+    }
+  ],
+  "pagination": {
+    "offset": 0,
+    "pageSize": 2
+  }
 }
 ```
 

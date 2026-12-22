@@ -46,6 +46,7 @@ If the input array includes multiple components of the same type, the set adds t
 ### Updating the set
 - [func set<T>(T)](./set%28_%29-8sii2.md)
   Adds a new component to the set, or overrides an existing one.
+- [func set<T>(T)](./set%28_%29-ogkv.md)
 - [func remove(any Component.Type)](./remove%28_%29.md)
   Removes the component of the specified type from the collection.
 - [func removeAll()](./removeall%28%29.md)

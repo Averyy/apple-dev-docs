@@ -24,6 +24,11 @@ var triangleFillMode: VideoMaterial.TriangleFillMode { get set }
 
 A value of [`MaterialParameterTypes.TriangleFillMode.fill`](../materialparametertypes/trianglefillmode/fill.md) causes RealityKit to draw triangles normally, while a value of  [`MaterialParameterTypes.TriangleFillMode.lines`](../materialparametertypes/trianglefillmode/lines.md) turns on wireframe rendering.
 
+## See Also
+
+### Rasterizing triangles
+- [VideoMaterial.TriangleFillMode](./trianglefillmode-swift.typealias.md)
+
 
 ---
 

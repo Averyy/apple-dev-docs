@@ -34,6 +34,8 @@ You may experience a small delay between when you call the [`play()`](./play%28%
   Pauses playback of the audio resource while maintaining the position in the audio stream.
 - [func stop()](./stop%28%29.md)
   Stops playback of the audio resource and discards the location in the audio stream.
+- [func seek(to: Duration)](./seek%28to%29.md)
+  Sets the playback position to the specified time.
 
 
 ---

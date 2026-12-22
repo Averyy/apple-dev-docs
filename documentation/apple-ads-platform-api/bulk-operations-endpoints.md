@@ -10,7 +10,7 @@ Create, update, and delete keywords and negative keywords in bulk through these 
 
 ## Overview
 
-Bulk operations accept arrays of items in a single request. All bulk endpoints share the same `items` array structure: each item carries a client-supplied `correlationId` and a `data` object containing the operation payload. The response returns a `result` array with one entry per input item, keyed by `correlationId`.
+Bulk operations accept arrays of items in a single request. All bulk endpoints share the same `items` array structure: each item must include a client-supplied `correlationId` and a `data` object containing the operation payload. The response returns a `result` array with one entry per input item, keyed by `correlationId`.
 
 ## Find Bulk Endpoints
 
@@ -39,7 +39,7 @@ The response reports bulk-level validation failures (such as sending more items 
 
 ### Choose Between Bulk and Single-Item Endpoints
 
-Prefer bulk endpoints when creating, updating, or deleting more than a handful of keywords or negative keywords at once, such as rolling out a new keyword list across many ad groups or pausing a large negative keyword list in one pass. A bulk request counts as a single call against your rate limit regardless of how many items it carries, so batching changes into bulk requests is the most effective way to stay under the limits described in [Applying Rate Limits](./rate-limits.md) during large-scale operations.
+Prefer bulk endpoints when creating, updating, or deleting more than a handful of keywords or negative keywords at once, such as rolling out a new keyword list across many ad groups or pausing a large negative keyword list in one pass. A bulk request counts as a single call against your rate limit regardless of how many items it includes, so batching changes into bulk requests is the most effective way to stay under the limits described in [Applying Rate Limits](./rate-limits.md) during large-scale operations.
 
 Use the single-item endpoints for one-off changes, such as adjusting a single keyword’s bid, where there’s no batch to build. The single-item response shape is also simpler to handle in application code, since it returns a single `Error` object instead of a per-item `result` array keyed by `correlationId`.
 

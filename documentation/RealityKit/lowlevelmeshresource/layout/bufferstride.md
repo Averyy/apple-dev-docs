@@ -20,6 +20,14 @@ The distance, in bytes, between consecutive vertices for attributes using this l
 var bufferStride: Int { get set }
 ```
 
+## See Also
+
+### Locating vertex data
+- [var bufferIndex: Int](./bufferindex.md)
+  The index of the buffer to use for this layout.
+- [var bufferOffset: Int](./bufferoffset.md)
+  The byte offset into the buffer for the first byte of this layout.
+
 
 ---
 

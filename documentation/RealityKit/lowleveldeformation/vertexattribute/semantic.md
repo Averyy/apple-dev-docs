@@ -20,6 +20,12 @@ The semantic of the vertex attribute.
 var semantic: LowLevelDeformation.VertexSemantic
 ```
 
+## See Also
+
+### Describing the attribute
+- [var format: MTLVertexFormat](./format.md)
+  The format of the vertex attribute.
+
 
 ---
 

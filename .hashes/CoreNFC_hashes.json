@@ -6,11 +6,11 @@
     },
     "https://developer.apple.com/documentation/corenfc/adding-support-for-background-tag-reading": {
       "file_path": "documentation/CoreNFC/adding-support-for-background-tag-reading.md",
-      "hash": "598bb81a07c8184823b9a5408950373c69b73682c1ec0c43f8ae543b931d0ac6"
+      "hash": "e7ebfc3f24889b16ad490ac6367a9633df5112a323156c45913a4cb7d8d13a2f"
     },
     "https://developer.apple.com/documentation/corenfc/building-an-nfc-tag-reader-app": {
       "file_path": "documentation/CoreNFC/building-an-nfc-tag-reader-app.md",
-      "hash": "970657758d64b082af0a6d1f3f7b712cd882d84d2e35ac284257f334d43ac3d9"
+      "hash": "c31b4c0d4af45786cc3af036f30f5079ba0425fc190b1379ca7f8e203b004491"
     },
     "https://developer.apple.com/documentation/corenfc/cardsession": {
       "file_path": "documentation/CoreNFC/cardsession.md",
@@ -154,7 +154,7 @@
     },
     "https://developer.apple.com/documentation/corenfc/creating-nfc-tags-from-your-iphone": {
       "file_path": "documentation/CoreNFC/creating-nfc-tags-from-your-iphone.md",
-      "hash": "b2316404885184186ac502d404f8516b1b66611c2b28eb4bb348e70f622b8908"
+      "hash": "d09c6a5b1df171158f5cf39ed7e48845a742433ab24e61c0e45c0cca98cb0ff2"
     },
     "https://developer.apple.com/documentation/corenfc/encryptionid": {
       "file_path": "documentation/CoreNFC/encryptionid.md",
@@ -1982,11 +1982,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/corenfc/adding-support-for-background-tag-reading.json": {
       "file_path": "documentation/CoreNFC/adding-support-for-background-tag-reading.md",
-      "hash": "598bb81a07c8184823b9a5408950373c69b73682c1ec0c43f8ae543b931d0ac6"
+      "hash": "e7ebfc3f24889b16ad490ac6367a9633df5112a323156c45913a4cb7d8d13a2f"
     },
     "https://developer.apple.com/tutorials/data/documentation/corenfc/building-an-nfc-tag-reader-app.json": {
       "file_path": "documentation/CoreNFC/building-an-nfc-tag-reader-app.md",
-      "hash": "970657758d64b082af0a6d1f3f7b712cd882d84d2e35ac284257f334d43ac3d9"
+      "hash": "c31b4c0d4af45786cc3af036f30f5079ba0425fc190b1379ca7f8e203b004491"
     },
     "https://developer.apple.com/tutorials/data/documentation/corenfc/cardsession.json": {
       "file_path": "documentation/CoreNFC/cardsession.md",
@@ -2130,7 +2130,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/corenfc/creating-nfc-tags-from-your-iphone.json": {
       "file_path": "documentation/CoreNFC/creating-nfc-tags-from-your-iphone.md",
-      "hash": "b2316404885184186ac502d404f8516b1b66611c2b28eb4bb348e70f622b8908"
+      "hash": "d09c6a5b1df171158f5cf39ed7e48845a742433ab24e61c0e45c0cca98cb0ff2"
     },
     "https://developer.apple.com/tutorials/data/documentation/corenfc/encryptionid.json": {
       "file_path": "documentation/CoreNFC/encryptionid.md",

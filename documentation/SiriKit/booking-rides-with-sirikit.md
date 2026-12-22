@@ -2,15 +2,15 @@
 
 **Framework**: SiriKit  
 **Role**: Sample Code  
-**Download**: [BookingRidesWithSiriKit.zip](https://docs-assets.developer.apple.com/published/96e002fc0d25/BookingRidesWithSiriKit.zip)
+**Download**: [BookingRidesWithSiriKit.zip](https://docs-assets.developer.apple.com/published/b011eb003fa9/BookingRidesWithSiriKit.zip)
 
 Add Intents extensions to your app to handle requests to book rides using Siri and Maps.
 
 **Availability**:
-- iOS 13.0+
-- iPadOS 13.0+
-- Mac Catalyst 13.0+
-- Xcode 17.0+
+- iOS 17.0+
+- iPadOS 17.0+
+- Mac Catalyst 17.0+
+- Xcode 27.0+
 
 ## Overview
 

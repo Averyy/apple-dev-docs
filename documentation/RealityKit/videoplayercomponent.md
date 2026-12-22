@@ -147,19 +147,21 @@ The system triggers scene events named [`VideoPlayerEvents.ImmersiveViewingModeW
 ### Sizing the video portal
 - [var portalSize: SIMD2<Float>](./videoplayercomponent/portalsize.md)
   The size of the portal window for immersive video playback, in meters.
-### Instance Properties
-- [var currentRenderingStatus: VideoPlayerComponent.RenderingStatus](./videoplayercomponent/currentrenderingstatus.md)
+### Rendering spatial video
 - [var desiredSpatialVideoMode: VideoPlayerComponent.SpatialVideoMode](./videoplayercomponent/desiredspatialvideomode.md)
   The viewer’s selected spatial video rendering mode.
 - [var spatialVideoMode: VideoPlayerComponent.SpatialVideoMode](./videoplayercomponent/spatialvideomode-swift.property.md)
   The currently active spatial video rendering mode.
+- [VideoPlayerComponent.SpatialVideoMode](./videoplayercomponent/spatialvideomode-swift.enum.md)
+  Spatial Videos’s rendering mode.
+### Checking rendering status
+- [var currentRenderingStatus: VideoPlayerComponent.RenderingStatus](./videoplayercomponent/currentrenderingstatus.md)
+- [VideoPlayerComponent.RenderingStatus](./videoplayercomponent/renderingstatus.md)
+### Handling comfort mitigation
+- [VideoPlayerComponent.VideoComfortMitigation](./videoplayercomponent/videocomfortmitigation.md)
 ### Enumerations
 - [VideoPlayerComponent.ImmersiveViewingMode](./videoplayercomponent/immersiveviewingmode-swift.enum.md)
   Options for viewing the video during immersive-media playback.
-- [VideoPlayerComponent.RenderingStatus](./videoplayercomponent/renderingstatus.md)
-- [VideoPlayerComponent.SpatialVideoMode](./videoplayercomponent/spatialvideomode-swift.enum.md)
-  Spatial Videos’s rendering mode.
-- [VideoPlayerComponent.VideoComfortMitigation](./videoplayercomponent/videocomfortmitigation.md)
 
 ## Relationships
 

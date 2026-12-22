@@ -22,11 +22,11 @@ struct UnlitLightingModel
 
 ## Topics
 
+### Creating an unlit lighting model
+- [init()](./unlitlightingmodel/init%28%29.md)
 ### Configuring tone mapping
 - [var isTonemappingEnabled: Bool](./unlitlightingmodel/istonemappingenabled.md)
   Whether to apply tonemapping to this material’s output.
-### Initializers
-- [init()](./unlitlightingmodel/init%28%29.md)
 
 ## Relationships
 

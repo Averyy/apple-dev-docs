@@ -34,6 +34,12 @@ If semantic is `nil`, RealityKit tries to infer a semantic from the texture’s 
 - `compression`: Compression to be applied to the texture.
 - `mipmapsMode`: Whether to automatically allocate or generate mipmaps.
 
+## See Also
+
+### Texture resource initializers
+- [init(semantic: TextureResource.Semantic?, mipmapsMode: TextureResource.MipmapsMode)](./init%28semantic,mipmapsmode%29.md)
+  Creates a texture creation options structure.
+
 
 ---
 

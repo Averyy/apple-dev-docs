@@ -26,14 +26,24 @@ The `CreativeEligibility` object describes whether an ad creative is eligible to
   "status": "INELIGIBLE",
   "allowedGroups": [
     {
-      "supplyPlacement": ["APPSTORE_SEARCH_TAB", "APPSTORE_TODAY_TAB"],
-      "countryOrRegion": ["US", "GB"]
+      "supplyPlacement": [
+        "APPSTORE_SEARCH_TAB",
+        "APPSTORE_TODAY_TAB"
+      ],
+      "countryOrRegion": [
+        "US",
+        "GB"
+      ]
     }
   ],
   "blockedGroups": [
     {
-      "supplyPlacement": ["APPSTORE_SEARCH_RESULTS"],
-      "countryOrRegion": ["CN"],
+      "supplyPlacement": [
+        "APPSTORE_SEARCH_RESULTS"
+      ],
+      "countryOrRegion": [
+        "CN"
+      ],
       "reason": "APP_NOT_ELIGIBLE"
     }
   ]

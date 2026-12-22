@@ -26,6 +26,14 @@ This weight is a multiplier for each joint’s [`weight`](./joint/limitsdefiniti
 
 The recommended value range is the closed range `[0, 1]`, where `0` means no limits influence, and `1` is no rig level modification.
 
+## See Also
+
+### Tuning the solver
+- [var globalFkWeight: Float](./globalfkweight.md)
+  The solver global weight for the forward kinematics demands.
+- [var maxIterations: Int](./maxiterations.md)
+  The maximum number of iterations the solver is allowed to do per frame.
+
 
 ---
 

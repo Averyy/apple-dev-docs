@@ -2,15 +2,15 @@
 
 **Framework**: Messages  
 **Role**: Sample Code  
-**Download**: [IceCreamBuilderBuildingAnIMessageExtension.zip](https://docs-assets.developer.apple.com/published/653791dcf16d/IceCreamBuilderBuildingAnIMessageExtension.zip)
+**Download**: [IceCreamBuilderBuildingAnIMessageExtension.zip](https://docs-assets.developer.apple.com/published/b88018b1a10f/IceCreamBuilderBuildingAnIMessageExtension.zip)
 
 Allow users to collaborate on the design of ice cream sundae stickers.
 
 **Availability**:
-- iOS 12.0+
-- iPadOS 12.0+
-- Mac Catalyst 12.0+
-- Xcode 15.0+
+- iOS 17.0+
+- iPadOS 17.0+
+- Mac Catalyst 17.0+
+- Xcode 27.0+
 
 ## Overview
 

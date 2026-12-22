@@ -2,15 +2,15 @@
 
 **Framework**: StoreKit  
 **Role**: Sample Code  
-**Download**: [OfferingMediaForSaleInYourApp.zip](https://docs-assets.developer.apple.com/published/f660f80c693a/OfferingMediaForSaleInYourApp.zip)
+**Download**: [OfferingMediaForSaleInYourApp.zip](https://docs-assets.developer.apple.com/published/76b65399d969/OfferingMediaForSaleInYourApp.zip)
 
 Allow users to purchase media in the App Store from within your app.
 
 **Availability**:
-- iOS 12.0+
-- iPadOS 12.0+
-- Mac Catalyst 12.0+
-- Xcode 16.0+
+- iOS 17.0+
+- iPadOS 17.0+
+- Mac Catalyst 17.0+
+- Xcode 27.0+
 
 ## Overview
 

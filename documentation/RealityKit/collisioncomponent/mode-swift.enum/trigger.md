@@ -31,6 +31,8 @@ Triggers are not simulated, so if the [`Entity`](../../entity.md) also contains 
 ### Collision modes
 - [CollisionComponent.Mode.default](./default.md)
   A default collision object.
+- [CollisionComponent.Mode.colliding](./colliding.md)
+  An environmental collision object.
 
 
 ---

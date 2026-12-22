@@ -51,6 +51,14 @@ if let opacityResource = try? TextureResource.load(named:
 ## See Also
 
 ### Configuring transparency and highlights
+- [PhysicallyBasedMaterial.Blending](./blending-swift.enum.md)
+  The object that defines the transparency of an entity.
+- [PhysicallyBasedMaterial.Opacity](./opacity.md)
+  An object that defines the opacity of an entity.
+- [var opacityThreshold: Float?](./opacitythreshold.md)
+  A threshold below which RealityKit ignores opacity.
+- [PhysicallyBasedMaterial.SheenColor](./sheencolor.md)
+  An object that defines the color of an entity’s sheen.
 - [var sheen: PhysicallyBasedMaterial.SheenColor?](./sheen.md)
   The intensity of an entity’s sheen.
 

@@ -55,6 +55,8 @@ let floorCubeEntity = Entity(components: floorCubeComponents)
 ### Creating an entity
 - [init()](./init%28%29.md)
   Creates a new entity.
+- [convenience init<each T>(components: repeat each T)](./init%28components%29-5cxxk.md)
+  Creates an entity with one or multiple components.
 - [func clone(recursive: Bool) -> Self](./clone%28recursive%29.md)
   Duplicates an entity to create a new entity.
 - [func didClone(from: Entity)](./didclone%28from%29.md)

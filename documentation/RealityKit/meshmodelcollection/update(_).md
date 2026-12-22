@@ -32,6 +32,10 @@ mutating func update(_ model: MeshResource.Model) -> MeshResource.Model?
   Remove all the models.
 - [subscript(String) -> MeshResource.Model?](./subscript%28_%29.md)
   Read a model given its id.
+- [var count: Int](./count.md)
+  Number of models.
+- [var isEmpty: Bool](./isempty.md)
+  True if there are no models.
 
 
 ---

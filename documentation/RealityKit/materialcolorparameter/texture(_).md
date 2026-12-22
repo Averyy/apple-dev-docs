@@ -25,6 +25,8 @@ case texture(TextureResource)
 ### Selecting color parameters
 - [MaterialColorParameter.color(_:)](./color%28_%29-7gx04.md)
   A color value in macOS.
+- [MaterialColorParameter.color(_:)](./color%28_%29-49aw0.md)
+  A color value in macOS.
 
 
 ---

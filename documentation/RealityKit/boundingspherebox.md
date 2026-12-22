@@ -43,7 +43,6 @@ struct BoundingSphereBox
   The half-extents of the optional axis-aligned bounding box.
 - [var fullExtents: SIMD3<Float>?](./boundingspherebox/fullextents.md)
   The full extents of the optional axis-aligned bounding box.
-### Instance Properties
 - [var radius: Float](./boundingspherebox/radius.md)
   The bounding sphere radius.
 

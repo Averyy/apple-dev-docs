@@ -2,7 +2,7 @@
 
 **Framework**: RealityKit  
 **Role**: Sample Code  
-**Download**: [CreatingAGameWithSceneUnderstanding.zip](https://docs-assets.developer.apple.com/published/2e427f3a5227/CreatingAGameWithSceneUnderstanding.zip)
+**Download**: [CreatingAGameWithSceneUnderstanding.zip](https://docs-assets.developer.apple.com/published/8667ec475d8e/CreatingAGameWithSceneUnderstanding.zip)
 
 Use systems and postprocessing effects to create a realistic underwater scene.
 

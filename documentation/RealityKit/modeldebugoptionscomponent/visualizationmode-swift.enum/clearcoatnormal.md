@@ -50,6 +50,8 @@ if let television = try? await ModelEntity(named: "tv_retro") {
   A mode that displays the surface bitangent vectors as a color.
 - [ModelDebugOptionsComponent.VisualizationMode.baseColor](./basecolor.md)
   A mode that displays the entity’s base color with no lighting or material properties applied.
+- [ModelDebugOptionsComponent.VisualizationMode.baseColorTexture](./basecolortexture.md)
+  Displays the entity’s base color texture for standard materials.
 - [ModelDebugOptionsComponent.VisualizationMode.textureCoordinates](./texturecoordinates.md)
   A mode that displays the texture coordinates as a color.
 - [ModelDebugOptionsComponent.VisualizationMode.finalColor](./finalcolor.md)
@@ -68,8 +70,6 @@ if let television = try? await ModelEntity(named: "tv_retro") {
   A mode that displays the emissive channel of a material as the surface color.
 - [ModelDebugOptionsComponent.VisualizationMode.clearcoat](./clearcoat.md)
   A mode that displays the clearcoat channel of a material as the surface color.
-- [ModelDebugOptionsComponent.VisualizationMode.clearcoatRoughness](./clearcoatroughness.md)
-  A mode that displays the clearcoat roughness channel of a material as the surface color.
 
 
 ---

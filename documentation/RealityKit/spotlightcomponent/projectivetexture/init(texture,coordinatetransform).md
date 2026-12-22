@@ -25,6 +25,8 @@ init(texture: TextureResource, coordinateTransform: SpotLightComponent.Projectiv
 ### Creating a projective texture
 - [init(texture: TextureResource, scale: SIMD2<Float>)](./init%28texture,scale%29.md)
   Creates a new instance with the specified texture and scale
+- [init(texture: TextureResource)](./init%28texture%29.md)
+  Creates a new instance with the specified texture
 
 
 ---

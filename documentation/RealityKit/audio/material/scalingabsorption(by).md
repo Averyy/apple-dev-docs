@@ -51,6 +51,10 @@ let thickCarpet: Audio.Material = .carpet.scalingAbsorption { frequency in
 ### Adjusting acoustic properties
 - [func scalingScattering(by: (Float) -> Float) -> Audio.Material](./scalingscattering%28by%29.md)
   Scale the scattering data by a frequency-dependent scalar value between -1 and 1.
+- [func absorption(Audio.Absorption) -> Audio.Material](./absorption%28_%29.md)
+  Creates a new audio material with the provided absorption data.
+- [func scattering(Audio.Scattering) -> Audio.Material](./scattering%28_%29.md)
+  Creates a new audio material with the provided scattering data.
 
 
 ---

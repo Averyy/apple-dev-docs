@@ -48,6 +48,20 @@ The table below provides detailed mappings of these weights to their respective 
 ### Creating a rig
 - [init(named: String, rootJoint: SkeletonResource.Joint) throws](./ikrig/init%28named,rootjoint%29.md)
   Creates an IK rig from a joint hierarchy.
+- [init(for: MeshResource.Skeleton) throws](./ikrig/init%28for%29.md)
+  Creates an inverse kinematics rig definition for the provided skeleton.
+### Configuring joints and constraints
+- [var joints: IKRig.JointCollection](./ikrig/joints.md)
+  A collection of all of the rig’s joint settings.
+- [var constraints: IKRig.ConstraintsCollection](./ikrig/constraints.md)
+  A collection of all of the rig’s constraint settings.
+### Tuning the solver
+- [var globalFkWeight: Float](./ikrig/globalfkweight.md)
+  The solver global weight for the forward kinematics demands.
+- [var globalLimitsWeight: Float](./ikrig/globallimitsweight.md)
+  The solver global weight for the joint rotation limits.
+- [var maxIterations: Int](./ikrig/maxiterations.md)
+  The maximum number of iterations the solver is allowed to do per frame.
 ### Structures
 - [struct Constraint](./ikrig/constraint.md)
   A definition of a rig constraint.
@@ -57,20 +71,6 @@ The table below provides detailed mappings of these weights to their respective 
   A definition of a rig joint and its IK solver settings.
 - [struct JointCollection](./ikrig/jointcollection.md)
   Ordered dictionary-like container with a fixed size.
-### Initializers
-- [init(for: MeshResource.Skeleton) throws](./ikrig/init%28for%29.md)
-  Creates an inverse kinematics rig definition for the provided skeleton.
-### Instance Properties
-- [var constraints: IKRig.ConstraintsCollection](./ikrig/constraints.md)
-  A collection of all of the rig’s constraint settings.
-- [var globalFkWeight: Float](./ikrig/globalfkweight.md)
-  The solver global weight for the forward kinematics demands.
-- [var globalLimitsWeight: Float](./ikrig/globallimitsweight.md)
-  The solver global weight for the joint rotation limits.
-- [var joints: IKRig.JointCollection](./ikrig/joints.md)
-  A collection of all of the rig’s joint settings.
-- [var maxIterations: Int](./ikrig/maxiterations.md)
-  The maximum number of iterations the solver is allowed to do per frame.
 
 ## See Also
 

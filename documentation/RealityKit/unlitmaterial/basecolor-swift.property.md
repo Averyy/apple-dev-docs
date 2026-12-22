@@ -24,6 +24,10 @@ var baseColor: MaterialColorParameter { get set }
 ### Configuring base color
 - [var color: UnlitMaterial.BaseColor](./color.md)
   The material’s base color.
+- [UnlitMaterial.BaseColor](./basecolor-swift.typealias.md)
+  The type used to represent base color.
+- [UnlitMaterial.Texture](./texture.md)
+  The type used to represent textures.
 
 
 ---

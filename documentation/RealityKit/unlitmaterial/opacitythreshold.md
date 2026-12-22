@@ -31,6 +31,8 @@ When `opacityThreshold` is set, RealityKit discards pixels with opacity values l
 ### Controlling opacity
 - [var blending: UnlitMaterial.Blending](./blending-swift.property.md)
   The transparency options for the material.
+- [UnlitMaterial.Blending](./blending-swift.typealias.md)
+  The type used to represent opacity information.
 
 
 ---

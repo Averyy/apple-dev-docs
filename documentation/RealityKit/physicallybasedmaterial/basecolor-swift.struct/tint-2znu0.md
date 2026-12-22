@@ -17,6 +17,11 @@
 var tint: UIColor { get set }
 ```
 
+## See Also
+
+### Accessing the tint color
+- [var tint: NSColor](./tint-6heih.md)
+
 
 ---
 

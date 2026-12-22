@@ -150,6 +150,7 @@ The table below details the **query request fields**:
 | `filters` | array | Filter field conditions. If the request has no filters, the API returns all non-deleted entities within the current ad account scope. It returns deleted entities only when the filters specify them. |
 | `sorting` | array | Sort entities in ascending or descending order. The default behavior is to sort by ID, ascending. |
 | `pagination` | pagination | Controls pagination settings for results using offset and size. |
+| `fields` | array | Names of the response object properties to return in each row. Valid names depend on the endpoint, and an unknown name returns a 400 error. If omitted, null, or empty, all properties are returned. Some properties are returned by default, whether or not they are listed. |
 
 The table below details the **filters objects**:
 
@@ -179,7 +180,7 @@ The table below details the **request pagination objects**:
 
 The following objects support querying:
 
-- [`QueryRequest`](./queryrequest.md): Drives the query. Contains optional filters, sorting, and pagination.
+- [`QueryRequest`](./queryrequest.md): Drives the query. Contains optional filters, sorting, pagination, and fields.
 - [`QueryFilter`](./queryfilter.md): A single filter condition. Contains field, operator (see QueryFilterOperator), value, and optional ignoreCase flag.
 - [`QueryFilterOperator`](./queryfilteroperator.md): The comparison operators supported in query filters.
 - [`QuerySort`](./querysort.md): Defines the sort order for a single field. Contains the field and order (see `QuerySortOrder`).

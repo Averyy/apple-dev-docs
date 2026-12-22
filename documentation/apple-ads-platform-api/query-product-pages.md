@@ -23,8 +23,13 @@ See [`QueryFilterOperator`](./queryfilteroperator.md) for the full set of suppor
 
 | Field | Type | Operators | Sortable | Description |
 | --- | --- | --- | --- | --- |
-| `adamId` | integer | `EQUALS` |  | Filter to all product pages for a specific app. |
-| `state` | string | `EQUALS` |  | Filter by page state: `VISIBLE` or `HIDDEN`. |
+| `adamId` | integer | `EQUALS`, `NOT_EQUALS`, `IN`, `GREATER_THAN`, `GREATER_THAN_OR_EQUAL_TO`, `LESS_THAN`, `LESS_THAN_OR_EQUAL_TO` | Yes | Filter to all product pages for a specific app. |
+| `state` | string | `EQUALS`, `NOT_EQUALS`, `IN` | Yes | Filter by page state: `VISIBLE` or `HIDDEN`. |
+| `name` | string | `EQUALS`, `NOT_EQUALS`, `IN`, `LIKE`, `STARTS_WITH`, `ENDS_WITH` | Yes | Filter by product page name. |
+| `id` | string | `EQUALS`, `NOT_EQUALS`, `IN` | Yes | Filter by product page ID. |
+| `creationTime` | datetime | `EQUALS`, `NOT_EQUALS`, `IN`, `GREATER_THAN`, `GREATER_THAN_OR_EQUAL_TO`, `LESS_THAN`, `LESS_THAN_OR_EQUAL_TO` | Yes | Filter by creation time. |
+| `modificationTime` | datetime | `EQUALS`, `NOT_EQUALS`, `IN`, `GREATER_THAN`, `GREATER_THAN_OR_EQUAL_TO`, `LESS_THAN`, `LESS_THAN_OR_EQUAL_TO` | Yes | Filter by last modification time. |
+| `deepLink` | string | `EQUALS`, `NOT_EQUALS`, `IN`, `LIKE`, `STARTS_WITH`, `ENDS_WITH` | No | Filter by the product page deep link. |
 
 The request body is a [`QueryRequest`](./queryrequest.md) composed of [`QueryFilter`](./queryfilter.md) conditions and [`QuerySort`](./querysort.md) directives ([`QuerySortOrder`](./querysortorder.md)), controlled by [`QueryPagination`](./querypagination.md).
 

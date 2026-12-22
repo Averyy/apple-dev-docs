@@ -40,10 +40,12 @@ Asynchronously generates an environment resource from an equirectangular image.
 ### Loading the resource
 - [convenience init(named: String, in: Bundle?) async throws](./init%28named,in%29.md)
   Asynchronously loads an environment resource from a bundle.
+- [convenience init(equirectangular: CGImage, withName: String?) throws](./init%28equirectangular,withname%29-8ctgr.md)
+  Synchronously creates an environment resource from an equirectangular image.
 - [convenience init(cube: TextureResource, options: EnvironmentResource.CreateOptions) async throws](./init%28cube,options%29-9j9rn.md)
   Asynchronously creates an environment resource from a cube texture.
-- [convenience init(cube: TextureResource, options: EnvironmentResource.CreateOptions) async throws](./init%28cube,options%29-9j9rn.md)
-  Asynchronously creates an environment resource from a cube texture.
+- [convenience init(cube: TextureResource, options: EnvironmentResource.CreateOptions) throws](./init%28cube,options%29-5e5gr.md)
+  Synchronously generates an environment resource from a cube texture resource.
 - [static func load(named: String, in: Bundle?) throws -> EnvironmentResource](./load%28named,in%29.md)
   Synchronously loads an environment resource from a bundle.
 

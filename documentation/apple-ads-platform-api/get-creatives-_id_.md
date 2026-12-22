@@ -64,8 +64,12 @@ GET /v1/creatives/666777888
      "status": "ELIGIBLE",
      "allowedGroups": [
        {
-         "supplyPlacement": ["APPSTORE_SEARCH_RESULTS"],
-         "countryOrRegion": ["US"]
+         "supplyPlacement": [
+           "APPSTORE_SEARCH_RESULTS"
+         ],
+         "countryOrRegion": [
+           "US"
+         ]
        }
      ],
      "blockedGroups": []
@@ -119,7 +123,10 @@ GET /v1/creatives/666777889
      "status": "ELIGIBLE",
      "allowedGroups": [
        {
-         "supplyPlacement": ["MAPS_SEARCH_RESULTS", "MAPS_SEARCH_HOME"]
+         "supplyPlacement": [
+           "MAPS_SEARCH_RESULTS",
+           "MAPS_SEARCH_HOME"
+         ]
        }
      ],
      "blockedGroups": []

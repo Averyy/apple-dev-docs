@@ -44,7 +44,9 @@ Reasons here can originate from the ad account’s own payment method or cascade
 
 ```json
 {
-  "systemStatusReasons": ["PAYMENT_DECLINED"]
+  "systemStatusReasons": [
+    "PAYMENT_DECLINED"
+  ]
 }
 ```
 

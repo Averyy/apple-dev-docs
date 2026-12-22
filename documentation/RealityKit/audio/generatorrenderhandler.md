@@ -28,6 +28,12 @@ The audio format is `Float32` with a sample rate of `48000`.
 
 > **Note**: As of Swift 6, you should mark your handler as @Sendable to ensure no actor isolation is inferred and that any captured values are safe to use from a realtime audio concurrency domain.
 
+## See Also
+
+### Measuring and generating audio
+- [typealias Decibel](./decibel.md)
+  The unit for measuring intensity of sound on a logarithmic scale.
+
 
 ---
 

@@ -29,6 +29,12 @@ init(descriptor: LowLevelTexture.Descriptor) throws
 
 - `descriptor`: An object that defines the structure of the low-level texture.
 
+## See Also
+
+### Creating a texture
+- [convenience init(deviceResource: LowLevelDeviceResource, using: (any MTLCommandBuffer)?) throws](./init%28deviceresource,using%29.md)
+  Creates a low-level texture from an existing [`LowLevelDeviceResource`](../lowleveldeviceresource.md) created and managed by the application.
+
 
 ---
 

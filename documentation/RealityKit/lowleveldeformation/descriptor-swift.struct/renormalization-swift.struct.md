@@ -28,7 +28,7 @@ struct Renormalization
 ### Accessing adjacency data
 - [var adjacenciesCount: Int](./renormalization-swift.struct/adjacenciescount.md)
   The total number of triangle-adjacency entries across all vertices.
-### Instance Properties
+### Accessing index data
 - [var indexCount: Int](./renormalization-swift.struct/indexcount.md)
   The number of indices in the triangle index buffer.
 

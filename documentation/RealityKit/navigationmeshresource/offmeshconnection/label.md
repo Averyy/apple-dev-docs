@@ -20,6 +20,12 @@ The label on the connection for other systems to know what type of movement shou
 var label: String
 ```
 
+## See Also
+
+### Configuring the connection
+- [var radius: Float](./radius.md)
+  The distance to the connection that counts as being close enough to use it.
+
 
 ---
 

@@ -20,6 +20,12 @@ Creates a set of render layers from a sequence.
 init<S>(_ sequence: S) where S : Sequence, S.Element == RenderLayer
 ```
 
+## See Also
+
+### Creating a set
+- [init()](./init%28%29.md)
+  Creates an empty set of render layers.
+
 
 ---
 

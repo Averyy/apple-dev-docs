@@ -26,6 +26,12 @@ convenience init(deviceResource: LowLevelDeviceResource, using commandBuffer: (a
 - `deviceResource`: The underlying texture this object should refer to.
 - `commandBuffer`: The [`MTLCommandBuffer`](../../Metal/mtlcommandbuffer.md) you intend to use for texture modifications. RealityKit waits for the command buffer to complete before utilizing the texture for rendering.
 
+## See Also
+
+### Creating a texture
+- [init(descriptor: LowLevelTexture.Descriptor) throws](./init%28descriptor%29.md)
+  Creates a low-level texture from a descriptor.
+
 
 ---
 

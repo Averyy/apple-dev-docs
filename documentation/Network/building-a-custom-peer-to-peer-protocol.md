@@ -2,7 +2,7 @@
 
 **Framework**: Network  
 **Role**: Sample Code  
-**Download**: [BuildingACustomPeerToPeerProtocol.zip](https://docs-assets.developer.apple.com/published/b9d884834905/BuildingACustomPeerToPeerProtocol.zip)
+**Download**: [BuildingACustomPeerToPeerProtocol.zip](https://docs-assets.developer.apple.com/published/63b8f8c55001/BuildingACustomPeerToPeerProtocol.zip)
 
 Use networking frameworks to create a custom protocol for playing a game across iOS, iPadOS, watchOS, and tvOS devices.
 
@@ -12,7 +12,7 @@ Use networking frameworks to create a custom protocol for playing a game across 
 - Mac Catalyst 16.0+
 - tvOS 16.0+
 - watchOS 9.0+
-- Xcode 15.0+
+- Xcode 27.0+
 
 ## Overview
 

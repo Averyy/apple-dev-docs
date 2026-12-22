@@ -25,14 +25,13 @@ enum MaterialColorParameter
 ### Selecting color parameters
 - [MaterialColorParameter.color(_:)](./materialcolorparameter/color%28_%29-7gx04.md)
   A color value in macOS.
+- [MaterialColorParameter.color(_:)](./materialcolorparameter/color%28_%29-49aw0.md)
+  A color value in macOS.
 - [MaterialColorParameter.texture(_:)](./materialcolorparameter/texture%28_%29.md)
   A texture resource.
 ### Operators
 - [static func == (MaterialColorParameter, MaterialColorParameter) -> Bool](./materialcolorparameter/eqeq%28_,_%29.md)
   Indicates whether two color parameters are equal.
-### Enumeration Cases
-- [MaterialColorParameter.color(_:)](./materialcolorparameter/color%28_%29-49aw0.md)
-  A color value in macOS.
 ### Instance Methods
 - [func hash(into: inout Hasher)](./materialcolorparameter/hash%28into%29.md)
   Hashes the essential components of the color parameter by feeding them into the given hash function.

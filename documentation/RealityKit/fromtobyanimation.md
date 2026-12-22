@@ -49,6 +49,8 @@ The default source value is the base value of the of animated property. If multi
   Creates an animation that interpolates between two values for a property of the target entity.
 - [init(jointNames: [String], name: String, isScaleAnimated: Bool, isRotationAnimated: Bool, isTranslationAnimated: Bool, from: Value?, to: Value?, by: Value?, duration: TimeInterval, timing: AnimationTimingFunction, isAdditive: Bool, bindTarget: BindTarget?, blendLayer: Int32, repeatMode: AnimationRepeatMode, fillMode: AnimationFillMode, trimStart: TimeInterval?, trimEnd: TimeInterval?, trimDuration: TimeInterval?, offset: TimeInterval, delay: TimeInterval, speed: Float)](./fromtobyanimation/init%28jointnames,name,isscaleanimated,isrotationanimated,istranslationanimated,from,to,by,duration,timing,isadditive,bindtarget,blendlayer,repeatmode,fillmode,trimstart,trimend,trimduration,offset,delay,speed%29.md)
   Creates an animation that interpolates between two configurations of the given joints.
+- [init(weightNames: [String], name: String, from: Value?, to: Value?, by: Value?, duration: TimeInterval, timing: AnimationTimingFunction, isAdditive: Bool, bindTarget: BindTarget?, blendLayer: Int32, repeatMode: AnimationRepeatMode, fillMode: AnimationFillMode, trimStart: TimeInterval?, trimEnd: TimeInterval?, trimDuration: TimeInterval?, offset: TimeInterval, delay: TimeInterval, speed: Float)](./fromtobyanimation/init%28weightnames,name,from,to,by,duration,timing,isadditive,bindtarget,blendlayer,repeatmode,fillmode,trimstart,trimend,trimduration,offset,delay,speed%29.md)
+  Creates an animation that blends between a configuration of blend targets.
 ### Configuring the animation
 - [var name: String](./fromtobyanimation/name.md)
   A textual name for the animation.
@@ -58,6 +60,8 @@ The default source value is the base value of the of animated property. If multi
   The order in which the framework composites the animation.
 - [var jointNames: [String]](./fromtobyanimation/jointnames.md)
   Joint names that define the joints in the skeletal pose.
+- [var weightNames: [String]](./fromtobyanimation/weightnames.md)
+  Weight names that define the weights for the blend shape.
 - [var isScaleAnimated: Bool](./fromtobyanimation/isscaleanimated.md)
   A Boolean value that indicates whether that animation interpolates changes to the target’s size.
 - [var isRotationAnimated: Bool](./fromtobyanimation/isrotationanimated.md)
@@ -75,6 +79,7 @@ The default source value is the base value of the of animated property. If multi
 - [var fromValue: SIMD2<Float>?](./fromtobyanimation/fromvalue-5kx2b.md)
 - [var fromValue: SIMD3<Float>?](./fromtobyanimation/fromvalue-6msd.md)
 - [var fromValue: SIMD4<Float>?](./fromtobyanimation/fromvalue-5ckq7.md)
+- [var fromValue: BlendShapeWeights?](./fromtobyanimation/fromvalue-66cs6.md)
 ### Defining an incremental value
 - [var byValue: JointTransforms?](./fromtobyanimation/byvalue-9zcwv.md)
 - [var byValue: Transform?](./fromtobyanimation/byvalue-5fewc.md)
@@ -84,6 +89,7 @@ The default source value is the base value of the of animated property. If multi
 - [var byValue: SIMD2<Float>?](./fromtobyanimation/byvalue-1pq4.md)
 - [var byValue: SIMD3<Float>?](./fromtobyanimation/byvalue-3bp3q.md)
 - [var byValue: SIMD4<Float>?](./fromtobyanimation/byvalue-7zwq3.md)
+- [var byValue: BlendShapeWeights?](./fromtobyanimation/byvalue-2m18u.md)
 ### Defining an end value
 - [var toValue: JointTransforms?](./fromtobyanimation/tovalue-50qb4.md)
 - [var toValue: Transform?](./fromtobyanimation/tovalue-8jzdy.md)
@@ -93,6 +99,7 @@ The default source value is the base value of the of animated property. If multi
 - [var toValue: SIMD2<Float>?](./fromtobyanimation/tovalue-6a1uy.md)
 - [var toValue: SIMD3<Float>?](./fromtobyanimation/tovalue-813jk.md)
 - [var toValue: SIMD4<Float>?](./fromtobyanimation/tovalue-5ki8u.md)
+- [var toValue: BlendShapeWeights?](./fromtobyanimation/tovalue-5zgql.md)
 ### Timing the animation
 - [var speed: Float](./fromtobyanimation/speed.md)
   A factor that increases or decreases the animation’s rate of playback.
@@ -115,15 +122,6 @@ The default source value is the base value of the of animated property. If multi
   An option that determines how the animation repeats.
 - [var fillMode: AnimationFillMode](./fromtobyanimation/fillmode.md)
   An option that determines which data displays outside of the normal duration.
-### Initializers
-- [init(weightNames: [String], name: String, from: Value?, to: Value?, by: Value?, duration: TimeInterval, timing: AnimationTimingFunction, isAdditive: Bool, bindTarget: BindTarget?, blendLayer: Int32, repeatMode: AnimationRepeatMode, fillMode: AnimationFillMode, trimStart: TimeInterval?, trimEnd: TimeInterval?, trimDuration: TimeInterval?, offset: TimeInterval, delay: TimeInterval, speed: Float)](./fromtobyanimation/init%28weightnames,name,from,to,by,duration,timing,isadditive,bindtarget,blendlayer,repeatmode,fillmode,trimstart,trimend,trimduration,offset,delay,speed%29.md)
-  Creates an animation that blends between a configuration of blend targets.
-### Instance Properties
-- [var byValue: BlendShapeWeights?](./fromtobyanimation/byvalue-2m18u.md)
-- [var fromValue: BlendShapeWeights?](./fromtobyanimation/fromvalue-66cs6.md)
-- [var toValue: BlendShapeWeights?](./fromtobyanimation/tovalue-5zgql.md)
-- [var weightNames: [String]](./fromtobyanimation/weightnames.md)
-  Weight names that define the weights for the blend shape.
 
 ## Relationships
 

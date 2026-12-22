@@ -59,30 +59,31 @@ For example, a red `SimpleMaterial` that is not metallic, and one that is metall
   The type used to represent base color.
 - [var tintColor: NSColor](./simplematerial/tintcolor-6v03h.md)
   A tint color applied to the base color in macOS.
+- [var tintColor: UIColor](./simplematerial/tintcolor-74a0x.md)
+  A tint color applied to the base color in macOS.
 - [SimpleMaterial.Texture](./simplematerial/texture.md)
   The type used to represent textures.
 - [var metallic: MaterialScalarParameter](./simplematerial/metallic.md)
   A value that you set to control whether the material has a metallic look.
 - [var roughness: MaterialScalarParameter](./simplematerial/roughness.md)
   The roughness of the material.
+### Culling unnecessary polygons
+- [var faceCulling: SimpleMaterial.FaceCulling](./simplematerial/faceculling-swift.property.md)
+  A process in which the system specifies polygons to remove before rendering a mesh using this material.
+- [SimpleMaterial.FaceCulling](./simplematerial/faceculling-swift.typealias.md)
+  An alias for the cull mode object that’s appropriate for this material class.
+### Setting depth testing properties
+- [var readsDepth: Bool](./simplematerial/readsdepth.md)
+  A boolean value that determines whether this material performs the depth test by reading RealityKit’s depth buffer.
+- [var writesDepth: Bool](./simplematerial/writesdepth.md)
+  A boolean value that determines whether this material writes its depth into RealityKit’s depth buffer.
+### Rasterizing triangles
+- [var triangleFillMode: SimpleMaterial.TriangleFillMode](./simplematerial/trianglefillmode-swift.property.md)
+  The object that controls how RealityKit draws triangles.
+- [SimpleMaterial.TriangleFillMode](./simplematerial/trianglefillmode-swift.typealias.md)
 ### Initializers
 - [init(color:roughness:isMetallic:)](./simplematerial/init%28color,roughness,ismetallic%29.md)
   Creates a simple material with specific characteristics in macOS.
-### Instance Properties
-- [var faceCulling: SimpleMaterial.FaceCulling](./simplematerial/faceculling-swift.property.md)
-  A process in which the system specifies polygons to remove before rendering a mesh using this material.
-- [var readsDepth: Bool](./simplematerial/readsdepth.md)
-  A boolean value that determines whether this material performs the depth test by reading RealityKit’s depth buffer.
-- [var tintColor: UIColor](./simplematerial/tintcolor-74a0x.md)
-  A tint color applied to the base color in macOS.
-- [var triangleFillMode: SimpleMaterial.TriangleFillMode](./simplematerial/trianglefillmode-swift.property.md)
-  The object that controls how RealityKit draws triangles.
-- [var writesDepth: Bool](./simplematerial/writesdepth.md)
-  A boolean value that determines whether this material writes its depth into RealityKit’s depth buffer.
-### Type Aliases
-- [SimpleMaterial.FaceCulling](./simplematerial/faceculling-swift.typealias.md)
-  An alias for the cull mode object that’s appropriate for this material class.
-- [SimpleMaterial.TriangleFillMode](./simplematerial/trianglefillmode-swift.typealias.md)
 
 ## Relationships
 

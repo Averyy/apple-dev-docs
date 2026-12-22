@@ -45,7 +45,9 @@ These codes span approval, creative, and product page conditions that the platfo
 
 ```json
 {
-  "systemStatusReasons": ["AD_APPROVAL_PENDING"]
+  "systemStatusReasons": [
+    "AD_APPROVAL_PENDING"
+  ]
 }
 ```
 

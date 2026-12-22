@@ -64,42 +64,21 @@ For more information on creating custom materials and writing shader functions, 
   The degree to which an entity’s clear, shiny coating scatters light to create soft highlights.
 - [var clearcoatNormal: CustomMaterial.ClearcoatNormal](./custommaterial/clearcoatnormal-swift.property.md)
   Waviness and imperfections for the top clearcoat.
-### Controlling opacity
-- [var opacityThreshold: Float?](./custommaterial/opacitythreshold.md)
-  The minimum opacity value to treat as fully opaque.
-- [var blending: CustomMaterial.Blending](./custommaterial/blending-swift.property.md)
-  The transparency of an entity.
-### Setting shader properties
-- [var program: CustomMaterial.Program](./custommaterial/program-swift.property.md)
-- [var custom: CustomMaterial.Custom](./custommaterial/custom-swift.property.md)
-  User-defined properties for the material’s shader functions.
-- [var lightingModel: CustomMaterial.LightingModel](./custommaterial/lightingmodel-swift.property.md)
-  The lighting model that the material uses.
-- [func withMutableUniforms<UniformsType>(ofType: UniformsType.Type, (inout UniformsType, inout CustomMaterial.ResourceStorage<UniformsType>) -> Void)](./custommaterial/withmutableuniforms%28oftype,_%29.md)
-  Calls the given closure with an inout reference to the underlying storage bound to the custom uniforms argument of a surface shader and geometry modifier.
-- [func withMutableUniforms<UniformsType>(ofType: UniformsType.Type, stage: CustomShaderStage, (inout UniformsType, inout CustomMaterial.ResourceStorage<UniformsType>) -> Void)](./custommaterial/withmutableuniforms%28oftype,stage,_%29.md)
-  Calls the given closure with an inout reference to the underlying storage bound to the custom uniforms argument of a surface shader or geometry modifier.
-### Modifying texture coordinates
-- [var textureCoordinateTransform: CustomMaterial.TextureCoordinateTransform](./custommaterial/texturecoordinatetransform-swift.property.md)
-  A two-dimensional transformation RealityKit applies to the entity’s primary texture coordinates.
-- [var secondaryTextureCoordinateTransform: CustomMaterial.TextureCoordinateTransform](./custommaterial/secondarytexturecoordinatetransform.md)
-  A two-dimensional transformation RealityKit applies to the entity’s secondary texture coordinates.
-### Culling unnecessary polygons
-- [var faceCulling: CustomMaterial.FaceCulling](./custommaterial/faceculling-swift.property.md)
-  A process in which the system specifies polygons to remove before rendering a mesh using this material.
-### Setting depth testing properties
-- [var readsDepth: Bool](./custommaterial/readsdepth.md)
-  A boolean value that determines whether this material performs the depth test by reading RealityKit’s depth buffer.
-- [var writesDepth: Bool](./custommaterial/writesdepth.md)
-  A boolean value that determines whether this material writes its depth into RealityKit’s depth buffer.
-### Classes
-- [CustomMaterial.Program](./custommaterial/program-swift.class.md)
-  An object that represents the backing shader compilation required for custom materials.
-### Structures
-- [CustomMaterial.AmbientOcclusion](./custommaterial/ambientocclusion-swift.struct.md)
-  An object that defines an entity’s exposure to ambient light.
+### Describing material properties
 - [CustomMaterial.BaseColor](./custommaterial/basecolor-swift.struct.md)
   An object that defines an entity’s base color.
+- [CustomMaterial.Roughness](./custommaterial/roughness-swift.struct.md)
+  An object that defines how the surface of an entity scatters the light it reflects.
+- [CustomMaterial.Metallic](./custommaterial/metallic-swift.struct.md)
+  An object that defines an entity’s reflectiveness.
+- [CustomMaterial.Normal](./custommaterial/normal-swift.struct.md)
+  An object that stores fine surface details for an entity in an image texture.
+- [CustomMaterial.EmissiveColor](./custommaterial/emissivecolor-swift.struct.md)
+  An object that defines the color of the light an entity emits.
+- [CustomMaterial.AmbientOcclusion](./custommaterial/ambientocclusion-swift.struct.md)
+  An object that defines an entity’s exposure to ambient light.
+- [CustomMaterial.Specular](./custommaterial/specular-swift.struct.md)
+  An object that defines the specular highlights of an entity.
 - [CustomMaterial.Clearcoat](./custommaterial/clearcoat-swift.struct.md)
   An object that defines the intensity of an entity’s clear, shiny coating.
 - [CustomMaterial.ClearcoatNormal](./custommaterial/clearcoatnormal-swift.struct.md)
@@ -110,43 +89,60 @@ For more information on creating custom materials and writing shader functions, 
   An object that defines the custom properties for the material.
 - [CustomMaterial.CustomMaterialTexture](./custommaterial/custommaterialtexture.md)
   A texture object that you use to create custom materials.
-- [CustomMaterial.EmissiveColor](./custommaterial/emissivecolor-swift.struct.md)
-  An object that defines the color of the light an entity emits.
-- [CustomMaterial.GeometryModifier](./custommaterial/geometrymodifier.md)
-  The custom material’s optional shader function that can manipulate an entity’s vertex data.
-- [CustomMaterial.Metallic](./custommaterial/metallic-swift.struct.md)
-  An object that defines an entity’s reflectiveness.
-- [CustomMaterial.Normal](./custommaterial/normal-swift.struct.md)
-  An object that stores fine surface details for an entity in an image texture.
-- [CustomMaterial.Opacity](./custommaterial/opacity.md)
-  An object that defines the transparency options for a custom material.
-- [CustomMaterial.ResourceStorage](./custommaterial/resourcestorage.md)
-  A container for resources that will be encoded into a CustomMaterial’s custom uniforms argument buffer.
-- [CustomMaterial.Roughness](./custommaterial/roughness-swift.struct.md)
-  An object that defines how the surface of an entity scatters the light it reflects.
-- [CustomMaterial.Specular](./custommaterial/specular-swift.struct.md)
-  An object that defines the specular highlights of an entity.
-- [CustomMaterial.SurfaceShader](./custommaterial/surfaceshader.md)
-  The custom material’s surface shader function.
-### Instance Properties
-- [var triangleFillMode: CustomMaterial.TriangleFillMode](./custommaterial/trianglefillmode-swift.property.md)
-  The object that controls how RealityKit draws triangles.
-### Type Aliases
-- [CustomMaterial.FaceCulling](./custommaterial/faceculling-swift.typealias.md)
-  The type of object used to control the removal of polygons that aren’t visible to the user.
 - [CustomMaterial.Texture](./custommaterial/texture.md)
   The object type that custom materials use to hold texture properties.
-- [CustomMaterial.TextureCoordinateTransform](./custommaterial/texturecoordinatetransform-swift.typealias.md)
-  The object type that custom material use to hold UV texture coordinates.
-- [CustomMaterial.TriangleFillMode](./custommaterial/trianglefillmode-swift.typealias.md)
-### Type Properties
-- [static var supportsMutableUniformsResources: Bool](./custommaterial/supportsmutableuniformsresources.md)
-  Whether the current device supports resource storage within the WithMutableUniforms API.
-### Enumerations
+### Controlling opacity
+- [var opacityThreshold: Float?](./custommaterial/opacitythreshold.md)
+  The minimum opacity value to treat as fully opaque.
+- [var blending: CustomMaterial.Blending](./custommaterial/blending-swift.property.md)
+  The transparency of an entity.
 - [CustomMaterial.Blending](./custommaterial/blending-swift.enum.md)
   An object that specifies the transparency of an entity.
+- [CustomMaterial.Opacity](./custommaterial/opacity.md)
+  An object that defines the transparency options for a custom material.
+### Setting shader properties
+- [var program: CustomMaterial.Program](./custommaterial/program-swift.property.md)
+- [var custom: CustomMaterial.Custom](./custommaterial/custom-swift.property.md)
+  User-defined properties for the material’s shader functions.
+- [var lightingModel: CustomMaterial.LightingModel](./custommaterial/lightingmodel-swift.property.md)
+  The lighting model that the material uses.
+- [func withMutableUniforms<UniformsType>(ofType: UniformsType.Type, (inout UniformsType, inout CustomMaterial.ResourceStorage<UniformsType>) -> Void)](./custommaterial/withmutableuniforms%28oftype,_%29.md)
+  Calls the given closure with an inout reference to the underlying storage bound to the custom uniforms argument of a surface shader and geometry modifier.
+- [func withMutableUniforms<UniformsType>(ofType: UniformsType.Type, stage: CustomShaderStage, (inout UniformsType, inout CustomMaterial.ResourceStorage<UniformsType>) -> Void)](./custommaterial/withmutableuniforms%28oftype,stage,_%29.md)
+  Calls the given closure with an inout reference to the underlying storage bound to the custom uniforms argument of a surface shader or geometry modifier.
+- [CustomMaterial.Program](./custommaterial/program-swift.class.md)
+  An object that represents the backing shader compilation required for custom materials.
+- [CustomMaterial.GeometryModifier](./custommaterial/geometrymodifier.md)
+  The custom material’s optional shader function that can manipulate an entity’s vertex data.
+- [CustomMaterial.SurfaceShader](./custommaterial/surfaceshader.md)
+  The custom material’s surface shader function.
 - [CustomMaterial.LightingModel](./custommaterial/lightingmodel-swift.enum.md)
   An object that defines how the framework renders a custom material.
+- [CustomMaterial.ResourceStorage](./custommaterial/resourcestorage.md)
+  A container for resources that will be encoded into a CustomMaterial’s custom uniforms argument buffer.
+- [static var supportsMutableUniformsResources: Bool](./custommaterial/supportsmutableuniformsresources.md)
+  Whether the current device supports resource storage within the WithMutableUniforms API.
+### Modifying texture coordinates
+- [var textureCoordinateTransform: CustomMaterial.TextureCoordinateTransform](./custommaterial/texturecoordinatetransform-swift.property.md)
+  A two-dimensional transformation RealityKit applies to the entity’s primary texture coordinates.
+- [var secondaryTextureCoordinateTransform: CustomMaterial.TextureCoordinateTransform](./custommaterial/secondarytexturecoordinatetransform.md)
+  A two-dimensional transformation RealityKit applies to the entity’s secondary texture coordinates.
+- [CustomMaterial.TextureCoordinateTransform](./custommaterial/texturecoordinatetransform-swift.typealias.md)
+  The object type that custom material use to hold UV texture coordinates.
+### Culling unnecessary polygons
+- [var faceCulling: CustomMaterial.FaceCulling](./custommaterial/faceculling-swift.property.md)
+  A process in which the system specifies polygons to remove before rendering a mesh using this material.
+- [CustomMaterial.FaceCulling](./custommaterial/faceculling-swift.typealias.md)
+  The type of object used to control the removal of polygons that aren’t visible to the user.
+### Setting depth testing properties
+- [var readsDepth: Bool](./custommaterial/readsdepth.md)
+  A boolean value that determines whether this material performs the depth test by reading RealityKit’s depth buffer.
+- [var writesDepth: Bool](./custommaterial/writesdepth.md)
+  A boolean value that determines whether this material writes its depth into RealityKit’s depth buffer.
+### Rasterizing triangles
+- [var triangleFillMode: CustomMaterial.TriangleFillMode](./custommaterial/trianglefillmode-swift.property.md)
+  The object that controls how RealityKit draws triangles.
+- [CustomMaterial.TriangleFillMode](./custommaterial/trianglefillmode-swift.typealias.md)
 
 ## Relationships
 

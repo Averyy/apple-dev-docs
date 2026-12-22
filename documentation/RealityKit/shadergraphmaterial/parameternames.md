@@ -18,6 +18,15 @@
 var parameterNames: [String] { get }
 ```
 
+## See Also
+
+### Working with parameters
+- [func getParameter(handle: MaterialParameters.Handle) -> MaterialParameters.Value?](./getparameter%28handle%29.md)
+- [func getParameter(name: String) -> MaterialParameters.Value?](./getparameter%28name%29.md)
+- [func setParameter(handle: MaterialParameters.Handle, value: MaterialParameters.Value) throws](./setparameter%28handle,value%29.md)
+- [func setParameter(name: String, value: MaterialParameters.Value) throws](./setparameter%28name,value%29.md)
+- [static func parameterHandle(name: String) -> MaterialParameters.Handle](./parameterhandle%28name%29.md)
+
 
 ---
 

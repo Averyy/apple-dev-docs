@@ -47,13 +47,17 @@ struct Opacity
 
 ## See Also
 
-### Specifying opacity
-- [PhysicallyBasedMaterial.Blending.opaque](./blending-swift.enum/opaque.md)
-  An opaque surface.
-- [case transparent(opacity: PhysicallyBasedMaterial.Opacity)](./blending-swift.enum/transparent%28opacity%29.md)
-  A surface that’s transparent.
+### Configuring transparency and highlights
+- [var blending: PhysicallyBasedMaterial.Blending](./blending-swift.property.md)
+  The transparency of an entity.
+- [PhysicallyBasedMaterial.Blending](./blending-swift.enum.md)
+  The object that defines the transparency of an entity.
 - [var opacityThreshold: Float?](./opacitythreshold.md)
   A threshold below which RealityKit ignores opacity.
+- [PhysicallyBasedMaterial.SheenColor](./sheencolor.md)
+  An object that defines the color of an entity’s sheen.
+- [var sheen: PhysicallyBasedMaterial.SheenColor?](./sheen.md)
+  The intensity of an entity’s sheen.
 
 
 ---

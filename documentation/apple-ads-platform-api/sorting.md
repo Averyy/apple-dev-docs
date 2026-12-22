@@ -19,7 +19,7 @@ object Sorting
 
 The `Sorting` specifies a single sort condition for a reporting request.
 
-Multiple `Sorting` objects can be included in the `sorting` array of a reporting request to apply multi-level sorting: results are sorted by the first entry first, then by subsequent entries for ties. When you omit `sorting`, the API sorts results by entity `id` in ascending order by default.
+Multiple `Sorting` objects can be included in the `sorting` array of a reporting request to apply multi-level sorting: results are sorted by the first entry first, then by subsequent entries for ties. When you omit `sorting`, the API sorts results by `creationTime` in descending order by default.
 
 ### Example
 

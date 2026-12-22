@@ -32,6 +32,8 @@ The next time you call [`play()`](./play%28%29.md), playback starts at the begin
   Plays the audio resource.
 - [func pause()](./pause%28%29.md)
   Pauses playback of the audio resource while maintaining the position in the audio stream.
+- [func seek(to: Duration)](./seek%28to%29.md)
+  Sets the playback position to the specified time.
 - [var isPlaying: Bool](./isplaying.md)
   A Boolean value that indicates whether playback is currently active.
 

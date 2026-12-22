@@ -28,14 +28,25 @@ Check `AssetEligibility` before including an asset in a creative. You can’t us
   "status": "LIMITED",
   "blockedGroups": [
     {
-      "supplyPlacement": ["SEARCH_TAB"],
-      "countryOrRegion": ["CN"]
+      "supplyPlacement": [
+        "SEARCH_TAB"
+      ],
+      "countryOrRegion": [
+        "CN"
+      ]
     }
   ],
   "allowedGroups": [
     {
-      "supplyPlacement": ["SEARCH_TAB", "TODAY_TAB", "SEARCH_RESULTS"],
-      "countryOrRegion": ["US", "GB"]
+      "supplyPlacement": [
+        "SEARCH_TAB",
+        "TODAY_TAB",
+        "SEARCH_RESULTS"
+      ],
+      "countryOrRegion": [
+        "US",
+        "GB"
+      ]
     }
   ]
 }

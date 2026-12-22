@@ -25,15 +25,13 @@ struct CreateOptions
 ### Texture resource initializers
 - [init(semantic: TextureResource.Semantic?, mipmapsMode: TextureResource.MipmapsMode)](./createoptions/init%28semantic,mipmapsmode%29.md)
   Creates a texture creation options structure.
+- [init(semantic: TextureResource.Semantic?, compression: TextureResource.Compression, mipmapsMode: TextureResource.MipmapsMode)](./createoptions/init%28semantic,compression,mipmapsmode%29.md)
+  Creates a texture creation options structure.
 ### Texture resource creation options
 - [var mipmapsMode: TextureResource.MipmapsMode](./createoptions/mipmapsmode.md)
   Whether the texture resource automatically generates mipmaps.
 - [var semantic: TextureResource.Semantic?](./createoptions/semantic.md)
   The intended use of the texture.
-### Initializers
-- [init(semantic: TextureResource.Semantic?, compression: TextureResource.Compression, mipmapsMode: TextureResource.MipmapsMode)](./createoptions/init%28semantic,compression,mipmapsmode%29.md)
-  Creates a texture creation options structure.
-### Instance Properties
 - [var compression: TextureResource.Compression](./createoptions/compression.md)
 
 ## Relationships

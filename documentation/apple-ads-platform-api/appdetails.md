@@ -43,7 +43,9 @@ Use `deviceClasses` to verify that your campaign’s device-class targeting is c
     "DE",
     "JP",
     "AU"
-  ]
+  ],
+  "creationTime": "2026-07-16T23:16:45.774",
+  "modificationTime": "2026-11-18T05:11:00.560"
 }
 ```
 

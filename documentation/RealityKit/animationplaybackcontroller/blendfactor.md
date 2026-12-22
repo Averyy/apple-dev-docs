@@ -34,6 +34,8 @@ You can run multiple animations on the same property, for example, walking and j
   Resumes a paused animation.
 - [func stop()](./stop%28%29.md)
   Stops an animation.
+- [func stop(blendOutDuration: TimeInterval)](./stop%28blendoutduration%29.md)
+  Stops an animation with a fade-out time.
 - [var isPlaying: Bool](./isplaying.md)
   A Boolean value that indicates whether the animation plays.
 - [var isStopped: Bool](./isstopped.md)

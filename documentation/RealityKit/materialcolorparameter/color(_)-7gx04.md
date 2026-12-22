@@ -18,6 +18,8 @@ case color(NSColor)
 ## See Also
 
 ### Selecting color parameters
+- [MaterialColorParameter.color(_:)](./color%28_%29-49aw0.md)
+  A color value in macOS.
 - [MaterialColorParameter.texture(_:)](./texture%28_%29.md)
   A texture resource.
 

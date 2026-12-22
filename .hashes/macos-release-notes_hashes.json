@@ -522,9 +522,6 @@
     }
   },
   "metadata": {
-    "gone_links": [
-      "https://developer.apple.com/documentation/Xcode-Release-Notes/xcode-27_4-release-notes"
-    ],
     "render": {
       "version": 4
     },
@@ -534,6 +531,9 @@
       ],
       "https://developer.apple.com/tutorials/data/documentation/macos-release-notes/macos-14-release-notes.json": [
         "https://developer.apple.com/documentation/storekit/automaticproductplaceholdericon/4278999-producticonborder"
+      ],
+      "https://developer.apple.com/tutorials/data/documentation/macos-release-notes/macos-27_4-release-notes.json": [
+        "https://developer.apple.com/documentation/Xcode-Release-Notes/xcode-27_4-release-notes"
       ]
     },
     "total_pages": 130

@@ -34,6 +34,8 @@ This method has no effect on an animation that isn’t paused.
   Pauses the animation.
 - [func stop()](./stop%28%29.md)
   Stops an animation.
+- [func stop(blendOutDuration: TimeInterval)](./stop%28blendoutduration%29.md)
+  Stops an animation with a fade-out time.
 - [var isPlaying: Bool](./isplaying.md)
   A Boolean value that indicates whether the animation plays.
 - [var isStopped: Bool](./isstopped.md)

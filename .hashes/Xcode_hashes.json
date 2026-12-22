@@ -174,7 +174,7 @@
     },
     "https://developer.apple.com/documentation/xcode/autosizing-views-for-localization-in-ios": {
       "file_path": "documentation/Xcode/autosizing-views-for-localization-in-ios.md",
-      "hash": "0995ecf24840a1e2ecbce0904e6ec186c7fad726b5cf1c093bc276af58e041d5"
+      "hash": "baea723b01732283d53c5b788a0264851fafa1737870f7da4866016153630699"
     },
     "https://developer.apple.com/documentation/xcode/build-settings-reference": {
       "file_path": "documentation/Xcode/build-settings-reference.md",
@@ -466,7 +466,7 @@
     },
     "https://developer.apple.com/documentation/xcode/creating-custom-modelers-for-intelligent-instruments": {
       "file_path": "documentation/Xcode/creating-custom-modelers-for-intelligent-instruments.md",
-      "hash": "785950ee81f35573a2f042b757d75897ad0c221693c89a627c387a6334be07fe"
+      "hash": "4100866207004052ac43f839afcd1111209a9009b985f5d350dc1c21124422a3"
     },
     "https://developer.apple.com/documentation/xcode/creating-distribution-signed-code-for-the-mac": {
       "file_path": "documentation/Xcode/creating-distribution-signed-code-for-the-mac.md",
@@ -1070,7 +1070,7 @@
     },
     "https://developer.apple.com/documentation/xcode/previewing-localizations": {
       "file_path": "documentation/Xcode/previewing-localizations.md",
-      "hash": "9e4aea921217846f8c019a9cdeb405c35cc70bf42b7915ab1f016f7fa9ab7d94"
+      "hash": "3c345c597f5c6e0b9dd8bc34aec9187988758a362957bd7400dbc3dad0701d7c"
     },
     "https://developer.apple.com/documentation/xcode/projects-and-workspaces": {
       "file_path": "documentation/Xcode/projects-and-workspaces.md",
@@ -1346,7 +1346,7 @@
     },
     "https://developer.apple.com/documentation/xcode/understanding-and-improving-swiftui-performance": {
       "file_path": "documentation/Xcode/understanding-and-improving-swiftui-performance.md",
-      "hash": "be2ec55d9c59390cc636719c9a557dc7bb28255b9db57c6b177142cdc153fe74"
+      "hash": "e68c6182c875ccbbebd9c52150fab570fcbbcb8906f141db0bc9485678510e22"
     },
     "https://developer.apple.com/documentation/xcode/understanding-build-product-layout-changes": {
       "file_path": "documentation/Xcode/understanding-build-product-layout-changes.md",
@@ -1654,7 +1654,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/autosizing-views-for-localization-in-ios.json": {
       "file_path": "documentation/Xcode/autosizing-views-for-localization-in-ios.md",
-      "hash": "0995ecf24840a1e2ecbce0904e6ec186c7fad726b5cf1c093bc276af58e041d5"
+      "hash": "baea723b01732283d53c5b788a0264851fafa1737870f7da4866016153630699"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/build-settings-reference.json": {
       "file_path": "documentation/Xcode/build-settings-reference.md",
@@ -1946,7 +1946,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/creating-custom-modelers-for-intelligent-instruments.json": {
       "file_path": "documentation/Xcode/creating-custom-modelers-for-intelligent-instruments.md",
-      "hash": "785950ee81f35573a2f042b757d75897ad0c221693c89a627c387a6334be07fe"
+      "hash": "4100866207004052ac43f839afcd1111209a9009b985f5d350dc1c21124422a3"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/creating-distribution-signed-code-for-the-mac.json": {
       "file_path": "documentation/Xcode/creating-distribution-signed-code-for-the-mac.md",
@@ -2550,7 +2550,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/previewing-localizations.json": {
       "file_path": "documentation/Xcode/previewing-localizations.md",
-      "hash": "9e4aea921217846f8c019a9cdeb405c35cc70bf42b7915ab1f016f7fa9ab7d94"
+      "hash": "3c345c597f5c6e0b9dd8bc34aec9187988758a362957bd7400dbc3dad0701d7c"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/projects-and-workspaces.json": {
       "file_path": "documentation/Xcode/projects-and-workspaces.md",
@@ -2826,7 +2826,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/understanding-and-improving-swiftui-performance.json": {
       "file_path": "documentation/Xcode/understanding-and-improving-swiftui-performance.md",
-      "hash": "be2ec55d9c59390cc636719c9a557dc7bb28255b9db57c6b177142cdc153fe74"
+      "hash": "e68c6182c875ccbbebd9c52150fab570fcbbcb8906f141db0bc9485678510e22"
     },
     "https://developer.apple.com/tutorials/data/documentation/xcode/understanding-build-product-layout-changes.json": {
       "file_path": "documentation/Xcode/understanding-build-product-layout-changes.md",

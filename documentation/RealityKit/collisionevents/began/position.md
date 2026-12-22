@@ -29,6 +29,12 @@ The point is an average calculated from the intersecting shapes. It’s specifie
 ### Characterizing the collision
 - [let impulse: Float](./impulse.md)
   The total impulse in this collision pair obtained by adding up all the individual impulses applied at each contact point.
+- [var contacts: [Contact]](./contacts.md)
+  All contacts between the collision pair. Empty if all contact information is not requested.
+- [var impulseDirection: SIMD3<Float>](./impulsedirection.md)
+  The direction of the total impulse in scene coordinate space.
+- [var penetrationDistance: Float](./penetrationdistance.md)
+  The estimated distance of overlap between the two colliding entities in scene coordinate space.
 
 
 ---

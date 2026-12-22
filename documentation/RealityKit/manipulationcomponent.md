@@ -67,7 +67,7 @@ During a typical interaction, the system transitions through several stages, eac
   The dynamics controlling the object’s movement and behaviors during the interaction.
 - [var releaseBehavior: ManipulationComponent.ReleaseBehavior](./manipulationcomponent/releasebehavior-swift.property.md)
   The behavior to apply to the object’s transform when someone releases it.
-### Structures
+### Supporting types
 - [ManipulationComponent.AudioConfiguration](./manipulationcomponent/audioconfiguration-swift.struct.md)
   A configuration for audio playback during an interaction.
 - [ManipulationComponent.Dynamics](./manipulationcomponent/dynamics-swift.struct.md)

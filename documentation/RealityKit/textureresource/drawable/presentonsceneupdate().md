@@ -25,6 +25,16 @@ func presentOnSceneUpdate()
 
 Needs to be called after all commands in the command buffer have been executed (e.g. after `MTLCommandBuffer.waitUntilCompleted()`). When you call this method, the drawable will make the new texture content available to the renderer at the same time as all other entity component changes made during the same scene update.
 
+## See Also
+
+### Working with a drawable
+- [var drawableQueue: TextureResource.DrawableQueue](./drawablequeue.md)
+  The DrawableQueue that this Drawable is owned by
+- [var texture: any MTLTexture](./texture.md)
+  A Metal texture object that contains the drawable’s contents.
+- [func present()](./present%28%29.md)
+  Presents the updated texture to the renderer as soon as possible.
+
 
 ---
 

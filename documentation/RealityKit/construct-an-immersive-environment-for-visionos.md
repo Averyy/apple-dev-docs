@@ -82,9 +82,9 @@ The way you create the textures for your model entities can have a significant i
 To control the lighting of your scene, provide an image-based lighting (IBL) texture. For best results, use a 1024x512 pixel HDRI image saved as an `.exr` file. Load the image, then use it to create an `ImageBasedLightComponent` on the root node of your `RealityView`, as shown below:
 
 ```swift
-  if let resource = try? EnvironmentResource.generate(fromEquirectangular: myHDRImage) {}
+if let resource = try? await EnvironmentResource(equirectangular: myHDRImage) {
     rootNode.components.set(ImageBasedLightComponent(
-        environment: resource,
+        source: .single(resource),
         intensityExponent: overallIntensityExponent
     ))
 }

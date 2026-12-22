@@ -69,7 +69,9 @@ These reasons span budget, billing, app eligibility, and Sapin Law conditions, s
 
 ```json
 {
-  "systemStatusReasons": ["PROCESSING"]
+  "systemStatusReasons": [
+    "PROCESSING"
+  ]
 }
 ```
 

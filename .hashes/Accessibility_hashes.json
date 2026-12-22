@@ -1262,7 +1262,7 @@
     },
     "https://developer.apple.com/documentation/accessibility/delivering_an_exceptional_accessibility_experience": {
       "file_path": "documentation/Accessibility/delivering_an_exceptional_accessibility_experience.md",
-      "hash": "abf24560c8a90839fdfd1799c827056673bdb93de0f76ed04580c82d39496f5a"
+      "hash": "0b9b977839ab809ac4b31e4cb80d66d6796d16cd49fe1934146ff14d5880a7f9"
     },
     "https://developer.apple.com/documentation/accessibility/enhancing-the-accessibility-of-your-swiftui-app": {
       "file_path": "documentation/Accessibility/enhancing-the-accessibility-of-your-swiftui-app.md",
@@ -1338,7 +1338,7 @@
     },
     "https://developer.apple.com/documentation/accessibility/wwdc21_challenge_speech_synthesizer_simulator": {
       "file_path": "documentation/Accessibility/wwdc21_challenge_speech_synthesizer_simulator.md",
-      "hash": "55c79be37a7254f773e4638f9c410e1cd1c602170e61fc57ab1e2090c48f9803"
+      "hash": "81b3b5db4458b0627c27a8034aa51bb22f3f823262ce438b5c19bb1f4e9e61ab"
     },
     "https://developer.apple.com/documentation/accessibility/wwdc21_challenge_voiceover_maze": {
       "file_path": "documentation/Accessibility/wwdc21_challenge_voiceover_maze.md",
@@ -2610,7 +2610,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/accessibility/delivering_an_exceptional_accessibility_experience.json": {
       "file_path": "documentation/Accessibility/delivering_an_exceptional_accessibility_experience.md",
-      "hash": "abf24560c8a90839fdfd1799c827056673bdb93de0f76ed04580c82d39496f5a"
+      "hash": "0b9b977839ab809ac4b31e4cb80d66d6796d16cd49fe1934146ff14d5880a7f9"
     },
     "https://developer.apple.com/tutorials/data/documentation/accessibility/enhancing-the-accessibility-of-your-swiftui-app.json": {
       "file_path": "documentation/Accessibility/enhancing-the-accessibility-of-your-swiftui-app.md",
@@ -2686,7 +2686,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/accessibility/wwdc21_challenge_speech_synthesizer_simulator.json": {
       "file_path": "documentation/Accessibility/wwdc21_challenge_speech_synthesizer_simulator.md",
-      "hash": "55c79be37a7254f773e4638f9c410e1cd1c602170e61fc57ab1e2090c48f9803"
+      "hash": "81b3b5db4458b0627c27a8034aa51bb22f3f823262ce438b5c19bb1f4e9e61ab"
     },
     "https://developer.apple.com/tutorials/data/documentation/accessibility/wwdc21_challenge_voiceover_maze.json": {
       "file_path": "documentation/Accessibility/wwdc21_challenge_voiceover_maze.md",

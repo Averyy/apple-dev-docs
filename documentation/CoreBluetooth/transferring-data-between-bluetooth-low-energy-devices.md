@@ -2,15 +2,15 @@
 
 **Framework**: Core Bluetooth  
 **Role**: Sample Code  
-**Download**: [TransferringDataBetweenBluetoothLowEnergyDevices.zip](https://docs-assets.developer.apple.com/published/68b84653b34e/TransferringDataBetweenBluetoothLowEnergyDevices.zip)
+**Download**: [TransferringDataBetweenBluetoothLowEnergyDevices.zip](https://docs-assets.developer.apple.com/published/f48555aab7f3/TransferringDataBetweenBluetoothLowEnergyDevices.zip)
 
 Create a Bluetooth low energy central and peripheral device, and allow them to discover each other and exchange data.
 
 **Availability**:
-- iOS 12.0+
-- iPadOS 12.0+
-- Mac Catalyst 12.0+
-- Xcode 11.1+
+- iOS 17.0+
+- iPadOS 17.0+
+- Mac Catalyst 17.0+
+- Xcode 27.0+
 
 ## Overview
 

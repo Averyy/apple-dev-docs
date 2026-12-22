@@ -20,6 +20,14 @@ The byte offset into `buffer` at which this slice begins.
 var offset: Int { get }
 ```
 
+## See Also
+
+### Accessing the buffer region
+- [var buffer: LowLevelBufferResource](./buffer.md)
+  The buffer this slice references.
+- [var size: Int](./size.md)
+  The size of this slice, in bytes.
+
 
 ---
 

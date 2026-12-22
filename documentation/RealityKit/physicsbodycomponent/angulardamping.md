@@ -24,6 +24,12 @@ var angularDamping: Float { get set }
 
 > ❗ **Important**: Use a non-negative value for angular damping.
 
+## See Also
+
+### Damping motion
+- [var linearDamping: Float](./lineardamping.md)
+  The value that controls how fast a dynamic rigid body’s translation motion approaches the zero rest state.
+
 
 ---
 

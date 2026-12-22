@@ -31,12 +31,11 @@ struct QualityMode
 ### Choosing a quality level
 - [static var low: SpotLightComponent.Shadow.QualityMode](./qualitymode/low.md)
 - [static var medium: SpotLightComponent.Shadow.QualityMode](./qualitymode/medium.md)
+- [static var high: SpotLightComponent.Shadow.QualityMode](./qualitymode/high.md)
 ### Initializers
 - [init(rawValue: Int)](./qualitymode/init%28rawvalue%29.md)
 ### Instance Properties
 - [var rawValue: Int](./qualitymode/rawvalue.md)
-### Type Properties
-- [static var high: SpotLightComponent.Shadow.QualityMode](./qualitymode/high.md)
 
 ## Relationships
 

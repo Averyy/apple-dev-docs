@@ -2,13 +2,13 @@
 
 **Framework**: TVUIKit  
 **Role**: Sample Code  
-**Download**: [CreatingImmersiveExperiencesUsingAFullScreenLayout.zip](https://docs-assets.developer.apple.com/published/6d260bba65c6/CreatingImmersiveExperiencesUsingAFullScreenLayout.zip)
+**Download**: [CreatingImmersiveExperiencesUsingAFullScreenLayout.zip](https://docs-assets.developer.apple.com/published/0ed5b9cbcf33/CreatingImmersiveExperiencesUsingAFullScreenLayout.zip)
 
 Display content with a collection view that maximizes the tvOS experience.
 
 **Availability**:
-- tvOS 13.0+
-- Xcode 14.2+
+- tvOS 17.0+
+- Xcode 27.0+
 
 ## Overview
 

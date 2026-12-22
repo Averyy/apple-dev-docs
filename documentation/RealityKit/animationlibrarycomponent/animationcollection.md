@@ -31,6 +31,11 @@ The initializers for [`AnimationLibraryComponent`](../animationlibrarycomponent.
 ### Creating an animation collection
 - [init(dictionaryLiteral: (String, AnimationResource)...)](./animationcollection/init%28dictionaryliteral%29.md)
   Creates an animation collection from a dictionary literal.
+### Inspecting an animation collection
+- [var count: Int](./animationcollection/count.md)
+  The number of animations in the collection.
+- [var isEmpty: Bool](./animationcollection/isempty.md)
+  A Boolean value that indicates whether the collection is empty.
 ### Accessing animations
 - [subscript(String) -> AnimationResource?](./animationcollection/subscript%28_%29-4sfyo.md)
   Accesses a single animation in the collection with a key.
@@ -58,11 +63,6 @@ The initializers for [`AnimationLibraryComponent`](../animationlibrarycomponent.
   Returns an iterator over the animations in the collection.
 - [AnimationLibraryComponent.AnimationCollection.Iterator](./animationcollection/iterator.md)
   An object to iterate over all animations in the collection.
-### Instance Properties
-- [var count: Int](./animationcollection/count.md)
-  The number of animations in the collection.
-- [var isEmpty: Bool](./animationcollection/isempty.md)
-  A Boolean value that indicates whether the collection is empty.
 ### Subscripts
 - [subscript(_:)](./animationcollection/subscript%28_%29.md)
   Accesses animations in the collection within an index range.

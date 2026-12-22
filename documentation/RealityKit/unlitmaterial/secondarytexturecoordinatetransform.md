@@ -24,6 +24,14 @@ var secondaryTextureCoordinateTransform: UnlitMaterial.TextureCoordinateTransfor
 
 This property transforms the secondary set. To transform the primary UV coordinates in a material, see [`textureCoordinateTransform`](./texturecoordinatetransform-swift.property.md).
 
+## See Also
+
+### Modifying texture coordinates
+- [var textureCoordinateTransform: UnlitMaterial.TextureCoordinateTransform](./texturecoordinatetransform-swift.property.md)
+  A two-dimensional transformation to apply to the entity’s primary texture coordinates.
+- [UnlitMaterial.TextureCoordinateTransform](./texturecoordinatetransform-swift.typealias.md)
+  An alias for the texture coordinate transform that’s appropriate for this material class.
+
 
 ---
 

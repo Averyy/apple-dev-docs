@@ -25,7 +25,7 @@ See [`Filter`](./filter.md) for the full set of supported comparison operators.
 
 ## Request Body
 
-See [`AppsReportingRequest`](./appsreportingrequest.md).
+See [`AppsReportingRequest`](./appsreportingrequest.md). For the `SEARCHTERM` entity, results are returned newest first by default, and neither `id` nor `creationTime` is a valid `sorting` field.
 
 ### groupBy Dimensions
 

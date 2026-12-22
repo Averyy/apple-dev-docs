@@ -10,7 +10,7 @@
     },
     "https://developer.apple.com/documentation/pencilkit/configuring-the-pencilkit-tool-picker": {
       "file_path": "documentation/PencilKit/configuring-the-pencilkit-tool-picker.md",
-      "hash": "8b78b1f5d941fd82e48152f4ef7b43e88c787160659ec5dd632ce58f8cdc6657"
+      "hash": "5bb8ebad4793aead6c2c34a777f7fa478dbebb492eea2b82c42f0bf7c6a11844"
     },
     "https://developer.apple.com/documentation/pencilkit/controlling-stroke-rendering-for-animation-and-editing": {
       "file_path": "documentation/PencilKit/controlling-stroke-rendering-for-animation-and-editing.md",
@@ -1698,7 +1698,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/pencilkit/configuring-the-pencilkit-tool-picker.json": {
       "file_path": "documentation/PencilKit/configuring-the-pencilkit-tool-picker.md",
-      "hash": "8b78b1f5d941fd82e48152f4ef7b43e88c787160659ec5dd632ce58f8cdc6657"
+      "hash": "5bb8ebad4793aead6c2c34a777f7fa478dbebb492eea2b82c42f0bf7c6a11844"
     },
     "https://developer.apple.com/tutorials/data/documentation/pencilkit/controlling-stroke-rendering-for-animation-and-editing.json": {
       "file_path": "documentation/PencilKit/controlling-stroke-rendering-for-animation-and-editing.md",

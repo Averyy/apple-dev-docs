@@ -30,7 +30,6 @@ struct Descriptor
   The fragment-stage surface shader.
 - [var geometry: LowLevelMaterialResource.GeometryModifier](./descriptor/geometry.md)
   The vertex-stage geometry modifier.
-### Instance Properties
 - [var lighting: LowLevelMaterialResource.LightingFunction](./descriptor/lighting.md)
   The lighting evaluation function.
 

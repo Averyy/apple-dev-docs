@@ -2,7 +2,7 @@
 
 **Framework**: RealityKit  
 **Role**: Sample Code  
-**Download**: [ImplementingSpecialRenderingEffectsWithRealityKitPostprocessing.zip](https://docs-assets.developer.apple.com/published/525cf17fc437/ImplementingSpecialRenderingEffectsWithRealityKitPostprocessing.zip)
+**Download**: [ImplementingSpecialRenderingEffectsWithRealityKitPostprocessing.zip](https://docs-assets.developer.apple.com/published/08b86ac1055e/ImplementingSpecialRenderingEffectsWithRealityKitPostprocessing.zip)
 
 Implement a variety of postprocessing techniques to alter RealityKit rendering.
 
@@ -10,7 +10,7 @@ Implement a variety of postprocessing techniques to alter RealityKit rendering.
 - iOS 15.0+
 - iPadOS 15.0+
 - Mac Catalyst 15.0+
-- Xcode 13.3+
+- Xcode 27.0+
 
 ## Overview
 

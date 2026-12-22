@@ -36,6 +36,14 @@
       "file_path": "documentation/Cxx/cxxconvertibletocollection/element.md",
       "hash": "71d752d1e81eed685693f47c1d1c69375a79894d75c24911bceab2c5c6a90955"
     },
+    "https://developer.apple.com/documentation/cxx/cxxconvertibletocollection/foreach(_:)-5ds8r": {
+      "file_path": "documentation/Cxx/cxxconvertibletocollection/foreach(_)-5ds8r.md",
+      "hash": "8c2ffb2125ce3a8f93cabacbcce7dac28517ea0627946f4d2ca11b45162c5afa"
+    },
+    "https://developer.apple.com/documentation/cxx/cxxconvertibletocollection/foreach(_:)-7bkbm": {
+      "file_path": "documentation/Cxx/cxxconvertibletocollection/foreach(_)-7bkbm.md",
+      "hash": "59638c90a4d8923cf75f4d4c5b8f2ea0771b90fb2e862ba735e99cd72e068a8e"
+    },
     "https://developer.apple.com/documentation/cxx/cxxconvertibletocollection/rawiterator": {
       "file_path": "documentation/Cxx/cxxconvertibletocollection/rawiterator.md",
       "hash": "6ce1817039f292904dd0334df760576fba7903b6a0afaf38c73dad4632b8614c"
@@ -577,12 +585,12 @@
       "hash": "71d752d1e81eed685693f47c1d1c69375a79894d75c24911bceab2c5c6a90955"
     },
     "https://developer.apple.com/tutorials/data/documentation/cxx/cxxconvertibletocollection/foreach(_:)-5ds8r.json": {
-      "error": "HTTP 403",
-      "status": "error"
+      "file_path": "documentation/Cxx/cxxconvertibletocollection/foreach(_)-5ds8r.md",
+      "hash": "8c2ffb2125ce3a8f93cabacbcce7dac28517ea0627946f4d2ca11b45162c5afa"
     },
     "https://developer.apple.com/tutorials/data/documentation/cxx/cxxconvertibletocollection/foreach(_:)-7bkbm.json": {
-      "error": "HTTP 403",
-      "status": "error"
+      "file_path": "documentation/Cxx/cxxconvertibletocollection/foreach(_)-7bkbm.md",
+      "hash": "59638c90a4d8923cf75f4d4c5b8f2ea0771b90fb2e862ba735e99cd72e068a8e"
     },
     "https://developer.apple.com/tutorials/data/documentation/cxx/cxxconvertibletocollection/rawiterator.json": {
       "file_path": "documentation/Cxx/cxxconvertibletocollection/rawiterator.md",
@@ -1101,6 +1109,6 @@
     "render": {
       "version": 4
     },
-    "total_pages": 272
+    "total_pages": 274
   }
 }

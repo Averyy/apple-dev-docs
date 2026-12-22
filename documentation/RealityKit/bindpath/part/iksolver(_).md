@@ -20,6 +20,14 @@ A path component to an IK solver instance.
 case ikSolver(IKComponent.Solver.ID?)
 ```
 
+## See Also
+
+### Animating inverse kinematics
+- [case ikConstraintTarget(IKComponent.Constraint.ID)](./ikconstrainttarget%28_%29.md)
+  A path component to an IK solver’s constraint target transform.
+- [case ikConstraintLookAtTarget(IKComponent.Constraint.ID)](./ikconstraintlookattarget%28_%29.md)
+  A path component to an IK solver’s constraint target look at position.
+
 
 ---
 

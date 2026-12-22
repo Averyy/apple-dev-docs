@@ -40,6 +40,8 @@ A new animation resource that you play on an entity by calling the entity’s [`
   Creates an animation resource that simultaneously plays back a collection of animations.
 - [func `repeat`(count: Int) -> AnimationResource](./repeat%28count%29.md)
   Creates an animation that repeats the specified number of times.
+- [static func makeActionAnimation<T>(for: T, duration: TimeInterval, name: String, bindTarget: BindTarget?, blendLayer: Int32, repeatMode: AnimationRepeatMode, fillMode: AnimationFillMode, trimStart: TimeInterval?, trimEnd: TimeInterval?, trimDuration: TimeInterval?, offset: TimeInterval, delay: TimeInterval, speed: Float) throws -> AnimationResource](./makeactionanimation%28for,duration,name,bindtarget,blendlayer,repeatmode,fillmode,trimstart,trimend,trimduration,offset,delay,speed%29.md)
+  Creates an action animation containing a single event definition from an action.
 
 
 ---

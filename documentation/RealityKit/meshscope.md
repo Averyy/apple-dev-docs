@@ -27,16 +27,14 @@ struct MeshScope
   Apply to model by `name`, all parts if `part` is nil, otherwise only to the specific `part`.
 - [static func instance(name: String, part: String?) -> MeshScope](./meshscope/instance%28name,part%29.md)
   Apply to instance by `name`, all parts if `part` is nil, otherwise only to the specific `part`.
+- [static var all: MeshScope](./meshscope/all.md)
+  Apply to all models and instances.
 ### Inspecting the scope
 - [var isAll: Bool](./meshscope/isall.md)
 - [var isModel: Bool](./meshscope/ismodel.md)
 - [var isInstance: Bool](./meshscope/isinstance.md)
-### Instance Properties
 - [var description: String](./meshscope/description.md)
   A textual representation of this instance.
-### Type Properties
-- [static var all: MeshScope](./meshscope/all.md)
-  Apply to all models and instances.
 
 ## Relationships
 

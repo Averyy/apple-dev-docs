@@ -41,6 +41,8 @@ If a handler is specified, the physics system calls the handler and ignores the 
 ### Updating effects
 - [func update(parameters: inout ForceEffectParameters)](./update%28parameters%29.md)
   Defines how the custom force effect computes forces at each physics simulation step.
+- [static func register(((inout ForceEffectEvent<Self>) -> Void)?)](./register%28_%29-96fsp.md)
+  Register the codable custom effect. If a handler is specified, the closure is used to update the effect.
 - [struct PhysicsBodyParameterTypes](../physicsbodyparametertypes.md)
   Defines which rigid body inputs are required by a force effect’s update handler.
 - [struct ForceEffectParameters](../forceeffectparameters.md)

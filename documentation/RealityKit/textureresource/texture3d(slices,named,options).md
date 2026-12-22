@@ -55,6 +55,12 @@ value: .textureResource(texture3D))
 - `resourceName`: A unique name for syncing the texture resource across the network. The name is empty if you don’t include one.
 - `options`: A configuration for generating the texture.
 
+## See Also
+
+### Creating a 3D texture resource
+- [TextureResource.Dimensions3D](./dimensions3d.md)
+  The dimensions of the 3D texture.
+
 
 ---
 

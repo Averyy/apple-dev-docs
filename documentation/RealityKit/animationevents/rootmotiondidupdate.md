@@ -52,7 +52,7 @@ scene.subscribe(to: AnimationEvents.RootMotionDidUpdate.self, on: entity) { even
   The change in position and orientation since the previous frame.
 - [var suppressesAutomaticApplication: Bool](./rootmotiondidupdate/suppressesautomaticapplication.md)
   A Boolean value that controls whether subscribing to the event suppresses automatic application of the root motion delta.
-### Instance Properties
+### Inspecting the update
 - [let deltaTime: TimeInterval](./rootmotiondidupdate/deltatime.md)
   The elapsed time since the last update, in seconds.
 - [let entity: Entity](./rootmotiondidupdate/entity.md)

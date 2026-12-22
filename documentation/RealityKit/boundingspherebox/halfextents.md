@@ -31,6 +31,8 @@ When non-`nil`, the renderer uses the box for culling. Setting this to a value e
   The center of the bounding volume in model space.
 - [var fullExtents: SIMD3<Float>?](./fullextents.md)
   The full extents of the optional axis-aligned bounding box.
+- [var radius: Float](./radius.md)
+  The bounding sphere radius.
 
 
 ---

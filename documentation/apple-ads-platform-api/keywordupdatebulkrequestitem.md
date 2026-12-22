@@ -37,7 +37,7 @@ The `data` object accepts only the fields defined on [`BulkKeywordUpdate`](./bul
 
 ## Properties
 
-- `correlationId` (int64): Client-supplied identifier used to correlate this item with its result in the response.
+- `correlationId` (int64): Client-supplied identifier used to correlate this item with its result in the response. Every item must include it, or the request returns a 400 error.
 - `data` (BulkKeywordUpdate) *(required)*: The keyword fields to update. See [`BulkKeywordUpdate`](./bulkkeywordupdate.md).
 
 ## See Also

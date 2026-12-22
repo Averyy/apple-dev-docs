@@ -30,6 +30,8 @@ subscript(name: String, type: ClothColliderMaterial.Type) -> ClothColliderMateri
 ### Accessing materials
 - [subscript(String, ClothColliderMaterial.Type) -> ClothColliderMaterial?](./subscript%28_,_%29-8ncq4.md)
   Accesses a collider material by name, returning `nil` if the name is absent or the material is not a collider material.
+- [subscript(String) -> ClothSimulationComponent.Material?](./subscript%28_%29.md)
+  Accesses the material with the given name, returning `nil` if no material with that name exists.
 
 
 ---

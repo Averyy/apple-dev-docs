@@ -6,7 +6,7 @@
     },
     "https://developer.apple.com/documentation/tvservices/building-a-full-screen-top-shelf-extension": {
       "file_path": "documentation/TVServices/building-a-full-screen-top-shelf-extension.md",
-      "hash": "c92fb44fb1c328185d760e6f49202186c5a194080581723fa7ec3e97ff412c01"
+      "hash": "02a25ec316cd677960adcdd59145708474c62dacffdfbf9e7dd5a7e8b06ae7f8"
     },
     "https://developer.apple.com/documentation/tvservices/legacy-extension": {
       "file_path": "documentation/TVServices/legacy-extension.md",
@@ -14,7 +14,7 @@
     },
     "https://developer.apple.com/documentation/tvservices/mapping-apple-tv-users-to-app-profiles": {
       "file_path": "documentation/TVServices/mapping-apple-tv-users-to-app-profiles.md",
-      "hash": "d4b599480c0dc815ce6aacf7447cef7b4e0598986f518cb95beb098e99969048"
+      "hash": "54c779d5995ca6376ad28329e50268ec220cf72f7ae9ce2e72f1e5e6276b96c8"
     },
     "https://developer.apple.com/documentation/tvservices/personalizing-your-app-for-each-user-on-apple-tv": {
       "file_path": "documentation/TVServices/personalizing-your-app-for-each-user-on-apple-tv.md",
@@ -574,7 +574,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/tvservices/building-a-full-screen-top-shelf-extension.json": {
       "file_path": "documentation/TVServices/building-a-full-screen-top-shelf-extension.md",
-      "hash": "c92fb44fb1c328185d760e6f49202186c5a194080581723fa7ec3e97ff412c01"
+      "hash": "02a25ec316cd677960adcdd59145708474c62dacffdfbf9e7dd5a7e8b06ae7f8"
     },
     "https://developer.apple.com/tutorials/data/documentation/tvservices/legacy-extension.json": {
       "file_path": "documentation/TVServices/legacy-extension.md",
@@ -582,7 +582,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/tvservices/mapping-apple-tv-users-to-app-profiles.json": {
       "file_path": "documentation/TVServices/mapping-apple-tv-users-to-app-profiles.md",
-      "hash": "d4b599480c0dc815ce6aacf7447cef7b4e0598986f518cb95beb098e99969048"
+      "hash": "54c779d5995ca6376ad28329e50268ec220cf72f7ae9ce2e72f1e5e6276b96c8"
     },
     "https://developer.apple.com/tutorials/data/documentation/tvservices/personalizing-your-app-for-each-user-on-apple-tv.json": {
       "file_path": "documentation/TVServices/personalizing-your-app-for-each-user-on-apple-tv.md",

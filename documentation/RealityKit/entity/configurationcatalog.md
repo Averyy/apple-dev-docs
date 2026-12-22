@@ -122,8 +122,8 @@ func loadSmallRedEntity(from url: URL) async throws -> Entity {
 ### Creating a configuration catalog from entities
 - [init(configurationSets: [Entity.ConfigurationCatalog.ConfigurationSet], combinations: [Entity.ConfigurationCatalog.ConfigurationCombination]) throws](./configurationcatalog/init%28configurationsets,combinations%29-1difa.md)
   Creates a configuration catalog from in-memory entities and an array of configuration sets.
-- [init(configurationSets: [Entity.ConfigurationCatalog.ConfigurationSet], combinations: [Entity.ConfigurationCatalog.ConfigurationCombination]) throws](./configurationcatalog/init%28configurationsets,combinations%29-1difa.md)
-  Creates a configuration catalog from in-memory entities and an array of configuration sets.
+- [init(configurationSets: [String : Entity.ConfigurationCatalog.ConfigurationSet], combinations: [Entity.ConfigurationCatalog.ConfigurationCombination]) throws](./configurationcatalog/init%28configurationsets,combinations%29-6fyur.md)
+  Creates a configuration catalog from in-memory entities and a dictionary of configuration sets.
 ### Saving a configuration catalog to a file
 - [func write(to: URL) async throws](./configurationcatalog/write%28to%29.md)
   Writes the configurations of the configuration catalog to a reality file.

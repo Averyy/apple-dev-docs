@@ -18,6 +18,16 @@
 case billboardBlendFactor
 ```
 
+## See Also
+
+### Animating entity appearance
+- [BindPath.Part.opacity](./opacity.md)
+  An path component to animate an opacity. Requires that the entity has an OpacityComponent
+- [BindPath.Part.material(_:)](./material%28_%29.md)
+  A path component to animate a material property.
+- [BindPath.Part.materialParameter(_:)](./materialparameter%28_%29.md)
+  A path component to name a material parameter to animate
+
 
 ---
 

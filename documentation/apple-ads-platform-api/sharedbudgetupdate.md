@@ -17,7 +17,7 @@ object SharedBudgetUpdate
 
 ## Discussion
 
-The `SharedBudgetUpdate` object is the partial-update request payload for modifying an existing budget order. Include only the fields you want to change. Fields you leave out of the request body stay unchanged. To extend a budget that is approaching exhaustion, increase the `value.amount`.
+The `SharedBudgetUpdate` object is the partial-update request payload for modifying an existing budget order. Include only the fields you want to change. Fields you leave out of the request body stay unchanged. To extend a budget that is approaching exhaustion, increase the `value.amount`. Include `value.currency` as well.
 
 ### Example
 
@@ -54,7 +54,7 @@ The example below shows every updatable field for reference. In a real request, 
   **Minimum Length**: `1`
 - `startTime` (date-time): Updated budget start date and time. Format: `yyyy-MM-dd'T'HH:mm:ss.SSS` in UTC (for example, `2026-07-01T00:00:00.000`). Must be tomorrow or later (midnight UTC). Today is rejected.
 - `endTime` (date-time): Updated budget end date and time. Format: `yyyy-MM-dd'T'HH:mm:ss.SSS` in UTC. Set to `null` to remove an expiration date, making the budget open-ended.
-- `value` (Money): Updated budget amount. Specify `amount` and `currency`. See [`Money`](./money.md).
+- `value` (Money): Updated budget amount. Specify both `amount` and `currency`, even when you change only the amount. Omitting `currency` returns an error. See [`Money`](./money.md).
 - `adAccountIds` ([int64]): The ad account IDs this budget order applies to. At least one ID is required. Mutable.
 - `invoiceDetail` (SharedBudgetUpdate.InvoiceDetail): Updated billing contact details. See [`InvoiceDetail`](./invoicedetail.md).
 

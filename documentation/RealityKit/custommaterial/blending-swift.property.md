@@ -24,6 +24,10 @@ var blending: CustomMaterial.Blending { get set }
 ### Controlling opacity
 - [var opacityThreshold: Float?](./opacitythreshold.md)
   The minimum opacity value to treat as fully opaque.
+- [CustomMaterial.Blending](./blending-swift.enum.md)
+  An object that specifies the transparency of an entity.
+- [CustomMaterial.Opacity](./opacity.md)
+  An object that defines the transparency options for a custom material.
 
 
 ---

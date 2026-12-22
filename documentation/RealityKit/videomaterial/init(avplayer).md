@@ -51,6 +51,12 @@ if let url = Bundle.main.url(forResource: "MyMovie", withExtension: "mp4") {
 
 - `avPlayer`: An [`AVPlayer`](../../AVFoundation/avplayer.md) instance.
 
+## See Also
+
+### Creating a video material
+- [init(videoRenderer: AVSampleBufferVideoRenderer)](./init%28videorenderer%29.md)
+  Creates and initializes a video material for a sample buffer video renderer object.
+
 
 ---
 

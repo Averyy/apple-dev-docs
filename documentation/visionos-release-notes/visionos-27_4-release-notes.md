@@ -7,7 +7,7 @@ Update your apps to use new features, and test your apps against API changes.
 
 ## Overview
 
-The visionOS 27.4 SDK provides support to develop apps for Apple Vision Pro devices running visionOS 27.4 beta. The SDK comes bundled with Xcode 27.4. For information on the compatibility requirements for Xcode 27.4, see [Xcode 27.4 Release Notes](../Xcode-Release-Notes/xcode-27_4-release-notes.md).
+The visionOS 27.4 SDK provides support to develop apps for Apple Vision Pro devices running visionOS 27.4 beta. The SDK comes bundled with Xcode 27.4. For information on the compatibility requirements for Xcode 27.4, see Xcode 27.4 Release Notes.
 
 ### Trust Evaluation
 

@@ -27,7 +27,6 @@ enum Mode
   A default collision object.
 - [CollisionComponent.Mode.trigger](./mode-swift.enum/trigger.md)
   A trigger collision object.
-### Enumeration Cases
 - [CollisionComponent.Mode.colliding](./mode-swift.enum/colliding.md)
   An environmental collision object.
 

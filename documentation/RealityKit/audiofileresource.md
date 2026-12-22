@@ -32,9 +32,15 @@ Load an audio file resource, like an audio file stored in .aiff or other format,
   Initializes a preconfigured AudioFileResource asynchronously from a Reality Composer Pro project with the given `name` as the the prim-path of the AudioFile, and the `scene` as the name of the USD file name.
 - [convenience init(named: String, in: Bundle?, configuration: AudioFileResource.Configuration) async throws](./audiofileresource/init%28named,in,configuration%29.md)
   Initializes an AudioFileResource asynchronously.
+- [static func load(named: String, from: String, in: Bundle?) throws -> AudioFileResource](./audiofileresource/load%28named,from,in%29.md)
+  Loads a preconfigured AudioFileResource from a Reality Composer Pro project with the given `name` as the the prim-path of the AudioFile, and the `scene` as the name of the USD file name.
+- [static func load(named: String, in: Bundle?, configuration: AudioFileResource.Configuration) throws -> AudioFileResource](./audiofileresource/load%28named,in,configuration%29.md)
+  Loads an AudioFileResource synchronously.
 ### Loading audio from a URL
 - [convenience init(contentsOf: URL, withName: String?, configuration: AudioFileResource.Configuration) async throws](./audiofileresource/init%28contentsof,withname,configuration%29.md)
   Initializes an AudioFileResource asynchronously.
+- [static func load(contentsOf: URL, withName: String?, configuration: AudioFileResource.Configuration) throws -> AudioFileResource](./audiofileresource/load%28contentsof,withname,configuration%29.md)
+  Loads an AudioFileResource synchronously.
 ### Describing the resource
 - [let configuration: AudioFileResource.Configuration](./audiofileresource/configuration-swift.property.md)
   The configuration of this `AudioFileResource`.
@@ -63,13 +69,6 @@ Load an audio file resource, like an audio file stored in .aiff or other format,
   Initializes an AudioFileResource from in-memory data asynchronously.
 ### Operators
 - [static func == (AudioFileResource, AudioFileResource) -> Bool](./audiofileresource/eqeq%28_,_%29.md)
-### Type Methods
-- [static func load(contentsOf: URL, withName: String?, configuration: AudioFileResource.Configuration) throws -> AudioFileResource](./audiofileresource/load%28contentsof,withname,configuration%29.md)
-  Loads an AudioFileResource synchronously.
-- [static func load(named: String, from: String, in: Bundle?) throws -> AudioFileResource](./audiofileresource/load%28named,from,in%29.md)
-  Loads a preconfigured AudioFileResource from a Reality Composer Pro project with the given `name` as the the prim-path of the AudioFile, and the `scene` as the name of the USD file name.
-- [static func load(named: String, in: Bundle?, configuration: AudioFileResource.Configuration) throws -> AudioFileResource](./audiofileresource/load%28named,in,configuration%29.md)
-  Loads an AudioFileResource synchronously.
 
 ## Relationships
 

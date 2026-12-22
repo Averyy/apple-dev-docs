@@ -27,7 +27,9 @@ Unlike [`Ad.SystemStatusReasons`](./systemstatusreasons-data.typealias.md), thes
 
 ```json
 {
-  "systemStatusLimitingReasons": ["CREATIVE_POLICY_ISSUES"]
+  "systemStatusLimitingReasons": [
+    "CREATIVE_POLICY_ISSUES"
+  ]
 }
 ```
 

@@ -25,6 +25,11 @@ struct Camera
 ### Creating a camera
 - [init(position: SIMD3<Float>, rotation: simd_quatf, projection: LowLevelRenderer.Camera.Projection, viewportArrayIndex: Int, renderTargetArrayIndex: Int)](./camera/init%28position,rotation,projection,viewportarrayindex,rendertargetarrayindex%29.md)
   Creates a camera with the given position, rotation, projection, and viewport/render-target indices.
+### Positioning the camera
+- [var position: SIMD3<Float>](./camera/position.md)
+  The position of the camera in world space.
+- [var rotation: simd_quatf](./camera/rotation.md)
+  The orientation of the camera, expressed as a unit quaternion.
 ### Configuring the projection
 - [var projection: LowLevelRenderer.Camera.Projection](./camera/projection-swift.property.md)
   The projection transform for this camera.
@@ -40,11 +45,6 @@ struct Camera
   Computes and returns the culling planes for this camera’s view volume.
 - [func computeCullingPlanes(inout OutputSpan<LowLevelRenderer.CullConfiguration.Plane>)](./camera/computecullingplanes%28_%29.md)
   Computes the culling planes for this camera’s view volume, writing them to an output span.
-### Instance Properties
-- [var position: SIMD3<Float>](./camera/position.md)
-  The position of the camera in world space.
-- [var rotation: simd_quatf](./camera/rotation.md)
-  The orientation of the camera, expressed as a unit quaternion.
 
 ## See Also
 

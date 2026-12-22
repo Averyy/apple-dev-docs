@@ -40,7 +40,9 @@ These reasons span policy review, asset validation, and App Store product page i
 
 ```json
 {
-  "systemStatusReasons": ["NEEDS_REVIEW"]
+  "systemStatusReasons": [
+    "NEEDS_REVIEW"
+  ]
 }
 ```
 

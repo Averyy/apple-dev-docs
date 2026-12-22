@@ -11,7 +11,7 @@ Updates multiple keywords in a single request.
 
 ## Discussion
 
-This endpoint updates multiple keywords in a single request. Each item in the `items` array must include the keyword `id`. You can update only `bid` and `status` per keyword. The keyword `text` and `matchType` are immutable after creation.
+This endpoint updates multiple keywords in a single request. Each item in the `items` array must include a `correlationId` and a `data` object with the keyword `id`. An item without `correlationId` rejects the whole request with a 400 error. You can update only `bid` and `status` per keyword. When you send `bid`, include both `amount` and `currency`. An `amount` alone fails that item with `NOT_SAME_CURRENCY_AS_ORG_CURRENCY`, and a `currency` alone or `bid: null` fails it with `INVALID_BID_AMOUNT`. The keyword `text` and `matchType` are immutable after creation.
 
 This endpoint is well-suited for batch bid adjustments. For example, raise bids on high-performing keywords after a performance review, or pause a set of underperforming keywords in one call.
 

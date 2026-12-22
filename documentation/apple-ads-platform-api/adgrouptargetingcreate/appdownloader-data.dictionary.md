@@ -23,13 +23,17 @@ Use the `adamId` of the app you’re promoting in your campaign as an included o
 
 ```json
 "appDownloader": {
-  "include": ["11111"]
+  "include": [
+    "11111"
+  ]
 }
 ```
 
 ```json
 "appDownloader": {
-  "exclude": ["111111"]
+  "exclude": [
+    "111111"
+  ]
 }
 ```
 

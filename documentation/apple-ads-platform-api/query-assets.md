@@ -11,7 +11,7 @@ Retrieve a paginated list of creative assets using filters and sorting.
 
 ## Discussion
 
-This endpoint queries assets using a standard `QueryRequest` body. Filter by `promotedObjectId` to retrieve all assets for a specific brand. An empty request body returns all assets with default pagination.
+This endpoint queries assets using a standard `QueryRequest` body. Filter by `promotedObjectId` to retrieve all assets for a specific brand. An empty request body returns all assets with default pagination. Without `sorting`, results are sorted by `modificationTime`, descending, unlike the ID, descending default on other query endpoints.
 
 After uploading an asset, use this endpoint to check `eligibility` status in bulk rather than polling each asset individually.
 
@@ -31,8 +31,16 @@ See [`QueryFilterOperator`](./queryfilteroperator.md) for the full set of suppor
 | `parentAssetId` | string (UUID) | `EQUALS`, `IS_NULL`, `IS_NOT_NULL` | No | Identifier of the parent asset for a variant crop. `null` for original assets. |
 | `creationTime` | string (date-time) | `EQUALS`, `NOT_EQUALS`, `GREATER_THAN`, `GREATER_THAN_OR_EQUAL_TO`, `LESS_THAN`, `LESS_THAN_OR_EQUAL_TO`, `BETWEEN` | Yes | Timestamp when the asset was created. |
 | `modificationTime` | string (date-time) | `EQUALS`, `NOT_EQUALS`, `GREATER_THAN`, `GREATER_THAN_OR_EQUAL_TO`, `LESS_THAN`, `LESS_THAN_OR_EQUAL_TO`, `BETWEEN` | Yes | Timestamp of the last modification to the asset. |
+| `assetDetails.checkSum` | string | `EQUALS`, `IN` | No | Checksum of the asset file. |
+| `assetDetails.format` | string | `EQUALS`, `NOT_EQUALS`, `IN` | No | File format of the asset, for example `PNG`. |
+| `assetDetails.height` | integer | `EQUALS`, `GREATER_THAN`, `GREATER_THAN_OR_EQUAL_TO`, `LESS_THAN`, `LESS_THAN_OR_EQUAL_TO` | No | Height of the asset in pixels. |
+| `assetDetails.width` | integer | `EQUALS`, `GREATER_THAN`, `GREATER_THAN_OR_EQUAL_TO`, `LESS_THAN`, `LESS_THAN_OR_EQUAL_TO` | No | Width of the asset in pixels. |
+| `assetDetails.orientation` | string | `EQUALS`, `NOT_EQUALS`, `IN` | No | Orientation of the asset, for example `PORTRAIT`. |
+| `assetDetails.sizeBytes` | integer | `EQUALS`, `GREATER_THAN`, `GREATER_THAN_OR_EQUAL_TO`, `LESS_THAN`, `LESS_THAN_OR_EQUAL_TO` | No | Size of the asset file in bytes. |
+| `providerAssetMetadata.appPreviewDevice` | string | `EQUALS`, `NOT_EQUALS`, `IN` | No | Device type the asset is for. For example `ipadPro`. |
+| `providerAssetMetadata.assetGenId` | string | `EQUALS`, `NOT_EQUALS`, `IN` | No | Provider-generated asset group identifier. |
 
-`providerAssetMetadata`, `assetDetails`, `eligibility`, and `eligibility.status` aren’t filterable.
+Filter on the nested fields above using their dotted paths. The parent objects `providerAssetMetadata`, `assetDetails`, and `eligibility`, the field `eligibility.status`, and other nested fields aren’t filterable.
 
 The request body is a [`QueryRequest`](./queryrequest.md) composed of [`QueryFilter`](./queryfilter.md) conditions and [`QuerySort`](./querysort.md) directives ([`QuerySortOrder`](./querysortorder.md)), controlled by [`QueryPagination`](./querypagination.md).
 
@@ -80,6 +88,8 @@ POST /v1/assets/query
 ```
 
 ### Response
+
+The `assetDetails` object omits `previewImageUrl` because the API returns it only for some assets. See [`AssetImage`](./assetimage.md).
 
 ```json
 {
@@ -149,6 +159,8 @@ POST /v1/assets/query
 ```
 
 ### Response
+
+The `assetDetails` object omits `previewImageUrl` because the API returns it only for some assets. See [`AssetImage`](./assetimage.md).
 
 ```json
 {

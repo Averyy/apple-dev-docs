@@ -37,6 +37,8 @@ If you set this property to `true`, the animation accommodates translation diffe
   The order in which the framework composites the animation.
 - [var jointNames: [String]](./jointnames.md)
   The names of the joints to animate.
+- [var weightNames: [String]](./weightnames.md)
+  The names of the weights to animate.
 - [var isRotationAnimated: Bool](./isrotationanimated.md)
   A Boolean value that indicates whether the animation observes rotational changes in the entity’s transform.
 - [var isScaleAnimated: Bool](./isscaleanimated.md)

@@ -20,6 +20,14 @@ Apply to all models and instances.
 static var all: MeshScope { get }
 ```
 
+## See Also
+
+### Creating a mesh scope
+- [static func model(name: String, part: String?) -> MeshScope](./model%28name,part%29.md)
+  Apply to model by `name`, all parts if `part` is nil, otherwise only to the specific `part`.
+- [static func instance(name: String, part: String?) -> MeshScope](./instance%28name,part%29.md)
+  Apply to instance by `name`, all parts if `part` is nil, otherwise only to the specific `part`.
+
 
 ---
 

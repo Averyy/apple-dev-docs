@@ -30,6 +30,12 @@ This value defaults to [`MaterialParameterTypes.FaceCulling.back`](../materialpa
 
 You can change the culling behavior to cull front faces instead or to turn off face culling altogether, but be aware that turning off face culling results in less efficient rendering and may negatively impact your app’s frame rate.
 
+## See Also
+
+### Culling unnecessary polygons
+- [SimpleMaterial.FaceCulling](./faceculling-swift.typealias.md)
+  An alias for the cull mode object that’s appropriate for this material class.
+
 
 ---
 

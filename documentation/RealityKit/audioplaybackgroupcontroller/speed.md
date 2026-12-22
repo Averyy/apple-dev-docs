@@ -25,6 +25,12 @@ The rate of playback for all audio resources in the group, with a range of `[.25
 
 Set the speed to `1` for a normal playback rate. All audio sources in the group will play at the same speed to maintain synchronization.
 
+## See Also
+
+### Adjusting volume and speed
+- [var gain: Audio.Decibel](./gain.md)
+  The individual gain in decibels for all audio resources in the group.
+
 
 ---
 

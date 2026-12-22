@@ -23,6 +23,8 @@ var isAll: Bool { get }
 ### Inspecting the scope
 - [var isModel: Bool](./ismodel.md)
 - [var isInstance: Bool](./isinstance.md)
+- [var description: String](./description.md)
+  A textual representation of this instance.
 
 
 ---

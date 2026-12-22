@@ -24,8 +24,12 @@ Each entry in the `changes` array describes a single field that changed during t
 ```json
 {
   "field": "status",
-  "oldValues": ["PAUSED"],
-  "newValues": ["ENABLED"]
+  "oldValues": [
+    "PAUSED"
+  ],
+  "newValues": [
+    "ENABLED"
+  ]
 }
 ```
 

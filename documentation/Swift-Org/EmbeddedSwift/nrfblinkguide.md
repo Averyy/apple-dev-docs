@@ -76,6 +76,12 @@ Use the `nrfutil device` command to upload the firmware and run it:
 
 The green LED blinks in a pattern.
 
+## See Also
+
+### Other platform examples
+- [Blinking LEDs on NuttX RTOS with QEMU](./nuttxriscvblinkguide.md)
+  Run a Swift LED-blink program on Apache NuttX RTOS, emulated on a RISC-V QEMU target.
+
 
 ---
 

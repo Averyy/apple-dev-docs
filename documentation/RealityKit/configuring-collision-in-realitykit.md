@@ -2,7 +2,7 @@
 
 **Framework**: RealityKit  
 **Role**: Sample Code  
-**Download**: [ConfiguringCollisionInRealityKit.zip](https://docs-assets.developer.apple.com/published/bbb29263e369/ConfiguringCollisionInRealityKit.zip)
+**Download**: [ConfiguringCollisionInRealityKit.zip](https://docs-assets.developer.apple.com/published/26d7c4ad21da/ConfiguringCollisionInRealityKit.zip)
 
 Use collision groups and collision filters to control which objects collide.
 
@@ -10,7 +10,7 @@ Use collision groups and collision filters to control which objects collide.
 - iOS 18.0+
 - iPadOS 18.0+
 - Mac Catalyst 18.0+
-- Xcode 16.0+
+- Xcode 27.0+
 
 ## Overview
 
@@ -53,7 +53,7 @@ After creating a collision filter, assign it to all the entities that should use
 
 ## Getting Started
 
-Requires Xcode 16.2, iOS 18, and an iOS device with an A9 or later processor. ARKit is not supported in iOS Simulator.
+Requires Xcode 27, iOS 18, and an iOS device. ARKit is not supported in iOS Simulator.
 
 ## See Also
 

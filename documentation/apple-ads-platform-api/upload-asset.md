@@ -51,6 +51,8 @@ curl -X POST https://api.ads.apple.com/v1/assets/upload \
 
 ### Response
 
+The `assetDetails` object omits `previewImageUrl` because the API returns it only for some assets. See [`AssetImage`](./assetimage.md).
+
 ```json
 {
  "result": {

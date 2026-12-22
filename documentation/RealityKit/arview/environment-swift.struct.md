@@ -39,15 +39,15 @@ struct Environment
   The amount of reverb in the scene.
 - [ARView.Environment.Reverb](./environment-swift.struct/reverb-swift.enum.md)
   Reverb characteristics of an environment.
+### Understanding the scene
+- [var sceneUnderstanding: ARView.Environment.SceneUnderstanding](./environment-swift.struct/sceneunderstanding-swift.property.md)
+  The scene-understanding options for the view.
+### Supporting types
+- [ARView.Environment.Color](./environment-swift.struct/color.md)
+  An alias for the color type that’s appropriate for the current platform.
 ### Structures
 - [ARView.Environment.SceneUnderstanding](./environment-swift.struct/sceneunderstanding-swift.struct.md)
   An object that holds scene-understanding options for the view.
-### Instance Properties
-- [var sceneUnderstanding: ARView.Environment.SceneUnderstanding](./environment-swift.struct/sceneunderstanding-swift.property.md)
-  The scene-understanding options for the view.
-### Type Aliases
-- [ARView.Environment.Color](./environment-swift.struct/color.md)
-  An alias for the color type that’s appropriate for the current platform.
 
 ## See Also
 

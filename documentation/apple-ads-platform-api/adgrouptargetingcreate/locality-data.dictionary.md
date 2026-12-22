@@ -21,7 +21,9 @@ Locality IDs are returned by [`Search Geo Locations`](../searches-for-a-list-of-
 
 ```json
 "locality": {
-  "include": ["155356"]
+  "include": [
+    "155356"
+  ]
 }
 ```
 

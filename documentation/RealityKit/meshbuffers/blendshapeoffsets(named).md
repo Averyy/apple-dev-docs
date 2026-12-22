@@ -18,6 +18,11 @@
 static func blendShapeOffsets(named: String) -> MeshBuffers.Semantic<SIMD3<Float>>
 ```
 
+## See Also
+
+### Creating custom semantics
+- [static func custom<Value>(String, type: Value.Type) -> MeshBuffers.Semantic<Value>](./custom%28_,type%29.md)
+
 
 ---
 

@@ -10,7 +10,7 @@
     },
     "https://developer.apple.com/documentation/healthkit/accessing-a-user-s-clinical-records": {
       "file_path": "documentation/HealthKit/accessing-a-user-s-clinical-records.md",
-      "hash": "5a53a10bfc127a129bb8d87fa4f3f69d35fb763df56ffd2848bf41fed325f6c3"
+      "hash": "ad23c8b81a8020f188a26d0fb810c5207cb3bd109aa89d1ff02db1da595b4d6c"
     },
     "https://developer.apple.com/documentation/healthkit/accessing-condensed-workout-samples": {
       "file_path": "documentation/HealthKit/accessing-condensed-workout-samples.md",
@@ -8574,7 +8574,7 @@
     },
     "https://developer.apple.com/documentation/healthkit/reading-and-writing-healthkit-series-data": {
       "file_path": "documentation/HealthKit/reading-and-writing-healthkit-series-data.md",
-      "hash": "9247d58fe7a0586312864a90ea63581eb9c7e56b8013ad0f0b44f1e3066124ab"
+      "hash": "522e5dfca69e5f11b9713aec0c28a40133b8403b2ee92c498b8baf4ab502c6fc"
     },
     "https://developer.apple.com/documentation/healthkit/reading-data-from-healthkit": {
       "file_path": "documentation/HealthKit/reading-data-from-healthkit.md",
@@ -8646,7 +8646,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/healthkit/accessing-a-user-s-clinical-records.json": {
       "file_path": "documentation/HealthKit/accessing-a-user-s-clinical-records.md",
-      "hash": "5a53a10bfc127a129bb8d87fa4f3f69d35fb763df56ffd2848bf41fed325f6c3"
+      "hash": "ad23c8b81a8020f188a26d0fb810c5207cb3bd109aa89d1ff02db1da595b4d6c"
     },
     "https://developer.apple.com/tutorials/data/documentation/healthkit/accessing-condensed-workout-samples.json": {
       "file_path": "documentation/HealthKit/accessing-condensed-workout-samples.md",
@@ -17210,7 +17210,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/healthkit/reading-and-writing-healthkit-series-data.json": {
       "file_path": "documentation/HealthKit/reading-and-writing-healthkit-series-data.md",
-      "hash": "9247d58fe7a0586312864a90ea63581eb9c7e56b8013ad0f0b44f1e3066124ab"
+      "hash": "522e5dfca69e5f11b9713aec0c28a40133b8403b2ee92c498b8baf4ab502c6fc"
     },
     "https://developer.apple.com/tutorials/data/documentation/healthkit/reading-data-from-healthkit.json": {
       "file_path": "documentation/HealthKit/reading-data-from-healthkit.md",

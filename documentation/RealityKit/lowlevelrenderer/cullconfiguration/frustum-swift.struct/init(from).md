@@ -28,6 +28,14 @@ Produces up to six outward-facing planes corresponding to the camera’s view vo
 
 - `camera`: The camera whose view volume defines the frustum.
 
+## See Also
+
+### Creating a frustum
+- [init(cullingPlanes: [LowLevelRenderer.CullConfiguration.Plane])](./init%28cullingplanes%29.md)
+  Creates a frustum with the given culling planes.
+- [var cullingPlanes: [LowLevelRenderer.CullConfiguration.Plane]](./cullingplanes.md)
+  The planes that define the culling volume.
+
 
 ---
 

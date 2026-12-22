@@ -27,6 +27,8 @@ final var geometry: LowLevelMaterialResource.GeometryModifier { get }
   The compiled fragment-stage surface shader.
 - [LowLevelMaterialResource.SurfaceShader](./surfaceshader.md)
   A compiled Metal function that implements the surface shader function.
+- [var lighting: LowLevelMaterialResource.LightingFunction](./lighting.md)
+  The compiled lighting evaluation function.
 - [LowLevelMaterialResource.GeometryModifier](./geometrymodifier.md)
   A compiled Metal function that implements the geometry modifier function.
 - [LowLevelMaterialResource.LightingFunction](./lightingfunction.md)

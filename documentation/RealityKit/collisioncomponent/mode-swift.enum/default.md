@@ -31,6 +31,8 @@ When two objects of this type collide, RealityKit computes the full contact deta
 ### Collision modes
 - [CollisionComponent.Mode.trigger](./trigger.md)
   A trigger collision object.
+- [CollisionComponent.Mode.colliding](./colliding.md)
+  An environmental collision object.
 
 
 ---

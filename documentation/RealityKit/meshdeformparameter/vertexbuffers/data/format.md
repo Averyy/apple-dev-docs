@@ -20,6 +20,16 @@ The format of the vertices.
 let format: MTLVertexFormat
 ```
 
+## See Also
+
+### Accessing buffer data
+- [let buffer: Buffer](./buffer.md)
+  The allocation containing the vertex data.
+- [let stride: Int](./stride.md)
+  The stride of the vertex data.
+- [let offset: Int](./offset.md)
+  The offset of the vertex data.
+
 
 ---
 

@@ -38,6 +38,12 @@ This specifies the width and height of a 2D texture.
 - [Sendable](../../Swift/sendable.md)
 - [SendableMetatype](../../Swift/sendablemetatype.md)
 
+## See Also
+
+### Creating a 2D texture resource
+- [convenience(dimensions:format:contents:)](./init%28dimensions,format,contents%29.md)
+  Asynchronously creates a 2D texture resource from a pixel Metal buffer, or data.
+
 
 ---
 

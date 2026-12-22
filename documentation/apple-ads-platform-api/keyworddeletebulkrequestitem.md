@@ -31,7 +31,7 @@ object KeywordDeleteBulkRequestItem
 
 ## Properties
 
-- `correlationId` (int64): Client-supplied identifier used to correlate this item with its result in the response.
+- `correlationId` (int64): Client-supplied identifier used to correlate this item with its result in the response. Every item must include it, or the request returns a 400 error.
 - `data` (BulkEntityDeleteIdLong): The identifier of the keyword to delete. See [`BulkEntityDeleteIdLong`](./bulkentitydeleteidlong.md).
 
 ## See Also

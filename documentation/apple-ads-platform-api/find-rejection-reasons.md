@@ -11,7 +11,7 @@ Query ad creative rejection reasons for apps and return why each ad creative fai
 
 ## Discussion
 
-This endpoint retrieves a list of ad creative rejection reasons based on filtering and pagination criteria. See [`CreativeRejectionReason`](./creativerejectionreason.md) for the full field reference, including `creativeId` and the `reasonLevel` values.
+This endpoint retrieves a list of ad creative rejection reasons based on filtering and pagination criteria. See [`CreativeRejectionReason`](./creativerejectionreason.md) for the full field reference, including the `reasonLevel` values.
 
 See [`QueryFilterOperator`](./queryfilteroperator.md) for the full set of supported comparison operators.
 
@@ -19,9 +19,19 @@ See [`QueryFilterOperator`](./queryfilteroperator.md) for the full set of suppor
 
 | Field | Type | Operators | Sortable | Description |
 | --- | --- | --- | --- | --- |
-| `adamId` | integer (int64) | `EQUALS` |  | The Adam ID of the app whose product page triggered the rejection |
+| `id` | integer | `EQUALS`, `IN` | Yes | System-assigned identifier for the rejection reason record. |
+| `adamId` | integer (int64) | `EQUALS`, `IN` | Yes | The Adam ID of the app whose product page triggered the rejection |
+| `countryOrRegion` | string | `EQUALS`, `IN` | Yes | Country or region code. |
+| `languageCode` | string | `EQUALS`, `IN` | Yes | BCP-47 language code, for example `en-US`. |
+| `reasonCode` | string | `EQUALS`, `IN` | Yes | Code for the specific rejection reason. |
+| `reasonLevel` | string | `EQUALS`, `IN` | Yes | The level at which the rejection applies. |
+| `reasonType` | string | `EQUALS`, `IN` | Yes | Type of rejection reason. |
+| `supplyPlacement` | string | `EQUALS`, `IN` | No | Supply placement for the rejection. |
+| `supplySource` | string | `EQUALS`, `IN` | Yes | Supply source for the rejection. |
 
-Only `adamId` is confirmed filterable; other [`CreativeRejectionReason`](./creativerejectionreason.md) fields aren’t documented as query filters. The request body is a [`QueryRequest`](./queryrequest.md) composed of [`QueryFilter`](./queryfilter.md) conditions and [`QuerySort`](./querysort.md) directives ([`QuerySortOrder`](./querysortorder.md)), controlled by [`QueryPagination`](./querypagination.md).
+Other [`CreativeRejectionReason`](./creativerejectionreason.md) fields, such as `comment`, aren’t filterable. The request body is a [`QueryRequest`](./queryrequest.md) composed of [`QueryFilter`](./queryfilter.md) conditions and [`QuerySort`](./querysort.md) directives ([`QuerySortOrder`](./querysortorder.md)), controlled by [`QueryPagination`](./querypagination.md).
+
+This endpoint returns 20 rows when `pageSize` is omitted and allows a `pageSize` of up to 5000, higher than the standard 1000. Larger values return an `INVALID_INPUT` error.
 
 ## Payload Examples
 
@@ -59,7 +69,6 @@ POST /v1/rejection-reasons/apps/query
    {
      "id": 112233445,
      "adamId": 123456789,
-     "creativeId": 456789,
      "productPageId": "1a2b3c4d-0001",
      "assetId": null,
      "supplySource": "APPSTORE",
@@ -69,9 +78,7 @@ POST /v1/rejection-reasons/apps/query
      "reasonType": "REJECTION_REASON",
      "reasonCode": "APP_NOT_ELIGIBLE",
      "comment": null,
-     "reasonLevel": "CUSTOM_PRODUCT_PAGE_LOCALE",
-     "creationTime": "2026-02-05T08:30:00.000",
-     "modificationTime": "2026-03-05T08:30:00.000"
+     "reasonLevel": "CUSTOM_PRODUCT_PAGE_LOCALE"
    }
  ],
  "pagination": {

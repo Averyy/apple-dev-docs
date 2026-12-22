@@ -18,6 +18,12 @@
 init()
 ```
 
+## See Also
+
+### Creating a portal material
+- [init(program: PortalMaterial.Program)](./init%28program%29.md)
+  Creates a portal material from a previously compiled program.
+
 
 ---
 

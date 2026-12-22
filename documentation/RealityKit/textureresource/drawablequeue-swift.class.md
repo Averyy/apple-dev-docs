@@ -29,6 +29,8 @@ Each drawable queue can work with at most one consumer, such as a [`RealityRende
 ### Creating a queue
 - [init(TextureResource.DrawableQueue.Descriptor) throws](./drawablequeue-swift.class/init%28_%29.md)
   Create a new drawable queue.
+- [TextureResource.DrawableQueue.Descriptor](./drawablequeue-swift.class/descriptor.md)
+  Describes the texture managed by the drawable queue
 ### Working with queues
 - [var allowsNextDrawableTimeout: Bool](./drawablequeue-swift.class/allowsnextdrawabletimeout.md)
   A Boolean value that determines whether requests for a new drawable expire if the system can’t satisfy them.
@@ -44,9 +46,6 @@ Each drawable queue can work with at most one consumer, such as a [`RealityRende
   The width of each drawable’s texture in pixels.
 - [func nextDrawable() throws -> TextureResource.Drawable](./drawablequeue-swift.class/nextdrawable%28%29.md)
   Returns drawable when one is available, blocking the caller in the meantime.
-### Structures
-- [TextureResource.DrawableQueue.Descriptor](./drawablequeue-swift.class/descriptor.md)
-  Describes the texture managed by the drawable queue
 
 ## See Also
 

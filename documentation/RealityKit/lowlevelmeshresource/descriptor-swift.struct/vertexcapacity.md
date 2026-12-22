@@ -20,6 +20,14 @@ The maximum number of vertices to allocate space for.
 var vertexCapacity: Int { get set }
 ```
 
+## See Also
+
+### Setting capacity limits
+- [var indexCapacity: Int](./indexcapacity.md)
+  The maximum number of indices to allocate space for.
+- [static let maxVertexBufferCount: Int](./maxvertexbuffercount.md)
+  The maximum number of separate vertex buffers the renderer supports.
+
 
 ---
 

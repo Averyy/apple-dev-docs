@@ -898,11 +898,11 @@
     },
     "https://developer.apple.com/documentation/storekit/offering-completing-and-restoring-in-app-purchases": {
       "file_path": "documentation/StoreKit/offering-completing-and-restoring-in-app-purchases.md",
-      "hash": "e090fd45e318adbf258ea64d5a26469805ebf83c4c13d3a536842e3cce7ace50"
+      "hash": "0a48d33b9b6860d62d00ca79f0cb9807198dc0c23d27734726175964bdee37ae"
     },
     "https://developer.apple.com/documentation/storekit/offering-media-for-sale-in-your-app": {
       "file_path": "documentation/StoreKit/offering-media-for-sale-in-your-app.md",
-      "hash": "8f6efda41cea76a8aa658eefbd585cf114571d56dff34107eec79e3cf9eacf79"
+      "hash": "9d2f67a1cce5fa4eb13a383eb27eb9022b09e806cb4ecdca3b0693ad2fc85b4e"
     },
     "https://developer.apple.com/documentation/storekit/original-api-for-in-app-purchase": {
       "file_path": "documentation/StoreKit/original-api-for-in-app-purchase.md",
@@ -5114,7 +5114,7 @@
     },
     "https://developer.apple.com/documentation/storekit/testing-age-assurance-in-sandbox": {
       "file_path": "documentation/StoreKit/testing-age-assurance-in-sandbox.md",
-      "hash": "0b491bc61366a2b4f240b315f6e87030c5bd543a5177d90fa600bfd316241ac9"
+      "hash": "ea202a9ed6f7607ee9e16c626c7da52b062eddff16149fdbc846968c718f4f75"
     },
     "https://developer.apple.com/documentation/storekit/testing-an-auto-renewable-subscription": {
       "file_path": "documentation/StoreKit/testing-an-auto-renewable-subscription.md",
@@ -7034,11 +7034,11 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/offering-completing-and-restoring-in-app-purchases.json": {
       "file_path": "documentation/StoreKit/offering-completing-and-restoring-in-app-purchases.md",
-      "hash": "e090fd45e318adbf258ea64d5a26469805ebf83c4c13d3a536842e3cce7ace50"
+      "hash": "0a48d33b9b6860d62d00ca79f0cb9807198dc0c23d27734726175964bdee37ae"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/offering-media-for-sale-in-your-app.json": {
       "file_path": "documentation/StoreKit/offering-media-for-sale-in-your-app.md",
-      "hash": "8f6efda41cea76a8aa658eefbd585cf114571d56dff34107eec79e3cf9eacf79"
+      "hash": "9d2f67a1cce5fa4eb13a383eb27eb9022b09e806cb4ecdca3b0693ad2fc85b4e"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/original-api-for-in-app-purchase.json": {
       "file_path": "documentation/StoreKit/original-api-for-in-app-purchase.md",
@@ -11250,7 +11250,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/testing-age-assurance-in-sandbox.json": {
       "file_path": "documentation/StoreKit/testing-age-assurance-in-sandbox.md",
-      "hash": "0b491bc61366a2b4f240b315f6e87030c5bd543a5177d90fa600bfd316241ac9"
+      "hash": "ea202a9ed6f7607ee9e16c626c7da52b062eddff16149fdbc846968c718f4f75"
     },
     "https://developer.apple.com/tutorials/data/documentation/storekit/testing-an-auto-renewable-subscription.json": {
       "file_path": "documentation/StoreKit/testing-an-auto-renewable-subscription.md",

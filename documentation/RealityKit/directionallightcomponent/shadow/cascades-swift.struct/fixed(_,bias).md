@@ -26,6 +26,12 @@ Accepted values are 1, 2, 3, and 4.
 
 The optional `bias` parameter can be used to shift the cascade splits (where one cascade ends and the next begins) closer to or farther from the camera, useful in viewing configurations where more shadow resolution is desired near to or far from the viewer. The valid range of this parameter is `(-1.0, 1.0)`, where `-1.0` maps the first cascade split onto the near plane and `1.0` moves the last cascade split to the far plane. The default value is `0.0`.
 
+## See Also
+
+### Creating cascades
+- [static var automatic: DirectionalLightComponent.Shadow.Cascades](./automatic.md)
+  Allow the engine to determine the optimal number of shadow cascades to use – depending on the scene and camera configuration in any given frame.
+
 
 ---
 
