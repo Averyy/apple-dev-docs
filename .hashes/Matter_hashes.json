@@ -16070,7 +16070,7 @@
     },
     "https://developer.apple.com/documentation/matter/mtrbaseclusterbarriercontrol/subscribeattributebarriercloseevents(withmininterval:maxinterval:params:subscriptionestablished:reporthandler:)": {
       "file_path": "documentation/Matter/mtrbaseclusterbarriercontrol/subscribeattributebarriercloseevents(withmininterval,maxinterval,params,subscriptionestablished,reporthandler).md",
-      "hash": "2fffa79a39fa46d9e4abe9c95c1d697b8ec0cc49af9e52318d41ee6745f095cb"
+      "hash": "69dfbca150701d731a4d9aa8ee06ccdf130ffd5c189beaed2d8268b71bc09531"
     },
     "https://developer.apple.com/documentation/matter/mtrbaseclusterbarriercontrol/subscribeattributebarriercloseperiod(with:subscriptionestablished:reporthandler:)": {
       "file_path": "documentation/Matter/mtrbaseclusterbarriercontrol/subscribeattributebarriercloseperiod(with,subscriptionestablished,reporthandler).md",
@@ -113618,7 +113618,7 @@
     },
     "https://developer.apple.com/tutorials/data/documentation/matter/mtrbaseclusterbarriercontrol/subscribeattributebarriercloseevents(withmininterval:maxinterval:params:subscriptionestablished:reporthandler:).json": {
       "file_path": "documentation/Matter/mtrbaseclusterbarriercontrol/subscribeattributebarriercloseevents(withmininterval,maxinterval,params,subscriptionestablished,reporthandler).md",
-      "hash": "2fffa79a39fa46d9e4abe9c95c1d697b8ec0cc49af9e52318d41ee6745f095cb"
+      "hash": "69dfbca150701d731a4d9aa8ee06ccdf130ffd5c189beaed2d8268b71bc09531"
     },
     "https://developer.apple.com/tutorials/data/documentation/matter/mtrbaseclusterbarriercontrol/subscribeattributebarriercloseperiod(with:subscriptionestablished:reporthandler:).json": {
       "file_path": "documentation/Matter/mtrbaseclusterbarriercontrol/subscribeattributebarriercloseperiod(with,subscriptionestablished,reporthandler).md",
