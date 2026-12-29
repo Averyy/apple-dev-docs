@@ -271,7 +271,7 @@ docker exec apple-docs-mcp sh -c "$LOG" | awk '/^20[0-9][0-9]-/{m=substr($0,1,16
 - A word is counted only once 10 different callers used it that day. All platform addresses together count as one.
 - An app is named beside a text only if it is in `KNOWN_APPS` or 10 callers used it that day.
 - `scrub` takes out emails, links, addresses, phone numbers and anything like a key. On purpose it would rather remove too much: about 1 in 500 of the symbol names over 20 characters go too (`CFSwapInt32HostToBig`).
-- A change to any of this changes `landing/privacy.html` in the same commit.
+- If a change to any of this makes a sentence of `landing/privacy.html` untrue, that page changes in the same commit.
 
 **The page** is one file, `stats_page/stats.html`, sent whole with its fonts inlined. The content security policy allows its one script and one style block by hash, so `style=` and `on…=` attributes don't work: set styles from the script. The layout follows the pcbparts dashboard (`~/Code/pcbparts-mcp/dashboard`), in the colours and fonts of `site/`. Callers' text is only ever added as text, never as HTML. The index's state comes from `/health`.
 
@@ -367,4 +367,4 @@ docker compose -f docker-compose.local.yml down -v  # -v removes volumes
 - MCP tools use **fully qualified names**: `apple-docs:search_apple_docs`
 - Don't include stateful tools that don't persist over HTTP
 
-**`landing/privacy.html` is the privacy policy** (`https://xdocs.dev/privacy.html`, linked from the footer, the sitemap and the README's Privacy section; the Claude Connectors Directory listing points at it). It describes what the code does, so update it, with its "Effective" date, whenever a change alters what is logged (any `logger` line holding a tool argument or IP address), what the usage page counts or keeps, the rate limiter, a cache, the log rotation, a provider (hosting, Cloudflare), or what the landing page loads from third parties (Google Fonts). Tool descriptions and the server `instructions` say only what the tools do: no instructions to the model ("always call X first"), as the directory requires.
+**`landing/privacy.html` is the privacy policy** (`https://xdocs.dev/privacy.html`, linked from the footer, the sitemap and the README's Privacy section; the Claude Connectors Directory listing points at it). The live page is `site/src/privacy.html` (the website's own repo); keep the two the same. It says only what is required: what is collected, why, how it is shared, how long it is kept, the reader's rights and the contact address. Never name the host or other providers, and add no technical detail. Update it, with its "Effective" date, only when a change makes a sentence in it untrue. Tool descriptions and the server `instructions` say only what the tools do: no instructions to the model ("always call X first"), as the directory requires.

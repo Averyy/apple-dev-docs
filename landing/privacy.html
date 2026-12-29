@@ -75,126 +75,26 @@
         <h1>Privacy Policy</h1>
         <p class="updated">Effective December 29, 2026</p>
 
-        <div class="summary">
-            <ul>
-                <li>xdocs is a free, read-only search service over public developer documentation. It has no accounts, cookies, ads or third-party analytics.</li>
-                <li>To answer a request, the server reads the tool arguments your AI client sends: search text, a page path or symbol name, and filters. It keeps anonymized searches so we can improve the results. A call that fails with an internal error is also written to the server's log.</li>
-                <li>The server counts how it is used: calls, apps, errors, filters and popular search words. The counts hold no IP address and nothing else that identifies you, and only the maintainer can see them.</li>
-                <li>Every request passes through our HTTPS proxy, which can log your IP address with the request's path and headers, but never its content. The MCP server itself holds your IP address in memory for rate limiting, usually for a few minutes, and logs it only if you go over the limit. To count callers it uses a scrambled code made from the address, which it keeps in memory until midnight at the latest and never writes down.</li>
-                <li>We never see your conversations, chat history, memory or files. We don't sell or share personal data, and we don't use any of it to train AI models.</li>
-                <li>The home page loads its fonts from Google Fonts, so Google sees your IP address when you open it.</li>
-            </ul>
-        </div>
-
-        <h2>Scope</h2>
-        <p>This policy covers the hosted service at xdocs.dev: the MCP server at <code>https://xdocs.dev/mcp</code>, its <code>/health</code> endpoint, and the website at <code>https://xdocs.dev</code>. The code is open source. If you run your own copy, you operate it and this policy doesn't apply to it.</p>
-        <p>Your AI client (Claude, Cursor, VS Code or another) and its provider handle your conversations under their own privacy policies.</p>
-
-        <h2>Who we are</h2>
-        <p>xdocs is an independent project run by one developer ("we"). Contact: <a href="mailto:info@xdocs.dev">info@xdocs.dev</a>. xdocs is not affiliated with, endorsed by or sponsored by Apple Inc. or Anthropic.</p>
-
-        <h2>What we collect and why</h2>
-
-        <h3>Tool arguments</h3>
-        <p>When your AI client calls a tool, the server receives the tool's arguments: search text, framework and platform filters, a page path or symbol name, and paging options. It uses them to search its own copy of the documentation, which runs on the same server, and returns the result. Replies aren't stored. A search's text and the list of pages it returned stay in memory for about five minutes, so the server can tell whether the search worked. The text can then be kept without anything that says who sent it: see <a href="#usage">Usage statistics</a>.</p>
-        <p>The server's log records arguments only when something goes wrong:</p>
+        <h2>What we collect</h2>
         <ul>
-            <li><strong>A call, or one of its steps, fails with an internal error</strong> (for example, while the search engine restarts). The log line holds the search text, page path or symbol name, so we can find and fix the failure.</li>
-            <li><strong>A call or MCP message is rejected as invalid</strong> (for example, search text over 256 characters, or a word where a number is expected). The log line holds only the names of the rejected arguments, not their values; for a malformed MCP message, only its type.</li>
+            <li><strong>Searches.</strong> We keep anonymized searches and page lookups, and usage counts, to fix problems and improve the results. Please don't put personal data in a search.</li>
+            <li><strong>IP addresses.</strong> We use them to limit requests and prevent abuse. They can appear in our server logs.</li>
+            <li><strong>Website visits.</strong> We count visits without cookies: the page, the referring site, approximate location, browser and device.</li>
+            <li><strong>Emails</strong> you send us.</li>
         </ul>
-        <p>The search engine doesn't record search text. Its log has one line per request the server makes to it (time, method, path and status), never the search text or your IP address, and its usage telemetry is turned off.</p>
+        <p>We never see your conversations, files or memory.</p>
 
-        <h3>IP addresses</h3>
-        <ul>
-            <li><strong>Rate limiting.</strong> Each IP address may send 120 MCP requests a minute; each of the published addresses that Claude and ChatGPT call connectors from, which all their users share, may make 1,000. To enforce this, the server keeps in memory the times of each address's requests from the last minute. Times older than a minute are dropped, and an address with no recent requests is removed at the next cleanup, which runs at most every 5 minutes while requests keep arriving (so usually within about 6 minutes; with no traffic at all, at the next request). All of them are cleared whenever the server restarts.</li>
-            <li><strong>Going over the limit.</strong> For each request it refuses because the limit was reached, the server logs a line with the address and its request count.</li>
-            <li><strong>Request log.</strong> For each request, the server logs the method, path (with any query string), HTTP version and status, and the address that connected to it: for requests made through <code>https://xdocs.dev</code>, that is our proxy's address, not yours.</li>
-            <li><strong>Our HTTPS proxy.</strong> Every request to xdocs.dev passes through our web server (Caddy), which handles HTTPS. Its log can record a request's time, your IP address, the path and the request headers, such as User-Agent; it always records a request it fails to pass on, for example during a redeploy of 10 to 20 seconds. By default it hides authorization headers and cookies. It never records the request body, which is where tool arguments travel.</li>
-            <li><strong>Counting callers.</strong> To count different callers, and to notice when the same caller searches again, the server turns your IP address and your client's User-Agent into short codes, using a random key. The codes and the key exist only in memory. They are thrown away at midnight Eastern time and at every restart, and are never written down or logged, so nothing we keep can be traced back to an address or followed from one day to the next. The addresses that all Claude or ChatGPT users share are never counted as one caller.</li>
-        </ul>
-        <p>If you use xdocs as a connector in Claude.ai, the Claude apps or ChatGPT, the requests come from Anthropic's or OpenAI's servers, so the IP address we see is theirs, not yours. From Claude Code, Cursor, VS Code or another client on your computer, it is the address of your network.</p>
+        <h2>How we share it</h2>
+        <p>We don't sell your data, show ads or train AI models on it. Service providers process data for us, only to run and improve xdocs. We share it with authorities only if the law requires it.</p>
 
-        <h3>Client name and User-Agent</h3>
-        <p>MCP clients send their name and version when they connect, and HTTP requests carry a User-Agent header. The server counts calls by app name and version, such as "claude-code 2.1". If a client sends no name, the product name and version at the start of its User-Agent are used instead. The server doesn't log or store the rest of that header; only our proxy's log can hold it (above). Nothing about callers is ever shown publicly.</p>
-
-        <h3>API keys</h3>
-        <p>If we have given you an API key to lift the rate limit, the server checks it in memory and never logs it.</p>
-
-        <h3>Email</h3>
-        <p>If you email <a href="mailto:info@xdocs.dev">info@xdocs.dev</a>, Cloudflare Email Routing forwards your message to the maintainer's mailbox. We keep it as long as we need it to answer you, and delete it if you ask.</p>
-
-        <h3 id="usage">Usage statistics</h3>
-        <p>The server counts how it is used: calls, apps and versions, filters, errors, speed, popular search words, and the number of different callers. We also store anonymized searches and page lookups, with what was opened next, so we can fix failed searches and improve the results. Nothing we store says who sent them.</p>
-<p>Email addresses, phone numbers, IP addresses, and anything that looks like a password or key are removed first. That check is automatic and can miss something, so please don't put personal data or secrets in a search. Only the maintainer can see the statistics, and may use AI tools to study the searches. No outside analytics service is involved.</p>
-        <p>The <code>/health</code> endpoint is public and reports only facts about the index: its status, document and framework counts, and when it was last updated.</p>
-
-        <h2>What we don't collect</h2>
-        <ul>
-            <li>No accounts or sign-in, and no names or email addresses unless you email us.</li>
-            <li>No conversations, chat history, memory or files. An MCP server receives only the tool arguments your client sends it.</li>
-            <li>No cookies, tracking pixels or third-party analytics, on the server or the website, and nothing that follows you from one day to the next or to other sites.</li>
-            <li>No selling or sharing of personal data, no advertising, and no use of your data to train AI models.</li>
-        </ul>
-
-        <h2>The website</h2>
-        <p>xdocs.dev sets no cookies, uses no local storage and runs no analytics. The home page loads its fonts from Google Fonts (<code>fonts.googleapis.com</code> and <code>fonts.gstatic.com</code>), so your browser sends Google your IP address, browser details and the page's address; <a href="https://policies.google.com/privacy" rel="noopener">Google's privacy policy</a> covers that. This privacy page loads nothing from third parties. The home page loads its skill text and its live status (<code>/health</code>) from xdocs.dev itself; those requests appear in our request log like any other. Links to GitHub, Buy Me a Coffee, Apple and Anthropic take you to those sites, under their own policies.</p>
-
-        <h2>Who we share data with</h2>
-        <p>We don't sell, rent or share personal data. These providers handle data for us:</p>
-        <div class="table-wrap">
-            <table>
-                <thead><tr><th>Provider</th><th>What it does for us</th><th>What it handles</th></tr></thead>
-                <tbody>
-                    <tr><td>Leaseweb Canada (Montreal, Canada)</td><td>Hosts our server</td><td>The server, its logs and its usage statistics are stored on its hardware</td></tr>
-                    <tr><td>Cloudflare</td><td>DNS for xdocs.dev, and Email Routing for info@xdocs.dev</td><td>Emails you send us. Web and MCP traffic doesn't pass through Cloudflare</td></tr>
-                    <tr><td>Google</td><td>Fonts for the home page</td><td>Your IP address and browser details when you open the home page</td></tr>
-                </tbody>
-            </table>
-        </div>
-        <p>The tools never call Apple or any other site while answering you: every result comes from our own copy of the documentation, which a separate job refreshes twice a week. Results link to the original pages on developer.apple.com, docs.swift.org, swift.org, swiftpackageindex.com, github.com, ml-explore.github.io and apple.github.io, and the pages themselves link to other sites. If you or your AI client open a link, that site's privacy policy applies.</p>
-        <p>We disclose data to authorities only when the law requires it.</p>
-
-        <h2>How long we keep data</h2>
-        <div class="table-wrap">
-            <table>
-                <thead><tr><th>Data</th><th>Where</th><th>How long</th></tr></thead>
-                <tbody>
-                    <tr><td>Tool arguments, and the list of pages a search returned</td><td>Server memory</td><td>About five minutes</td></tr>
-                    <tr><td>Usage counts, and anonymized searches and page lookups</td><td>Statistics file on the server, and our copies of it</td><td>As long as they help us improve the results</td></tr>
-                    <tr><td>Codes made from IP addresses, for counting callers</td><td>Server memory</td><td>Until midnight Eastern time or the next restart, whichever is first</td></tr>
-                    <tr><td>Arguments of calls that fail with an internal error; the names (not values) of invalid calls' arguments</td><td>Server log</td><td>Until the log rotates them out. It rotates at 10 MB and keeps the last 5 old files, so there is no fixed time limit: with little traffic, a line can stay for months</td></tr>
-                    <tr><td>IP addresses for rate limiting</td><td>Server memory</td><td>Usually up to about 6 minutes after your last request; all cleared on every restart</td></tr>
-                    <tr><td>IP address of each request refused by the rate limit</td><td>Server log</td><td>As above: until rotated out</td></tr>
-                    <tr><td>Request log (method, path, status; for requests through xdocs.dev, the proxy's address, not yours)</td><td>Server log</td><td>As above: until rotated out</td></tr>
-                    <tr><td>Requests at the proxy (time, IP address, path, headers)</td><td>Proxy log</td><td>Until the proxy's log rotates them out or its container is recreated; no fixed time limit</td></tr>
-                    <tr><td>Search engine and indexer logs</td><td>Server</td><td>No search text or IP addresses (one line per internal request); rotate at 10 MB, last 5 old files kept</td></tr>
-                    <tr><td>Container log</td><td>Server</td><td>Only startup and process status messages, no request data; 10 MB, last 3 files kept, deleted at each redeploy</td></tr>
-                    <tr><td>Framework list</td><td>Server memory</td><td>Refreshed every 5 minutes; holds no request data</td></tr>
-                    <tr><td>Your emails to us</td><td>Our mailbox</td><td>Until we no longer need them, or you ask us to delete them</td></tr>
-                </tbody>
-            </table>
-        </div>
-        <p>The server's logs and statistics file are kept on a storage volume that survives redeploys, so redeploying doesn't delete them.</p>
-
-        <h2>Security</h2>
-        <ul>
-            <li>xdocs.dev is served over HTTPS; plain-HTTP requests are redirected to HTTPS.</li>
-            <li>Logs stay on our server and are never uploaded or shared. Only the maintainer can access them, the statistics and our copies of the statistics.</li>
-            <li>The search index holds only public documentation, nothing about users.</li>
-        </ul>
+        <h2>How long we keep it</h2>
+        <p>Logs are deleted as new ones replace them. We keep the rest only as long as we need it for the purposes above.</p>
 
         <h2>Your rights</h2>
-        <p>Depending on where you live (for example under the EU or UK GDPR, Canada's PIPEDA or California's CCPA), you can ask what personal data we hold about you, and ask us to correct or delete it or to stop using it. Since there are no accounts, we can find log lines only if you tell us your IP address and roughly when you used xdocs. The usage statistics hold nothing that would let us find what came from you. Email <a href="mailto:info@xdocs.dev">info@xdocs.dev</a> and we'll reply within 30 days.</p>
-        <p>Under the GDPR, we rely on our legitimate interests: running the service, protecting it from abuse (the rate limit) and fixing failures and poor results (the error logs and usage statistics). We don't sell or share personal information as the CCPA defines those terms, and we don't collect sensitive personal information. You can also complain to your data-protection authority; in Canada, that is the Office of the Privacy Commissioner.</p>
+        <p>You can ask what personal data we have about you, or ask us to correct or delete it. Email <a href="mailto:info@xdocs.dev">info@xdocs.dev</a>.</p>
 
-        <h2>Children</h2>
-        <p>xdocs is a tool for software developers and isn't directed at children under 13 (under 16 in the EU). We don't knowingly collect children's personal data.</p>
-
-        <h2>Changes to this policy</h2>
-        <p>We post every change on this page and update the date at the top. If a change is material, such as new data collected or a new provider, we also announce it on the home page and in the project's README. The page's full history is public in the <a href="https://github.com/Averyy/apple-dev-docs/commits/main/landing/privacy.html" rel="noopener">GitHub repository</a>.</p>
-
-        <h2>Contact</h2>
-        <p>For privacy questions, data requests or security reports, email <a href="mailto:info@xdocs.dev">info@xdocs.dev</a>.</p>
+        <h2>Changes</h2>
+        <p>We post any change to this policy on this page.</p>
     </main>
 
     <footer>

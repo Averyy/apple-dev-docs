@@ -139,7 +139,7 @@ No parameters. Returns the server version, the search backend's status and the f
 
 ## Privacy
 
-The hosted server at xdocs.dev is read-only and has no accounts, cookies or third-party analytics. It uses tool arguments to answer the call, and logs them only when a call fails with an internal error (for a call rejected as invalid, only the names of its arguments). New on December 29, 2026: it counts how it is used, and keeps anonymized searches to improve the results. IP addresses are held in memory for rate limiting and logged only when a request is refused by the rate limit; the HTTPS proxy in front of the server can log requests (IP address, path, headers), never their content. It never sees conversations, chat history, memory or files. Full policy, with retention and the providers involved: [xdocs.dev/privacy.html](https://xdocs.dev/privacy.html). Self-hosted copies are run by whoever hosts them.
+The hosted server at xdocs.dev needs no account and never sees your conversations, files or memory. It keeps anonymized searches and usage counts to fix problems and improve the results. Privacy policy: [www.xdocs.dev/privacy.html](https://www.xdocs.dev/privacy.html). Self-hosted copies are run by whoever hosts them.
 
 ## Running it yourself
 
