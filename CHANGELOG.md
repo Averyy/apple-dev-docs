@@ -2,6 +2,29 @@
 
 Release notes for the xdocs MCP server (`mcp-server/`), its indexer and its deployment, newest first. Versions are `SERVER_VERSION` in `mcp-server/apple_docs_mcp.py`; most releases are also a commit titled `MCP server <version>: …` (`git log --grep '^MCP server'`). The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [3.10.0] - 2026-12-29
+
+### Search
+- A question naming a framework finds that framework's page: "How do I present a sheet in SwiftUI?" returns SwiftUI's `sheet(isPresented:onDismiss:content:)` first (it was fifth, behind StoreKit's `presentMultiSeatDataSharingConsentSheet`). The framework's name now counts among the words its pages hold, and a symbol whose name lacks some of the words is ranked by how much of its own name the question covers.
+- A plural finds the thing itself within a framework: "SwiftUI sheets" returns SwiftUI's two `sheet` modifiers first, "UIKit storyboards" `UIStoryboard`, "GameKit leaderboards" `GKLeaderboard`. Only types with exactly that name were looked up, so "SwiftUI sheets" returned an ImagePlayground page and release notes. A framework without such a type now gives its type of that name after a prefix, else its functions of that name. Not its properties: trying those put three properties named `window` first for "AppKit windows". Some of these searches send one or two more requests to Meilisearch ("SwiftUI sheets" 7 to 9).
+- A product's name is no symbol. "iPhone Duo", "iPhone camera zoom" and "iPad multitasking" put enum cases named `iPhone` and `iPad` first. A name starting in lower case that is inside more article titles ("Designing for iPhone Duo") than symbols are named so is now searched as a word: `iPhone` is in 14 titles and names 3 symbols, `userInfo` is in 3 and names 78, so it stays a symbol. Looked up in the same multi-search as the other names, at most three a query, so it adds no request.
+- `expand_result` opens a page named as a call: `View.onChange(of:)`, `Array.sorted(by:)`, `UIImage(systemName:)`, `onChange(of:)`. It said "not found", though search lists those pages. A package's copy of an inherited symbol is left out.
+
+### Eval
+- hit@3 / MRR without `platform`, on the December 15 docs: golden 0.912/0.898 → 0.926/0.900, gut checks 0.810/0.740 → 0.821/0.749 (15 queries rank higher, 2 lower), holdout (part of the gut checks) 0.760/0.737 → 0.800/0.765 (5 higher, none lower), dev 0.847/0.790 → 0.847/0.792, inherited members 0.957/0.921 → 0.957/0.922. With `ios` and `macos`, hit@3 is the same or higher on each of these sets.
+- 64 how-to questions written before any change was run: 0.609/0.501 → 0.625/0.534; `ios` 0.594 → 0.625, `macos` 0.547 → 0.531 (hit@3).
+- 60 short questions that name a framework and a topic ("SwiftUI sheets", "CloudKit zones"), with their pages written down from the docs folder before any was run: hit@3 0.533 → 0.850, `ios` 0.517 → 0.800, `macos` 0.467 → 0.700. The right page is first for 0.633 of them, up from 0.400 (26 rank higher, 1 lower).
+- Still weak, and not fixable by word matching: "request camera permission" (Apple's page says "authorization") and "read heart rate from HealthKit" (`lowHeartRateEvent` first).
+
+### Usage page
+- New private page at `https://xdocs.dev/mcp/stats`, served by the MCP server itself: no new container, DNS or proxy change. It shows where the server lets people down (searches that found nothing or probably went wrong, pages it doesn't have, errors, rejected arguments, slow calls, rate limit refusals), then calls, callers, apps, filters, popular words, and releases and restarts. Today, yesterday, 7, 30 or 90 days against the period before.
+- New setting `DASHBOARD_PASSWORD` (user `admin`). Blank, the default: no page, and nothing is counted.
+- Until now the server counted nothing. Counts and the text of searches are kept for 190 days in `/data/logs/usage.db`. No address is stored. Counting starts with the first deploy that has the password set: there is no earlier history.
+- Why it follows searches: questions naming "iPhone" or "iPad" ranked junk first, and nothing showed it. On a local run over the full index, with simulated callers asking 14 such questions among real developer queries, the page flagged searches that name a device (67% went wrong, 28% overall) and the word "iphone" (75%).
+
+### Privacy
+- `landing/privacy.html`, effective December 29, 2026, says that searches are kept without anything that identifies the sender, and what is counted. The home page and the README no longer say that nothing is kept.
+
 ## [3.9.0] - 2026-12-13
 
 `PROCESSOR_VERSION` 7 triggers one rebuild by swap. The old index serves searches until the swap.

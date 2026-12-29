@@ -49,8 +49,12 @@ tests/
 **/tests/
 **/test_*
 
+# The website, a repository of its own
+/site
+
 # Build artifacts
 mcp-server/vectorstore/
+mcp-server/logs/
 scripts/data.ms/
 meilisearch/
 

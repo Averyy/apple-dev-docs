@@ -25,7 +25,7 @@ import logging
 import math
 import unicodedata
 from collections import defaultdict
-from typing import Annotated, Callable, Dict, Hashable, List, NamedTuple, Optional, Any, Tuple, TypeVar
+from typing import Annotated, Callable, Dict, Hashable, Iterable, List, NamedTuple, Optional, Any, Tuple, TypeVar
 from pathlib import Path
 from urllib.parse import quote, unquote, urlsplit
 
@@ -60,6 +60,8 @@ from mcp.server.mcpserver.exceptions import ToolError
 from mcp.server.transport_security import TransportSecuritySettings
 from mcp.types import ToolAnnotations
 
+import usage_stats
+
 # =============================================================================
 # CONFIGURATION
 # =============================================================================
@@ -68,7 +70,7 @@ MEILISEARCH_URL = os.getenv("MEILI_HTTP_ADDR", "http://localhost:7700")
 # An empty MEILI_SEARCH_KEY is unset (docker-compose.yml passes it even when it isn't), so the master key serves
 MEILISEARCH_API_KEY = os.getenv("MEILI_SEARCH_KEY") or os.getenv("MEILI_MASTER_KEY", "")
 INDEX_NAME = "apple-docs"
-SERVER_VERSION = "3.9.0"
+SERVER_VERSION = "3.10.0"
 HTTP_PORT = int(os.getenv("HTTP_PORT", "8000"))
 BUILD_TIME = os.getenv("BUILD_TIME", "unknown")
 DOCS_UPDATED = os.getenv("DOCS_UPDATED", "unknown")
@@ -100,6 +102,9 @@ PLATFORM_CIDRS = os.getenv("PLATFORM_CIDRS", "160.79.104.0/21,153.61.208.0/20")
 # https://openai.com/chatgpt-connectors.json into the image on every build, and the copy
 # committed beside this file is the fallback
 OPENAI_RANGES_FILE = os.getenv("OPENAI_RANGES_FILE", str(Path(__file__).parent / "chatgpt-connectors.json"))
+
+DASHBOARD_PASSWORD = os.getenv("DASHBOARD_PASSWORD", "")
+LOG_PATH = os.getenv("LOG_PATH", str(Path(__file__).parent / "logs"))
 
 # Token optimization settings
 MAX_TOKEN_BUDGET = 25000
@@ -363,10 +368,13 @@ WILDCARD_NAME_LIMIT = 10000
 # page named "data" alike (a property of hundreds of types, and Foundation's Data), so its
 # top matches for the name alone often miss the type.
 SYMBOL_CANDIDATES = 100
+PRODUCT_NAME_TITLES = 10
+PRODUCT_NAMES_MAX = 3
 # Kinds that are types (scripts/metadata_extractor.py kind_mappings): a type is preferred
 # over members of the same name (SwiftUI's Text struct over AVCaption.Ruby's text)
 TYPE_KINDS = ("class", "struct", "enum", "protocol", "actor", "typealias", "union", "type", "namespace")
 TYPE_KINDS_FILTER = "kind IN [" + ", ".join(f'"{kind}"' for kind in TYPE_KINDS) + "]"
+FUNCTION_KINDS = ("method", "function", "macro")
 # The kinds a name written '@Name' can be (SIGIL_RE): a property wrapper or result
 # builder (a struct, class or enum, or a typealias of one: Foundation's Published), a
 # global actor (MainActor), or an attached macro; never a protocol or a C type. A name
@@ -914,7 +922,11 @@ def named_symbol_boost(hit: Dict, words: List[str], typed: str = "") -> float:
     picker in SwiftUI", "Error handling Swift"): that word names a symbol only with another
     capital after its first letter ("NavigationView navigationBarTitle"). "Button SwiftUI"
     is no sentence, and a first word written '@Name' or '#Name' is no sentence's start
-    ("#Preview macro")."""
+    ("#Preview macro").
+
+    A product's name names no symbol (the hit's '_proper': NamedPages.join_identifiers)."""
+    if hit.get("_proper"):
+        return 0.0
     name = str(hit.get("api_name", ""))
     if (len(words) > 1 and hit.get("kind") not in NON_SYMBOL_KINDS and name != name.lower()
             and (name in words or name in [word.strip(NAME_EDGE_CHARS) for word in words])):
@@ -997,7 +1009,7 @@ def calculate_relevance_score(hit: Dict, query: str, asked: str = "") -> float:
     if not boost and deprecation_matches(str(hit.get("deprecation") or ""), query):
         ranking *= DEPRECATED_RANKING_FACTOR
     if not boost and len(query.split()) > 1:
-        boost = title_words_boost(hit, rest)
+        boost = title_words_boost(hit, rest, len(content_words(strip_sigils(query))) - len(content_words(rest)))
     # Rounded, so that hits Meilisearch ranks alike compare equal (see rank_hits)
     relevance = round(ranking * (1 - TITLE_BOOST_MAX) + boost, 6)
     if named and not is_platform_name(hit):
@@ -1018,23 +1030,45 @@ def title_word_match(query_word: str, title_word: str) -> bool:
     return len(short) >= TITLE_WORD_MIN and long.startswith(short) and len(long) - len(short) <= TITLE_WORD_ENDING
 
 
-def title_words_share(title: str, query: str) -> float:
-    """The share of a query's words (QUESTION_STOP_WORDS left out; 0 for fewer than two)
-    that title holds (title_word_match), its CamelCase names split into words
-    ('TimelineProvider' holds 'timeline' and 'provider'), also after an acronym
-    ('UIDocumentPicker' holds 'ui', 'document' and 'picker', not 'uidocument')."""
-    words = [word for word in re.findall(r"\w+", query.lower()) if word not in QUESTION_STOP_WORDS]
-    if len(words) < 2:
-        return 0.0
+def content_words(text: str) -> List[str]:
+    """The words of text, lowercased, QUESTION_STOP_WORDS left out."""
+    return [word for word in re.findall(r"\w+", text.lower()) if word not in QUESTION_STOP_WORDS]
+
+
+def name_words(title: str) -> List[str]:
+    """The words of a title, lowercased, its CamelCase names split ('TimelineProvider' holds
+    'timeline' and 'provider'), also after an acronym ('UIDocumentPicker' holds 'ui',
+    'document' and 'picker', not 'uidocument')."""
     split = re.sub(r"([A-Z]+)([A-Z][a-z])", r"\1 \2", re.sub(r"([a-z0-9])([A-Z])", r"\1 \2", title))
-    title_words = re.findall(r"[a-z0-9_]+", split.lower())
-    return sum(any(title_word_match(word, title_word) for title_word in title_words) for word in words) / len(words)
+    return re.findall(r"[a-z0-9_]+", split.lower())
 
 
-def title_words_boost(hit: Dict, query: str) -> float:
+def title_words_share(title: str, query: str, named: int = 0) -> float:
+    """The share of a query's words (content_words; 0 for fewer than two) that title holds
+    (title_word_match, name_words).
+
+    named: how many words, besides query's, name the page's framework. The page holds those
+    as well, once its title holds another of the words: 'present a sheet in SwiftUI' asks
+    three things, and SwiftUI's sheet answers two, as a StoreKit page titled with 'present'
+    and 'sheet' does."""
+    words = content_words(query)
+    if len(words) + named < 2:
+        return 0.0
+    title_words = name_words(title)
+    held = sum(any(title_word_match(word, title_word) for title_word in title_words) for word in words)
+    return (held + named) / (len(words) + named) if held else 0.0
+
+
+def title_words_boost(hit: Dict, query: str, named: int = 0) -> float:
     """TITLE_WORDS_BOOST times the share of query's words the hit's title holds
-    (title_words_share), when that is at least TITLE_WORDS_MIN_SHARE; a symbol's title is
-    its api_name ('requestWhenInUseAuthorization', not its argument labels), else 0.
+    (title_words_share, with named), when that is at least TITLE_WORDS_MIN_SHARE; a symbol's
+    title is its api_name ('requestWhenInUseAuthorization', not its argument labels), else 0.
+
+    A symbol whose name lacks some of the words gets it times the share of the name's own
+    words the query holds: each further word of a name makes it another thing
+    ('presentMultiSeatDataSharingConsentSheet' isn't 'present a sheet', 'sheet' is). An
+    article's title is a sentence, and a name holding every word of the query is an answer
+    whatever else it says ('DefaultStringInterpolation' for 'string interpolation').
 
     A deprecated page gets none: this boost is for a page the query describes, not names,
     and a query describing a task ("schedule a local notification") is answered by the
@@ -1045,8 +1079,14 @@ def title_words_boost(hit: Dict, query: str) -> float:
     kind = str(hit.get("kind", ""))
     title = str(hit.get("title", ""))
     name = title if kind in NON_SYMBOL_KINDS else str(hit.get("api_name") or title)
-    share = title_words_share(name, query)
-    return TITLE_WORDS_BOOST * share if share >= TITLE_WORDS_MIN_SHARE else 0.0
+    share = title_words_share(name, query, named)
+    if share < TITLE_WORDS_MIN_SHARE:
+        return 0.0
+    if share < 1 and kind not in NON_SYMBOL_KINDS:
+        asked = content_words(query)
+        own = [word for word in name_words(name) if word not in QUESTION_STOP_WORDS]
+        share *= sum(any(title_word_match(word, other) for other in asked) for word in own) / max(1, len(own))
+    return TITLE_WORDS_BOOST * share
 
 
 def spelled_name(query: str) -> str:
@@ -1177,6 +1217,18 @@ def api_name_filter(name: str) -> str:
 
 # The fields of a symbol lookup's candidates (symbol_candidates)
 SYMBOL_FIELDS = ["title", "framework", "kind", "url", "file_path", "api_name", "platforms", IMPORTANCE_FIELD]
+
+
+def called_pages(call: Tuple[str, str, List[str]], filters: List[str]) -> List[Dict[str, Any]]:
+    """The pages a call names ('View.onChange(of:)', 'UIImage(systemName:)', 'onChange(of:)'),
+    in the order search_apple_docs lists them."""
+    def search(words: str, within: List[str]) -> List[Dict[str, Any]]:
+        params = {"limit": SYMBOL_CANDIDATES, "attributesToRetrieve": [*SYMBOL_FIELDS, "deprecated", INHERITED_FIELD],
+                  "distinct": "file_path", "filter": " AND ".join(within)}
+        return list(safe_search(words, params).get("hits", []))
+
+    pages = call_pages(call, filters, search)[1] or bare_call_pages(call, filters, search)
+    return rank_hits([dict(page, _relevance=page["_call"]) for page in pages])
 
 
 def symbol_candidates(name: str, framework: str = "",
@@ -1761,6 +1813,47 @@ def bare_call_relevance(hit: Dict[str, Any], name: str, labels: List[str]) -> fl
     return title_call_relevance(FAILABLE_INIT_RE.sub("init", str(hit.get("title", ""))), name, labels)
 
 
+CallSearch = Callable[[str, List[str]], List[Dict[str, Any]]]
+
+
+def call_pages(call: Tuple[str, str, List[str]], filters: List[str], search: CallSearch) -> Tuple[int, List[Dict]]:
+    """The pages a call of a type names (parse_call: its initializers, or its member, with the
+    labels), each with its call_relevance ('_call'), and how far up they were found (0: under
+    the type, else under an ancestor, the nearest first)."""
+    type_name, member, labels = call
+    tiers = combined_tiers(type_pages(type_name, filters))
+    starts = directory_filter(tiers)
+    if not starts:
+        return 0, []
+    name = member or "init"
+    words = " ".join(label for label in labels if label != "_") or name
+    found = search(words, filters + [f"({starts})", api_name_filter(name)])
+    for level, directories in enumerate(tiers):
+        scored = []
+        for hit in found:
+            if relevance := call_relevance(hit, directories, member, labels):
+                hit["_call"] = relevance
+                scored.append(hit)
+        if scored:
+            return level, best_directory(scored, name)
+    return 0, []
+
+
+def bare_call_pages(call: Tuple[str, str, List[str]], filters: List[str], search: CallSearch) -> List[Dict]:
+    """The pages of a function called by its name alone ('onChange(of:)') whose labels hold the
+    call's, each with its bare_call_relevance ('_call')."""
+    name, member, labels = call
+    if member or not labels or not name[:1].islower() or name == "init":
+        return []
+    words = " ".join(label for label in labels if label != "_") or name
+    pages = []
+    for hit in search(words, filters + [api_name_filter(name)]):
+        if relevance := bare_call_relevance(hit, name, labels):
+            hit["_call"] = relevance
+            pages.append(hit)
+    return pages
+
+
 def singular_relevance(hit: Dict[str, Any]) -> float:
     """The relevance of a type found by the singular of a plural name ('_singular': the
     singular and the hit's _rankingScore in the search for it): as the page named so would
@@ -2264,7 +2357,10 @@ class NamedPages:
       member, with those labels (parse_call; '_call', call_relevance);
     - a plural name of one word ('Swift optionals', 'TipKit tips'): the types named by its
       singular (singular_word; '_singular', singular_relevance), after a page titled with
-      the plural itself;
+      the plural itself. A framework (the search's or named) without such a type: its types
+      named so after a prefix ('UIKit storyboards' -> UIStoryboard), else its functions named so
+      ('SwiftUI sheets' -> sheet(isPresented:…)). Not its properties: those named 'window'
+      or 'color' hold one thing of many types;
     - with a framework (the search's or named), the types named so without their prefix
       ('Button' in UIKit -> UIButton; 'Contacts store' -> CNContactStore, the words
       before the last also in the singular: singular_compound; '_unprefixed',
@@ -2275,7 +2371,9 @@ class NamedPages:
       update cycle layoutSubviews'): the pages whose api_name it is, of any kind, join with
       a _rankingScore of 0 (join_identifiers; calculate_relevance_score ranks them last
       among the pages the query names), except a type of another framework when a framework
-      named has a page titled with the name ('HIG TextField': its 'Text fields');
+      named has a page titled with the name ('HIG TextField': its 'Text fields'). Not one
+      starting in lower case that titles of articles use as a word: 'iPhone' and 'iPad' are
+      products, though a few enum cases are named so ('_proper', product_name_searches);
     - a bare call that leaves out arguments with a default ('onChange(of:)',
       'tableView(_:cellForRowAt:)'): the pages of that name whose labels hold the call's in
       order (join_bare_call; '_call');
@@ -2303,6 +2401,7 @@ class NamedPages:
         self.in_frameworks = self.filters + framework_filter(self.frameworks)
         self.position = {hit.get("file_path"): i for i, hit in enumerate(hits)}
         self.prefetched: Dict[str, Dict[str, Any]] = {}
+        self.products: set[str] = set()  # the identifiers typed that are products' names (join_identifiers)
 
     def search_request(self, query: str, filters: List[str],
                        limit: int = SYMBOL_CANDIDATES) -> Tuple[str, Dict[str, Any]]:
@@ -2347,6 +2446,7 @@ class NamedPages:
         spelled = spelled_name(self.rest)
         spelled_names = [spelled, singular_compound(self.rest.split())]
         identifiers = self.typed_identifiers()
+        product_names = self.product_name_searches(identifiers)
         wants = self.inherited_wants(set())
         planned = {id(page) for page in self.hits}
         inherited = self.inherited_search(wants)
@@ -2358,9 +2458,9 @@ class NamedPages:
             self.prefetch([
                 self.search_request(spelled, self.in_frameworks + [api_name_filter(spelled)]),
                 unprefixed_search(spelled_names, self.in_frameworks, self.search_params),
-                self.identifier_search(identifiers), inherited])
+                self.identifier_search(identifiers), inherited, *product_names])
         else:
-            self.prefetch([self.identifier_search(identifiers), inherited])
+            self.prefetch([self.identifier_search(identifiers), inherited, *product_names])
         one_word = bool(re.fullmatch(r"\w+", self.name))
         if one_word and (window_full or self.frameworks):
             self.join_types()
@@ -2395,7 +2495,7 @@ class NamedPages:
             # A name typed as words ('table view delegate'), no framework given or named
             self.join_unprefixed(spelled_names)
         self.join_module()
-        self.join_identifiers(identifiers)
+        self.join_identifiers(identifiers, product_names)
         self.join_bare_call()
         self.join_linked()
         if not self.attribute_search:
@@ -2403,6 +2503,9 @@ class NamedPages:
             late = self.inherited_wants(planned)
             if late:
                 self.join_inherited(late, self.inherited_search(late))
+        for hit in self.hits:
+            if hit.get("api_name") in self.products:
+                hit["_proper"] = True
 
     def inherited_wants(self, planned: set[int]) -> List[MemberWant]:
         """Types named with a member for which no direct child is already a hit."""
@@ -2469,7 +2572,19 @@ class NamedPages:
         values = ", ".join(f'"{escape_filter_value(name, max_length=None)}"' for name in identifiers)
         return self.search_request(" ".join(identifiers), self.filters + [f"api_name IN [{values}]"])
 
-    def join_identifiers(self, identifiers: List[str]) -> None:
+    def product_name_searches(self, identifiers: List[str]) -> List[Tuple[str, Dict[str, Any]]]:
+        """For each identifier starting in lower case (the first PRODUCT_NAMES_MAX), the search,
+        within the search's filters, for titles of pages that are no symbols holding it. Apple
+        writes some products so ('iPhone', 'iPad', 'iCloud'), in the titles of articles
+        ('Designing for iPhone Duo'). A page titled with the name alone is a reference page
+        without a kind (TVML's 'keyboardType'). join_identifiers compares how many titles hold
+        the name with how many symbols are named so."""
+        return [(name, {"limit": PRODUCT_NAME_TITLES, "filter": " AND ".join([*self.filters, kinds_filter(NON_SYMBOL_KINDS)]),
+                        "attributesToSearchOn": ["title"], "attributesToRetrieve": ["title"], "distinct": "file_path"})
+                for name in [name for name in identifiers if name[0].islower()][:PRODUCT_NAMES_MAX]]
+
+    def join_identifiers(self, identifiers: List[str],
+                         product_names: Iterable[Tuple[str, Dict[str, Any]]] = ()) -> None:
         # A name typed among other words ('NavigationView' in 'replacement for
         # NavigationView') is one word of the query, which Meilisearch matches like any other:
         # its page can be past the top matches. It joins them with a _rankingScore of 0 (it
@@ -2478,9 +2593,20 @@ class NamedPages:
         search = self.identifier_search(identifiers)
         if not search:
             return
+        found = self.run(*search).get("hits", [])
+        for name, params in product_names:
+            # A product is in more titles than symbols are named so ('iPhone': a few enum
+            # cases). A member can be in a title too ('NSError userInfo Dictionary Keys'), but
+            # many symbols have its name
+            in_phrase = re.compile(rf"(?:^|.*\s){re.escape(name)}(?:\s.*|$)")
+            titles = [str(page.get("title", "")) for page in self.run(name, params).get("hits", [])]
+            in_titles = sum(title != name and bool(in_phrase.match(title)) for title in titles)
+            if in_titles > sum(hit.get("api_name") == name and hit.get("kind") not in NON_SYMBOL_KINDS for hit in found):
+                self.products.add(name)
         joined = False
-        for hit in self.run(*search).get("hits", []):
-            if hit.get("api_name") not in identifiers or hit.get("file_path") in self.position:
+        for hit in found:
+            if (hit.get("api_name") not in identifiers or hit.get("api_name") in self.products
+                    or hit.get("file_path") in self.position):
                 continue
             # A type of another framework doesn't join when a framework named has the page for
             # that name ('HIG TextField' is HIG's 'Text fields', not SwiftUI's TextField)
@@ -2504,25 +2630,16 @@ class NamedPages:
         # page holding the words, so the pages of that name are searched for apart from the
         # query (join_call looks under the type and its ancestors)
         call = parse_call(self.query)
-        if not call:
+        if not call or any(hit.get("_call") for hit in self.hits):
             return
-        name, member, labels = call
-        if member or not labels or not name[:1].islower() or name == "init" or any(
-                hit.get("_call") for hit in self.hits):
-            return
-        words = " ".join(label for label in labels if label != "_") or name
         joined = False
-        for hit in self.search(words, self.filters + [api_name_filter(name)]):
-            relevance = bare_call_relevance(hit, name, labels)
-            if not relevance:
-                continue
+        for hit in bare_call_pages(call, self.filters, self.search):
             if hit.get("file_path") in self.position:
-                hit = self.hits[self.position[hit.get("file_path")]]
+                self.hits[self.position[hit.get("file_path")]]["_call"] = hit["_call"]
             else:
                 joined = self.join(hit) or joined
-            hit["_call"] = relevance
         if joined:
-            self.added.append(f"the '{name}' pages with those labels")
+            self.added.append(f"the '{call[0]}' pages with those labels")
 
     def join_linked(self) -> None:
         # A framework named ('SwiftData #Predicate', 'SwiftUI UIView') that has no page of
@@ -2598,14 +2715,20 @@ class NamedPages:
         # A plural name ('Swift optionals', 'TipKit tips') can be the plural of a type's name.
         # Searched apart from the plural: its search doesn't return the pages that hold only
         # the singular, which the one for the singular scores by their title
+        pages, sort = self.search(singular, self.in_frameworks + [api_name_filter(singular), TYPE_KINDS_FILTER]), "types"
+        if not pages and (self.framework_given or self.frameworks):
+            if self.join_unprefixed([singular]):
+                return
+            pages, sort = self.search(singular, self.in_frameworks + [
+                api_name_filter(singular), kinds_filter(FUNCTION_KINDS)]), "functions"
         joined = False
-        for found in self.search(singular, self.in_frameworks + [api_name_filter(singular), TYPE_KINDS_FILTER]):
+        for found in pages:
             path = found.get("file_path")
             hit = self.hits[self.position[path]] if path in self.position else found
             hit["_singular"] = (singular, float(found.get("_rankingScore") or 0.0))
             joined = self.join(hit) or joined
         if joined:
-            self.added.append(f"the types named '{singular}'")
+            self.added.append(f"the {sort} named '{singular}'")
 
     def join_call(self) -> None:
         # 'UIImage(systemName:)', 'Int(_:)', 'Array<Int>(repeating:count:)', 'Decodable.init(from:)':
@@ -2615,35 +2738,20 @@ class NamedPages:
         call = parse_call(self.query)
         if not call:
             return
-        type_name, member, labels = call
-        tiers = combined_tiers(type_pages(type_name, self.filters))
-        starts = directory_filter(tiers)
-        if not starts:
-            return
-        name = member or "init"
-        words = " ".join(label for label in labels if label != "_") or name
-        found = self.search(words, self.filters + [f"({starts})", api_name_filter(name)])
-        for level, directories in enumerate(tiers):
-            scored = []
-            for hit in found:
-                if relevance := call_relevance(hit, directories, member, labels):
-                    hit["_call"] = relevance
-                    scored.append(hit)
-            if not scored:
-                continue
-            joined = False
-            for hit in best_directory(scored, name):
-                if self.join(hit):
-                    joined = True
-                else:
-                    self.hits[self.position[hit["file_path"]]]["_call"] = hit["_call"]
-            if joined:
-                if level:
-                    self.added.append(f"the '{name}' pages {type_name} inherits")
-                else:
-                    self.added.append(f"the initializers of '{type_name}'" if not member
-                                      else f"the '{member}' pages of '{type_name}'")
-            break
+        type_name, member, _ = call
+        level, pages = call_pages(call, self.filters, self.search)
+        joined = False
+        for hit in pages:
+            if self.join(hit):
+                joined = True
+            else:
+                self.hits[self.position[hit["file_path"]]]["_call"] = hit["_call"]
+        if joined:
+            if level:
+                self.added.append(f"the '{member or 'init'}' pages {type_name} inherits")
+            else:
+                self.added.append(f"the initializers of '{type_name}'" if not member
+                                  else f"the '{member}' pages of '{type_name}'")
 
     def join_spelled(self, spelled: str, filters: List[str]) -> None:
         # A name typed as words ('vision entitlement services', 'async image') is one word
@@ -2694,12 +2802,14 @@ class NamedPages:
         if joined:
             self.added.append(f"the members '{token}' names")
 
-    def join_unprefixed(self, names: List[str], filters: Optional[List[str]] = None) -> None:
+    def join_unprefixed(self, names: List[str], filters: Optional[List[str]] = None) -> bool:
+        """Join the types named so after a prefix; whether there are any."""
         # The note names what the joined types matched, in their own spelling ('ContactStore'),
         # not every spelling looked up ('Contactsstore', 'Contactstore')
         matched: List[str] = []
-        for hit in unprefixed_type_pages(names, self.in_frameworks if filters is None else filters,
-                                         self.search_params, self.run):
+        pages = unprefixed_type_pages(names, self.in_frameworks if filters is None else filters,
+                                      self.search_params, self.run)
+        for hit in pages:
             path = hit.get("file_path")
             spelling = str(hit.get(UNPREFIXED_NAME_FIELD) or hit.get("api_name", ""))
             if path in self.position:
@@ -2711,6 +2821,7 @@ class NamedPages:
         if matched:
             self.added.append("the types named " + " or ".join(f"'{name}'" for name in dict.fromkeys(matched))
                               + " after a prefix")
+        return bool(pages)
 
 
 def platform_availability(availability: str, platform: str) -> str:
@@ -2948,6 +3059,7 @@ with keep_root_logging():
         # The tool list never changes: no 2026 subscriptions/listen streams (each would hold a
         # connection against uvicorn's limit_concurrency, like a GET stream, and carry nothing)
         subscriptions=False,
+        middleware=[usage_stats.usage.middleware],
         instructions=f"""Read-only search over a copy of Apple's developer documentation (APIs, articles, sample code,
 web-service APIs, Xcode and OS release notes), the Human Interface Guidelines, the App Store guidelines,
 the Swift book, docs.swift.org and Apple's open-source packages (MLX, swift-log, ...), refreshed twice a week.
@@ -3314,6 +3426,8 @@ def search_apple_docs(
         note = "Token budget reached. " if budget_reached else ""
         output.append(f"\n{note}{remaining} more results available. Use offset={shown_end} to continue")
 
+    usage_stats.note(ranks={str(hit.get("file_path")): rank
+                            for rank, hit in enumerate(paginated[:results_included], offset + 1)})
     return "\n".join(output)
 
 
@@ -3422,6 +3536,12 @@ def expand_result(
                 match = pick_symbol(members, name)
                 if match:
                     hits, named_frameworks = members, []
+            call = None if match or sigil else parse_call(name)
+            if call:
+                pages = called_pages(call, [framework_param_filter(framework)] if framework else [])
+                if pages:
+                    match, hits, named_frameworks = pages[0], pages, []
+                    name = call[1] or str(match.get("api_name", ""))
 
             if not match:
                 suggestions = [f"   - {h.get('api_name', h.get('title'))} ({h.get('framework')})" for h in hits[:5]]
@@ -3488,6 +3608,7 @@ def expand_result(
     if not any(pieces):
         return "No content available"
     doc_path = chunks[0].get("file_path", "")
+    usage_stats.note(opened=doc_path)
     notes = [note for note in (fallback_note, ambiguity_note) if note]
 
     if sections:
@@ -3799,6 +3920,10 @@ class RateLimitMiddleware(BaseHTTPMiddleware):
         return 0
 
     async def dispatch(self, request: Request, call_next: RequestResponseEndpoint) -> Response:
+        client_ip = self._get_client_ip(request)
+        platform = request.method == "POST" and self._limit_for(client_ip) != self.requests_per_minute
+        request.state.caller = client_ip, platform
+
         # Health checks, and every method but POST: only a POST carries an MCP message
         # (a GET /mcp is answered 405, a DELETE ends no session in stateless mode)
         if request.url.path == "/health" or request.method != "POST":
@@ -3808,9 +3933,9 @@ class RateLimitMiddleware(BaseHTTPMiddleware):
         if self._is_authenticated(request):
             return await call_next(request)
 
-        client_ip = self._get_client_ip(request)
         wait = self._check_rate_limit(client_ip)
         if wait:
+            usage_stats.usage.refused(client_ip, platform)
             # Log rate limit hits for debugging
             logger.warning(f"Rate limit exceeded for {client_ip}: {len(self.request_counts[client_ip])} requests in last minute")
             return StarletteJSONResponse(
@@ -3963,8 +4088,9 @@ async def health_check(request: Request) -> Response:
 # =============================================================================
 
 def create_app() -> Starlette:
-    """The server's ASGI app: the MCP endpoint at /mcp and /health, behind the rate limiter
-    and the Host check (main() serves it; tests drive it directly)."""
+    """The server's ASGI app: the MCP endpoint at /mcp, /health and, with DASHBOARD_PASSWORD set, the
+    usage page at /mcp/stats, behind the rate limiter and the Host check (main() serves it;
+    tests drive it directly)."""
     platform_networks = load_platform_networks(PLATFORM_CIDRS, OPENAI_RANGES_FILE)
     logger.info(f"Rate limit: {RATE_LIMIT_REQUESTS}/min per address, {PLATFORM_RATE_LIMIT}/min for "
                 f"{len(platform_networks)} platform networks (bypass with API key)")
@@ -3977,6 +4103,8 @@ def create_app() -> Starlette:
         # on, the SDK would assume host="127.0.0.1" and answer 421 to Host: xdocs.dev
         transport_security=TransportSecuritySettings(enable_dns_rebinding_protection=False),
     )
+    usage_stats.usage.attach(app, mcp, password=DASHBOARD_PASSWORD, folder=LOG_PATH, version=SERVER_VERSION,
+                             build=BUILD_TIME)
     # Starlette puts the last one added outermost. From the outside in: CORS (answers
     # preflights before anything counts them; its headers go on every reply), the Host
     # check (requests it refuses are never counted), the rate limiter, the GET 405

@@ -1,0 +1,920 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="light">
+<title>xdocs usage</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 2400 2400'%3E%3Crect width='2400' height='2400' rx='420' fill='%23DE5D02'/%3E%3Cpath fill='%23FBF6EE' transform='translate(491 506) scale(.56167 .57079)' d='M0 0H555A590 590 0 0 1 1145 590V717A128 128 0 0 0 1401 717V590A590 590 0 0 1 1991 0H2546V421H2277A325 325 0 0 0 1952 728A535 535 0 0 1 1528 1222A535 535 0 0 1 1952 1716A325 325 0 0 0 2277 2023H2546V2444H1991A590 590 0 0 1 1401 1854V1727A128 128 0 0 0 1145 1727V1854A590 590 0 0 1 555 2444H0V2023H269A325 325 0 0 0 594 1716A535 535 0 0 1 1018 1222A535 535 0 0 1 594 728A325 325 0 0 0 269 421H0Z'/%3E%3C/svg%3E">
+<style>
+@font-face { font-family: Archivo; font-weight: 100 900; src: url(data:font/woff2;base64,{{archivo.woff2}}) format("woff2") }
+@font-face { font-family: "JetBrains Mono"; font-weight: 100 800; src: url(data:font/woff2;base64,{{jetbrains-mono.woff2}}) format("woff2") }
+:root {
+  --paper: #fff7f0; --tint: #fce8dc; --card: #fffdfb; --ink: #100d0a; --soft: #6b5b50; --line: #eedccf; --edge: #dcc3b2;
+  --orange: #db5900; --bright: #fb6701; --blue: #0050f8; --red: #c8201e; --yellow: #e0a100; --green: #1e8e3e;
+  --words: Archivo, "Helvetica Neue", Arial, sans-serif; --mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
+}
+* { box-sizing: border-box; margin: 0; padding: 0 }
+[hidden] { display: none !important }
+html { background: var(--ink); scroll-padding-top: 80px; -webkit-text-size-adjust: 100% }
+body { background: var(--paper); color: var(--ink); font: 450 15px/1.5 var(--words); -webkit-font-smoothing: antialiased }
+ul, ol { list-style: none }
+a { color: inherit; text-decoration-color: var(--bright); text-decoration-thickness: 2px; text-underline-offset: 3px }
+:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px }
+code { font: 500 .88em/1.45 var(--mono) }
+button { font: 650 13px/1 var(--words); color: inherit; background: none; border: 0; cursor: pointer }
+.out { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap }
+.soft { color: var(--soft) }
+.wrap { max-width: 1320px; margin: 0 auto; padding: 0 24px }
+
+.top { position: sticky; top: 0; z-index: 5; color: var(--tint); background: var(--ink); border-bottom: 3px solid var(--bright) }
+.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 64px }
+h1 { display: flex; align-items: center; gap: 10px; font: 500 19px/1 var(--words) }
+h1 svg { display: block; height: 25px; width: auto }
+h1 span { opacity: .72 }
+.state { display: flex; align-items: center; gap: 16px; font: 450 13px/1.35 var(--words); text-align: right }
+.state b { font-weight: 650; color: #fff7f0 }
+.go { height: 38px; padding: 0 17px; background: var(--bright); color: var(--ink); font-size: 14px; font-weight: 720 }
+.go:hover { background: #ff8026 }
+.go:disabled { opacity: .55; cursor: progress }
+.top :focus-visible { outline-color: var(--tint) }
+
+main.wrap { padding-top: 20px; padding-bottom: 40px }
+#message { padding: 56px 0; font-size: 17px }
+#page.old { opacity: .5; transition: opacity .15s }
+.controls { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-bottom: 16px }
+.pills { display: inline-flex; border: 1.5px solid var(--ink) }
+.pills button { padding: 10px 15px; font-size: 14px }
+.pills button + button { border-left: 1.5px solid var(--ink) }
+.pills button:hover { background: var(--tint) }
+.pills button[aria-pressed=true], .pills button[aria-selected=true] { background: var(--ink); color: var(--tint) }
+.period { color: var(--soft); font-size: 14.5px }
+.period b { color: var(--ink); font-weight: 650 }
+
+.card { background: var(--card); border: 1px solid var(--edge); padding: 22px 24px 24px; margin-bottom: 14px }
+.head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin-bottom: 14px }
+h2 { font: 720 21px/1.2 var(--words); letter-spacing: -.02em }
+h3 { font: 700 15px/1.3 var(--words); letter-spacing: -.01em; margin-bottom: 8px }
+h3 small { font-weight: 450; font-size: 13px; color: var(--soft); margin-left: 6px }
+.about { color: var(--soft); max-width: 86ch; font-size: 14px }
+.gap { margin-top: 26px }
+.none { color: var(--soft); font-size: 14px; padding: 4px 0 }
+.small { padding: 6px 10px; border: 1px solid var(--edge); font-size: 12.5px; white-space: nowrap; background: var(--card) }
+.small:hover, .small[aria-pressed=true] { border-color: var(--ink) }
+.columns { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 26px 36px }
+.halves { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+
+#look { padding: 14px 18px 12px }
+#look h2 { font-size: 16px; letter-spacing: -.01em }
+.now { display: flex; align-items: center; gap: 14px; margin-bottom: 8px }
+.now p { display: flex; align-items: center; gap: 7px; font-size: 13px; color: var(--soft) }
+.dot { flex: none; width: 9px; height: 9px; border-radius: 50%; background: var(--edge) }
+.dot.good { background: var(--green) }
+.dot.bad { background: var(--red) }
+.dot.check { background: var(--yellow) }
+.alert { display: flex; align-items: center; gap: 12px; padding: 8px 12px; margin-bottom: 8px; border: 1px solid var(--red); background: #c8201e0f; font-size: 14px }
+.row { display: grid; grid-template-columns: 9px 132px minmax(200px, 400px) minmax(0, 1fr) 112px; column-gap: 16px; align-items: center; padding: 8px 0; border-top: 1px solid var(--line); font-size: 14px }
+.row.axis { border: 0; padding: 0; font-size: 11.5px; color: var(--soft) }
+.axis > div { grid-column: 3; position: relative; height: 17px }
+.axis span { position: absolute; white-space: nowrap }
+.row:has(details[open]) { align-items: start }
+.row:has(details[open]) .dot { margin-top: 6px }
+.row > b { font-weight: 700 }
+.row .last { font-size: 13px; color: var(--soft); text-align: right; white-space: nowrap }
+.row details { min-width: 0 }
+.row summary { position: relative; padding-left: 15px; cursor: pointer; list-style: none; white-space: nowrap; overflow: hidden; text-overflow: ellipsis }
+.row summary::-webkit-details-marker { display: none }
+.row summary::before { content: ""; position: absolute; left: 1px; top: .47em; border-left: 6px solid var(--orange); border-block: 4px solid transparent }
+.row details[open] summary { white-space: normal }
+.row details[open] summary::before { transform: rotate(90deg) }
+.row details > div { padding: 6px 0 4px 15px; color: var(--soft) }
+.row details > div > * + * { margin-top: 4px }
+.trace { display: block; width: 100%; height: 26px; overflow: visible; touch-action: pan-y }
+.trace path { vector-effect: non-scaling-stroke }
+.foot { margin-top: 6px; font-size: 12.5px; color: var(--soft) }
+
+.main { display: grid; grid-template-columns: minmax(250px, 1.1fr) 3fr; gap: 14px; margin-bottom: 14px }
+.hero { display: flex; flex-direction: column; justify-content: space-between; gap: 16px; margin: 0; padding: 18px 20px; color: var(--tint); background: var(--ink); border-color: var(--ink) }
+.hero > div + div { border-top: 1px solid #4a4039; padding-top: 14px }
+.hero dt { font-size: 14px }
+.hero dd { font: 720 56px/1.05 var(--words); letter-spacing: -.045em; color: #fff7f0; font-variant-numeric: tabular-nums }
+.hero > div + div dd { font-size: 36px }
+.hero dd + dd, .hero > div + div dd + dd { font: 450 13.5px/1.4 var(--words); letter-spacing: 0; color: var(--tint); opacity: .8 }
+.hero svg { margin-top: 10px }
+.tiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1px; background: var(--edge); border: 1px solid var(--edge) }
+.tiles > div { position: relative; padding: 13px 16px 12px; background: var(--card); min-height: 116px }
+.tiles dt { font-size: 13.5px; color: var(--soft) }
+.tiles dd { font: 720 26px/1.2 var(--words); letter-spacing: -.03em; font-variant-numeric: tabular-nums }
+.tiles dd small { font: 600 14px/1 var(--words); letter-spacing: 0; color: var(--soft); margin-left: 7px }
+.tiles dd.name { font: 600 17px/1.75 var(--mono); letter-spacing: -.03em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap }
+.tiles dd + dd { font: 450 12.5px/1.4 var(--words); letter-spacing: 0; color: var(--soft); padding-right: 74px }
+.tiles .spark { position: absolute; right: 14px; bottom: 12px; width: 66px }
+.spark { display: block; width: 100%; height: 26px; overflow: visible }
+
+.chart { position: relative }
+.chart svg { display: block }
+.chart text { font: 450 12px var(--words); fill: var(--soft) }
+.chart .grid { stroke: var(--line) }
+.chart .floor { stroke: var(--ink) }
+.chart .mark { stroke: var(--blue); stroke-width: 1.5 }
+.chart .mark + text { fill: var(--ink); font-weight: 650 }
+.chart .hair { stroke: var(--ink); opacity: 0 }
+.key { display: flex; flex-wrap: wrap; gap: 4px 18px; font-size: 13px; color: var(--soft); margin: 2px 0 6px }
+.key li { display: flex; align-items: center; gap: 7px }
+.key i { width: 10px; height: 10px }
+.said { font-size: 14px; color: var(--soft); margin-bottom: 8px }
+.said b { color: var(--ink); font-weight: 650 }
+.said span + span { margin-left: 18px }
+.heat { display: grid; grid-template-columns: 84px repeat(24, minmax(0, 1fr)) 60px; gap: 2px; font-size: 12px; line-height: 17px; color: var(--soft) }
+.heat i { height: 17px; background: var(--orange) }
+.heat i.void { background: var(--line) }
+.heat .n { color: var(--ink) }
+.scale { display: flex; align-items: center; gap: 3px; margin-top: 8px; font-size: 12px; color: var(--soft) }
+.scale i { width: 20px; height: 9px; background: var(--orange) }
+.scale span:first-child { margin-right: 4px }
+.scale span:last-child { margin-left: 4px }
+
+.scroll { overflow-x: auto }
+table { width: 100%; border-collapse: collapse; font-size: 14px }
+th { text-align: left; font-size: 12.5px; font-weight: 550; color: var(--soft); padding: 5px 14px 6px 0; border-bottom: 1px solid var(--edge); vertical-align: bottom }
+td { padding: 8px 14px 8px 0; border-bottom: 1px solid var(--line); vertical-align: top; overflow-wrap: anywhere }
+tbody tr:last-child td, tr:has(+ .inside[hidden]:last-child) td { border-bottom: 0 }
+.scroll + .about, .leaders + .about { margin-top: 10px }
+td.n + td:not(.n), th.n + th:not(.n) { padding-left: 14px }
+.n { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; overflow-wrap: normal }
+th:last-child, td:last-child { padding-right: 0 }
+.tool { white-space: nowrap }
+.of { color: var(--soft); font-size: 13px; margin-left: 5px }
+.bar { display: block; width: 100%; min-width: 60px; height: 9px; margin-top: 6px; background: var(--tint) }
+.bar b { display: block; height: 100%; background: var(--orange) }
+.bar b.good { background: var(--green) }
+.bar b.calm { background: var(--edge) }
+.barred { width: 22% }
+.trend { width: 90px }
+.trend .spark { height: 20px }
+.flag { display: inline-block; padding: 1px 7px; background: #fbdf8e; font-size: 12px; font-weight: 650; white-space: nowrap }
+.with { display: block; color: var(--soft); font-size: 13px }
+.fold { text-align: left; font: inherit; position: relative; padding-left: 15px }
+.fold::before { content: ""; position: absolute; left: 1px; top: .45em; border-left: 6px solid var(--orange); border-block: 4px solid transparent }
+.fold[aria-expanded=true]::before { transform: rotate(90deg) }
+.inside td { background: var(--paper); padding: 10px 16px 12px; color: var(--soft) }
+.inside b { color: var(--ink); font-weight: 650 }
+.query { font-weight: 650 }
+.asked { width: 32% }
+.next { width: 28% }
+.tabs { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; margin-bottom: 10px }
+.tabs .of { font-size: 12.5px }
+.pills [aria-selected=true] .of { color: inherit; opacity: .75 }
+.words { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 10px 0 14px; font-size: 13px }
+.words .small { padding: 5px 8px }
+.words .small[aria-pressed=true] { background: var(--ink); color: var(--tint) }
+.leaders li { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding: 4px 0; border-bottom: 1px solid var(--line); font-size: 14px }
+.leaders li:last-child { border-bottom: 0 }
+.leaders span:first-child { min-width: 0; overflow-wrap: anywhere }
+#copy-all { display: flex; gap: 8px }
+.buttons { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px }
+.command { display: block; padding: 10px 12px; margin: 8px 0; color: var(--tint); background: var(--ink); font-size: 12px; overflow-wrap: anywhere }
+.facts { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 14px 24px }
+.facts dt { font-size: 13px; color: var(--soft) }
+.facts dd { font-weight: 650 }
+
+footer { color: var(--tint); background: var(--ink); padding: 32px 0 44px; font-size: 14px }
+footer h2 { font-size: 17px; margin-bottom: 10px }
+footer ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 48px }
+footer p { margin-top: 16px; opacity: .75; max-width: 110ch }
+
+#tip { position: fixed; z-index: 9; left: 0; top: 0; max-width: 300px; padding: 9px 12px; color: var(--tint); background: var(--ink); font-size: 13px; line-height: 1.45; pointer-events: none; visibility: hidden }
+#tip.on { visibility: visible }
+#tip b { color: #fff7f0; font-weight: 650 }
+#tip p { display: flex; align-items: center; gap: 7px }
+#tip i { width: 9px; height: 9px }
+
+@media (max-width: 1080px) {
+  .main { grid-template-columns: 1fr }
+  .hero { flex-direction: row }
+  .hero > div { flex: 1 }
+  .hero > div + div { border-top: 0; border-left: 1px solid #4a4039; padding: 0 0 0 20px }
+  .hero > div + div dd { font-size: 56px }
+  .row { grid-template-columns: 9px 118px minmax(140px, 240px) minmax(0, 1fr) 104px; column-gap: 12px }
+  .facts { grid-template-columns: repeat(3, minmax(0, 1fr)) }
+}
+@media (max-width: 760px) {
+  .wrap { padding: 0 14px }
+  .state span .word { display: none }
+  .top .wrap { height: 56px }
+  .controls .pills { width: 100% }
+  .controls .pills button { flex: 1; padding: 11px 2px; font-size: 13px }
+  .card { padding: 18px 14px }
+  #look { padding: 14px }
+  .axis { display: none }
+  .row { grid-template-columns: 9px minmax(0, 1fr) auto; row-gap: 4px; padding: 10px 0 }
+  .row .trace { grid-column: 2 / -1; grid-row: 2 }
+  .row details { grid-column: 2 / -1; grid-row: 3 }
+  .row .last { grid-column: 3; grid-row: 1 }
+  .hero dd, .hero > div + div dd { font-size: 38px }
+  .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+  .tiles > div { padding: 11px 12px }
+  .tiles > div:last-child { grid-column: 1 / -1; min-height: 0 }
+  .tiles dd { font-size: 23px }
+  .tiles dd.name { font-size: 14px }
+  .tiles dd + dd { padding-right: 0 }
+  .tiles .spark { display: none }
+  .columns, footer ul { grid-template-columns: minmax(0, 1fr) }
+  .facts { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+  .roomy { display: none }
+  tr > :not(:has(~ :not(.roomy))) { padding-right: 0 }
+  .heat { grid-template-columns: 46px repeat(24, minmax(0, 1fr)) 40px; gap: 1px }
+  .said span + span { display: block; margin: 0 }
+  .tabs .pills { width: 100%; overflow-x: auto }
+  .tabs .pills button { flex: none }
+  table.stack thead { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden }
+  table.stack, .stack tbody, .stack tr, .stack td { display: block }
+  .stack tr { padding: 10px 0; border-bottom: 1px solid var(--line) }
+  .stack tr:last-child { border-bottom: 0 }
+  .stack td, .stack td.n { border: 0; padding: 2px 0; width: auto; text-align: left; white-space: normal }
+  .stack td.n { display: inline-block; margin-right: 16px }
+  .stack td[data-label]::before { content: attr(data-label) " "; color: var(--soft); font-size: 13px }
+  .stack td:empty { display: none }
+  .stack td.n + td:not(.n) { padding-left: 0 }
+}
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth } }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <h1><svg viewBox="0 0 4200 1017" role="img" aria-label="xdocs"><path fill="#DE5D02" transform="scale(.42773 .41612)" d="M0 0H555A590 590 0 0 1 1145 590V717A128 128 0 0 0 1401 717V590A590 590 0 0 1 1991 0H2546V421H2277A325 325 0 0 0 1952 728A535 535 0 0 1 1528 1222A535 535 0 0 1 1952 1716A325 325 0 0 0 2277 2023H2546V2444H1991A590 590 0 0 1 1401 1854V1727A128 128 0 0 0 1145 1727V1854A590 590 0 0 1 555 2444H0V2023H269A325 325 0 0 0 594 1716A535 535 0 0 1 1018 1222A535 535 0 0 1 594 728A325 325 0 0 0 269 421H0Z"/><path fill="#FCE8DC" d="M1687 248L1786 397L1888 248H2062L1875 509L2061 778H1891L1782 614L1671 778H1503L1690 509L1510 248Z M2271 791C2142 791 2040 694 2040 512C2040 332 2150 235 2265 235C2353 235 2393 270 2420 307V57H2573V778H2425V715C2394 758 2350 791 2271 791ZM2311 659C2381 659 2424 605 2424 507C2424 417 2377 365 2311 365C2244 365 2198 421 2198 507C2198 605 2238 659 2311 659Z M2883 790C2723 790 2618 676 2618 513C2618 354 2720 236 2883 236C3039 236 3150 348 3150 513C3150 672 3045 790 2883 790ZM2883 658C2949 658 2995 603 2995 513C2995 422 2949 367 2883 367C2815 367 2772 420 2772 513C2772 602 2817 658 2883 658Z M3444 790C3278 790 3179 679 3179 512C3179 354 3282 235 3439 235C3581 235 3683 332 3691 447H3534C3526 402 3492 365 3443 365C3385 365 3334 410 3334 508C3334 613 3382 659 3443 659C3490 659 3526 626 3534 577H3691C3678 696 3586 790 3444 790Z M4184 410H4039C4034 374 4007 344 3956 344C3915 344 3880 362 3880 393C3880 420 3900 435 3949 444L4042 462C4150 483 4200 526 4200 614C4200 725 4106 791 3961 791C3817 791 3719 724 3715 606H3865C3873 658 3912 682 3966 682C4011 682 4048 661 4048 629C4048 600 4020 584 3975 576L3882 559C3782 541 3725 487 3725 411C3725 300 3818 236 3952 236C4089 236 4181 304 4184 410Z"/></svg><span>usage</span></h1>
+    <div class="state"><span id="updated" role="status"></span><button type="button" class="go" id="refresh">Refresh</button></div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="controls">
+    <div class="pills" role="group" aria-label="Period" id="ranges"></div>
+    <p class="period" id="period"></p>
+  </div>
+  <p id="message" role="status">Loading the numbers.</p>
+  <noscript><p>This page needs JavaScript.</p></noscript>
+  <div id="page" hidden>
+    <section class="card" id="look" aria-labelledby="look-title"></section>
+    <section class="main" aria-label="Main numbers"><dl class="card hero" id="hero"></dl><dl class="tiles" id="tiles"></dl></section>
+
+    <section class="card" id="traffic" aria-labelledby="traffic-title">
+      <div class="head"><h2 id="traffic-title">Traffic</h2><button type="button" class="small" id="as-table">Table</button></div>
+      <div id="calls"></div>
+    </section>
+
+    <section class="card" id="searches" aria-labelledby="searches-title">
+      <div class="head"><h2 id="searches-title">Searches</h2></div>
+      <div class="columns halves">
+        <div><h3>What happened after a search</h3><div id="after"></div></div>
+        <div><h3 id="traits-title">Which searches go wrong most</h3><div id="traits"></div></div>
+      </div>
+      <h3 class="gap" id="fix">What was asked</h3>
+      <div class="tabs"><div class="pills" role="tablist" aria-label="Kind of problem" id="tabs"></div><div id="copy-all"></div></div>
+      <div id="list" role="tabpanel"></div>
+    </section>
+
+    <section class="card" id="tools" aria-labelledby="tools-title">
+      <div class="head"><h2 id="tools-title">Tools</h2></div>
+      <div></div>
+    </section>
+
+    <section class="card" id="apps" aria-labelledby="apps-title">
+      <div class="head"><h2 id="apps-title">Apps</h2></div>
+      <div></div>
+    </section>
+
+    <section class="card" id="errors" aria-labelledby="errors-title">
+      <div class="head"><h2 id="errors-title">Errors and limits</h2></div>
+      <div class="columns">
+        <div><h3>Failed calls<small>something broke here</small></h3><div id="failed"></div></div>
+        <div><h3>Rejected calls<small>the AI called a tool wrongly</small></h3><div id="invalid"></div></div>
+        <div><h3>Turned away<small>by the rate limit</small></h3><div id="refused"></div></div>
+      </div>
+    </section>
+
+    <section class="card" id="asked" aria-labelledby="asked-title">
+      <div class="head"><h2 id="asked-title">What people search for</h2></div>
+      <div class="columns">
+        <div><h3>Popular words<small>used by 10 callers in a day</small></h3><div id="words"></div></div>
+        <div><h3>Framework filter</h3><div id="frameworks"></div></div>
+        <div><h3>Platform filter</h3><div id="platforms"></div></div>
+      </div>
+    </section>
+
+    <section class="card" id="index" aria-labelledby="index-title">
+      <div class="head"><h2 id="index-title">Index, releases and restarts</h2></div>
+      <dl class="facts"></dl>
+      <div class="gap" id="starts"></div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <h2>What this page can't tell you</h2>
+    <ul>
+      <li>Whether the AI's final answer was right. It only sees what the AI asked for next.</li>
+      <li>What people in Claude.ai and ChatGPT did after a search. They share addresses, so their searches aren't followed and they aren't counted as callers.</li>
+      <li>How many people there are. A caller is one network address in one day, so an office counts once, and anyone who comes back tomorrow, or after a restart, counts again.</li>
+      <li>Requests that never reached the server, such as during a restart.</li>
+    </ul>
+    <p>All times are Eastern. Everything is kept for 190 days. Emails, keys and tokens are taken out of the text. Searches from the last five minutes are still being followed and appear a little later.</p>
+  </div>
+</footer>
+<div id="tip" role="status"></div>
+
+<script>
+"use strict";
+const RANGES = [["today", "Today"], ["yesterday", "Yesterday"], ["7", "7 days"], ["30", "30 days"], ["90", "90 days"]];
+const BEFORE = { today: "yesterday by now", yesterday: "the day before", 7: "the 7 days before", 30: "the 30 days before", 90: "the 90 days before" };
+const SHAPES = {
+  name: ["One name", "NavigationStack"], member: ["A name with a dot", "Product.purchase"], call: ["A call", "onChange(of:)"],
+  pattern: ["A pattern", "UIView*"], question: ["A question", "How do I …?"], words: ["Several words", "async image loading"],
+  device: ["Names a device", "iPhone, iPad, Mac"],
+};
+const PLATFORMS = { ios: "iOS", ipados: "iPadOS", macos: "macOS", tvos: "tvOS", visionos: "visionOS", watchos: "watchOS", "mac catalyst": "Mac Catalyst" };
+const TABS = {
+  wrong: ["Went wrong", "Searches that probably went wrong", "What happened next", "No search went wrong."],
+  nothing: ["Found nothing", "Searches that found nothing", "Then", "Every search found something."],
+  missing: ["Pages we don't have", "Pages and symbols we don't have", "", "Every page asked for was found."],
+  good: ["Worked", "Searches that worked", "Opened", "No search is known to have worked yet."],
+  unknown: ["Not known", "Searches with no known outcome", "", "Every search had a known outcome."],
+  failed: ["Failed", "Failed calls", "Why", "No call failed."],
+  slow: ["Over a second", "Calls that took over a second", "Took", "No call took that long."],
+};
+const LOG_COMMAND = `docker exec apple-docs-mcp sh -c 'cat $(ls -tr /data/logs/mcp-server.log*) | grep -a " - ERROR - " | tail -50'`;
+const $ = (selector) => document.querySelector(selector);
+const number = new Intl.NumberFormat("en-US");
+let range = new URLSearchParams(location.search).get("range");
+if (!RANGES.some(([key]) => key === range)) range = "today";
+let tab = "", word = "", every = null, asTable = false, latest = null;
+
+function make(space, tag, props, children) {
+  const element = space ? document.createElementNS(space, tag) : document.createElement(tag);
+  for (const [key, value] of Object.entries(props || {})) {
+    if (key.startsWith("on")) element.addEventListener(key.slice(2), value);
+    else if (value !== null && value !== undefined && value !== false) element.setAttribute(key, value === true ? "" : value);
+  }
+  element.append(...children.flat(Infinity).filter((child) => child !== null && child !== undefined && child !== "" && child !== false));
+  return element;
+}
+const h = (tag, props, ...children) => make("", tag, props, children);
+const s = (tag, props, ...children) => make("http://www.w3.org/2000/svg", tag, props, children);
+const named = () => Object.create(null);
+const show = (selector, ...children) => $(selector).replaceChildren(...children.flat(Infinity).filter(Boolean));
+const none = (text) => h("p", { class: "none" }, text);
+const full = (value) => number.format(value || 0);
+const count = (value, one, many = one + "s") => `${full(value)} ${value === 1 ? one : many}`;
+const total = (counts, test = () => true) => Object.entries(counts || {}).reduce((sum, [key, n]) => sum + (test(key) ? n : 0), 0);
+const percent = (part, whole) => !whole ? "0%" : part && part / whole < .01 ? "under 1%" : `${Math.round(100 * part / whole)}%`;
+const sorted = (counts) => Object.entries(counts || {}).sort((a, b) => b[1] - a[1] || (a[0] < b[0] ? -1 : 1));
+const duration = (ms) => ms === null || ms === undefined ? "" : ms < 1000 ? `${ms} ms` : `${(ms / 1000).toFixed(1)} s`;
+const dayDate = (day) => new Date(day + "T12:00:00Z");
+const dayName = (day, weekday = "short") => dayDate(day).toLocaleDateString("en-US", { timeZone: "UTC", weekday, month: "short", day: "numeric" });
+const shortDay = (day) => dayDate(day).toLocaleDateString("en-US", { timeZone: "UTC", month: "short", day: "numeric" });
+const hourName = (hour) => `${hour % 12 || 12} ${hour < 12 ? "AM" : "PM"}`;
+const hours = (at) => `${hourName(at)} to ${hourName((at + 1) % 24)}`;
+const clock = (text) => new Date(text).toLocaleTimeString("en-US", { timeZone: "America/New_York", hour: "numeric", minute: "2-digit" });
+const moment = (text) => text ? new Date(text).toLocaleString("en-US", { timeZone: "America/New_York", weekday: "short", month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }) : "Unknown";
+const appName = (name) => name === "other" ? "Other apps" : name || "App not named";
+const callText = (tool, args) => `${tool}(${Object.entries(args).map(([key, value]) => `${key}=${JSON.stringify(value)}`).join(", ")})`;
+const standsOut = (bad, of, share) => of >= 10 && bad >= 5 && bad / of >= 1.5 * share && (bad - of * share) / Math.sqrt(of * share * (1 - share)) >= 2;
+
+function listDays(first, last) {
+  const days = [];
+  for (let date = dayDate(first); date <= dayDate(last); date = new Date(+date + 864e5)) days.push(date.toISOString().slice(0, 10));
+  return days;
+}
+
+function verdicts(counts = {}) {
+  const of = (key) => counts[key] || 0;
+  const wrong = of("low") + of("off") + of("again");
+  return { nothing: of("nothing"), wrong, followed: wrong + of("good") + of("none"), all: total(counts), of };
+}
+
+const outcome = (counts, kind, tool) => total(counts.call, (key) => key.endsWith("\t" + kind) && (!tool || key.startsWith(tool + "\t")));
+
+function numbers(counts) {
+  const { wrong, followed } = verdicts(counts.search);
+  const nothing = outcome(counts, "nothing", "search_apple_docs");
+  return {
+    calls: total(counts.call), callers: total(counts.caller), nothing, searches: nothing + outcome(counts, "ok", "search_apple_docs"),
+    wrong, followed, missing: outcome(counts, "nothing", "expand_result"), opened: total(counts.call, (key) => key.startsWith("expand_result\t")),
+    failed: outcome(counts, "failed"), invalid: outcome(counts, "invalid"), refused: total(counts.refused), speed: (counts.speed || {}).search_apple_docs || [],
+  };
+}
+
+async function copy(button, text) {
+  const label = button.textContent;
+  try { await navigator.clipboard.writeText(text); button.textContent = "Copied"; } catch { button.textContent = "Couldn't copy"; }
+  setTimeout(() => { button.textContent = label; }, 1500);
+}
+const copyButton = (label, text, name) => h("button", { type: "button", class: "small", "aria-label": name, onclick: (event) => copy(event.currentTarget, text) }, label);
+
+function tip(x, y, title, rows) {
+  const box = $("#tip");
+  box.replaceChildren(h("b", {}, title), ...rows.map(([text, color]) => {
+    const key = color ? h("i") : "";
+    if (color) key.style.background = color;
+    return h("p", {}, key, text);
+  }));
+  box.classList.add("on");
+  const [w, t] = [box.offsetWidth, box.offsetHeight];
+  box.style.left = Math.max(8, x + 14 + w > innerWidth - 8 ? x - w - 14 : x + 14) + "px";
+  box.style.top = Math.max(8, y + 14 + t > innerHeight - 8 ? y - t - 14 : y + 14) + "px";
+}
+const untip = () => $("#tip").classList.remove("on");
+
+function reader(element, amount, place, tell, label) {
+  let at = -1;
+  const pick = (index, x, y) => {
+    at = Math.max(0, Math.min(amount - 1, index));
+    const box = element.getBoundingClientRect();
+    tell(at, x ?? box.left + place(at) * box.width, y ?? box.top + box.height / 3);
+  };
+  const leave = () => { at = -1; untip(); tell(-1); };
+  const point = (event) => {
+    const box = element.getBoundingClientRect(), share = (event.clientX - box.left) / box.width;
+    let nearest = 0;
+    for (let i = 1; i < amount; i++) if (Math.abs(place(i) - share) < Math.abs(place(nearest) - share)) nearest = i;
+    pick(nearest, event.clientX, event.clientY);
+  };
+  element.setAttribute("tabindex", "0");
+  element.setAttribute("role", "group");
+  element.setAttribute("aria-label", `${label}. Use the left and right arrow keys to read it.`);
+  element.addEventListener("pointermove", point);
+  element.addEventListener("pointerdown", point);
+  element.addEventListener("pointerleave", (event) => { if (event.pointerType !== "touch") leave(); });
+  element.addEventListener("blur", leave);
+  element.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") leave();
+    if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") return;
+    event.preventDefault();
+    pick(at < 0 ? amount - 1 : at + (event.key === "ArrowLeft" ? -1 : 1));
+  });
+}
+
+function steps(most) {
+  const raw = Math.max(most, 1) / 4, size = 10 ** Math.floor(Math.log10(raw));
+  const step = Math.max(1, [1, 2, 5, 10].map((m) => m * size).find((value) => value >= raw));
+  return { step, top: step * Math.ceil(Math.max(most, 1) / step) };
+}
+
+function chart(target, label, bins, series, height, marks = []) {
+  const W = Math.max(280, target.clientWidth || 600), left = 44, right = 4, above = marks.length ? 20 : 8, below = 24;
+  const wide = (W - left - right) / bins.length, tall = height - above - below;
+  const stacks = bins.map((_, i) => series.reduce((sum, one) => sum + (one.values[i] || 0), 0));
+  const { step, top } = steps(Math.max(...stacks));
+  const y = (value) => above + tall - tall * value / top;
+  const x = (i) => left + wide * (i + .5);
+  const bar = wide >= 6 ? Math.min(26, wide * .74) : Math.max(1, wide - 1);
+  const svg = s("svg", { width: W, height, viewBox: `0 0 ${W} ${height}`, "aria-hidden": "true" });
+  for (let value = 0; value <= top; value += step) {
+    const at = Math.round(y(value)) + .5;
+    if (value) svg.append(s("line", { class: "grid", x1: left, x2: W - right, y1: at, y2: at }));
+    svg.append(s("text", { x: left - 8, y: at + 4, "text-anchor": "end" }, full(value)));
+  }
+  let free = 0;
+  bins.forEach((bin, i) => {
+    if (!bin.tick || x(i) < free) return;
+    const half = bin.tick.length * 3.3;
+    svg.append(s("text", { x: Math.min(W - half, Math.max(left + half - 6, x(i))), y: height - 6, "text-anchor": "middle" }, bin.tick));
+    free = x(i) + 2 * half + 14;
+  });
+  const bars = bins.map((_, i) => {
+    const group = s("g");
+    let base = 0;
+    series.forEach((one) => {
+      const value = one.values[i] || 0;
+      if (!value) return;
+      const gap = base ? 2 : 0, from = y(base) - gap, to = Math.min(y(base + value), from - 1);
+      const r = base + value === stacks[i] && bar > 5 ? Math.min(3, from - to) : 0;
+      const [a, b] = [x(i) - bar / 2, x(i) + bar / 2];
+      group.append(s("path", { fill: one.color, d: `M${a} ${from}V${to + r}q0 ${-r} ${r} ${-r}H${b - r}q${r} 0 ${r} ${r}V${from}Z` }));
+      base += value;
+    });
+    svg.append(group);
+    return group;
+  });
+  svg.append(s("line", { class: "floor", x1: left, x2: W - right, y1: above + tall + .5, y2: above + tall + .5 }));
+  let clear = 0;
+  for (const mark of marks) {
+    const at = Math.round(x(mark.index) - wide / 2) + .5;
+    svg.append(s("line", { class: "mark", x1: at, x2: at, y1: above - 14, y2: above + tall }), at < clear ? "" : s("text", { x: at > W - 60 ? at - 5 : at + 5, y: above - 7, "text-anchor": at > W - 60 ? "end" : "start" }, mark.text));
+    if (at >= clear) clear = at + 52;
+  }
+  const hair = s("line", { class: "hair", y1: above, y2: above + tall });
+  svg.append(hair);
+  target.classList.add("chart");
+  const plot = h("div", {}, svg);
+  plot.style.width = W + "px";
+  target.replaceChildren(plot);
+  reader(plot, bins.length, (i) => x(i) / W, (i, px, py) => {
+    hair.style.opacity = i < 0 ? 0 : .35;
+    bars.forEach((group, at) => { group.style.opacity = i < 0 || at === i ? 1 : .6; });
+    if (i < 0) return;
+    hair.setAttribute("x1", x(i));
+    hair.setAttribute("x2", x(i));
+    tip(px, py, bins[i].name, bins[i].future ? [["Not yet"]] : [...series.map((one) => [`${full(one.values[i])} ${one.label}`, series.length > 1 ? one.color : ""]), ...(bins[i].note ? [[bins[i].note]] : [])]);
+  }, label);
+}
+
+function trace(bins, values, color, label, one) {
+  const W = 400, H = 26, wide = W / bins.length, most = Math.max(...values), now = bins.findIndex((bin) => bin.future);
+  const end = now < 0 ? W : now * wide;
+  const svg = s("svg", { class: "trace", viewBox: `0 0 ${W} ${H}`, preserveAspectRatio: "none" });
+  svg.append(s("rect", { width: W, height: H, fill: "transparent" }), s("path", { d: `M0 ${H - .5}H${end}`, stroke: "var(--edge)", fill: "none" }));
+  if (end < W) svg.append(s("path", { d: `M${end} ${H - .5}H${W}`, stroke: "var(--edge)", "stroke-dasharray": "2 4", fill: "none" }));
+  const pen = Math.max(3.5, wide * .72);
+  values.forEach((value, i) => {
+    if (!value) return;
+    const tall = 5 + (H - 7) * value / most;
+    svg.append(s("rect", { x: Math.max(0, Math.min(W - pen, (i + .5) * wide - pen / 2)), y: H - tall, width: pen, height: tall, fill: color }));
+  });
+  reader(svg, bins.length, (i) => (i + .5) / bins.length, (i, x, y) => { if (i >= 0) tip(x, y, bins[i].name, [[bins[i].future ? "Not yet" : `${full(values[i])} ${one}`]]); }, label);
+  return svg;
+}
+
+function spark(values, light, open) {
+  if (values.filter((value) => value !== null).length < 2) return "";
+  const W = 100, H = 26, most = Math.max(1, ...values), x = (i) => 3 + (W - 6) * i / (values.length - 1), y = (value) => H - 4 - (H - 8) * value / most;
+  let line = "", pen = "M";
+  values.forEach((value, i) => { if (value === null) pen = "M"; else { line += `${pen}${x(i).toFixed(1)} ${y(value).toFixed(1)}`; pen = "L"; } });
+  const last = values.length - 1;
+  return s("svg", { class: "spark", viewBox: `0 0 ${W} ${H}`, preserveAspectRatio: "none", "aria-hidden": "true" },
+    s("path", { d: line, fill: "none", stroke: light ? "#a8978a" : "#a08c7d", "stroke-width": 1.5, "stroke-linejoin": "round", "vector-effect": "non-scaling-stroke" }),
+    values[last] === null ? "" : s("path", { d: `M${x(last)} ${y(values[last])}h.01`, stroke: "var(--bright)", "stroke-width": 7, "stroke-linecap": "round", "vector-effect": "non-scaling-stroke" }),
+    values[last] !== null && open ? s("path", { d: `M${x(last)} ${y(values[last])}h.01`, stroke: light ? "var(--ink)" : "var(--card)", "stroke-width": 3.5, "stroke-linecap": "round", "vector-effect": "non-scaling-stroke" }) : "");
+}
+
+function table(caption, columns, rows, { stack = false, shown = rows.length, inside } = {}) {
+  const body = h("tbody");
+  const style = (column) => `${column.n ? "n " : ""}${column.class || ""}`.trim() || null;
+  const row = (item) => {
+    const line = h("tr", {}, columns.map((column) => h("td", { class: style(column), "data-label": column.n ? column.label : null }, column.cell(item))));
+    if (!inside) return line;
+    const more = h("tr", { class: "inside", hidden: true }, h("td", { colspan: columns.length }, inside(item)));
+    line.querySelector(".fold").addEventListener("click", (event) => {
+      more.hidden = !more.hidden;
+      event.currentTarget.setAttribute("aria-expanded", String(!more.hidden));
+    });
+    return [line, more];
+  };
+  body.append(...rows.slice(0, shown).flatMap(row));
+  const element = h("div", { class: "scroll" }, h("table", { class: stack ? "stack" : null }, h("caption", { class: "out" }, caption),
+    h("thead", {}, h("tr", {}, columns.map((column) => h("th", { scope: "col", class: style(column) }, column.label || h("span", { class: "out" }, column.title))))), body));
+  return [element, rows.length > shown ? showAll(rows.length, () => body.append(...rows.slice(shown).flatMap(row))) : ""];
+}
+
+function showAll(all, act) {
+  const button = h("button", { type: "button", class: "small", onclick: () => { act(); button.remove(); } }, `Show all ${full(all)}`);
+  return h("div", { class: "buttons" }, button);
+}
+
+function bar(value, most, tone) {
+  const fill = h("b", { class: tone });
+  fill.style.width = most ? Math.max(value ? 1.5 : 0, 100 * value / most) + "%" : "0";
+  return h("span", { class: "bar", "aria-hidden": "true" }, fill);
+}
+
+function leaders(items, shown = 10) {
+  const item = ([name, value, of]) => h("li", {}, h("span", {}, name), h("span", { class: "n" }, value, of ? h("span", { class: "of" }, of) : ""));
+  const list = h("ol", { class: "leaders" }, items.slice(0, shown).map(item));
+  return [list, items.length > shown ? showAll(items.length, () => list.append(...items.slice(shown).map(item))) : ""];
+}
+
+function nextStep(detail) {
+  const [kind, first, page] = detail.split("\t");
+  if (kind === "good") return { text: `opened result ${first}: ${page}`, node: h("span", {}, `Result ${first}: `, h("code", {}, page)) };
+  if (kind === "low") return { text: `opened result ${first}: ${page}`, node: h("span", {}, `Opened result ${first}: `, h("code", {}, page)) };
+  if (kind === "off") return { text: `opened a page that wasn't listed: ${first}`, node: h("span", {}, "Opened a page that wasn't listed: ", h("code", {}, first)) };
+  if (kind === "again") {
+    const args = JSON.parse(first);
+    return { text: `searched again: ${callText("search_apple_docs", args)}`, node: h("span", {}, "Searched again: ", asked(args)) };
+  }
+  return detail ? { text: detail, node: h("span", {}, detail) } : null;
+}
+
+function asked(args) {
+  const { query, file_path: path, ...rest } = args;
+  const main = query !== undefined ? h("span", { class: "query" }, query) : h("code", {}, path || "No arguments");
+  const others = Object.entries(rest).map(([key, value]) => `${key.replace("_", " ")} ${Array.isArray(value) ? value.join(", ") : value}`);
+  return h("span", {}, main, others.length ? h("span", { class: "with" }, others.join(", ")) : "");
+}
+
+function list(data, n) {
+  const kinds = Object.values(data.lists), older = kinds.some((kind) => kind.now < kind.all), fresh = kinds.some((kind) => kind.now);
+  const all = older && (every ?? !fresh), size = (name) => data.lists[name][all ? "all" : "now"];
+  const names = Object.keys(TABS).filter((name) => name === "wrong" || name === "nothing" || size(name));
+  if (!names.includes(tab)) tab = names.find(size) || "wrong";
+  show("#tabs", names.map((name) => h("button", { type: "button", role: "tab", "aria-selected": String(name === tab), onclick: () => { tab = name; word = ""; list(data, n); } },
+    TABS[name][0], h("span", { class: "of" }, full(size(name))))));
+  const [, title, next, nothing] = TABS[tab];
+  const found = data.lists[tab];
+  const about = { wrong: "The caller opened result 4 or lower, opened a page that wasn't listed, or searched again in similar words within two minutes.", good: "The caller opened one of the first three results.", unknown: "The caller opened nothing and didn't ask again, or came from Claude.ai or ChatGPT, where we can't tell.", missing: "expand_result was asked for these and couldn't find them." }[tab];
+  const days = data.first === data.last ? dayName(data.last) : `${dayName(data.first)} to ${dayName(data.last)}`;
+  const kept = found.rows.filter((row) => all || row.version === data.version);
+  const words = tab === "wrong" || tab === "nothing" ? data.said.filter(([text]) => kept.some((row) => String(row.args.query || "").toLowerCase().includes(text))).slice(0, 12) : [];
+  const rows = kept.filter((row) => !word || String(row.args.query || "").toLowerCase().includes(word));
+  const apps = (row) => Object.keys(row.apps).map(appName).join(", ");
+  const then = (row) => Object.keys(row.details).map(nextStep).filter(Boolean);
+  const tool = tab === "failed" || tab === "slow";
+  const columns = [
+    { label: tool ? "Call" : "Asked for", class: "asked", cell: (row) => [tool ? h("code", { class: "with" }, row.tool) : "", asked(row.args)] },
+    { label: "Times", n: true, cell: (row) => full(row.times) },
+    { label: "Callers", n: true, cell: (row) => full(row.callers) },
+    ...(data.first === data.last ? [] : [{ label: "Last", n: true, cell: (row) => shortDay(row.day) }]),
+    ...(all ? [{ label: "Version", n: true, cell: (row) => row.version }] : []),
+    { label: "App", cell: apps },
+    { label: "", title: "Copy", n: false, cell: (row) => copyButton("Copy", callText(row.tool, row.args), `Copy ${callText(row.tool, row.args)}`) }];
+  if (next && rows.some((row) => then(row).length)) columns.splice(1, 0, { label: next, class: "next", cell: (row) => then(row).slice(0, 2).map((step) => h("div", {}, step.node)) });
+  const lines = rows.map((row) => `${count(row.times, "time")}, ${count(row.callers, "caller")}, ${apps(row)}, server ${row.version}: ${callText(row.tool, row.args)}` + then(row).slice(0, 3).map((step) => `\n    ${step.text}`).join(""));
+  show("#copy-all", older && fresh ? h("button", { type: "button", class: "small", onclick: () => { every = !all; word = ""; list(data, n); } }, all ? `Only ${data.version}` : "Older versions too") : "",
+    rows.length ? copyButton("Copy this list", `xdocs: ${title}, ${days}\n\n${lines.join("\n")}`) : "");
+  show("#list",
+    about ? h("p", { class: "about" }, about) : "",
+    words.length ? h("div", { class: "words" }, h("span", { class: "soft" }, "With the word"), words.map(([text]) => h("button", { type: "button", class: "small", "aria-pressed": String(text === word), onclick: () => { word = word === text ? "" : text; list(data, n); } }, text))) : "",
+    rows.length ? table(title, columns, rows, { stack: true, shown: 10 }) : none(!n.calls ? "No data yet." : word ? "None in this list." : nothing),
+    size(tab) > kept.length ? h("p", { class: "about" }, `${full(size(tab))} in all. The ${kept.length} asked by most callers are listed.`) : "");
+}
+
+function render(data, health) {
+  const now = data.current, before = data.compared ? data.before : null, today = range === "today", single = data.first === data.last, open = range !== "yesterday";
+  const span = listDays(data.first, data.last);
+  const n = numbers(now), b = before && numbers(before), counted = span.filter((day) => data.since && day >= data.since);
+  n.days = Math.max(1, counted.length);
+  if (b) b.days = span.length;
+  const nowHour = +new Date(data.now).toLocaleString("en-US", { timeZone: "America/New_York", hour: "numeric", hourCycle: "h23" });
+  const hourly = span.length <= 7, shownDays = hourly ? span : counted.length ? counted : span;
+  const bins = hourly ? span.flatMap((day) => Array.from({ length: 24 }, (_, at) => ({
+    key: `${day} ${at}`, name: `${single ? "" : dayName(day) + ", "}${hours(at)}`, future: data.now.startsWith(day) && at > nowHour,
+    last: `${single ? "" : shortDay(day) + ", "}${hourName(at)}`, tick: single ? (at % 3 ? "" : hourName(at)) : at ? "" : dayName(day),
+  }))) : shownDays.map((day) => ({ key: day, name: dayName(day), last: shortDay(day), tick: shortDay(day) }));
+  const place = new Map(bins.map((bin, i) => [bin.key, i]));
+  const spread = (rows) => {
+    const values = bins.map(() => 0);
+    for (const [day, at, value] of rows) { const i = place.get(hourly ? `${day} ${at}` : day); if (i !== undefined) values[i] += value; }
+    return values;
+  };
+  const moments = (kind) => data.moments.filter((item) => item[0] === kind).map((item) => item.slice(1));
+  const daily = named();
+  for (const [day, kind, key, value] of data.daily) ((daily[day] ||= named())[kind] ||= named())[key] = value;
+  const fortnight = listDays(new Date(+dayDate(data.last) - 13 * 864e5).toISOString().slice(0, 10), data.last);
+  const trend = (value) => fortnight.map((day) => data.since && day >= data.since ? value(daily[day] || {}) : null);
+  const starts = data.starts.map(([at, version, build], i) => {
+    const last = data.starts[i - 1];
+    return { at, version, kind: !last ? "Counting began" : last[1] !== version ? "Release" : last[2] !== build ? "New build" : "Restart" };
+  });
+  const share = n.followed ? n.wrong / n.followed : 0;
+
+  show("#period", h("b", {}, single ? `${dayName(data.last, "long")}${today ? `, midnight to ${clock(data.now)}` : ""}` : `${dayName(data.first)} to ${dayName(data.last)}`),
+    before ? `, compared with ${BEFORE[range]}` : !data.since ? ". Nothing has been counted yet" : `. Counting began on ${dayName(data.since)}, so there is nothing to compare with yet`);
+
+  const traits = named();
+  for (const [key, value] of Object.entries(now.trait || {})) {
+    const [kind, name, verdict] = key.split("\t");
+    ((traits[kind] ||= named())[name] ||= named())[verdict] = value;
+  }
+  const traitRows = Object.entries(traits).flatMap(([kind, values]) => Object.entries(values).map(([name, counts]) => ({ kind, name, ...verdicts(counts) }))).filter((row) => row.followed);
+  for (const row of traitRows) row.out = standsOut(row.wrong, row.followed, share);
+  const traitName = ({ kind, name }) => kind === "shape" ? (SHAPES[name] || [name])[0] : kind === "mode" ? (name === "summary" ? "In summary mode" : "With page text in the reply") : kind === "app" ? `From ${appName(name)}` : kind === "platform" ? `Platform filter ${PLATFORMS[name] || "we don't know"}` : `Framework filter ${name || "that found nothing"}`;
+  const badWords = new Map(Object.entries(now.bad_word || {}));
+  const words = sorted(now.word).map(([text, times]) => ({ text, times, bad: badWords.get(text) || 0 }));
+  const badShare = n.followed + n.nothing ? (n.wrong + n.nothing) / (n.followed + n.nothing) : 0;
+  for (const row of words) row.out = standsOut(row.bad, row.times, badShare);
+  const invalid = sorted(now.invalid).map(([key, times]) => [...key.split("\t"), times]);
+  const mistake = ([tool, given, problem]) => {
+    const name = given === "unnamed" ? "(name not kept)" : given;
+    if (problem === "no such tool") return `${name} isn't a tool`;
+    if (problem === "not an argument") return `${name} isn't an argument of ${tool}`;
+    return `${name} ${problem === "wrong type" ? "has the wrong type" : `is ${problem}`} in ${tool}`;
+  };
+  const failures = sorted(now.failed).map(([key, times]) => [...key.split("\t"), times]);
+  const was = (text) => b ? `, ${text} ${today ? "yesterday by now" : "before"}` : "";
+  const go = (href, text, open) => h("p", {}, h("a", { href, onclick: open ? () => { tab = open; word = ""; list(data, n); } : null }, text));
+
+  const alerts = [], rows = [], quiet = [];
+  if (data.trouble) alerts.push(`The counts can't be saved (${data.trouble}). They will be lost at the next restart.`);
+  const lost = sorted(now.lost);
+  if (lost.length) alerts.push(`${count(total(now.lost), "call")} couldn't be counted (${lost[0][0]}), which is a bug in this page's counting.`);
+  if (health && health.status !== "healthy") alerts.push(`The index is ${health.status}, with ${full(health.documents)} documents.`);
+  if (total(now.password) >= 3) alerts.push(`${count(total(now.password), "wrong password")} for this page, from ${count(total(now.password_callers), "address", "addresses")}.`);
+  const row = (kind, level, name, text, unit, ...more) => {
+    const values = spread(moments(kind));
+    if (!n[kind]) return quiet.push(name.toLowerCase());
+    const last = values.findLastIndex((value) => value);
+    rows.push(h("li", { class: "row" }, h("i", { class: `dot ${level}`, title: level === "bad" ? "Problem" : "Check" }), h("b", {}, name),
+      trace(bins, values, level === "bad" ? "var(--red)" : "var(--yellow)", name, unit),
+      h("details", {}, h("summary", {}, text), h("div", {}, more)), h("span", { class: "last" }, last < 0 ? "" : `last ${bins[last].last}`)));
+  };
+  const odd = traitRows.filter((item) => item.out).sort((x, y) => y.wrong / y.followed - x.wrong / x.followed);
+  const oddWords = words.filter((item) => item.out).sort((x, y) => y.bad / y.times - x.bad / x.times);
+  row("failed", "bad", "Failed calls", `${count(n.failed, "call")} failed${was(full(b && b.failed))}. ${failures.length ? `Most often: ${failures[0][1].toLowerCase()}` : ""}`, "failed", go("#fix", "See the calls", data.lists.failed.all && "failed"), go("#errors", "See the reasons and the log command"));
+  row("wrong", "check", "Went wrong", `${count(n.wrong, "search", "searches")} probably went wrong: ${percent(n.wrong, n.followed)} of those we could follow${was(b && percent(b.wrong, b.followed))}`, "went wrong",
+    odd.length ? h("p", {}, `One kind goes wrong far more than the rest: ${traitName(odd[0])}${odd[0].kind === "shape" ? ` (${(SHAPES[odd[0].name] || [])[1]})` : ""}, ${percent(odd[0].wrong, odd[0].followed)}.`) : "",
+    oddWords.length ? h("p", {}, `So do searches with ${oddWords.slice(0, 5).map((item) => `\u201c${item.text}\u201d (${percent(item.bad, item.times)})`).join(", ")}.`) : "", go("#fix", "See the searches", "wrong"));
+  row("nothing", "check", "Found nothing", `${count(n.nothing, "search", "searches")} found nothing: ${percent(n.nothing, n.searches)} of all searches${was(b && percent(b.nothing, b.searches))}`, "found nothing", go("#fix", "See the searches", "nothing"));
+  row("missing", "check", "Missing pages", `${count(n.missing, "page or symbol", "pages or symbols")} we don't have ${n.missing === 1 ? "was" : "were"} asked for${was(full(b && b.missing))}`, "missing", go("#fix", "See the pages", data.lists.missing.all && "missing"));
+  row("invalid", "check", "Rejected calls", `${count(n.invalid, "call")} ${n.invalid === 1 ? "was" : "were"} rejected${was(full(b && b.invalid))}. ${invalid.length ? `Most often: ${mistake(invalid[0])}` : ""}`, "rejected", go("#errors", "See the reasons"));
+  row("refused", "check", "Rate limit", `${count(n.refused, "request")} turned away${was(full(b && b.refused))}, from ${count(total(now.refused_callers), "address", "addresses")}`, "turned away",
+    h("p", {}, `${full((now.refused || {}).hosted)} came from Claude's and ChatGPT's addresses. CLAUDE.md, \u201cRate Limiting Notes\u201d, has the commands that show how they were spread.`));
+  const [, p95] = n.speed;
+  if (p95 >= 1000 || (b && b.speed[1] && p95 >= 1.5 * b.speed[1] && p95 > 100)) alerts.push(`Searches are slow: 5 in 100 take longer than ${duration(p95)}${b && b.speed[1] ? `, ${duration(b.speed[1])} before` : ""}.`);
+  const recent = today && data.moments.some(([kind, , at]) => kind === "failed" && at >= nowHour - 1);
+  const ticks = h("div", {});
+  let free = -1;
+  bins.forEach((bin, i) => {
+    const at = i / bins.length;
+    if (!bin.tick || at < free || at > .9 || (single && i % 6)) return;
+    const mark = h("span", {}, single ? bin.tick : hourly ? dayDate(bin.key.slice(0, 10)).toLocaleDateString("en-US", { timeZone: "UTC", weekday: "short" }) : bin.tick);
+    mark.style.left = 100 * at + "%";
+    ticks.append(mark);
+    free = at + (hourly ? .11 : .2);
+  });
+  show("#look", h("div", { class: "now" }, h("h2", { id: "look-title" }, "Worth a look"),
+    today ? h("p", {}, h("i", { class: `dot ${recent || alerts.length ? "bad" : "good"}` }), recent ? "Calls failed in the last hour" : alerts.length ? "Needs attention now" : "Nothing broken in the last hour") : ""),
+    alerts.map((text) => h("p", { class: "alert" }, h("i", { class: "dot bad" }), text)),
+    rows.length ? [h("div", { class: "row axis", "aria-hidden": "true" }, ticks), h("ul", {}, rows)] : none(n.calls ? "Nothing stands out." : "No data yet."),
+    rows.length && quiet.length ? h("p", { class: "foot" }, `None: ${quiet.join(", ")}.`) : "");
+
+  const change = (value, old) => {
+    if (!b || !old) return "";
+    const by = Math.round(100 * (value - old) / old);
+    return `${by > 0 ? "Up" : by < 0 ? "Down" : "Same as"} ${by ? Math.abs(by) + "% from" : ""} ${BEFORE[range]}`.replace("  ", " ");
+  };
+  const perDay = (of) => Math.round(of.callers / of.days);
+  show("#hero",
+    h("div", {}, h("dt", {}, single ? `Calls ${today ? "today" : "yesterday"}` : "Calls"), h("dd", {}, full(n.calls)), h("dd", {}, single ? change(n.calls, b && b.calls) : `About ${full(Math.round(n.calls / n.days))} a day`), spark(trend((day) => total(day.call)), true, open)),
+    h("div", {}, h("dt", {}, single ? "Callers" : "Callers a day"), h("dd", {}, full(perDay(n))), h("dd", {}, change(perDay(n), b && perDay(b)) || "Different addresses"), spark(trend((day) => total(day.caller)), true, open)));
+
+  const apps = named();
+  for (const [key, value] of Object.entries(now.app || {})) {
+    const [name, version] = key.split("\t");
+    const app = apps[name] ||= { name, calls: 0, versions: named() };
+    app.calls += value;
+    if (version) app.versions[version] = value;
+  }
+  const appRows = Object.values(apps).sort((x, y) => y.calls - x.calls);
+  const old = (value) => b ? `${value} ${today ? "yesterday by now" : "before"}` : "";
+  const tile = (label, value, note, values, amount) => h("div", {}, h("dt", {}, label), h("dd", {}, value, amount && value !== "–" ? h("small", {}, amount) : ""), h("dd", {}, note), values ? spark(trend(values), false, open) : "");
+  show("#tiles",
+    tile("Searches that went wrong", n.followed ? percent(n.wrong, n.followed) : "–", old(b && percent(b.wrong, b.followed)) || "of those we could follow", (day) => { const v = numbers(day); return v.followed ? v.wrong / v.followed * 100 : 0; }, full(n.wrong)),
+    tile("Searches that found nothing", n.searches ? percent(n.nothing, n.searches) : "–", old(b && percent(b.nothing, b.searches)) || "of all searches", (day) => numbers(day).nothing, full(n.nothing)),
+    tile("Pages we don't have", full(n.missing), old(b && full(b.missing)) || "asked for by name", (day) => numbers(day).missing),
+    tile("95% of searches within", duration(p95) || "–", n.speed.length ? `half within ${duration(n.speed[0])}${b && b.speed[1] ? `; ${duration(b.speed[1])} before` : ""}` : "not measured yet"),
+    tile("Failed calls", full(n.failed), old(b && full(b.failed)) || "something broke here", (day) => numbers(day).failed),
+    tile("Rejected calls", full(n.invalid), old(b && full(b.invalid)) || "the AI called a tool wrongly", (day) => numbers(day).invalid),
+    tile("Turned away by the limit", full(n.refused), old(b && full(b.refused)) || "requests over the rate limit", (day) => numbers(day).refused),
+    h("div", {}, h("dt", {}, "Biggest app"), h("dd", { class: "name" }, appRows.length ? appName(appRows[0].name) : "–"), h("dd", {}, appRows.length ? `${percent(appRows[0].calls, n.calls)} of calls` : "")),
+    tile("Docs in the index", health ? full(health.documents) : "–", health ? `changed ${moment(health.docs_updated)}` : "couldn't read /health"));
+
+  const calls = spread(data.hourly);
+  const marks = starts.filter((start) => start.kind === "Release").map((start) => {
+    const at = +new Date(start.at).toLocaleString("en-US", { timeZone: "America/New_York", hour: "numeric", hourCycle: "h23" });
+    return { index: place.get(hourly ? `${start.at.slice(0, 10)} ${at}` : start.at.slice(0, 10)), text: start.version };
+  }).filter((mark) => mark.index !== undefined);
+  for (const mark of marks) bins[mark.index].note = `${mark.text} went live`;
+  const cells = named();
+  for (const [day, at, value] of data.hourly) (cells[day] ||= named())[at] = value;
+  const heatDays = [...counted].reverse().slice(0, 30);
+  const hottest = Math.max(1, ...heatDays.flatMap((day) => Object.values(cells[day] || {})));
+  const shade = (value) => .1 + .9 * value / hottest;
+  const heat = () => [h("h3", { class: "gap" }, "Calls by day and hour", counted.length > 30 ? h("small", {}, "the last 30 days") : ""),
+    h("div", { class: "heat", "aria-hidden": "true" }, h("span"), Array.from({ length: 24 }, (_, at) => h("span", {}, at % 6 ? "" : `${at % 12 || 12}${at < 12 ? "a" : "p"}`)), h("span", { class: "n" }, "Total"),
+      heatDays.map((day) => [h("span", {}, shortDay(day)), Array.from({ length: 24 }, (_, at) => {
+        const value = (cells[day] || {})[at] || 0, cell = h("i", { class: value ? null : "void" });
+        if (value) cell.style.opacity = shade(value);
+        cell.addEventListener("pointermove", (event) => tip(event.clientX, event.clientY, `${dayName(day)}, ${hours(at)}`, [[count(value, "call")]]));
+        cell.addEventListener("pointerleave", untip);
+        return cell;
+      }), h("span", { class: "n" }, full(total(cells[day])))])),
+    h("p", { class: "scale", "aria-hidden": "true" }, h("span", {}, "0"), [.1, .28, .46, .64, .82, 1].map((value) => { const cell = h("i"); cell.style.opacity = value; return cell; }), h("span", {}, `${full(hottest)} calls in an hour`))];
+  const draw = () => {
+    $("#as-table").textContent = asTable ? "Charts" : "Table";
+    if (!n.calls) return show("#calls", none("No calls in this period."));
+    if (asTable) {
+      const lines = single ? bins.filter((bin) => !bin.future).map((bin, i) => ({ name: bin.name, calls: calls[i], ...Object.fromEntries(["nothing", "wrong", "failed", "refused"].map((kind) => [kind, spread(moments(kind))[i]])) }))
+        : [...counted].reverse().map((day) => ({ name: dayName(day), ...numbers(daily[day] || {}), starts: starts.filter((start) => start.at.startsWith(day)) }));
+      return show("#calls", table("Traffic", [
+        { label: single ? "Hour" : "Day", class: "tool", cell: (line) => line.name }, { label: "Calls", n: true, cell: (line) => full(line.calls) },
+        ...(single ? [] : [{ label: "Callers", n: true, cell: (line) => full(line.callers) }]),
+        { label: "Found nothing", n: true, cell: (line) => full(line.nothing) }, { label: "Went wrong", n: true, cell: (line) => full(line.wrong) },
+        { label: "Failed", n: true, cell: (line) => full(line.failed) }, { label: "Turned away", n: true, cell: (line) => full(line.refused) },
+        ...(single ? [] : [{ label: "Server", cell: (line) => line.starts.map((start) => `${start.kind === "Release" ? start.version : start.kind} ${clock(start.at)}`).join(", ") }])], lines, { stack: true }));
+    }
+    const most = calls.indexOf(Math.max(...calls)), first = h("div"), second = h("div");
+    const bad = [["failed", "Failed calls", "var(--red)", "failed"], ["refused", "Turned away by the rate limit", "var(--yellow)", "turned away"]].filter(([kind]) => n[kind]);
+    show("#calls", h("p", { class: "said" }, h("span", {}, `Calls per ${hourly ? "hour" : "day"}. Busiest: `, h("b", {}, bins[most].name), `, ${count(calls[most], "call")}`)), first,
+      bad.length ? [h("p", { class: "said gap" }, bad.map(([kind, , , text], i) => h("span", {}, h("b", {}, full(n[kind])), ` ${kind === "failed" ? "calls " : "requests "}${text}`))), bad.length > 1 ? h("ul", { class: "key" }, bad.map(([, name, color]) => { const key = h("i"); key.style.background = color; return h("li", {}, key, name); })) : "", second]
+        : h("p", { class: "none" }, "No failed calls and no requests turned away in this period."), single ? "" : heat());
+    chart(first, `Calls per ${hourly ? "hour" : "day"}`, bins, [{ values: calls, color: "var(--orange)", label: "calls" }], 230, marks);
+    if (bad.length) chart(second, "Failed calls and requests turned away", bins, bad.map(([kind, , color, text]) => ({ values: spread(moments(kind)), color, label: text })), 120);
+  };
+  latest = draw;
+  draw();
+
+  const opened = verdicts(now.search), rank = (key) => (now.rank || {})[key] || 0;
+  const after = [["Opened one of the first three results", rank("1") + rank("2") + rank("3"), "good"], ["Opened result 4 or lower", rank("4-5") + rank("6-10") + rank("11+")],
+    ["Opened a page that wasn't listed", opened.of("off")], ["Searched again in similar words", opened.of("again")], ["None of these", opened.of("none"), "calm"]];
+  show("#after", opened.followed ? [table("What happened after a search", [
+    { label: "Next step", cell: (item) => item[0] }, { label: "", title: "Share as a bar", class: "barred roomy", cell: (item) => bar(item[1], opened.followed, item[2]) },
+    { label: "Searches", n: true, cell: (item) => [full(item[1]), h("span", { class: "of" }, percent(item[1], opened.followed))] }], after),
+    h("p", { class: "about" }, "None of these is usually fine: most replies already hold the page's text."),
+    data.waiting && open ? h("p", { class: "about" }, `${count(data.waiting, "search", "searches")} from the last five minutes ${data.waiting === 1 ? "is" : "are"} still being followed.`) : ""] : none(n.calls ? "No search has been followed for five minutes yet." : "No data yet."));
+  const compared = traitRows.filter((item) => item.followed >= 5).sort((x, y) => y.out - x.out || y.wrong / y.followed - x.wrong / x.followed);
+  show("#traits", compared.length ? table("Which searches go wrong most", [
+    { label: "Searches", cell: (item) => [traitName(item), item.kind === "shape" ? h("span", { class: "of" }, (SHAPES[item.name] || [])[1]) : "", item.out ? [" ", h("span", { class: "flag" }, "Worse than most")] : ""] },
+    { label: "", title: "Share as a bar", class: "barred roomy", cell: (item) => bar(item.wrong, item.followed) },
+    { label: "Went wrong", n: true, cell: (item) => [percent(item.wrong, item.followed), h("span", { class: "of" }, `of ${full(item.followed)}`)] }], compared, { shown: 6 }) : none(n.calls ? "Not enough searches yet." : "No data yet."));
+  list(data, n);
+
+  const tools = named();
+  for (const [key, value] of Object.entries(now.call || {})) {
+    const [name, result] = key.split("\t");
+    const tool = tools[name] ||= { name, calls: 0 };
+    tool.calls += value;
+    tool[result] = (tool[result] || 0) + value;
+  }
+  const toolRows = Object.values(tools).sort((x, y) => y.calls - x.calls);
+  const speed = (name) => (now.speed || {})[name] || [], earlier = (name) => ((before || {}).speed || {})[name] || [];
+  const problems = (tool) => [tool.invalid ? `${full(tool.invalid)} rejected` : "", tool.failed ? `${full(tool.failed)} failed` : ""].filter(Boolean).join(", ");
+  const mode = (name) => total((traits.mode || {})[name]), modes = mode("summary") + mode("full");
+  show("#tools > div:last-child", toolRows.length ? table("Tools", [
+    { label: "Tool", class: "tool", cell: (tool) => h("button", { type: "button", class: "fold", "aria-expanded": "false" }, tool.name === "other" ? "Tools that don't exist" : h("code", {}, tool.name)) },
+    { label: "", title: "Calls as a bar", class: "barred roomy", cell: (tool) => bar(tool.calls, toolRows[0].calls) },
+    { label: "Calls", n: true, cell: (tool) => [full(tool.calls), h("span", { class: "of roomy" }, percent(tool.calls, n.calls))] },
+    { label: "Found nothing", n: true, cell: (tool) => tool.nothing ? [full(tool.nothing), h("span", { class: "of" }, percent(tool.nothing, tool.calls))] : "" },
+    { label: "95% within", n: true, class: "roomy", cell: (tool) => duration(speed(tool.name)[1]) },
+    { label: "Problems", n: true, class: "roomy", cell: problems },
+    { label: "14 days", n: true, class: "trend roomy", cell: (tool) => spark(trend((day) => total(day.call, (key) => key.startsWith(tool.name + "\t"))), false, open) }], toolRows, {
+      inside: (tool) => [
+        problems(tool) ? h("p", {}, h("b", {}, problems(tool)), ". ", [...invalid.filter((item) => (item[0] || "other") === tool.name).map((item) => `${mistake(item)} (${full(item[3])})`), ...failures.filter((item) => item[0] === tool.name).map((item) => `${item[1]} (${full(item[2])})`)].slice(0, 6).join("; ")) : h("p", {}, "No problems in this period."),
+        speed(tool.name).length ? h("p", {}, "Half within ", h("b", {}, duration(speed(tool.name)[0])), ", 95% within ", h("b", {}, duration(speed(tool.name)[1])), earlier(tool.name).length ? ` (before: ${duration(earlier(tool.name)[0])} and ${duration(earlier(tool.name)[1])})` : "", `. ${count((now.slow || {})[tool.name] || 0, "call")} took over a second.`) : "",
+        tool.name === "search_apple_docs" && modes ? h("p", {}, h("b", {}, percent(mode("summary"), modes)), " of searches used summary mode.") : ""] }) : none("No data yet."));
+
+  show("#apps > div:last-child", appRows.length ? [table("Apps", [
+    { label: "App", cell: (app) => h("code", {}, appName(app.name)) }, { label: "", title: "Calls as a bar", class: "barred roomy", cell: (app) => bar(app.calls, appRows[0].calls) },
+    { label: "Calls", n: true, cell: (app) => full(app.calls) }, { label: "Share", n: true, cell: (app) => percent(app.calls, n.calls) },
+    { label: "Went wrong", n: true, cell: (app) => { const v = verdicts((traits.app || {})[app.name]); return v.followed ? percent(v.wrong, v.followed) : ""; } },
+    { label: "Versions", class: "roomy", cell: (app) => { const versions = sorted(app.versions); return versions.slice(0, 3).map(([version, value]) => `${version} (${full(value)})`).join(", ") + (versions.length > 3 ? ` and ${versions.length - 3} more` : ""); } }], appRows, { shown: 8 }),
+    h("p", { class: "about" }, `${count(total(now.hosted), "call")} came from Claude.ai's and ChatGPT's addresses.`)] : none("No data yet."));
+
+  show("#failed", failures.length ? [leaders(failures.map((item) => [[item[1], h("code", { class: "with" }, item[0])], full(item[2])]), 6), h("p", { class: "about" }, "The server log has the full errors:"), h("code", { class: "command" }, LOG_COMMAND), copyButton("Copy the command", LOG_COMMAND)] : none(n.calls ? "No call failed." : "No data yet."));
+  show("#invalid", invalid.length ? [leaders(invalid.map((item) => [mistake(item), full(item[3])]), 8), h("p", { class: "about" }, "A name that keeps coming up is worth accepting, or making clearer in the tool's description.")] : none(n.calls ? "No call was rejected." : "No data yet."));
+  const busiest = moments("refused").reduce((most, item) => !most || item[2] > most[2] ? item : most, null);
+  show("#refused", n.refused ? leaders([["Requests", full(n.refused)], ["Addresses", full(total(now.refused_callers))], ["From Claude's and ChatGPT's addresses", full((now.refused || {}).hosted)],
+    ["Busiest hour", `${single ? "" : shortDay(busiest[0]) + ", "}${hourName(busiest[1])}`, full(busiest[2])]]) : none(n.calls ? "No request was turned away." : "No data yet."));
+
+  const filter = (kind, label) => Object.entries(traits[kind] || {}).map(([name, counts]) => [label(name), total(counts)]).sort((x, y) => y[1] - x[1]).map(([name, value]) => [name, full(value), percent(value, modes)]);
+  const frameworks = filter("framework", (name) => name || "Found nothing with it"), platforms = filter("platform", (name) => PLATFORMS[name] || "Not a platform we know");
+  show("#words", words.length ? leaders(words.map((item) => [[item.text, item.out ? [" ", h("span", { class: "flag" }, "Worse than most")] : ""], full(item.times), item.bad ? `${percent(item.bad, item.times)} went wrong` : ""])) : none(n.calls ? "No word was used by 10 callers in a day yet." : "No data yet."));
+  show("#frameworks", frameworks.length ? leaders(frameworks) : none("No data yet."));
+  show("#platforms", platforms.length ? leaders(platforms) : none("No data yet."));
+
+  const facts = health ? [["Status", health.status[0].toUpperCase() + health.status.slice(1)], ["Documents", full(health.documents)], ["Server version", health.version],
+    ["Docs changed", moment(health.docs_updated)], ["Index updated", moment(health.last_indexed)], ["Index last rebuilt", moment(health.last_index_full)]] : [["Server version", data.version], ["Status", "Couldn't read /health"]];
+  show(".facts", facts.map(([label, value]) => h("div", {}, h("dt", {}, label), h("dd", {}, value))));
+  const shownStarts = starts.filter((start) => start.at.slice(0, 10) >= data.first && start.at.slice(0, 10) <= data.last).reverse();
+  show("#starts", shownStarts.length ? table("Releases and restarts", [
+    { label: "When", cell: (start) => moment(start.at) }, { label: "What", cell: (start) => start.kind }, { label: "Version", cell: (start) => start.version }], shownStarts, { shown: 6 }) : none("The server hasn't restarted in this period."));
+  show("#updated", h("span", { class: "word" }, "Updated "), h("b", {}, clock(data.now)));
+}
+
+async function load() {
+  for (const button of $("#ranges").children) button.setAttribute("aria-pressed", String(button.value === range));
+  const asked = range;
+  $("#refresh").disabled = true;
+  $("#page").classList.add("old");
+  try {
+    const [reply, health] = await Promise.all([fetch(`${location.origin}/mcp/stats/data?range=${range}`), fetch(`${location.origin}/health`).then((answer) => answer.json()).catch(() => null)]);
+    if (!reply.ok) throw new Error(reply.status === 503 ? "The saved counts can't be read." : `The server answered ${reply.status}.`);
+    const data = await reply.json();
+    if (asked !== range) return;
+    $("#message").hidden = true;
+    $("#page").hidden = false;
+    render(data, health);
+  } catch (error) {
+    if (asked !== range) return;
+    $("#page").hidden = true;
+    $("#message").hidden = false;
+    $("#message").textContent = `Couldn't load the numbers. ${error.message}`;
+    show("#updated");
+    show("#period");
+  }
+  $("#page").classList.remove("old");
+  $("#refresh").disabled = false;
+}
+
+show("#ranges", RANGES.map(([value, label]) => h("button", { type: "button", value, onclick: () => { range = value; word = ""; history.replaceState(null, "", `?range=${value}`); load(); } }, label)));
+$("#refresh").addEventListener("click", load);
+$("#as-table").addEventListener("click", () => { asTable = !asTable; if (latest) latest(); });
+let wide = innerWidth;
+addEventListener("resize", () => { if (innerWidth !== wide && latest) { wide = innerWidth; latest(); } });
+addEventListener("scroll", untip, { passive: true });
+load();
+</script>
+</body>
+</html>

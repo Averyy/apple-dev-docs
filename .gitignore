@@ -109,3 +109,6 @@ local-tools/
 !documentation/**/*.md
 documentation/**/._*
 .dobby/
+
+# The website, a repository of its own (GitHub: Averyy/xdocs-site)
+/site/

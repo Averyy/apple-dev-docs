@@ -2,7 +2,7 @@
 
 Running, deploying and developing the server behind `https://xdocs.dev/mcp`. For what it serves and how to connect, see the [root README](../README.md).
 
-**Version:** 3.9.0 (`SERVER_VERSION` in `apple_docs_mcp.py`; CI labels the image with it). Release notes are in [CHANGELOG.md](../CHANGELOG.md).
+**Version:** 3.10.0 (`SERVER_VERSION` in `apple_docs_mcp.py`; CI labels the image with it). Release notes are in [CHANGELOG.md](../CHANGELOG.md).
 
 ## Layout
 
@@ -12,9 +12,9 @@ One Docker image (`Dockerfile`) holds the docs and runs three programs under sup
 |---|---|---|
 | Meilisearch 1.60.0 | Port 7700 inside the container (not published); database in `/data/meilisearch` | `meilisearch.log` |
 | `scripts/startup_check.py` | Runs the indexer once on every start; not restarted if it fails | `startup-check.log` |
-| `apple_docs_mcp.py` | The MCP server: Streamable HTTP, stateless, `/mcp` and `/health` on port 8000 | `mcp-server.log` |
+| `apple_docs_mcp.py` | The MCP server: Streamable HTTP, stateless, `/mcp`, `/health` and the private [usage page](#usage-page) on port 8000 | `mcp-server.log` |
 
-Also here: `deploy.sh`, `docker-compose.yml` (production), `docker-compose.local.yml` (local build), `docker/` (`startup.sh`, `supervisord.conf`), `tests/`.
+Also here: `usage_stats.py`, `usage_text.py` and `stats_page/` (the usage page), `deploy.sh`, `docker-compose.yml` (production), `docker-compose.local.yml` (local build), `docker/` (`startup.sh`, `supervisord.conf`), `tests/`.
 
 ## Requirements
 
@@ -59,6 +59,7 @@ Docker's `ENV` and the compose `environment` override the Python defaults. The d
 | `MEILI_MASTER_KEY` | none, required | Meilisearch's master key. The indexer uses it; the container won't start without it |
 | `MEILI_SEARCH_KEY` | `MEILI_MASTER_KEY` | Key the server searches with. When unset or empty, the server uses the master key |
 | `MCP_API_KEY` | none | Requests with `Authorization: Bearer <key>` skip the rate limit |
+| `DASHBOARD_PASSWORD` | none | Password of the private [usage page](#usage-page) at `/mcp/stats`, user `admin`. Use a long random one (`openssl rand -hex 32`). Unset or blank: no page, and nothing is counted |
 | `ALLOWED_HOSTS` | `xdocs.dev,www.xdocs.dev` | Host headers the server accepts, comma-separated. `localhost`, `127.0.0.1` and `[::1]` are always accepted; any other Host gets 421 |
 | `RATE_LIMIT_REQUESTS` | 120 | POST requests per minute per IP address |
 | `PLATFORM_RATE_LIMIT` | 1000 | Per minute, per address in the platform ranges below |
@@ -71,6 +72,7 @@ Docker's `ENV` and the compose `environment` override the Python defaults. The d
 | `MEILI_TIMEOUT`¹ | 10 | Meilisearch request timeout, seconds |
 | `MEILI_MAX_RETRIES`¹ | 2 | Retries on connection errors and timeouts |
 | `DOCUMENTATION_PATH` | Docker: `/data/documentation`; Python: the checkout's `documentation/` | Docs the server resolves page links against |
+| `LOG_PATH`¹ | Docker: `/data/logs`; Python: `mcp-server/logs` | Folder of the usage page's `usage.db` |
 | `MEILI_UPGRADE_DB` | `false` | Set to `true` only by `deploy.sh`, for an engine upgrade |
 | `DOC_FILE_COUNT` | empty | Build argument (CI sets it). See [Indexing](#indexing) |
 
@@ -91,6 +93,15 @@ The proxy in front must send the client's address in `X-Forwarded-For`. The serv
 | `degraded` | 503 | Fewer than `MIN_EXPECTED_DOCS` documents (also 0 when Meilisearch can't be reached) |
 
 Other fields: `version`, `frameworks`, `documents`, `docs_updated` (last commit to `documentation/`), `last_indexed`, `last_index_full` (last rebuild swapped in), `image_built`. During a rebuild, `documents` stays the live index's count until the swap. The Docker healthcheck curls `/health` (Host: the first `ALLOWED_HOSTS` entry), so a 503 makes the container `unhealthy`.
+
+## Usage page
+
+`https://xdocs.dev/mcp/stats` (user `admin`, password `DASHBOARD_PASSWORD`) shows where the server lets people down, then how it is used: searches that found nothing or probably went wrong, pages we don't have, errors, slow calls and rate limit refusals, then calls, callers, apps, filters, popular words, releases and restarts. Today, yesterday, 7, 30 or 90 days, compared with the period before. Days are `America/New_York`.
+
+- **The same numbers as JSON**, to hand to a script or an AI: `curl -u admin "https://xdocs.dev/mcp/stats/data?range=7"` (`today`, `yesterday`, `7`, `30`, `90`). `/mcp/stats/export` returns everything kept (from a day on with `?since=YYYY-MM-DD`), each search with the server version that answered it.
+- **What is kept** is in one SQLite file, `/data/logs/usage.db`, on the `logs` volume, so it survives a deploy. Counts and the text of searches stay 190 days. No IP address is ever written. How it works and what counts as a problem: [CLAUDE.md](../CLAUDE.md), "Usage Page".
+- **Ten wrong passwords** from one address lock that address out for 15 minutes.
+- **If the file is damaged** the page says the saved counts can't be read. Delete `usage.db` and it starts again.
 
 ## Indexing
 
@@ -160,7 +171,7 @@ Removals are automatic:
 ```bash
 # Server unit tests (no Meilisearch needed)
 cd mcp-server && python -m pytest -o addopts= --asyncio-mode=auto \
-  tests/test_mcp_server_unit.py tests/test_health_endpoint.py tests/test_startup_check.py
+  tests/test_mcp_server_unit.py tests/test_health_endpoint.py tests/test_startup_check.py tests/test_usage_stats.py
 
 # Indexer and scripts tests, from the repo root
 PYTHONPATH=scripts:scripts/utilities python -m pytest -o addopts= --asyncio-mode=auto scripts/tests

@@ -124,6 +124,9 @@ apple-dev-docs/
 │   └── scrape_mlx_docs.py        # MLX, CoreML Tools, other Sphinx/GitHub docs and App Store pages scraper
 ├── mcp-server/
 │   ├── apple_docs_mcp.py         # Native HTTP MCP server
+│   ├── usage_stats.py            # Usage page: counting, storage, password, routes
+│   ├── usage_text.py             # Usage page: what is cut from a query, similar questions, kinds of search
+│   ├── stats_page/               # Usage page: stats.html (HTML, CSS and JS in one file) and its fonts
 │   ├── docker-compose.yml        # Docker deployment
 │   └── Dockerfile
 ├── landing/
@@ -213,7 +216,7 @@ Only POSTs to `/mcp` count toward the limit: a `GET /mcp` (405), a `DELETE`, a C
 
 An API key bypasses the limit (`MCP_API_KEY`).
 
-Before changing the limit, count who is refused (the counts behind the current limit are in `CHANGELOG.md`, 3.6.0). On the production server; counts only: the `Rate limit exceeded for <ip>` lines hold addresses, so never print them. The 6 log files hold about two weeks.
+The usage page (below) shows the refusals by hour and from how many addresses. Before changing the limit, count who is refused (the counts behind the current limit are in `CHANGELOG.md`, 3.6.0). On the production server; counts only: the `Rate limit exceeded for <ip>` lines hold addresses, so never print them. The 6 log files hold about two weeks.
 ```bash
 LOG='cat /data/logs/mcp-server.log*'
 # Refusals per day
@@ -229,6 +232,50 @@ docker exec apple-docs-mcp sh -c "$LOG" | awk '/^20[0-9][0-9]-/{m=substr($0,1,16
 ```
 
 **Platform addresses:** Claude.ai, the Claude apps and ChatGPT call connectors from their own servers, so every one of their users shares a pool of published addresses. Each address in those pools gets `PLATFORM_RATE_LIMIT` (1000/min, about half of what the server sustains: it only protects the server). The pools are Anthropic's `PLATFORM_CIDRS` (default `160.79.104.0/21,153.61.208.0/20`, from platform.claude.com/docs/en/api/ip-addresses) and OpenAI's `mcp-server/chatgpt-connectors.json`, which CI re-downloads from `https://openai.com/chatgpt-connectors.json` on every image build (the committed copy is the fallback when the download fails). `X-Forwarded-For` counts only from a private peer (Caddy, which reaches the container over the `web` network as `apple-docs-mcp:8000`), so a caller can't pose as a platform address or rotate buckets. `docker-compose.yml` publishes the port on IPv4 loopback only (`127.0.0.1:8001:8000`): on a public address callers would skip Caddy and Cloudflare (Docker's rules bypass UFW), and over IPv6 docker-proxy would hand the container a private gateway address. Keep it so.
+
+## Usage Page
+
+`GET /mcp/stats` is the owner's private page: where the server lets people down first, usage second. `GET /mcp/stats/data?range=today|yesterday|7|30|90` is the same as JSON. `GET /mcp/stats/export` returns everything kept, row by row (`texts`, `counts`, `starts`), for a script to save; `?since=YYYY-MM-DD` only from that day on. It is written to a temporary file first, so a slow download never holds the database. Basic auth, user `admin`, password `DASHBOARD_PASSWORD`. With it blank or unset both routes are 404 and nothing is counted. CORS doesn't apply to them, and ten wrong passwords lock an address out for 15 minutes. Days are `America/New_York`.
+
+**How a call is counted**
+- `usage_stats.usage.middleware` is a middleware of the MCP SDK, so it sees every `initialize` and `tools/call` the rate limiter lets through, failed ones included. It only appends a small record to a queue in memory. One background thread counts them in memory every 10 seconds (`COUNT_SECONDS`) and writes the file once an hour (`SAVE_SECONDS`), at shutdown and when the page is opened, so a crash loses at most an hour of counts. At 100,000 calls a day that is about 7 seconds of CPU a day and 4 MB of memory. The work happens outside the call, so a counting bug, a slow disk or a locked file never reaches a caller. A failure is logged by its type only, once a day for each type, and shows under "Worth a look".
+- The tools report two facts with `usage_stats.note`: `search_apple_docs` the paths it listed with their ranks, `expand_result` the path it opened. Without them a call counts as having found nothing, so keep both calls before every return that has a result.
+- The rate limiter sets `request.state.caller` (the address, and whether it is a platform's) on every request and reports refusals. It knows a platform address by its limit, so `PLATFORM_RATE_LIMIT` must differ from `RATE_LIMIT_REQUESTS`.
+- The app is the `clientInfo` of the call (2026-07-28 clients), else of the last `initialize` from the same address and User-Agent that day, else the first product in the User-Agent. The deploy's check calls itself `deploy` and isn't counted.
+
+**How a search went.** It is followed for 5 minutes (`OPEN_SECONDS`), then counted once, under one of these:
+
+| Verdict | Meaning |
+|---|---|
+| `nothing` | No result |
+| `good` | The best result opened was one of the first three |
+| `low` | The best result opened was fourth or lower (`LOW_RANK`) |
+| `off` | Within 2 minutes the caller opened a page that was neither listed nor linked in the reply, and whose name shares a word with the query |
+| `again` | Nothing was opened, and the same caller asked again in similar words (`same_question`) 1 second to 2 minutes after the reply. Sooner is a parallel call, not a retry. Another page of the same results is the same search; another framework or platform is another question |
+| `none` | None of these. Usually fine: most replies hold the page's text |
+| `hosted` | From Claude's or ChatGPT's addresses, which many people share. Never followed, never counted as a caller |
+
+`low`, `off` and `again` are "probably went wrong". Every search is also counted by trait (kind of search, filters, summary mode, app) together with its verdict. That is how a pattern shows, such as searches that name an iPhone going wrong. "Worse than most" takes 10 searches, 5 of them wrong, 1.5 times the overall share and 2 standard deviations.
+
+**Errors.** `CALLER_MISTAKES` and `FAILURES` sort the tools' own `ToolError` texts. A new one counts as a failure ("Something broke") until it is listed there. Arguments the SDK rejects are read from its validation message, names only.
+
+**What is kept**, in `/data/logs/usage.db` (SQLite, mode 0600, on the `logs` volume), for 190 days (`KEEP_DAYS`):
+- `counts` (day, hour, kind, key, n). `hour` is -1 for kinds counted by the day.
+- `texts`, the text of every search, and of page lookups and calls that went wrong: at most 2,000 a day of each kind and 200 characters each, grouped by day, server version, call, app and what happened next. The version tells a fixed problem from a current one: the page lists the running version first and hides older ones behind a button. Deleted rows are overwritten (`secure_delete`).
+- `starts`: when the server started, its version and its image's build time.
+
+**Privacy rules, set by the owner. Don't loosen them without asking:**
+- Nothing the page stores or logs says who called: no address, no hash of one, and no time of day next to a text.
+- Callers are told apart in memory only, by a hash with a random key that changes at midnight and at every restart. So a caller seen before and after a restart counts twice.
+- The text of every search is kept as long as the counts. Don't shorten that: comparing versions takes months of data. It is there to improve search: run the ones that went wrong again, and turn the ones that worked (query and page opened) into eval queries.
+- A word is counted only once 10 different callers used it that day. All platform addresses together count as one.
+- An app is named beside a text only if it is in `KNOWN_APPS` or 10 callers used it that day.
+- `scrub` takes out emails, links, addresses, phone numbers and anything like a key. On purpose it would rather remove too much: about 1 in 500 of the symbol names over 20 characters go too (`CFSwapInt32HostToBig`).
+- A change to any of this changes `landing/privacy.html` in the same commit.
+
+**The page** is one file, `stats_page/stats.html`, sent whole with its fonts inlined. The content security policy allows its one script and one style block by hash, so `style=` and `on…=` attributes don't work: set styles from the script. The layout follows the pcbparts dashboard (`~/Code/pcbparts-mcp/dashboard`), in the colours and fonts of `site/`. Callers' text is only ever added as text, never as HTML. The index's state comes from `/health`.
+
+**Trying it locally.** Start the server with `DASHBOARD_PASSWORD=test LOG_PATH=/tmp/usage` and send calls with different `X-Forwarded-For` addresses, which a private peer may set. Counts show at once, followed searches after 5 minutes.
 
 ## Production Debugging
 
@@ -320,4 +367,4 @@ docker compose -f docker-compose.local.yml down -v  # -v removes volumes
 - MCP tools use **fully qualified names**: `apple-docs:search_apple_docs`
 - Don't include stateful tools that don't persist over HTTP
 
-**`landing/privacy.html` is the privacy policy** (`https://xdocs.dev/privacy.html`, linked from the footer, the sitemap and the README's Privacy section; the Claude Connectors Directory listing points at it). It describes what the code does, so update it, with its "Effective" date, whenever a change alters what is logged (any `logger` line holding a tool argument or IP address), the rate limiter, a cache, the log rotation, a provider (hosting, Cloudflare), or what the landing page loads from third parties (Google Fonts). Tool descriptions and the server `instructions` say only what the tools do: no instructions to the model ("always call X first"), as the directory requires.
+**`landing/privacy.html` is the privacy policy** (`https://xdocs.dev/privacy.html`, linked from the footer, the sitemap and the README's Privacy section; the Claude Connectors Directory listing points at it). It describes what the code does, so update it, with its "Effective" date, whenever a change alters what is logged (any `logger` line holding a tool argument or IP address), what the usage page counts or keeps, the rate limiter, a cache, the log rotation, a provider (hosting, Cloudflare), or what the landing page loads from third parties (Google Fonts). Tool descriptions and the server `instructions` say only what the tools do: no instructions to the model ("always call X first"), as the directory requires.

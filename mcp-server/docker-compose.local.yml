@@ -14,6 +14,7 @@ services:
       - MEILI_MASTER_KEY=test123
       - MEILI_SEARCH_KEY=test123
       - MCP_API_KEY=test123
+      - DASHBOARD_PASSWORD=test123
       - HTTP_PORT=8000
       - MEILI_HTTP_ADDR=http://localhost:7700
       - MEILI_EXPERIMENTAL_REDUCE_INDEXING_MEMORY_USAGE=true

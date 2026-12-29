@@ -7,7 +7,7 @@
 - MCP endpoint: https://xdocs.dev/mcp
 - Transport: Streamable HTTP, stateless (POST; `GET /mcp` returns 405)
 - Authentication: none
-- Rate limit: 120 POST requests per minute per IP address; 1000 per minute per address in Claude's and ChatGPT's published connector ranges. Over the limit: HTTP 429 with a `Retry-After` header (seconds)
+- Rate limit: 120 POST requests per minute per IP address. Over the limit: HTTP 429 with a `Retry-After` header (seconds)
 - CORS: `Access-Control-Allow-Origin: *` on `/mcp` and `/health`
 - stdio-only clients: `npx -y mcp-remote https://xdocs.dev/mcp`
 - Status: https://xdocs.dev/health (JSON; 200 when healthy, 503 otherwise)

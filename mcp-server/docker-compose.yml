@@ -20,6 +20,7 @@ services:
     # (via ARG) and must not be set here: they come from CI/CD build args.
     environment:
       - MCP_API_KEY=${MCP_API_KEY:-}
+      - DASHBOARD_PASSWORD=${DASHBOARD_PASSWORD:-}
       - MEILI_MASTER_KEY=${MEILI_MASTER_KEY}
       - MEILI_SEARCH_KEY=${MEILI_SEARCH_KEY:-}
       - MEILI_ADMIN_KEY=${MEILI_ADMIN_KEY:-}

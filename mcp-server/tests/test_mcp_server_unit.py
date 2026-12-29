@@ -2814,6 +2814,86 @@ class TestTitleWords(ToolTestCase):
                          ["Tab bars", "Web Inspector"])
 
 
+    def test_a_question_naming_a_framework_finds_its_page(self) -> None:
+        other = dict(symbol_doc("documentation/StoreKit/appstore/presentmultiseatdatasharingconsentsheet.md",
+                                "presentMultiSeatDataSharingConsentSheet(from:originalTransactionID:)", "StoreKit",
+                                kind="method", rank=0.96595), content="present sheet SwiftUI")
+        sheet = dict(symbol_doc("documentation/SwiftUI/view/sheet(ispresented,ondismiss,content).md",
+                                "sheet(isPresented:onDismiss:content:)", "SwiftUI", kind="method", rank=0.956695),
+                     content="present sheet SwiftUI")
+        self.use_index([other, sheet])
+        result = search_apple_docs("How do I present a sheet in SwiftUI?", summary_mode=True)
+        self.assertEqual(result_titles(result)[0], "sheet(isPresented:onDismiss:content:)")
+
+    def test_a_product_name_is_not_taken_for_a_member(self) -> None:
+        member = dict(symbol_doc("documentation/Intents/inpersonhandlelabel/iphone.md", "iPhone", "Intents",
+                                 kind="property", rank=0.5), content="iPhone Duo")
+        article = dict(symbol_doc("documentation/HIG/designing-for-iphone-duo.md", "Designing for iPhone Duo", "HIG",
+                                  kind="article", rank=0.998677), content="iPhone Duo")
+        switch = symbol_doc("documentation/HIG/iphone-quick-switch.md", "iPhone quick switch", "HIG", kind="article")
+        self.use_index([member, article, switch])
+        self.assertEqual(result_titles(search_apple_docs("iPhone Duo", summary_mode=True)),
+                         ["Designing for iPhone Duo", "iPhone"])
+        info = [dict(symbol_doc(f"documentation/{framework}/{owner}/userinfo.md", "userInfo", framework, kind="property",
+                                rank=0.5), content="notification userInfo")
+                for framework, owner in (("Foundation", "nsnotification"), ("Foundation", "nserror"))]
+        keys = dict(symbol_doc("documentation/Foundation/nserror-userinfo-dictionary-keys.md",
+                               "NSError userInfo Dictionary Keys", "Foundation", kind="collection", rank=0.9),
+                    content="notification userInfo")
+        self.use_index([keys, *info])
+        self.assertEqual(result_titles(search_apple_docs("notification userInfo", summary_mode=True))[0], "userInfo")
+        reference = dict(symbol_doc("documentation/TVML/keyboardtype.md", "keyboardType", "TVML", kind="article",
+                                    rank=0.4), content="keyboardType decimalPad")
+        keyboard = dict(symbol_doc("documentation/UIKit/uitextinputtraits/keyboardtype.md", "keyboardType", "UIKit",
+                                   kind="property", rank=0.5), content="keyboardType decimalPad")
+        other = dict(symbol_doc("documentation/UIKit/uikeyboardtype.md", "UIKeyboardType", "UIKit", kind="enum",
+                                rank=0.9), content="keyboardType decimalPad")
+        self.use_index([other, reference, keyboard])
+        self.assertEqual(result_titles(search_apple_docs("keyboardType decimalPad", summary_mode=True))[0],
+                         "keyboardType")
+
+    def test_a_plural_finds_what_the_framework_named_calls_so(self) -> None:
+        notes = dict(symbol_doc("documentation/SwiftUI/release-notes.md", "Release notes", "SwiftUI", kind="article", rank=0.9),
+                     content="SwiftUI sheets")
+        sheet = symbol_doc("documentation/SwiftUI/view/sheet(ispresented,ondismiss,content).md",
+                           "sheet(isPresented:onDismiss:content:)", "SwiftUI", kind="method")
+        other = symbol_doc("documentation/PassKit/sheet.md", "sheet(_:)", "PassKit", kind="method")
+        window = dict(symbol_doc("documentation/AppKit/nswindow.md", "NSWindow", "AppKit"), api_name_unprefixed="Window")
+        method = symbol_doc("documentation/AppKit/nsview/window.md", "window(for:)", "AppKit", kind="method")
+        self.use_index([notes, sheet, other, window, method])
+        self.assertEqual(result_titles(search_apple_docs("SwiftUI sheets", summary_mode=True)),
+                         ["sheet(isPresented:onDismiss:content:)", "Release notes"])
+        for query, framework in (("AppKit windows", ""), ("windows", "AppKit")):
+            self.assertEqual(result_titles(search_apple_docs(query, framework=framework, summary_mode=True)), ["NSWindow"])
+
+    def test_a_query_of_made_up_names_sends_few_searches(self) -> None:
+        index = self.use_index([symbol_doc("documentation/UIKit/uibutton.md", "UIButton")])
+        search_apple_docs(" ".join(f"{one}{two}" for one in "abcdefgh" for two in "ABCDEFGHIJ"), summary_mode=True)
+        self.assertLess(len(index.searches), 12)
+
+
+class TestExpandCalls(ToolTestCase):
+    """expand_result opens the page a call names, as search_apple_docs lists it."""
+
+    def test_a_call_opens_its_page(self) -> None:
+        view = symbol_doc("documentation/SwiftUI/view.md", "View", "SwiftUI", kind="protocol")
+        old = dict(symbol_doc("documentation/SwiftUI/view/onchange(of,perform).md", "onChange(of:perform:)", "SwiftUI",
+                              kind="method"), deprecated=True)
+        new = symbol_doc("documentation/SwiftUI/view/onchange(of,initial,_).md", "onChange(of:initial:_:)", "SwiftUI",
+                         kind="method")
+        image = symbol_doc("documentation/UIKit/uiimage.md", "UIImage", "UIKit")
+        named = symbol_doc("documentation/UIKit/uiimage/init(systemname).md", "init(systemName:)", "UIKit",
+                           kind="initializer", api_name="init")
+        copy = dict(symbol_doc("documentation/SPI/CareKit/CareKitUI/card/onchange(of,initial,_).md",
+                               "onChange(of:initial:_:)", "CareKit/CareKitUI", kind="method"), inherited=True)
+        self.use_index([view, old, new, copy, image, named])
+        for name, title in (("View.onChange(of:)", "onChange(of:initial:_:)"), ("onChange(of:)", "onChange(of:initial:_:)"),
+                            ("UIImage(systemName:)", "init(systemName:)")):
+            self.assertIn(f"# {title}", expand_result(name), name)
+        self.assertNotIn("CareKit", expand_result("onChange(of:)"))
+        self.assertIn("not found", expand_result("View.onChange(nothing:)"))
+
+
 class TestParts(ToolTestCase):
     """A result from a page in several parts shows the part that best matches the query."""
 
