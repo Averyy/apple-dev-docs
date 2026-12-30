@@ -2,6 +2,15 @@
 
 Release notes for the xdocs MCP server (`mcp-server/`), its indexer and its deployment, newest first. Versions are `SERVER_VERSION` in `mcp-server/apple_docs_mcp.py`; most releases are also a commit titled `MCP server <version>: …` (`git log --grep '^MCP server'`). The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [3.10.1] - 2026-12-30
+
+### Usage page
+- `GET /mcp/stats/logs` returns the server's own log files (server, indexer, Meilisearch, supervisor), so a problem can be looked into without SSH. Same password and lockout as the usage page. Addresses and the server's keys and passwords are blanked out, and can't be searched for.
+- A failed search or page lookup is logged with emails, links and keys taken out of its text, as the usage page already did.
+
+### Deployment
+- Supervisor's log (which program exited or restarted, and why) is on the `logs` volume, so it outlasts a deploy: `/data/logs/supervisord.log`, 1 MB and 5 older files.
+
 ## [3.10.0] - 2026-12-29
 
 ### Search

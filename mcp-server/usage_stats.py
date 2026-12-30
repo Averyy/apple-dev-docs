@@ -22,10 +22,12 @@ from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
 import anyio.to_thread
 from starlette.applications import Starlette
+from starlette.datastructures import QueryParams
 from starlette.requests import Request
 from starlette.responses import JSONResponse, PlainTextResponse, Response, StreamingResponse
 from starlette.routing import Route
 
+import log_reader
 from usage_text import (
     FRAMEWORK_WORDS, PLATFORM_WORDS, about_page, named, same_question, scrub, shapes, words,
 )
@@ -319,7 +321,8 @@ class Usage:
             return
         self._starts.append((self._local(self.clock()).isoformat(timespec="seconds"), version, build))
         app.router.routes += [Route("/mcp/stats", self._show_page), Route("/mcp/stats/data", self._show_data),
-                              Route("/mcp/stats/export", self._show_export)]
+                              Route("/mcp/stats/export", self._show_export),
+                              Route("/mcp/stats/logs", self._show_logs)]
         inner = app.router.lifespan_context
 
         @contextlib.asynccontextmanager
@@ -782,6 +785,9 @@ class Usage:
                         "img-src data:; font-src data:; connect-src 'self'; base-uri 'none'; form-action 'none'; "
                         "frame-ancestors 'none'")
 
+    def _sign_in(self) -> bytes:
+        return b64encode(f"{USER}:{self._password}".encode())
+
     def _locked_out(self, request: Request) -> Response | None:
         address = request.state.caller[0]
         who, now = self._digest("password\n" + network(address)), self.clock()
@@ -790,8 +796,7 @@ class Usage:
             return PlainTextResponse("Too many wrong passwords. Try again later.", 429, {
                 **HEADERS, "Retry-After": str(math.ceil(tries[0] + LOCK_SECONDS - now))})
         scheme, _, sent = request.headers.get("authorization", "").partition(" ")
-        right = b64encode(f"{USER}:{self._password}".encode())
-        if scheme.lower() == "basic" and secrets.compare_digest(sent.strip().encode("utf-8", "replace"), right):
+        if scheme.lower() == "basic" and secrets.compare_digest(sent.strip().encode("utf-8", "replace"), self._sign_in()):
             self._wrong.pop(who, None)
             return None
         if sent:
@@ -816,6 +821,22 @@ class Usage:
         return await self._answer(request, lambda: StreamingResponse(
             self.export(since), media_type="application/json", headers=HEADERS))
 
+    async def _show_logs(self, request: Request) -> Response:
+        return await self._answer(request, lambda: self._logs(request.query_params))
+
+    def _logs(self, asked: QueryParams) -> Response:
+        log = asked.get("log", "server")
+        try:
+            limit = max(1, min(int(asked.get("lines", log_reader.LINES)), log_reader.MAX_LINES))
+            around = max(0, min(int(asked.get("around", 0)), log_reader.MAX_AROUND))
+        except ValueError:
+            return JSONResponse({"error": "lines and around are whole numbers"}, 400, HEADERS)
+        if log not in log_reader.LOGS:
+            return JSONResponse({"error": f"log is one of: {', '.join(log_reader.LOGS)}"}, 400, HEADERS)
+        return JSONResponse(log_reader.read_log(
+            self._path.parent, log, asked.getlist("match"), around, limit,
+            (self._password, self._sign_in().decode())), headers=HEADERS)
+
     async def _answer(self, request: Request, read: Callable[[], Response]) -> Response:
         refusal = self._locked_out(request)
         if refusal:
@@ -823,7 +844,7 @@ class Usage:
         try:
             return await anyio.to_thread.run_sync(read)
         except (OSError, sqlite3.Error) as error:
-            logger.error(f"Usage page: {type(error).__name__} reading the counts")
+            logger.error(f"Usage page: {type(error).__name__} answering {request.url.path}")
             return JSONResponse({"error": type(error).__name__}, 503, HEADERS)
 
 

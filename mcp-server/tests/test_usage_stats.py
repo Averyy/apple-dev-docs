@@ -1,6 +1,8 @@
 import json
+import os
 import tempfile
 import unittest
+from base64 import b64encode
 from datetime import datetime
 from pathlib import Path
 from typing import Any
@@ -10,6 +12,7 @@ from zoneinfo import ZoneInfo
 from starlette.testclient import TestClient
 
 import apple_docs_mcp
+import log_reader
 import usage_stats
 from tests.test_mcp_server_unit import MCP_HEADERS, ToolTestCase, mcp_message, symbol_doc
 
@@ -61,13 +64,13 @@ class TestAccess(UsageTestCase):
         for password in ("", "  "):
             with self.serve(password) as client:
                 self.search(client, "nothing has this name")
-                for path in ("/mcp/stats", "/mcp/stats/data"):
+                for path in ("/mcp/stats", "/mcp/stats/data", "/mcp/stats/logs"):
                     self.assertEqual(client.get(path, auth=("admin", password)).status_code, 404)
         self.assertEqual(self.saved(), b"")
 
     def test_only_the_password_opens_the_page_and_no_other_site_can_read_it(self) -> None:
         with self.serve() as client:
-            for path in ("/mcp/stats", "/mcp/stats/data"):
+            for path in ("/mcp/stats", "/mcp/stats/data", "/mcp/stats/logs"):
                 for auth in (None, ("admin", "wrong"), ("root", PASSWORD), ("admin", "")):
                     refused = client.get(path, auth=auth)
                     self.assertEqual(refused.status_code, 401)
@@ -90,6 +93,42 @@ class TestAccess(UsageTestCase):
             self.assertEqual(status(PASSWORD, HOME), 200)
             self.now += usage_stats.LOCK_SECONDS
             self.assertEqual(status(PASSWORD, OFFICE), 200)
+
+
+class TestLogs(UsageTestCase):
+    def read(self, client: Any, **asked: Any) -> Any:
+        return client.get("/mcp/stats/logs", params=asked, auth=("admin", PASSWORD))
+
+    def test_the_newest_lines_come_with_those_around_them_across_rotated_files(self) -> None:
+        (self.folder / "mcp-server.log.2").write_text("one\nERROR two\nthree\n")
+        (self.folder / "mcp-server.log.1").write_text("four\nfive é\n\nsix\n")
+        (self.folder / "mcp-server.log").write_text("seven\nerror eight\nnine\nten")
+        with self.serve() as client, patch.object(log_reader, "BLOCK", 5):
+            self.assertEqual(self.read(client, lines=5).json(),
+                             {"log": "server", "more": True, "lines": ["six", "seven", "error eight", "nine", "ten"]})
+            self.assertEqual(self.read(client, match="Error", around=1).json()["lines"],
+                             ["one", "ERROR two", "three", "seven", "error eight", "nine"])
+            self.assertEqual(self.read(client, match=["four", "é"]).json()["lines"], ["four", "five é"])
+            self.assertEqual(self.read(client, log="indexer").json(), {"log": "indexer", "more": False, "lines": []})
+
+    def test_no_address_or_secret_is_shown_or_can_be_searched_for(self) -> None:
+        signed_in = b64encode(f"admin:{PASSWORD}".encode()).decode()
+        hidden = [HOME, OFFICE, "::ffff:203.0.113.9", "a-master-key", PASSWORD, signed_in]
+        (self.folder / "mcp-server.log").write_text("".join(f"2026-12-15 12:00:00,123 line {text}:443 end\n" for text in hidden)
+                                                    + f"[{OFFICE}] ('{HOME}', 51) {HOME}. {HOME}/32\n")
+        with patch.dict(os.environ, {"MEILI_MASTER_KEY": "a-master-key"}), self.serve() as client:
+            shown = self.read(client).json()["lines"]
+            self.assertEqual(len(shown), len(hidden) + 1)
+            for text in (*hidden, "203.0", "db8"):
+                self.assertNotIn(text, "\n".join(shown))
+                self.assertEqual(self.read(client, match=text).json()["lines"], [])
+            self.assertTrue(shown[0].startswith("2026-12-15 12:00:00,123 line [address]"))
+
+    def test_only_the_named_logs_can_be_read(self) -> None:
+        with self.serve() as client:
+            for log in ("usage.db", "../usage", "mcp-server.log", "/etc/passwd", ""):
+                self.assertEqual(self.read(client, log=log).status_code, 400)
+            self.assertEqual(self.read(client, lines="many").status_code, 400)
 
 
 class TestCounting(UsageTestCase):

@@ -61,6 +61,7 @@ from mcp.server.transport_security import TransportSecuritySettings
 from mcp.types import ToolAnnotations
 
 import usage_stats
+import usage_text
 
 # =============================================================================
 # CONFIGURATION
@@ -70,7 +71,7 @@ MEILISEARCH_URL = os.getenv("MEILI_HTTP_ADDR", "http://localhost:7700")
 # An empty MEILI_SEARCH_KEY is unset (docker-compose.yml passes it even when it isn't), so the master key serves
 MEILISEARCH_API_KEY = os.getenv("MEILI_SEARCH_KEY") or os.getenv("MEILI_MASTER_KEY", "")
 INDEX_NAME = "apple-docs"
-SERVER_VERSION = "3.10.0"
+SERVER_VERSION = "3.10.1"
 HTTP_PORT = int(os.getenv("HTTP_PORT", "8000"))
 BUILD_TIME = os.getenv("BUILD_TIME", "unknown")
 DOCS_UPDATED = os.getenv("DOCS_UPDATED", "unknown")
@@ -1941,7 +1942,7 @@ def choose_part(hit: Dict[str, Any], query: str, with_content: bool) -> None:
             hit["content"] = chosen[0].get("content", "")
     except Exception as e:
         # The part search already found stays shown
-        logger.error(f"Part search failed for '{query}' in {path}: {e}")
+        logger.error(f"Part search failed for '{usage_text.scrub(query)}' in {path}: {e}")
         return
     hit["chunk_index"] = best.get("chunk_index")
 
@@ -3263,7 +3264,7 @@ def search_apple_docs(
             hits, added, attribute_search = named_pages.hits, named_pages.added, named_pages.attribute_search
             unprefixed_word = named_pages.unprefixed_word
     except Exception as e:
-        logger.error(f"Search failed for query '{query}': {e}")
+        logger.error(f"Search failed for query '{usage_text.scrub(query)}': {e}")
         raise ToolError("Search temporarily unavailable. Please try again in a moment.") from e
 
     if not hits:
@@ -3330,7 +3331,7 @@ def search_apple_docs(
         try:
             details = fetch_hits_by_path(listed_paths, filters, attrs)
         except Exception as e:
-            logger.error(f"Search failed for query '{query}': {e}")
+            logger.error(f"Search failed for query '{usage_text.scrub(query)}': {e}")
             raise ToolError("Search temporarily unavailable. Please try again in a moment.") from e
         for hit in paginated:
             if hit.get("_listed"):
@@ -3601,7 +3602,7 @@ def expand_result(
     except ToolError:
         raise
     except Exception as e:
-        logger.error(f"Expand failed for '{file_path}': {e}")
+        logger.error(f"Expand failed for '{usage_text.scrub(file_path)}': {e}")
         raise ToolError("Unable to retrieve documentation. Please try again in a moment.") from e
 
     pieces = [chunk.get("content") or "" for chunk in chunks]
