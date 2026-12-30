@@ -115,7 +115,7 @@ class TestLogs(UsageTestCase):
         signed_in = b64encode(f"admin:{PASSWORD}".encode()).decode()
         hidden = [HOME, OFFICE, "::ffff:203.0.113.9", "a-master-key", PASSWORD, signed_in]
         (self.folder / "mcp-server.log").write_text("".join(f"2026-12-15 12:00:00,123 line {text}:443 end\n" for text in hidden)
-                                                    + f"[{OFFICE}] ('{HOME}', 51) {HOME}. {HOME}/32\n")
+                                                    + f"[{OFFICE}] ('{HOME}', 51) {HOME}. {HOME}/32 \x1b[2m=\x1b[0m{HOME}\n")
         with patch.dict(os.environ, {"MEILI_MASTER_KEY": "a-master-key"}), self.serve() as client:
             shown = self.read(client).json()["lines"]
             self.assertEqual(len(shown), len(hidden) + 1)
@@ -123,6 +123,22 @@ class TestLogs(UsageTestCase):
                 self.assertNotIn(text, "\n".join(shown))
                 self.assertEqual(self.read(client, match=text).json()["lines"], [])
             self.assertTrue(shown[0].startswith("2026-12-15 12:00:00,123 line [address]"))
+
+    def test_only_lines_since_the_running_version_was_deployed_are_shown(self) -> None:
+        log = self.folder / "mcp-server.log"
+        log.write_text("ERROR fixed\nold end")
+        first, second = (datetime(2026, 12, day, 12, tzinfo=ZoneInfo("America/New_York")) for day in (15, 16))
+        log_reader.mark_release(self.folder, "9.1.0", first)
+        log_reader.mark_release(self.folder, "9.1.0", second)
+        marked = "=== New version 9.1.0, 2026-12-15 12:00:00 EST ==="
+        with self.serve() as client:
+            self.assertEqual(self.read(client, match="error", around=1).json()["lines"], [marked])
+            with log.open("a") as file:
+                file.write("new start\nERROR open\n=== New version 9.2.0, 2026-12-15 13:00:00 EST ===\n")
+            self.assertEqual(self.read(client, match="error", around=1).json()["lines"],
+                             [marked, "new start", "ERROR open", "=== New version 9.2.0, 2026-12-15 13:00:00 EST ==="])
+            self.assertEqual(self.read(client, match="error", older=1).json()["lines"], ["ERROR fixed", marked, "ERROR open"])
+            self.assertEqual(self.read(client, log="supervisor").json()["lines"], [marked])
 
     def test_only_the_named_logs_can_be_read(self) -> None:
         with self.serve() as client:
@@ -138,8 +154,10 @@ class TestCounting(UsageTestCase):
             listed = self.search(client, "Tab bar")
             fifth = next(line for line in listed.split("\n## 5. ")[1].splitlines() if line.startswith("Path: ")).split("`")[1]
             self.call(client, "expand_result", file_path=fifth)
+            self.search(client, "Tab", OFFICE)
+            self.search(client, "Tab bar 5", OFFICE)
             self.search(client, "Button", OFFICE)
-            self.search(client, "Button style", OFFICE)
+            self.assertIn("## 1. Button ", self.search(client, "Button style", OFFICE))
             self.call(client, "expand_result", file_path="NoSuchView")
             self.call(client, "search_apple_docs", query="Button", platforms="secret value")
             self.search(client, "Tab bar", CLAUDE_AI)
@@ -150,13 +168,14 @@ class TestCounting(UsageTestCase):
                  for kind, found in data["lists"].items()}
         self.assertIn(({"query": "xyzzy kit", "framework": "UIKit"}, [""], ["claude-code"]), lists["nothing"])
         self.assertIn(({"query": "Tab bar"}, [f"low\t5\t{fifth}"], ["claude-code"]), lists["wrong"])
-        self.assertIn(({"query": "Button"}, ['again\t{"query": "Button style"}'], ["claude-code"]), lists["wrong"])
+        self.assertIn(({"query": "Tab"}, ['again\t{"query": "Tab bar 5"}'], ["claude-code"]), lists["wrong"])
+        self.assertIn(({"query": "Button"}, [""], ["claude-code"]), lists["unknown"])
         self.assertEqual(lists["missing"], [({"file_path": "NoSuchView"}, [""], ["claude-code"])])
         self.assertEqual(len(lists["wrong"]), 2)
         counts = data["current"]
         self.assertEqual(counts["invalid"], {"search_apple_docs\tplatforms\tnot an argument": 1})
         self.assertEqual((counts["search"]["hosted"], counts["hosted"][""], counts["caller"][""]), (2, 2, 2))
-        self.assertEqual(counts["app"], {"claude-code\t2.4.12": 9})
+        self.assertEqual(counts["app"], {"claude-code\t2.4.12": 11})
 
     def test_every_search_is_kept_and_nothing_on_disk_says_who_called(self) -> None:
         with self.serve() as client:

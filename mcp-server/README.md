@@ -2,7 +2,7 @@
 
 Running, deploying and developing the server behind `https://xdocs.dev/mcp`. For what it serves and how to connect, see the [root README](../README.md).
 
-**Version:** 3.10.1 (`SERVER_VERSION` in `apple_docs_mcp.py`; CI labels the image with it). Release notes are in [CHANGELOG.md](../CHANGELOG.md).
+**Version:** 3.10.2 (`SERVER_VERSION` in `apple_docs_mcp.py`; CI labels the image with it). Release notes are in [CHANGELOG.md](../CHANGELOG.md).
 
 ## Layout
 

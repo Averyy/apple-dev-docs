@@ -260,7 +260,8 @@ class Search:
             before, after = named(self.query, names, one), named(later.query, names, other)
             if before and after and not before & after:
                 return False
-        return same_question(self.query, later.query)
+        top = next((path for path, rank in later.ranks.items() if rank == 1), "")
+        return self.ranks.get(top, LOW_RANK) >= LOW_RANK and same_question(self.query, later.query)
 
 
 class Word:
@@ -835,7 +836,7 @@ class Usage:
             return JSONResponse({"error": f"log is one of: {', '.join(log_reader.LOGS)}"}, 400, HEADERS)
         return JSONResponse(log_reader.read_log(
             self._path.parent, log, asked.getlist("match"), around, limit,
-            (self._password, self._sign_in().decode())), headers=HEADERS)
+            (self._password, self._sign_in().decode()), asked.get("older") == "1"), headers=HEADERS)
 
     async def _answer(self, request: Request, read: Callable[[], Response]) -> Response:
         refusal = self._locked_out(request)

@@ -2,6 +2,30 @@
 
 Release notes for the xdocs MCP server (`mcp-server/`), its indexer and its deployment, newest first. Versions are `SERVER_VERSION` in `mcp-server/apple_docs_mcp.py`; most releases are also a commit titled `MCP server <version>: …` (`git log --grep '^MCP server'`). The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [3.10.2] - 2026-12-30
+
+Every search the usage page listed as gone wrong was run again one by one, and the causes fixed.
+
+### Search
+- A word the docs don't have no longer hides the words after it. Meilisearch drops words from the end of a query, never the first, so "NetworkContentFilter ProviderComposedIdentifier Filter URLs" found nothing because of its first word. When nothing or little matches (best ranking score under 0.5, queries of 2 to 10 words), each word is looked up on its own, the ones no page holds are left out, and the reply names them. A framework's name is never left out.
+- A name no page has is searched by its longest beginning that is a name (`StatusAppManagedListAppObjectConfigState` finds `StatusAppManagedListAppObject`), else by its words (`GraphMigrationState` finds `StatusAccountListExchangeGraphMigrationStateObject`).
+- Every symbol a query names is found, also when its page lacks the other words: "number pad popover iPad text field allowsNumberPadPopover" now returns `allowsNumberPadPopover` first. At most three pages a name.
+- Members of a type the query names come right after it: "UIApplication.State inactive interruption" returns the type, then its cases. They could be far down when their own page lacked the rest of the query.
+- An article whose whole title (three words or more) is in the query ranks as a named page: "Establishing a token-based connection to APNs provider server authentication key" returns that article first.
+- A function typed in its own case goes before a type spelled the same in another: `scrollEdgeEffectStyle` returns the modifier, not `ScrollEdgeEffectStyle`.
+- A `framework` that isn't in the index no longer empties the search: the reply says so, suggests names, and shows results from every framework.
+- When no result reaches `relevance_threshold`, the reply lists the three closest with their paths.
+- `expand_result` opens a path written as Apple writes it: without `.md`, with a call's colons (`convert(_:at:)`), as the page's whole URL, or with other punctuation when one page in that folder has the same letters. For a page that doesn't exist it names the page above it.
+
+### Eval
+- 483 real searches from the usage page, old against new: 12 found nothing, now 1; the first result changed in 24. Requests to Meilisearch per search 3.4 → 4.2, median time the same (11-14 ms locally).
+- hit@3 / MRR: gut checks 0.821/0.749 → 0.823/0.751, `ios` 0.812/0.744 → 0.814/0.746, `macos` 0.733/0.665 unchanged (one query lower: `DataScannerViewController` isn't on macOS). Golden, dev, holdout, inherited members, how-to and topic questions unchanged with and without `platform`.
+
+### Usage page
+- A second search in similar words no longer counts against the first when its first result was already among the first three of the first one: that one had the answer.
+- The first start of a new version writes `=== New version 3.10.2, <time> ===` into the four log files, and `/mcp/stats/logs` shows only the lines since then, so a problem already fixed isn't looked into again. `older=1` adds the lines of older versions. Searches have been kept by version since 3.10.0.
+- `/mcp/stats/logs` takes the colour codes out of Meilisearch's log. They split its words, and an address right after one wasn't blanked out (none in the newest 5,000 lines).
+
 ## [3.10.1] - 2026-12-30
 
 ### Usage page

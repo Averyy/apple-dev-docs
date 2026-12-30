@@ -434,7 +434,7 @@ class FakeIndex:
 
     def search(self, query: str, params: Dict[str, Any]) -> Dict[str, Any]:
         self.searches.append(dict(params, q=query))
-        text = query.lower()
+        text = query.lower().strip()
         hits = [d for d in self.documents if self._matches(d, params.get("filter"))
                 and (text in d.get("title", "").lower() or text in d.get("content", "").lower())]
         facets = {field: dict(Counter(str(d.get(field)) for d in hits if d.get(field) is not None))
@@ -717,7 +717,7 @@ class TestRanking(ToolTestCase):
         self.assertEqual(score(method, "unusernotificationcenter md"), 0.8)
         # Deprecated without a summary, or named by the query (a title or named-symbol boost)
         self.assertEqual(score(dict(method, deprecation=None), "schedule local notification"), 0.8)
-        self.assertEqual(score(method, "scheduleLocalNotification"), 0.9)
+        self.assertEqual(score(method, "scheduleLocalNotification"), 1.0)
         self.assertEqual(score(dict(method, title="UILocalNotification", api_name="UILocalNotification"),
                                "UILocalNotification schedule local notification"), 0.9)
         # SwiftUI's Alert: its summary names its replacement, not what "show an alert" asks
@@ -921,6 +921,11 @@ class TestRanking(ToolTestCase):
         self.assertEqual(score(view, "NavigationView navigationBarTitle"), 0.9)
         self.assertEqual(score(dict(view, api_name="URLSession", title="URLSession"), "URLSession delegate"), 0.9)
 
+    def test_a_threshold_above_every_result_names_the_closest(self) -> None:
+        self.use_index([dict(symbol_doc("documentation/UIKit/one.md", "First", rank=0.2), content="documentation one")])
+        self.assertEqual(search_apple_docs("documentation one", relevance_threshold=0.3),
+                         "No results above relevance threshold 0.3. The closest below it:\n   - First (16%): `documentation/UIKit/one.md`")
+
     def test_relevance_threshold_applies_to_the_new_score(self) -> None:
         self.use_index([symbol_doc("documentation/A/a.md", "Text", rank=1.0),
                         symbol_doc("documentation/A/b.md", "Text views", rank=0.5)])
@@ -972,7 +977,8 @@ class TestQuestionQueries(ToolTestCase):
 
     def test_search_sends_the_subject(self) -> None:
         index = self.use_index([symbol_doc("documentation/SwiftUI/navigationstack.md", "NavigationStack",
-                                           "SwiftUI", kind="struct")])
+                                           "SwiftUI", kind="struct"),
+                                symbol_doc("documentation/Updates/new.md", "What’s New", "Updates", kind="article")])
         result = search_apple_docs("What is NavigationStack?", summary_mode=True)
         self.assertEqual(index.searches[0]["q"], "NavigationStack")
         self.assertIn("Search Results: What is NavigationStack?", result)
@@ -1433,12 +1439,14 @@ class TestNoResults(ToolTestCase):
         self.use_index([symbol_doc("documentation/SwiftUI/button.md", "Button", "SwiftUI", kind="struct"),
                         symbol_doc("documentation/UIKit/uibutton.md", "UIButton")])
         result = search_apple_docs("Button", framework="SwiftUl", summary_mode=True)
-        self.assertTrue(result.startswith("No results found for 'Button'\n   Framework: SwiftUl\n"))
+        self.assertIn("'SwiftUl' is not a framework in the index: did you mean 'SwiftUI'? Results from every framework:", result)
+        self.assertEqual(result_titles(result), ["Button", "UIButton"])
+        result = search_apple_docs("Qqq", framework="SwiftUl", summary_mode=True)
+        self.assertTrue(result.startswith("No results found for 'Qqq'\n   Framework: SwiftUl\n"))
         self.assertTrue(result.endswith(
             "   - 'SwiftUl' is not a framework in the index: did you mean 'SwiftUI'?\n"
-            "   - list_frameworks lists every framework's name (its query filters them)\n"
-            "   - Try without framework filter"))
-        result = search_apple_docs("Button", framework="NoSuchFrameworkXYZ", summary_mode=True)
+            "   - list_frameworks lists every framework's name (its query filters them)"))
+        result = search_apple_docs("Qqq", framework="NoSuchFrameworkXYZ", summary_mode=True)
         self.assertIn("   - 'NoSuchFrameworkXYZ' is not a framework in the index\n"
                       "   - list_frameworks lists every framework's name", result)
         # A framework the index has, with no match: only the plain tip
@@ -1491,10 +1499,7 @@ class TestSymbolLookup(ToolTestCase):
         # (A framework is named by its letters and digits: 'Foundation\\' would be Foundation)
         self.assertEqual(expand_result("Data", framework="Nowhere\\"),
                          "Symbol 'Data' not found in framework 'Nowhere\\'")
-        index.searches.clear()
-        self.assertEqual(search_apple_docs("Data", framework="Nowhere\\").splitlines()[0],
-                         "No results found for 'Data'")
-        self.assertIn('framework = "Nowhere\\\\"', index.searches[0]["filter"])
+        self.assertIn('framework = "Nowhere\\\\"', index.searches[-1]["filter"])
         self.assertEqual(search_apple_docs("Data", platform="ios\\").splitlines()[0], "No results found for 'Data'")
 
     def test_a_type_found_past_the_top_matches(self) -> None:
@@ -1833,6 +1838,28 @@ class TestExpandResult(ToolTestCase):
     def test_file_not_found(self) -> None:
         self.use_index(page_documents(PATH, ["# Concurrency\n"]))
         self.assertEqual(expand_result("documentation/X/none.md"), "File not found: documentation/X/none.md")
+
+    def test_a_path_written_as_apple_writes_it_finds_the_page(self) -> None:
+        self.use_index([
+            symbol_doc("documentation/SwiftUI/view/geometrygroup().md", "geometryGroup()", "SwiftUI"),
+            symbol_doc("documentation/Speech/analyzerinputconverter/convert(_,at).md", "convert(_:at:)", "Speech")])
+        for path in ("documentation/SwiftUI/View/geometryGroup()", "/documentation/swiftui/view/geometrygroup()/",
+                     "https://developer.apple.com/documentation/swiftui/view/geometrygroup()?language=objc#Overview"):
+            self.assertTrue(expand_result(path).startswith("# geometryGroup()\n"), path)
+        for path in ("documentation/Speech/analyzerinputconverter/convert(_:at:).md",
+                     "documentation/Speech/AnalyzerInputConverter/convert(_:at:)",
+                     "documentation/speech/analyzerinputconverter/convert(_:at:)-1a4oh"):
+            self.assertIn("# convert(_:at:)\n", expand_result(path), path)
+
+    def test_a_path_with_the_wrong_punctuation_finds_the_page_and_any_other_names_the_one_above(self) -> None:
+        self.use_index([symbol_doc("documentation/Foundation/nsstring.md", "NSString", "Foundation"), *(
+            symbol_doc(f"documentation/Foundation/nsstring/{name}.md", name, "Foundation")
+            for name in ("getlinestart(_,end,contentsend,for)", "getlinestart(_,end)"))])
+        result = expand_result("documentation/Foundation/nsstring/getlinestart-endcontentsendfor.md")
+        self.assertIn("# getlinestart(_,end,contentsend,for)\n", result)
+        self.assertIn("is not in the docs: showing `documentation/Foundation/nsstring/getlinestart(_,end,contentsend,for).md`", result)
+        missing = "documentation/Foundation/nsstring/getlinestart(_:).md"
+        self.assertEqual(expand_result(missing), f"File not found: {missing}\nThe page above it is `documentation/Foundation/nsstring.md`")
 
     def test_path_length_is_counted_as_meilisearch_and_the_indexer_count_it(self) -> None:
         # Normalized (NFKD, lowercased): 'ﬁ' is 3 bytes but 'fi' (2) to Meilisearch, which
@@ -3181,8 +3208,78 @@ class TestPreferredOverloads(ToolTestCase):
                          "File not found: documentation/SwiftUI/text/font(_)-1a4oh.md")
 
 
+class TestWordsTheDocsLack(ToolTestCase):
+    def setUp(self) -> None:
+        super().setUp()
+        self.use_index([
+            symbol_doc("documentation/DeviceManagement/networkdnsproxy.md", "NetworkDNSProxy", "DeviceManagement"),
+            symbol_doc("documentation/DeviceManagement/graphstate.md", "The graph migration state", "DeviceManagement")])
+
+    def test_a_word_no_page_has_does_not_hide_the_pages_the_others_name(self) -> None:
+        result = search_apple_docs("NetworkContentFilter NetworkDNSProxy", framework="DeviceManagement")
+        self.assertIn("No match for 'NetworkContentFilter': results for 'NetworkDNSProxy'", result)
+        self.assertIn("## 1. NetworkDNSProxy (100%)", result)
+
+    def test_words_after_one_no_page_has_still_count(self) -> None:
+        self.use_index([dict(symbol_doc(f"documentation/Speech/{name}.md", name, "Speech", rank=rank), content=content)
+                        for name, rank, content in (("SpeechAnalyzer", 0.1, "SpeechAnalyzer modelRetained prepare"),
+                                                    ("Preparing", 0.9, "SpeechAnalyzer prepare"))])
+        with patch.object(apple_docs_mcp, "held_words", lambda words, filters: [w for w in words if w != "modelRetained"]):
+            result = search_apple_docs("SpeechAnalyzer modelRetained prepare", summary_mode=True)
+        self.assertIn("No match for 'modelRetained': results for 'SpeechAnalyzer prepare'", result)
+        self.assertIn("Preparing", result_titles(result))
+
+    def test_a_name_no_page_has_is_searched_as_its_words(self) -> None:
+        result = search_apple_docs("GraphMigrationState")
+        self.assertIn("No match for 'GraphMigrationState': results for 'graph migration state'", result)
+        self.assertIn("## 1. The graph migration state", result)
+        result = search_apple_docs("NetworkDNSProxyConfigState")
+        self.assertIn("No match for 'NetworkDNSProxyConfigState': results for 'NetworkDNSProxy'", result)
+
+    def test_nothing_is_found_for_words_the_docs_lack(self) -> None:
+        for query in ("xyzzy", "XyzzyState", "how does the xyzzy"):
+            self.assertTrue(search_apple_docs(query).startswith(f"No results found for '{query}'"), query)
+
+
 class TestNamedIdentifiers(ToolTestCase):
     """An identifier typed in a query, a pasted declaration, a bare call or a member after its type."""
+
+    def test_every_name_typed_is_found_even_on_a_page_that_lacks_the_others(self) -> None:
+        container = dict(symbol_doc("documentation/SwiftUI/glasseffectcontainer.md", "GlassEffectContainer", "SwiftUI", rank=0.4),
+                         content="GlassEffectContainer scrollEdgeEffectStyle")
+        style = symbol_doc("documentation/SwiftUI/view/scrolledgeeffectstyle(_,for).md", "scrollEdgeEffectStyle(_:for:)",
+                           "SwiftUI", kind="method")
+        self.use_index([container, style])
+        result = search_apple_docs("GlassEffectContainer scrollEdgeEffectStyle", summary_mode=True)
+        self.assertEqual(set(result_titles(result)), {"GlassEffectContainer", "scrollEdgeEffectStyle(_:for:)"})
+
+    def test_a_member_typed_in_its_own_case_goes_before_a_type_in_another(self) -> None:
+        self.use_index([symbol_doc("documentation/SwiftUI/scrolledgeeffectstyle.md", "ScrollEdgeEffectStyle", "SwiftUI", kind="struct"),
+                        symbol_doc("documentation/SwiftUI/view/scrolledgeeffectstyle(_,for).md", "scrollEdgeEffectStyle(_:for:)",
+                                   "SwiftUI", kind="method")])
+        result = search_apple_docs("scrollEdgeEffectStyle", summary_mode=True)
+        self.assertEqual(result_titles(result), ["scrollEdgeEffectStyle(_:for:)", "ScrollEdgeEffectStyle"])
+
+    def test_members_named_after_their_type_in_a_longer_query_follow_it(self) -> None:
+        query = "UIApplication.State inactive interruption app not receiving events"
+        state = dict(symbol_doc("documentation/UIKit/uiapplication/state.md", "UIApplication.State", kind="enum", rank=0.5,
+                                api_name="State"), content=f"{query} UIApplication State")
+        delegate = dict(symbol_doc("documentation/UIKit/uiapplicationdelegate/resign.md", "applicationWillResignActive(_:)",
+                                   kind="method", rank=0.9), content=query)
+        inactive = symbol_doc("documentation/UIKit/uiapplication/state/inactive.md", "UIApplication.State.inactive",
+                              kind="case", api_name="inactive")
+        elsewhere = symbol_doc("documentation/AVKit/player/inactive.md", "inactive", "AVKit", kind="case")
+        self.use_index([delegate, state, inactive, elsewhere])
+        self.assertEqual(result_titles(search_apple_docs(query, summary_mode=True)),
+                         ["UIApplication.State", "UIApplication.State.inactive", "applicationWillResignActive(_:)"])
+
+    def test_an_article_whose_whole_title_is_typed_goes_first(self) -> None:
+        query = "Testing notifications using the Push Notification Console payload device token"
+        self.use_index([dict(symbol_doc(f"documentation/{path}.md", title, path.split("/")[0], kind="article", rank=rank), content=query)
+                        for path, title, rank in (("Xcode-Release-Notes/xcode-11_4", "Xcode 11.4 Release Notes", 0.99),
+                                                  ("UserNotifications/testing", "Testing notifications using the Push Notification Console", 0.7))])
+        self.assertEqual(result_titles(search_apple_docs(query, summary_mode=True))[0],
+                         "Testing notifications using the Push Notification Console")
 
     def test_a_typed_identifier_ranks_as_a_full_match_even_when_the_top_matches_missed_it(self) -> None:
         article = dict(symbol_doc("documentation/SwiftUI/migrating.md", "Migrating navigation", "SwiftUI",
@@ -3300,7 +3397,8 @@ class TestNamedIdentifiers(ToolTestCase):
         self.assertIn(own["file_path"], result)
         self.assertNotIn(inherited["file_path"], result)
         index.searches.clear()
-        self.assertEqual(result_titles(search_apple_docs("UILabel backgroundColor", summary_mode=True)), ["UILabel"])
+        self.assertEqual(result_titles(search_apple_docs("UILabel backgroundColor", summary_mode=True)),
+                         ["UILabel", "backgroundColor"])
         self.assertEqual([path for search in index.searches
                           for path in re.findall(r'file_path STARTS WITH "([^"]+)"', search.get("filter", ""))],
                          ["documentation/UIKit/uilabel/"])

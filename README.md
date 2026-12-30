@@ -1,10 +1,14 @@
-# xdocs: Apple developer documentation over MCP
+# xdocs: Apple docs MCP server
 
-A public, read-only MCP server that searches a copy of Apple's developer documentation and related Swift and Apple open-source docs: 400+ frameworks and modules, 400K+ documents.
+[xdocs](https://www.xdocs.dev) gives Claude Code, Cursor, VS Code and any other MCP client all of Apple's developer documentation: SwiftUI, UIKit, AppKit and 400+ other frameworks and modules, the Human Interface Guidelines, release notes and the Swift book. 400K+ pages, so your AI checks the current docs instead of guessing from its training.
 
-- Endpoint: `https://xdocs.dev/mcp` (Streamable HTTP)
-- No account or API key needed
+```bash
+claude mcp add --transport http apple-docs https://xdocs.dev/mcp
+```
+
+- Free, hosted and read-only, with no account or API key
 - Refreshed twice a week (Tuesday and Friday)
+- [Set-up for other clients](#connect), [every framework it covers](https://www.xdocs.dev/coverage/), or [run it yourself](#running-it-yourself)
 
 Independent project, not affiliated with, endorsed by or sponsored by Apple Inc. Documentation content is © Apple Inc. and provided for development use only.
 
@@ -73,7 +77,7 @@ claude mcp add --transport http apple-docs https://xdocs.dev/mcp
 }
 ```
 
-A skill file for Claude that describes the tools is at [xdocs.dev/SKILL.md](https://xdocs.dev/SKILL.md).
+A skill file for Claude that describes the tools is at [www.xdocs.dev/SKILL.md](https://www.xdocs.dev/SKILL.md).
 
 ## Tools
 
@@ -86,13 +90,13 @@ Searches the docs. Returns one result per page: title, framework, type, availabi
 | Parameter | Default | Notes |
 |---|---|---|
 | `query` | required | Up to 256 characters |
-| `framework` | `""` | Only results from this framework or documentation set (`list_frameworks` lists them), ignoring case, spaces and punctuation: `SwiftUI`, `core location`, `HIG`, `Swift-Book`, `App-Store`, `Swift-Org` (docs.swift.org), a package (`CareKit`, `swift-log`) or its module (`CareKit/CareKitUI`) |
+| `framework` | `""` | Only results from this framework or documentation set (`list_frameworks` lists them), ignoring case, spaces and punctuation: `SwiftUI`, `core location`, `HIG`, `Swift-Book`, `App-Store`, `Swift-Org` (docs.swift.org), a package (`CareKit`, `swift-log`) or its module (`CareKit/CareKitUI`). For a name that isn't in the index, the reply says so and shows results from every framework |
 | `platform` | `all` | `ios`, `ipados`, `macos`, `mac catalyst`, `tvos`, `watchos`, `visionos` or `all`: only pages available there. `Availability` shows that platform's entry, and Deprecated is judged for it (a Swift, DriverKit or summary-only deprecation holds everywhere). Pages that list no OS (Swift book, docs.swift.org, packages, MLX, web-service APIs) are always included |
 | `limit` | 10 | 1-20. Fewer are shown when they don't fit `token_budget` |
 | `offset` | 0 | Results to skip, for paging |
 | `token_budget` | 5000 | Response size in tokens, 1000-25000 |
 | `summary_mode` | `false` | `true`: a short summary per result (about 125 tokens) instead of its content |
-| `relevance_threshold` | 0.0 | Minimum relevance score, 0.0-1.0 |
+| `relevance_threshold` | 0.0 | Minimum relevance score, 0.0-1.0. When no result reaches it, the three closest are listed |
 | `strict_framework` | `false` | Ignored; accepted for older clients |
 
 Query forms:
@@ -112,7 +116,7 @@ Returns a page's full text, by path or by symbol name.
 
 | Parameter | Default | Notes |
 |---|---|---|
-| `file_path` | required | A `Path` from search results (`documentation/SwiftUI/button.md`) or a symbol name (`Button`, `Text.font`, `@State`). Up to 1024 characters |
+| `file_path` | required | A `Path` from search results (`documentation/SwiftUI/button.md`) or a symbol name (`Button`, `Text.font`, `@State`). A path as Apple writes it works too, with or without `.md`, or the page's URL. Up to 1024 characters |
 | `framework` | `""` | Framework to look a symbol name up in, named as in `search_apple_docs` (`SwiftUI`, `CareKit`), for names in many frameworks (`List`, `Text`, `View`). Ignored for paths |
 | `sections` | none | Up to 20 section names (`overview`, `declaration`, ...), taken from the whole page. An unknown name is reported with the page's section names |
 | `part` | 0 | Part of a long page to start from, from 1. 0: the whole page if it fits, else part 1 |
@@ -152,7 +156,7 @@ The server, Meilisearch and the docs ship as one Docker image (`ghcr.io/averyy/a
 
 ## Links
 
-- Website: [xdocs.dev](https://xdocs.dev)
+- Website: [www.xdocs.dev](https://www.xdocs.dev)
 - GitHub: [github.com/Averyy/apple-dev-docs](https://github.com/Averyy/apple-dev-docs)
-- Privacy: [xdocs.dev/privacy.html](https://xdocs.dev/privacy.html)
+- Privacy: [www.xdocs.dev/privacy.html](https://www.xdocs.dev/privacy.html)
 - Contact: info@xdocs.dev

@@ -71,7 +71,7 @@ MEILISEARCH_URL = os.getenv("MEILI_HTTP_ADDR", "http://localhost:7700")
 # An empty MEILI_SEARCH_KEY is unset (docker-compose.yml passes it even when it isn't), so the master key serves
 MEILISEARCH_API_KEY = os.getenv("MEILI_SEARCH_KEY") or os.getenv("MEILI_MASTER_KEY", "")
 INDEX_NAME = "apple-docs"
-SERVER_VERSION = "3.10.1"
+SERVER_VERSION = "3.10.2"
 HTTP_PORT = int(os.getenv("HTTP_PORT", "8000"))
 BUILD_TIME = os.getenv("BUILD_TIME", "unknown")
 DOCS_UPDATED = os.getenv("DOCS_UPDATED", "unknown")
@@ -202,6 +202,7 @@ FILE_NAME_QUERY_RE = re.compile(r"[A-Za-z0-9_]+(?:[.\-][A-Za-z0-9_]+)+")
 # a sentence when only its first letter is a capital: that may just start the sentence
 # ("Color picker in SwiftUI")
 NAMED_SYMBOL_BOOST = 0.1
+QUOTED_TITLE_WORDS_MIN = 3
 # The punctuation around a word that names a symbol ('~Copyable', 'Sendable,', '(View)'),
 # left off when it is compared with api_names (named_symbol_boost)
 NAME_EDGE_CHARS = "~!?.,:;()[]{}\"'`"
@@ -290,6 +291,15 @@ ANCESTORS_FIELD = "ancestors"
 # function's ('tab-bars' is an article's name). A link to an overload the scraper didn't
 # write (without_disambiguation)
 DISAMBIGUATION_SUFFIX_RE = re.compile(r"^([^/-]+)-([a-z0-9]{4,6})\.md$")
+ARGUMENT_LABELS_RE = re.compile(r"\((?:[^():/]*:)+\)")
+RETRIED_WORDS_MAX = 10
+NAME_PART_MIN = 3
+PART_MATCHED_RANKING = 0.5
+HELD_WORD_RANKING = 0.1
+NAMED_TYPES_MAX = 3
+NAMED_PAGES_MAX = 3
+CLOSEST_SHOWN = 3
+NEAR_PATHS_MAX = 200
 
 # A question ("What is NavigationStack?", "How do I present a sheet in SwiftUI?") is
 # searched without its question and function words: every word must match, and pages
@@ -791,6 +801,15 @@ def framework_param_label(framework: str) -> str:
     return f"{framework} ({shown}{more})"
 
 
+def unknown_framework(framework: str) -> str:
+    names = {name.lower(): name for name in get_framework_counts()} if framework else {}
+    if not names or any(value.lower() in names for value in framework_values(framework)):
+        return ""
+    close = difflib.get_close_matches(framework.lower(), list(names), n=FRAMEWORK_SUGGESTIONS)
+    return (f"'{framework}' is not a framework in the index"
+            + (f": did you mean {', '.join(repr(names[name]) for name in close)}?" if close else ""))
+
+
 def without_framework_words(query: str, framework: str) -> str:
     """query without the words that name framework (framework_names), in one word or
     several ('SwiftUI' for SwiftUI, 'Core Data' for CoreData, 'App Intents' for AppIntents,
@@ -905,11 +924,25 @@ def title_boost(title: str, name: str, kind: str = "", sigil: Tuple[str, ...] = 
             return TITLE_EXACT_BOOST if title.startswith(name + "(") else TITLE_NOCASE_BOOST
     if title == name or (name.islower() and title.lower() == name):
         return TITLE_EXACT_BOOST
+    if title.startswith(name + "(") and name[:1].islower() and not name.islower():
+        return TITLE_EXACT_BOOST
     if title.lower() == name.lower():
         return TITLE_NOCASE_BOOST
     if title.lower().startswith(name.lower() + "("):
         return TITLE_FUNCTION_BOOST
     return 0.0
+
+
+def is_landing_page(hit: Dict) -> bool:
+    folder, _, name = str(hit.get("file_path", "")).lower().rpartition("/")
+    return name in ("index.md", folder.rpartition("/")[2] + ".md")
+
+
+def quoted_title(hit: Dict, query: str) -> bool:
+    title = re.findall(r"\w+", str(hit.get("title", "")).lower())
+    return (hit.get("kind") in NON_SYMBOL_KINDS and not is_landing_page(hit)
+            and len(content_words(" ".join(title))) >= QUOTED_TITLE_WORDS_MIN
+            and f" {' '.join(title)} " in f" {' '.join(re.findall(r'\w+', query.lower()))} ")
 
 
 def named_symbol_boost(hit: Dict, words: List[str], typed: str = "") -> float:
@@ -941,7 +974,7 @@ def named_symbol_boost(hit: Dict, words: List[str], typed: str = "") -> float:
     return 0.0
 
 
-PLATFORM_NAMES = frozenset(name.lower() for name in PLATFORMS)
+PLATFORM_NAMES = frozenset(spelled for name in PLATFORMS for spelled in (name.lower(), name.lower().replace(" ", "")))
 
 
 def is_platform_name(hit: Dict) -> bool:
@@ -1006,6 +1039,8 @@ def calculate_relevance_score(hit: Dict, query: str, asked: str = "") -> float:
         boost = max(boost, TITLE_EXACT_BOOST)
     if not boost and not (sigil and kind not in sigil):
         boost = named_symbol_boost(hit, rest.split(), asked.strip() or query)
+        if not boost and quoted_title(hit, without_framework_words(asked.strip() or query, str(hit.get("framework", "")))):
+            boost = NAMED_SYMBOL_BOOST
         named = boost > 0
     if not boost and deprecation_matches(str(hit.get("deprecation") or ""), query):
         ranking *= DEPRECATED_RANKING_FACTOR
@@ -1036,12 +1071,15 @@ def content_words(text: str) -> List[str]:
     return [word for word in re.findall(r"\w+", text.lower()) if word not in QUESTION_STOP_WORDS]
 
 
+def camel_pieces(name: str) -> str:
+    return re.sub(r"([A-Z]+)([A-Z][a-z])", r"\1 \2", re.sub(r"([a-z0-9])([A-Z])", r"\1 \2", name))
+
+
 def name_words(title: str) -> List[str]:
     """The words of a title, lowercased, its CamelCase names split ('TimelineProvider' holds
     'timeline' and 'provider'), also after an acronym ('UIDocumentPicker' holds 'ui',
     'document' and 'picker', not 'uidocument')."""
-    split = re.sub(r"([A-Z]+)([A-Z][a-z])", r"\1 \2", re.sub(r"([a-z0-9])([A-Z])", r"\1 \2", title))
-    return re.findall(r"[a-z0-9_]+", split.lower())
+    return re.findall(r"[a-z0-9_]+", camel_pieces(title).lower())
 
 
 def title_words_share(title: str, query: str, named: int = 0) -> float:
@@ -1130,6 +1168,60 @@ def spelled_relevance(hit: Dict) -> float:
     (1.0 for its exact title). So it ranks after a page titled with the query itself ('text
     field': AppKit's "Text Field", then SwiftUI's TextField) and above every other page."""
     return round(float(hit.get("_rankingScore") or 0.0) * (1 - TITLE_BOOST_MAX) + TITLE_NOCASE_BOOST, 6)
+
+
+def held_words(words: List[str], filters: List[str]) -> List[str]:
+    if not 0 < len(words) <= RETRIED_WORDS_MAX:
+        return []
+    params: Dict[str, Any] = {"limit": 1, "attributesToRetrieve": ["file_path"], "showRankingScore": True}
+    if filters:
+        params["filter"] = " AND ".join(filters)
+    found = safe_multi_search([(f"{word} ", params) for word in words])
+    return [word for word, result in zip(words, found) if best_ranking(result.get("hits", [])) >= HELD_WORD_RANKING]
+
+
+def search_words(query: str) -> List[str]:
+    return [word for word in {word.lower(): word for word in query.split()}.values()
+            if word.lower() not in QUESTION_STOP_WORDS]
+
+
+def words_the_docs_hold(query: str, hits: List[Dict[str, Any]], filters: List[str]) -> Tuple[List[str], List[str]]:
+    words = search_words(query)
+    if not 1 < len(words) <= RETRIED_WORDS_MAX or (hits and best_ranking(hits) >= PART_MATCHED_RANKING):
+        return [], []
+    frameworks = framework_keys().names
+    named = [word for word in words if frameworks.get(framework_key(word))]
+    held = held_words([word for word in words if word not in named], filters)
+    unmatched = [word for word in words if word not in named and word not in held]
+    return ([word for word in words if word not in unmatched], unmatched) if held and unmatched else ([], [])
+
+
+def best_ranking(hits: List[Dict[str, Any]]) -> float:
+    return max((float(hit.get("_rankingScore") or 0.0) for hit in hits), default=0.0)
+
+
+def longest_known_start(name: str, filters: List[str]) -> str:
+    pieces = camel_pieces(name).split()
+    starts = ["".join(pieces[:count]) for count in range(len(pieces) - 1, 1, -1)]
+    if not starts or filter_value_bytes(name) > MAX_FILTER_VALUE_BYTES:
+        return ""
+    values = ", ".join(f'"{escape_filter_value(start, max_length=None)}"' for start in starts)
+    params = {"limit": SYMBOL_CANDIDATES, "attributesToRetrieve": ["api_name"],
+              "filter": " AND ".join([*filters, f"api_name IN [{values}]"])}
+    known = {hit.get("api_name") for hit in safe_search("", params).get("hits", [])}
+    return next((start for start in starts if start in known), "")
+
+
+def name_parts(query: str, filters: List[str]) -> Tuple[List[str], List[str]]:
+    words = search_words(query)
+    if len(words) > RETRIED_WORDS_MAX:
+        return [], []
+    start = longest_known_start(words[0], filters) if len(words) == 1 else ""
+    if start:
+        return [start], words
+    parts = held_words([part for part in dict.fromkeys(name_words(" ".join(words)))
+                        if len(part) >= NAME_PART_MIN], filters)
+    return (parts, words) if len(parts) > 1 else ([], [])
 
 
 def question_terms(original_query: str, query: str) -> str:
@@ -1895,6 +1987,14 @@ def level_inherited(hits: List[Dict[str, Any]]) -> None:
                 hit["_relevance"] = max(hit["_relevance"], by_path[path]["_relevance"])
 
 
+def level_members(hits: List[Dict[str, Any]]) -> None:
+    relevance = {hit.get("file_path"): hit["_relevance"] for hit in hits}
+    for hit in hits:
+        if hit.get("_member_of") in relevance:
+            named = (1 - TITLE_BOOST_MAX) + NAMED_SYMBOL_BOOST * float(hit.get("_rankingScore") or 0.0)
+            hit["_relevance"] = max(hit["_relevance"], round(min(named, relevance[hit["_member_of"]] - 0.000001), 6))
+
+
 def framework_filter(frameworks: List[str]) -> List[str]:
     """The filter for pages in any of frameworks ([] for none)."""
     if not frameworks:
@@ -1993,6 +2093,29 @@ def without_disambiguation(path: str) -> str:
     if match and (match.group(1).endswith(")") or any(char.isdigit() for char in match.group(2))):
         return f"{folder}{slash}{match.group(1)}.md"
     return path
+
+
+def docs_path(path: str) -> str:
+    path = re.split(r"[?#]", unquote(path[max(0, path.lower().find("documentation/")):]))[0].rstrip("/")
+    path = ARGUMENT_LABELS_RE.sub(lambda match: match[0].replace(":)", ")").replace(":", ","), path)
+    return path if path.lower().endswith(".md") else f"{path}.md"
+
+
+def near_page(path: str) -> str:
+    folder, _, name = path.rpartition("/")
+    start = re.match(r"\w*", name)
+    if path.count("/") < 2 or not start or len(start[0]) < NAME_PART_MIN:
+        return ""
+    prefix = f"{folder}/{start[0]}"
+    if filter_value_bytes(prefix) > MAX_FILTER_VALUE_BYTES:
+        return ""
+    found = safe_search("", {"filter": f'file_path STARTS WITH "{escape_filter_value(prefix, max_length=None)}"',
+                             "attributesToRetrieve": ["file_path"], "distinct": "file_path",
+                             "limit": NEAR_PATHS_MAX}).get("hits", [])
+    letters = re.sub(r"[\W_]", "", path.lower())
+    pages = [str(page["file_path"]) for page in found
+             if re.sub(r"[\W_]", "", str(page["file_path"]).lower()) == letters]
+    return pages[0] if len(pages) == 1 else ""
 
 
 def transform_internal_links(content: str, file_path: str) -> str:
@@ -2504,6 +2627,8 @@ class NamedPages:
             late = self.inherited_wants(planned)
             if late:
                 self.join_inherited(late, self.inherited_search(late))
+        self.join_type_members(identifiers)
+        self.join_missing(identifiers)
         for hit in self.hits:
             if hit.get("api_name") in self.products:
                 hit["_proper"] = True
@@ -2536,7 +2661,7 @@ class NamedPages:
             return None
         members = sorted({member for _, member, _, _ in wants})
         names = ", ".join(f'"{escape_filter_value(name, max_length=None)}"' for name in members)
-        return self.search_request(" ".join(members), self.filters + [f"api_name IN [{names}]", f"({starts})"])
+        return self.search_request("", self.filters + [f"api_name IN [{names}]", f"({starts})"])
 
     def join_inherited(self, wants: List[MemberWant], search: Optional[Tuple[str, Dict[str, Any]]]) -> None:
         if not search:
@@ -2585,7 +2710,8 @@ class NamedPages:
                 for name in [name for name in identifiers if name[0].islower()][:PRODUCT_NAMES_MAX]]
 
     def join_identifiers(self, identifiers: List[str],
-                         product_names: Iterable[Tuple[str, Dict[str, Any]]] = ()) -> None:
+                         product_names: Iterable[Tuple[str, Dict[str, Any]]] = (),
+                         found: Optional[List[Dict[str, Any]]] = None) -> None:
         # A name typed among other words ('NavigationView' in 'replacement for
         # NavigationView') is one word of the query, which Meilisearch matches like any other:
         # its page can be past the top matches. It joins them with a _rankingScore of 0 (it
@@ -2594,7 +2720,8 @@ class NamedPages:
         search = self.identifier_search(identifiers)
         if not search:
             return
-        found = self.run(*search).get("hits", [])
+        if found is None:
+            found = self.run(*search).get("hits", [])
         for name, params in product_names:
             # A product is in more titles than symbols are named so ('iPhone': a few enum
             # cases). A member can be in a title too ('NSError userInfo Dictionary Keys'), but
@@ -2618,6 +2745,43 @@ class NamedPages:
             joined = self.join(hit) or joined
         if joined:
             self.added.append("the pages named " + " or ".join(f"'{name}'" for name in identifiers))
+
+    def join_type_members(self, identifiers: List[str]) -> None:
+        dotted = DOTTED_NAME_RE.findall(self.name)
+        types = [hit for hit in self.hits if hit.get("kind") in TYPE_KINDS
+                 and (hit.get("api_name") in identifiers or hit.get("title") in dotted)][:NAMED_TYPES_MAX]
+        taken = {part.lower() for name in [*identifiers, *dotted] for part in name.split(".")}
+        words = [word for word in content_words(self.rest)
+                 if word not in taken and len(word) >= NAME_PART_MIN][:RETRIED_WORDS_MAX]
+        folders = [str(hit.get("file_path", "")).lower().removesuffix(".md") for hit in types]
+        starts = directory_filter([[f"{folder}/" for folder in folders if filter_value_bytes(folder) < MAX_FILTER_VALUE_BYTES]])
+        if not starts or not words:
+            return
+        names = ", ".join(f'"{escape_filter_value(word, max_length=None)}"' for word in words)
+        joined = False
+        for hit in self.search("", self.filters + [f"api_name IN [{names}]", f"({starts})"]):
+            folder = str(hit.get("file_path", "")).lower().rpartition("/")[0]
+            if folder not in folders:
+                continue
+            if self.join(hit):
+                hit["_rankingScore"] = 0.0
+                joined = True
+            else:
+                hit = self.hits[self.position[hit["file_path"]]]
+            hit["_member_of"] = types[folders.index(folder)]["file_path"]
+        if joined:
+            self.added.append("the members of the types named")
+
+    def join_missing(self, identifiers: List[str]) -> None:
+        found_names = {hit.get("api_name") for hit in self.hits}
+        found_names.update(label for hit in self.hits for label in re.findall(r"(\w+):", str(hit.get("title", ""))))
+        missing = [name for name in identifiers if name not in found_names and name not in self.products]
+        search = self.identifier_search(missing) if len(self.query.split()) <= RETRIED_WORDS_MAX else None
+        if search:
+            pages: Dict[str, List[Dict[str, Any]]] = defaultdict(list)
+            for hit in self.search("", [search[1]["filter"]]):
+                pages[str(hit.get("api_name"))].append(hit)
+            self.join_identifiers(missing, found=[hit for name in missing for hit in pages[name][:NAMED_PAGES_MAX]])
 
     def has_titled_page(self, name: str) -> bool:
         """Whether a page of a framework named is titled with name (titled_with)."""
@@ -3206,6 +3370,10 @@ def search_apple_docs(
 
     # Build Meilisearch filter
     filters = []
+    asked_framework = framework
+    framework_note = unknown_framework(framework)
+    if framework_note:
+        framework = ""
     if framework:
         filters.append(framework_param_filter(framework))
     if platform_filter:
@@ -3213,7 +3381,7 @@ def search_apple_docs(
         filters.append(f'(platforms = "{escape_filter_value(platform_filter)}" OR platforms IS EMPTY)')
     if platform_filter and platform_filter not in [name.lower() for name in PLATFORMS]:
         # A platform no page has matches nothing (the reply names the platforms)
-        return _build_no_results_response(original_query, framework, platform if platform_filter else "", has_wildcards)
+        return _build_no_results_response(original_query, asked_framework, platform if platform_filter else "", has_wildcards)
 
     # Search attributes
     attrs = ["title", "framework", "api_name", "overview", "url", "platforms", "kind", "deprecated",
@@ -3239,9 +3407,15 @@ def search_apple_docs(
     added: List[str] = []  # the pages named by the query that joined the top matches
     attribute_search = ""  # the search a built-in attribute's name ran instead (NamedPages)
     unprefixed_word = ""  # the one-word name types were looked up by without a prefix (NamedPages)
+    asked = original_query
+    unmatched: List[str] = []
     try:
-        results = safe_search(query, search_params)
-        hits = results.get("hits", [])
+        hits = safe_search(query, search_params).get("hits", [])
+        if not has_wildcards:
+            held, unmatched = words_the_docs_hold(query, hits, filters)
+            if held:
+                asked = query = " ".join(held)
+                hits = safe_search(query, search_params).get("hits", [])
         window_full = len(hits) >= window
 
         if has_wildcards and wildcard_pattern and same_case_pattern:
@@ -3259,8 +3433,16 @@ def search_apple_docs(
                         seen.add(doc.get("file_path"))
                         hits.append(dict(doc, _listed=True))
         else:
-            named_pages = NamedPages(hits, query, filters, search_params, bool(framework), original_query)
+            named_pages = NamedPages(hits, query, filters, search_params, bool(framework), asked)
             named_pages.join_all(window_full)
+            if not named_pages.hits:
+                held, unmatched = name_parts(query, filters)
+                if held:
+                    asked = query = " ".join(held)
+                    hits = safe_search(query, search_params).get("hits", [])
+                    window_full = len(hits) >= window
+                    named_pages = NamedPages(hits, query, filters, search_params, bool(framework), asked)
+                    named_pages.join_all(window_full)
             hits, added, attribute_search = named_pages.hits, named_pages.added, named_pages.attribute_search
             unprefixed_word = named_pages.unprefixed_word
     except Exception as e:
@@ -3268,7 +3450,7 @@ def search_apple_docs(
         raise ToolError("Search temporarily unavailable. Please try again in a moment.") from e
 
     if not hits:
-        return _build_no_results_response(original_query, framework, platform if platform_filter else "", has_wildcards)
+        return _build_no_results_response(original_query, asked_framework, platform if platform_filter else "", has_wildcards)
 
     for hit in hits:
         platform_deprecation(hit, platform_filter)
@@ -3282,7 +3464,7 @@ def search_apple_docs(
         if hit.get('_spelled'):
             hit['_relevance'] = spelled_relevance(hit)
         else:
-            hit['_relevance'] = calculate_relevance_score(hit, query, original_query)
+            hit['_relevance'] = calculate_relevance_score(hit, query, asked)
             if hit.get('_unprefixed'):
                 hit['_relevance'] = max(hit['_relevance'], unprefixed_relevance())
             if hit.get('_module'):
@@ -3298,16 +3480,21 @@ def search_apple_docs(
     level_types(hits, unprefixed_word, query)
     if not has_wildcards:
         level_inherited(hits)
+        level_members(hits)
     scored_hits = [hit for hit in hits if hit['_relevance'] >= relevance_threshold]
 
     if not scored_hits:
         if relevance_threshold > 0:
-            return f"No results above relevance threshold {relevance_threshold}"
-        return _build_no_results_response(original_query, framework, platform if platform_filter else "", has_wildcards)
+            closest = rank_hits(hits)[:CLOSEST_SHOWN]
+            usage_stats.note(ranks={str(hit.get("file_path")): rank for rank, hit in enumerate(closest, 1)})
+            return "\n".join([f"No results above relevance threshold {relevance_threshold}. The closest below it:",
+                              *(f"   - {page_title(hit)} ({int(hit['_relevance'] * 100)}%): `{hit.get('file_path')}`"
+                                for hit in closest)])
+        return _build_no_results_response(original_query, asked_framework, platform if platform_filter else "", has_wildcards)
 
     scored_hits = rank_hits(scored_hits)
     if not has_wildcards:
-        scored_hits = member_before_type(scored_hits, query, original_query)
+        scored_hits = member_before_type(scored_hits, query, asked)
     total_text = f"{len(scored_hits)} results"
     names_capped = names_total is not None and names_total > WILDCARD_NAME_LIMIT
     if names_total:
@@ -3343,8 +3530,13 @@ def search_apple_docs(
 
     if framework:
         output.append(f"Framework: {framework_param_label(framework)}")
+    if framework_note:
+        output.append(f"{framework_note} Results from every framework:" if framework_note.endswith("?")
+                      else f"{framework_note}: results from every framework")
     if platform_filter:
         output.append(f"Platform: {platform}")
+    if unmatched:
+        output.append(f"No match for {', '.join(repr(word) for word in unmatched)}: results for '{query}'")
     if attribute_search:
         name = attribute_search.split()[0]
         output.append(f"No type or macro is named '{name}': results for '{attribute_search}' "
@@ -3452,14 +3644,12 @@ def _build_no_results_response(query: str, framework: str, platform: str, has_wi
         lines.append("   - Try simpler keywords")
         lines.append("   - Use wildcards: Button* or NSTable*")
     if framework:
-        names = {name.lower(): name for name in get_framework_counts()}
-        if names and not any(value.lower() in names for value in framework_values(framework)):
-            # A name no page has (no names: the counts are unavailable, so nothing is said)
-            close = difflib.get_close_matches(framework.lower(), list(names), n=FRAMEWORK_SUGGESTIONS)
-            lines.append(f"   - '{framework}' is not a framework in the index"
-                         + (f": did you mean {', '.join(repr(names[name]) for name in close)}?" if close else ""))
+        unknown = unknown_framework(framework)
+        if unknown:
+            lines.append(f"   - {unknown}")
             lines.append("   - list_frameworks lists every framework's name (its query filters them)")
-        lines.append("   - Try without framework filter")
+        else:
+            lines.append("   - Try without framework filter")
     if platform and platform != "all":
         if platform.lower() not in [name.lower() for name in PLATFORMS]:
             lines.append(f"   - '{platform}' is not a platform: use one of "
@@ -3587,17 +3777,28 @@ def expand_result(
                     f"max {MAX_FILTER_VALUE_BYTES}). Use the Path shown in search results."
                 )
 
-            chunks = get_file_chunks(relative_path)
-            unsuffixed = without_disambiguation(relative_path)
-            if not chunks and unsuffixed != relative_path:
-                # An overload with no page of its own: its group's preferred one
-                chunks = get_file_chunks(unsuffixed)
-                if chunks:
-                    fallback_note = (f"`{relative_path}` is not in the docs (an overload with no page of "
-                                     f"its own): showing `{chunks[0].get('file_path', unsuffixed)}`, the page "
-                                     "of that symbol's overloads.")
+            chunks = []
+            for path in dict.fromkeys((relative_path, docs_path(relative_path))):
+                if chunks or filter_value_bytes(path) > MAX_FILTER_VALUE_BYTES:
+                    break
+                chunks = get_file_chunks(path)
+                unsuffixed = without_disambiguation(path)
+                if not chunks and unsuffixed != path:
+                    # An overload with no page of its own: its group's preferred one
+                    chunks = get_file_chunks(unsuffixed)
+                    if chunks:
+                        fallback_note = (f"`{relative_path}` is not in the docs (an overload with no page of "
+                                         f"its own): showing `{chunks[0].get('file_path', unsuffixed)}`, the page "
+                                         "of that symbol's overloads.")
             if not chunks:
-                return f"File not found: {relative_path}"
+                near = near_page(docs_path(relative_path))
+                chunks = get_file_chunks(near) if near else []
+                if chunks:
+                    fallback_note = f"`{relative_path}` is not in the docs: showing `{near}`, the page with those letters."
+            if not chunks:
+                parent = docs_path(relative_path).rpartition("/")[0] + ".md"
+                return f"File not found: {relative_path}" + (
+                    f"\nThe page above it is `{parent}`" if parent.count("/") > 1 and get_file_chunks(parent) else "")
 
     except ToolError:
         raise

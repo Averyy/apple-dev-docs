@@ -127,5 +127,7 @@ chmod +x /app/check_meilisearch.sh
 # Run check in background after startup
 (sleep 15 && /app/check_meilisearch.sh) &
 
+python /app/mcp-server/log_reader.py || echo "⚠️  The new version wasn't marked in the logs"
+
 # Start supervisor (runs both MCP server and scheduler)
 exec /usr/bin/supervisord -c /etc/supervisor/conf.d/supervisord.conf

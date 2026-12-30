@@ -614,7 +614,7 @@ function list(data, n) {
     TABS[name][0], h("span", { class: "of" }, full(size(name))))));
   const [, title, next, nothing] = TABS[tab];
   const found = data.lists[tab];
-  const about = { wrong: "The caller opened result 4 or lower, opened a page that wasn't listed, or searched again in similar words within two minutes.", good: "The caller opened one of the first three results.", unknown: "The caller opened nothing and didn't ask again, or came from Claude.ai or ChatGPT, where we can't tell.", missing: "expand_result was asked for these and couldn't find them." }[tab];
+  const about = { wrong: "The caller opened result 4 or lower, opened a page that wasn't listed, or searched again in similar words within two minutes and got another first result.", good: "The caller opened one of the first three results.", unknown: "The caller opened nothing and didn't ask again, or came from Claude.ai or ChatGPT, where we can't tell.", missing: "expand_result was asked for these and couldn't find them." }[tab];
   const days = data.first === data.last ? dayName(data.last) : `${dayName(data.first)} to ${dayName(data.last)}`;
   const kept = found.rows.filter((row) => all || row.version === data.version);
   const words = tab === "wrong" || tab === "nothing" ? data.said.filter(([text]) => kept.some((row) => String(row.args.query || "").toLowerCase().includes(text))).slice(0, 12) : [];

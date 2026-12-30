@@ -3,6 +3,7 @@ import os
 import re
 from collections import deque
 from collections.abc import Callable, Iterable, Iterator, Sequence
+from datetime import datetime
 from itertools import chain
 from pathlib import Path
 from typing import Any
@@ -13,6 +14,7 @@ LOGS = {
     "meilisearch": "meilisearch.log",
     "supervisor": "supervisord.log",
 }
+RELEASES = "releases.log"
 ROTATED = 5
 LINES, MAX_LINES = 500, 5000
 MAX_AROUND = 50
@@ -20,6 +22,7 @@ LINE_CHARS = 2000
 BLOCK = 1_048_576
 
 SECRET_NAME_RE = re.compile(r"KEY|PASSWORD|TOKEN|SECRET", re.I)
+COLOUR_RE = re.compile(r"\x1b\[[0-?]*[ -/]*[@-~]")
 IPV6_RE = re.compile(r"(?<!\w)[0-9A-Fa-f:]*:[0-9A-Fa-f:.]*")
 IPV4_RE = re.compile(r"(?<![\w.])(?:\d{1,3}\.){3}\d{1,3}(?!\.?\d|\w)")
 
@@ -47,6 +50,23 @@ def cleaner(hidden: Iterable[str]) -> Callable[[str], str]:
     return clean
 
 
+def releases(folder: Path) -> list[str]:
+    try:
+        return (folder / RELEASES).read_text().splitlines()
+    except FileNotFoundError:
+        return []
+
+
+def mark_release(folder: Path, version: str, now: datetime) -> None:
+    name = f"=== New version {version}, "
+    if (releases(folder) or [""])[-1].startswith(name):
+        return
+    line = f"{name}{now:%Y-%m-%d %H:%M:%S %Z} ==="
+    for file in (RELEASES, *LOGS.values()):
+        with (folder / file).open("a") as log:
+            log.write(f"{line}\n" if file == RELEASES else f"\n{line}\n")
+
+
 def lines_backwards(path: Path) -> Iterator[str]:
     try:
         file = path.open("rb")
@@ -64,8 +84,9 @@ def lines_backwards(path: Path) -> Iterator[str]:
 
 
 def read_log(folder: Path, log: str, words: Sequence[str], around: int, limit: int,
-             hidden: Iterable[str]) -> dict[str, Any]:
+             hidden: Iterable[str], older_versions: bool = False) -> dict[str, Any]:
     clean = cleaner(hidden)
+    marks = releases(folder)
     words = [word.casefold() for word in words if word]
 
     def wanted(line: str) -> bool:
@@ -76,10 +97,17 @@ def read_log(folder: Path, log: str, words: Sequence[str], around: int, limit: i
     newest: list[str] = []
     newer: deque[str] = deque(maxlen=around)
     older = 0
-    for line in chain.from_iterable(map(lines_backwards, files)):
+    for raw in chain.from_iterable(map(lines_backwards, files)):
+        line = COLOUR_RE.sub("", raw)
         if not line.strip():
             continue
-        if not words or wanted(line) and wanted(clean(line)):
+        if line in marks:
+            newest.append(line)
+            newer.clear()
+            older = 0
+            if line == marks[-1] and not older_versions:
+                break
+        elif not words or wanted(line) and wanted(clean(line)):
             newest += [*newer, line]
             newer.clear()
             older = around
@@ -92,3 +120,9 @@ def read_log(folder: Path, log: str, words: Sequence[str], around: int, limit: i
             break
     return {"log": log, "more": len(newest) > limit,
             "lines": [clean(line)[:LINE_CHARS] for line in reversed(newest[:limit])]}
+
+
+if __name__ == "__main__":
+    server = Path(__file__).with_name("apple_docs_mcp.py").read_text()
+    if found := re.search(r'^SERVER_VERSION = "(.+)"$', server, re.M):
+        mark_release(Path(os.getenv("LOG_PATH", "/data/logs")), found[1], datetime.now().astimezone())
