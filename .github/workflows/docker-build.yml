@@ -139,7 +139,7 @@ jobs:
 
             # Deploy landing page to web root
             mkdir -p /var/www/xdocs
-            cp -r landing/* /var/www/xdocs/
+            cp -r landing/. /var/www/xdocs/
 
             # Pull while the old container keeps serving, then swap it for a
             # fresh one (the outage is only the swap, not the image download).
