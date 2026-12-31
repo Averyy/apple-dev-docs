@@ -2,6 +2,12 @@
 
 Release notes for the xdocs MCP server (`mcp-server/`), its indexer and its deployment, newest first. Versions are `SERVER_VERSION` in `mcp-server/apple_docs_mcp.py`; most releases are also a commit titled `MCP server <version>: …` (`git log --grep '^MCP server'`). The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [3.10.3] - 2026-12-31
+
+### Server
+- The server's instructions and the descriptions of its tools and arguments no longer carry the source code's line wrapping, which clients that show them as written displayed as lines broken in mid-sentence.
+- The server's instructions are rewritten in short sentences and say only what is searched: authentication and rate limits are gone from them. Tool descriptions are worded as before.
+
 ## [3.10.2] - 2026-12-30
 
 Every search the usage page listed as gone wrong was run again one by one, and the causes fixed.

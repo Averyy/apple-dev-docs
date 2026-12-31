@@ -2254,6 +2254,20 @@ class TestHTTPApp(ToolTestCase):
             for name, argument in published["inputSchema"]["properties"].items():
                 self.assertTrue(argument["description"], f"{published['name']}.{name}")
 
+    def test_no_description_breaks_a_line_inside_a_paragraph(self) -> None:
+        """Clients show these texts as they are, so a docstring's wrapping would show."""
+        client = self.client()
+        initialized = mcp_message(client.post("/mcp", json=INITIALIZE, headers=MCP_HEADERS))["result"]
+        request = {"jsonrpc": "2.0", "id": 2, "method": "tools/list"}
+        headers = dict(MCP_HEADERS, **{"MCP-Protocol-Version": "2025-06-18"})
+        tools = mcp_message(client.post("/mcp", json=request, headers=headers))["result"]["tools"]
+        texts = [initialized["instructions"]]
+        for published in tools:
+            texts.append(published["description"])
+            texts.extend(argument["description"] for argument in published["inputSchema"]["properties"].values())
+        for text in texts:
+            self.assertNotRegex(text, r"(?<!\n)\n(?!\n)")
+
     def test_rate_limit(self) -> None:
         """Past the limit a POST gets 429 and how long to wait; the API key bypasses the
         limit; a GET /mcp isn't counted or refused (it carries no MCP message)."""

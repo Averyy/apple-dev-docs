@@ -3,7 +3,7 @@
   "name": "dev.xdocs/apple-docs",
   "title": "xdocs: Apple Developer Documentation",
   "description": "Search all of Apple's developer docs: SwiftUI, UIKit, Swift, Xcode, the HIG. Free, no account.",
-  "version": "3.10.2",
+  "version": "3.10.3",
   "websiteUrl": "https://www.xdocs.dev",
   "repository": {
     "url": "https://github.com/Averyy/apple-dev-docs",

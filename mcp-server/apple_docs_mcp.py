@@ -71,7 +71,7 @@ MEILISEARCH_URL = os.getenv("MEILI_HTTP_ADDR", "http://localhost:7700")
 # An empty MEILI_SEARCH_KEY is unset (docker-compose.yml passes it even when it isn't), so the master key serves
 MEILISEARCH_API_KEY = os.getenv("MEILI_SEARCH_KEY") or os.getenv("MEILI_MASTER_KEY", "")
 INDEX_NAME = "apple-docs"
-SERVER_VERSION = "3.10.2"
+SERVER_VERSION = "3.10.3"
 HTTP_PORT = int(os.getenv("HTTP_PORT", "8000"))
 BUILD_TIME = os.getenv("BUILD_TIME", "unknown")
 DOCS_UPDATED = os.getenv("DOCS_UPDATED", "unknown")
@@ -3075,8 +3075,8 @@ _DOCSTRING_SECTION = re.compile(
 
 def parse_docstring(fn: Callable[..., Any]) -> tuple[str | None, dict[str, str]]:
     """A tool's description and its arguments' descriptions, from its Google-style docstring:
-    the text before the first section, and each Args entry (continuation lines joined with a
-    newline), as fastmcp 3 published them."""
+    the text before the first section, and each Args entry. The docstring's own line wrapping
+    is undone, since clients show these texts as they are: only a blank line breaks them."""
     doc = inspect.getdoc(fn)
     if not doc:
         return None, {}
@@ -3104,8 +3104,9 @@ def parse_docstring(fn: Callable[..., Any]) -> tuple[str | None, dict[str, str]]
             indent = len(line) - len(line.lstrip())
             params[current] = entry.group(2).strip()
         elif current and line.strip():
-            params[current] += "\n" + line.strip()
-    return "\n".join(head).strip() or None, params
+            params[current] += " " + line.strip()
+    paragraphs = re.split(r"\n\s*\n", "\n".join(head).strip())
+    return "\n\n".join(" ".join(paragraph.split()) for paragraph in paragraphs) or None, params
 
 
 @contextlib.contextmanager
@@ -3225,11 +3226,12 @@ with keep_root_logging():
         # connection against uvicorn's limit_concurrency, like a GET stream, and carry nothing)
         subscriptions=False,
         middleware=[usage_stats.usage.middleware],
-        instructions=f"""Read-only search over a copy of Apple's developer documentation (APIs, articles, sample code,
-web-service APIs, Xcode and OS release notes), the Human Interface Guidelines, the App Store guidelines,
-the Swift book, docs.swift.org and Apple's open-source packages (MLX, swift-log, ...), refreshed twice a week.
-No authentication. Rate limit: {RATE_LIMIT_REQUESTS} requests per minute per IP address ({PLATFORM_RATE_LIMIT} for
-the published addresses Claude and ChatGPT call connectors from).""",
+        instructions=(
+            "xdocs searches Apple's developer documentation: API reference, articles, sample code and release "
+            "notes. It also covers the Human Interface Guidelines, the App Store guidelines, the Swift "
+            "documentation and Apple's open-source packages, such as MLX.\n\n"
+            "It is updated twice a week, and results link to the original pages."
+        ),
     )
 
 _ToolFn = TypeVar("_ToolFn", bound=Callable[..., str])
