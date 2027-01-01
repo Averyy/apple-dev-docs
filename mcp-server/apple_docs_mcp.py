@@ -71,7 +71,7 @@ MEILISEARCH_URL = os.getenv("MEILI_HTTP_ADDR", "http://localhost:7700")
 # An empty MEILI_SEARCH_KEY is unset (docker-compose.yml passes it even when it isn't), so the master key serves
 MEILISEARCH_API_KEY = os.getenv("MEILI_SEARCH_KEY") or os.getenv("MEILI_MASTER_KEY", "")
 INDEX_NAME = "apple-docs"
-SERVER_VERSION = "3.10.3"
+SERVER_VERSION = "3.10.4"
 HTTP_PORT = int(os.getenv("HTTP_PORT", "8000"))
 BUILD_TIME = os.getenv("BUILD_TIME", "unknown")
 DOCS_UPDATED = os.getenv("DOCS_UPDATED", "unknown")
@@ -206,6 +206,7 @@ QUOTED_TITLE_WORDS_MIN = 3
 # The punctuation around a word that names a symbol ('~Copyable', 'Sendable,', '(View)'),
 # left off when it is compared with api_names (named_symbol_boost)
 NAME_EDGE_CHARS = "~!?.,:;()[]{}\"'`"
+CALL_IN_QUERY_RE = re.compile(r"([A-Za-z_]\w*)\(((?:[^()]|\([^()]*\))*)")
 # A deprecated page whose deprecation summary (the indexer's deprecation) holds every word
 # of the query ranks with its Meilisearch score scaled by this, unless the query names it
 # (a title or named-symbol boost): the summary tells what to use instead, so it holds the
@@ -298,6 +299,7 @@ PART_MATCHED_RANKING = 0.5
 HELD_WORD_RANKING = 0.1
 NAMED_TYPES_MAX = 3
 NAMED_PAGES_MAX = 3
+FRAMEWORK_PLACE = 3
 CLOSEST_SHOWN = 3
 NEAR_PATHS_MAX = 200
 
@@ -1061,14 +1063,18 @@ def title_word_match(query_word: str, title_word: str) -> bool:
     (TITLE_WORD_ENDING letters: bar/bars, request/requesting, notification/notifications),
     the shorter one of at least TITLE_WORD_MIN letters: shorter words (the 's' of "user's",
     'ML', 'to') match the titles of too many unrelated pages (measured: a how-to question's
-    page fell behind one titled "…a user's location history")."""
+    page fell behind one titled "…a user's location history"). A number, a version's among
+    them, only matches itself: 10.1 isn't 10.15."""
+    if query_word[:1].isdigit():
+        return query_word == title_word
     short, long = sorted((query_word, title_word), key=len)
     return len(short) >= TITLE_WORD_MIN and long.startswith(short) and len(long) - len(short) <= TITLE_WORD_ENDING
 
 
 def content_words(text: str) -> List[str]:
-    """The words of text, lowercased, QUESTION_STOP_WORDS left out."""
-    return [word for word in re.findall(r"\w+", text.lower()) if word not in QUESTION_STOP_WORDS]
+    """The words of text, lowercased, a version's number as one ('26.2'), QUESTION_STOP_WORDS
+    left out."""
+    return [word for word in re.findall(r"\d+(?:\.\d+)+|\w+", text.lower()) if word not in QUESTION_STOP_WORDS]
 
 
 def camel_pieces(name: str) -> str:
@@ -1078,13 +1084,15 @@ def camel_pieces(name: str) -> str:
 def name_words(title: str) -> List[str]:
     """The words of a title, lowercased, its CamelCase names split ('TimelineProvider' holds
     'timeline' and 'provider'), also after an acronym ('UIDocumentPicker' holds 'ui',
-    'document' and 'picker', not 'uidocument')."""
-    return re.findall(r"[a-z0-9_]+", camel_pieces(title).lower())
+    'document' and 'picker', not 'uidocument'), a version's number as one ('26.2')."""
+    return re.findall(r"\d+(?:\.\d+)+|[a-z0-9_]+", camel_pieces(title).lower())
 
 
-def title_words_share(title: str, query: str, named: int = 0) -> float:
+def title_words_share(title: str, query: str, named: int = 0, symbol: bool = False) -> float:
     """The share of a query's words (content_words; 0 for fewer than two) that title holds
-    (title_word_match, name_words).
+    (title_word_match), as a part of a name (name_words) or, unless the title is a symbol's
+    name, whole ('iOS', 'SwiftData', '26.2'). A version counts as one word when title holds
+    it, else as each of its numbers: 'tls10' answers less than half of 'TLS 1.3'.
 
     named: how many words, besides query's, name the page's framework. The page holds those
     as well, once its title holds another of the words: 'present a sheet in SwiftUI' asks
@@ -1093,9 +1101,10 @@ def title_words_share(title: str, query: str, named: int = 0) -> float:
     words = content_words(query)
     if len(words) + named < 2:
         return 0.0
-    title_words = name_words(title)
+    title_words = name_words(title) + ([] if symbol else content_words(title))
     held = sum(any(title_word_match(word, title_word) for title_word in title_words) for word in words)
-    return (held + named) / (len(words) + named) if held else 0.0
+    lacked = sum(word.count(".") for word in words if word not in title_words)
+    return (held + named) / (len(words) + lacked + named) if held else 0.0
 
 
 def title_words_boost(hit: Dict, query: str, named: int = 0) -> float:
@@ -1118,7 +1127,7 @@ def title_words_boost(hit: Dict, query: str, named: int = 0) -> float:
     kind = str(hit.get("kind", ""))
     title = str(hit.get("title", ""))
     name = title if kind in NON_SYMBOL_KINDS else str(hit.get("api_name") or title)
-    share = title_words_share(name, query, named)
+    share = title_words_share(name, query, named, symbol=kind not in NON_SYMBOL_KINDS)
     if share < TITLE_WORDS_MIN_SHARE:
         return 0.0
     if share < 1 and kind not in NON_SYMBOL_KINDS:
@@ -1362,6 +1371,29 @@ def symbol_candidates(name: str, framework: str = "",
     return candidates, frameworks
 
 
+def symbols_missing(query: str, hits: List[Dict[str, Any]]) -> List[str]:
+    words = [re.match(r"[@#]?\w*", word.strip(NAME_EDGE_CHARS)) for word in query.split()]
+    typed = {strip_sigils(word.group()): word.group() for word in words if word}
+    held = {str(hit.get("_unprefixed") or hit.get("api_name", "")).lower() for hit in hits}
+    held.update(word for hit in hits for word in re.findall(r"\w+", str(hit.get("title", "")).lower()))
+    frameworks = framework_keys().names
+    return [word for name, word in typed.items() if is_identifier(name) and (len(words) == 1 or name[0].isupper())
+            and name.lower() not in held and name.lower() not in PLATFORM_NAMES and not frameworks.get(framework_key(name))]
+
+
+def symbols_elsewhere(names: List[str], framework: str) -> List[str]:
+    notes = []
+    for typed in names[:NAMED_PAGES_MAX] if not unknown_framework(framework) else []:
+        name, sigil = strip_sigils(typed), sigil_kinds(typed)
+        candidates, frameworks = symbol_candidates(name, kinds_filter=kinds_filter(sigil) if sigil else TYPE_KINDS_FILTER)
+        page = pick_symbol(candidates, name, sigil)
+        if (page and page.get("api_name") == name != "init" and page.get("kind") not in NON_SYMBOL_KINDS
+                and not set(frameworks) & set(framework_values(framework))):
+            notes.append(f"{framework} has no page named '{typed}', {page.get('framework')} has "
+                         f"(-> expand_result: {page.get('file_path')})")
+    return notes
+
+
 def generality(hit: Dict[str, Any]) -> Tuple[int, int, int]:
     """A sort key for pages that otherwise tie, the more general first: the shallower path
     within its framework, then the shorter (a type before its members, a base class's
@@ -1442,7 +1474,7 @@ def is_package_copy(hit: Dict[str, Any]) -> bool:
 def tied_rank(hit: Dict[str, Any]) -> Tuple[Any, ...]:
     """What rank_hits ranks a hit by before the tie-breaks: hits with the same value tie."""
     return (hit.get('_case_rank', 0), hit['_relevance'], bool(hit.get("deprecated")),
-            not hit.get("_leveled"), bool(hit.get("_inherited_by")))
+            not hit.get("_leveled"), bool(hit.get("_after_type")))
 
 
 def prefer_important(hits: List[Dict[str, Any]],
@@ -1484,7 +1516,7 @@ def rank_hits(hits: List[Dict]) -> List[Dict]:
     pattern's case after those that are (its '_case_rank', wildcard_matches). Equally
     relevant hits go a deprecated page after the others (RealityKit's deprecated
     accessibilityLabel after the current ones), then a type level_types raised before the
-    other pages, then a member joined for a type after it ('_inherited_by'), then the more
+    other pages, then a member joined for a type after it ('_after_type'), then the more
     general page first (generality), then in Meilisearch's order.
 
     A package's copy of an inherited symbol (is_package_copy) is left out when a page that is
@@ -1495,7 +1527,7 @@ def rank_hits(hits: List[Dict]) -> List[Dict]:
     ('view controller': UIViewController before AUViewController), as do the overloads
     joined for one type and member name. Importance only breaks ties."""
     ranked = sorted(hits, key=lambda hit: (hit.get('_case_rank', 0), -hit['_relevance'], bool(hit.get("deprecated")),
-                                           not hit.get("_leveled"), bool(hit.get("_inherited_by")), *generality(hit)))
+                                           not hit.get("_leveled"), bool(hit.get("_after_type")), *generality(hit)))
     originals = {hit.get("title") for hit in ranked if not is_package_copy(hit)}
     ranked = [hit for hit in ranked if not is_package_copy(hit) or hit.get("title") not in originals]
     ranked = prefer_important(ranked, lambda hit: str(hit.get("title")))
@@ -1566,38 +1598,82 @@ def best_tier_pages(found: List[Dict], tiers: List[List[str]], member: str, case
     return best_directory(nearest_members(found, tiers, member), cased)
 
 
-def named_member(page: Dict, query: str, typed: str) -> Optional[Tuple[str, List[str], str]]:
-    """For a type named by a word, the rest of the query: member, labels and member as typed."""
+class NamedMember(NamedTuple):
+    """A member a query names beside its type (named_members)."""
+    name: str
+    labels: List[str]
+    called: bool
+
+
+def title_labels(hit: Dict) -> List[str]:
+    """The argument labels in a page's title, in lower case, '_' for an argument without one."""
+    return [label.lower() for label in re.findall(r"(\w+):", str(hit.get("title", "")))]
+
+
+def in_named_framework(page: Dict, query: str, hits: List[Dict]) -> bool:
+    """False for a type when the query names a framework that has another type of its name
+    among the hits ("AppKit NSLayoutManager …" is not about UIKit's)."""
+    frameworks = named_frameworks(query)[1]
+    return page.get("framework") in frameworks or not any(
+        hit.get("api_name") == page.get("api_name") and hit.get("framework") in frameworks
+        and hit.get("kind") in TYPE_KINDS for hit in hits)
+
+
+def named_members(page: Dict, query: str, typed: str, hits: List[Dict]) -> List[NamedMember]:
+    """For a type named by a word, the members the rest of the query can name: the method of
+    the first call in it ("Int64 multipliedReportingOverflow(by:) traps"), whose labels are
+    the call's, then its first word, with the other words as labels. The words of a call
+    without a colon ('init(systemName)') are its labels, or else its arguments; a parameter as
+    declared ('from decoder: Decoder') gives its label. A type named only within the call's
+    brackets isn't the call's. Beside a call the type's capital doesn't start a sentence
+    (named_symbol_boost)."""
     name = str(page.get("api_name", ""))
     if page.get("kind") in NON_SYMBOL_KINDS or not name or name not in typed or is_platform_name(page):
-        return None
+        return []
     rest = strip_sigils(without_framework_words(query, str(page.get("framework", ""))))
     sigil = sigil_kinds(query)
-    if (sigil and page.get("kind") not in sigil) or named_symbol_boost(page, rest.split(), typed) <= 0:
-        return None
+    if sigil and page.get("kind") not in sigil:
+        return []
+    named = []
+    text = FAILABLE_INIT_RE.sub("init", typed)
+    call = next((call for call in CALL_IN_QUERY_RE.finditer(text) if call[1].lower() != name.lower()), None)
+    if (call and name in re.findall(r"\w+", text[:call.start()] + " " + text[call.end():])
+            and named_symbol_boost(page, rest.split()) > 0 and in_named_framework(page, typed, hits)):
+        member, arguments = call.groups()
+        readings = [call_labels(",".join(PARAMETER_TWO_NAMES_RE.sub(r"\1:", argument)
+                                         for argument in split_arguments(arguments)))]
+        if ":" not in arguments:
+            readings.insert(0, re.findall(r"\w+", arguments))
+        named += [NamedMember(member, [label.lower() for label in labels], True) for labels in readings]
     other = [word for word in re.findall(r"\w+", rest)
              if word.lower() not in QUESTION_STOP_WORDS and word.lower() != name.lower()]
-    return (other[0].lower(), [word.lower() for word in other[1:]], other[0]) if other else None
+    if other and named_symbol_boost(page, rest.split(), typed) > 0:
+        named.append(NamedMember(other[0], [word.lower() for word in other[1:]], False))
+    return named
 
 
 def member_before_type(hits: List[Dict], query: str, asked: str = "") -> List[Dict]:
     """Move a member named with its type just ahead of it when the remaining words are
     labels of the member. Look under the type first, then its ancestors, nearest first.
-    Within a tier prefer the name as typed, then rank order. Only a member that ranks
-    after the type moves."""
+    Within a tier prefer the name as typed, then, for a call, the type's own members to those
+    of a type within it, then the labels typed; then rank order. Only a member that ranks after
+    the type moves."""
     typed = asked.strip() or query
     moves = []
     for page in hits[:SYMBOL_CANDIDATES]:
-        named = named_member(page, query, typed)
-        if not named:
-            continue
-        name, words, cased = named
         tiers = member_tiers(page)
-        matches = nearest_members(hits, tiers if page.get("kind") in TYPE_KINDS else tiers[:1], name)
-        for member in sorted(matches, key=lambda hit: hit.get("api_name") != cased):
-            labels = [label.lower() for label in re.findall(r"(\w+):", str(member.get("title", ""))) if label != "_"]
-            if all(word in labels for word in words):
-                moves.append((page, member))
+        for named in named_members(page, query, typed, hits):
+            matches = [(hit, title_labels(hit)) for hit in nearest_members(
+                hits, tiers if page.get("kind") in TYPE_KINDS else tiers[:1], named.name.lower())]
+            matches = [(hit, labels) for hit, labels in matches
+                       if all(label in labels for label in named.labels if label != "_")
+                       and (labels or not named.labels)]
+            if matches:
+                own = str(page.get("file_path", "")).removesuffix(".md").lower()
+                moves.append((page, min(matches, key=lambda match: (
+                    match[0].get("api_name") != named.name,
+                    named.called and str(match[0].get("file_path", "")).lower().rpartition("/")[0] != own,
+                    named.called and (match[1] != named.labels or "(" not in str(match[0].get("title", "")))))[0]))
                 break
     ranked = list(hits)
     for page, member in moves:
@@ -1606,6 +1682,19 @@ def member_before_type(hits: List[Dict], query: str, asked: str = "") -> List[Di
         if at < member_at:
             ranked.insert(at, ranked.pop(member_at))
     return ranked
+
+
+def place_named_framework(hits: List[Dict], query: str) -> List[Dict]:
+    names = framework_keys().names
+    types = {hit.get("api_name") for hit in hits if hit.get("kind") in TYPE_KINDS}
+    words = [word for word in (word.strip(NAME_EDGE_CHARS) for word in query.split())
+             if is_identifier(word) and word.lower() not in PLATFORM_NAMES and word not in types]
+    asked = {value for word in words for value in names.get(framework_key(word), [])}
+    last = FRAMEWORK_PLACE - 1
+    if not asked or len(hits) <= last or hits[last]["_relevance"] >= 1 - TITLE_BOOST_MAX:
+        return hits
+    at = next((i for i, hit in enumerate(hits) if hit.get("framework") in asked), 0)
+    return [*hits[:last], hits[at], *hits[last:at], *hits[at + 1:]] if at > last else hits
 
 
 def parent_name(file_path: str) -> str:
@@ -1979,12 +2068,14 @@ def level_types(hits: List[Dict[str, Any]], word: str, query: str) -> None:
 
 
 def level_inherited(hits: List[Dict[str, Any]]) -> None:
-    """A member joined for several types takes at least the best of their relevances."""
+    """A member joined for several types takes at least the best of their relevances. Only one
+    that is no better match than such a type goes after the pages it ties with ('_after_type')."""
     by_path = {hit.get("file_path"): hit for hit in hits}
     for hit in hits:
         for path in hit.get("_inherited_by") or []:
-            if path in by_path:
-                hit["_relevance"] = max(hit["_relevance"], by_path[path]["_relevance"])
+            if path in by_path and by_path[path]["_relevance"] >= hit["_relevance"]:
+                hit["_relevance"] = by_path[path]["_relevance"]
+                hit["_after_type"] = True
 
 
 def level_members(hits: List[Dict[str, Any]]) -> None:
@@ -2447,7 +2538,7 @@ def unprefixed_relevance() -> float:
     return round((1 - TITLE_BOOST_MAX) + UNPREFIXED_NAME_BOOST, 6)
 
 
-MemberWant = Tuple[Dict, str, List[str], str]
+MemberWant = Tuple[Dict, str, str]
 
 
 class NamedPages:
@@ -2642,13 +2733,13 @@ class NamedPages:
         for page in candidates[:SYMBOL_CANDIDATES]:
             if page.get("kind") not in TYPE_KINDS:
                 continue
-            named = named_member(page, self.query, self.asked or self.query)
-            if not named or filter_value_bytes(named[0]) > MAX_FILTER_VALUE_BYTES:
-                continue
             directory = str(page.get("file_path", "")).lower().removesuffix(".md")
-            if not any(str(hit.get("api_name", "")).lower() == named[0]
-                       and str(hit.get("file_path", "")).lower().rpartition("/")[0] == directory for hit in self.hits):
-                wants.append((page, *named))
+            named = named_members(page, self.query, self.asked or self.query, self.hits)
+            for member, cased in {option.name.lower(): option.name for option in named}.items():
+                if filter_value_bytes(member) <= MAX_FILTER_VALUE_BYTES and not any(
+                        str(hit.get("api_name", "")).lower() == member
+                        and str(hit.get("file_path", "")).lower().rpartition("/")[0] == directory for hit in self.hits):
+                    wants.append((page, member, cased))
         return wants
 
     def inherited_search(self, wants: List[MemberWant]) -> Optional[Tuple[str, Dict[str, Any]]]:
@@ -2659,7 +2750,7 @@ class NamedPages:
         starts = directory_filter(combined_tiers([page for page, *_ in wants]))
         if not starts:
             return None
-        members = sorted({member for _, member, _, _ in wants})
+        members = sorted({member for _, member, _ in wants})
         names = ", ".join(f'"{escape_filter_value(name, max_length=None)}"' for name in members)
         return self.search_request("", self.filters + [f"api_name IN [{names}]", f"({starts})"])
 
@@ -2668,7 +2759,7 @@ class NamedPages:
             return
         found = self.run(*search).get("hits", [])
         joined = False
-        for page, member, _, cased in wants:
+        for page, member, cased in wants:
             for hit in best_tier_pages(found, member_tiers(page), member, cased):
                 if self.join(hit):
                     hit["_rankingScore"] = 0.0
@@ -3411,6 +3502,7 @@ def search_apple_docs(
     unprefixed_word = ""  # the one-word name types were looked up by without a prefix (NamedPages)
     asked = original_query
     unmatched: List[str] = []
+    elsewhere: List[str] = []
     try:
         hits = safe_search(query, search_params).get("hits", [])
         if not has_wildcards:
@@ -3447,12 +3539,14 @@ def search_apple_docs(
                     named_pages.join_all(window_full)
             hits, added, attribute_search = named_pages.hits, named_pages.added, named_pages.attribute_search
             unprefixed_word = named_pages.unprefixed_word
+            elsewhere = symbols_elsewhere(symbols_missing(original_query, hits), framework) if framework else []
     except Exception as e:
         logger.error(f"Search failed for query '{usage_text.scrub(query)}': {e}")
         raise ToolError("Search temporarily unavailable. Please try again in a moment.") from e
 
     if not hits:
-        return _build_no_results_response(original_query, asked_framework, platform if platform_filter else "", has_wildcards)
+        return "\n".join([_build_no_results_response(
+            original_query, asked_framework, platform if platform_filter else "", has_wildcards), *elsewhere])
 
     for hit in hits:
         platform_deprecation(hit, platform_filter)
@@ -3496,7 +3590,7 @@ def search_apple_docs(
 
     scored_hits = rank_hits(scored_hits)
     if not has_wildcards:
-        scored_hits = member_before_type(scored_hits, query, asked)
+        scored_hits = place_named_framework(member_before_type(scored_hits, query, asked), query)
     total_text = f"{len(scored_hits)} results"
     names_capped = names_total is not None and names_total > WILDCARD_NAME_LIMIT
     if names_total:
@@ -3537,6 +3631,7 @@ def search_apple_docs(
                       else f"{framework_note}: results from every framework")
     if platform_filter:
         output.append(f"Platform: {platform}")
+    output += elsewhere
     if unmatched:
         output.append(f"No match for {', '.join(repr(word) for word in unmatched)}: results for '{query}'")
     if attribute_search:
@@ -3739,6 +3834,8 @@ def expand_result(
             if not match:
                 suggestions = [f"   - {h.get('api_name', h.get('title'))} ({h.get('framework')})" for h in hits[:5]]
                 output = [f"Symbol '{input_value}' not found" + (f" in framework '{framework}'" if framework else "")]
+                first_name = re.match(r"[@#]?\w+", input_value)
+                output += symbols_elsewhere([first_name.group()], framework) if framework and first_name else []
                 if suggestions:
                     output.extend(["", "Similar:"] + suggestions)
                 return "\n".join(output)

@@ -720,7 +720,7 @@ function render(data, health) {
   row("missing", "check", "Missing pages", `${count(n.missing, "page or symbol", "pages or symbols")} we don't have ${n.missing === 1 ? "was" : "were"} asked for${was(full(b && b.missing))}`, "missing", go("#fix", "See the pages", data.lists.missing.all && "missing"));
   row("invalid", "check", "Rejected calls", `${count(n.invalid, "call")} ${n.invalid === 1 ? "was" : "were"} rejected${was(full(b && b.invalid))}. ${invalid.length ? `Most often: ${mistake(invalid[0])}` : ""}`, "rejected", go("#errors", "See the reasons"));
   row("refused", "check", "Rate limit", `${count(n.refused, "request")} turned away${was(full(b && b.refused))}, from ${count(total(now.refused_callers), "address", "addresses")}`, "turned away",
-    h("p", {}, `${full((now.refused || {}).hosted)} came from Claude's and ChatGPT's addresses. CLAUDE.md, \u201cRate Limiting Notes\u201d, has the commands that show how they were spread.`));
+    h("p", {}, `${full((now.refused || {}).hosted)} came from Claude's and ChatGPT's addresses. OPERATIONS.md, \u201cRate limits\u201d, has the commands that show how they were spread.`));
   const [, p95] = n.speed;
   if (p95 >= 1000 || (b && b.speed[1] && p95 >= 1.5 * b.speed[1] && p95 > 100)) alerts.push(`Searches are slow: 5 in 100 take longer than ${duration(p95)}${b && b.speed[1] ? `, ${duration(b.speed[1])} before` : ""}.`);
   const recent = today && data.moments.some(([kind, , at]) => kind === "failed" && at >= nowHour - 1);

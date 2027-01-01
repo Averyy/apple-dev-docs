@@ -3324,6 +3324,22 @@ class TestNamedIdentifiers(ToolTestCase):
         self.assertEqual(result_titles(search_apple_docs("complications watchOS", summary_mode=True))[0],
                          "Migrating complications")
 
+    def test_a_version_or_platform_in_a_title_counts_as_typed(self) -> None:
+        for query, first, others in (
+                ("iOS 26.2 release notes", "iOS & iPadOS 26.2 Release Notes",
+                 ("Safari 26.2 Release Notes", "iOS & iPadOS 26.4 Release Notes", "iOS & iPadOS 26.20 Release Notes")),
+                ("iOS 26 release notes", "iOS & iPadOS 26 Release Notes", ("iOS & iPadOS 26.2 Release Notes", "Xcode 26 Release Notes"))):
+            with self.subTest(query):
+                self.use_index([dict(symbol_doc(f"documentation/Notes/{number}.md", title, "Notes", "article", 0.99 if number else 0.985),
+                                     content=query) for number, title in enumerate((first, *others))])
+                self.assertEqual(result_titles(search_apple_docs(query, summary_mode=True))[0], first)
+
+    def test_a_title_with_the_name_but_another_version_gets_no_boost(self) -> None:
+        right = dict(symbol_doc("documentation/Security/tlsv13.md", "tls_protocol_version_t.TLSv13", "Security", "case", 0.985), content="TLS 1.3")
+        other = dict(symbol_doc("documentation/WiFi/tls10.md", "tls10", "WiFi", "case", 0.97), content="TLS 1.3")
+        self.use_index([right, other])
+        self.assertEqual(result_titles(search_apple_docs("TLS 1.3", summary_mode=True))[0], right["title"])
+
     def test_the_words_of_an_acronym_prefixed_title_count(self) -> None:
         picker = dict(symbol_doc("documentation/UIKit/uidocumentpickerviewcontroller.md", "UIDocumentPickerViewController",
                                  kind="class", rank=0.5), content="document picker")
@@ -3389,6 +3405,110 @@ class TestNamedIdentifiers(ToolTestCase):
                          ["contentMode", "UIImageView"])
         # Only a member the rest of the query names
         self.assertEqual(result_titles(search_apple_docs("UIImageView", summary_mode=True))[0], "UIImageView")
+
+    def test_a_method_typed_with_its_labels_goes_before_its_type(self) -> None:
+        for query, file, titles in (
+                ("Int64 reportingOverflow(by:) traps", "int64", ["reportingOverflow(by:)"]),
+                ("Int64 fit(to:) traps", "int64", ["fit", "fit(to:)"]),
+                ("Int64 fit(to: in:) traps", "int64", ["fit(to:)", "fit(to:in:)"]),
+                ("Int64 fit(to in) traps", "int64", ["fit(_:)", "fit(to:in:)"]),
+                ("Int64 fit(to size: Size, in area: Area) traps", "int64", ["fit(to:)", "fit(to:in:)"]),
+                ("Int64 replacing(_:with:) traps", "int64", ["replacing(with:_:)", "replacing(_:with:)"])):
+            members = [dict(symbol_doc(f"documentation/Swift/{file}/{number}.md", title, "Swift", "method", 0.9 - number / 100),
+                            content=query) for number, title in enumerate(titles)]
+            self.use_index([dict(symbol_doc(f"documentation/Swift/{file}.md", "Int64", "Swift", "struct"), content=query),
+                            *members])
+            self.assertEqual(result_titles(search_apple_docs(query, summary_mode=True))[:2], [titles[-1], "Int64"])
+
+    def test_a_method_typed_with_a_small_label_it_lacks_still_goes_before_its_type(self) -> None:
+        query = "UserDefaults string(for:)"
+        self.use_index([dict(symbol_doc("documentation/Foundation/userdefaults.md", "UserDefaults", "Foundation"), content=query),
+                        dict(symbol_doc("documentation/Foundation/userdefaults/string(forkey).md", "string(forKey:)", "Foundation",
+                                        "method", 0.9), content=query)])
+        self.assertEqual(result_titles(search_apple_docs(query, summary_mode=True)), ["string(forKey:)", "UserDefaults"])
+
+    def test_empty_brackets_ask_for_a_method_no_less_than_for_a_property(self) -> None:
+        self.use_index([dict(symbol_doc(path, title, "Foundation", kind, rank), content="URL path()") for path, title, kind, rank in (
+            ("documentation/Foundation/url.md", "URL", "struct", 0.9),
+            ("documentation/Foundation/url/path(percentencoded).md", "path(percentEncoded:)", "method", 0.8),
+            ("documentation/Foundation/url/path.md", "path", "property", 0.7),
+            ("documentation/Foundation/url/parts/path().md", "path()", "method", 0.6))])
+        titles = result_titles(search_apple_docs("URL path()", summary_mode=True))
+        self.assertEqual(titles[0], "path(percentEncoded:)")
+
+    def test_a_member_typed_in_its_own_case_goes_before_a_nested_type_of_that_name(self) -> None:
+        query = "PhotogrammetrySession poses()"
+        self.use_index([dict(symbol_doc(f"documentation/RealityKit/photogrammetrysession{page}.md", title, "RealityKit", kind, rank),
+                             content=query) for page, title, kind, rank in (
+            ("", "PhotogrammetrySession", "class", 0.9), ("/poses", "Poses", "struct", 0.8), ("/request/poses", "poses", "property", 0.7))])
+        self.assertEqual(result_titles(search_apple_docs(query, summary_mode=True))[0], "poses")
+
+    def test_a_method_of_a_type_with_a_common_name_stays_before_other_types_of_that_name(self) -> None:
+        query = "Image init(systemName:)"
+        self.use_index([dict(symbol_doc(path, title, framework, kind, rank), content=query) for path, title, framework, kind, rank in (
+            ("documentation/SwiftUI/image/init(systemname).md", "init(systemName:)", "SwiftUI", "initializer", 1.0),
+            ("documentation/AppIntents/image.md", "Image", "AppIntents", "struct", 0.9),
+            ("documentation/AppIntents/image/init(systemname,istemplate).md", "init(systemName:isTemplate:)", "AppIntents",
+             "initializer", 0.8),
+            ("documentation/SwiftUI/image.md", "Image", "SwiftUI", "struct", 0.7))])
+        self.assertEqual(result_titles(search_apple_docs(query, summary_mode=True))[0], "init(systemName:)")
+
+    def test_a_framework_named_says_which_type_of_that_name_a_call_is_of(self) -> None:
+        query = "AppKit NSLayoutManager glyph(at:)"
+        self.use_index([dict(symbol_doc(f"documentation/{framework}/nslayoutmanager{page}.md", title, framework, kind, rank),
+                             content=query) for framework, page, title, kind, rank in (
+            ("UIKit", "", "NSLayoutManager", "class", 0.9), ("AppKit", "", "NSLayoutManager", "class", 0.8),
+            ("UIKit", "/glyph(at)", "glyph(at:)", "method", 0.7), ("AppKit", "/glyph(at)", "glyph(at:)", "method", 0.6))])
+        result = search_apple_docs(query, summary_mode=True)
+        self.assertLess(result.index("`documentation/AppKit/nslayoutmanager/glyph(at).md`"),
+                        result.index("`documentation/UIKit/nslayoutmanager/glyph(at).md`"))
+
+    def test_a_method_other_types_inherit_keeps_its_place_before_the_pages_it_ties_with(self) -> None:
+        query = "Publisher fail(to:) traps"
+        method, other = "documentation/Combine/publisher/fail(to).md", "documentation/Combine/publishers/fail/fail(to).md"
+        scene = symbol_doc("documentation/RealityKit/scene/publisher.md", "Publisher", "RealityKit", "struct", 0.1)
+        self.use_index([dict(hit, content=query) for hit in (
+            symbol_doc(other, "fail(to:)", "Combine", "method", 0.9), symbol_doc(method, "fail(to:)", "Combine", "method", 0.9),
+            dict(scene, ancestors=[["Combine/publisher"]]))])
+        result = search_apple_docs(query, summary_mode=True)
+        self.assertLess(result.index(f"`{method}`"), result.index(f"`{other}`"))
+
+    def test_a_framework_named_among_other_words_has_a_page_in_the_first_three(self) -> None:
+        query = "CarPlay audio entitlement requirements"
+        notes = [dict(symbol_doc(f"documentation/Notes/{number}.md", f"Release {number}", "Notes", "article", 0.9), content=query)
+                 for number in range(4)]
+        page = dict(symbol_doc("documentation/CarPlay/audio.md", "Audio apps", "CarPlay", "article", 0.7), content=query)
+        self.use_index([*notes, page])
+        self.assertEqual(result_titles(search_apple_docs(query, summary_mode=True)),
+                         ["Release 0", "Release 1", "Audio apps", "Release 2", "Release 3"])
+        named = dict(symbol_doc("documentation/Notes/carplay.md", "CarPlay", "Notes", "class", 0.1), content=query)
+        self.use_index([*notes, page, named])
+        titles = result_titles(search_apple_docs(query, summary_mode=True))
+        self.assertLess(titles.index("Release 3"), titles.index("Audio apps"))
+
+    def test_a_symbol_the_framework_lacks_is_named_where_it_is(self) -> None:
+        path = "documentation/XCUIAutomation/xcuielement/waitforexistence(timeout).md"
+        other = dict(symbol_doc("documentation/XCTest/wait.md", "wait(for:)", "XCTest", "method"), content="waitForExistence")
+        self.use_index([other, symbol_doc(path, "waitForExistence(timeout:)", "XCUIAutomation", "method")])
+        note = f"XCTest has no page named 'waitForExistence', XCUIAutomation has (-> expand_result: {path})"
+        for query in ("waitForExistence", "waitForExistence(timeout:)"):
+            self.assertIn(note, search_apple_docs(query, framework="XCTest"))
+            self.assertIn(note, expand_result(query, framework="XCTest"))
+        self.assertNotIn("has no page", search_apple_docs("waitForExistence", framework="XCUIAutomation"))
+
+    def test_no_framework_is_said_to_lack_a_symbol_it_has(self) -> None:
+        self.use_index([symbol_doc("documentation/AppKit/textcontainer.md", "TextContainer", "AppKit", "class", platforms=["macos"]),
+                        symbol_doc("documentation/UIKit/textcontainer.md", "TextContainer", "UIKit", "class", platforms=["ios"]),
+                        symbol_doc("documentation/Dispatch/queue/main.md", "main", "Dispatch", "property")])
+        self.assertNotIn("has no page", search_apple_docs("TextContainer", framework="UIKit", platform="macos"))
+        self.assertNotIn("'main'", expand_result("TextContainer.main", framework="UIKit"))
+
+    def test_a_macro_the_framework_lacks_is_named_where_it_is(self) -> None:
+        self.use_index([symbol_doc("documentation/SwiftUI/view.md", "View", "SwiftUI", "protocol"),
+                        symbol_doc("documentation/SwiftData/delete/model.md", "Model", "SwiftData", "associatedtype"),
+                        symbol_doc("documentation/SwiftData/model().md", "Model()", "SwiftData", "macro")])
+        self.assertIn("SwiftData has (-> expand_result: documentation/SwiftData/model().md)",
+                      expand_result("@Model", framework="SwiftUI"))
 
     def test_a_member_a_type_inherits_goes_before_it(self) -> None:
         image = dict(symbol_doc("documentation/UIKit/uiimageview.md", "UIImageView"),

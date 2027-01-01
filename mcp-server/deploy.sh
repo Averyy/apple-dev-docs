@@ -14,8 +14,8 @@
 # index yet), whose index takes longer to build. Once it serves, the deploy deletes the backups,
 # never the volume compose mounts nor one a container uses. If the copy
 # fails, the old container starts again and nothing is upgraded. If the new container doesn't
-# serve, the deploy fails and keeps the backup for a rollback by hand (CLAUDE.md, Meilisearch
-# volume), until a later deploy finds the container serving with its upgrade succeeded. An
+# serve, the deploy fails and keeps the backup for a rollback by hand (OPERATIONS.md, Rolling
+# back), until a later deploy finds the container serving with its upgrade succeeded. An
 # image whose engine is older than the database's can't open it: that deploy is refused before
 # anything is stopped (a rollback by hand points docker-compose.yml at another volume).
 #
@@ -169,7 +169,7 @@ log "image Meilisearch $NEW, database ${OLD:-none} (${VOLUME:-no volume yet})"
 UPGRADE=false
 if [ -n "$OLD" ] && [ "$OLD" != "$NEW" ]; then
     if [ "$(printf '%s\n%s\n' "$OLD" "$NEW" | sort -V | tail -n 1)" != "$NEW" ]; then
-        log "the image's Meilisearch $NEW can't open the database's $OLD on $VOLUME: refused, nothing was stopped (a rollback points docker-compose.yml at another volume: CLAUDE.md, Meilisearch volume)"
+        log "the image's Meilisearch $NEW can't open the database's $OLD on $VOLUME: refused, nothing was stopped (a rollback points docker-compose.yml at another volume: OPERATIONS.md, Rolling back)"
         exit 1
     fi
     UPGRADE=true
@@ -178,7 +178,7 @@ fi
 if [ "$UPGRADE" = true ]; then
     BACKUP="meilisearch_backup_$OLD"
     if [ "$BACKUP" = "$VOLUME" ]; then
-        log "the database is on $VOLUME, a backup volume: copy it to a volume of its own first (CLAUDE.md, Meilisearch volume). Nothing was stopped"
+        log "the database is on $VOLUME, a backup volume: copy it to a volume of its own first (OPERATIONS.md, Rolling back). Nothing was stopped"
         exit 1
     fi
     read -r USED_KB FREE_KB < <(docker run --rm --entrypoint sh -v "$VOLUME:/db:ro" "$IMAGE" \

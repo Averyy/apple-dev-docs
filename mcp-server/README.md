@@ -1,8 +1,8 @@
 # xdocs MCP server
 
-Running, deploying and developing the server behind `https://xdocs.dev/mcp`. For what it serves and how to connect, see the [root README](../README.md).
+Running, deploying and developing the server behind `https://xdocs.dev/mcp`. What it serves and how to connect: [root README](../README.md). Looking after xdocs.dev itself: [OPERATIONS.md](OPERATIONS.md).
 
-**Version:** 3.10.3 (`SERVER_VERSION` in `apple_docs_mcp.py`; CI labels the image with it). A release also changes the version in `server.json` (our entry in the official MCP registry) and in `../landing/.well-known/ai-catalog.json` (`https://xdocs.dev/.well-known/ai-catalog.json`, which directories read). Release notes are in [CHANGELOG.md](../CHANGELOG.md).
+**Version:** 3.10.4 (`SERVER_VERSION` in `apple_docs_mcp.py`; CI labels the image with it). A release also changes the version in `server.json` (our entry in the official MCP registry) and in `../landing/.well-known/ai-catalog.json` (`https://xdocs.dev/.well-known/ai-catalog.json`, which directories read). Release notes are in [CHANGELOG.md](../CHANGELOG.md).
 
 ## Layout
 
@@ -14,7 +14,7 @@ One Docker image (`Dockerfile`) holds the docs and runs three programs under sup
 | `scripts/startup_check.py` | Runs the indexer once on every start; not restarted if it fails | `startup-check.log` |
 | `apple_docs_mcp.py` | The MCP server: Streamable HTTP, stateless, `/mcp`, `/health` and the private [usage page](#usage-page) on port 8000 | `mcp-server.log` |
 
-Also here: `usage_stats.py`, `usage_text.py` and `stats_page/` (the usage page), `deploy.sh`, `docker-compose.yml` (production), `docker-compose.local.yml` (local build), `docker/` (`startup.sh`, `supervisord.conf`), `tests/`.
+Also here: `usage_stats.py`, `usage_text.py`, `log_reader.py` and `stats_page/` (the usage page), `deploy.sh`, `docker-compose.yml` (production), `docker-compose.local.yml` (local build), `docker/` (`startup.sh`, `supervisord.conf`), `tests/`.
 
 ## Requirements
 
@@ -46,7 +46,7 @@ Update with `bash deploy.sh` too: a plain `docker compose up -d` never upgrades 
 4. Waits up to `LIVE_TIMEOUT` seconds (900) for the container to serve: `/health` `healthy` or `indexing`, a Meilisearch search hit, no unfinished or failed upgrade task, and an answered `search_apple_docs` call. Otherwise it exits 1 and keeps the backup. A new database (no volume, `VERSION` or index yet) isn't waited for.
 5. Deletes the backups once the container serves.
 
-Rolling back to an older Meilisearch is done by hand from the backup: [CLAUDE.md](../CLAUDE.md), "Meilisearch volume".
+Rolling back to an older Meilisearch is done by hand: [OPERATIONS.md](OPERATIONS.md#rolling-back).
 
 **xdocs.dev:** `.github/workflows/docker-build.yml` builds the image on every push to `main` and on manual runs, baking in `BUILD_TIME`, `DOCS_UPDATED`, `DOC_FILE_COUNT` (the checkout's `.md` count) and a fresh copy of OpenAI's connector ranges. On the VPS it then copies `landing/` to `/var/www/xdocs/` and runs `deploy.sh`.
 
@@ -90,24 +90,25 @@ The proxy in front must send the client's address in `X-Forwarded-For`. The serv
 |---|---|---|
 | `healthy` | 200 | At least `MIN_EXPECTED_DOCS` documents, no recent index change |
 | `indexing` | 503 | A document task on the live index is running or ended under 3.5 minutes ago. Adds `is_indexing` and `progress` |
-| `degraded` | 503 | Fewer than `MIN_EXPECTED_DOCS` documents (also 0 when Meilisearch can't be reached) |
+| `degraded` | 503 | Fewer than `MIN_EXPECTED_DOCS` documents |
+| `unhealthy` | 503 | Meilisearch can't be reached |
 
 Other fields: `version`, `frameworks`, `documents`, `docs_updated` (last commit to `documentation/`), `last_indexed`, `last_index_full` (last rebuild swapped in), `image_built`. During a rebuild, `documents` stays the live index's count until the swap. The Docker healthcheck curls `/health` (Host: the first `ALLOWED_HOSTS` entry), so a 503 makes the container `unhealthy`.
 
 ## Usage page
 
-`https://xdocs.dev/mcp/stats` (user `admin`, password `DASHBOARD_PASSWORD`) shows where the server lets people down, then how it is used: searches that found nothing or probably went wrong, pages we don't have, errors, slow calls and rate limit refusals, then calls, callers, apps, filters, popular words, releases and restarts. Today, yesterday, 7, 30 or 90 days, compared with the period before. Days are `America/New_York`.
-
-- **The same numbers as JSON**, to hand to a script or an AI: `curl -u admin "https://xdocs.dev/mcp/stats/data?range=7"` (`today`, `yesterday`, `7`, `30`, `90`). `/mcp/stats/export` returns everything kept (from a day on with `?since=YYYY-MM-DD`), each search with the server version that answered it.
-- **What is kept** is in one SQLite file, `/data/logs/usage.db`, on the `logs` volume, so it survives a deploy. Counts and the text of searches stay 190 days. No IP address is ever written. How it works and what counts as a problem: [CLAUDE.md](../CLAUDE.md), "Usage Page".
-- **Ten wrong passwords** from one address lock that address out for 15 minutes.
-- **If the file is damaged** the page says the saved counts can't be read. Delete `usage.db` and it starts again.
+With `DASHBOARD_PASSWORD` set, `/mcp/stats` (user `admin`) shows where the server lets people down and how it is used: failed searches, missing pages, errors, slow calls, refusals, apps and releases. No IP address is ever stored. What it counts and keeps, its JSON, export and logs: [OPERATIONS.md](OPERATIONS.md#usage-page).
 
 ## Indexing
 
 `scripts/index_to_meilisearch.py` keeps the `apple-docs` index in step with `documentation/`. In Docker it runs on every container start and logs its mode and reasons to `/data/logs/startup-check.log`. The live index serves every search throughout.
 
-- **Update** (usual): adds new and changed files, and unchanged ones whose `imp`, `linked_by`, `ancestors` or inherited platforms changed (it reads them from the live index), then deletes the documents of removed files and leftover chunks. No changes, no index task.
+- **Update** (usual): adds new and changed files, then deletes the documents of removed files and leftover chunks. No changes, no index task.
+- **Values from other pages** are worked out from the links between all files, so an update also sends unchanged files whose values changed:
+  - `imp`: how many pages link here, other frameworks first. Only breaks ties.
+  - `linked_by`: the frameworks whose pages link here, so a search that names one finds this page too.
+  - `ancestors`: a type's superclasses and protocols, so `UIImageView contentMode` finds the member of `UIView`.
+  - Platforms: a page that lists none takes its framework's.
 - **Rebuild**: builds `apple-docs-build` and swaps it in atomically. Runs when there is no index yet, the hash file records another `PROCESSOR_VERSION` (7) or another index, an older indexer ran on the live index (a rollback), the live index is 6.5 days old or lacks an attribute the settings name, more than 25% of the files changed, or with `--force`.
 - **Disk**: over a live index, a rebuild starts only with 1.2× the database's size on disk + 1 GiB free, and is stopped and deleted if free space falls under 1 GiB.
 - **A due rebuild that fails or can't start**: the run updates the live index instead, records the rebuild as due and exits 1; the next start retries it.
