@@ -81,6 +81,17 @@ def setup_logging(
     )
 
 
+def set_log_level(log_level: str) -> None:
+    """Print only messages of log_level and above, and no line for each HTTP request.
+
+    Args:
+        log_level: Logging level (DEBUG, INFO, WARNING, ERROR)
+    """
+    level = getattr(logging, log_level.upper())
+    structlog.configure(wrapper_class=structlog.make_filtering_bound_logger(level))
+    logging.getLogger("httpx").setLevel(max(level, logging.WARNING))
+
+
 def get_logger(name: str) -> Any:
     """Get a structured logger instance.
     

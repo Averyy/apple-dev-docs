@@ -159,7 +159,7 @@ python scripts/scrape_hig_docs.py                              # Human Interface
 python scripts/scrape_mlx_docs.py                              # MLX, Core ML Tools, other Sphinx/GitHub docs, App Store pages
 ```
 
-`scrape.py` also takes `--frameworks SwiftUI UIKit` or `--sites swift-org spi-carekit` (names in `scraper/site.py`) to scrape only some.
+`scrape.py` also takes `--frameworks SwiftUI UIKit` or `--sites swift-org spi-carekit` (names in `scraper/site.py`) to scrape only some. `LOG_LEVEL=DEBUG` logs every page, about 900 MB in a full run.
 
 Removals are automatic:
 - A framework missing from Apple's `technologies.json` on 2 consecutive runs is deleted.

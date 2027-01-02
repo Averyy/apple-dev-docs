@@ -1823,7 +1823,7 @@ class AppleJSONDocumentationScraper(BaseAppleScraper):
                         identifiers = section.get('identifiers') or []
                         section_title = section.get('title', 'Unknown')
                         if record:
-                            logger.info(f"Found section '{section_title}' with {len(identifiers)} identifiers")
+                            logger.debug(f"Found section '{section_title}' with {len(identifiers)} identifiers")
 
                         for link_identifier in identifiers:
                             self._add_link(link_identifier, references, links, found, seen, record)

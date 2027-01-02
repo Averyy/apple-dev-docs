@@ -41,9 +41,12 @@ sys.path.insert(0, scripts_dir)
 
 try:
     from scrape_all_frameworks import scrape_everything
+    from scraper.config import Config
+    from scraper.utils.logger import set_log_level
     import asyncio
     
     if __name__ == "__main__":
+        set_log_level(Config.LOG_LEVEL)
         # Simply delegate to the main scraper; its result is the exit code
         sys.exit(asyncio.run(scrape_everything()))
         
